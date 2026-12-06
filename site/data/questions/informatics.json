@@ -1593,6 +1593,758 @@
           "officialSection": "Компьютерлік ойлау"
         }
       ]
+    },
+    {
+      "id": "variant-three-section-2",
+      "title": "Ақпараттық процестер",
+      "questions": [
+        {
+          "id": "informatics-v3-01",
+          "subjectId": "informatics",
+          "topicId": "variant-three-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Python-да int('2D', 16) нәтижесі қандай?",
+          "answers": [
+            "29",
+            "45",
+            "32",
+            "47"
+          ],
+          "correctIndex": 1,
+          "explanation": "D цифры 13-ті білдіреді. Ондық мәні 2·16 + 13 = 45.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python · Built-in Functions · Number Conversions",
+            "url": "https://docs.python.org/3/library/functions.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "45. D цифры 13-ті білдіреді. Ондық мәні 2·16 + 13 = 45."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Он алтылық жазылым",
+          "learningObjective": "«Он алтылық жазылым» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық процестер"
+        },
+        {
+          "id": "informatics-v3-02",
+          "subjectId": "informatics",
+          "topicId": "variant-three-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Python-дағы oct(19) қай жолды қайтарады?",
+          "answers": [
+            "0o23",
+            "0o19",
+            "0o21",
+            "0o32"
+          ],
+          "correctIndex": 0,
+          "explanation": "19 = 2·8 + 3. Сегіздік жазылымның Python префиксі — 0o.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python · Built-in Functions · Number Conversions",
+            "url": "https://docs.python.org/3/library/functions.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "0o23. 19 = 2·8 + 3. Сегіздік жазылымның Python префиксі — 0o."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Сегіздік жазылым",
+          "learningObjective": "«Сегіздік жазылым» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық процестер"
+        },
+        {
+          "id": "informatics-v3-03",
+          "subjectId": "informatics",
+          "topicId": "variant-three-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Python-да bin(22) нәтижесі қандай?",
+          "answers": [
+            "0b11010",
+            "0b10101",
+            "0b10010",
+            "0b10110"
+          ],
+          "correctIndex": 3,
+          "explanation": "22 = 16 + 4 + 2. 16, 4 және 2 орындарындағы биттер 1, қалғандары 0.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python · Built-in Functions · Number Conversions",
+            "url": "https://docs.python.org/3/library/functions.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "0b10110. 22 = 16 + 4 + 2. 16, 4 және 2 орындарындағы биттер 1, қалғандары 0."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Екілік префикс",
+          "learningObjective": "«Екілік префикс» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық процестер"
+        },
+        {
+          "id": "informatics-v3-08",
+          "subjectId": "informatics",
+          "topicId": "variant-three-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Python-да (256).bit_length() қай мәнді береді?",
+          "answers": [
+            "8",
+            "1",
+            "9",
+            "256"
+          ],
+          "correctIndex": 2,
+          "explanation": "256 = 2⁸. Оның екілік жазылымында бірліктен кейін сегіз нөл тұрады, яғни ұзындығы 9.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python · Built-in Types · Bitwise Operations and Integer Methods",
+            "url": "https://docs.python.org/3/library/stdtypes.html#bitwise-operations-on-integer-types"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "9. 256 = 2⁸. Оның екілік жазылымында бірліктен кейін сегіз нөл тұрады, яғни ұзындығы 9."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Екілік ұзындық",
+          "learningObjective": "«Екілік ұзындық» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық процестер"
+        },
+        {
+          "id": "informatics-v3-09",
+          "subjectId": "informatics",
+          "topicId": "variant-three-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Python-да (0b1001110).bit_count() нәтижесін тап.",
+          "answers": [
+            "3",
+            "4",
+            "6",
+            "7"
+          ],
+          "correctIndex": 1,
+          "explanation": "bit_count екілік жазылымдағы 1 биттерін санайды. Берілген жазылымда төртеуі бар.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python · Built-in Types · Bitwise Operations and Integer Methods",
+            "url": "https://docs.python.org/3/library/stdtypes.html#bitwise-operations-on-integer-types"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "4. bit_count екілік жазылымдағы 1 биттерін санайды. Берілген жазылымда төртеуі бар."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Бірлік биттерді санау",
+          "learningObjective": "«Бірлік биттерді санау» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық процестер"
+        },
+        {
+          "id": "informatics-v3-16",
+          "subjectId": "informatics",
+          "topicId": "variant-three-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Python-да format(9, '06b') қандай жол береді?",
+          "answers": [
+            "0001001",
+            "0b1001",
+            "001001",
+            "100100"
+          ],
+          "correctIndex": 2,
+          "explanation": "9 екілік жүйеде 1001. 06b кемінде алты таңба енін сұрайды және сол жағынан екі нөл қосады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python · Built-in Functions · Number Conversions",
+            "url": "https://docs.python.org/3/library/functions.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "001001. 9 екілік жүйеде 1001. 06b кемінде алты таңба енін сұрайды және сол жағынан екі нөл қосады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Алдыңғы нөлдерді сақтау",
+          "learningObjective": "«Алдыңғы нөлдерді сақтау» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық процестер"
+        },
+        {
+          "id": "informatics-v3-19",
+          "subjectId": "informatics",
+          "topicId": "variant-three-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Python-да int.from_bytes(bytes([8, 1]), 'little') мәні қандай?",
+          "answers": [
+            "2049",
+            "9",
+            "81",
+            "264"
+          ],
+          "correctIndex": 3,
+          "explanation": "little режимінде бірінші байттың салмағы 1, екіншісінікі 256. Сондықтан 8 + 256 = 264.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python · Built-in Types · Bitwise Operations and Integer Methods",
+            "url": "https://docs.python.org/3/library/stdtypes.html#bitwise-operations-on-integer-types"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "264. little режимінде бірінші байттың салмағы 1, екіншісінікі 256. Сондықтан 8 + 256 = 264."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Байттардың орналасу реті",
+          "learningObjective": "«Байттардың орналасу реті» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық процестер"
+        }
+      ]
+    },
+    {
+      "id": "variant-three-section-3",
+      "title": "Компьютерлік ойлау",
+      "questions": [
+        {
+          "id": "informatics-v3-04",
+          "subjectId": "informatics",
+          "topicId": "variant-three-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Python-да 0b1101 & 0b1011 мәні қандай? Жауапты екілік түрде таңда.",
+          "answers": [
+            "0b1111",
+            "0b0110",
+            "0b1001",
+            "0b1011"
+          ],
+          "correctIndex": 2,
+          "explanation": "Екі санда да бірінші және соңғы биттер 1. Биттік ЖӘНЕ тек осындай орындарға 1 қояды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python · Built-in Types · Bitwise Operations and Integer Methods",
+            "url": "https://docs.python.org/3/library/stdtypes.html#bitwise-operations-on-integer-types"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "0b1001. Екі санда да бірінші және соңғы биттер 1. Биттік ЖӘНЕ тек осындай орындарға 1 қояды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Биттік ЖӘНЕ",
+          "learningObjective": "«Биттік ЖӘНЕ» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v3-05",
+          "subjectId": "informatics",
+          "topicId": "variant-three-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Python-да 0b1001 ^ 0b0011 нәтижесі қандай?",
+          "answers": [
+            "0b1011",
+            "0b1010",
+            "0b0001",
+            "0b1100"
+          ],
+          "correctIndex": 1,
+          "explanation": "Екі бит әртүрлі болса, XOR 1 береді. Бұл мысалда 8 және 2 орындарындағы биттер әртүрлі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python · Built-in Types · Bitwise Operations and Integer Methods",
+            "url": "https://docs.python.org/3/library/stdtypes.html#bitwise-operations-on-integer-types"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "0b1010. Екі бит әртүрлі болса, XOR 1 береді. Бұл мысалда 8 және 2 орындарындағы биттер әртүрлі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Биттік айрықша НЕМЕСЕ",
+          "learningObjective": "«Биттік айрықша НЕМЕСЕ» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v3-06",
+          "subjectId": "informatics",
+          "topicId": "variant-three-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Python-да 3 << 4 өрнегінің ондық мәні қандай?",
+          "answers": [
+            "48",
+            "12",
+            "7",
+            "81"
+          ],
+          "correctIndex": 0,
+          "explanation": "Төрт орынға солға ығысу санды 2⁴-ке көбейтеді. 3·16 = 48.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python · Built-in Types · Bitwise Operations and Integer Methods",
+            "url": "https://docs.python.org/3/library/stdtypes.html#bitwise-operations-on-integer-types"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "48. Төрт орынға солға ығысу санды 2⁴-ке көбейтеді. 3·16 = 48."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Солға ығысу",
+          "learningObjective": "«Солға ығысу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v3-07",
+          "subjectId": "informatics",
+          "topicId": "variant-three-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "57 санының екілік жазылымынан оң жақтағы үш битті алып тастағанда қандай ондық сан қалады?",
+          "answers": [
+            "8",
+            "19",
+            "54",
+            "7"
+          ],
+          "correctIndex": 3,
+          "explanation": "Үш орынға оңға ығысу 8-ге төмен қарай дөңгелектеп бөлумен бірдей. 57 // 8 = 7.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python · Built-in Types · Bitwise Operations and Integer Methods",
+            "url": "https://docs.python.org/3/library/stdtypes.html#bitwise-operations-on-integer-types"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "7. Үш орынға оңға ығысу 8-ге төмен қарай дөңгелектеп бөлумен бірдей. 57 // 8 = 7."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Бүтін оңға ығысу",
+          "learningObjective": "«Бүтін оңға ығысу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v3-10",
+          "subjectId": "informatics",
+          "topicId": "variant-three-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Python-да ~0 неге тең?",
+          "answers": [
+            "−1",
+            "0",
+            "1",
+            "255"
+          ],
+          "correctIndex": 0,
+          "explanation": "Python бүтін сандарының мағыналық моделінде ~x = −x − 1. x = 0 үшін нәтиже −1.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python · Built-in Types · Bitwise Operations and Integer Methods",
+            "url": "https://docs.python.org/3/library/stdtypes.html#bitwise-operations-on-integer-types"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "−1. Python бүтін сандарының мағыналық моделінде ~x = −x − 1. x = 0 үшін нәтиже −1."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Инверсия",
+          "learningObjective": "«Инверсия» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v3-11",
+          "subjectId": "informatics",
+          "topicId": "variant-three-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Биттер оң жақтан 0-ден нөмірленеді. x = 0b10110 санындағы 2-биттің мәнін қандай өрнек тікелей қайтарады?",
+          "answers": [
+            "x >> 2",
+            "x & 1",
+            "x & 2",
+            "(x >> 2) & 1"
+          ],
+          "correctIndex": 3,
+          "explanation": "Оңға екі орынға ығысу 2-битті нөлінші орынға түсіреді. & 1 сол битті ғана сақтайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python · Built-in Types · Bitwise Operations and Integer Methods",
+            "url": "https://docs.python.org/3/library/stdtypes.html#bitwise-operations-on-integer-types"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "(x >> 2) & 1. Оңға екі орынға ығысу 2-битті нөлінші орынға түсіреді. & 1 сол битті ғана сақтайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Белгілі битті тексеру",
+          "learningObjective": "«Белгілі битті тексеру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v3-12",
+          "subjectId": "informatics",
+          "topicId": "variant-three-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "x = 0b11010110. Оңнан 0-ден санағанда 4 және 5-биттерден тұратын екі биттік өрістің ондық мәні қандай?",
+          "answers": [
+            "0",
+            "2",
+            "1",
+            "3"
+          ],
+          "correctIndex": 2,
+          "explanation": "x-ті төрт орынға оңға жылжытып, & 0b11 қолданамыз. Қалған 01₂ өрісі ондық 1-ге тең.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python · Built-in Types · Bitwise Operations and Integer Methods",
+            "url": "https://docs.python.org/3/library/stdtypes.html#bitwise-operations-on-integer-types"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "1. x-ті төрт орынға оңға жылжытып, & 0b11 қолданамыз. Қалған 01₂ өрісі ондық 1-ге тең."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Өрістің мәнін бөліп алу",
+          "learningObjective": "«Өрістің мәнін бөліп алу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v3-13",
+          "subjectId": "informatics",
+          "topicId": "variant-three-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Python-да x = 0b1010 делік. 0 және 2 нөмірлі биттерді 1 ету үшін қандай өрнек қолданылады? Биттер оңнан 0-ден саналады.",
+          "answers": [
+            "x & 0b0101",
+            "x | 0b0101",
+            "x ^ 0b1010",
+            "x >> 2"
+          ],
+          "correctIndex": 1,
+          "explanation": "Биттік НЕМЕСЕ таңдалған орындарды 1 етеді және басқа биттерді сақтайды. Python-да бұл оператор тік сызықпен жазылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python · Built-in Types · Bitwise Operations and Integer Methods",
+            "url": "https://docs.python.org/3/library/stdtypes.html#bitwise-operations-on-integer-types"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "x | 0b0101. Биттік НЕМЕСЕ таңдалған орындарды 1 етеді және басқа биттерді сақтайды. Python-да бұл оператор тік сызықпен жазылады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Биттерді орнату",
+          "learningObjective": "«Биттерді орнату» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v3-14",
+          "subjectId": "informatics",
+          "topicId": "variant-three-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "x = 0b0110. Python-да (~x) & 0b1111 неге тең?",
+          "answers": [
+            "0b1001",
+            "0b0110",
+            "−7",
+            "0b1111"
+          ],
+          "correctIndex": 0,
+          "explanation": "~x барлық битті инверсиялайды. 0b1111 маскасы төменгі төрт битті ғана қалдырады, олар 1001.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python · Built-in Types · Bitwise Operations and Integer Methods",
+            "url": "https://docs.python.org/3/library/stdtypes.html#bitwise-operations-on-integer-types"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "0b1001. ~x барлық битті инверсиялайды. 0b1111 маскасы төменгі төрт битті ғана қалдырады, олар 1001."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Төрт биттік шектеу",
+          "learningObjective": "«Төрт биттік шектеу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v3-15",
+          "subjectId": "informatics",
+          "topicId": "variant-three-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Python-да (-13) >> 2 өрнегін есепте.",
+          "answers": [
+            "−3",
+            "3",
+            "4",
+            "−4"
+          ],
+          "correctIndex": 3,
+          "explanation": "Оңға екі битке ығысу 4-ке төмен қарай дөңгелектеп бөлумен бірдей. −13/4 = −3,25, төменгі бүтіні −4.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python · Built-in Types · Bitwise Operations and Integer Methods",
+            "url": "https://docs.python.org/3/library/stdtypes.html#bitwise-operations-on-integer-types"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "−4. Оңға екі битке ығысу 4-ке төмен қарай дөңгелектеп бөлумен бірдей. −13/4 = −3,25, төменгі бүтіні −4."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Теріс санды ығыстыру",
+          "learningObjective": "«Теріс санды ығыстыру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v3-17",
+          "subjectId": "informatics",
+          "topicId": "variant-three-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "x = 0b101011, y = 0b111000. Осы екі жазылымда қанша биттің мәні әртүрлі?",
+          "answers": [
+            "2",
+            "3",
+            "4",
+            "6"
+          ],
+          "correctIndex": 1,
+          "explanation": "Әр түрлі орындарды x ^ y арқылы белгілейміз. Нәтиже 010011, оның үш биті 1.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python · Built-in Types · Bitwise Operations and Integer Methods",
+            "url": "https://docs.python.org/3/library/stdtypes.html#bitwise-operations-on-integer-types"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "3. Әр түрлі орындарды x ^ y арқылы белгілейміз. Нәтиже 010011, оның үш биті 1."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Өзгерген биттер саны",
+          "learningObjective": "«Өзгерген биттер саны» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v3-18",
+          "subjectId": "informatics",
+          "topicId": "variant-three-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Оң бүтін n үшін n & (n - 1) өрнегі қай жағдайда 0 болады?",
+          "answers": [
+            "n саны 2-нің дәрежесі болса",
+            "n кез келген жұп сан болса",
+            "n кез келген тақ сан болса",
+            "n құрамында кемінде екі бірлік бит болса"
+          ],
+          "correctIndex": 0,
+          "explanation": "1-ді азайтқанда ең оң жақтағы бірлік бит өшеді, одан сол жақтағы биттер сақталады. ЖӘНЕ амалының нәтижесі нөл болуы үшін сол жақта басқа бірлік болмауы керек.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python · Built-in Types · Bitwise Operations and Integer Methods",
+            "url": "https://docs.python.org/3/library/stdtypes.html#bitwise-operations-on-integer-types"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "n саны 2-нің дәрежесі болса. 1-ді азайтқанда ең оң жақтағы бірлік бит өшеді, одан сол жақтағы биттер сақталады. ЖӘНЕ амалының нәтижесі нөл болуы үшін сол жақта басқа бірлік болмауы керек."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Дәреже қасиетін тексеру",
+          "learningObjective": "«Дәреже қасиетін тексеру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v3-20",
+          "subjectId": "informatics",
+          "topicId": "variant-three-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "x = 0xA7. Python-дағы ((x & 15) << 4) + (x >> 4) өрнегін он алтылық түрде көрсет.",
+          "answers": [
+            "0xA7",
+            "0x77",
+            "0x7A",
+            "0xAA"
+          ],
+          "correctIndex": 2,
+          "explanation": "x & 15 төменгі 7 цифрын сақтайды және << 4 оны жоғарғы орынға жылжытады. x >> 4 жоғарғы A цифрын төменгі орынға әкеледі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python · Built-in Types · Bitwise Operations and Integer Methods",
+            "url": "https://docs.python.org/3/library/stdtypes.html#bitwise-operations-on-integer-types"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "0x7A. x & 15 төменгі 7 цифрын сақтайды және << 4 оны жоғарғы орынға жылжытады. x >> 4 жоғарғы A цифрын төменгі орынға әкеледі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Төрт биттік өрістердің орнын ауыстыру",
+          "learningObjective": "«Төрт биттік өрістердің орнын ауыстыру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        }
+      ]
     }
   ]
 }
