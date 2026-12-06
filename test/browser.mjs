@@ -6,12 +6,13 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { setTimeout as delay } from "node:timers/promises";
 
-async function waitFor(check, label) {
-  for (let attempt = 0; attempt < 200; attempt += 1) {
+async function waitFor(check, label, timeout = 6000) {
+  const deadline = Date.now() + timeout;
+  do {
     const result = await check();
     if (result) return result;
     await delay(30);
-  }
+  } while (Date.now() < deadline);
   throw new Error(`Timed out: ${label}`);
 }
 
@@ -32,7 +33,7 @@ function run(command, args, env = process.env) {
   children.push(child);
   return child;
 }
-const preview = `http://daiyn.test:${previewPort}`;
+const preview = `http://127.0.0.1:${previewPort}`;
 const production = `http://daiyn.test:${productionPort}`;
 let ws;
 try {
@@ -42,10 +43,9 @@ try {
   }
   run(process.env.CHROMIUM || "chromium", [
     "--headless", ...(process.env.CHROMIUM_OUTER_SANDBOX === "1" ? ["--no-sandbox"] : []), "--no-proxy-server", "--remote-debugging-port=0", `--user-data-dir=${profile}`,
-    "--host-resolver-rules=MAP daiyn.test 127.0.0.1",
-    `--unsafely-treat-insecure-origin-as-secure=${preview},${production}`, "about:blank",
+    "--host-resolver-rules=MAP daiyn.test 127.0.0.1", "about:blank",
   ]);
-  const info = await waitFor(() => readFile(join(profile, "DevToolsActivePort"), "utf8").catch(() => null), "Chromium DevTools");
+  const info = await waitFor(() => readFile(join(profile, "DevToolsActivePort"), "utf8").catch(() => null), "Chromium DevTools", 20_000);
   const tabs = await fetch(`http://127.0.0.1:${info.split("\n")[0]}/json/list`).then((r) => r.json());
   ws = new WebSocket(tabs.find((tab) => tab.type === "page").webSocketDebuggerUrl);
   await new Promise((resolve, reject) => {

@@ -39,4 +39,4 @@ jobs:
           npm run build
           npm run check:build
           npm run build:private-preview
-          CHROMIUM=google-chrome npm run test:browser
+          CHROMIUM=google-chrome CHROMIUM_OUTER_SANDBOX=1 BROWSER_DEBUG=1 npm run test:browser
