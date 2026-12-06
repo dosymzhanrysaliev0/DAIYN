@@ -1605,6 +1605,752 @@
           "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
         }
       ]
+    },
+    {
+      "id": "variant-three-section-1",
+      "title": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+      "questions": [
+        {
+          "id": "biology-v3-01",
+          "subjectId": "biology",
+          "topicId": "variant-three-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Адамда қанды өкпе сабауына қай жүрек қуысы айдайды?",
+          "answers": [
+            "Сол қарынша",
+            "Оң қарынша",
+            "Оң жүрекше",
+            "Сол жүрекше"
+          ],
+          "correctIndex": 1,
+          "explanation": "Оң қарынша жиырылғанда қан өкпе сабауы мен өкпе артериялары арқылы өкпеге барады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Mammalian Heart and Blood Vessels",
+            "url": "https://openstax.org/books/biology-2e/pages/40-3-mammalian-heart-and-blood-vessels"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Оң қарынша. Оң қарынша жиырылғанда қан өкпе сабауы мен өкпе артериялары арқылы өкпеге барады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Кіші қанайналымның басталуы",
+          "learningObjective": "«Кіші қанайналымның басталуы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v3-02",
+          "subjectId": "biology",
+          "topicId": "variant-three-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қан өкпеден жүректің қай қуысына тікелей оралады?",
+          "answers": [
+            "Сол жүрекшеге",
+            "Оң жүрекшеге",
+            "Сол қарыншаға",
+            "Оң қарыншаға"
+          ],
+          "correctIndex": 0,
+          "explanation": "Газ алмасқан қан өкпе веналары арқылы сол жүрекшеге түседі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Mammalian Heart and Blood Vessels",
+            "url": "https://openstax.org/books/biology-2e/pages/40-3-mammalian-heart-and-blood-vessels"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Сол жүрекшеге. Газ алмасқан қан өкпе веналары арқылы сол жүрекшеге түседі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Өкпе веналары",
+          "learningObjective": "«Өкпе веналары» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v3-03",
+          "subjectId": "biology",
+          "topicId": "variant-three-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тамырдың артерия деп аталуы алдымен қандай белгіге байланысты?",
+          "answers": [
+            "Қанды жүрекке қарай әкелуіне",
+            "Қанындағы оттек мөлшерінің көп болуына",
+            "Қанындағы көмірқышқыл газының аз болуына",
+            "Қанды жүректен алып шығуына"
+          ],
+          "correctIndex": 3,
+          "explanation": "Артерия қанның жүректен шығу бағытымен анықталады. Мысалы, өкпе артериясы оттегі аз қанды тасиды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Overview of the Circulatory System",
+            "url": "https://openstax.org/books/biology-2e/pages/40-1-overview-of-the-circulatory-system"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қанды жүректен алып шығуына. Артерия қанның жүректен шығу бағытымен анықталады. Мысалы, өкпе артериясы оттегі аз қанды тасиды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Артерия ұғымы",
+          "learningObjective": "«Артерия ұғымы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v3-04",
+          "subjectId": "biology",
+          "topicId": "variant-three-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Митралды қақпақша жүректің қай екі қуысының арасында орналасады?",
+          "answers": [
+            "Оң жүрекше мен оң қарынша",
+            "Сол жүрекше мен оң жүрекше",
+            "Сол жүрекше мен сол қарынша",
+            "Сол қарынша мен оң қарынша"
+          ],
+          "correctIndex": 2,
+          "explanation": "Митралды қақпақша сол жүрекше мен сол қарыншаның арасындағы бір бағытты ағысты қамтамасыз етеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Mammalian Heart and Blood Vessels",
+            "url": "https://openstax.org/books/biology-2e/pages/40-3-mammalian-heart-and-blood-vessels"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Сол жүрекше мен сол қарынша. Митралды қақпақша сол жүрекше мен сол қарыншаның арасындағы бір бағытты ағысты қамтамасыз етеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Митралды қақпақша",
+          "learningObjective": "«Митралды қақпақша» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v3-05",
+          "subjectId": "biology",
+          "topicId": "variant-three-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Өкпеде ауа мен қан арасындағы газ алмасу негізінен қайда өтеді?",
+          "answers": [
+            "Кеңірдек пен өкпе артериялары арасында",
+            "Альвеолалар мен оларды қоршаған қылтамырлар арасында",
+            "Ірі бронхтар мен қолқа арасында",
+            "Көмей мен өкпе веналары арасында"
+          ],
+          "correctIndex": 1,
+          "explanation": "Альвеолалар қылтамырлармен жанасады. Ауа мен қан осы жұқа бөгет арқылы газ алмасады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Gas Exchange across Respiratory Surfaces",
+            "url": "https://openstax.org/books/biology-2e/pages/39-2-gas-exchange-across-respiratory-surfaces"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Альвеолалар мен оларды қоршаған қылтамырлар арасында. Альвеолалар қылтамырлармен жанасады. Ауа мен қан осы жұқа бөгет арқылы газ алмасады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Газ алмасу орны",
+          "learningObjective": "«Газ алмасу орны» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v3-06",
+          "subjectId": "biology",
+          "topicId": "variant-three-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қандағы оттектің көп бөлігі немен байланысқан күйде тасымалданады?",
+          "answers": [
+            "Гемоглобинмен",
+            "Альбуминмен",
+            "Инсулинмен",
+            "Фибриногенмен"
+          ],
+          "correctIndex": 0,
+          "explanation": "Эритроциттердегі гемоглобин оттекті қайтымды байланыстырады. Аз ғана бөлігі плазмада еріген күйде жүреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Transport of Gases in Human Bodily Fluids",
+            "url": "https://openstax.org/books/biology-2e/pages/39-4-transport-of-gases-in-human-bodily-fluids"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Гемоглобинмен. Эритроциттердегі гемоглобин оттекті қайтымды байланыстырады. Аз ғана бөлігі плазмада еріген күйде жүреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Оттектің тасымалдануы",
+          "learningObjective": "«Оттектің тасымалдануы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v3-07",
+          "subjectId": "biology",
+          "topicId": "variant-three-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Көмірқышқыл газының көп бөлігі қанмен қандай түрде тасымалданады?",
+          "answers": [
+            "Плазмада еріген CO₂ түрінде",
+            "Тромбоцит ішіндегі карбонат түрінде",
+            "Эритроциттегі бос оттек түрінде",
+            "Гидрокарбонат ионы түрінде"
+          ],
+          "correctIndex": 3,
+          "explanation": "Қанға өткен CO₂-нің көп бөлігі реакциялар арқылы HCO₃⁻ түріне айналады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Transport of Gases in Human Bodily Fluids",
+            "url": "https://openstax.org/books/biology-2e/pages/39-4-transport-of-gases-in-human-bodily-fluids"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Гидрокарбонат ионы түрінде. Қанға өткен CO₂-нің көп бөлігі реакциялар арқылы HCO₃⁻ түріне айналады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Көмірқышқыл газын тасымалдау",
+          "learningObjective": "«Көмірқышқыл газын тасымалдау» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v3-08",
+          "subjectId": "biology",
+          "topicId": "variant-three-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тәждік артериялар оттек пен қоректік затты ең алдымен қай мүшеге жеткізеді?",
+          "answers": [
+            "Өкпеге",
+            "Бауырға",
+            "Жүрекке",
+            "Бүйрекке"
+          ],
+          "correctIndex": 2,
+          "explanation": "Тәждік артериялар жүрек бұлшықетін қанмен қамтамасыз етеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Mammalian Heart and Blood Vessels",
+            "url": "https://openstax.org/books/biology-2e/pages/40-3-mammalian-heart-and-blood-vessels"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жүрекке. Тәждік артериялар жүрек бұлшықетін қанмен қамтамасыз етеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Тәждік тамырлар",
+          "learningObjective": "«Тәждік тамырлар» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v3-09",
+          "subjectId": "biology",
+          "topicId": "variant-three-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Артериола қабырғасындағы тегіс бұлшықет босаңсыса, тамыр саңылауына не болады?",
+          "answers": [
+            "Тарылады",
+            "Кеңейеді",
+            "Өлшемі өзгермейді",
+            "Бірден толық жабылады"
+          ],
+          "correctIndex": 1,
+          "explanation": "Тамырды қоршаған тегіс бұлшықет босаңсығанда тамыр кеңейеді. Бұл құбылыс вазодилатация деп аталады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Mammalian Heart and Blood Vessels",
+            "url": "https://openstax.org/books/biology-2e/pages/40-3-mammalian-heart-and-blood-vessels"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Кеңейеді. Тамырды қоршаған тегіс бұлшықет босаңсығанда тамыр кеңейеді. Бұл құбылыс вазодилатация деп аталады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Қан тамырының кеңеюі",
+          "learningObjective": "«Қан тамырының кеңеюі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v3-10",
+          "subjectId": "biology",
+          "topicId": "variant-three-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Өкпеде альвеолалардың өте көп болуы газ алмасуға қалай көмектеседі?",
+          "answers": [
+            "Газ алмасатын жалпы бетті үлкейтеді",
+            "Альвеоланың қабырғасын қалыңдатады",
+            "Ауаны қанмен тікелей араластырады",
+            "Өкпе веналарындағы қақпақшаларды жабады"
+          ],
+          "correctIndex": 0,
+          "explanation": "Көп ұсақ альвеола ауа мен қан түйісетін жалпы бетті үлкейтеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Gas Exchange across Respiratory Surfaces",
+            "url": "https://openstax.org/books/biology-2e/pages/39-2-gas-exchange-across-respiratory-surfaces"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Газ алмасатын жалпы бетті үлкейтеді. Көп ұсақ альвеола ауа мен қан түйісетін жалпы бетті үлкейтеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Альвеола бетінің ауданы",
+          "learningObjective": "«Альвеола бетінің ауданы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v3-11",
+          "subjectId": "biology",
+          "topicId": "variant-three-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сол қарынша жиырылғанда оның қысымы қолқадағы қысымнан асты. Қай өзгеріс қанның жүректен шығуына мүмкіндік береді?",
+          "answers": [
+            "Митралды қақпақша ашылады",
+            "Өкпе сабауының қақпақшасы ашылады",
+            "Үшжармалы қақпақша ашылады",
+            "Қолқа қақпақшасы ашылады"
+          ],
+          "correctIndex": 3,
+          "explanation": "Сол қарынша қысымы қолқадағыдан асқанда қолқа қақпақшасы ашылып, қан қолқаға өтеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Mammalian Heart and Blood Vessels",
+            "url": "https://openstax.org/books/biology-2e/pages/40-3-mammalian-heart-and-blood-vessels"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қолқа қақпақшасы ашылады. Сол қарынша қысымы қолқадағыдан асқанда қолқа қақпақшасы ашылып, қан қолқаға өтеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Қарыншадан қанның шығуы",
+          "learningObjective": "«Қарыншадан қанның шығуы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v3-12",
+          "subjectId": "biology",
+          "topicId": "variant-three-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Альвеолада оттектің парциалдық қысымы 100 мм сын. бағ., ал оған келген қылтамыр қанында 40 мм сын. бағ. Оттек қай бағытта көбірек өтеді?",
+          "answers": [
+            "Қаннан альвеолаға",
+            "Қаннан өкпе артериясының қабырғасына",
+            "Альвеоладан қанға",
+            "Екі бағытта да бірдей мөлшерде"
+          ],
+          "correctIndex": 2,
+          "explanation": "Газдың таза ағысы жоғары парциалдық қысымнан төмен қысымға қарай бағытталады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Gas Exchange across Respiratory Surfaces",
+            "url": "https://openstax.org/books/biology-2e/pages/39-2-gas-exchange-across-respiratory-surfaces"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Альвеоладан қанға. Газдың таза ағысы жоғары парциалдық қысымнан төмен қысымға қарай бағытталады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Парциалдық қысым және бағыт",
+          "learningObjective": "«Парциалдық қысым және бағыт» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v3-13",
+          "subjectId": "biology",
+          "topicId": "variant-three-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қылтамырлар жеке-жеке тар болғанымен, олардағы қан неге қолқадағыдан баяу ағады?",
+          "answers": [
+            "Әр қылтамырдың диаметрі қолқадан үлкен",
+            "Қылтамырлардың жиынтық көлденең қимасы үлкен",
+            "Қылтамырлар қанды жүрекке кері айдайды",
+            "Қылтамырлар қанды қақпақшалармен уақытша бөгейді"
+          ],
+          "correctIndex": 1,
+          "explanation": "Қан көптеген параллель тармаққа таралады. Олардың жиынтық қимасы кең, сондықтан орташа ағыс баяу.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Blood Flow and Blood Pressure Regulation",
+            "url": "https://openstax.org/books/biology-2e/pages/40-4-blood-flow-and-blood-pressure-regulation"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қылтамырлардың жиынтық көлденең қимасы үлкен. Қан көптеген параллель тармаққа таралады. Олардың жиынтық қимасы кең, сондықтан орташа ағыс баяу."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Қылтамырдағы ағыс",
+          "learningObjective": "«Қылтамырдағы ағыс» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v3-14",
+          "subjectId": "biology",
+          "topicId": "variant-three-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Аяқ бұлшықеті босаңсыған кезде терең венадағы қанның төмен қарай кері ағуын не тежейді?",
+          "answers": [
+            "Вена қақпақшалары",
+            "Қолқа қақпақшасы",
+            "Қылтамыр қабырғасы",
+            "Эритроцит мембранасы"
+          ],
+          "correctIndex": 0,
+          "explanation": "Вена қақпақшалары қанды жүрекке қарай өткізеді және оның кері ағуын шектейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Mammalian Heart and Blood Vessels",
+            "url": "https://openstax.org/books/biology-2e/pages/40-3-mammalian-heart-and-blood-vessels"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Вена қақпақшалары. Вена қақпақшалары қанды жүрекке қарай өткізеді және оның кері ағуын шектейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Венадағы кері ағыс",
+          "learningObjective": "«Венадағы кері ағыс» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v3-15",
+          "subjectId": "biology",
+          "topicId": "variant-three-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Белсенді тінде көмірқышқыл газы көбейіп, рН төмендеді. Бірдей оттек қысымында бұл гемоглобинге қалай әсер етеді?",
+          "answers": [
+            "Гемоглобин оттекті бұрынғыдан күштірек ұстайды",
+            "Гемоглобин оттекті тек өкпеде босата бастайды",
+            "Гемоглобиннің оттекпен байланысуы өзгермейді",
+            "Гемоглобин оттекті оңайырақ босатады"
+          ],
+          "correctIndex": 3,
+          "explanation": "Бор әсері бойынша рН төмендегенде гемоглобиннің оттекке жақындығы азаяды. Тінге оттек оңай босайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Transport of Gases in Human Bodily Fluids",
+            "url": "https://openstax.org/books/biology-2e/pages/39-4-transport-of-gases-in-human-bodily-fluids"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Гемоглобин оттекті оңайырақ босатады. Бор әсері бойынша рН төмендегенде гемоглобиннің оттекке жақындығы азаяды. Тінге оттек оңай босайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Белсенді тінге оттек беру",
+          "learningObjective": "«Белсенді тінге оттек беру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v3-16",
+          "subjectId": "biology",
+          "topicId": "variant-three-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бірдей қысым айырмасы сақталса, альвеола мен қан арасындағы бөгет қалыңдағанда оттектің өту жылдамдығы қалай өзгереді?",
+          "answers": [
+            "Жылдамдайды",
+            "Өзгермейді",
+            "Баяулайды",
+            "Қаннан альвеолаға қарай ауысады"
+          ],
+          "correctIndex": 2,
+          "explanation": "Молекула өтетін жол ұзарғанда диффузия баяулайды. Қысым айырмасы өзгермегендіктен таза ағыстың бағыты сақталады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Gas Exchange across Respiratory Surfaces",
+            "url": "https://openstax.org/books/biology-2e/pages/39-2-gas-exchange-across-respiratory-surfaces"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Баяулайды. Молекула өтетін жол ұзарғанда диффузия баяулайды. Қысым айырмасы өзгермегендіктен таза ағыстың бағыты сақталады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Тыныс алу бөгетінің қалыңдауы",
+          "learningObjective": "«Тыныс алу бөгетінің қалыңдауы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v3-17",
+          "subjectId": "biology",
+          "topicId": "variant-three-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі тінге де әр минутта 100 мл қан келеді. Әрқайсына келетін қанның 100 мл-де 20 мл O₂ бар. A тінінен кеткен қанда 100 мл-ге 15 мл O₂, B тінінен кеткенде 10 мл O₂ қалады. B тіні минутына A-дан қанша есе көп оттек алады?",
+          "answers": [
+            "1,5 есе",
+            "2 есе",
+            "3 есе",
+            "0,5 есе"
+          ],
+          "correctIndex": 1,
+          "explanation": "Бір минутта екі тіннен бірдей 100 мл қан өтеді. A тіні 20 − 15 = 5 мл, B тіні 20 − 10 = 10 мл оттек алады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Transport of Gases in Human Bodily Fluids",
+            "url": "https://openstax.org/books/biology-2e/pages/39-4-transport-of-gases-in-human-bodily-fluids"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "2 есе. Бір минутта екі тіннен бірдей 100 мл қан өтеді. A тіні 20 − 15 = 5 мл, B тіні 20 − 10 = 10 мл оттек алады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Тіннің оттек алу үлесі",
+          "learningObjective": "«Тіннің оттек алу үлесі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v3-18",
+          "subjectId": "biology",
+          "topicId": "variant-three-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Оң қарыншадан шыққан эритроцит өкпе қылтамырынан өтті. Аяқ қылтамырына жетпей тұрып қандай құрылымдардан осы ретпен өтеді?",
+          "answers": [
+            "Өкпе венасы → сол жүрекше → сол қарынша → қолқа",
+            "Өкпе венасы → оң жүрекше → сол қарынша → қолқа",
+            "Өкпе артериясы → сол жүрекше → оң қарынша → қолқа",
+            "Қуыс вена → оң жүрекше → сол қарынша → қолқа"
+          ],
+          "correctIndex": 0,
+          "explanation": "Өкпеден қан сол жүрекшеге қайтып, сол қарыншаға түседі. Қолқаға шыққан қан үлкен шеңбермен аяққа бара алады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Overview of the Circulatory System",
+            "url": "https://openstax.org/books/biology-2e/pages/40-1-overview-of-the-circulatory-system"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Өкпе венасы → сол жүрекше → сол қарынша → қолқа. Өкпеден қан сол жүрекшеге қайтып, сол қарыншаға түседі. Қолқаға шыққан қан үлкен шеңбермен аяққа бара алады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Үлкен және кіші шеңбердің байланысы",
+          "learningObjective": "«Үлкен және кіші шеңбердің байланысы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v3-19",
+          "subjectId": "biology",
+          "topicId": "variant-three-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тіндерден келген гидрокарбонат өкпе қылтамырында H⁺ ионымен қосылып, қайта CO₂ түзеді. Бұл өзгеріс шығарылатын ауаға қалай әсер етеді?",
+          "answers": [
+            "Альвеоладан қанға өтетін CO₂-ні көбейтеді",
+            "Гидрокарбонатты альвеолаға тікелей шығарады",
+            "CO₂-ні оттекке айналдырып, деммен шығартады",
+            "Қаннан альвеолаға өтетін CO₂-ні көбейтеді"
+          ],
+          "correctIndex": 3,
+          "explanation": "Қанда қайта түзілген CO₂ қысым градиентімен альвеолаға диффузияланады да, тыныс шығарғанда ағзадан кетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Transport of Gases in Human Bodily Fluids",
+            "url": "https://openstax.org/books/biology-2e/pages/39-4-transport-of-gases-in-human-bodily-fluids"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қаннан альвеолаға өтетін CO₂-ні көбейтеді. Қанда қайта түзілген CO₂ қысым градиентімен альвеолаға диффузияланады да, тыныс шығарғанда ағзадан кетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Өкпеде гидрокарбонаттың кері айналуы",
+          "learningObjective": "«Өкпеде гидрокарбонаттың кері айналуы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v3-20",
+          "subjectId": "biology",
+          "topicId": "variant-three-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі тамыр торабы арқылы минутына бірдей қан көлемі өтеді. B торабының жиынтық көлденең қимасы A торабынан төрт есе үлкен. B-дегі қанның орташа сызықтық жылдамдығы қандай?",
+          "answers": [
+            "A-ның жартысына тең",
+            "A-дан төрт есе үлкен",
+            "A-ның төрттен біріне тең",
+            "A-мен бірдей"
+          ],
+          "correctIndex": 2,
+          "explanation": "Көлемдік ағыс жылдамдық пен көлденең қима ауданының көбейтіндісіне тең. Ағыс бірдей болса, төрт есе үлкен қима төрт есе төмен жылдамдық береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Blood Flow and Blood Pressure Regulation",
+            "url": "https://openstax.org/books/biology-2e/pages/40-4-blood-flow-and-blood-pressure-regulation"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "A-ның төрттен біріне тең. Көлемдік ағыс жылдамдық пен көлденең қима ауданының көбейтіндісіне тең. Ағыс бірдей болса, төрт есе үлкен қима төрт есе төмен жылдамдық береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Ағыс жылдамдығын есептеу",
+          "learningObjective": "«Ағыс жылдамдығын есептеу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        }
+      ]
     }
   ]
 }
