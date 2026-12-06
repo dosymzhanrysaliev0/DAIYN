@@ -778,7 +778,7 @@
       "name": "Дүниежүзі тарихы",
       "icon": "⌛",
       "mandatory": false,
-      "questionCount": 43,
+      "questionCount": 63,
       "approvedQuestionCount": 0,
       "file": "./questions/world-history.json",
       "topics": [
@@ -846,6 +846,16 @@
           "id": "variant-two-section-11",
           "title": "Жаңа заманда мәдениеттің дамуы",
           "questionCount": 3
+        },
+        {
+          "id": "variant-three-section-3",
+          "title": "Ұлы географиялық ашылулар және олардың салдары",
+          "questionCount": 12
+        },
+        {
+          "id": "variant-three-section-4",
+          "title": "Жаңа заман",
+          "questionCount": 8
         }
       ],
       "approvedBreakdown": {
