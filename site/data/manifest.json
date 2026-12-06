@@ -188,7 +188,7 @@
       "name": "Қазақстан тарихы",
       "icon": "⌁",
       "mandatory": true,
-      "questionCount": 44,
+      "questionCount": 64,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakhstan-history.json",
       "topics": [
@@ -241,6 +241,21 @@
           "id": "variant-two-section-2",
           "title": "Орта ғасыр кезеңі",
           "questionCount": 14
+        },
+        {
+          "id": "variant-three-section-3",
+          "title": "Жаңа заман",
+          "questionCount": 11
+        },
+        {
+          "id": "variant-three-section-4",
+          "title": "Қазақстан ХХ ғасырдың бірінші жартысында",
+          "questionCount": 4
+        },
+        {
+          "id": "variant-three-section-5",
+          "title": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан",
+          "questionCount": 5
         }
       ],
       "approvedBreakdown": {
