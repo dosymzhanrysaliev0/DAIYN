@@ -859,6 +859,770 @@
           "officialSection": "Есептер"
         }
       ]
+    },
+    {
+      "id": "variant-two-section-1",
+      "title": "Заттардың бөлшектері",
+      "questions": [
+        {
+          "id": "chemistry-v2-01",
+          "subjectId": "chemistry",
+          "topicId": "variant-two-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Коваленттік байланысты түсіндіретін негізгі белгі қандай?",
+          "answers": [
+            "Барлық электрондардың ядроға өтуі",
+            "Атомдар арасында ортақ электрон жұбының болуы",
+            "Ядролардың бір-біріне қосылуы",
+            "Протондардың екі атомға ортақ болуы"
+          ],
+          "correctIndex": 1,
+          "explanation": "Коваленттік байланыс атомдардың валенттік электрон жұбын ортақ пайдалануынан пайда болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, Chemical Bonding",
+            "url": "https://openstax.org/books/chemistry-2e/pages/7-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Атомдар арасында ортақ электрон жұбының болуы. Коваленттік байланыс атомдардың валенттік электрон жұбын ортақ пайдалануынан пайда болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Коваленттік байланыс",
+          "learningObjective": "«Коваленттік байланыс» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Заттардың бөлшектері"
+        },
+        {
+          "id": "chemistry-v2-02",
+          "subjectId": "chemistry",
+          "topicId": "variant-two-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай молекуладағы байланыс бейполюсті коваленттік?",
+          "answers": [
+            "Cl₂",
+            "HCl",
+            "HF",
+            "CO"
+          ],
+          "correctIndex": 0,
+          "explanation": "Cl₂-дегі екі атом бірдей, электртерістіліктері тең. Ортақ электрон жұбы бір атомға көбірек ығыспайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, Chemical Bonding",
+            "url": "https://openstax.org/books/chemistry-2e/pages/7-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Cl₂. Cl₂-дегі екі атом бірдей, электртерістіліктері тең. Ортақ электрон жұбы бір атомға көбірек ығыспайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Бейполюсті байланыс",
+          "learningObjective": "«Бейполюсті байланыс» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Заттардың бөлшектері"
+        },
+        {
+          "id": "chemistry-v2-03",
+          "subjectId": "chemistry",
+          "topicId": "variant-two-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "O₂ молекуласындағы Льюис құрылымында екі оттек атомы қанша ортақ электрон жұбын пайдаланады?",
+          "answers": [
+            "Бір",
+            "Үш",
+            "Төрт",
+            "Екі"
+          ],
+          "correctIndex": 3,
+          "explanation": "O=O қос байланысы екі ортақ электрон жұбымен көрсетіледі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, Chemical Bonding",
+            "url": "https://openstax.org/books/chemistry-2e/pages/7-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Екі. O=O қос байланысы екі ортақ электрон жұбымен көрсетіледі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Қос байланыс",
+          "learningObjective": "«Қос байланыс» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Заттардың бөлшектері"
+        },
+        {
+          "id": "chemistry-v2-04",
+          "subjectId": "chemistry",
+          "topicId": "variant-two-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "CH₄ молекуласының көміртек маңындағы геометриялық пішіні қандай?",
+          "answers": [
+            "Сызықтық",
+            "Бұрыштық",
+            "Тетраэдрлік",
+            "Жазық үшбұрышты"
+          ],
+          "correctIndex": 2,
+          "explanation": "Көміртек маңында төрт байланыс аймағы, бөлінбеген жұп жоқ. Олар кеңістікте тетраэдр төбелеріне бағытталады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, Chemical Bonding",
+            "url": "https://openstax.org/books/chemistry-2e/pages/7-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тетраэдрлік. Көміртек маңында төрт байланыс аймағы, бөлінбеген жұп жоқ. Олар кеңістікте тетраэдр төбелеріне бағытталады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Молекула пішіні",
+          "learningObjective": "«Молекула пішіні» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Заттардың бөлшектері"
+        },
+        {
+          "id": "chemistry-v2-09",
+          "subjectId": "chemistry",
+          "topicId": "variant-two-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Льюис моделі бойынша H₂O-дағы оттек атомының молекулалық геометриясы қандай?",
+          "answers": [
+            "Сызықтық",
+            "Бұрыштық",
+            "Жазық үшбұрышты",
+            "Тетраэдрлік"
+          ],
+          "correctIndex": 1,
+          "explanation": "Оттекте екі байланыс және екі бөлінбеген жұп бар. Тек атомдардың орналасуын қарастырғанда молекула бұрыштық болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, Chemical Bonding",
+            "url": "https://openstax.org/books/chemistry-2e/pages/7-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бұрыштық. Оттекте екі байланыс және екі бөлінбеген жұп бар. Тек атомдардың орналасуын қарастырғанда молекула бұрыштық болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Судың пішіні",
+          "learningObjective": "«Судың пішіні» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Заттардың бөлшектері"
+        },
+        {
+          "id": "chemistry-v2-11",
+          "subjectId": "chemistry",
+          "topicId": "variant-two-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "CO₂-де C=O байланыстары полюсті болса да, молекула неге жалпы бейполюсті?",
+          "answers": [
+            "Молекулада оттек атомы жоқ",
+            "Көміртек пен оттектің электртерістілігі бірдей",
+            "CO₂ бөлінбеген жұпсыз жалғыз атомнан тұрады",
+            "Сызықтық симметрияда екі байланыс диполі бірін-бірі жояды"
+          ],
+          "correctIndex": 3,
+          "explanation": "O=C=O сызықтық және симметриялы. Бірдей екі байланыс диполі қарама-қарсы бағытталып, қорытқы диполь нөл болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, Chemical Bonding",
+            "url": "https://openstax.org/books/chemistry-2e/pages/7-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Сызықтық симметрияда екі байланыс диполі бірін-бірі жояды. O=C=O сызықтық және симметриялы. Бірдей екі байланыс диполі қарама-қарсы бағытталып, қорытқы диполь нөл болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Дипольдердің қосылуы",
+          "learningObjective": "«Дипольдердің қосылуы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Заттардың бөлшектері"
+        }
+      ]
+    },
+    {
+      "id": "variant-two-section-2",
+      "title": "Химиялық реакциялардың жүру заңдылықтары",
+      "questions": [
+        {
+          "id": "chemistry-v2-05",
+          "subjectId": "chemistry",
+          "topicId": "variant-two-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Катализатор реакция жылдамдығын қалай арттырады?",
+          "answers": [
+            "Бастапқы және соңғы күйдің энергия айырмасын өзгертеді",
+            "Белсендіру энергиясы төмен басқа жол ұсынады",
+            "Әр реакцияны міндетті түрде қайтымсыз етеді",
+            "Реакция өнімдерін бастапқы реагентке айналдырады"
+          ],
+          "correctIndex": 1,
+          "explanation": "Катализатор реакцияға балама жол ұсынады. Осы жолдың белсендіру кедергісі төмен болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, Kinetics",
+            "url": "https://openstax.org/books/chemistry-2e/pages/12-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Белсендіру энергиясы төмен басқа жол ұсынады. Катализатор реакцияға балама жол ұсынады. Осы жолдың белсендіру кедергісі төмен болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Катализатордың әсері",
+          "learningObjective": "«Катализатордың әсері» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v2-06",
+          "subjectId": "chemistry",
+          "topicId": "variant-two-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Реакция жылдамдығы концентрацияның секундтағы өзгерісімен берілсе, оның бірлігі қандай?",
+          "answers": [
+            "моль/(л·с)",
+            "моль/л",
+            "л/моль",
+            "с/моль"
+          ],
+          "correctIndex": 0,
+          "explanation": "Концентрация бірлігі моль/л. Уақытқа, секундқа, бөлгенде моль/(л·с) шығады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, Kinetics",
+            "url": "https://openstax.org/books/chemistry-2e/pages/12-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "моль/(л·с). Концентрация бірлігі моль/л. Уақытқа, секундқа, бөлгенде моль/(л·с) шығады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Жылдамдық бірлігі",
+          "learningObjective": "«Жылдамдық бірлігі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v2-07",
+          "subjectId": "chemistry",
+          "topicId": "variant-two-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қайтымды реакция химиялық тепе-теңдікке жеткенде тура және кері реакция жылдамдықтары не істейді?",
+          "answers": [
+            "Екеуі де міндетті түрде нөлге түседі",
+            "Тура реакция әрқашан жылдамырақ болады",
+            "Кері реакция толық тоқтайды",
+            "Бір-біріне тең болады"
+          ],
+          "correctIndex": 3,
+          "explanation": "Тепе-теңдік динамикалық. Тура және кері реакциялар тең жылдамдықпен жалғасады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, Chemical Equilibrium",
+            "url": "https://openstax.org/books/chemistry-2e/pages/13-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бір-біріне тең болады. Тепе-теңдік динамикалық. Тура және кері реакциялар тең жылдамдықпен жалғасады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Динамикалық тепе-теңдік",
+          "learningObjective": "«Динамикалық тепе-теңдік» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v2-12",
+          "subjectId": "chemistry",
+          "topicId": "variant-two-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "А затының концентрациясы 10 секундта 0,80-нен 0,50 моль/л-ге төмендеді. А-ның орташа жұмсалу жылдамдығы қандай?",
+          "answers": [
+            "0,30 моль/(л·с)",
+            "0,050 моль/(л·с)",
+            "0,030 моль/(л·с)",
+            "−0,030 моль/(л·с)"
+          ],
+          "correctIndex": 2,
+          "explanation": "Жұмсалу жылдамдығы оң шама ретінде беріледі: −Δ[A]/Δt=(0,80−0,50)/10=0,030.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, Kinetics",
+            "url": "https://openstax.org/books/chemistry-2e/pages/12-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "0,030 моль/(л·с). Жұмсалу жылдамдығы оң шама ретінде беріледі: −Δ[A]/Δt=(0,80−0,50)/10=0,030."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Орташа жұмсалу жылдамдығы",
+          "learningObjective": "«Орташа жұмсалу жылдамдығы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v2-13",
+          "subjectId": "chemistry",
+          "topicId": "variant-two-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "A ⇌ B тепе-теңдігіндегі қоспадан B өнімінің бір бөлігі алынды. Басқа жағдайлар тұрақты болса, жүйе бастапқыда қай бағытта өзгереді?",
+          "answers": [
+            "A көбірек түзілу бағытына",
+            "B көбірек түзілу бағытына",
+            "Жүйе мүлде жауап бермейді",
+            "Екі зат та бірден толық жойылады"
+          ],
+          "correctIndex": 1,
+          "explanation": "B мөлшері азайғанда жүйе тура реакцияға ығысып, B-ның бір бөлігін қайта түзеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, Chemical Equilibrium",
+            "url": "https://openstax.org/books/chemistry-2e/pages/13-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "B көбірек түзілу бағытына. B мөлшері азайғанда жүйе тура реакцияға ығысып, B-ның бір бөлігін қайта түзеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Концентрация өзгерісі",
+          "learningObjective": "«Концентрация өзгерісі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v2-15",
+          "subjectId": "chemistry",
+          "topicId": "variant-two-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Экспериментте v=k[A]². [A] екі есе артқанда k тұрақты болса, жылдамдық қанша есе артады?",
+          "answers": [
+            "2 есе",
+            "8 есе",
+            "16 есе",
+            "4 есе"
+          ],
+          "correctIndex": 3,
+          "explanation": "Жылдамдық концентрация квадратына тәуелді, сондықтан қатынас 2²=4.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, Kinetics",
+            "url": "https://openstax.org/books/chemistry-2e/pages/12-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "4 есе. Жылдамдық концентрация квадратына тәуелді, сондықтан қатынас 2²=4."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Концентрация және жылдамдық заңы",
+          "learningObjective": "«Концентрация және жылдамдық заңы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v2-16",
+          "subjectId": "chemistry",
+          "topicId": "variant-two-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2A(g) ⇌ B(g) реакциясының концентрациялық тепе-теңдік константасының өрнегін тап.",
+          "answers": [
+            "Kc=[A]²/[B]",
+            "Kc=2[B]/[A]",
+            "Kc=[B]/[A]²",
+            "Kc=[B]/[A]"
+          ],
+          "correctIndex": 2,
+          "explanation": "Өнімнің концентрациясы алымда. А-ның коэффициенті 2 болғандықтан оның концентрациясы квадратталады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, Chemical Equilibrium",
+            "url": "https://openstax.org/books/chemistry-2e/pages/13-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Kc=[B]/[A]². Өнімнің концентрациясы алымда. А-ның коэффициенті 2 болғандықтан оның концентрациясы квадратталады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Тепе-теңдік өрнегі",
+          "learningObjective": "«Тепе-теңдік өрнегі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v2-18",
+          "subjectId": "chemistry",
+          "topicId": "variant-two-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір температурада [B] тұрақты. [A] 0,10-нан 0,30 моль/л-ге өскенде бастапқы жылдамдық 2-ден 18 шартты бірлікке артты. A бойынша реакция реті қандай?",
+          "answers": [
+            "Екінші",
+            "Бірінші",
+            "Үшінші",
+            "Нөлінші"
+          ],
+          "correctIndex": 0,
+          "explanation": "Концентрация үш есе, жылдамдық тоғыз есе өсті. 3ⁿ=9 теңдігінен n=2.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, Kinetics",
+            "url": "https://openstax.org/books/chemistry-2e/pages/12-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Екінші. Концентрация үш есе, жылдамдық тоғыз есе өсті. 3ⁿ=9 теңдігінен n=2."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Реакция ретін шығару",
+          "learningObjective": "«Реакция ретін шығару» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v2-20",
+          "subjectId": "chemistry",
+          "topicId": "variant-two-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "A(g)+B(g) ⇌ C(g) тепе-теңдігі бар ыдыстың көлемін тұрақты температурада азайтты. Тепе-теңдік пен Kc қалай өзгереді?",
+          "answers": [
+            "A және B жағына ығысады, Kc өзгермейді",
+            "C түзілуіне ығысады, Kc артады",
+            "C түзілуіне ығысады, Kc өзгермейді",
+            "Ығысу болмайды, Kc азаяды"
+          ],
+          "correctIndex": 2,
+          "explanation": "Сығу газ бөлшектері аз жақты қолдайды. Температура тұрақты болғандықтан тепе-теңдік константасы өзгермейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, Chemical Equilibrium",
+            "url": "https://openstax.org/books/chemistry-2e/pages/13-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "C түзілуіне ығысады, Kc өзгермейді. Сығу газ бөлшектері аз жақты қолдайды. Температура тұрақты болғандықтан тепе-теңдік константасы өзгермейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Газ тепе-теңдігі және көлем",
+          "learningObjective": "«Газ тепе-теңдігі және көлем» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        }
+      ]
+    },
+    {
+      "id": "variant-two-section-3",
+      "title": "Химиялық реакциялардың энергетикасы",
+      "questions": [
+        {
+          "id": "chemistry-v2-08",
+          "subjectId": "chemistry",
+          "topicId": "variant-two-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Эндотермиялық реакция үшін тұрақты қысымдағы ΔH таңбасы қандай?",
+          "answers": [
+            "Теріс",
+            "Әрдайым нөл",
+            "Оң",
+            "Концентрация бірлігімен өлшенеді"
+          ],
+          "correctIndex": 2,
+          "explanation": "Жүйе жылу сіңіреді, сондықтан тұрақты қысымда оның энтальпия өзгерісі оң.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, Thermochemistry",
+            "url": "https://openstax.org/books/chemistry-2e/pages/5-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Оң. Жүйе жылу сіңіреді, сондықтан тұрақты қысымда оның энтальпия өзгерісі оң."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Эндотермиялық процесс",
+          "learningObjective": "«Эндотермиялық процесс» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың энергетикасы"
+        },
+        {
+          "id": "chemistry-v2-10",
+          "subjectId": "chemistry",
+          "topicId": "variant-two-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жүйе қоршаған ортаға жылу берген реакция қалай аталады?",
+          "answers": [
+            "Экзотермиялық",
+            "Эндотермиялық",
+            "Изотоптық",
+            "Изомерлік"
+          ],
+          "correctIndex": 0,
+          "explanation": "Экзотермиялық процесте жүйеден ортаға жылу беріледі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, Thermochemistry",
+            "url": "https://openstax.org/books/chemistry-2e/pages/5-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Экзотермиялық. Экзотермиялық процесте жүйеден ортаға жылу беріледі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Экзотермиялық процесс",
+          "learningObjective": "«Экзотермиялық процесс» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың энергетикасы"
+        }
+      ]
+    },
+    {
+      "id": "variant-two-section-6",
+      "title": "Есептер",
+      "questions": [
+        {
+          "id": "chemistry-v2-14",
+          "subjectId": "chemistry",
+          "topicId": "variant-two-section-6",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "100 г судың температурасы 5,0 °C-қа артты. c=4,18 Дж/(г·°C). Судың сіңірген жылуы қанша?",
+          "answers": [
+            "2090 Дж",
+            "418 Дж",
+            "83,6 Дж",
+            "20 900 Дж"
+          ],
+          "correctIndex": 0,
+          "explanation": "q=mcΔT формуласы бойынша 100·4,18·5,0=2090 Дж.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, Thermochemistry",
+            "url": "https://openstax.org/books/chemistry-2e/pages/5-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "2090 Дж. q=mcΔT формуласы бойынша 100·4,18·5,0=2090 Дж."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Калориметрия",
+          "learningObjective": "«Калориметрия» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Есептер"
+        },
+        {
+          "id": "chemistry-v2-17",
+          "subjectId": "chemistry",
+          "topicId": "variant-two-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "A ⇌ B жүйесінде Kc=4, бастапқы өлшенген [A]=0,50 және [B]=1,00 моль/л. Тепе-теңдікке жету үшін қай бағыт басым?",
+          "answers": [
+            "Кері, өйткені Qc=2>Kc",
+            "Тура, өйткені Qc=2<Kc",
+            "Бағыт жоқ, өйткені Qc=4",
+            "Кері, өйткені Qc=8"
+          ],
+          "correctIndex": 1,
+          "explanation": "Qc=[B]/[A]=2. Өнімнің салыстырмалы үлесі тепе-теңдікке қарағанда аз болғандықтан тура реакция басым.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, Chemical Equilibrium",
+            "url": "https://openstax.org/books/chemistry-2e/pages/13-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тура, өйткені Qc=2<Kc. Qc=[B]/[A]=2. Өнімнің салыстырмалы үлесі тепе-теңдікке қарағанда аз болғандықтан тура реакция басым."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Реакция бөліндісін салыстыру",
+          "learningObjective": "«Реакция бөліндісін салыстыру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Есептер"
+        },
+        {
+          "id": "chemistry-v2-19",
+          "subjectId": "chemistry",
+          "topicId": "variant-two-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "A → B үшін ΔH=+40 кДж, A → C үшін ΔH=−15 кДж. B → C үшін ΔH қанша?",
+          "answers": [
+            "+55 кДж",
+            "+25 кДж",
+            "−25 кДж",
+            "−55 кДж"
+          ],
+          "correctIndex": 3,
+          "explanation": "B → A үшін ΔH=−40 кДж. Оған A → C сатысын қосқанда −40−15=−55 кДж.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, Thermochemistry",
+            "url": "https://openstax.org/books/chemistry-2e/pages/5-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "−55 кДж. B → A үшін ΔH=−40 кДж. Оған A → C сатысын қосқанда −40−15=−55 кДж."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Гесс заңы",
+          "learningObjective": "«Гесс заңы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Есептер"
+        }
+      ]
     }
   ]
 }

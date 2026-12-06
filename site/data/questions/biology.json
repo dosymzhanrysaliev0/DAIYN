@@ -853,6 +853,758 @@
           "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
         }
       ]
+    },
+    {
+      "id": "variant-two-section-1",
+      "title": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+      "questions": [
+        {
+          "id": "biology-v2-01",
+          "subjectId": "biology",
+          "topicId": "variant-two-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Өсімдік фотосинтез барысында энергияны тікелей қайдан алады?",
+          "answers": [
+            "Топырақ тұзынан",
+            "Жарықтан",
+            "Оттегіден",
+            "Көмірқышқыл газынан"
+          ],
+          "correctIndex": 1,
+          "explanation": "Жарық энергиясы пигменттер арқылы сіңіріліп, химиялық энергияға айналады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, Photosynthesis",
+            "url": "https://openstax.org/books/biology-2e/pages/8-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жарықтан. Жарық энергиясы пигменттер арқылы сіңіріліп, химиялық энергияға айналады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Фотосинтез энергиясы",
+          "learningObjective": "«Фотосинтез энергиясы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v2-02",
+          "subjectId": "biology",
+          "topicId": "variant-two-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жарық реакцияларында бөлінетін молекулалық оттектің атомдары тікелей қай заттан келеді?",
+          "answers": [
+            "Судан",
+            "Көмірқышқыл газынан",
+            "Глюкозадан",
+            "Крахмалдан"
+          ],
+          "correctIndex": 0,
+          "explanation": "Фотожүйе II суды тотықтырады. Су ыдырағанда молекулалық оттек бөлінеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, Light-Dependent Reactions",
+            "url": "https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Судан. Фотожүйе II суды тотықтырады. Су ыдырағанда молекулалық оттек бөлінеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Фотосинтездегі оттегі",
+          "learningObjective": "«Фотосинтездегі оттегі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v2-03",
+          "subjectId": "biology",
+          "topicId": "variant-two-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Кальвин циклі органикалық қосылыстарға қандай газдың көміртегін қосады?",
+          "answers": [
+            "Оттегінің",
+            "Азоттың",
+            "Сутектің",
+            "Көмірқышқыл газының"
+          ],
+          "correctIndex": 3,
+          "explanation": "Көміртекті бекіту кезінде CO₂ көміртегі органикалық қосылысқа өтеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, The Calvin Cycle",
+            "url": "https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Көмірқышқыл газының. Көміртекті бекіту кезінде CO₂ көміртегі органикалық қосылысқа өтеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Кальвин циклі",
+          "learningObjective": "«Кальвин циклі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v2-04",
+          "subjectId": "biology",
+          "topicId": "variant-two-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Эукариот жасушасында гликолиз қайда жүреді?",
+          "answers": [
+            "Ядро ішінде",
+            "Митохондрия матриксінде",
+            "Цитозольде",
+            "Лизосома ішінде"
+          ],
+          "correctIndex": 2,
+          "explanation": "Гликолиз жасушаның цитозолінде өтеді және митохондрияның ішінде жүрмейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, Cellular Respiration",
+            "url": "https://openstax.org/books/biology-2e/pages/7-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Цитозольде. Гликолиз жасушаның цитозолінде өтеді және митохондрияның ішінде жүрмейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Гликолиз орны",
+          "learningObjective": "«Гликолиз орны» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v2-05",
+          "subjectId": "biology",
+          "topicId": "variant-two-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Аэробты жасушалық тыныс алуда электрон тасымалдау тізбегінің соңғы электрон қабылдаушысы қандай?",
+          "answers": [
+            "Көмірқышқыл газы",
+            "Оттек",
+            "Глюкоза",
+            "Сүт қышқылы"
+          ],
+          "correctIndex": 1,
+          "explanation": "Оттек тізбек соңында электрондар мен протондарды қабылдап, су түзеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, Cellular Respiration",
+            "url": "https://openstax.org/books/biology-2e/pages/7-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Оттек. Оттек тізбек соңында электрондар мен протондарды қабылдап, су түзеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Соңғы электрон қабылдаушы",
+          "learningObjective": "«Соңғы электрон қабылдаушы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v2-09",
+          "subjectId": "biology",
+          "topicId": "variant-two-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Хлоропласта жарыққа тәуелді реакциялар негізінен қай құрылымда жүреді?",
+          "answers": [
+            "Стромада еркін күйде",
+            "Тилакоид мембранасында",
+            "Ядролық қабықшада",
+            "Хлоропласттың сыртқы қабықшасында"
+          ],
+          "correctIndex": 1,
+          "explanation": "Фотожүйелер мен электрон тасымалдаушылар тилакоид мембранасында орналасады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, Light-Dependent Reactions",
+            "url": "https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тилакоид мембранасында. Фотожүйелер мен электрон тасымалдаушылар тилакоид мембранасында орналасады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Тилакоид мембранасы",
+          "learningObjective": "«Тилакоид мембранасы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v2-10",
+          "subjectId": "biology",
+          "topicId": "variant-two-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Эукариоттың Кребс циклі негізінен қай жерде жүреді?",
+          "answers": [
+            "Митохондрия матриксінде",
+            "Цитозольде",
+            "Гольджи аппаратында",
+            "Тилакоид қуысында"
+          ],
+          "correctIndex": 0,
+          "explanation": "Пируваттан түзілген ацетил-КоА митохондрия матриксіндегі циклге түседі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, Cellular Respiration",
+            "url": "https://openstax.org/books/biology-2e/pages/7-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Митохондрия матриксінде. Пируваттан түзілген ацетил-КоА митохондрия матриксіндегі циклге түседі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Кребс циклі",
+          "learningObjective": "«Кребс циклі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v2-11",
+          "subjectId": "biology",
+          "topicId": "variant-two-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Алты көміртекті бір глюкоза молекуласы гликолиз аяқталғанда қандай көміртекті өнімдер береді?",
+          "answers": [
+            "Бір үш көміртекті пируват пен үш CO₂",
+            "Үш екі көміртекті ацетил-КоА",
+            "Алты бір көміртекті өнім",
+            "Екі үш көміртекті пируват"
+          ],
+          "correctIndex": 3,
+          "explanation": "Гликолиз глюкозаны екі пируватқа бөледі. Әр пируватта үш көміртек бар.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, Cellular Respiration",
+            "url": "https://openstax.org/books/biology-2e/pages/7-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Екі үш көміртекті пируват. Гликолиз глюкозаны екі пируватқа бөледі. Әр пируватта үш көміртек бар."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Гликолиздің көміртек балансы",
+          "learningObjective": "«Гликолиздің көміртек балансы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v2-12",
+          "subjectId": "biology",
+          "topicId": "variant-two-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жарық реакцияларынан Кальвин цикліне берілетін энергия мен тотықсыздандыру көзі қандай?",
+          "answers": [
+            "Оттек пен көмірқышқыл газы",
+            "Крахмал мен су",
+            "АТФ пен НАДФН",
+            "АДФ пен НАДФ⁺"
+          ],
+          "correctIndex": 2,
+          "explanation": "Кальвин циклі АТФ энергиясын және НАДФН-ның электрондарын пайдаланады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, The Calvin Cycle",
+            "url": "https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "АТФ пен НАДФН. Кальвин циклі АТФ энергиясын және НАДФН-ның электрондарын пайдаланады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Фотосинтез сатыларының байланысы",
+          "learningObjective": "«Фотосинтез сатыларының байланысы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v2-13",
+          "subjectId": "biology",
+          "topicId": "variant-two-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Оттексіз жағдайда сүтқышқылды ашу гликолиздің жалғасуына қалай көмектеседі?",
+          "answers": [
+            "Оттекті бөледі",
+            "НАД⁺-ты қайта түзеді",
+            "ДНҚ көшірмесін жасайды",
+            "Митохондрияда электрон тізбегін үдетеді"
+          ],
+          "correctIndex": 1,
+          "explanation": "Пируват лактатқа айналғанда НАДН тотығып, гликолизге қажет НАД⁺ қайта пайда болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, Cellular Respiration",
+            "url": "https://openstax.org/books/biology-2e/pages/7-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "НАД⁺-ты қайта түзеді. Пируват лактатқа айналғанда НАДН тотығып, гликолизге қажет НАД⁺ қайта пайда болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Ашудың рөлі",
+          "learningObjective": "«Ашудың рөлі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v2-16",
+          "subjectId": "biology",
+          "topicId": "variant-two-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Фотожүйе II-де судың тотығуы тоқтады. Қай өзгеріс ең тікелей салдар болады?",
+          "answers": [
+            "Жасушаның ДНҚ синтезі бірден екі еселенеді",
+            "Жапырақ келесі сәтте минералды тұз бөлмейді",
+            "Фотосинтездік оттек бөлінуі азаяды",
+            "Крахмал тұрақты жылдамдықпен ауаға тарайды"
+          ],
+          "correctIndex": 2,
+          "explanation": "Фотосинтездегі оттек судың фотожүйе II-де тотығуынан келеді. Осы реакция тоқтаса, оған тәуелді оттек бөлінуі азаяды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, Light-Dependent Reactions",
+            "url": "https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Фотосинтездік оттек бөлінуі азаяды. Фотосинтездегі оттек судың фотожүйе II-де тотығуынан келеді. Осы реакция тоқтаса, оған тәуелді оттек бөлінуі азаяды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Фотожүйе II тежелуі",
+          "learningObjective": "«Фотожүйе II тежелуі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v2-17",
+          "subjectId": "biology",
+          "topicId": "variant-two-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ішкі митохондрия мембранасы протондарды АТФ-синтазадан тыс еркін өткізе бастады. Тыныс алу тізбегі біраз уақыт істесе де, АТФ түзілуі неге азаяды?",
+          "answers": [
+            "Гликолиз хромосомаларды екі еселейді",
+            "Протондық градиент әлсіреп, АТФ-синтазаны жүргізетін күш азаяды",
+            "Су міндетті түрде глюкозаға айналады",
+            "Оттек электрон қабылдау қасиетін бірден жоғалтады"
+          ],
+          "correctIndex": 1,
+          "explanation": "АТФ-синтаза мембранадағы протондардың электрохимиялық айырмасын пайдаланады. Протондардың айналып өтуі осы айырманы азайтады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, Cellular Respiration",
+            "url": "https://openstax.org/books/biology-2e/pages/7-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Протондық градиент әлсіреп, АТФ-синтазаны жүргізетін күш азаяды. АТФ-синтаза мембранадағы протондардың электрохимиялық айырмасын пайдаланады. Протондардың айналып өтуі осы айырманы азайтады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Протондық градиент",
+          "learningObjective": "«Протондық градиент» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v2-18",
+          "subjectId": "biology",
+          "topicId": "variant-two-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жарық өшті. Кальвин циклі қысқа уақыт жалғасып, кейін баяулады. Мұны не түсіндіреді?",
+          "answers": [
+            "Қалдық АТФ пен НАДФН жұмсалады, ал жарықсыз жаңа қоры толықпайды",
+            "Циклде жарық өшкеннен кейін оттектің орнына азот бөлінеді",
+            "Қараңғыда көмірқышқыл газы ешқашан болмайды",
+            "Жарық өшсе, строма міндетті түрде хлоропласттан бөлінеді"
+          ],
+          "correctIndex": 0,
+          "explanation": "Кальвин циклі фотондарды тікелей пайдаланбайды, бірақ оған жарық реакциялары өндіретін АТФ пен НАДФН керек.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, Light-Dependent Reactions",
+            "url": "https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қалдық АТФ пен НАДФН жұмсалады, ал жарықсыз жаңа қоры толықпайды. Кальвин циклі фотондарды тікелей пайдаланбайды, бірақ оған жарық реакциялары өндіретін АТФ пен НАДФН керек."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Қысқа мерзімдегі өзгеріс",
+          "learningObjective": "«Қысқа мерзімдегі өзгеріс» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        }
+      ]
+    },
+    {
+      "id": "variant-two-section-2",
+      "title": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму",
+      "questions": [
+        {
+          "id": "biology-v2-06",
+          "subjectId": "biology",
+          "topicId": "variant-two-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Эукариоттың жасушалық циклінде ДНҚ қай кезеңде еселенеді?",
+          "answers": [
+            "S кезеңінде",
+            "G₁ кезеңінде",
+            "Метафазада",
+            "Телофазада"
+          ],
+          "correctIndex": 0,
+          "explanation": "S — синтез кезеңі. Бұл кезеңде ДНҚ көшіріледі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, Cell Cycle",
+            "url": "https://openstax.org/books/biology-2e/pages/10-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "S кезеңінде. S — синтез кезеңі. Бұл кезеңде ДНҚ көшіріледі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "ДНҚ синтезінің уақыты",
+          "learningObjective": "«ДНҚ синтезінің уақыты» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v2-07",
+          "subjectId": "biology",
+          "topicId": "variant-two-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Митоздың қай кезеңінде хромосомалар жасушаның экваторлық жазықтығында тізіледі?",
+          "answers": [
+            "Анафазада",
+            "Телофазада",
+            "G₂ кезеңінде",
+            "Метафазада"
+          ],
+          "correctIndex": 3,
+          "explanation": "Метафазада хромосомалар жасуша экваторына орналасады, анафазада хроматидтер ажырайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, Cell Cycle",
+            "url": "https://openstax.org/books/biology-2e/pages/10-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Метафазада. Метафазада хромосомалар жасуша экваторына орналасады, анафазада хроматидтер ажырайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Метафаза",
+          "learningObjective": "«Метафаза» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v2-08",
+          "subjectId": "biology",
+          "topicId": "variant-two-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Цитокинез деп қандай процесті атайды?",
+          "answers": [
+            "ДНҚ-ның екі еселенуін",
+            "РНҚ-ның ядродан шығуын",
+            "Цитоплазманың екі жас жасушаға бөлінуін",
+            "Хромосомалардың экваторға орналасуын"
+          ],
+          "correctIndex": 2,
+          "explanation": "Цитокинез кезінде цитоплазма бөлінеді. Ядроның бөлінуі митозға жатады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, Cell Cycle",
+            "url": "https://openstax.org/books/biology-2e/pages/10-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Цитоплазманың екі жас жасушаға бөлінуін. Цитокинез кезінде цитоплазма бөлінеді. Ядроның бөлінуі митозға жатады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Цитокинез",
+          "learningObjective": "«Цитокинез» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v2-14",
+          "subjectId": "biology",
+          "topicId": "variant-two-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "ДНҚ жөнделмей тұрғанда жасуша бақылау нүктесінде циклін тоқтатты. Бұл жас жасушаларға қандай әсер береді?",
+          "answers": [
+            "Зақымданған ДНҚ-ның бөліну арқылы таралу қаупін азайтады",
+            "Хромосома санын бірден екі есеге азайтады",
+            "Митозды тек тездетеді",
+            "ДНҚ-ны энергия көзіне айналдырады"
+          ],
+          "correctIndex": 0,
+          "explanation": "Бақылау нүктесі процесті кідіртіп, зақымды жөндеуге немесе ақаулы бөлінудің алдын алуға мүмкіндік береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, Cell Cycle",
+            "url": "https://openstax.org/books/biology-2e/pages/10-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Зақымданған ДНҚ-ның бөліну арқылы таралу қаупін азайтады. Бақылау нүктесі процесті кідіртіп, зақымды жөндеуге немесе ақаулы бөлінудің алдын алуға мүмкіндік береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "ДНҚ зақымын тексеру",
+          "learningObjective": "«ДНҚ зақымын тексеру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v2-15",
+          "subjectId": "biology",
+          "topicId": "variant-two-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Өсімдік жасушасы цитокинезде жануар жасушасынан қалай ерекшеленеді?",
+          "answers": [
+            "Тек сыртқы қабат ішке тартылады",
+            "Цитоплазмасы әдетте екіге бөлінбейді",
+            "Екі ядро қайта қосылып кетеді",
+            "Ортасында жасушалық тақта түзіледі"
+          ],
+          "correctIndex": 3,
+          "explanation": "Қатты қабырғасы бар өсімдік жасушасында жаңа қабырға орталықтағы жасушалық тақтадан қалыптасады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, Cell Cycle",
+            "url": "https://openstax.org/books/biology-2e/pages/10-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ортасында жасушалық тақта түзіледі. Қатты қабырғасы бар өсімдік жасушасында жаңа қабырға орталықтағы жасушалық тақтадан қалыптасады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Өсімдік цитокинезі",
+          "learningObjective": "«Өсімдік цитокинезі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v2-19",
+          "subjectId": "biology",
+          "topicId": "variant-two-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "G₁-де 8 хромосомасы бар жасуша S кезеңін аяқтады. Центромера бойынша саналатын хромосома мен ДНҚ молекуласының саны қанша?",
+          "answers": [
+            "16 хромосома және 16 ДНҚ молекуласы",
+            "16 хромосома және 8 ДНҚ молекуласы",
+            "8 хромосома және 8 ДНҚ молекуласы",
+            "8 хромосома және 16 ДНҚ молекуласы"
+          ],
+          "correctIndex": 3,
+          "explanation": "S кезеңінен кейін сегіз хромосоманың әрқайсысы екі хроматидтен тұрады. Хроматидтер ажырамағандықтан хромосома саны сегіз, ДНҚ молекуласы он алты.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, Cell Cycle",
+            "url": "https://openstax.org/books/biology-2e/pages/10-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "8 хромосома және 16 ДНҚ молекуласы. S кезеңінен кейін сегіз хромосоманың әрқайсысы екі хроматидтен тұрады. Хроматидтер ажырамағандықтан хромосома саны сегіз, ДНҚ молекуласы он алты."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Хромосома мен ДНҚ молекуласы",
+          "learningObjective": "«Хромосома мен ДНҚ молекуласы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v2-20",
+          "subjectId": "biology",
+          "topicId": "variant-two-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Микроскопта митоздан кейін екі ядро қалыптасқан, бірақ цитоплазма тұтас қалған жасуша көрінді. Қай қорытынды ең дәл?",
+          "answers": [
+            "ДНҚ ешқашан еселенген жоқ.",
+            "Екі дербес жасуша толық қалыптасты.",
+            "Ядролардың бөлінуі жүрді, цитокинез аяқталмады.",
+            "Хромосомалар міндетті түрде түгел жоғалды."
+          ],
+          "correctIndex": 2,
+          "explanation": "Екі ядро ядролық бөлінуді көрсетеді. Тұтас цитоплазма екі жасушаның физикалық бөлінуі аяқталмағанын білдіреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, Cell Cycle",
+            "url": "https://openstax.org/books/biology-2e/pages/10-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ядролардың бөлінуі жүрді, цитокинез аяқталмады.. Екі ядро ядролық бөлінуді көрсетеді. Тұтас цитоплазма екі жасушаның физикалық бөлінуі аяқталмағанын білдіреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Бақылау дерегін түсіндіру",
+          "learningObjective": "«Бақылау дерегін түсіндіру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        }
+      ]
     }
   ]
 }

@@ -871,6 +871,776 @@
           "officialSection": "Екінші дүниежүзілік соғыс: себептері мен салдары"
         }
       ]
+    },
+    {
+      "id": "variant-two-section-9",
+      "title": "Ежелгі әлем мәдениетінің дамуы",
+      "questions": [
+        {
+          "id": "world-history-v2-01",
+          "subjectId": "world-history",
+          "topicId": "variant-two-section-9",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Месопотамиядағы көне сына жазуы жиі қандай материалға түсірілді?",
+          "answers": [
+            "Пергамент орамға",
+            "Балшық тақташаға",
+            "Шыны тақтаға",
+            "Мақта қағазына"
+          ],
+          "correctIndex": 1,
+          "explanation": "Көптеген сына жазулы құжат жұмсақ балшық тақташаға түсірілген.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Метрополитен музейі, арпа мен бидайды бөлу туралы тақташа",
+            "url": "https://www.metmuseum.org/art/collection/search/327384"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Балшық тақташаға. Көптеген сына жазулы құжат жұмсақ балшық тақташаға түсірілген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Жазу материалы",
+          "learningObjective": "«Жазу материалы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ежелгі әлем мәдениетінің дамуы"
+        },
+        {
+          "id": "world-history-v2-02",
+          "subjectId": "world-history",
+          "topicId": "variant-two-section-9",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Балшықта сына пішінді іздер жасау үшін қандай құрал қолданылған?",
+          "answers": [
+            "Ұшы лайықтап жасалған қамыс қалам",
+            "Болат баспа қалыптары",
+            "Қылқалам мен бояу",
+            "Мыс балға"
+          ],
+          "correctIndex": 0,
+          "explanation": "Қамыс қаламның ұшын жұмсақ балшыққа басқанда сынаға ұқсас із пайда болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Метрополитен музейі, арпа мен бидайды бөлу туралы тақташа",
+            "url": "https://www.metmuseum.org/art/collection/search/327384"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ұшы лайықтап жасалған қамыс қалам. Қамыс қаламның ұшын жұмсақ балшыққа басқанда сынаға ұқсас із пайда болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Сына тәрізді таңба",
+          "learningObjective": "«Сына тәрізді таңба» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ежелгі әлем мәдениетінің дамуы"
+        },
+        {
+          "id": "world-history-v2-10",
+          "subjectId": "world-history",
+          "topicId": "variant-two-section-9",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сына жазуы шаруашылық есептен бөлек не үшін қолданылған?",
+          "answers": [
+            "Діни мәтіндер мен әдеби шығармалар үшін",
+            "Тек спорттық жарыс есебі үшін",
+            "Тек кірпіш өлшемін белгілеу үшін",
+            "Тек әскери белгі ретінде"
+          ],
+          "correctIndex": 0,
+          "explanation": "Метрополитен музейі сына жазуының шаруашылықпен қатар діни, саяси, әдеби және ғылыми мақсаттарда қолданылғанын көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Метрополитен музейі, Месопотамиядағы жазудың пайда болуы",
+            "url": "https://www.metmuseum.org/ko/essays/the-origins-of-writing"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Діни мәтіндер мен әдеби шығармалар үшін. Метрополитен музейі сына жазуының шаруашылықпен қатар діни, саяси, әдеби және ғылыми мақсаттарда қолданылғанын көрсетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Құжат түрлерінің әртүрлілігі",
+          "learningObjective": "«Құжат түрлерінің әртүрлілігі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ежелгі әлем мәдениетінің дамуы"
+        },
+        {
+          "id": "world-history-v2-11",
+          "subjectId": "world-history",
+          "topicId": "variant-two-section-9",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Арпа мен бидайдың бөлінуі жазылған тақташа қандай қызмет туралы тікелей дерек береді?",
+          "answers": [
+            "Жергілікті әкімнің толық өмірбаяны туралы",
+            "Ежелгі қаланың барлық тұрғынының тілі туралы",
+            "Азық өндірісінің бүкіл аймақта төмендеуі туралы",
+            "Азық қорын есепке алу және бөлу туралы"
+          ],
+          "correctIndex": 3,
+          "explanation": "Бұл тақташа белгілі қордың бөлістірілгенін есепке алады. Оның мазмұны бір әкімшілік жазбаға тән.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Метрополитен музейі, арпа мен бидайды бөлу туралы тақташа",
+            "url": "https://www.metmuseum.org/art/collection/search/327384"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Азық қорын есепке алу және бөлу туралы. Бұл тақташа белгілі қордың бөлістірілгенін есепке алады. Оның мазмұны бір әкімшілік жазбаға тән."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Әкімшілік дерек",
+          "learningObjective": "«Әкімшілік дерек» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ежелгі әлем мәдениетінің дамуы"
+        },
+        {
+          "id": "world-history-v2-17",
+          "subjectId": "world-history",
+          "topicId": "variant-two-section-9",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір қазбадан тек астық есебі жазылған тақташалар табылды. Осы дерекпен қандай тұжырымды ғана сенімді айтуға болады?",
+          "answers": [
+            "Сына жазуының барлық мәтіні тек астық туралы болған.",
+            "Сол қордағы кейбір тақташалар шаруашылық есепке арналған.",
+            "Көне қоғамда әдебиет мүлде болмаған.",
+            "Бүкіл Месопотамия сол бір қоймадан басқарылған."
+          ],
+          "correctIndex": 1,
+          "explanation": "Бір жинақ оның өз мазмұнын дәлелдейді. Жазудың өзге қызметін жоққа шығару үшін ол жеткіліксіз.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Метрополитен музейі, Месопотамиядағы жазудың пайда болуы",
+            "url": "https://www.metmuseum.org/ko/essays/the-origins-of-writing"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Сол қордағы кейбір тақташалар шаруашылық есепке арналған.. Бір жинақ оның өз мазмұнын дәлелдейді. Жазудың өзге қызметін жоққа шығару үшін ол жеткіліксіз."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Көне жазуды бір дерекпен түсіндіру",
+          "learningObjective": "«Көне жазуды бір дерекпен түсіндіру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ежелгі әлем мәдениетінің дамуы"
+        }
+      ]
+    },
+    {
+      "id": "variant-two-section-1",
+      "title": "Ежелгі әлем өркениеттері",
+      "questions": [
+        {
+          "id": "world-history-v2-03",
+          "subjectId": "world-history",
+          "topicId": "variant-two-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ежелгі Грекиядағы «полис» ұғымының негізгі мағынасы қандай?",
+          "answers": [
+            "Сауда кемесі",
+            "Ғибадатхана мұнарасы",
+            "Одақтық салық",
+            "Қала-мемлекет"
+          ],
+          "correctIndex": 3,
+          "explanation": "Полис — қалалық орталықтан және оған қараған аумақтан тұратын, әдетте өзіндік басқаруы бар қауым.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "World History Encyclopedia, Greek polis",
+            "url": "https://www.worldhistory.org/Polis/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қала-мемлекет. Полис — қалалық орталықтан және оған қараған аумақтан тұратын, әдетте өзіндік басқаруы бар қауым."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Грек полисі",
+          "learningObjective": "«Грек полисі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ежелгі әлем өркениеттері"
+        },
+        {
+          "id": "world-history-v2-04",
+          "subjectId": "world-history",
+          "topicId": "variant-two-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ежелгі Римде патшалық билік құлағаннан кейін қандай басқару кезеңі басталды?",
+          "answers": [
+            "Империя",
+            "Феодалдық монархия",
+            "Республика",
+            "Отарлық әкімшілік"
+          ],
+          "correctIndex": 2,
+          "explanation": "Рим патшалығынан кейін республикалық құрылым қалыптасты, империя одан кейінгі кезеңге жатады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "World History Encyclopedia, Roman Republic",
+            "url": "https://www.worldhistory.org/Roman_Republic/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Республика. Рим патшалығынан кейін республикалық құрылым қалыптасты, империя одан кейінгі кезеңге жатады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Патшалықтан кейінгі құрылым",
+          "learningObjective": "«Патшалықтан кейінгі құрылым» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ежелгі әлем өркениеттері"
+        },
+        {
+          "id": "world-history-v2-05",
+          "subjectId": "world-history",
+          "topicId": "variant-two-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Рим республикасындағы жоғарғы сайланбалы лауазым иелері қалай аталды?",
+          "answers": [
+            "Фараондар",
+            "Консулдар",
+            "Патшалар",
+            "Визирлер"
+          ],
+          "correctIndex": 1,
+          "explanation": "Республикада консулдар негізгі жоғарғы магистраттар болды және лауазым мерзімді еді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "World History Encyclopedia, Roman Republic",
+            "url": "https://www.worldhistory.org/Roman_Republic/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Консулдар. Республикада консулдар негізгі жоғарғы магистраттар болды және лауазым мерзімді еді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Жыл сайын сайланатын қызмет",
+          "learningObjective": "«Жыл сайын сайланатын қызмет» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ежелгі әлем өркениеттері"
+        },
+        {
+          "id": "world-history-v2-12",
+          "subjectId": "world-history",
+          "topicId": "variant-two-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Грек полисін тек қала қабырғасымен шектеу неліктен дұрыс емес?",
+          "answers": [
+            "Барлық полистердің қорғаны бір қалада болды.",
+            "Ауылдық жерлер міндетті түрде шет елге тиесілі болды.",
+            "Қалалық орталықпен бірге оған қараған ауылдық аумақ та полиске кірді.",
+            "Полис тек сауда жүргізілген ғибадатхана еді."
+          ],
+          "correctIndex": 2,
+          "explanation": "Полис құрылымына әдетте қалалық өзек пен айналасындағы жерлер кірді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "World History Encyclopedia, Greek polis",
+            "url": "https://www.worldhistory.org/Polis/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қалалық орталықпен бірге оған қараған ауылдық аумақ та полиске кірді.. Полис құрылымына әдетте қалалық өзек пен айналасындағы жерлер кірді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Полистің аумағы",
+          "learningObjective": "«Полистің аумағы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ежелгі әлем өркениеттері"
+        },
+        {
+          "id": "world-history-v2-13",
+          "subjectId": "world-history",
+          "topicId": "variant-two-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Римдегі патрицийлер мен плебейлер арасындағы ерте саяси күрестің маңызды мәселесі қандай болды?",
+          "answers": [
+            "Римде жаңа патшалық әулетті бірден құру",
+            "Плебейлердің саяси және құқықтық қатысу мүмкіндігін кеңейту",
+            "Қала халқын барынша азайту",
+            "Рим форумын Афиныға көшіру"
+          ],
+          "correctIndex": 1,
+          "explanation": "Плебейлер саяси лауазымдарға және құқықтық қорғанысқа көбірек қатысуға ұмтылды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "World History Encyclopedia, Roman Republic",
+            "url": "https://www.worldhistory.org/Roman_Republic/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Плебейлердің саяси және құқықтық қатысу мүмкіндігін кеңейту. Плебейлер саяси лауазымдарға және құқықтық қорғанысқа көбірек қатысуға ұмтылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Азаматтық тартыс",
+          "learningObjective": "«Азаматтық тартыс» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ежелгі әлем өркениеттері"
+        },
+        {
+          "id": "world-history-v2-18",
+          "subjectId": "world-history",
+          "topicId": "variant-two-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі грек полисінің ортақ тілі бар, бірақ олардың өз заңдары және бөлек саяси шешімдері болған. Қай қорытынды негізді?",
+          "answers": [
+            "Ортақ мәдениет саяси дербестікпен қатар өмір сүре алады.",
+            "Ортақ тіл оларды міндетті түрде бір орталық мемлекетке айналдырады.",
+            "Бөлек заң болса, ортақ мәдениет бола алмайды.",
+            "Екі полистің де басқару түрі сөзсіз бірдей болған."
+          ],
+          "correctIndex": 0,
+          "explanation": "Полистер ұқсас тіл мен мәдениетті бөлісе тұра, заң мен саясатта дербес ұйымдаса алды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "World History Encyclopedia, Greek polis",
+            "url": "https://www.worldhistory.org/Polis/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ортақ мәдениет саяси дербестікпен қатар өмір сүре алады.. Полистер ұқсас тіл мен мәдениетті бөлісе тұра, заң мен саясатта дербес ұйымдаса алды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Полистерді салыстыру",
+          "learningObjective": "«Полистерді салыстыру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ежелгі әлем өркениеттері"
+        }
+      ]
+    },
+    {
+      "id": "variant-two-section-2",
+      "title": "Орта ғасырлар кезеңі",
+      "questions": [
+        {
+          "id": "world-history-v2-06",
+          "subjectId": "world-history",
+          "topicId": "variant-two-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Magna Carta-ның алғашқы нұсқасы қай жылы қабылданды?",
+          "answers": [
+            "1215",
+            "1066",
+            "1348",
+            "1492"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ұлыбритания Парламентінің тарихи анықтамасы бастапқы хартияны 1215 жылға жатқызады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ұлыбритания Парламенті, Magna Carta және оның тарихы",
+            "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-11169/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "1215. Ұлыбритания Парламентінің тарихи анықтамасы бастапқы хартияны 1215 жылға жатқызады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Хартия жылы",
+          "learningObjective": "«Хартия жылы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Орта ғасырлар кезеңі"
+        },
+        {
+          "id": "world-history-v2-07",
+          "subjectId": "world-history",
+          "topicId": "variant-two-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1215 жылғы Magna Carta шарттарына келіскен король кім?",
+          "answers": [
+            "І Эдуард",
+            "VIII Генрих",
+            "І Вильгельм",
+            "Иоанн (John)"
+          ],
+          "correctIndex": 3,
+          "explanation": "Бастапқы хартия король Иоаннның билігі тұсында жасалды. Кейінгі монархтар оны қайта шығарды немесе бекітті.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ұлыбритания Парламенті, Magna Carta және оның тарихы",
+            "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-11169/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Иоанн (John). Бастапқы хартия король Иоаннның билігі тұсында жасалды. Кейінгі монархтар оны қайта шығарды немесе бекітті."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Ағылшын королі",
+          "learningObjective": "«Ағылшын королі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Орта ғасырлар кезеңі"
+        },
+        {
+          "id": "world-history-v2-14",
+          "subjectId": "world-history",
+          "topicId": "variant-two-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Magna Carta-ның жасалуын қандай жағдай тікелей түсіндіреді?",
+          "answers": [
+            "Король мен көтерілген барондар арасындағы келіссөз",
+            "Қала-мемлекеттердің Парсыға қарсы әскери одағы",
+            "Рим сенаты мен консулдардың өкілеттік дауы",
+            "Парламенттің бүкіл халыққа сайлау құқығын бірден беруі"
+          ],
+          "correctIndex": 0,
+          "explanation": "Корольдің бағытына қарсы шыққан барондармен келіссөз хартияның шарттарын қалыптастырды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ұлыбритания Парламенті, Magna Carta-ның шығу себептері",
+            "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/originsofparliament/birthofparliament/overview/magnacarta/magnacartahow/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Король мен көтерілген барондар арасындағы келіссөз. Корольдің бағытына қарсы шыққан барондармен келіссөз хартияның шарттарын қалыптастырды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "1215 жылғы келіссөз",
+          "learningObjective": "«1215 жылғы келіссөз» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Орта ғасырлар кезеңі"
+        },
+        {
+          "id": "world-history-v2-19",
+          "subjectId": "world-history",
+          "topicId": "variant-two-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Зерттеуші XIII ғасыр соңындағы Magna Carta нормасын түсіндіргісі келеді. Қай тәсіл дұрыс?",
+          "answers": [
+            "1215 жылғы нұсқаның барлық тармағы өзгеріссіз сақталды деп қабылдау",
+            "Тек қазіргі мерейтой сөзін бастапқы заң деп оқу",
+            "Король Иоанннан кейін хартияға ешкім қайта оралмады деп санау",
+            "1215 жылғы мәтінмен қатар қайта шығарылған және кейін бекітілген нұсқаларды салыстыру"
+          ],
+          "correctIndex": 3,
+          "explanation": "Хартия 1215 жылдан кейін қайта шығарылған. Кейінгі құқықтық мәртебені білу үшін нақты нұсқаны және бекіту мерзімін тексеру керек.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ұлыбритания Парламенті, Magna Carta және оның тарихы",
+            "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-11169/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "1215 жылғы мәтінмен қатар қайта шығарылған және кейін бекітілген нұсқаларды салыстыру. Хартия 1215 жылдан кейін қайта шығарылған. Кейінгі құқықтық мәртебені білу үшін нақты нұсқаны және бекіту мерзімін тексеру керек."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Құжат нұсқаларын ажырату",
+          "learningObjective": "«Құжат нұсқаларын ажырату» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Орта ғасырлар кезеңі"
+        }
+      ]
+    },
+    {
+      "id": "variant-two-section-10",
+      "title": "Ортағасырдағы мәдениеттің дамуы",
+      "questions": [
+        {
+          "id": "world-history-v2-08",
+          "subjectId": "world-history",
+          "topicId": "variant-two-section-10",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1215 жылғы Magna Carta құжаттары бастапқыда қай тілде жазылды?",
+          "answers": [
+            "Грек тілінде",
+            "Ағылшын тілінде",
+            "Латын тілінде",
+            "Неміс тілінде"
+          ],
+          "correctIndex": 2,
+          "explanation": "Құжаттардың жазба түпнұсқалары латынша жазылған. Французша аудармалар түсіндіру үшін қолданылған.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ұлыбритания Парламенті, Magna Carta-ның жасалуы",
+            "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/2015-parliament-in-the-making/2015-historic-anniversaries/magna-carta/the-making-of-magna-carta-/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Латын тілінде. Құжаттардың жазба түпнұсқалары латынша жазылған. Французша аудармалар түсіндіру үшін қолданылған."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Хартия тілі",
+          "learningObjective": "«Хартия тілі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ортағасырдағы мәдениеттің дамуы"
+        },
+        {
+          "id": "world-history-v2-15",
+          "subjectId": "world-history",
+          "topicId": "variant-two-section-10",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тарихшы Magna Carta-ның 1215 жылғы түпнұсқасын сипаттап тұр. Корольдің қол қоюы туралы қай түзету дәл?",
+          "answers": [
+            "Әр көшірмеге король жеке қол қойып, кейін мөр алып тасталды.",
+            "Түпнұсқа тыйым салынғандықтан тек ауызша бекітілді.",
+            "Мәтін тек 1297 жылы алғаш жазылды.",
+            "Құжат жеке қолтаңбамен емес, мөрмен ресімделді."
+          ],
+          "correctIndex": 3,
+          "explanation": "Ұлыбритания Парламентінің түсіндірмесі 1215 жылғы хартияға жеке қол қойылмай, мөр басылғанын көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ұлыбритания Парламенті, Magna Carta-ның жасалуы",
+            "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/2015-parliament-in-the-making/2015-historic-anniversaries/magna-carta/the-making-of-magna-carta-/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Құжат жеке қолтаңбамен емес, мөрмен ресімделді.. Ұлыбритания Парламентінің түсіндірмесі 1215 жылғы хартияға жеке қол қойылмай, мөр басылғанын көрсетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Ортағасырлық құжатты бекіту",
+          "learningObjective": "«Ортағасырлық құжатты бекіту» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ортағасырдағы мәдениеттің дамуы"
+        }
+      ]
+    },
+    {
+      "id": "variant-two-section-11",
+      "title": "Жаңа заманда мәдениеттің дамуы",
+      "questions": [
+        {
+          "id": "world-history-v2-09",
+          "subjectId": "world-history",
+          "topicId": "variant-two-section-11",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "XV ғасырдағы Еуропада жылжымалы металл қаріпке негізделген баспа ісі кімнің есімімен байланысты?",
+          "answers": [
+            "Галилео Галилей",
+            "Иоганн Гутенберг",
+            "Мартин Лютер",
+            "Кристофор Колумб"
+          ],
+          "correctIndex": 1,
+          "explanation": "Еуропада осы баспа технологиясының дамуы Гутенбергпен байланысты. Сұрақ дүниежүзіндегі баспаның алғаш пайда болуы туралы емес.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "World History Encyclopedia, баспа мен Реформация",
+            "url": "https://www.worldhistory.org/article/2039/the-printing-press--the-protestant-reformation/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Иоганн Гутенберг. Еуропада осы баспа технологиясының дамуы Гутенбергпен байланысты. Сұрақ дүниежүзіндегі баспаның алғаш пайда болуы туралы емес."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Жылжымалы қаріп",
+          "learningObjective": "«Жылжымалы қаріп» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Жаңа заманда мәдениеттің дамуы"
+        },
+        {
+          "id": "world-history-v2-16",
+          "subjectId": "world-history",
+          "topicId": "variant-two-section-11",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жылжымалы қаріпті қолдану діни пікірталас мәтіндерінің таралуына қалай ықпал етті?",
+          "answers": [
+            "Мәтіндер тек ауызша берілетін болды.",
+            "Әр көшірме жеке қолмен қайта жазылуы міндетті болды.",
+            "Бір мәтіннің көп көшірмесін тарату жеңілдеді.",
+            "Жаңа идеяларды бір ғана қалада ұстау оңайлады."
+          ],
+          "correctIndex": 2,
+          "explanation": "Қайта пайдаланылатын қаріп арқылы мәтінді көбейту оңайлады. Бұл пікірлердің кең тарауына көмектесті.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "World History Encyclopedia, баспа мен Реформация",
+            "url": "https://www.worldhistory.org/article/2039/the-printing-press--the-protestant-reformation/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бір мәтіннің көп көшірмесін тарату жеңілдеді.. Қайта пайдаланылатын қаріп арқылы мәтінді көбейту оңайлады. Бұл пікірлердің кең тарауына көмектесті."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Баспаның тарату әсері",
+          "learningObjective": "«Баспаның тарату әсері» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Жаңа заманда мәдениеттің дамуы"
+        },
+        {
+          "id": "world-history-v2-20",
+          "subjectId": "world-history",
+          "topicId": "variant-two-section-11",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Хаттарда баспа арқылы таралым өскені көрсетілді. Осы дерек баспаның Реформациядағы рөлі туралы нені қолдайды?",
+          "answers": [
+            "Баспа болғандықтан әр оқырман жаңа пікірді міндетті түрде қабылдады.",
+            "Діни пікірталас пен идея таралуы арасында еш байланыс болған жоқ.",
+            "Баспа идея таратуға ықпал етті, бірақ оның өзі барлық әлеуметтік және діни себепті түсіндірмейді.",
+            "Баспа пайда болмағанда бірде-бір діни дау болуы мүмкін емес еді."
+          ],
+          "correctIndex": 2,
+          "explanation": "Таралымның өсуі ақпаратқа қолжетімділіктің өзгергенін көрсетеді. Ол оқырмандардың бәрінің ұстанымын немесе қозғалыстың жалғыз себебін дәлелдемейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "World History Encyclopedia, баспа мен Реформация",
+            "url": "https://www.worldhistory.org/article/2039/the-printing-press--the-protestant-reformation/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Баспа идея таратуға ықпал етті, бірақ оның өзі барлық әлеуметтік және діни себепті түсіндірмейді.. Таралымның өсуі ақпаратқа қолжетімділіктің өзгергенін көрсетеді. Ол оқырмандардың бәрінің ұстанымын немесе қозғалыстың жалғыз себебін дәлелдемейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Технология және себептілік",
+          "learningObjective": "«Технология және себептілік» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Жаңа заманда мәдениеттің дамуы"
+        }
+      ]
     }
   ]
 }

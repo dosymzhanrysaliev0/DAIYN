@@ -168,7 +168,7 @@
       "name": "Қазақстан тарихы",
       "icon": "⌁",
       "mandatory": true,
-      "questionCount": 24,
+      "questionCount": 44,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakhstan-history.json",
       "topics": [
@@ -211,6 +211,16 @@
           "id": "period-5",
           "title": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан",
           "questionCount": 6
+        },
+        {
+          "id": "variant-two-section-1",
+          "title": "Ежелгі кезең",
+          "questionCount": 6
+        },
+        {
+          "id": "variant-two-section-2",
+          "title": "Орта ғасыр кезеңі",
+          "questionCount": 14
         }
       ],
       "approvedBreakdown": {
@@ -528,7 +538,7 @@
       "name": "Биология",
       "icon": "◉",
       "mandatory": false,
-      "questionCount": 23,
+      "questionCount": 43,
       "approvedQuestionCount": 0,
       "file": "./questions/biology.json",
       "topics": [
@@ -556,6 +566,16 @@
           "id": "curriculum-section-2",
           "title": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму",
           "questionCount": 6
+        },
+        {
+          "id": "variant-two-section-1",
+          "title": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "questionCount": 13
+        },
+        {
+          "id": "variant-two-section-2",
+          "title": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму",
+          "questionCount": 7
         }
       ],
       "approvedBreakdown": {
@@ -583,7 +603,7 @@
       "name": "Химия",
       "icon": "⚗",
       "mandatory": false,
-      "questionCount": 23,
+      "questionCount": 43,
       "approvedQuestionCount": 0,
       "file": "./questions/chemistry.json",
       "topics": [
@@ -616,6 +636,26 @@
           "id": "curriculum-section-6",
           "title": "Есептер",
           "questionCount": 8
+        },
+        {
+          "id": "variant-two-section-1",
+          "title": "Заттардың бөлшектері",
+          "questionCount": 6
+        },
+        {
+          "id": "variant-two-section-2",
+          "title": "Химиялық реакциялардың жүру заңдылықтары",
+          "questionCount": 9
+        },
+        {
+          "id": "variant-two-section-3",
+          "title": "Химиялық реакциялардың энергетикасы",
+          "questionCount": 2
+        },
+        {
+          "id": "variant-two-section-6",
+          "title": "Есептер",
+          "questionCount": 3
         }
       ],
       "approvedBreakdown": {
@@ -643,7 +683,7 @@
       "name": "Дүниежүзі тарихы",
       "icon": "⌛",
       "mandatory": false,
-      "questionCount": 23,
+      "questionCount": 43,
       "approvedQuestionCount": 0,
       "file": "./questions/world-history.json",
       "topics": [
@@ -686,6 +726,31 @@
           "id": "variant-one-section-7",
           "title": "Екінші дүниежүзілік соғыс: себептері мен салдары",
           "questionCount": 4
+        },
+        {
+          "id": "variant-two-section-9",
+          "title": "Ежелгі әлем мәдениетінің дамуы",
+          "questionCount": 5
+        },
+        {
+          "id": "variant-two-section-1",
+          "title": "Ежелгі әлем өркениеттері",
+          "questionCount": 6
+        },
+        {
+          "id": "variant-two-section-2",
+          "title": "Орта ғасырлар кезеңі",
+          "questionCount": 4
+        },
+        {
+          "id": "variant-two-section-10",
+          "title": "Ортағасырдағы мәдениеттің дамуы",
+          "questionCount": 2
+        },
+        {
+          "id": "variant-two-section-11",
+          "title": "Жаңа заманда мәдениеттің дамуы",
+          "questionCount": 3
         }
       ],
       "approvedBreakdown": {
