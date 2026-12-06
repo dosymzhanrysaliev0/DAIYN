@@ -1605,6 +1605,752 @@
           "officialSection": "Оптика"
         }
       ]
+    },
+    {
+      "id": "variant-three-section-1",
+      "title": "Механика",
+      "questions": [
+        {
+          "id": "physics-v3-01",
+          "subjectId": "physics",
+          "topicId": "variant-three-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Дөңгелек жолдағы велосипедшінің лездік жылдамдық векторы қайда бағытталады?",
+          "answers": [
+            "Шеңбер центріне қарай",
+            "Қозғалыс бағытындағы жанама бойымен",
+            "Центрден радиус бойымен сыртқа",
+            "Вертикаль жоғары"
+          ],
+          "correctIndex": 1,
+          "explanation": "Лездік жылдамдық траекторияның сол нүктесіне жүргізілген жанамамен бағыттас.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Uniform Circular Motion",
+            "url": "https://openstax.org/books/physics/pages/6-2-uniform-circular-motion"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қозғалыс бағытындағы жанама бойымен. Лездік жылдамдық траекторияның сол нүктесіне жүргізілген жанамамен бағыттас."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Жылдамдық бағыты",
+          "learningObjective": "«Жылдамдық бағыты» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v3-02",
+          "subjectId": "physics",
+          "topicId": "variant-three-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бірқалыпты айналатын дененің үдеу векторы қай бағытта?",
+          "answers": [
+            "Шеңбер центріне қарай",
+            "Жанама бойымен алға",
+            "Жанама бойымен артқа",
+            "Шеңбер центрінен сыртқа"
+          ],
+          "correctIndex": 0,
+          "explanation": "Жылдамдық модулі тұрақты, ал бағыты өзгереді. Оны өзгертетін үдеу шеңбердің центріне бағытталады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Uniform Circular Motion",
+            "url": "https://openstax.org/books/physics/pages/6-2-uniform-circular-motion"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Шеңбер центріне қарай. Жылдамдық модулі тұрақты, ал бағыты өзгереді. Оны өзгертетін үдеу шеңбердің центріне бағытталады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Центрге тартқыш үдеу",
+          "learningObjective": "«Центрге тартқыш үдеу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v3-03",
+          "subjectId": "physics",
+          "topicId": "variant-three-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Диск 30 секундта 15 рет айналады. Айналу периоды қандай?",
+          "answers": [
+            "0,5 с",
+            "15 с",
+            "45 с",
+            "2 с"
+          ],
+          "correctIndex": 3,
+          "explanation": "Период бір айналымға кететін уақытқа тең, сондықтан T = 30/15 = 2 с.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Uniform Circular Motion",
+            "url": "https://openstax.org/books/physics/pages/6-2-uniform-circular-motion"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "2 с. Период бір айналымға кететін уақытқа тең, сондықтан T = 30/15 = 2 с."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Айналу периоды",
+          "learningObjective": "«Айналу периоды» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v3-04",
+          "subjectId": "physics",
+          "topicId": "variant-three-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Диск бір айналымды 4 с ішінде жасайды. Бұрыштық жылдамдығы қандай?",
+          "answers": [
+            "2π рад/с",
+            "4π рад/с",
+            "π/2 рад/с",
+            "π/4 рад/с"
+          ],
+          "correctIndex": 2,
+          "explanation": "Бір айналым 2π радиан. Оны 4 секундқа бөлсек, π/2 рад/с шығады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Uniform Circular Motion",
+            "url": "https://openstax.org/books/physics/pages/6-2-uniform-circular-motion"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "π/2 рад/с. Бір айналым 2π радиан. Оны 4 секундқа бөлсек, π/2 рад/с шығады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Бұрыштық жылдамдық",
+          "learningObjective": "«Бұрыштық жылдамдық» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v3-05",
+          "subjectId": "physics",
+          "topicId": "variant-three-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жылдамдық модулі тұрақты болғанда бұрылыс радиусы екі есе артса, центрге тартқыш үдеу қалай өзгереді?",
+          "answers": [
+            "Екі есе артады",
+            "Екі есе кемиді",
+            "Төрт есе артады",
+            "Өзгермейді"
+          ],
+          "correctIndex": 1,
+          "explanation": "a = v²/r формуласында v тұрақты. Сондықтан радиус екі еселенсе, үдеу екі есе кемиді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Uniform Circular Motion",
+            "url": "https://openstax.org/books/physics/pages/6-2-uniform-circular-motion"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Екі есе кемиді. a = v²/r формуласында v тұрақты. Сондықтан радиус екі еселенсе, үдеу екі есе кемиді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Радиус пен үдеу",
+          "learningObjective": "«Радиус пен үдеу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v3-06",
+          "subjectId": "physics",
+          "topicId": "variant-three-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір қатты дискіде центрден 2 см және 6 см қашықтықтағы нүктелер бар. Екінші нүктенің сызықтық жылдамдығы біріншісінен қанша есе үлкен?",
+          "answers": [
+            "3 есе",
+            "2 есе",
+            "9 есе",
+            "Екеуі тең"
+          ],
+          "correctIndex": 0,
+          "explanation": "Екі нүктенің бұрыштық жылдамдығы бірдей. v = ωr формуласымен қатынас 6/2 = 3.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Circular and Rotational Motion",
+            "url": "https://openstax.org/books/physics/pages/6-section-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "3 есе. Екі нүктенің бұрыштық жылдамдығы бірдей. v = ωr формуласымен қатынас 6/2 = 3."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Бұрыштық жылдамдық тұрақты",
+          "learningObjective": "«Бұрыштық жылдамдық тұрақты» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v3-07",
+          "subjectId": "physics",
+          "topicId": "variant-three-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Серіппені 3 см созғанда, қатаңдығы 200 Н/м болса, серпімділік күшінің модулі қандай?",
+          "answers": [
+            "60 Н",
+            "0,6 Н",
+            "200 Н",
+            "6 Н"
+          ],
+          "correctIndex": 3,
+          "explanation": "3 см = 0,03 м. Гук заңы бойынша модуль kx = 200·0,03 = 6 Н.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Simple Harmonic Motion",
+            "url": "https://openstax.org/books/physics/pages/13-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "6 Н. 3 см = 0,03 м. Гук заңы бойынша модуль kx = 200·0,03 = 6 Н."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Серпімділік күші",
+          "learningObjective": "«Серпімділік күші» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v3-08",
+          "subjectId": "physics",
+          "topicId": "variant-three-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Маятниктің периоды 0,25 с. Оның жиілігі неге тең?",
+          "answers": [
+            "0,25 Гц",
+            "2 Гц",
+            "4 Гц",
+            "8 Гц"
+          ],
+          "correctIndex": 2,
+          "explanation": "Жиілік пен период кері шамалар. f = 1/0,25 = 4 Гц.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Simple Harmonic Motion",
+            "url": "https://openstax.org/books/physics/pages/13-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "4 Гц. Жиілік пен период кері шамалар. f = 1/0,25 = 4 Гц."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Тербеліс жиілігі",
+          "learningObjective": "«Тербеліс жиілігі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v3-09",
+          "subjectId": "physics",
+          "topicId": "variant-three-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Серіппенің созылуы 3 есе артты. Серіппенің энергиясы қалай өзгереді?",
+          "answers": [
+            "3 есе артады",
+            "9 есе артады",
+            "6 есе артады",
+            "Өзгермейді"
+          ],
+          "correctIndex": 1,
+          "explanation": "Серпімділік энергиясы kx²/2. Созылу 3 еселенсе, оның квадраты 9 еселенеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Simple Harmonic Motion",
+            "url": "https://openstax.org/books/physics/pages/13-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "9 есе артады. Серпімділік энергиясы kx²/2. Созылу 3 еселенсе, оның квадраты 9 еселенеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Серпімділік энергиясы",
+          "learningObjective": "«Серпімділік энергиясы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v3-10",
+          "subjectId": "physics",
+          "topicId": "variant-three-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Идеал серіппелі тербелгіш тепе-теңдік нүктесінен өткенде оның жылдамдық модулі қандай болады?",
+          "answers": [
+            "Ең үлкен",
+            "Нөл",
+            "Ең үлкен мәнінің жартысы",
+            "Амплитудаға тең"
+          ],
+          "correctIndex": 0,
+          "explanation": "Тепе-теңдік нүктесінде серіппенің потенциалдық энергиясы ең аз. Толық энергия сақталғандықтан кинетикалық энергия мен жылдамдық ең үлкен.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Simple Harmonic Motion",
+            "url": "https://openstax.org/books/physics/pages/13-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ең үлкен. Тепе-теңдік нүктесінде серіппенің потенциалдық энергиясы ең аз. Толық энергия сақталғандықтан кинетикалық энергия мен жылдамдық ең үлкен."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Тепе-теңдік нүктесі",
+          "learningObjective": "«Тепе-теңдік нүктесі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v3-11",
+          "subjectId": "physics",
+          "topicId": "variant-three-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Дене 12 м/с жылдамдықпен қозғалғанда центрге тартқыш үдеуі 8 м/с² болады. Шеңбер радиусы қандай?",
+          "answers": [
+            "1,5 м",
+            "96 м",
+            "9 м",
+            "18 м"
+          ],
+          "correctIndex": 3,
+          "explanation": "r = v²/a = 144/8 = 18 м.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Uniform Circular Motion",
+            "url": "https://openstax.org/books/physics/pages/6-2-uniform-circular-motion"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "18 м. r = v²/a = 144/8 = 18 м."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Бұрылыс радиусын табу",
+          "learningObjective": "«Бұрылыс радиусын табу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v3-12",
+          "subjectId": "physics",
+          "topicId": "variant-three-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Көлденең жолда автомобиль 50 м радиусты бұрылыстан 10 м/с жылдамдықпен өтеді. Үйкеліс жеткілікті болуы үшін оның ең кіші коэффициенті қандай? g = 10 м/с².",
+          "answers": [
+            "0,02",
+            "0,50",
+            "0,20",
+            "2,00"
+          ],
+          "correctIndex": 2,
+          "explanation": "Үйкеліс mv²/r шамасынан кем болмауы керек. μmg ≥ mv²/r теңсіздігінен μ ≥ 100/(50·10) = 0,20.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Uniform Circular Motion",
+            "url": "https://openstax.org/books/physics/pages/6-2-uniform-circular-motion"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "0,20. Үйкеліс mv²/r шамасынан кем болмауы керек. μmg ≥ mv²/r теңсіздігінен μ ≥ 100/(50·10) = 0,20."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Үйкеліс арқылы бұрылу",
+          "learningObjective": "«Үйкеліс арқылы бұрылу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v3-13",
+          "subjectId": "physics",
+          "topicId": "variant-three-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Кіші ауытқу бұрышында маятниктің ұзындығы 25 см-ден 1 м-ге артса, оның периоды қалай өзгереді?",
+          "answers": [
+            "4 есе артады",
+            "2 есе артады",
+            "2 есе кемиді",
+            "Өзгермейді"
+          ],
+          "correctIndex": 1,
+          "explanation": "Период ұзындықтың квадрат түбіріне пропорционал. Ұзындық 4 есе көбейгенде период 2 есе өседі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Simple Harmonic Motion",
+            "url": "https://openstax.org/books/physics/pages/13-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "2 есе артады. Период ұзындықтың квадрат түбіріне пропорционал. Ұзындық 4 есе көбейгенде период 2 есе өседі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Маятник ұзындығы",
+          "learningObjective": "«Маятник ұзындығы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v3-14",
+          "subjectId": "physics",
+          "topicId": "variant-three-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тербелгіш массасы 2 есе, қатаңдығы 8 есе өседі. Жаңа период ескі периодтан қанша есе болады?",
+          "answers": [
+            "1/2",
+            "1/4",
+            "2",
+            "4"
+          ],
+          "correctIndex": 0,
+          "explanation": "T = 2π√(m/k) бойынша периодтар қатынасы √(2/8) = 1/2.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Simple Harmonic Motion",
+            "url": "https://openstax.org/books/physics/pages/13-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "1/2. T = 2π√(m/k) бойынша периодтар қатынасы √(2/8) = 1/2."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Масса мен серіппенің қатаңдығы",
+          "learningObjective": "«Масса мен серіппенің қатаңдығы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v3-15",
+          "subjectId": "physics",
+          "topicId": "variant-three-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Барабан бір секундта 2 айналым жасайды. Радиусы 0,25 м нүктенің центрге тартқыш үдеуі қандай?",
+          "answers": [
+            "π² м/с²",
+            "2π² м/с²",
+            "π м/с²",
+            "4π² м/с²"
+          ],
+          "correctIndex": 3,
+          "explanation": "ω = 2πf = 4π рад/с. Сонда a = ω²r = 16π²·0,25 = 4π² м/с².",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Uniform Circular Motion",
+            "url": "https://openstax.org/books/physics/pages/6-2-uniform-circular-motion"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "4π² м/с². ω = 2πf = 4π рад/с. Сонда a = ω²r = 16π²·0,25 = 4π² м/с²."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Шеңберлік жиілік пен үдеу",
+          "learningObjective": "«Шеңберлік жиілік пен үдеу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v3-16",
+          "subjectId": "physics",
+          "topicId": "variant-three-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Үйкеліссіз горизонталь серіппелі тербелісте ығысу амплитуданың жартысына тең болғанда толық энергияның қандай бөлігі кинетикалық?",
+          "answers": [
+            "1/4",
+            "1/2",
+            "3/4",
+            "1"
+          ],
+          "correctIndex": 2,
+          "explanation": "Потенциалдық энергияның үлесі x²/A² = 1/4. Қалған 3/4 бөлігі кинетикалық.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Simple Harmonic Motion",
+            "url": "https://openstax.org/books/physics/pages/13-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "3/4. Потенциалдық энергияның үлесі x²/A² = 1/4. Қалған 3/4 бөлігі кинетикалық."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Тербеліс энергиясын бөлу",
+          "learningObjective": "«Тербеліс энергиясын бөлу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v3-17",
+          "subjectId": "physics",
+          "topicId": "variant-three-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Дене вертикаль шеңберде керілген жіппен айналады. Жоғарғы нүктеде жылдамдығы √(2gr) болса, жіптің керілу күші қандай?",
+          "answers": [
+            "2mg",
+            "mg",
+            "3mg",
+            "0"
+          ],
+          "correctIndex": 1,
+          "explanation": "Жоғарғы нүктеде жіп керілуі мен ауырлық күші центрге қарайды. F + mg = mv²/r = 2mg. Бұдан F = mg.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Uniform Circular Motion",
+            "url": "https://openstax.org/books/physics/pages/6-2-uniform-circular-motion"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "mg. Жоғарғы нүктеде жіп керілуі мен ауырлық күші центрге қарайды. F + mg = mv²/r = 2mg. Бұдан F = mg."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Вертикаль шеңбердің жоғарғы нүктесі",
+          "learningObjective": "«Вертикаль шеңбердің жоғарғы нүктесі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v3-18",
+          "subjectId": "physics",
+          "topicId": "variant-three-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Массасы 0,5 кг жүк қатаңдығы 50 Н/м серіппеде 0,10 м амплитудамен тербеледі. Тепе-теңдіктен 0,06 м қашықтықтағы жылдамдық модулі қандай?",
+          "answers": [
+            "0,8 м/с",
+            "0,6 м/с",
+            "1,0 м/с",
+            "0,4 м/с"
+          ],
+          "correctIndex": 0,
+          "explanation": "Энергия сақталуынан v² = (k/m)(A² − x²) = 100·(0,0100 − 0,0036) = 0,64. Демек v = 0,8 м/с.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Simple Harmonic Motion",
+            "url": "https://openstax.org/books/physics/pages/13-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "0,8 м/с. Энергия сақталуынан v² = (k/m)(A² − x²) = 100·(0,0100 − 0,0036) = 0,64. Демек v = 0,8 м/с."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Ығысу арқылы лездік жылдамдық",
+          "learningObjective": "«Ығысу арқылы лездік жылдамдық» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v3-19",
+          "subjectId": "physics",
+          "topicId": "variant-three-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бастапқыда нүкте r радиуспен f жиілікте айналады. Жаңа радиус 3r, жиілік f/2. Жаңа центрге тартқыш күш бастапқының қандай үлесін құрайды? Масса бірдей.",
+          "answers": [
+            "3/2",
+            "1/4",
+            "4/3",
+            "3/4"
+          ],
+          "correctIndex": 3,
+          "explanation": "F = m(2πf)²r. Радиустың 3 есе артуын жиілік квадратының 4 есе кемуіне көбейтсек, 3/4 шығады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Uniform Circular Motion",
+            "url": "https://openstax.org/books/physics/pages/6-2-uniform-circular-motion"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "3/4. F = m(2πf)²r. Радиустың 3 есе артуын жиілік квадратының 4 есе кемуіне көбейтсек, 3/4 шығады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Екі айналым режимін салыстыру",
+          "learningObjective": "«Екі айналым режимін салыстыру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v3-20",
+          "subjectId": "physics",
+          "topicId": "variant-three-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Кіші бұрышпен тербелетін маятниктің периодын бұрынғыдай қалдыру қажет. Жаңа жерде еркін түсу үдеуі бастапқыдан 36% аз. Ұзындықты қалай өзгерту керек?",
+          "answers": [
+            "20% азайту",
+            "36% арттыру",
+            "36% азайту",
+            "64% азайту"
+          ],
+          "correctIndex": 2,
+          "explanation": "Период өзгермеуі үшін L/g қатынасы тұрақты болуы қажет. Жаңа g = 0,64g₀ болса, жаңа L = 0,64L₀, яғни ұзындық 36% азаяды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Simple Harmonic Motion",
+            "url": "https://openstax.org/books/physics/pages/13-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "36% азайту. Период өзгермеуі үшін L/g қатынасы тұрақты болуы қажет. Жаңа g = 0,64g₀ болса, жаңа L = 0,64L₀, яғни ұзындық 36% азаяды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Маятникті басқа ортаға ауыстыру",
+          "learningObjective": "«Маятникті басқа ортаға ауыстыру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Механика"
+        }
+      ]
     }
   ]
 }

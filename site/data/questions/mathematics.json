@@ -1647,6 +1647,770 @@
           "officialSection": "Теңсіздіктер жүйесі"
         }
       ]
+    },
+    {
+      "id": "variant-three-section-1",
+      "title": "Сандар",
+      "questions": [
+        {
+          "id": "mathematics-v3-01",
+          "subjectId": "mathematics",
+          "topicId": "variant-three-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "log₃(1/27) мәні қандай?",
+          "answers": [
+            "3",
+            "−3",
+            "−1/3",
+            "1/3"
+          ],
+          "correctIndex": 1,
+          "explanation": "27 = 3³ болғандықтан 1/27 = 3⁻³. Логарифм осы дәреженің көрсеткішіне тең.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Exponential and Logarithmic Functions",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/6-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "−3. 27 = 3³ болғандықтан 1/27 = 3⁻³. Логарифм осы дәреженің көрсеткішіне тең."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Логарифм анықтамасы",
+          "learningObjective": "«Логарифм анықтамасы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Сандар"
+        },
+        {
+          "id": "mathematics-v3-02",
+          "subjectId": "mathematics",
+          "topicId": "variant-three-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "log₇ 14 + log₇(7/2) неге тең?",
+          "answers": [
+            "2",
+            "1",
+            "3",
+            "7"
+          ],
+          "correctIndex": 0,
+          "explanation": "Бір негіздегі логарифмдер қосылғанда аргументтер көбейеді. 14 × 7/2 = 49 = 7².",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Exponential and Logarithmic Functions",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/6-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "2. Бір негіздегі логарифмдер қосылғанда аргументтер көбейеді. 14 × 7/2 = 49 = 7²."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Көбейтіндінің логарифмі",
+          "learningObjective": "«Көбейтіндінің логарифмі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Сандар"
+        },
+        {
+          "id": "mathematics-v3-07",
+          "subjectId": "mathematics",
+          "topicId": "variant-three-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "ln(11)/ln(2) өрнегін бір логарифммен жаз.",
+          "answers": [
+            "log₁₁ 2",
+            "ln(11/2)",
+            "log₁₁ 22",
+            "log₂ 11"
+          ],
+          "correctIndex": 3,
+          "explanation": "Негізді ауыстыру формуласында ізделген негіздің логарифмі бөлімде тұрады. Сондықтан бөлшек log₂ 11-ге тең.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Exponential and Logarithmic Functions",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/6-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "log₂ 11. Негізді ауыстыру формуласында ізделген негіздің логарифмі бөлімде тұрады. Сондықтан бөлшек log₂ 11-ге тең."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Негізді алмастыру",
+          "learningObjective": "«Негізді алмастыру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Сандар"
+        },
+        {
+          "id": "mathematics-v3-10",
+          "subjectId": "mathematics",
+          "topicId": "variant-three-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2^(log₂ 13) өрнегінің мәнін тап.",
+          "answers": [
+            "13",
+            "26",
+            "2",
+            "log₂ 13"
+          ],
+          "correctIndex": 0,
+          "explanation": "Нақты оң 13 санының 2 негізіндегі логарифмі 2-ні қандай дәрежеге шығару керегін көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Exponential and Logarithmic Functions",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/6-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "13. Нақты оң 13 санының 2 негізіндегі логарифмі 2-ні қандай дәрежеге шығару керегін көрсетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Кері амалдар",
+          "learningObjective": "«Кері амалдар» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Сандар"
+        }
+      ]
+    },
+    {
+      "id": "variant-three-section-2",
+      "title": "Теңдеулер",
+      "questions": [
+        {
+          "id": "mathematics-v3-03",
+          "subjectId": "mathematics",
+          "topicId": "variant-three-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "5^(2x+1) = 125 теңдеуін шеш.",
+          "answers": [
+            "2",
+            "3/2",
+            "−1",
+            "1"
+          ],
+          "correctIndex": 3,
+          "explanation": "125 = 5³. Бірдей негіздер үшін 2x + 1 = 3, сондықтан x = 1.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Exponential and Logarithmic Functions",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/6-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "1. 125 = 5³. Бірдей негіздер үшін 2x + 1 = 3, сондықтан x = 1."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Негіздері бірдей дәреже",
+          "learningObjective": "«Негіздері бірдей дәреже» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Теңдеулер"
+        },
+        {
+          "id": "mathematics-v3-11",
+          "subjectId": "mathematics",
+          "topicId": "variant-three-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "log₂(x − 1) + log₂(x − 3) = 3 теңдеуінің нақты түбірін тап.",
+          "answers": [
+            "−1",
+            "3",
+            "4",
+            "5"
+          ],
+          "correctIndex": 3,
+          "explanation": "Екі аргумент оң болуы үшін x > 3. Көбейтінді (x − 1)(x − 3) = 8 теңдеуінің түбірлері 5 және −1. Тек 5 облысқа кіреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Key Concepts",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/6-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "5. Екі аргумент оң болуы үшін x > 3. Көбейтінді (x − 1)(x − 3) = 8 теңдеуінің түбірлері 5 және −1. Тек 5 облысқа кіреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Аргументке арналған облыс",
+          "learningObjective": "«Аргументке арналған облыс» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Теңдеулер"
+        },
+        {
+          "id": "mathematics-v3-14",
+          "subjectId": "mathematics",
+          "topicId": "variant-three-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "9ˣ − 4·3ˣ + 3 = 0 теңдеуінің түбірлері қандай?",
+          "answers": [
+            "0 және 1",
+            "1 және 3",
+            "0 және 2",
+            "Тек 1"
+          ],
+          "correctIndex": 0,
+          "explanation": "t = 3ˣ десек, t² − 4t + 3 = (t − 1)(t − 3). t = 1 және t = 3 мәндері x = 0 және x = 1 береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Key Concepts",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/6-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "0 және 1. t = 3ˣ десек, t² − 4t + 3 = (t − 1)(t − 3). t = 1 және t = 3 мәндері x = 0 және x = 1 береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Бір негізге келтіру",
+          "learningObjective": "«Бір негізге келтіру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Теңдеулер"
+        },
+        {
+          "id": "mathematics-v3-17",
+          "subjectId": "mathematics",
+          "topicId": "variant-three-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2^(2x) − 5·2ˣ + k = 0 теңдеуінің екі әртүрлі нақты түбірі қай кезде бар?",
+          "answers": [
+            "k < 25/4",
+            "0 < k < 25/4",
+            "0 ≤ k ≤ 25/4",
+            "k > 25/4"
+          ],
+          "correctIndex": 1,
+          "explanation": "t = 2ˣ > 0. t² − 5t + k екі әртүрлі түбір беруі үшін 25 − 4k > 0. Екеуінің қосындысы 5 болғандықтан, көбейтінді k > 0 шарты екеуінің де оң болуын қамтамасыз етеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Key Concepts",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/6-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "0 < k < 25/4. t = 2ˣ > 0. t² − 5t + k екі әртүрлі түбір беруі үшін 25 − 4k > 0. Екеуінің қосындысы 5 болғандықтан, көбейтінді k > 0 шарты екеуінің де оң болуын қамтамасыз етеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Параметр және түбір саны",
+          "learningObjective": "«Параметр және түбір саны» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Теңдеулер"
+        }
+      ]
+    },
+    {
+      "id": "variant-three-section-7",
+      "title": "Математикалық модельдеу мен талдау",
+      "questions": [
+        {
+          "id": "mathematics-v3-04",
+          "subjectId": "mathematics",
+          "topicId": "variant-three-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "y = log₂(x − 4) + 1 графигінің вертикаль асимптотасын тап.",
+          "answers": [
+            "x = −4",
+            "y = 1",
+            "x = 4",
+            "x = 5"
+          ],
+          "correctIndex": 2,
+          "explanation": "Логарифмнің аргументі x − 4 нөлге оң жақтан жақындайды. Сондықтан асимптота x = 4.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Key Concepts",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/6-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "x = 4. Логарифмнің аргументі x − 4 нөлге оң жақтан жақындайды. Сондықтан асимптота x = 4."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Вертикаль асимптота",
+          "learningObjective": "«Вертикаль асимптота» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v3-05",
+          "subjectId": "mathematics",
+          "topicId": "variant-three-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "y = 3ˣ − 2 функциясының мәндер жиыны қандай?",
+          "answers": [
+            "[−2; +∞)",
+            "(−2; +∞)",
+            "(0; +∞)",
+            "(−∞; −2)"
+          ],
+          "correctIndex": 1,
+          "explanation": "3ˣ кез келген нақты x үшін оң және 0-ге шексіз жақындай алады. 2-ні азайту төменгі шекараны −2-ге ауыстырады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Key Concepts",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/6-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "(−2; +∞). 3ˣ кез келген нақты x үшін оң және 0-ге шексіз жақындай алады. 2-ні азайту төменгі шекараны −2-ге ауыстырады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Көрсеткіштік функцияның мәндер жиыны",
+          "learningObjective": "«Көрсеткіштік функцияның мәндер жиыны» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v3-06",
+          "subjectId": "mathematics",
+          "topicId": "variant-three-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай функция бүкіл нақты сандар жиынында кемиді?",
+          "answers": [
+            "y = (1/3)ˣ",
+            "y = 3ˣ",
+            "y = 3ˣ − 1",
+            "y = (4/3)ˣ"
+          ],
+          "correctIndex": 0,
+          "explanation": "Негізі 0 мен 1 арасында жатқан көрсеткіштік функция кемиді. Қалған негіздер 1-ден артық.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Key Concepts",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/6-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "y = (1/3)ˣ. Негізі 0 мен 1 арасында жатқан көрсеткіштік функция кемиді. Қалған негіздер 1-ден артық."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Көрсеткіштік кему",
+          "learningObjective": "«Көрсеткіштік кему» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v3-08",
+          "subjectId": "mathematics",
+          "topicId": "variant-three-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Шама жыл сайын алдыңғы мәнінен 8% өседі. Екі жылдан кейін бастапқы мәнді қандай коэффициентке көбейту керек?",
+          "answers": [
+            "1,16",
+            "1,08",
+            "1,1664",
+            "1,0064"
+          ],
+          "correctIndex": 2,
+          "explanation": "Әр жылда шама 1,08-ге көбейеді. Екі жылдық коэффициент 1,08² = 1,1664.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Exponential and Logarithmic Functions",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/6-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "1,1664. Әр жылда шама 1,08-ге көбейеді. Екі жылдық коэффициент 1,08² = 1,1664."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Өсу коэффициенті",
+          "learningObjective": "«Өсу коэффициенті» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v3-09",
+          "subjectId": "mathematics",
+          "topicId": "variant-three-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "y = 2 + 6·(1/2)ˣ графигі x өскен сайын қай мәнге жақындайды?",
+          "answers": [
+            "0",
+            "2",
+            "6",
+            "8"
+          ],
+          "correctIndex": 1,
+          "explanation": "(1/2)ˣ нөлге жақындайды, сондықтан қосынды 2-ге жақындайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Key Concepts",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/6-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "2. (1/2)ˣ нөлге жақындайды, сондықтан қосынды 2-ге жақындайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Төменгі шекара",
+          "learningObjective": "«Төменгі шекара» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v3-13",
+          "subjectId": "mathematics",
+          "topicId": "variant-three-section-7",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "f(x) = 4·2ˣ − 3 функциясының кері формуласын тап.",
+          "answers": [
+            "log₂((x − 3)/4)",
+            "log₂((x + 3)/4)",
+            "4·log₂(x + 3)",
+            "log₂(x/4) + 3"
+          ],
+          "correctIndex": 1,
+          "explanation": "y + 3 = 4·2ˣ. 4-ке бөліп, 2 негізімен логарифмдегенде x = log₂((y + 3)/4) шығады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Exponential and Logarithmic Functions",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/6-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "log₂((x + 3)/4). y + 3 = 4·2ˣ. 4-ке бөліп, 2 негізімен логарифмдегенде x = log₂((y + 3)/4) шығады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Кері функция",
+          "learningObjective": "«Кері функция» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v3-15",
+          "subjectId": "mathematics",
+          "topicId": "variant-three-section-7",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Көрсеткіштік модель N(t) = a·bᵗ үшін N(1) = 18, N(3) = 162 және b > 0. N(0) неге тең?",
+          "answers": [
+            "3",
+            "9",
+            "12",
+            "6"
+          ],
+          "correctIndex": 3,
+          "explanation": "N(3)/N(1) = b² = 162/18 = 9. Оң b мәні 3, сондықтан a = 18/3 = 6.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Key Concepts",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/6-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "6. N(3)/N(1) = b² = 162/18 = 9. Оң b мәні 3, сондықтан a = 18/3 = 6."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Бақылау деректерінен модель",
+          "learningObjective": "«Бақылау деректерінен модель» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v3-18",
+          "subjectId": "mathematics",
+          "topicId": "variant-three-section-7",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "T(t) = 20 + A·bᵗ моделінде T(0) = 100 және T(10) = 60. Температура қашан 30 болады?",
+          "answers": [
+            "30 минутта",
+            "20 минутта",
+            "25 минутта",
+            "40 минутта"
+          ],
+          "correctIndex": 0,
+          "explanation": "Бастапқы артық температура A = 80, 10 минуттан соң 40. Демек ол әр 10 минутта екі есе азаяды. 30-ға жеткенде артық температура 10, бұл 80-нің сегізден бірі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Exponential and Logarithmic Functions",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/6-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "30 минутта. Бастапқы артық температура A = 80, 10 минуттан соң 40. Демек ол әр 10 минутта екі есе азаяды. 30-ға жеткенде артық температура 10, бұл 80-нің сегізден бірі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Асимптоталы модель",
+          "learningObjective": "«Асимптоталы модель» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v3-20",
+          "subjectId": "mathematics",
+          "topicId": "variant-three-section-7",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "A(t) = 12·2ᵗ және B(t) = 3·4ᵗ. Олардың мәндері тең болғаннан тура бір уақыт бірлігі өткен соң B(t)/A(t) қандай болады?",
+          "answers": [
+            "1",
+            "4",
+            "2",
+            "1/2"
+          ],
+          "correctIndex": 2,
+          "explanation": "Қатынас (3/12)·(4/2)ᵗ = 2ᵗ/4. Тең болғанда t = 2. Бір бірлік өткенде қатынас 8/4 = 2.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Exponential and Logarithmic Functions",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/6-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "2. Қатынас (3/12)·(4/2)ᵗ = 2ᵗ/4. Тең болғанда t = 2. Бір бірлік өткенде қатынас 8/4 = 2."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Екі көрсеткіштік модельдің қиылысуы",
+          "learningObjective": "«Екі көрсеткіштік модельдің қиылысуы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        }
+      ]
+    },
+    {
+      "id": "variant-three-section-4",
+      "title": "Теңсіздіктер",
+      "questions": [
+        {
+          "id": "mathematics-v3-12",
+          "subjectId": "mathematics",
+          "topicId": "variant-three-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "(1/4)^(2x−1) ≥ 1/64 теңсіздігін шеш.",
+          "answers": [
+            "x ≥ 2",
+            "x ≤ 3/2",
+            "x ≤ 2",
+            "x ≥ 1"
+          ],
+          "correctIndex": 2,
+          "explanation": "1/64 = (1/4)³. Негіз 1-ден кіші болғандықтан 2x − 1 ≤ 3, яғни x ≤ 2.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Key Concepts",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/6-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "x ≤ 2. 1/64 = (1/4)³. Негіз 1-ден кіші болғандықтан 2x − 1 ≤ 3, яғни x ≤ 2."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Кему қасиеті және теңсіздік",
+          "learningObjective": "«Кему қасиеті және теңсіздік» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Теңсіздіктер"
+        },
+        {
+          "id": "mathematics-v3-16",
+          "subjectId": "mathematics",
+          "topicId": "variant-three-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "log₅(2x + 1) > log₅(x + 4) теңсіздігінің шешімі қандай?",
+          "answers": [
+            "x < 3",
+            "x > −1/2",
+            "x > 3",
+            "x ≥ 3"
+          ],
+          "correctIndex": 2,
+          "explanation": "Облыс x > −1/2. 5 негізіндегі логарифм өсетіндіктен 2x + 1 > x + 4, яғни x > 3. Ол облысқа кіреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Key Concepts",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/6-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "x > 3. Облыс x > −1/2. 5 негізіндегі логарифм өсетіндіктен 2x + 1 > x + 4, яғни x > 3. Ол облысқа кіреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Логарифмді қысқарту",
+          "learningObjective": "«Логарифмді қысқарту» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Теңсіздіктер"
+        },
+        {
+          "id": "mathematics-v3-19",
+          "subjectId": "mathematics",
+          "topicId": "variant-three-section-4",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "log₂(x) + log₂(6 − x) ≥ 3 теңсіздігін шеш.",
+          "answers": [
+            "(0; 6)",
+            "[1; 5]",
+            "(2; 4)",
+            "[2; 4]"
+          ],
+          "correctIndex": 3,
+          "explanation": "0 < x < 6 шартында x(6 − x) ≥ 8. Бұл (x − 2)(x − 4) ≤ 0 дегенмен тең, сондықтан екі шеті де кіретін [2; 4] шығады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Key Concepts",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/6-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "[2; 4]. 0 < x < 6 шартында x(6 − x) ≥ 8. Бұл (x − 2)(x − 4) ≤ 0 дегенмен тең, сондықтан екі шеті де кіретін [2; 4] шығады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Облыс пен көбейтінді таңбасы",
+          "learningObjective": "«Облыс пен көбейтінді таңбасы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Теңсіздіктер"
+        }
+      ]
     }
   ]
 }

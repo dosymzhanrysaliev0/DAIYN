@@ -248,7 +248,7 @@
       "name": "Математика",
       "icon": "∑",
       "mandatory": false,
-      "questionCount": 43,
+      "questionCount": 63,
       "approvedQuestionCount": 0,
       "file": "./questions/mathematics.json",
       "topics": [
@@ -321,6 +321,26 @@
           "id": "variant-two-section-5",
           "title": "Теңсіздіктер жүйесі",
           "questionCount": 1
+        },
+        {
+          "id": "variant-three-section-1",
+          "title": "Сандар",
+          "questionCount": 4
+        },
+        {
+          "id": "variant-three-section-2",
+          "title": "Теңдеулер",
+          "questionCount": 4
+        },
+        {
+          "id": "variant-three-section-7",
+          "title": "Математикалық модельдеу мен талдау",
+          "questionCount": 9
+        },
+        {
+          "id": "variant-three-section-4",
+          "title": "Теңсіздіктер",
+          "questionCount": 3
         }
       ],
       "approvedBreakdown": {
@@ -348,7 +368,7 @@
       "name": "Физика",
       "icon": "ƒ",
       "mandatory": false,
-      "questionCount": 43,
+      "questionCount": 63,
       "approvedQuestionCount": 0,
       "file": "./questions/physics.json",
       "topics": [
@@ -386,6 +406,11 @@
           "id": "variant-two-section-6",
           "title": "Оптика",
           "questionCount": 9
+        },
+        {
+          "id": "variant-three-section-1",
+          "title": "Механика",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
