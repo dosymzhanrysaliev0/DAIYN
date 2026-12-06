@@ -1611,6 +1611,758 @@
           "officialSection": "Әлеуметтік география"
         }
       ]
+    },
+    {
+      "id": "variant-three-section-2",
+      "title": "Картография және геоинформатика",
+      "questions": [
+        {
+          "id": "geography-v3-01",
+          "subjectId": "geography",
+          "topicId": "variant-three-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жердің қисық бетін жазық картаға түсіру тәсілі қалай аталады?",
+          "answers": [
+            "Географиялық аудандастыру",
+            "Картографиялық проекция",
+            "Далалық бақылау",
+            "Жерді қашықтан зондтау"
+          ],
+          "correctIndex": 1,
+          "explanation": "Проекция Жер бетіндегі орындарды жазықтықтағы орындарға ауыстырады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS · How are different map projections used?",
+            "url": "https://www.usgs.gov/faqs/how-are-different-map-projections-used"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Картографиялық проекция. Проекция Жер бетіндегі орындарды жазықтықтағы орындарға ауыстырады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Картографиялық проекция",
+          "learningObjective": "«Картографиялық проекция» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v3-02",
+          "subjectId": "geography",
+          "topicId": "variant-three-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Картада шағын нысандар маңындағы бұрыштарды сақтау үшін проекцияның қандай қасиеті қажет?",
+          "answers": [
+            "Теңбұрыштылық",
+            "Теңаудандылық",
+            "Бір бағыттағы теңаралық",
+            "Орталықтан бағытты сақтау"
+          ],
+          "correctIndex": 0,
+          "explanation": "Теңбұрышты проекция жергілікті бұрыштарды сақтайды. Үлкен аумақтардың ауданы өзгеруі мүмкін.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS · Map Projections: A Working Manual",
+            "url": "https://pubs.usgs.gov/pp/1395/report.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Теңбұрыштылық. Теңбұрышты проекция жергілікті бұрыштарды сақтайды. Үлкен аумақтардың ауданы өзгеруі мүмкін."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Жергілікті бұрыштар",
+          "learningObjective": "«Жергілікті бұрыштар» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v3-03",
+          "subjectId": "geography",
+          "topicId": "variant-three-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Дүниежүзілік Меркатор картасында аудан бұрмалануы қай жерде аса күшті?",
+          "answers": [
+            "Экваторға жақын",
+            "Бастапқы меридиан бойында ғана",
+            "180° меридиан бойында ғана",
+            "Жоғары ендіктерде"
+          ],
+          "correctIndex": 3,
+          "explanation": "Меркатор картасында ауданды үлкейтіп көрсету әсері ендік артқан сайын күшейеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS · How are different map projections used?",
+            "url": "https://www.usgs.gov/faqs/how-are-different-map-projections-used"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жоғары ендіктерде. Меркатор картасында ауданды үлкейтіп көрсету әсері ендік артқан сайын күшейеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Меркатор картасындағы бұрмалану",
+          "learningObjective": "«Меркатор картасындағы бұрмалану» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v3-10",
+          "subjectId": "geography",
+          "topicId": "variant-three-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "ГАЖ-да бір-бірін кесіп өтетін жолдар мен өзендердің сызықтық қабаттарын қиыстырғанда қандай геометрия алынады?",
+          "answers": [
+            "Қиылыс нүктелері",
+            "Қиылыс аудандары",
+            "Биіктік растрлары",
+            "Аудан шекаралары"
+          ],
+          "correctIndex": 0,
+          "explanation": "Сызықтар бір-бірін кесіп өтетін координаталар нүктелер ретінде жазылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "QGIS · Vector overlay",
+            "url": "https://docs.qgis.org/testing/en/docs/user_manual/processing_algs/qgis/vectoroverlay.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қиылыс нүктелері. Сызықтар бір-бірін кесіп өтетін координаталар нүктелер ретінде жазылады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Сызықтардың қиылысуы",
+          "learningObjective": "«Сызықтардың қиылысуы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v3-11",
+          "subjectId": "geography",
+          "topicId": "variant-three-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Плакатта үш материктің салыстырмалы ауданын карта арқылы көрсету керек. Қай қасиет міндетті?",
+          "answers": [
+            "Теңбұрыштылық",
+            "Бір нүктеден қашықтықты сақтау",
+            "Бір нүктеден бағытты сақтау",
+            "Теңаудандылық"
+          ],
+          "correctIndex": 3,
+          "explanation": "Теңауданды проекция аумақтар аудандарының қатынасын сақтайды. Сондықтан картадағы аудандарды тікелей салыстыруға болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS · Map Projections: A Working Manual",
+            "url": "https://pubs.usgs.gov/pp/1395/report.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Теңаудандылық. Теңауданды проекция аумақтар аудандарының қатынасын сақтайды. Сондықтан картадағы аудандарды тікелей салыстыруға болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Аудандарды көзбен салыстыру",
+          "learningObjective": "«Аудандарды көзбен салыстыру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v3-15",
+          "subjectId": "geography",
+          "topicId": "variant-three-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Мектеп аулаларының полигондары мен су басқан жердің полигондары берілген. Аулалардың тек су басқан бөлігін алу үшін қай амал қажет?",
+          "answers": [
+            "Екі қабаттың барлық бөлігін біріктіру",
+            "Аулалардың шекарасын нүктеге айналдыру",
+            "Су басқан жерді картадан толық алып тастау",
+            "Полигондардың қиылысуын алу"
+          ],
+          "correctIndex": 3,
+          "explanation": "Қиылысу екі қабатқа да тиесілі бөліктерді ғана сақтайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "QGIS · Vector overlay",
+            "url": "https://docs.qgis.org/testing/en/docs/user_manual/processing_algs/qgis/vectoroverlay.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Полигондардың қиылысуын алу. Қиылысу екі қабатқа да тиесілі бөліктерді ғана сақтайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Кеңістіктік қиылысу",
+          "learningObjective": "«Кеңістіктік қиылысу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v3-17",
+          "subjectId": "geography",
+          "topicId": "variant-three-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Картада А аралы 6 см², Ә аралы 9 см². Осы проекция А ауданын екі есе, Ә ауданын үш есе үлкейтіп көрсеткен. Нақты аудандардың қатынасы қандай?",
+          "answers": [
+            "2:3",
+            "1:1",
+            "3:2",
+            "4:9"
+          ],
+          "correctIndex": 1,
+          "explanation": "Картадағы мәндерді жергілікті үлкейту коэффициенттеріне бөлеміз. 6/2 = 3 және 9/3 = 3, сондықтан қатынас 1:1.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS · Map Projections: A Working Manual",
+            "url": "https://pubs.usgs.gov/pp/1395/report.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "1:1. Картадағы мәндерді жергілікті үлкейту коэффициенттеріне бөлеміз. 6/2 = 3 және 9/3 = 3, сондықтан қатынас 1:1."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Аудан қатынасын қалпына келтіру",
+          "learningObjective": "«Аудан қатынасын қалпына келтіру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v3-18",
+          "subjectId": "geography",
+          "topicId": "variant-three-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "100 га болатын А аула аумағының 35 га бөлігі су басу қабатымен қиылысады. 80 га болатын Ә аумақта қиылысу 32 га. Қай аумақта су басқан үлес жоғары?",
+          "answers": [
+            "Ә аумақта 5 пайыздық тармаққа жоғары",
+            "А аумақта 5 пайыздық тармаққа жоғары",
+            "Екі аумақта да 35%",
+            "А аумақта 3 пайыздық тармаққа жоғары"
+          ],
+          "correctIndex": 0,
+          "explanation": "А аумақта 35/100 = 35%. Ә аумақта 32/80 = 40%. Айырмасы 5 пайыздық тармақ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "QGIS · Vector overlay",
+            "url": "https://docs.qgis.org/testing/en/docs/user_manual/processing_algs/qgis/vectoroverlay.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ә аумақта 5 пайыздық тармаққа жоғары. А аумақта 35/100 = 35%. Ә аумақта 32/80 = 40%. Айырмасы 5 пайыздық тармақ."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "ГАЖ нәтижесінің ауданы",
+          "learningObjective": "«ГАЖ нәтижесінің ауданы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Картография және геоинформатика"
+        }
+      ]
+    },
+    {
+      "id": "variant-three-section-3",
+      "title": "Физикалық география. Табиғатты пайдалану және геоэкология",
+      "questions": [
+        {
+          "id": "geography-v3-04",
+          "subjectId": "geography",
+          "topicId": "variant-three-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Мұздық кеңіткен тау аңғарының көлденең қимасы әдетте қандай?",
+          "answers": [
+            "V тәрізді",
+            "Тік төртбұрыш тәрізді",
+            "U тәрізді",
+            "Дөңгелек тәрізді"
+          ],
+          "correctIndex": 2,
+          "explanation": "Мұздық аңғардың түбін кеңейтіп, беткейлерін тік қалдыра алады. Мұндай қима U әрпіне ұқсайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NPS · Glacial Geology",
+            "url": "https://www.nps.gov/glac/learn/nature/glacial-geology.htm"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "U тәрізді. Мұздық аңғардың түбін кеңейтіп, беткейлерін тік қалдыра алады. Мұндай қима U әрпіне ұқсайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Мұздық ойған аңғар",
+          "learningObjective": "«Мұздық ойған аңғар» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v3-05",
+          "subjectId": "geography",
+          "topicId": "variant-three-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Моренаны құрайтын негізгі материал қандай?",
+          "answers": [
+            "Жанартаудан аққан қатқан лава",
+            "Мұздық тасымалдаған борпылдақ жыныстар",
+            "Желмен жиналған біркелкі ұсақ шаң",
+            "Теңізде өскен маржан қалдықтары"
+          ],
+          "correctIndex": 1,
+          "explanation": "Мұздық тас пен шөгіндіні тасып, мұзы ерігенде олардың үйіндісін қалдырады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NPS · Glacial Geology",
+            "url": "https://www.nps.gov/glac/learn/nature/glacial-geology.htm"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Мұздық тасымалдаған борпылдақ жыныстар. Мұздық тас пен шөгіндіні тасып, мұзы ерігенде олардың үйіндісін қалдырады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Морена материалы",
+          "learningObjective": "«Морена материалы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v3-06",
+          "subjectId": "geography",
+          "topicId": "variant-three-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Өзеннің иректелген арнасындағы иін қалай аталады?",
+          "answers": [
+            "Меандр",
+            "Дельта",
+            "Эстуарий",
+            "Морена"
+          ],
+          "correctIndex": 0,
+          "explanation": "Меандр — ирек өзен арнасындағы бұрылыс. Дельта мен эстуарий сағаға, морена мұздыққа қатысты.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NPS · Fluvial Features: Meandering Stream",
+            "url": "https://www.nps.gov/articles/meandering-stream.htm"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Меандр. Меандр — ирек өзен арнасындағы бұрылыс. Дельта мен эстуарий сағаға, морена мұздыққа қатысты."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Меандр",
+          "learningObjective": "«Меандр» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v3-07",
+          "subjectId": "geography",
+          "topicId": "variant-three-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Меандрдың сыртқы жағасында әдетте қай үдеріс күшейеді?",
+          "answers": [
+            "Құмның тұрақты жиналуы",
+            "Бұлақ суының жер бетіне шығуы",
+            "Жерасты суының қатуы",
+            "Жағаның шайылуы"
+          ],
+          "correctIndex": 3,
+          "explanation": "Қисық арнадағы жылдам ағыс сыртқы жағаға жақындайды да оны көбірек шаяды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NPS · Fluvial Features: Meandering Stream",
+            "url": "https://www.nps.gov/articles/meandering-stream.htm"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жағаның шайылуы. Қисық арнадағы жылдам ағыс сыртқы жағаға жақындайды да оны көбірек шаяды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Иіннің сыртқы жағасы",
+          "learningObjective": "«Иіннің сыртқы жағасы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v3-08",
+          "subjectId": "geography",
+          "topicId": "variant-three-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ылғалды жел тау жотасына тірелгенде жел өтіндегі беткейде ауа қалай қозғалады?",
+          "answers": [
+            "Беткеймен төмен түседі",
+            "Тау етегінде ғана шығысқа бұрылады",
+            "Беткеймен жоғары көтеріледі",
+            "Жотаның астына өтіп кетеді"
+          ],
+          "correctIndex": 2,
+          "explanation": "Тау бедері ауаны жоғары бағыттайды. Көтерілген ауа салқындайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NWS · Orographic lift",
+            "url": "https://www.weather.gov/media/psr/Skywarn/Advanced%20Spotter%20Training%20Presentation%202024.pdf#page=12"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Беткеймен жоғары көтеріледі. Тау бедері ауаны жоғары бағыттайды. Көтерілген ауа салқындайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Тауда ауаның көтерілуі",
+          "learningObjective": "«Тауда ауаның көтерілуі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v3-09",
+          "subjectId": "geography",
+          "topicId": "variant-three-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ылғалды ауа батыстан келгенде жауын көлеңкесі жотаның қай жағында қалыптасады?",
+          "answers": [
+            "Батыс жағында",
+            "Шығыс жағында",
+            "Солтүстік жағында ғана",
+            "Оңтүстік жағында ғана"
+          ],
+          "correctIndex": 1,
+          "explanation": "Батыс беткейінде ауа көтеріледі. Жотаның шығыс жағында төмен түсетін ауа жылынады, бұлт пен жауынның түзілуі қиындайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NWS · Orographic lift",
+            "url": "https://www.weather.gov/media/psr/Skywarn/Advanced%20Spotter%20Training%20Presentation%202024.pdf#page=12"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Шығыс жағында. Батыс беткейінде ауа көтеріледі. Жотаның шығыс жағында төмен түсетін ауа жылынады, бұлт пен жауынның түзілуі қиындайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Жауын көлеңкесі",
+          "learningObjective": "«Жауын көлеңкесі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v3-12",
+          "subjectId": "geography",
+          "topicId": "variant-three-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Кіші мұздықтың аңғары негізгі аңғардан жоғары қалып қойған. Оған не себеп болуы мүмкін?",
+          "answers": [
+            "Кіші мұздық негізгі аңғардың түбін толығымен толтырған",
+            "Екі аңғардың түбі бір деңгейге дейін ойылған",
+            "Ірі мұздық негізгі аңғардың түбін әлдеқайда терең ойған",
+            "Ірі мұздық аңғарды тереңдетпей, тек бүйірін кеңейткен"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ірі мұздық тереңірек аңғар ойған кезде шағын тармақтың түбі одан жоғары қалады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NPS · Glacial Geology",
+            "url": "https://www.nps.gov/glac/learn/nature/glacial-geology.htm"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ірі мұздық негізгі аңғардың түбін әлдеқайда терең ойған. Ірі мұздық тереңірек аңғар ойған кезде шағын тармақтың түбі одан жоғары қалады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Аспалы аңғар",
+          "learningObjective": "«Аспалы аңғар» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v3-13",
+          "subjectId": "geography",
+          "topicId": "variant-three-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тасқын кезінде өзен меандр мойнағын жарып өтіп, қысқа арнаға ауысты. Ескі иін екі шетінен бөлінсе, не түзіледі?",
+          "answers": [
+            "Өзен атырауы",
+            "Ескі арна көлі",
+            "Аспалы аңғар",
+            "Мұздық көлі"
+          ],
+          "correctIndex": 1,
+          "explanation": "Арна иіні өзеннен оқшауланса, оның ішінде қалған су таға тәрізді көл құрай алады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NPS · Fluvial Features: Meandering Stream",
+            "url": "https://www.nps.gov/articles/meandering-stream.htm"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ескі арна көлі. Арна иіні өзеннен оқшауланса, оның ішінде қалған су таға тәрізді көл құрай алады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Арнаның қысқаруы",
+          "learningObjective": "«Арнаның қысқаруы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v3-14",
+          "subjectId": "geography",
+          "topicId": "variant-three-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір иіннің ішкі жағасына құм жиналып, сыртқы жағасы шайылды. Бұл арнаның ұзақ мерзімде қалай өзгеретінін көрсетеді?",
+          "answers": [
+            "Иін сыртқы жағасына қарай ығысады",
+            "Иін ішкі құм қабатына қарай ығысады",
+            "Арна өздігінен тік сызыққа айналады",
+            "Арна барлық бағытта бірдей кеңейеді"
+          ],
+          "correctIndex": 0,
+          "explanation": "Сыртқы жаға кейін шегінеді, ішкі жағадағы шөгінді өседі. Сол себепті иін сыртқы бағытқа ығысады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NPS · Fluvial Features: Meandering Stream",
+            "url": "https://www.nps.gov/articles/meandering-stream.htm"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Иін сыртқы жағасына қарай ығысады. Сыртқы жаға кейін шегінеді, ішкі жағадағы шөгінді өседі. Сол себепті иін сыртқы бағытқа ығысады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Өзен иінінің жылжуы",
+          "learningObjective": "«Өзен иінінің жылжуы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v3-16",
+          "subjectId": "geography",
+          "topicId": "variant-three-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Биіктігі бірдей екі станция таудың екі беткейінде тұр. Ылғалды жел жиі солтүстіктен соғады. Солтүстікте жылдық жауын 760 мм, оңтүстікте 310 мм. Қай түсіндіру дерекке сай?",
+          "answers": [
+            "Оңтүстік беткейде ауа көтеріліп, солтүстікте төмен түседі",
+            "Айырманы станциялардың биіктігі толық түсіндіреді",
+            "Солтүстік беткейде ауа көтеріліп, оңтүстікте төмен түседі",
+            "Жел екі беткейде де жоғары көтеріліп, бірдей салқындайды"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ылғалды жел алдымен солтүстік беткейге тіреледі. Жел өтіндегі көтерілу мен қарсы беткейдегі төмендеу берілген жауын айырмасына сәйкес.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NWS · Orographic lift",
+            "url": "https://www.weather.gov/media/psr/Skywarn/Advanced%20Spotter%20Training%20Presentation%202024.pdf#page=12"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Солтүстік беткейде ауа көтеріліп, оңтүстікте төмен түседі. Ылғалды жел алдымен солтүстік беткейге тіреледі. Жел өтіндегі көтерілу мен қарсы беткейдегі төмендеу берілген жауын айырмасына сәйкес."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Климат деректерін түсіндіру",
+          "learningObjective": "«Климат деректерін түсіндіру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v3-19",
+          "subjectId": "geography",
+          "topicId": "variant-three-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір аңғарда мұздық қалдырған үш морена жотасы бар. Төменгі жота ең ескі, жоғарғысы ең жас екені анықталды. Аңғарда ұзақ мерзімде қандай өзгеріс болған?",
+          "answers": [
+            "Мұздықтың шеті аңғар бойымен төмен ілгерілеген",
+            "Мұздық шеті бір жерде тұрақты тұрған",
+            "Үш жотаны өзен бір мезгілде қалыптастырған",
+            "Мұздықтың шеті аңғар бойымен жоғары шегінген"
+          ],
+          "correctIndex": 3,
+          "explanation": "Әр морена мұз шетінің бұрынғы орнын белгілейді. Кейінгі орындар аңғардың жоғары бөлігінде болса, жалпы бағыт жоғары қарай шегіну болған.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NPS · Glacial Geology",
+            "url": "https://www.nps.gov/glac/learn/nature/glacial-geology.htm"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Мұздықтың шеті аңғар бойымен жоғары шегінген. Әр морена мұз шетінің бұрынғы орнын белгілейді. Кейінгі орындар аңғардың жоғары бөлігінде болса, жалпы бағыт жоғары қарай шегіну болған."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Мұздық іздерінің мерзімін салыстыру",
+          "learningObjective": "«Мұздық іздерінің мерзімін салыстыру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v3-20",
+          "subjectId": "geography",
+          "topicId": "variant-three-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Аэрофотода өзеннен оқшауланған таға тәрізді көл көрінеді. Оның бұрынғы өзен иіні болғанын қай салыстыру ең тікелей растайды?",
+          "answers": [
+            "Ескі картадан осы маңда солтүстік бағытының көрсетілгенін көру",
+            "Жаңа картада көл мен өзен атауларының әртүрлі екенін көру",
+            "Ескі картада арнаның қазіргі көл ізімен жүргенін көру",
+            "Жаңа картадан көлдің теңіз деңгейінен биіктігін өлшеу"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ескі картадағы арна мен қазіргі көл пішінінің кеңістікте сәйкес келуі арнаның бұрын көл тұрған жерден өткеніне тікелей дәлел.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NPS · Fluvial Features: Meandering Stream",
+            "url": "https://www.nps.gov/articles/meandering-stream.htm"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ескі картада арнаның қазіргі көл ізімен жүргенін көру. Ескі картадағы арна мен қазіргі көл пішінінің кеңістікте сәйкес келуі арнаның бұрын көл тұрған жерден өткеніне тікелей дәлел."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Арнаның бұрынғы бағытын анықтау",
+          "learningObjective": "«Арнаның бұрынғы бағытын анықтау» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        }
+      ]
     }
   ]
 }

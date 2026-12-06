@@ -538,7 +538,7 @@
       "name": "География",
       "icon": "◎",
       "mandatory": false,
-      "questionCount": 43,
+      "questionCount": 63,
       "approvedQuestionCount": 0,
       "file": "./questions/geography.json",
       "topics": [
@@ -581,6 +581,16 @@
           "id": "variant-two-section-4",
           "title": "Әлеуметтік география",
           "questionCount": 11
+        },
+        {
+          "id": "variant-three-section-2",
+          "title": "Картография және геоинформатика",
+          "questionCount": 8
+        },
+        {
+          "id": "variant-three-section-3",
+          "title": "Физикалық география. Табиғатты пайдалану және геоэкология",
+          "questionCount": 12
         }
       ],
       "approvedBreakdown": {
