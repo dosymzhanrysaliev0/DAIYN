@@ -46,8 +46,12 @@ try {
     "--host-resolver-rules=MAP daiyn.test 127.0.0.1", "about:blank",
   ]);
   const info = await waitFor(() => readFile(join(profile, "DevToolsActivePort"), "utf8").catch(() => null), "Chromium DevTools", 20_000);
-  const tabs = await fetch(`http://127.0.0.1:${info.split("\n")[0]}/json/list`).then((r) => r.json());
-  ws = new WebSocket(tabs.find((tab) => tab.type === "page").webSocketDebuggerUrl);
+  const targetsUrl = `http://127.0.0.1:${info.split("\n")[0]}/json/list`;
+  const page = await waitFor(async () => {
+    const targets = await fetch(targetsUrl).then((response) => response.json(), () => []);
+    return targets.find((target) => target.type === "page" && target.webSocketDebuggerUrl);
+  }, "Chromium page target");
+  ws = new WebSocket(page.webSocketDebuggerUrl);
   await new Promise((resolve, reject) => {
     ws.addEventListener("open", resolve, { once: true });
     ws.addEventListener("error", reject, { once: true });

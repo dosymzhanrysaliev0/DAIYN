@@ -859,6 +859,758 @@
           "officialSection": "Географиялық зерттеу әдістері"
         }
       ]
+    },
+    {
+      "id": "variant-two-section-3",
+      "title": "Физикалық география. Табиғатты пайдалану және геоэкология",
+      "questions": [
+        {
+          "id": "geography-v2-01",
+          "subjectId": "geography",
+          "topicId": "variant-two-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі тектоникалық плита бір-бірінен алыстайтын шекара қалай аталады?",
+          "answers": [
+            "Конвергентті",
+            "Дивергентті",
+            "Трансформалық",
+            "Мұхиттық науа"
+          ],
+          "correctIndex": 1,
+          "explanation": "Дивергентті шекарада плиталар ажырайды. Конвергентті шекарада жақындасады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS, Understanding plate motions",
+            "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Дивергентті. Дивергентті шекарада плиталар ажырайды. Конвергентті шекарада жақындасады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Дивергентті шекара",
+          "learningObjective": "«Дивергентті шекара» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v2-02",
+          "subjectId": "geography",
+          "topicId": "variant-two-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Трансформалық шекарада плиталар негізінен қалай қозғалады?",
+          "answers": [
+            "Бір-бірінің жанынан жанама бағытта сырғиды",
+            "Бір-бірінен тік бағытта ажырайды",
+            "Бірі міндетті түрде екіншісінің астына батады",
+            "Екеуі де қозғалыссыз қалады"
+          ],
+          "correctIndex": 0,
+          "explanation": "Трансформалық шекараның негізгі белгісі — плиталардың шекара бойымен көлденең ығысуы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS, Understanding plate motions",
+            "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бір-бірінің жанынан жанама бағытта сырғиды. Трансформалық шекараның негізгі белгісі — плиталардың шекара бойымен көлденең ығысуы."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Трансформалық қозғалыс",
+          "learningObjective": "«Трансформалық қозғалыс» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v2-03",
+          "subjectId": "geography",
+          "topicId": "variant-two-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тектоникалық плитаның екіншісінің астына бату процесі қалай аталады?",
+          "answers": [
+            "Диффузия",
+            "Эрозия",
+            "Сублимация",
+            "Субдукция"
+          ],
+          "correctIndex": 3,
+          "explanation": "Субдукция кезінде бір плита конвергентті шекарада екіншісінің астына кіреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS, Understanding plate motions",
+            "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Субдукция. Субдукция кезінде бір плита конвергентті шекарада екіншісінің астына кіреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Субдукция",
+          "learningObjective": "«Субдукция» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v2-04",
+          "subjectId": "geography",
+          "topicId": "variant-two-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Гималайдың қалыптасуына қандай ірі процесс себеп болды?",
+          "answers": [
+            "Атлант мұхиты плиталарының ажырауы",
+            "Тынық мұхит түбінің салқындауы",
+            "Үнді және Еуразия плиталарының соқтығысуы",
+            "Сахарада жел эрозиясының жүруі"
+          ],
+          "correctIndex": 2,
+          "explanation": "Үнді плитасының Еуразиямен соқтығысуы жер қыртысын қалыңдатып, Гималайды көтерді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS, Understanding plate motions",
+            "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Үнді және Еуразия плиталарының соқтығысуы. Үнді плитасының Еуразиямен соқтығысуы жер қыртысын қалыңдатып, Гималайды көтерді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Материктік соқтығыс",
+          "learningObjective": "«Материктік соқтығыс» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v2-05",
+          "subjectId": "geography",
+          "topicId": "variant-two-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Мұхит ортасындағы жотада қандай процесс жиі жүреді?",
+          "answers": [
+            "Материктік плиталар соқтығысып, қатпарланады",
+            "Плиталар ажырап, жаңа мұхиттық қыртыс түзіледі",
+            "Ескі қыртыс түгелдей шекара бойымен ыдырайды",
+            "Плиталар бір-біріне қарай сырғиды"
+          ],
+          "correctIndex": 1,
+          "explanation": "Мұхит жотасы — плиталар ажырайтын аймақ. Магма суып, жаңа қыртыс түзеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS, Understanding plate motions",
+            "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Плиталар ажырап, жаңа мұхиттық қыртыс түзіледі. Мұхит жотасы — плиталар ажырайтын аймақ. Магма суып, жаңа қыртыс түзеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Жаңа мұхиттық қыртыс",
+          "learningObjective": "«Жаңа мұхиттық қыртыс» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v2-11",
+          "subjectId": "geography",
+          "topicId": "variant-two-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жер сілкіністерінің көбі ұзынша белдеу болып шоғырланған карта нені болжауға көмектеседі?",
+          "answers": [
+            "Плиталардың тек ортасы қозғалады дегенді",
+            "Белдеудегі барлық сілкініс бірдей қуатты болатынын",
+            "Сілкініс аймағының климаты біркелкі екенін",
+            "Белдеудің тектоникалық плита шекарасымен сәйкес келуі мүмкін екенін"
+          ],
+          "correctIndex": 3,
+          "explanation": "Жер сілкіністерінің белдеулері плиталардың шекарасын анықтауға көмектеседі, бірақ олардың күшінің бірдей екенін білдірмейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS, Earthquakes: where they occur",
+            "url": "https://pubs.usgs.gov/gip/earthq1/where.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Белдеудің тектоникалық плита шекарасымен сәйкес келуі мүмкін екенін. Жер сілкіністерінің белдеулері плиталардың шекарасын анықтауға көмектеседі, бірақ олардың күшінің бірдей екенін білдірмейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Тақта шеті мен жер сілкінісі",
+          "learningObjective": "«Тақта шеті мен жер сілкінісі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v2-12",
+          "subjectId": "geography",
+          "topicId": "variant-two-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Мұхит шетінде терең науа, оның жанында материк бойымен доға тәрізді жанартаулар тізбегі бар. Қай модель осы екі белгінің қатар кездесуін түсіндіреді?",
+          "answers": [
+            "Екі плитаның жанама сырғуы ғана",
+            "Мұхит ортасында плиталардың екі жаққа ажырауы",
+            "Мұхиттық плитаның материктік плитаның астына батуы",
+            "Плитадан алыс жерде өзен шөгінділерінің жиналуы"
+          ],
+          "correctIndex": 2,
+          "explanation": "Субдукция аймағында плита батқан жерде науа, ал үстіңгі плита жағында жанартаулық доға қалыптасуы мүмкін.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS, Understanding plate motions",
+            "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Мұхиттық плитаның материктік плитаның астына батуы. Субдукция аймағында плита батқан жерде науа, ал үстіңгі плита жағында жанартаулық доға қалыптасуы мүмкін."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Науа және жанартаулар",
+          "learningObjective": "«Науа және жанартаулар» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v2-16",
+          "subjectId": "geography",
+          "topicId": "variant-two-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі жақта да бірдей жастағы жыныстар мұхит жотасынан алыстаған сайын ескі бола түседі. Бұл үлгі қай түсіндірмеге сай?",
+          "answers": [
+            "Жаңа қыртыс мұхит жағалауында түзіліп, жотаға қарай жылжиды",
+            "Жотадан алыстаған сайын жыныс міндетті түрде жасарады",
+            "Жаңа қыртыс жотада түзіліп, екі жаққа жылжиды",
+            "Мұхит түбі бүкіл жерде бір мезгілде пайда болған"
+          ],
+          "correctIndex": 2,
+          "explanation": "Жотада қатқан қыртыс жас болады. Плиталар ажырағанда бұрынғы қыртыс екі жаққа жылжиды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS, Understanding plate motions",
+            "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жаңа қыртыс жотада түзіліп, екі жаққа жылжиды. Жотада қатқан қыртыс жас болады. Плиталар ажырағанда бұрынғы қыртыс екі жаққа жылжиды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Плита бағытын дәлелдеу",
+          "learningObjective": "«Плита бағытын дәлелдеу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v2-19",
+          "subjectId": "geography",
+          "topicId": "variant-two-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Зерттеуші шекарадан алыс жерде бір жер сілкінісін тіркеді. Осы жалғыз бақылаудан қай қорытынды жасауға болады?",
+          "answers": [
+            "Плита шекарасында ешқашан сілкініс болмайды",
+            "Осы нүктеде міндетті түрде жаңа плита шекарасы пайда болды",
+            "Әлемдегі сілкіністердің көпшілігі плита ортасында болады",
+            "Кейбір сілкіністер плита ішінде де болуы мүмкін"
+          ],
+          "correctIndex": 3,
+          "explanation": "Картадағы бір оқиға плита шекарасынан тыс сілкіністің мүмкін екенін көрсетеді. Ол жиілікті немесе жаңа шекараның барын дәлелдемейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS, Earthquakes: where they occur",
+            "url": "https://pubs.usgs.gov/gip/earthq1/where.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Кейбір сілкіністер плита ішінде де болуы мүмкін. Картадағы бір оқиға плита шекарасынан тыс сілкіністің мүмкін екенін көрсетеді. Ол жиілікті немесе жаңа шекараның барын дәлелдемейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Бақылауды асыра түсіндірмеу",
+          "learningObjective": "«Бақылауды асыра түсіндірмеу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        }
+      ]
+    },
+    {
+      "id": "variant-two-section-4",
+      "title": "Әлеуметтік география",
+      "questions": [
+        {
+          "id": "geography-v2-06",
+          "subjectId": "geography",
+          "topicId": "variant-two-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Халық тығыздығын көрсетуге қай өлшем бірлігі қолданылады?",
+          "answers": [
+            "адам/км²",
+            "км²/жыл",
+            "адам/жыл",
+            "адам·км²"
+          ],
+          "correctIndex": 0,
+          "explanation": "Тығыздық халық санын аумақ ауданына бөлу арқылы табылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "БҰҰ, халық тығыздығы глоссарийі",
+            "url": "https://data.un.org/Glossary.aspx?q=Population+density+%28per+square+kilometer%29"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "адам/км². Тығыздық халық санын аумақ ауданына бөлу арқылы табылады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Тығыздық бірлігі",
+          "learningObjective": "«Тығыздық бірлігі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Әлеуметтік география"
+        },
+        {
+          "id": "geography-v2-07",
+          "subjectId": "geography",
+          "topicId": "variant-two-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ауданы 200 км² өңірде 10 000 тұрғын бар. Орташа тығыздық қандай?",
+          "answers": [
+            "5 адам/км²",
+            "200 адам/км²",
+            "500 адам/км²",
+            "50 адам/км²"
+          ],
+          "correctIndex": 3,
+          "explanation": "10 000 тұрғынды 200 км² аумаққа бөлеміз: 50 адам/км².",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "БҰҰ, халық тығыздығы глоссарийі",
+            "url": "https://data.un.org/Glossary.aspx?q=Population+density+%28per+square+kilometer%29"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "50 адам/км². 10 000 тұрғынды 200 км² аумаққа бөлеміз: 50 адам/км²."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Орташа тығыздық",
+          "learningObjective": "«Орташа тығыздық» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Әлеуметтік география"
+        },
+        {
+          "id": "geography-v2-08",
+          "subjectId": "geography",
+          "topicId": "variant-two-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "80 000 тұрғыны бар аймақта 20 000 адам қалада тұрады. Қала халқының үлесі қандай?",
+          "answers": [
+            "20%",
+            "40%",
+            "25%",
+            "75%"
+          ],
+          "correctIndex": 2,
+          "explanation": "20 000/80 000=0,25. Пайызға айналдырғанда 25%.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "БҰҰ, World Urbanization Prospects глоссарийі",
+            "url": "https://population.un.org/wup/glossary-demographic-terms"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "25%. 20 000/80 000=0,25. Пайызға айналдырғанда 25%."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Қала халқының үлесі",
+          "learningObjective": "«Қала халқының үлесі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Әлеуметтік география"
+        },
+        {
+          "id": "geography-v2-09",
+          "subjectId": "geography",
+          "topicId": "variant-two-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір жылда 730 бала туып, 510 адам қайтыс болды. Көші-қонды есепке алмағанда табиғи өсім қандай?",
+          "answers": [
+            "1240 адам",
+            "220 адам",
+            "−220 адам",
+            "510 адам"
+          ],
+          "correctIndex": 1,
+          "explanation": "Табиғи өсім туғандар мен қайтыс болғандар санының айырмасына тең: 730−510=220.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "БҰҰ, World Urbanization Prospects глоссарийі",
+            "url": "https://population.un.org/wup/glossary-demographic-terms"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "220 адам. Табиғи өсім туғандар мен қайтыс болғандар санының айырмасына тең: 730−510=220."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Табиғи өсім",
+          "learningObjective": "«Табиғи өсім» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Әлеуметтік география"
+        },
+        {
+          "id": "geography-v2-10",
+          "subjectId": "geography",
+          "topicId": "variant-two-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір қалаға 340 адам келіп, 430 адам көшіп кетті. Көші-қон сальдосы қандай?",
+          "answers": [
+            "−90 адам",
+            "90 адам",
+            "770 адам",
+            "−770 адам"
+          ],
+          "correctIndex": 0,
+          "explanation": "Келгендер санынан кеткендерді шегереміз: 340−430=−90.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "БҰҰ, World Urbanization Prospects глоссарийі",
+            "url": "https://population.un.org/wup/glossary-demographic-terms"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "−90 адам. Келгендер санынан кеткендерді шегереміз: 340−430=−90."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Көші-қон сальдосы",
+          "learningObjective": "«Көші-қон сальдосы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Әлеуметтік география"
+        },
+        {
+          "id": "geography-v2-13",
+          "subjectId": "geography",
+          "topicId": "variant-two-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "А аймағында 30 000 адам 300 км²-де, Б аймағында 20 000 адам 100 км²-де тұрады. Қай аймақта орташа тығыздық жоғары?",
+          "answers": [
+            "А аймағында, бір жарым есе жоғары",
+            "Б аймағында, екі есе жоғары",
+            "Екеуінде тең",
+            "А аймағында, екі есе жоғары"
+          ],
+          "correctIndex": 1,
+          "explanation": "А-да 100, Б-да 200 адам/км². Халық саны аз болғанымен, Б аймағының тығыздығы екі есе жоғары.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "БҰҰ, халық тығыздығы глоссарийі",
+            "url": "https://data.un.org/Glossary.aspx?q=Population+density+%28per+square+kilometer%29"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Б аймағында, екі есе жоғары. А-да 100, Б-да 200 адам/км². Халық саны аз болғанымен, Б аймағының тығыздығы екі есе жоғары."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Тығыздық пен шоғырлану",
+          "learningObjective": "«Тығыздық пен шоғырлану» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Әлеуметтік география"
+        },
+        {
+          "id": "geography-v2-14",
+          "subjectId": "geography",
+          "topicId": "variant-two-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "600 туған, 400 қайтыс болған, 150 келген және 300 кеткен жағдайда халық саны қанша адамға өзгереді?",
+          "answers": [
+            "50 адамға артады",
+            "350 адамға артады",
+            "50 адамға азаяды",
+            "200 адамға артады"
+          ],
+          "correctIndex": 0,
+          "explanation": "Табиғи өсім +200, көші-қон сальдосы −150. Жалпы өзгеріс +50.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "БҰҰ, World Urbanization Prospects глоссарийі",
+            "url": "https://population.un.org/wup/glossary-demographic-terms"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "50 адамға артады. Табиғи өсім +200, көші-қон сальдосы −150. Жалпы өзгеріс +50."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Халық санының өзгеруі",
+          "learningObjective": "«Халық санының өзгеруі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Әлеуметтік география"
+        },
+        {
+          "id": "geography-v2-15",
+          "subjectId": "geography",
+          "topicId": "variant-two-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қалада тұратындар саны 40 мыңнан 45 мыңға, бүкіл аймақ халқы 80 мыңнан 100 мыңға өсті. Қалалық үлес қалай өзгерді?",
+          "answers": [
+            "40%-дан 45%-ға өсті",
+            "50% болып қалды",
+            "45%-дан 50%-ға өсті",
+            "50%-дан 45%-ға төмендеді"
+          ],
+          "correctIndex": 3,
+          "explanation": "Бірінші үлес 40/80=50%, екінші үлес 45/100=45%. Жалпы халық саны тезірек өсті.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "БҰҰ, World Urbanization Prospects глоссарийі",
+            "url": "https://population.un.org/wup/glossary-demographic-terms"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "50%-дан 45%-ға төмендеді. Бірінші үлес 40/80=50%, екінші үлес 45/100=45%. Жалпы халық саны тезірек өсті."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Үлес және сан",
+          "learningObjective": "«Үлес және сан» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Әлеуметтік география"
+        },
+        {
+          "id": "geography-v2-17",
+          "subjectId": "geography",
+          "topicId": "variant-two-section-4",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі ел қала халқының үлесін жариялады, бірақ «қала» санатына кіргізу өлшемдері бөлек. Ең дұрыс салыстыру тәсілі қандай?",
+          "answers": [
+            "Екі пайыздың үлкенін бірден жоғары урбандалу деп алу",
+            "Екі елге де ортақ өлшем қолданылған дерекпен салыстыру",
+            "Әдістеме айырмасын қала халқының санын екі есе азайту арқылы өтеу",
+            "Тек елдердің жалпы аумақтарын салыстыру"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ұлттық анықтамалар әртүрлі болуы мүмкін. Бірдей өлшем екі пайыздың бірдей ұғымды өлшеуіне көмектеседі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "БҰҰ Статистика бөлімі, тығыздық пен урбандалу әдістемесі",
+            "url": "https://unstats.un.org/unsd/Demographic/sconcerns/densurb/densurbmethods.htm"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Екі елге де ортақ өлшем қолданылған дерекпен салыстыру. Ұлттық анықтамалар әртүрлі болуы мүмкін. Бірдей өлшем екі пайыздың бірдей ұғымды өлшеуіне көмектеседі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Әдістемелерді салыстыру",
+          "learningObjective": "«Әдістемелерді салыстыру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Әлеуметтік география"
+        },
+        {
+          "id": "geography-v2-18",
+          "subjectId": "geography",
+          "topicId": "variant-two-section-4",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бірінші аудан 40 км² және онда 6000 адам, екінші аудан 160 км² және онда 4000 адам бар. Екі ауданның жиынтық халық тығыздығы қандай?",
+          "answers": [
+            "50 адам/км²",
+            "87,5 адам/км²",
+            "25 адам/км²",
+            "175 адам/км²"
+          ],
+          "correctIndex": 0,
+          "explanation": "Жалпы тұрғын саны 10 000, жалпы аудан 200 км². Біріктірілген тығыздықты аудан бойынша өлшемей, жеке тығыздықтарды жай орташалау дұрыс емес.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "БҰҰ, халық тығыздығы глоссарийі",
+            "url": "https://data.un.org/Glossary.aspx?q=Population+density+%28per+square+kilometer%29"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "50 адам/км². Жалпы тұрғын саны 10 000, жалпы аудан 200 км². Біріктірілген тығыздықты аудан бойынша өлшемей, жеке тығыздықтарды жай орташалау дұрыс емес."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Біріктірілген тығыздық",
+          "learningObjective": "«Біріктірілген тығыздық» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Әлеуметтік география"
+        },
+        {
+          "id": "geography-v2-20",
+          "subjectId": "geography",
+          "topicId": "variant-two-section-4",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Өңір халқы бір жылда 1200 адамға өсті. Табиғи өсім 1650 болды, әкімшілік шекара өзгерген жоқ. Осы баланста көші-қон сальдосы қандай?",
+          "answers": [
+            "450 адам",
+            "2850 адам",
+            "−450 адам",
+            "−2850 адам"
+          ],
+          "correctIndex": 2,
+          "explanation": "Жалпы өсім табиғи өсім мен көші-қон сальдосының қосындысына тең. Сондықтан 1200−1650=−450.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "БҰҰ, World Urbanization Prospects глоссарийі",
+            "url": "https://population.un.org/wup/glossary-demographic-terms"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "−450 адам. Жалпы өсім табиғи өсім мен көші-қон сальдосының қосындысына тең. Сондықтан 1200−1650=−450."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Жалпы өсімнен көші-қонды шығару",
+          "learningObjective": "«Жалпы өсімнен көші-қонды шығару» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Әлеуметтік география"
+        }
+      ]
     }
   ]
 }

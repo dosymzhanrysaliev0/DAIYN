@@ -847,6 +847,752 @@
           "officialSection": "Компьютерлік ойлау"
         }
       ]
+    },
+    {
+      "id": "variant-two-section-3",
+      "title": "Компьютерлік ойлау",
+      "questions": [
+        {
+          "id": "informatics-v2-01",
+          "subjectId": "informatics",
+          "topicId": "variant-two-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Python функциясының денесі «return 3 * x» болса, x=4 кезінде қай мән қайтарылады?",
+          "answers": [
+            "7",
+            "12",
+            "4",
+            "None"
+          ],
+          "correctIndex": 1,
+          "explanation": "return операторынан кейінгі өрнек есептеледі: 3·4=12.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3, More Control Flow Tools",
+            "url": "https://docs.python.org/3/tutorial/controlflow.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "12. return операторынан кейінгі өрнек есептеледі: 3·4=12."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Функцияның қайтару мәні",
+          "learningObjective": "«Функцияның қайтару мәні» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v2-02",
+          "subjectId": "informatics",
+          "topicId": "variant-two-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Функция «def area(w, h=4): return w*h» деп жазылған. area(6) нені қайтарады?",
+          "answers": [
+            "24",
+            "10",
+            "6",
+            "None"
+          ],
+          "correctIndex": 0,
+          "explanation": "Екінші аргумент берілмесе h=4 алынады, сондықтан 6·4=24.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3, More Control Flow Tools",
+            "url": "https://docs.python.org/3/tutorial/controlflow.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "24. Екінші аргумент берілмесе h=4 алынады, сондықтан 6·4=24."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Әдепкі аргумент",
+          "learningObjective": "«Әдепкі аргумент» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v2-03",
+          "subjectId": "informatics",
+          "topicId": "variant-two-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«def diff(a, b): return a-b» функциясына diff(b=2, a=9) деп жүгінді. Нәтиже қандай?",
+          "answers": [
+            "−7",
+            "11",
+            "2",
+            "7"
+          ],
+          "correctIndex": 3,
+          "explanation": "Атаулы аргументтер анықтамадағы атаулармен сәйкестенеді: a=9, b=2. Нәтиже 7.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3, More Control Flow Tools",
+            "url": "https://docs.python.org/3/tutorial/controlflow.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "7. Атаулы аргументтер анықтамадағы атаулармен сәйкестенеді: a=9, b=2. Нәтиже 7."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Атаулы аргумент",
+          "learningObjective": "«Атаулы аргумент» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v2-04",
+          "subjectId": "informatics",
+          "topicId": "variant-two-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Денесі тек «x = 5» жолынан тұратын функция шақыру соңында қандай мән қайтарады?",
+          "answers": [
+            "5",
+            "True",
+            "None",
+            "0"
+          ],
+          "correctIndex": 2,
+          "explanation": "Айқын return жоқ функция соңында None қайтарады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3, More Control Flow Tools",
+            "url": "https://docs.python.org/3/tutorial/controlflow.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "None. Айқын return жоқ функция соңында None қайтарады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Айқын қайтаруы жоқ функция",
+          "learningObjective": "«Айқын қайтаруы жоқ функция» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v2-05",
+          "subjectId": "informatics",
+          "topicId": "variant-two-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Python тізімі [4, 7, 9] стек ретінде қолданылды. Стек соңынан бір элемент алынса, қай элемент шығады?",
+          "answers": [
+            "4",
+            "9",
+            "7",
+            "Барлығы"
+          ],
+          "correctIndex": 1,
+          "explanation": "Стекте соңғы енгізілген элемент бірінші шығады. Тізімнің соңындағы 9 қайтарылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3, Data Structures",
+            "url": "https://docs.python.org/3/tutorial/datastructures.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "9. Стекте соңғы енгізілген элемент бірінші шығады. Тізімнің соңындағы 9 қайтарылады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Стек",
+          "learningObjective": "«Стек» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v2-06",
+          "subjectId": "informatics",
+          "topicId": "variant-two-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "list(enumerate(['күн', 'ай'], start=1)) нәтижесін таңда.",
+          "answers": [
+            "[(1, 'күн'), (2, 'ай')]",
+            "[(0, 'күн'), (1, 'ай')]",
+            "[('күн', 1), ('ай', 2)]",
+            "[1, 2]"
+          ],
+          "correctIndex": 0,
+          "explanation": "enumerate санау мәнін бірінші, элементті екінші орынға қояды. start=1 санауды бірден бастайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3, Data Structures",
+            "url": "https://docs.python.org/3/tutorial/datastructures.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "[(1, 'күн'), (2, 'ай')]. enumerate санау мәнін бірінші, элементті екінші орынға қояды. start=1 санауды бірден бастайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "enumerate жұбы",
+          "learningObjective": "«enumerate жұбы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v2-07",
+          "subjectId": "informatics",
+          "topicId": "variant-two-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "list(zip([2, 6, 8], ['а', 'ә'])) қай мәнге тең?",
+          "answers": [
+            "[(2, 'а'), (6, 'ә'), (8, None)]",
+            "[('а', 2), ('ә', 6)]",
+            "[(2, 6), ('а', 'ә')]",
+            "[(2, 'а'), (6, 'ә')]"
+          ],
+          "correctIndex": 3,
+          "explanation": "zip сәйкес орындардан жұп құрайды, әдепкіде қысқа тізім біткенде тоқтайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3, Data Structures",
+            "url": "https://docs.python.org/3/tutorial/datastructures.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "[(2, 'а'), (6, 'ә')]. zip сәйкес орындардан жұп құрайды, әдепкіде қысқа тізім біткенде тоқтайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "zip жұптары",
+          "learningObjective": "«zip жұптары» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v2-08",
+          "subjectId": "informatics",
+          "topicId": "variant-two-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "a=[5, 1, 3] болса, b=sorted(a) орындалғаннан кейін a қандай?",
+          "answers": [
+            "[1, 3, 5]",
+            "[5, 3, 1]",
+            "[5, 1, 3]",
+            "None"
+          ],
+          "correctIndex": 2,
+          "explanation": "sorted жаңа сұрыпталған тізім жасап, бастапқы a тізімін өзгертпейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3, Sorting HOWTO",
+            "url": "https://docs.python.org/3/howto/sorting.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "[5, 1, 3]. sorted жаңа сұрыпталған тізім жасап, бастапқы a тізімін өзгертпейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Сұрыпталған көшірме",
+          "learningObjective": "«Сұрыпталған көшірме» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v2-09",
+          "subjectId": "informatics",
+          "topicId": "variant-two-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Python-да 4 / 0 өрнегі орындалғанда қандай ерекшелік туады?",
+          "answers": [
+            "IndexError",
+            "ZeroDivisionError",
+            "KeyError",
+            "NameError"
+          ],
+          "correctIndex": 1,
+          "explanation": "Нөлге бөлуге арналған ерекшелік класы — ZeroDivisionError.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3, Errors and Exceptions",
+            "url": "https://docs.python.org/3/tutorial/errors.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "ZeroDivisionError. Нөлге бөлуге арналған ерекшелік класы — ZeroDivisionError."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Нөлге бөлу",
+          "learningObjective": "«Нөлге бөлу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v2-10",
+          "subjectId": "informatics",
+          "topicId": "variant-two-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Python-ның қай стандартты типіндегі элементті орны бойынша өзгертуге болмайды?",
+          "answers": [
+            "tuple",
+            "list",
+            "dict",
+            "set"
+          ],
+          "correctIndex": 0,
+          "explanation": "tuple элементтерінің ретін сақтайды, бірақ кортеждің өз элементтерін қайта тағайындауға болмайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3, стандартты типтер",
+            "url": "https://docs.python.org/3/library/stdtypes.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "tuple. tuple элементтерінің ретін сақтайды, бірақ кортеждің өз элементтерін қайта тағайындауға болмайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Өзгермейтін тізбек",
+          "learningObjective": "«Өзгермейтін тізбек» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v2-11",
+          "subjectId": "informatics",
+          "topicId": "variant-two-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "sorted(['тас', 'су', 'орман'], key=len, reverse=True) нәтижесі қандай?",
+          "answers": [
+            "['су', 'тас', 'орман']",
+            "['тас', 'орман', 'су']",
+            "['орман', 'су', 'тас']",
+            "['орман', 'тас', 'су']"
+          ],
+          "correctIndex": 3,
+          "explanation": "key=len жол ұзындығын алады. reverse=True ұзындығы 5, 3, 2 болып кему ретімен орналастырады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3, Sorting HOWTO",
+            "url": "https://docs.python.org/3/howto/sorting.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "['орман', 'тас', 'су']. key=len жол ұзындығын алады. reverse=True ұзындығы 5, 3, 2 болып кему ретімен орналастырады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Кілтпен сұрыптау",
+          "learningObjective": "«Кілтпен сұрыптау» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v2-12",
+          "subjectId": "informatics",
+          "topicId": "variant-two-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "a=[3, 8, 5]; x=a.pop(1) орындалды. (x, a) қандай?",
+          "answers": [
+            "(3, [8, 5])",
+            "(5, [3, 8])",
+            "(8, [3, 5])",
+            "(8, [3, 8, 5])"
+          ],
+          "correctIndex": 2,
+          "explanation": "1 индексі — екінші элемент. pop оны қайтарып, тізімнен де өшіреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3, Data Structures",
+            "url": "https://docs.python.org/3/tutorial/datastructures.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "(8, [3, 5]). 1 индексі — екінші элемент. pop оны қайтарып, тізімнен де өшіреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "pop және тізім күйі",
+          "learningObjective": "«pop және тізім күйі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v2-13",
+          "subjectId": "informatics",
+          "topicId": "variant-two-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "try блогында int('12x') шақырылады. Қай except тармағы осы қатені тікелей ұстайды?",
+          "answers": [
+            "except ZeroDivisionError",
+            "except ValueError",
+            "except IndexError",
+            "except FileNotFoundError"
+          ],
+          "correctIndex": 1,
+          "explanation": "int жолды бүтін санға айналдыра алмайды, себебі 12x бүтін сан жазбасы емес. Бұл ValueError туғызады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3, Errors and Exceptions",
+            "url": "https://docs.python.org/3/tutorial/errors.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "except ValueError. int жолды бүтін санға айналдыра алмайды, себебі 12x бүтін сан жазбасы емес. Бұл ValueError туғызады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Ерекшелікті ұстау",
+          "learningObjective": "«Ерекшелікті ұстау» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v2-14",
+          "subjectId": "informatics",
+          "topicId": "variant-two-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«def twice(x): return x*2» және «def plus_one(x): return x+1» анықталған. twice(plus_one(5)) неге тең?",
+          "answers": [
+            "12",
+            "11",
+            "10",
+            "7"
+          ],
+          "correctIndex": 0,
+          "explanation": "Алдымен plus_one(5)=6, содан кейін twice(6)=12 есептеледі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3, More Control Flow Tools",
+            "url": "https://docs.python.org/3/tutorial/controlflow.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "12. Алдымен plus_one(5)=6, содан кейін twice(6)=12 есептеледі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Аралық функция",
+          "learningObjective": "«Аралық функция» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v2-15",
+          "subjectId": "informatics",
+          "topicId": "variant-two-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "d={'а': 9} үшін d.get('ә', 4) шақыруынан кейін (қайтарылған мән, len(d)) жұбы қандай?",
+          "answers": [
+            "(4, 2)",
+            "(None, 1)",
+            "(9, 1)",
+            "(4, 1)"
+          ],
+          "correctIndex": 3,
+          "explanation": "get жоқ кілтке әдепкі 4 мәнін қайтарады, бірақ кілтті сөздікке қоспайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3, стандартты типтер",
+            "url": "https://docs.python.org/3/library/stdtypes.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "(4, 1). get жоқ кілтке әдепкі 4 мәнін қайтарады, бірақ кілтті сөздікке қоспайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Сөздіктің әдепкі мәні",
+          "learningObjective": "«Сөздіктің әдепкі мәні» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v2-16",
+          "subjectId": "informatics",
+          "topicId": "variant-two-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«x, y = (3, 7); x, y = y, x+1» орындалғаннан кейін (x, y) неге тең?",
+          "answers": [
+            "(7, 8)",
+            "(4, 7)",
+            "(7, 4)",
+            "(3, 7)"
+          ],
+          "correctIndex": 2,
+          "explanation": "Оң жақтағы y мен x+1 бұрынғы мәндер бойынша бірден есептеледі. Содан соң нәтижелер x пен y-ге тағайындалады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3, стандартты типтер",
+            "url": "https://docs.python.org/3/library/stdtypes.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "(7, 4). Оң жақтағы y мен x+1 бұрынғы мәндер бойынша бірден есептеледі. Содан соң нәтижелер x пен y-ге тағайындалады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Кортежді ашу",
+          "learningObjective": "«Кортежді ашу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v2-17",
+          "subjectId": "informatics",
+          "topicId": "variant-two-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "a=[('A',2), ('B',1), ('C',2), ('D',1)] жұптары екінші элемент бойынша өсу ретімен сұрыпталды. Жазулардың реті қандай?",
+          "answers": [
+            "D, B, C, A",
+            "B, D, A, C",
+            "A, C, B, D",
+            "B, A, D, C"
+          ],
+          "correctIndex": 1,
+          "explanation": "Python сұрыптауы тұрақты. Бірдей кілтті B мен D, сондай-ақ A мен C бастапқы ретін сақтайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3, Sorting HOWTO",
+            "url": "https://docs.python.org/3/howto/sorting.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "B, D, A, C. Python сұрыптауы тұрақты. Бірдей кілтті B мен D, сондай-ақ A мен C бастапқы ретін сақтайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Тұрақты сұрыптау",
+          "learningObjective": "«Тұрақты сұрыптау» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v2-18",
+          "subjectId": "informatics",
+          "topicId": "variant-two-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "f(0)=1. n>0 үшін f(n)=n+f(n−1) ережесімен анықталған функцияда f(4) қанша?",
+          "answers": [
+            "11",
+            "10",
+            "24",
+            "5"
+          ],
+          "correctIndex": 0,
+          "explanation": "Шақырулар f(0)-ге дейін ашылады: 4+3+2+1+1=11. Соңғы 1 — бастапқы жағдай.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3, More Control Flow Tools",
+            "url": "https://docs.python.org/3/tutorial/controlflow.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "11. Шақырулар f(0)-ге дейін ашылады: 4+3+2+1+1=11. Соңғы 1 — бастапқы жағдай."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Қайталама шақыру",
+          "learningObjective": "«Қайталама шақыру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v2-19",
+          "subjectId": "informatics",
+          "topicId": "variant-two-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«def collect(x, items=[]): items.append(x); return len(items)» анықталды. collect(4), кейін collect(9) нені қайтарады?",
+          "answers": [
+            "Алдымен 1, кейін 1",
+            "Алдымен 4, кейін 9",
+            "Алдымен 0, кейін 1",
+            "Алдымен 1, кейін 2"
+          ],
+          "correctIndex": 3,
+          "explanation": "Әдепкі тізім функция анықталғанда бір рет жасалады. Екінші шақыруда сол тізімге тағы бір элемент жиналады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3, More Control Flow Tools",
+            "url": "https://docs.python.org/3/tutorial/controlflow.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Алдымен 1, кейін 2. Әдепкі тізім функция анықталғанда бір рет жасалады. Екінші шақыруда сол тізімге тағы бір элемент жиналады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Әдепкі өзгермелі объект",
+          "learningObjective": "«Әдепкі өзгермелі объект» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v2-20",
+          "subjectId": "informatics",
+          "topicId": "variant-two-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "try блогы нәтижелер тізіміне 'A' қосып, артынша ValueError туғызады. Оны ұстайтын except 'B', finally 'C' қосады. Соңғы тізім қандай?",
+          "answers": [
+            "['A', 'C', 'B']",
+            "['A', 'B']",
+            "['A', 'B', 'C']",
+            "['B', 'C']"
+          ],
+          "correctIndex": 2,
+          "explanation": "A қате туардан бұрын қосылады, except қатені ұстап B қосады, finally соңынан C қосады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3, Errors and Exceptions",
+            "url": "https://docs.python.org/3/tutorial/errors.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "['A', 'B', 'C']. A қате туардан бұрын қосылады, except қатені ұстап B қосады, finally соңынан C қосады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "finally орындалу реті",
+          "learningObjective": "«finally орындалу реті» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        }
+      ]
     }
   ]
 }

@@ -83,7 +83,7 @@
       "name": "Оқу сауаттылығы",
       "icon": "¶",
       "mandatory": true,
-      "questionCount": 23,
+      "questionCount": 43,
       "approvedQuestionCount": 0,
       "file": "./questions/reading-literacy.json",
       "topics": [
@@ -120,6 +120,26 @@
         {
           "id": "text-recordings",
           "title": "Ауыл дауысы",
+          "questionCount": 5
+        },
+        {
+          "id": "text-tool-library",
+          "title": "Құралдар кітапханасы",
+          "questionCount": 5
+        },
+        {
+          "id": "text-museum-labels",
+          "title": "Мұражайдағы жазулар",
+          "questionCount": 5
+        },
+        {
+          "id": "text-shade-study",
+          "title": "Мектеп ауласындағы көлеңке",
+          "questionCount": 5
+        },
+        {
+          "id": "text-bus-stops",
+          "title": "Аялдамадағы кесте",
           "questionCount": 5
         }
       ],
@@ -218,7 +238,7 @@
       "name": "Математика",
       "icon": "∑",
       "mandatory": false,
-      "questionCount": 23,
+      "questionCount": 43,
       "approvedQuestionCount": 0,
       "file": "./questions/mathematics.json",
       "topics": [
@@ -266,6 +286,31 @@
           "id": "p0-section-8",
           "title": "Планиметрия",
           "questionCount": 2
+        },
+        {
+          "id": "variant-two-section-8",
+          "title": "Планиметрия",
+          "questionCount": 6
+        },
+        {
+          "id": "variant-two-section-9",
+          "title": "Стереометрия",
+          "questionCount": 4
+        },
+        {
+          "id": "variant-two-section-7",
+          "title": "Математикалық модельдеу мен талдау",
+          "questionCount": 7
+        },
+        {
+          "id": "variant-two-section-3",
+          "title": "Теңдеулер жүйесі",
+          "questionCount": 2
+        },
+        {
+          "id": "variant-two-section-5",
+          "title": "Теңсіздіктер жүйесі",
+          "questionCount": 1
         }
       ],
       "approvedBreakdown": {
@@ -293,7 +338,7 @@
       "name": "Физика",
       "icon": "ƒ",
       "mandatory": false,
-      "questionCount": 23,
+      "questionCount": 43,
       "approvedQuestionCount": 0,
       "file": "./questions/physics.json",
       "topics": [
@@ -321,6 +366,16 @@
           "id": "new-section-3",
           "title": "Электр және магнетизм",
           "questionCount": 6
+        },
+        {
+          "id": "variant-two-section-2",
+          "title": "Жылу физикасы",
+          "questionCount": 11
+        },
+        {
+          "id": "variant-two-section-6",
+          "title": "Оптика",
+          "questionCount": 9
         }
       ],
       "approvedBreakdown": {
@@ -348,7 +403,7 @@
       "name": "Информатика",
       "icon": "01",
       "mandatory": false,
-      "questionCount": 23,
+      "questionCount": 43,
       "approvedQuestionCount": 0,
       "file": "./questions/informatics.json",
       "topics": [
@@ -369,6 +424,11 @@
         },
         {
           "id": "new-section-3",
+          "title": "Компьютерлік ойлау",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-two-section-3",
           "title": "Компьютерлік ойлау",
           "questionCount": 20
         }
@@ -398,7 +458,7 @@
       "name": "География",
       "icon": "◎",
       "mandatory": false,
-      "questionCount": 23,
+      "questionCount": 43,
       "approvedQuestionCount": 0,
       "file": "./questions/geography.json",
       "topics": [
@@ -431,6 +491,16 @@
           "id": "curriculum-section-1",
           "title": "Географиялық зерттеу әдістері",
           "questionCount": 2
+        },
+        {
+          "id": "variant-two-section-3",
+          "title": "Физикалық география. Табиғатты пайдалану және геоэкология",
+          "questionCount": 9
+        },
+        {
+          "id": "variant-two-section-4",
+          "title": "Әлеуметтік география",
+          "questionCount": 11
         }
       ],
       "approvedBreakdown": {
@@ -718,7 +788,7 @@
       "name": "Ағылшын тілі",
       "icon": "A",
       "mandatory": false,
-      "questionCount": 23,
+      "questionCount": 43,
       "approvedQuestionCount": 0,
       "file": "./questions/english.json",
       "topics": [
@@ -751,6 +821,21 @@
           "id": "variant-one-section-4",
           "title": "Synthesis and analysis",
           "questionCount": 5
+        },
+        {
+          "id": "variant-two-section-2",
+          "title": "Morphology",
+          "questionCount": 7
+        },
+        {
+          "id": "variant-two-section-3",
+          "title": "Syntax",
+          "questionCount": 9
+        },
+        {
+          "id": "variant-two-section-4",
+          "title": "Synthesis and analysis",
+          "questionCount": 4
         }
       ],
       "approvedBreakdown": {

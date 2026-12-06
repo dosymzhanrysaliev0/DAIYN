@@ -877,6 +877,776 @@
           "officialSection": "Планиметрия"
         }
       ]
+    },
+    {
+      "id": "variant-two-section-8",
+      "title": "Планиметрия",
+      "questions": [
+        {
+          "id": "mathematics-v2-01",
+          "subjectId": "mathematics",
+          "topicId": "variant-two-section-8",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Үшбұрыштың екі бұрышы 48° және 67°. Үшінші бұрышын тап.",
+          "answers": [
+            "55°",
+            "65°",
+            "115°",
+            "75°"
+          ],
+          "correctIndex": 1,
+          "explanation": "Үшбұрыш бұрыштарының қосындысы 180°. 180°−48°−67°=65°.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, Angles and Triangles",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/9-3-use-properties-of-angles-triangles-and-the-pythagorean-theorem"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "65°. Үшбұрыш бұрыштарының қосындысы 180°. 180°−48°−67°=65°."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Үшбұрыш бұрыштары",
+          "learningObjective": "«Үшбұрыш бұрыштары» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Планиметрия"
+        },
+        {
+          "id": "mathematics-v2-02",
+          "subjectId": "mathematics",
+          "topicId": "variant-two-section-8",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тікбұрышты үшбұрыштың гипотенузасы 17 см, бір катеті 8 см. Екінші катеті қанша?",
+          "answers": [
+            "15 см",
+            "9 см",
+            "12 см",
+            "25 см"
+          ],
+          "correctIndex": 0,
+          "explanation": "Екінші катеттің квадраты 17²−8²=289−64=225. Оң түбірі 15.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, Angles and Triangles",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/9-3-use-properties-of-angles-triangles-and-the-pythagorean-theorem"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "15 см. Екінші катеттің квадраты 17²−8²=289−64=225. Оң түбірі 15."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Пифагор теоремасы",
+          "learningObjective": "«Пифагор теоремасы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Планиметрия"
+        },
+        {
+          "id": "mathematics-v2-03",
+          "subjectId": "mathematics",
+          "topicId": "variant-two-section-8",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Трапецияның табандары 6 см және 14 см, биіктігі 5 см. Ауданы қандай?",
+          "answers": [
+            "100 см²",
+            "70 см²",
+            "30 см²",
+            "50 см²"
+          ],
+          "correctIndex": 3,
+          "explanation": "Табандардың орташа мәнін биіктікке көбейтеміз: (6+14)·5/2=50 см².",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, Rectangles, Triangles, and Trapezoids",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "50 см². Табандардың орташа мәнін биіктікке көбейтеміз: (6+14)·5/2=50 см²."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Трапеция ауданы",
+          "learningObjective": "«Трапеция ауданы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Планиметрия"
+        },
+        {
+          "id": "mathematics-v2-04",
+          "subjectId": "mathematics",
+          "topicId": "variant-two-section-8",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Үшбұрыштың ауданы 42 см², таңдалған табаны 12 см. Осы табанға түсірілген биіктік қанша?",
+          "answers": [
+            "3,5 см",
+            "5 см",
+            "7 см",
+            "14 см"
+          ],
+          "correctIndex": 2,
+          "explanation": "S=bh/2, сондықтан h=2·42/12=7 см.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, Rectangles, Triangles, and Trapezoids",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "7 см. S=bh/2, сондықтан h=2·42/12=7 см."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Үшбұрыш ауданы",
+          "learningObjective": "«Үшбұрыш ауданы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Планиметрия"
+        },
+        {
+          "id": "mathematics-v2-14",
+          "subjectId": "mathematics",
+          "topicId": "variant-two-section-8",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ромбтың диагональдары бір-біріне перпендикуляр және қиылысқанда қақ бөлінеді. Диагональдары 10 см және 24 см болса, қабырғасы қанша?",
+          "answers": [
+            "13 см",
+            "17 см",
+            "12 см",
+            "26 см"
+          ],
+          "correctIndex": 0,
+          "explanation": "Жарты диагональдар 5 см және 12 см. Қабырға — сол катеттерден құралған тікбұрышты үшбұрыштың гипотенузасы: √169=13.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, Angles and Triangles",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/9-3-use-properties-of-angles-triangles-and-the-pythagorean-theorem"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "13 см. Жарты диагональдар 5 см және 12 см. Қабырға — сол катеттерден құралған тікбұрышты үшбұрыштың гипотенузасы: √169=13."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Диагональдар мен аудан",
+          "learningObjective": "«Диагональдар мен аудан» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Планиметрия"
+        },
+        {
+          "id": "mathematics-v2-16",
+          "subjectId": "mathematics",
+          "topicId": "variant-two-section-8",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ені 10 см, ұзындығы 15 см тіктөртбұрыштан табаны 6 см, биіктігі 8 см үшбұрыш кесіп алынды. Қалған аудан қанша?",
+          "answers": [
+            "102 см²",
+            "142 см²",
+            "126 см²",
+            "174 см²"
+          ],
+          "correctIndex": 2,
+          "explanation": "Тіктөртбұрыштың ауданы 150 см², қиылған үшбұрыштың ауданы 6·8/2=24 см². Айырмасы 126 см².",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, Rectangles, Triangles, and Trapezoids",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "126 см². Тіктөртбұрыштың ауданы 150 см², қиылған үшбұрыштың ауданы 6·8/2=24 см². Айырмасы 126 см²."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Құрамдас фигура",
+          "learningObjective": "«Құрамдас фигура» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Планиметрия"
+        }
+      ]
+    },
+    {
+      "id": "variant-two-section-9",
+      "title": "Стереометрия",
+      "questions": [
+        {
+          "id": "mathematics-v2-05",
+          "subjectId": "mathematics",
+          "topicId": "variant-two-section-9",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Өлшемдері 3 см, 4 см және 9 см тікбұрышты параллелепипедтің көлемін тап.",
+          "answers": [
+            "36 см³",
+            "108 см³",
+            "84 см³",
+            "16 см³"
+          ],
+          "correctIndex": 1,
+          "explanation": "Көлем үш өлшемнің көбейтіндісіне тең: 3·4·9=108 см³.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, Volume and Surface Area",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "108 см³. Көлем үш өлшемнің көбейтіндісіне тең: 3·4·9=108 см³."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Тікбұрышты параллелепипед",
+          "learningObjective": "«Тікбұрышты параллелепипед» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Стереометрия"
+        },
+        {
+          "id": "mathematics-v2-06",
+          "subjectId": "mathematics",
+          "topicId": "variant-two-section-9",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Табанының радиусы 4 см, биіктігі 3 см цилиндрдің көлемі қандай?",
+          "answers": [
+            "48π см³",
+            "12π см³",
+            "24π см³",
+            "16π см³"
+          ],
+          "correctIndex": 0,
+          "explanation": "Табан ауданы π·4²=16π. Биіктігіне көбейтсек, 48π см³ шығады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, Volume and Surface Area",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "48π см³. Табан ауданы π·4²=16π. Биіктігіне көбейтсек, 48π см³ шығады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Цилиндр көлемі",
+          "learningObjective": "«Цилиндр көлемі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Стереометрия"
+        },
+        {
+          "id": "mathematics-v2-13",
+          "subjectId": "mathematics",
+          "topicId": "variant-two-section-9",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Кубтың толық бетінің ауданы 150 см². Оның көлемі қандай?",
+          "answers": [
+            "150 см³",
+            "125 см³",
+            "216 см³",
+            "75 см³"
+          ],
+          "correctIndex": 1,
+          "explanation": "6a²=150 болғандықтан a²=25, қыры 5 см. Көлемі 5³=125 см³.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, Volume and Surface Area",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "125 см³. 6a²=150 болғандықтан a²=25, қыры 5 см. Көлемі 5³=125 см³."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Кубтың беті және көлемі",
+          "learningObjective": "«Кубтың беті және көлемі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Стереометрия"
+        },
+        {
+          "id": "mathematics-v2-18",
+          "subjectId": "mathematics",
+          "topicId": "variant-two-section-9",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Радиусы 3 см және биіктігі 8 см цилиндрдегі суды радиусы 6 см бос цилиндрге толық құйды. Жаңа су деңгейінің биіктігі қандай?",
+          "answers": [
+            "2 см",
+            "4 см",
+            "8 см",
+            "16 см"
+          ],
+          "correctIndex": 0,
+          "explanation": "Көлем сақталады. 9π·8=36π·h теңдігінен h=2 см.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, Volume and Surface Area",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "2 см. Көлем сақталады. 9π·8=36π·h теңдігінен h=2 см."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Екі дененің көлемдерін теңестіру",
+          "learningObjective": "«Екі дененің көлемдерін теңестіру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Стереометрия"
+        }
+      ]
+    },
+    {
+      "id": "variant-two-section-7",
+      "title": "Математикалық модельдеу мен талдау",
+      "questions": [
+        {
+          "id": "mathematics-v2-07",
+          "subjectId": "mathematics",
+          "topicId": "variant-two-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "f(x)=5/(x−7) формуласы қай нақты x мәнінде анықталмайды?",
+          "answers": [
+            "−7",
+            "0",
+            "5",
+            "7"
+          ],
+          "correctIndex": 3,
+          "explanation": "Бөлім нөлге тең болған x=7 функцияның анықталу облысына кірмейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e, Domain and Range",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/3-2-domain-and-range"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "7. Бөлім нөлге тең болған x=7 функцияның анықталу облысына кірмейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Бөлімдегі шектеу",
+          "learningObjective": "«Бөлімдегі шектеу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v2-08",
+          "subjectId": "mathematics",
+          "topicId": "variant-two-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "f(x)=√(x+4) функциясының нақты анықталу облысы қандай?",
+          "answers": [
+            "x>−4",
+            "x≤−4",
+            "x≥−4",
+            "Барлық нақты сан"
+          ],
+          "correctIndex": 2,
+          "explanation": "Түбір астындағы x+4 өрнегі теріс болмауы керек. x=−4 мәнінде түбір нөлге тең және анықталған.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e, Domain and Range",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/3-2-domain-and-range"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "x≥−4. Түбір астындағы x+4 өрнегі теріс болмауы керек. x=−4 мәнінде түбір нөлге тең және анықталған."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Квадрат түбірдің облысы",
+          "learningObjective": "«Квадрат түбірдің облысы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v2-09",
+          "subjectId": "mathematics",
+          "topicId": "variant-two-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "f(x)=2x+3 және g(x)=x−4. f(g(6)) мәнін тап.",
+          "answers": [
+            "11",
+            "7",
+            "14",
+            "5"
+          ],
+          "correctIndex": 1,
+          "explanation": "Алдымен g(6)=2, одан кейін f(2)=2·2+3=7.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e, Composition of Functions",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/3-4-composition-of-functions"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "7. Алдымен g(6)=2, одан кейін f(2)=2·2+3=7."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Функцияларды тізбектей қолдану",
+          "learningObjective": "«Функцияларды тізбектей қолдану» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v2-10",
+          "subjectId": "mathematics",
+          "topicId": "variant-two-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "y=(x−3)²+5 параболасының төбесін тап.",
+          "answers": [
+            "(3; 5)",
+            "(−3; 5)",
+            "(5; 3)",
+            "(3; −5)"
+          ],
+          "correctIndex": 0,
+          "explanation": "y=(x−h)²+k түрінің төбесі (h;k). Мұнда h=3, k=5.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e, Polynomial Functions",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "(3; 5). y=(x−h)²+k түрінің төбесі (h;k). Мұнда h=3, k=5."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Параболаның төбесі",
+          "learningObjective": "«Параболаның төбесі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v2-15",
+          "subjectId": "mathematics",
+          "topicId": "variant-two-section-7",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "f(x)=3x−2, g(x)=x²+1. g(f(x)) өрнегін таңда.",
+          "answers": [
+            "3x²+1",
+            "9x²−12x+4",
+            "9x²+12x+5",
+            "9x²−12x+5"
+          ],
+          "correctIndex": 3,
+          "explanation": "g функциясының аргументіне 3x−2 қоямыз: (3x−2)²+1=9x²−12x+5.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e, Composition of Functions",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/3-4-composition-of-functions"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "9x²−12x+5. g функциясының аргументіне 3x−2 қоямыз: (3x−2)²+1=9x²−12x+5."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Композицияның формуласы",
+          "learningObjective": "«Композицияның формуласы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v2-17",
+          "subjectId": "mathematics",
+          "topicId": "variant-two-section-7",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "f(t)=√(t−1), g(x)=9−x². f(g(x)) қай нақты x мәндерінде анықталған?",
+          "answers": [
+            "[−3; 3]",
+            "[−2√2; 2√2]",
+            "(−2√2; 2√2)",
+            "[1; 9]"
+          ],
+          "correctIndex": 1,
+          "explanation": "f(g(x))=√(8−x²). Түбір астындағы өрнек теріс болмауы үшін x²≤8, оның шеттері де жарайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e, Composition of Functions",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/3-4-composition-of-functions"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "[−2√2; 2√2]. f(g(x))=√(8−x²). Түбір астындағы өрнек теріс болмауы үшін x²≤8, оның шеттері де жарайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Композицияның анықталу облысы",
+          "learningObjective": "«Композицияның анықталу облысы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v2-20",
+          "subjectId": "mathematics",
+          "topicId": "variant-two-section-7",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тіктөртбұрыштың периметрі 36 см. Қабырғалары оң нақты сандар болса, ең үлкен ауданы қанша?",
+          "answers": [
+            "72 см²",
+            "90 см²",
+            "81 см²",
+            "64 см²"
+          ],
+          "correctIndex": 2,
+          "explanation": "Бір қабырға x болса, екіншісі 18−x. Аудан x(18−x)=81−(x−9)². x=9 кезінде максимум 81 см².",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e, Polynomial Functions",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "81 см². Бір қабырға x болса, екіншісі 18−x. Аудан x(18−x)=81−(x−9)². x=9 кезінде максимум 81 см²."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Квадрат функцияны оңтайландыру",
+          "learningObjective": "«Квадрат функцияны оңтайландыру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        }
+      ]
+    },
+    {
+      "id": "variant-two-section-3",
+      "title": "Теңдеулер жүйесі",
+      "questions": [
+        {
+          "id": "mathematics-v2-11",
+          "subjectId": "mathematics",
+          "topicId": "variant-two-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "x+y=14 және 2x−y=4 жүйесінің шешімін тап.",
+          "answers": [
+            "(8; 6)",
+            "(4; 10)",
+            "(9; 5)",
+            "(6; 8)"
+          ],
+          "correctIndex": 3,
+          "explanation": "Екі теңдеуді қосқанда 3x=18, демек x=6. Бірінші теңдеуден y=8.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e, Systems and Inequalities",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/11-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "(6; 8). Екі теңдеуді қосқанда 3x=18, демек x=6. Бірінші теңдеуден y=8."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Сызықтық теңдеулер жүйесі",
+          "learningObjective": "«Сызықтық теңдеулер жүйесі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Теңдеулер жүйесі"
+        },
+        {
+          "id": "mathematics-v2-19",
+          "subjectId": "mathematics",
+          "topicId": "variant-two-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бірінші күні 3 ересек және 2 бала билеті 6200 теңге, екінші күні 2 ересек және 5 бала билеті 7800 теңге болды. Бағалар екі күнде бірдей. Бала билеті қанша?",
+          "answers": [
+            "1200 теңге",
+            "1400 теңге",
+            "1600 теңге",
+            "1000 теңге"
+          ],
+          "correctIndex": 3,
+          "explanation": "3a+2b=6200 және 2a+5b=7800. Біріншіні 2-ге, екіншіні 3-ке көбейтсек, айырмасынан 11b=11000, демек b=1000.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e, Systems and Inequalities",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/11-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "1000 теңге. 3a+2b=6200 және 2a+5b=7800. Біріншіні 2-ге, екіншіні 3-ке көбейтсек, айырмасынан 11b=11000, демек b=1000."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Мәтін бойынша жүйе құру",
+          "learningObjective": "«Мәтін бойынша жүйе құру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Теңдеулер жүйесі"
+        }
+      ]
+    },
+    {
+      "id": "variant-two-section-5",
+      "title": "Теңсіздіктер жүйесі",
+      "questions": [
+        {
+          "id": "mathematics-v2-12",
+          "subjectId": "mathematics",
+          "topicId": "variant-two-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2x−1≥5 және 3x+2<17 теңсіздіктер жүйесінің шешімі қандай?",
+          "answers": [
+            "[3; 5]",
+            "(3; 5)",
+            "[3; 5)",
+            "[5; +∞)"
+          ],
+          "correctIndex": 2,
+          "explanation": "Бірінші шарт x≥3, екіншісі x<5. Екеуі бір уақытта орындалатын аралық [3; 5).",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e, Systems and Inequalities",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/11-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "[3; 5). Бірінші шарт x≥3, екіншісі x<5. Екеуі бір уақытта орындалатын аралық [3; 5)."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Теңсіздіктер қиылысуы",
+          "learningObjective": "«Теңсіздіктер қиылысуы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Теңсіздіктер жүйесі"
+        }
+      ]
     }
   ]
 }
