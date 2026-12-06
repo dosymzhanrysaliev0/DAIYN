@@ -101,6 +101,758 @@
           "license": "unresolved"
         }
       ]
+    },
+    {
+      "id": "variant-one-section-1",
+      "title": "Орфографические нормы",
+      "questions": [
+        {
+          "id": "russian-language-v1-01",
+          "subjectId": "russian-language",
+          "topicId": "variant-one-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Выберите нормативную запись словосочетания.",
+          "answers": [
+            "незаметил вывеску",
+            "не заметил вывеску",
+            "не-заметил вывеску",
+            "не заме тил вывеску"
+          ],
+          "correctIndex": 1,
+          "explanation": "Глагол заметить употребляется без не, поэтому отрицательная частица пишется отдельно.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, НЕ с глаголами и деепричастиями",
+            "url": "https://gramota.ru/uchebnik/pravila/ne-s-glagolami-i-deeprichastiyami"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "не заметил вывеску. Глагол заметить употребляется без не, поэтому отрицательная частица пишется отдельно."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "НЕ с глаголом",
+          "learningObjective": "Применить и объяснить понятие «НЕ с глаголом» на примере.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v1-02",
+          "subjectId": "russian-language",
+          "topicId": "variant-one-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "В каком слове вставляется А: ч…шка?",
+          "answers": [
+            "чашка",
+            "чяшка",
+            "чьшка",
+            "чешка"
+          ],
+          "correctIndex": 0,
+          "explanation": "После ч в сочетании ча пишется а.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, гласные после шипящих и ц",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/glasnye-posle-shipyashchikh-i-ts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "чашка. После ч в сочетании ча пишется а."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Сочетания ЧА и ЩА",
+          "learningObjective": "Применить и объяснить понятие «Сочетания ЧА и ЩА» на примере.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v1-03",
+          "subjectId": "russian-language",
+          "topicId": "variant-one-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Как правильно написать название животного?",
+          "answers": [
+            "жыраф",
+            "жераф",
+            "жъраф",
+            "жираф"
+          ],
+          "correctIndex": 3,
+          "explanation": "В сочетании жи после ж пишется и.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, гласные после шипящих и ц",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/glasnye-posle-shipyashchikh-i-ts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "жираф. В сочетании жи после ж пишется и."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Сочетания ЖИ и ШИ",
+          "learningObjective": "Применить и объяснить понятие «Сочетания ЖИ и ШИ» на примере.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v1-04",
+          "subjectId": "russian-language",
+          "topicId": "variant-one-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Выберите правильную запись вопроса.",
+          "answers": [
+            "Виделили вы маяк?",
+            "Видели-ли вы маяк?",
+            "Видели ли вы маяк?",
+            "Ви де ли вы маяк?"
+          ],
+          "correctIndex": 2,
+          "explanation": "Вопросительная частица ли пишется отдельно от предыдущего слова.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, частицы",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/sochetaniya-s-chastitsami"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Видели ли вы маяк?. Вопросительная частица ли пишется отдельно от предыдущего слова."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Частица ли",
+          "learningObjective": "Применить и объяснить понятие «Частица ли» на примере.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v1-05",
+          "subjectId": "russian-language",
+          "topicId": "variant-one-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Выберите правильную запись пожелания.",
+          "answers": [
+            "Я-бы остался подольше.",
+            "Я бы остался подольше.",
+            "Ябы остался подольше.",
+            "Я быостался подольше."
+          ],
+          "correctIndex": 1,
+          "explanation": "Формообразующая частица бы пишется отдельно.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, частицы",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/sochetaniya-s-chastitsami"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Я бы остался подольше.. Формообразующая частица бы пишется отдельно."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Частица бы",
+          "learningObjective": "Применить и объяснить понятие «Частица бы» на примере.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v1-09",
+          "subjectId": "russian-language",
+          "topicId": "variant-one-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "В каком варианте правильно написан глагол со значением «испытывать негодование»?",
+          "answers": [
+            "не годовать",
+            "негодовать",
+            "не-годовать",
+            "него довать"
+          ],
+          "correctIndex": 1,
+          "explanation": "Глагол негодовать в современном русском языке без не в этом значении не употребляется и пишется слитно.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, НЕ с глаголами и деепричастиями",
+            "url": "https://gramota.ru/uchebnik/pravila/ne-s-glagolami-i-deeprichastiyami"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "негодовать. Глагол негодовать в современном русском языке без не в этом значении не употребляется и пишется слитно."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Глагол без НЕ не употребляется",
+          "learningObjective": "Применить и объяснить понятие «Глагол без НЕ не употребляется» на примере.",
+          "officialSection": "Орфографические нормы"
+        }
+      ]
+    },
+    {
+      "id": "variant-one-section-2",
+      "title": "Грамматические и пунктуационные нормы",
+      "questions": [
+        {
+          "id": "russian-language-v1-06",
+          "subjectId": "russian-language",
+          "topicId": "variant-one-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Нужна ли запятая в предложении «Лена взяла блокнот и карандаш»?",
+          "answers": [
+            "Нет: одиночное и соединяет однородные дополнения.",
+            "Да: и соединяет две грамматические основы.",
+            "Да: карандаш — обращение.",
+            "Да: блокнот — вводное слово."
+          ],
+          "correctIndex": 0,
+          "explanation": "У сказуемого взяла два однородных дополнения, соединённых одиночным союзом и.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, однородные члены предложения",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/znaki-prepinaniya-pri-odnorodnykh-chlenakh-predlozheniya"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Нет: одиночное и соединяет однородные дополнения.. У сказуемого взяла два однородных дополнения, соединённых одиночным союзом и."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Одиночный союз",
+          "learningObjective": "Применить и объяснить понятие «Одиночный союз» на примере.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v1-07",
+          "subjectId": "russian-language",
+          "topicId": "variant-one-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Как выделить вводное слово в предложении «К счастью мы успели на автобус»?",
+          "answers": [
+            "К счастью мы, успели на автобус.",
+            "К счастью мы успели, на автобус.",
+            "К счастью мы успели на автобус.",
+            "К счастью, мы успели на автобус."
+          ],
+          "correctIndex": 3,
+          "explanation": "К счастью передаёт оценку говорящего и в начале предложения отделяется запятой.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, вводные слова",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/znaki-prepinaniya-pri-vvodnykh-slovakh-sochetaniyakh-slov-i-predlozheniyakh"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "К счастью, мы успели на автобус.. К счастью передаёт оценку говорящего и в начале предложения отделяется запятой."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Вводное слово",
+          "learningObjective": "Применить и объяснить понятие «Вводное слово» на примере.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v1-08",
+          "subjectId": "russian-language",
+          "topicId": "variant-one-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Где нужна запятая в предложении «Я позвоню когда вернусь домой»?",
+          "answers": [
+            "После «когда»",
+            "После «вернусь»",
+            "Перед «когда»",
+            "После «я»"
+          ],
+          "correctIndex": 2,
+          "explanation": "Когда вернусь домой — придаточное времени. Его отделяют от главной части.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, сложноподчинённое предложение",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/znaki-prepinaniya-v-slozhnopodchinennom-predlozhenii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Перед «когда». Когда вернусь домой — придаточное времени. Его отделяют от главной части."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Граница придаточного",
+          "learningObjective": "Применить и объяснить понятие «Граница придаточного» на примере.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v1-10",
+          "subjectId": "russian-language",
+          "topicId": "variant-one-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Как правильно расставить знаки: «Услышав звонок ребята вышли в коридор»?",
+          "answers": [
+            "Услышав звонок, ребята вышли в коридор.",
+            "Услышав, звонок ребята вышли в коридор.",
+            "Услышав звонок ребята, вышли в коридор.",
+            "Услышав звонок ребята вышли, в коридор."
+          ],
+          "correctIndex": 0,
+          "explanation": "Деепричастие услышав вместе с зависимым словом звонок образует оборот. Запятая нужна после оборота.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, обстоятельственные обороты",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoj-orfografii-i-punktuacii/zapyatye-pri-obstoyatelstvennyh-oborotah"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Услышав звонок, ребята вышли в коридор.. Деепричастие услышав вместе с зависимым словом звонок образует оборот. Запятая нужна после оборота."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Начальный деепричастный оборот",
+          "learningObjective": "Применить и объяснить понятие «Начальный деепричастный оборот» на примере.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v1-11",
+          "subjectId": "russian-language",
+          "topicId": "variant-one-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Выберите нормативный вариант.",
+          "answers": [
+            "Стол накрытый белой скатертью стоял у окна.",
+            "Стол, накрытый белой скатертью стоял у окна.",
+            "Стол накрытый, белой скатертью стоял у окна.",
+            "Стол, накрытый белой скатертью, стоял у окна."
+          ],
+          "correctIndex": 3,
+          "explanation": "Распространённое согласованное определение после определяемого существительного обособляется с двух сторон.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, обособленные согласованные определения",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/znaki-prepinaniya-pri-obosoblennykh-soglasovannykh-opredeleniyakh"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Стол, накрытый белой скатертью, стоял у окна.. Распространённое согласованное определение после определяемого существительного обособляется с двух сторон."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Определение после существительного",
+          "learningObjective": "Применить и объяснить понятие «Определение после существительного» на примере.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v1-12",
+          "subjectId": "russian-language",
+          "topicId": "variant-one-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Какой знак нужен после слова «всё» в предложении «Для похода взяли всё… фонарь, карту и компас»?",
+          "answers": [
+            "Запятая",
+            "Точка с запятой",
+            "Двоеточие",
+            "Никакой знак"
+          ],
+          "correctIndex": 2,
+          "explanation": "После обобщающего слова перед поясняющим перечислением ставится двоеточие.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, однородные члены предложения",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/znaki-prepinaniya-pri-odnorodnykh-chlenakh-predlozheniya"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Двоеточие. После обобщающего слова перед поясняющим перечислением ставится двоеточие."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Обобщающее слово",
+          "learningObjective": "Применить и объяснить понятие «Обобщающее слово» на примере.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v1-13",
+          "subjectId": "russian-language",
+          "topicId": "variant-one-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Как оформить уточнение, если «возле каменной арки» указывает точное место внутри парка?",
+          "answers": [
+            "В парке возле, каменной арки стояла скамейка.",
+            "В парке, возле каменной арки, стояла скамейка.",
+            "В парке возле каменной арки, стояла скамейка.",
+            "В парке, возле каменной арки стояла скамейка."
+          ],
+          "correctIndex": 1,
+          "explanation": "Уточнение сужает значение общего обстоятельства места и обособляется с обеих сторон.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, уточняющие члены",
+            "url": "https://gramota.ru/uchebnik/pravila/utochnyayushchie-chleny-predlozheniya"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "В парке, возле каменной арки, стояла скамейка.. Уточнение сужает значение общего обстоятельства места и обособляется с обеих сторон."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Уточнение места",
+          "learningObjective": "Применить и объяснить понятие «Уточнение места» на примере.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v1-14",
+          "subjectId": "russian-language",
+          "topicId": "variant-one-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Замените цифры словами: «Мы подошли к 215 участникам».",
+          "answers": [
+            "к двумстам пятнадцати участникам",
+            "к двести пятнадцати участникам",
+            "к двухсот пятнадцати участникам",
+            "к двумстами пятнадцатью участникам"
+          ],
+          "correctIndex": 0,
+          "explanation": "После предлога к нужен дательный падеж, в составном количественном числительном склоняются оба слова.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, имя числительное",
+            "url": "https://gramota.ru/biblioteka/spravochniki/imya-chislitelnoe"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "к двумстам пятнадцати участникам. После предлога к нужен дательный падеж, в составном количественном числительном склоняются оба слова."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Составное количественное числительное",
+          "learningObjective": "Применить и объяснить понятие «Составное количественное числительное» на примере.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v1-15",
+          "subjectId": "russian-language",
+          "topicId": "variant-one-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "В каком предложении «вероятно» является сказуемым и не требует обособления?",
+          "answers": [
+            "Вероятно, встречу перенесут.",
+            "Встречу, вероятно, перенесут.",
+            "Они, вероятно, уже приехали.",
+            "Такое совпадение вполне вероятно."
+          ],
+          "correctIndex": 3,
+          "explanation": "В первой фразе вероятно сообщает признак подлежащего совпадение и входит в грамматическую основу.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, вводные слова",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/znaki-prepinaniya-pri-vvodnykh-slovakh-sochetaniyakh-slov-i-predlozheniyakh"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Такое совпадение вполне вероятно.. В первой фразе вероятно сообщает признак подлежащего совпадение и входит в грамматическую основу."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Член предложения или вводное слово",
+          "learningObjective": "Применить и объяснить понятие «Член предложения или вводное слово» на примере.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v1-16",
+          "subjectId": "russian-language",
+          "topicId": "variant-one-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Выберите правильную пунктуацию при придаточном определительном.",
+          "answers": [
+            "Тропа которая вела к реке, заросла травой.",
+            "Тропа, которая вела к реке заросла травой.",
+            "Тропа, которая вела к реке, заросла травой.",
+            "Тропа, которая вела, к реке заросла травой."
+          ],
+          "correctIndex": 2,
+          "explanation": "Придаточное которая вела к реке разрывает главную часть и выделяется двумя запятыми.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, сложноподчинённое предложение",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/znaki-prepinaniya-v-slozhnopodchinennom-predlozhenii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тропа, которая вела к реке, заросла травой.. Придаточное которая вела к реке разрывает главную часть и выделяется двумя запятыми."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Придаточное в середине",
+          "learningObjective": "Применить и объяснить понятие «Придаточное в середине» на примере.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v1-17",
+          "subjectId": "russian-language",
+          "topicId": "variant-one-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Какой вариант нормативно связывает добавочное действие с исполнителем основного?",
+          "answers": [
+            "Подойдя к окну, мне стала видна река.",
+            "Подойдя к окну, я увидел реку.",
+            "Подойдя к окну, река показалась ближе.",
+            "Подойдя к окну, зашумел ветер."
+          ],
+          "correctIndex": 1,
+          "explanation": "К окну подошёл тот же человек, который увидел реку. Остальные варианты грамматически относят оборот к другому исполнителю или не называют его подлежащим.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, обстоятельственные обороты",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoj-orfografii-i-punktuacii/zapyatye-pri-obstoyatelstvennyh-oborotah"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Подойдя к окну, я увидел реку.. К окну подошёл тот же человек, который увидел реку. Остальные варианты грамматически относят оборот к другому исполнителю или не называют его подлежащим."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Общий исполнитель действия",
+          "learningObjective": "Применить и объяснить понятие «Общий исполнитель действия» на примере.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v1-18",
+          "subjectId": "russian-language",
+          "topicId": "variant-one-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Укажите верное оформление определения в предложении о бегуне.",
+          "answers": [
+            "Уставший после забега, он медленно поднялся по лестнице.",
+            "Уставший после забега он медленно поднялся по лестнице.",
+            "Уставший, после забега он медленно поднялся по лестнице.",
+            "Уставший после, забега он медленно поднялся по лестнице."
+          ],
+          "correctIndex": 0,
+          "explanation": "Определение уставший после забега относится к личному местоимению он и обособляется независимо от позиции.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, обособленные согласованные определения",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/znaki-prepinaniya-pri-obosoblennykh-soglasovannykh-opredeleniyakh"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Уставший после забега, он медленно поднялся по лестнице.. Определение уставший после забега относится к личному местоимению он и обособляется независимо от позиции."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Определение при личном местоимении",
+          "learningObjective": "Применить и объяснить понятие «Определение при личном местоимении» на примере.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v1-19",
+          "subjectId": "russian-language",
+          "topicId": "variant-one-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Выберите пунктуацию в предложении с двумя однородными придаточными.",
+          "answers": [
+            "Я уточнил когда начинается встреча, и где нас будут ждать.",
+            "Я уточнил, когда начинается встреча, и где нас будут ждать.",
+            "Я уточнил когда начинается встреча и где нас будут ждать.",
+            "Я уточнил, когда начинается встреча и где нас будут ждать."
+          ],
+          "correctIndex": 3,
+          "explanation": "Оба придаточных зависят от уточнил и соединены одиночным и. Запятая нужна только между главным предложением и группой придаточных.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, сложноподчинённое предложение",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/znaki-prepinaniya-v-slozhnopodchinennom-predlozhenii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Я уточнил, когда начинается встреча и где нас будут ждать.. Оба придаточных зависят от уточнил и соединены одиночным и. Запятая нужна только между главным предложением и группой придаточных."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Однородные придаточные",
+          "learningObjective": "Применить и объяснить понятие «Однородные придаточные» на примере.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v1-20",
+          "subjectId": "russian-language",
+          "topicId": "variant-one-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Как оформить перечень, после которого основное предложение продолжается?",
+          "answers": [
+            "Всё вокруг, дорожки, скамейки и крыши, покрылось инеем.",
+            "Всё вокруг — дорожки, скамейки и крыши: покрылось инеем.",
+            "Всё вокруг: дорожки, скамейки и крыши — покрылось инеем.",
+            "Всё вокруг: дорожки, скамейки и крыши, покрылось инеем."
+          ],
+          "correctIndex": 2,
+          "explanation": "Двоеточие открывает перечисление после обобщающего слова, а тире закрывает его перед продолжением предложения.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, однородные члены предложения",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/znaki-prepinaniya-pri-odnorodnykh-chlenakh-predlozheniya"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Всё вокруг: дорожки, скамейки и крыши — покрылось инеем.. Двоеточие открывает перечисление после обобщающего слова, а тире закрывает его перед продолжением предложения."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Перечень внутри предложения",
+          "learningObjective": "Применить и объяснить понятие «Перечень внутри предложения» на примере.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        }
+      ]
     }
   ]
 }

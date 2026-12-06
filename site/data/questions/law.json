@@ -101,6 +101,782 @@
           "license": "unresolved"
         }
       ]
+    },
+    {
+      "id": "variant-one-section-1",
+      "title": "Мемлекет және құқық",
+      "questions": [
+        {
+          "id": "law-v1-01",
+          "subjectId": "law",
+          "topicId": "variant-one-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстан Республикасының мемлекеттік тілі қай тіл?",
+          "answers": [
+            "Орыс тілі",
+            "Қазақ тілі",
+            "Ағылшын тілі",
+            "Француз тілі"
+          ],
+          "correctIndex": 1,
+          "explanation": "Конституцияның 9-бабында мемлекеттік тіл қазақ тілі екені белгіленген.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының 2026 жылғы Конституциясы",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қазақ тілі. Конституцияның 9-бабында мемлекеттік тіл қазақ тілі екені белгіленген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Мемлекеттік тіл",
+          "learningObjective": "«Мемлекеттік тіл» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Мемлекет және құқық"
+        },
+        {
+          "id": "law-v1-02",
+          "subjectId": "law",
+          "topicId": "variant-one-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстанның мемлекеттік құрылым нысаны қандай?",
+          "answers": [
+            "Унитарлы мемлекет",
+            "Федерация",
+            "Конфедерация",
+            "Абсолюттік монархия"
+          ],
+          "correctIndex": 0,
+          "explanation": "Конституцияның 2-бабы Қазақстанды унитарлы мемлекет деп белгілейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының 2026 жылғы Конституциясы",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Унитарлы мемлекет. Конституцияның 2-бабы Қазақстанды унитарлы мемлекет деп белгілейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Мемлекеттік құрылым",
+          "learningObjective": "«Мемлекеттік құрылым» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Мемлекет және құқық"
+        },
+        {
+          "id": "law-v1-03",
+          "subjectId": "law",
+          "topicId": "variant-one-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстанда мемлекеттік биліктің бастауы кім?",
+          "answers": [
+            "Конституциялық Сот",
+            "Үкімет",
+            "Орталық сайлау комиссиясы",
+            "Қазақстан халқы"
+          ],
+          "correctIndex": 3,
+          "explanation": "4-бап бойынша мемлекеттік билік халықтан бастау алады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының 2026 жылғы Конституциясы",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қазақстан халқы. 4-бап бойынша мемлекеттік билік халықтан бастау алады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Билік бастауы",
+          "learningObjective": "«Билік бастауы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Мемлекет және құқық"
+        },
+        {
+          "id": "law-v1-04",
+          "subjectId": "law",
+          "topicId": "variant-one-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстандағы ең жоғары заңды күші бар актіні таңда.",
+          "answers": [
+            "Үкімет қаулысы",
+            "Министрлік бұйрығы",
+            "Конституция",
+            "Әкімдік қаулысы"
+          ],
+          "correctIndex": 2,
+          "explanation": "Конституцияның 5-бабы оның ең жоғары заңды күшін бекітеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының 2026 жылғы Конституциясы",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Конституция. Конституцияның 5-бабы оның ең жоғары заңды күшін бекітеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Құқықтық актілер иерархиясы",
+          "learningObjective": "«Құқықтық актілер иерархиясы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Мемлекет және құқық"
+        },
+        {
+          "id": "law-v1-09",
+          "subjectId": "law",
+          "topicId": "variant-one-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Конституцияның 1-бабында мемлекеттің ең жоғары құндылығы ретінде не аталады?",
+          "answers": [
+            "Мемлекеттік органның мүлкі",
+            "Адам, оның өмірі, құқықтары мен бостандықтары",
+            "Мемлекеттік шекараның ұзындығы",
+            "Экономиканың бір саласы"
+          ],
+          "correctIndex": 1,
+          "explanation": "1-бап мемлекет үшін адамның және оның құқықтарының ең жоғары құндылық екенін бекітеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының 2026 жылғы Конституциясы",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Адам, оның өмірі, құқықтары мен бостандықтары. 1-бап мемлекет үшін адамның және оның құқықтарының ең жоғары құндылық екенін бекітеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Мемлекеттің құндылығы",
+          "learningObjective": "«Мемлекеттің құндылығы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Мемлекет және құқық"
+        },
+        {
+          "id": "law-v1-11",
+          "subjectId": "law",
+          "topicId": "variant-one-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Халық мемлекеттік мәселе бойынша өзі тікелей дауыс берді. Осы тәсіл қалай аталады?",
+          "answers": [
+            "Атқарушы органның бұйрығы",
+            "Соттың қорытындысы",
+            "Депутаттың сауалы",
+            "Жалпыхалықтық референдум"
+          ],
+          "correctIndex": 3,
+          "explanation": "4-бап референдум мен еркін сайлауды халық билігін тікелей жүзеге асыру тәсілдері ретінде атайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының 2026 жылғы Конституциясы",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жалпыхалықтық референдум. 4-бап референдум мен еркін сайлауды халық билігін тікелей жүзеге асыру тәсілдері ретінде атайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Билікті тікелей жүзеге асыру",
+          "learningObjective": "«Билікті тікелей жүзеге асыру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Мемлекет және құқық"
+        },
+        {
+          "id": "law-v1-12",
+          "subjectId": "law",
+          "topicId": "variant-one-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Заң шығарушы, атқарушы және сот тармақтарына бөлінудің Конституцияға сай түсіндірмесін таңда.",
+          "answers": [
+            "Тармақтардың біреуі ғана мемлекеттік билікке жатады",
+            "Әр тармақ жеке егемен мемлекет саналады",
+            "Мемлекеттік билік біртұтас, тармақтары бөлініп, өзара іс-қимыл жасайды",
+            "Сот тармағы атқарушы тармақтың бөлімі саналады"
+          ],
+          "correctIndex": 2,
+          "explanation": "4-бап мемлекеттік биліктің біртұтастығы мен тармақтардың бөлінуін бірге бекітеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының 2026 жылғы Конституциясы",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Мемлекеттік билік біртұтас, тармақтары бөлініп, өзара іс-қимыл жасайды. 4-бап мемлекеттік биліктің біртұтастығы мен тармақтардың бөлінуін бірге бекітеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Билік тармақтары",
+          "learningObjective": "«Билік тармақтары» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Мемлекет және құқық"
+        }
+      ]
+    },
+    {
+      "id": "variant-one-section-2",
+      "title": "Жария құқық",
+      "questions": [
+        {
+          "id": "law-v1-05",
+          "subjectId": "law",
+          "topicId": "variant-one-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Еңбек саласында Конституция әр адамға қандай таңдауға құқық береді?",
+          "answers": [
+            "Кез келген қызметке конкурссыз тағайындалуға",
+            "Қызмет пен кәсіп түрін таңдауға",
+            "Өзге адамға кәсіп таңдауға",
+            "Жұмыс берушіні заңнан босатуға"
+          ],
+          "correctIndex": 1,
+          "explanation": "27-бап әр адамға қызмет пен кәсіп түрін еркін таңдауға құқық береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының 2026 жылғы Конституциясы",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қызмет пен кәсіп түрін таңдауға. 27-бап әр адамға қызмет пен кәсіп түрін еркін таңдауға құқық береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Кәсіп таңдау",
+          "learningObjective": "«Кәсіп таңдау» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Жария құқық"
+        },
+        {
+          "id": "law-v1-13",
+          "subjectId": "law",
+          "topicId": "variant-one-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тұрғын үйді қарап-тексеру үшін Конституция қандай алғышартты талап етеді?",
+          "answers": [
+            "Көршінің бір ғана ауызша шағымын",
+            "Заңда белгіленген жағдай мен тәртіптің сақталуын",
+            "Тұрғын үй суретінің жариялануын",
+            "Тексерушінің жеке қалауын"
+          ],
+          "correctIndex": 1,
+          "explanation": "28-бап тұрғын үйге кіруге, оны қарап-тексеруге немесе тінтуге заңда көзделген жағдайда және тәртіппен жол береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының 2026 жылғы Конституциясы",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Заңда белгіленген жағдай мен тәртіптің сақталуын. 28-бап тұрғын үйге кіруге, оны қарап-тексеруге немесе тінтуге заңда көзделген жағдайда және тәртіппен жол береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Тұрғын үйге қол сұқпау",
+          "learningObjective": "«Тұрғын үйге қол сұқпау» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Жария құқық"
+        },
+        {
+          "id": "law-v1-15",
+          "subjectId": "law",
+          "topicId": "variant-one-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жеке цифрлық хабарламалардың құпиясын шектеу қай кезде мүмкін?",
+          "answers": [
+            "Хабарламаны жіберушінің жасы белгісіз болса",
+            "Мекеменің ауызша қалауы бойынша",
+            "Хабарлама қысқа болса",
+            "Заңда көрсетілген жағдайда және тәртіппен"
+          ],
+          "correctIndex": 3,
+          "explanation": "21-бап цифрлық хабарламалар құпиясын қорғайды әрі шектеудің жағдайы мен тәртібін заңға байланыстырады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының 2026 жылғы Конституциясы",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Заңда көрсетілген жағдайда және тәртіппен. 21-бап цифрлық хабарламалар құпиясын қорғайды әрі шектеудің жағдайы мен тәртібін заңға байланыстырады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Хабарлама құпиясы",
+          "learningObjective": "«Хабарлама құпиясы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Жария құқық"
+        }
+      ]
+    },
+    {
+      "id": "variant-one-section-3",
+      "title": "Жеке құқық",
+      "questions": [
+        {
+          "id": "law-v1-06",
+          "subjectId": "law",
+          "topicId": "variant-one-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ғылыми немесе көркем туындыға қатысты Конституция қандай құқықтық кепілдікті атайды?",
+          "answers": [
+            "Зияткерлік меншік заңмен қорғалады",
+            "Әр туындының бағасын сот бекітеді",
+            "Барлық туынды мемлекеттік меншікке өтеді",
+            "Жаңа туынды жасауға әкімдік рұқсат береді"
+          ],
+          "correctIndex": 0,
+          "explanation": "23-бап зияткерлік меншіктің заңмен қорғалатынын белгілейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының 2026 жылғы Конституциясы",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Зияткерлік меншік заңмен қорғалады. 23-бап зияткерлік меншіктің заңмен қорғалатынын белгілейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Зияткерлік меншік",
+          "learningObjective": "«Зияткерлік меншік» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Жеке құқық"
+        },
+        {
+          "id": "law-v1-08",
+          "subjectId": "law",
+          "topicId": "variant-one-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Конституцияда жеке меншікпен қатар қандай мүліктік құқыққа кепілдік беріледі?",
+          "answers": [
+            "Басқа адамның мүлкін рұқсатсыз сатуға",
+            "Кез келген мүлікті өтеусіз алуға",
+            "Мұрагерлік құқыққа",
+            "Сот шешімінсіз мүлікті тәркілеуге"
+          ],
+          "correctIndex": 2,
+          "explanation": "29-бап жеке меншік пен мұрагерлік құқықтың заңмен қорғалуын бекітеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының 2026 жылғы Конституциясы",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Мұрагерлік құқыққа. 29-бап жеке меншік пен мұрагерлік құқықтың заңмен қорғалуын бекітеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Мұрагерлік",
+          "learningObjective": "«Мұрагерлік» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Жеке құқық"
+        },
+        {
+          "id": "law-v1-14",
+          "subjectId": "law",
+          "topicId": "variant-one-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Мемлекет мұқтажы үшін мүлікті мәжбүрлеп иеліктен шығаруға заңда көзделген айрықша жағдай туындады. Конституция қандай өтем талап етеді?",
+          "answers": [
+            "Мүліктің тең құнын өтеуді",
+            "Өтемді меншік иесінің жасына қарай белгілеуді",
+            "Құнын өтемей алуды",
+            "Кез келген мөлшердегі сыйлық беруді"
+          ],
+          "correctIndex": 0,
+          "explanation": "29-бап мемлекет мұқтажы үшін айрықша жағдайда иеліктен шығару кезінде мүліктің тең құны өтелуге тиіс екенін көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының 2026 жылғы Конституциясы",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Мүліктің тең құнын өтеуді. 29-бап мемлекет мұқтажы үшін айрықша жағдайда иеліктен шығару кезінде мүліктің тең құны өтелуге тиіс екенін көрсетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Мемлекет мұқтажы және мүлік",
+          "learningObjective": "«Мемлекет мұқтажы және мүлік» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Жеке құқық"
+        }
+      ]
+    },
+    {
+      "id": "variant-one-section-4",
+      "title": "Іс жүргізу құқығының негіздері",
+      "questions": [
+        {
+          "id": "law-v1-07",
+          "subjectId": "law",
+          "topicId": "variant-one-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Әр адам өз құқықтары мен бостандықтарын қандай жолмен қорғай алады?",
+          "answers": [
+            "Тек жұмыс беруші арқылы",
+            "Тек қоғамдық ұйымның шешімімен",
+            "Тек статистика органы арқылы",
+            "Сот арқылы"
+          ],
+          "correctIndex": 3,
+          "explanation": "Конституция құқықтар мен бостандықтарды сот арқылы қорғауға құқық береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының 2026 жылғы Конституциясы",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Сот арқылы. Конституция құқықтар мен бостандықтарды сот арқылы қорғауға құқық береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Сот арқылы қорғану",
+          "learningObjective": "«Сот арқылы қорғану» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Іс жүргізу құқығының негіздері"
+        },
+        {
+          "id": "law-v1-19",
+          "subjectId": "law",
+          "topicId": "variant-one-section-4",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Адамға айып тағылды. Іс әлі қаралып жатыр, кінәсі туралы заңды күшіне енген үкім жоқ. Қай тұжырым кінәсіздік презумпциясына сәйкес?",
+          "answers": [
+            "Айыптау жарияланса, кінә анықталған болып есептеледі",
+            "Іс ашылған сәтте адам міндетті түрде кінәлі болады",
+            "Кінәні баспасөз хабарламасы түпкілікті белгілейді",
+            "Айып тағылуы адамның кінәлі деп танылуына жеткіліксіз"
+          ],
+          "correctIndex": 3,
+          "explanation": "Кінәсіздік презумпциясы айыптау мен кінәнің сотта заңды түрде дәлелденуін ажыратады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҚР Конституциялық Соты, жаңа Конституцияның күшіне енуі",
+            "url": "https://www.gov.kz/org/ksrk/press/news/details/1250997"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Айып тағылуы адамның кінәлі деп танылуына жеткіліксіз. Кінәсіздік презумпциясы айыптау мен кінәнің сотта заңды түрде дәлелденуін ажыратады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Кінәсіздік презумпциясы",
+          "learningObjective": "«Кінәсіздік презумпциясы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Іс жүргізу құқығының негіздері"
+        }
+      ]
+    },
+    {
+      "id": "variant-one-section-5",
+      "title": "Халықаралық құқық",
+      "questions": [
+        {
+          "id": "law-v1-10",
+          "subjectId": "law",
+          "topicId": "variant-one-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "БҰҰ декларациясының 2-бабы құқықтарды пайдалануда қандай қағиданы көздейді?",
+          "answers": [
+            "Құқықтар кемсітусіз қолданылады",
+            "Құқық тек белгілі бір тілде сөйлейтіндерге беріледі",
+            "Білім құқығы тек сайлаушыларға беріледі",
+            "Құқық азаматтың байлығына қарай бөлінеді"
+          ],
+          "correctIndex": 0,
+          "explanation": "2-бап декларацияда көрсетілген құқықтардың адамға кемсітусіз тиесілі екенін айтады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "БҰҰ, Адам құқықтарының жалпыға бірдей декларациясы",
+            "url": "https://www.un.org/about-us/universal-declaration-of-human-rights"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Құқықтар кемсітусіз қолданылады. 2-бап декларацияда көрсетілген құқықтардың адамға кемсітусіз тиесілі екенін айтады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Кемсітпеу",
+          "learningObjective": "«Кемсітпеу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v1-16",
+          "subjectId": "law",
+          "topicId": "variant-one-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тәуелсіз әрі бейтарап соттың істі әділ және ашық қарауы туралы қағида БҰҰ декларациясының қай бабында берілген?",
+          "answers": [
+            "2-бап",
+            "18-бап",
+            "10-бап",
+            "26-бап"
+          ],
+          "correctIndex": 2,
+          "explanation": "Декларацияның 10-бабы тәуелсіз әрі бейтарап сотта әділ және ашық тыңдалу құқығын бекітеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "БҰҰ, Адам құқықтарының жалпыға бірдей декларациясы",
+            "url": "https://www.un.org/about-us/universal-declaration-of-human-rights"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "10-бап. Декларацияның 10-бабы тәуелсіз әрі бейтарап сотта әділ және ашық тыңдалу құқығын бекітеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Ашық және әділ қарау",
+          "learningObjective": "«Ашық және әділ қарау» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        }
+      ]
+    },
+    {
+      "id": "variant-one-section-6",
+      "title": "Құқық бойынша контекстік тапсырмалар",
+      "questions": [
+        {
+          "id": "law-v1-17",
+          "subjectId": "law",
+          "topicId": "variant-one-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Азаматтардың құқықтары мен міндеттеріне әсер ететін нормативтік акт қабылданды, бірақ ресми жарияланбады. Конституцияны қолданғандағы дұрыс қорытынды қандай?",
+          "answers": [
+            "Қабылдау күні ресми жариялауды әрқашан алмастырады",
+            "Мұндай актіні қолдану үшін ресми жариялау міндетті",
+            "Кез келген бейресми хабарлама жеткілікті",
+            "Ресми жариялау тек сот актілеріне қатысты"
+          ],
+          "correctIndex": 1,
+          "explanation": "5-бап мұндай нормативтік актілерді қолданудың міндетті шарты ретінде ресми жариялануды көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының 2026 жылғы Конституциясы",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Мұндай актіні қолдану үшін ресми жариялау міндетті. 5-бап мұндай нормативтік актілерді қолданудың міндетті шарты ретінде ресми жариялануды көрсетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Ресми жариялау",
+          "learningObjective": "«Ресми жариялау» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Құқық бойынша контекстік тапсырмалар"
+        },
+        {
+          "id": "law-v1-18",
+          "subjectId": "law",
+          "topicId": "variant-one-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі жаңа заңның бірі бұрынғы әрекет үшін жауаптылықты күшейтеді, екіншісі бұрын жасалған құқық бұзушылық үшін жауаптылықты жеңілдетеді. 5-бап бойынша қайсысы бұрын жасалған құқық бұзушылыққа қолданылуы мүмкін?",
+          "answers": [
+            "Жауаптылықты жеңілдететіні",
+            "Жауаптылықты күшейтетіні",
+            "Екеуі де міндетті түрде қолданылады",
+            "Екеуі де ешқашан қолданылмайды"
+          ],
+          "correctIndex": 0,
+          "explanation": "Күшейтетін заңның кері күші жоқ. Жаңа заң жауаптылықты жойса немесе жеңілдетсе, ол бұрын жасалған құқық бұзушылыққа қолданылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының 2026 жылғы Конституциясы",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауаптылықты жеңілдететіні. Күшейтетін заңның кері күші жоқ. Жаңа заң жауаптылықты жойса немесе жеңілдетсе, ол бұрын жасалған құқық бұзушылыққа қолданылады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Заңның кері күші",
+          "learningObjective": "«Заңның кері күші» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Құқық бойынша контекстік тапсырмалар"
+        },
+        {
+          "id": "law-v1-20",
+          "subjectId": "law",
+          "topicId": "variant-one-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Баяндамашы сөз бостандығына сүйеніп, басқа адамның ар-намысына нұқсан келтіруге құқығы бар дейді. Конституцияның 23-бабына сай жауапты тап.",
+          "answers": [
+            "Сөз бостандығы тек мемлекеттік органға тиесілі",
+            "Ар-намыс тек баспасөзге қатысты қорғалады",
+            "Сөз бостандығы қорғалады әрі оны жүзеге асыруда басқа адамның ар-намысына нұқсан келмеуге тиіс",
+            "Сөз бостандығы өзге адамдардың құқықтарын автоматты түрде жояды"
+          ],
+          "correctIndex": 2,
+          "explanation": "23-бап сөз еркіндігіне кепілдік беріп, оны жүзеге асыру кезінде өзге адамдардың ар-намысы мен қадір-қасиетін қорғауды талап етеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының 2026 жылғы Конституциясы",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Сөз бостандығы қорғалады әрі оны жүзеге асыруда басқа адамның ар-намысына нұқсан келмеуге тиіс. 23-бап сөз еркіндігіне кепілдік беріп, оны жүзеге асыру кезінде өзге адамдардың ар-намысы мен қадір-қасиетін қорғауды талап етеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Сөз бостандығы және ар-намыс",
+          "learningObjective": "«Сөз бостандығы және ар-намыс» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Құқық бойынша контекстік тапсырмалар"
+        }
+      ]
     }
   ]
 }

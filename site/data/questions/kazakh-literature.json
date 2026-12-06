@@ -101,6 +101,764 @@
           "license": "unresolved"
         }
       ]
+    },
+    {
+      "id": "variant-one-section-2",
+      "title": "Халық ауыз әдебиеті",
+      "questions": [
+        {
+          "id": "kazakh-literature-v1-01",
+          "subjectId": "kazakh-literature",
+          "topicId": "variant-one-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Қобыланды батыр» жырының Марабай нұсқасында Құртқа баптаған тұлпар қалай аталады?",
+          "answers": [
+            "Байшұбар",
+            "Тайбурыл",
+            "Тарлан",
+            "Қарақасқа"
+          ],
+          "correctIndex": 1,
+          "explanation": "Қобыландының жорық аты — Құртқа баптаған Тайбурыл.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан тарихы порталы, «Қобыланды батыр», Марабай нұсқасы",
+            "url": "https://e-history.kz/kz/projects/show/23134"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тайбурыл. Қобыландының жорық аты — Құртқа баптаған Тайбурыл."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Батырдың тұлпары",
+          "learningObjective": "«Батырдың тұлпары» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халық ауыз әдебиеті"
+        },
+        {
+          "id": "kazakh-literature-v1-02",
+          "subjectId": "kazakh-literature",
+          "topicId": "variant-one-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Марабай нұсқасында Қобыландының анасы кім?",
+          "answers": [
+            "Аналық",
+            "Қарлығаш",
+            "Құртқа",
+            "Қарлыға"
+          ],
+          "correctIndex": 0,
+          "explanation": "Аналық — Қобыландының анасы. Қарлығаш — оның қарындасы, Құртқа — жары.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан тарихы порталы, «Қобыланды батыр», Марабай нұсқасы",
+            "url": "https://e-history.kz/kz/projects/show/23134"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Аналық. Аналық — Қобыландының анасы. Қарлығаш — оның қарындасы, Құртқа — жары."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Қобыландының анасы",
+          "learningObjective": "«Қобыландының анасы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халық ауыз әдебиеті"
+        },
+        {
+          "id": "kazakh-literature-v1-10",
+          "subjectId": "kazakh-literature",
+          "topicId": "variant-one-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Қобыланды батыр» жырының Марабай нұсқасында Қарлығаштың батырға туыстығы қандай?",
+          "answers": [
+            "Қарындасы",
+            "Анасы",
+            "Жары",
+            "Әжесі"
+          ],
+          "correctIndex": 0,
+          "explanation": "Қарлығаш — Қобыландының қарындасы. Жырда ол батырдың жақын туыстарының бірі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан тарихы порталы, «Қобыланды батыр», Марабай нұсқасы",
+            "url": "https://e-history.kz/kz/projects/show/23134"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қарындасы. Қарлығаш — Қобыландының қарындасы. Жырда ол батырдың жақын туыстарының бірі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Жыр кейіпкерінің туыстығы",
+          "learningObjective": "«Жыр кейіпкерінің туыстығы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халық ауыз әдебиеті"
+        },
+        {
+          "id": "kazakh-literature-v1-14",
+          "subjectId": "kazakh-literature",
+          "topicId": "variant-one-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Құртқаның Тайбурылды жорыққа лайықтап баптауы оның әрекетін қалай сипаттайды?",
+          "answers": [
+            "Батырдың сапарына алдын ала дайындық жасайтын көреген көмекші",
+            "Жорықты сырттан бақылаған бейтарап куәгер",
+            "Тұлпарды иесінен жасырған қарсылас",
+            "Оқиғаға кейін қосылған кездейсоқ жолаушы"
+          ],
+          "correctIndex": 0,
+          "explanation": "Құртқаның тұлпарды ұзақ даярлауы әрекеттің нәтижесін алдын ала ойлайтынын көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан тарихы порталы, «Қобыланды батыр», Марабай нұсқасы",
+            "url": "https://e-history.kz/kz/projects/show/23134"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Батырдың сапарына алдын ала дайындық жасайтын көреген көмекші. Құртқаның тұлпарды ұзақ даярлауы әрекеттің нәтижесін алдын ала ойлайтынын көрсетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Эпостағы көмекші тұлға",
+          "learningObjective": "«Эпостағы көмекші тұлға» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халық ауыз әдебиеті"
+        }
+      ]
+    },
+    {
+      "id": "variant-one-section-4",
+      "title": "ХІХ ғасыр әдебиеті",
+      "questions": [
+        {
+          "id": "kazakh-literature-v1-03",
+          "subjectId": "kazakh-literature",
+          "topicId": "variant-one-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Кел, балалар, оқылық!» өлеңінің авторы кім?",
+          "answers": [
+            "Абай Құнанбайұлы",
+            "Махамбет Өтемісұлы",
+            "Шәкәрім Құдайбердіұлы",
+            "Ыбырай Алтынсарин"
+          ],
+          "correctIndex": 3,
+          "explanation": "Оқуға үндеу түріндегі бұл өлеңді ағартушы Ыбырай Алтынсарин жазған.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Abai.kz, Ыбырай Алтынсариннің өлеңдер жинағы",
+            "url": "https://abai.kz/post/38322"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ыбырай Алтынсарин. Оқуға үндеу түріндегі бұл өлеңді ағартушы Ыбырай Алтынсарин жазған."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Ағартушы ақын",
+          "learningObjective": "«Ағартушы ақын» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "ХІХ ғасыр әдебиеті"
+        },
+        {
+          "id": "kazakh-literature-v1-04",
+          "subjectId": "kazakh-literature",
+          "topicId": "variant-one-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Кел, балалар, оқылық!» өлеңіндегі ақынның тікелей үндеуі кімге бағытталған?",
+          "answers": [
+            "Жырауларға",
+            "Саудагерлерге",
+            "Балаларға",
+            "Патшаларға"
+          ],
+          "correctIndex": 2,
+          "explanation": "Қаратпа сөз өлеңдегі үндеудің балаларға бағытталғанын анық көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Abai.kz, Ыбырай Алтынсариннің өлеңдер жинағы",
+            "url": "https://abai.kz/post/38322"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Балаларға. Қаратпа сөз өлеңдегі үндеудің балаларға бағытталғанын анық көрсетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Өлеңнің адресаты",
+          "learningObjective": "«Өлеңнің адресаты» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "ХІХ ғасыр әдебиеті"
+        },
+        {
+          "id": "kazakh-literature-v1-05",
+          "subjectId": "kazakh-literature",
+          "topicId": "variant-one-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Абайдың ақ сақалды, қаһарлы жан түрінде бейнелеген жыл мезгілі қайсы?",
+          "answers": [
+            "Күз",
+            "Қыс",
+            "Көктем",
+            "Жаз"
+          ],
+          "correctIndex": 1,
+          "explanation": "Адам кейпіндегі қаһарлы бейне Абайдың «Қыс» өлеңінде берілген.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "М. Әуезов атындағы Әдебиет және өнер институты, Абай шығармалары, І том, «Қыс»",
+            "url": "https://litart.kz/wp-content/uploads/2025/11/Abai1tomNew.pdf#page=70"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қыс. Адам кейпіндегі қаһарлы бейне Абайдың «Қыс» өлеңінде берілген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Бейнеленген мезгіл",
+          "learningObjective": "«Бейнеленген мезгіл» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "ХІХ ғасыр әдебиеті"
+        },
+        {
+          "id": "kazakh-literature-v1-06",
+          "subjectId": "kazakh-literature",
+          "topicId": "variant-one-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Абайдың Он жетінші сөзінде қай үш қасиет өзара таласады?",
+          "answers": [
+            "Қайрат, Ақыл, Жүрек",
+            "Талап, Еңбек, Рақым",
+            "Дәулет, Бақыт, Өнер",
+            "Сабыр, Ұят, Достық"
+          ],
+          "correctIndex": 0,
+          "explanation": "Қара сөздің басында Қайрат, Ақыл және Жүрек өз артықшылықтарын айтып, Ғылымға жүгінеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Абай институты, «Он жетінші сөз»",
+            "url": "https://abai.institute/qara-sozder/on-zetinsi-soz"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қайрат, Ақыл, Жүрек. Қара сөздің басында Қайрат, Ақыл және Жүрек өз артықшылықтарын айтып, Ғылымға жүгінеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Кейіпкерлер",
+          "learningObjective": "«Кейіпкерлер» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "ХІХ ғасыр әдебиеті"
+        },
+        {
+          "id": "kazakh-literature-v1-07",
+          "subjectId": "kazakh-literature",
+          "topicId": "variant-one-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Он жетінші сөздегі үш қасиеттің дауына кім төрелік етеді?",
+          "answers": [
+            "Әділет",
+            "Ақынның шәкірті",
+            "Ел билеушісі",
+            "Ғылым"
+          ],
+          "correctIndex": 3,
+          "explanation": "Қайрат, Ақыл және Жүрек төрелік сұрап Ғылымның алдына келеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Абай институты, «Он жетінші сөз»",
+            "url": "https://abai.institute/qara-sozder/on-zetinsi-soz"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ғылым. Қайрат, Ақыл және Жүрек төрелік сұрап Ғылымның алдына келеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Төрелік айтушы",
+          "learningObjective": "«Төрелік айтушы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "ХІХ ғасыр әдебиеті"
+        },
+        {
+          "id": "kazakh-literature-v1-08",
+          "subjectId": "kazakh-literature",
+          "topicId": "variant-one-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Ғылым таппай мақтанба» өлеңінде асыл іс қатарына қай қасиет кіреді?",
+          "answers": [
+            "Мақтаншақтық",
+            "Өсек",
+            "Терең ой",
+            "Еріншектік"
+          ],
+          "correctIndex": 2,
+          "explanation": "Терең ой талап, еңбек, қанағат және рақыммен қатар бес асыл іс тізіміне кіреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Абай, «Ғылым таппай мақтанба», мәтін",
+            "url": "https://wikisource.org/wiki/Ғылым_таппай_мақтанба"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Терең ой. Терең ой талап, еңбек, қанағат және рақыммен қатар бес асыл іс тізіміне кіреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Бес асыл іс",
+          "learningObjective": "«Бес асыл іс» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "ХІХ ғасыр әдебиеті"
+        },
+        {
+          "id": "kazakh-literature-v1-09",
+          "subjectId": "kazakh-literature",
+          "topicId": "variant-one-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Абай «Ғылым таппай мақтанба» өлеңінде қай мінезден аулақ болуды ұсынады?",
+          "answers": [
+            "Қанағат етуден",
+            "Бекер мал шашудан",
+            "Рақым жасаудан",
+            "Ізденіп, еңбек етуден"
+          ],
+          "correctIndex": 1,
+          "explanation": "Бекер мал шашу өлеңдегі бес дұшпанның бірі. Қалған нұсқалар жағымды қасиеттерге жатады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Абай, «Ғылым таппай мақтанба», мәтін",
+            "url": "https://wikisource.org/wiki/Ғылым_таппай_мақтанба"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бекер мал шашудан. Бекер мал шашу өлеңдегі бес дұшпанның бірі. Қалған нұсқалар жағымды қасиеттерге жатады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Бес дұшпан",
+          "learningObjective": "«Бес дұшпан» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "ХІХ ғасыр әдебиеті"
+        },
+        {
+          "id": "kazakh-literature-v1-16",
+          "subjectId": "kazakh-literature",
+          "topicId": "variant-one-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Он жетінші сөздің соңында Ғылым үш қасиеттің үйлесімін қалай ұсынады?",
+          "answers": [
+            "Ақыл қайрат пен жүректен мүлде бас тартсын.",
+            "Қайрат жалғыз қалып, бәрін билесін.",
+            "Үшеуі біріксін, басшылық Жүректе болсын.",
+            "Үш қасиет бір-бірінен тәуелсіз болсын."
+          ],
+          "correctIndex": 2,
+          "explanation": "Ғылым қасиеттерді біріктіріп, Жүректі басшылыққа қояды. Бұл ақыл мен қайратты мейірімге бағындыруды білдіреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Абай институты, «Он жетінші сөз»",
+            "url": "https://abai.institute/qara-sozder/on-zetinsi-soz"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Үшеуі біріксін, басшылық Жүректе болсын.. Ғылым қасиеттерді біріктіріп, Жүректі басшылыққа қояды. Бұл ақыл мен қайратты мейірімге бағындыруды білдіреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Моральдық басшылық",
+          "learningObjective": "«Моральдық басшылық» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "ХІХ ғасыр әдебиеті"
+        }
+      ]
+    },
+    {
+      "id": "variant-one-section-8",
+      "title": "Көркем шығарма үзіндісімен жұмыс",
+      "questions": [
+        {
+          "id": "kazakh-literature-v1-11",
+          "subjectId": "kazakh-literature",
+          "topicId": "variant-one-section-8",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Қыс» өлеңінде мезгілді ақ сақалды адам түрінде көрсетудің негізгі көркемдік тәсілі қандай?",
+          "answers": [
+            "Теңеу ғана",
+            "Градация",
+            "Метонимия",
+            "Кейіптеу"
+          ],
+          "correctIndex": 3,
+          "explanation": "Жыл мезгіліне адам кейпі мен әрекеті беріліп, дербес тұлға сияқты суреттеледі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "М. Әуезов атындағы Әдебиет және өнер институты, Абай шығармалары, І том, «Қыс»",
+            "url": "https://litart.kz/wp-content/uploads/2025/11/Abai1tomNew.pdf#page=70"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Кейіптеу. Жыл мезгіліне адам кейпі мен әрекеті беріліп, дербес тұлға сияқты суреттеледі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Кейіптеу",
+          "learningObjective": "«Кейіптеу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-v1-12",
+          "subjectId": "kazakh-literature",
+          "topicId": "variant-one-section-8",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Кел, балалар, оқылық!» өлеңінде оқуға шақырудың қайталануы қандай қызмет атқарады?",
+          "answers": [
+            "Айтылған пікірді теріске шығарады",
+            "Өлеңнің оқиға уақытын ауыстырады",
+            "Оқуға үндеуді күшейтеді",
+            "Екі айтушының дауын көрсетеді"
+          ],
+          "correctIndex": 2,
+          "explanation": "Қайталанған шақыру өлеңнің негізгі мақсатын әр шумақта қайта еске салады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Abai.kz, Ыбырай Алтынсариннің өлеңдер жинағы",
+            "url": "https://abai.kz/post/38322"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Оқуға үндеуді күшейтеді. Қайталанған шақыру өлеңнің негізгі мақсатын әр шумақта қайта еске салады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Қайталаудың қызметі",
+          "learningObjective": "«Қайталаудың қызметі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-v1-13",
+          "subjectId": "kazakh-literature",
+          "topicId": "variant-one-section-8",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Ғылым таппай мақтанба» өлеңіндегі бес дұшпан мен бес асыл істі қатар берудің қызметі қандай?",
+          "answers": [
+            "Екі тарихи оқиғаны уақыт бойынша салыстыру",
+            "Аулақ болатын мінездер мен ұстанатын қасиеттерді қарама-қарсы қою",
+            "Өлең кейіпкерлерінің туыстығын көрсету",
+            "Дыбыстық ұқсас сөздерді іріктеу"
+          ],
+          "correctIndex": 1,
+          "explanation": "Өлеңде зиянды мінездер мен жақсы қасиеттер қарама-қарсы қойылып, оқырманға адамгершілік бағдар ұсынылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Абай, «Ғылым таппай мақтанба», мәтін",
+            "url": "https://wikisource.org/wiki/Ғылым_таппай_мақтанба"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Аулақ болатын мінездер мен ұстанатын қасиеттерді қарама-қарсы қою. Өлеңде зиянды мінездер мен жақсы қасиеттер қарама-қарсы қойылып, оқырманға адамгершілік бағдар ұсынылады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Антитеза",
+          "learningObjective": "«Антитеза» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-v1-15",
+          "subjectId": "kazakh-literature",
+          "topicId": "variant-one-section-8",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Қыс» өлеңінде аязға ұрынған балалар мен малшының суреттелуі қандай байланысты ашады?",
+          "answers": [
+            "Қалалық өнердің дамуын",
+            "Әр мезгілдің ауа райы бірдей екенін",
+            "Ертедегі мерекенің шығу тарихын",
+            "Қысқы табиғаттың адамның күнделікті тіршілігіне әсерін"
+          ],
+          "correctIndex": 3,
+          "explanation": "Табиғат суреті адамдардың тоңуы және күнделікті еңбегі арқылы тұрмыс көрінісімен ұштасады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "М. Әуезов атындағы Әдебиет және өнер институты, Абай шығармалары, І том, «Қыс»",
+            "url": "https://litart.kz/wp-content/uploads/2025/11/Abai1tomNew.pdf#page=70"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қысқы табиғаттың адамның күнделікті тіршілігіне әсерін. Табиғат суреті адамдардың тоңуы және күнделікті еңбегі арқылы тұрмыс көрінісімен ұштасады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Табиғат пен тіршілік",
+          "learningObjective": "«Табиғат пен тіршілік» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-v1-17",
+          "subjectId": "kazakh-literature",
+          "topicId": "variant-one-section-8",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Он жетінші сөзде адам бойындағы қасиеттердің сөйлеп, дауласа алуы күрделі ойды қалай жеткізеді?",
+          "answers": [
+            "Оқиғаны ресми хаттамаға айналдырып, мерзімдерді дәлелдейді",
+            "Дерексіз қасиеттерді әрекет ететін бейнеге айналдырып, олардың шегін салыстырады",
+            "Бір ғана қасиетті мадақтайтын сыртқы портрет жасайды",
+            "Автордың бала кезін дерек бойынша қалпына келтіреді"
+          ],
+          "correctIndex": 1,
+          "explanation": "Қасиеттердің дербес үнмен сөйлесуі әрқайсының мүмкіндігі мен шектеуін салыстыруға көмектеседі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Абай институты, «Он жетінші сөз»",
+            "url": "https://abai.institute/qara-sozder/on-zetinsi-soz"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Дерексіз қасиеттерді әрекет ететін бейнеге айналдырып, олардың шегін салыстырады. Қасиеттердің дербес үнмен сөйлесуі әрқайсының мүмкіндігі мен шектеуін салыстыруға көмектеседі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Аллегориялық диалог",
+          "learningObjective": "«Аллегориялық диалог» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-v1-18",
+          "subjectId": "kazakh-literature",
+          "topicId": "variant-one-section-8",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ыбырайдың «Кел, балалар, оқылық!» өлеңіндегі оқу арқылы «көңілге ықыласпен тоқу» бейнесі нені білдіреді?",
+          "answers": [
+            "Білімді ынтамен меңгеріп, есте орнықтыруды",
+            "Білімді тек дауыстап оқып шығуды",
+            "Жіп иіруді кәсіп ретінде таңдауды",
+            "Оқуды жұмыстан кейінге қалдыруды"
+          ],
+          "correctIndex": 0,
+          "explanation": "Тоқу әрекеті білімді терең үйреніп, есте сақтаудың бейнелі баламасы ретінде қолданылған.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Abai.kz, Ыбырай Алтынсариннің өлеңдер жинағы",
+            "url": "https://abai.kz/post/38322"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Білімді ынтамен меңгеріп, есте орнықтыруды. Тоқу әрекеті білімді терең үйреніп, есте сақтаудың бейнелі баламасы ретінде қолданылған."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Метафора және оқу",
+          "learningObjective": "«Метафора және оқу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-v1-19",
+          "subjectId": "kazakh-literature",
+          "topicId": "variant-one-section-8",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Ғылым таппай мақтанба» өлеңі біреудің даналық сөзіне кездескен оқырманға қандай ойлау ұстанымын ұсынады?",
+          "answers": [
+            "Кез келген айтылған сөзді беделіне қарап қабылдау",
+            "Өзінен үлкен адамның сөзін мүлде тыңдамау",
+            "Пайдалы ойды есте сақтамай, бірден ұмыту",
+            "Айтылған ойды ақылмен таразылап, жақсысын үлгі ету"
+          ],
+          "correctIndex": 3,
+          "explanation": "Абай жақсыға ұмтылуды ұсынады және сөзді ақылмен өлшеп қабылдауға үндейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Абай, «Ғылым таппай мақтанба», мәтін",
+            "url": "https://wikisource.org/wiki/Ғылым_таппай_мақтанба"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Айтылған ойды ақылмен таразылап, жақсысын үлгі ету. Абай жақсыға ұмтылуды ұсынады және сөзді ақылмен өлшеп қабылдауға үндейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Кейіпкер сөзіне баға",
+          "learningObjective": "«Кейіпкер сөзіне баға» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-v1-20",
+          "subjectId": "kazakh-literature",
+          "topicId": "variant-one-section-8",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Қыс» өлеңіндегі адамға тән портрет пен боранның қимылға ұқсатылуы бірігіп қандай әсер береді?",
+          "answers": [
+            "Баяндаушыны қыс бейнесінен мүлде ажыратады",
+            "Мезгілді тыныш және еш өзгеріссіз етіп көрсетеді",
+            "Табиғат құбылысын қысым көрсететін белсенді тұлғадай сезіндіреді",
+            "Өлеңді ауа райы туралы құрғақ есепке айналдырады"
+          ],
+          "correctIndex": 2,
+          "explanation": "Портрет пен әрекет қатар қолданылғандықтан кейіптеу бір ғана тіркеспен шектелмей, қыс бейнесін өлең бойына жалғайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "М. Әуезов атындағы Әдебиет және өнер институты, Абай шығармалары, І том, «Қыс»",
+            "url": "https://litart.kz/wp-content/uploads/2025/11/Abai1tomNew.pdf#page=70"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Табиғат құбылысын қысым көрсететін белсенді тұлғадай сезіндіреді. Портрет пен әрекет қатар қолданылғандықтан кейіптеу бір ғана тіркеспен шектелмей, қыс бейнесін өлең бойына жалғайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Тұтас бейненің жасалуы",
+          "learningObjective": "«Тұтас бейненің жасалуы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        }
+      ]
     }
   ]
 }

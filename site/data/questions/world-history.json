@@ -101,6 +101,776 @@
           "license": "unresolved"
         }
       ]
+    },
+    {
+      "id": "variant-one-section-4",
+      "title": "Жаңа заман",
+      "questions": [
+        {
+          "id": "world-history-v1-01",
+          "subjectId": "world-history",
+          "topicId": "variant-one-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1789 жылғы революция қай елдегі ескі саяси тәртіпті өзгертті?",
+          "answers": [
+            "Испания",
+            "Франция",
+            "Италия",
+            "Пруссия"
+          ],
+          "correctIndex": 1,
+          "explanation": "1789 жылғы революция Францияда басталып, монархия мен қоғамның саяси құрылысын өзгертті.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Office of the Historian, French Revolution",
+            "url": "https://history.state.gov/milestones/1784-1800/french-rev"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Франция. 1789 жылғы революция Францияда басталып, монархия мен қоғамның саяси құрылысын өзгертті."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Революция",
+          "learningObjective": "«Революция» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "world-history-v1-15",
+          "subjectId": "world-history",
+          "topicId": "variant-one-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Франциядағы революция мен одан кейінгі соғыс АҚШ алдында қандай таңдау туғызды?",
+          "answers": [
+            "Ұлттар Лигасына бірден қосылу немесе одан шығу",
+            "Версаль шартын ратификациялау немесе одан бас тарту",
+            "БҰҰ Жарғысын қабылдау немесе тоқтату",
+            "Еуропадағы соғысқа қатысу немесе бейтарап қалу"
+          ],
+          "correctIndex": 3,
+          "explanation": "Революциялық Франция Еуропада соғысқа кіріскенде АҚШ бейтараптық ұстану мәселесін шешті.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Office of the Historian, French Revolution",
+            "url": "https://history.state.gov/milestones/1784-1800/french-rev"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Еуропадағы соғысқа қатысу немесе бейтарап қалу. Революциялық Франция Еуропада соғысқа кіріскенде АҚШ бейтараптық ұстану мәселесін шешті."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Революция және сыртқы саясат",
+          "learningObjective": "«Революция және сыртқы саясат» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Жаңа заман"
+        }
+      ]
+    },
+    {
+      "id": "variant-one-section-5",
+      "title": "ХХ ғасырдың басындағы әлем. Бірінші дүниежүзілік соғыс: себептері мен салдары",
+      "questions": [
+        {
+          "id": "world-history-v1-02",
+          "subjectId": "world-history",
+          "topicId": "variant-one-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1919 жылы соғыстан кейінгі бітім конференциясы қай қалада өтті?",
+          "answers": [
+            "Париж",
+            "Вена",
+            "Берлин",
+            "Рим"
+          ],
+          "correctIndex": 0,
+          "explanation": "Соғыстан кейінгі халықаралық келіссөздер Париж бейбітшілік конференциясында өтті.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Office of the Historian, Paris Peace Conference",
+            "url": "https://history.state.gov/milestones/1914-1920/paris-peace"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Париж. Соғыстан кейінгі халықаралық келіссөздер Париж бейбітшілік конференциясында өтті."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Бейбітшілік конференциясы",
+          "learningObjective": "«Бейбітшілік конференциясы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "ХХ ғасырдың басындағы әлем. Бірінші дүниежүзілік соғыс: себептері мен салдары"
+        },
+        {
+          "id": "world-history-v1-03",
+          "subjectId": "world-history",
+          "topicId": "variant-one-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Версаль шарты Бірінші дүниежүзілік соғыстан кейін қай жеңілген мемлекетпен жасалды?",
+          "answers": [
+            "Италия",
+            "Жапония",
+            "АҚШ",
+            "Германия"
+          ],
+          "correctIndex": 3,
+          "explanation": "Версаль шарты Германиямен жасалды. Басқа жеңілген елдерге бөлек шарттар қолданылды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Office of the Historian, Paris Peace Conference",
+            "url": "https://history.state.gov/milestones/1914-1920/paris-peace"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Германия. Версаль шарты Германиямен жасалды. Басқа жеңілген елдерге бөлек шарттар қолданылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Версаль шарты",
+          "learningObjective": "«Версаль шарты» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "ХХ ғасырдың басындағы әлем. Бірінші дүниежүзілік соғыс: себептері мен салдары"
+        },
+        {
+          "id": "world-history-v1-09",
+          "subjectId": "world-history",
+          "topicId": "variant-one-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бірінші дүниежүзілік соғыстың соңында «Он төрт тармақ» бағдарламасын кім ұсынды?",
+          "answers": [
+            "Уинстон Черчилль",
+            "Вудро Вильсон",
+            "Франклин Рузвельт",
+            "Гарри Трумэн"
+          ],
+          "correctIndex": 1,
+          "explanation": "АҚШ президенті Вудро Вильсон бұл бағдарламаны 1918 жылы ұсынды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Office of the Historian, Paris Peace Conference",
+            "url": "https://history.state.gov/milestones/1914-1920/paris-peace"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Вудро Вильсон. АҚШ президенті Вудро Вильсон бұл бағдарламаны 1918 жылы ұсынды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Он төрт тармақ",
+          "learningObjective": "«Он төрт тармақ» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "ХХ ғасырдың басындағы әлем. Бірінші дүниежүзілік соғыс: себептері мен салдары"
+        },
+        {
+          "id": "world-history-v1-14",
+          "subjectId": "world-history",
+          "topicId": "variant-one-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Вильсонның «Он төрт тармағы» неге Версаль шартына сол күйінде енген жоқ?",
+          "answers": [
+            "Шарт бірнеше мемлекеттің әртүрлі мүддесі бойынша келісілді",
+            "Тармақтар шарт қабылданған соң ғана жазылды",
+            "Вильсон Парижге барған жоқ",
+            "Бағдарлама тек Азиядағы келіссөзге арналды"
+          ],
+          "correctIndex": 0,
+          "explanation": "Парижде бірнеше одақтас держава келіссөз жүргізді. Соңғы шарт бір мемлекеттің бағдарламасының дәл көшірмесі бола алмады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Office of the Historian, Paris Peace Conference",
+            "url": "https://history.state.gov/milestones/1914-1920/paris-peace"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Шарт бірнеше мемлекеттің әртүрлі мүддесі бойынша келісілді. Парижде бірнеше одақтас держава келіссөз жүргізді. Соңғы шарт бір мемлекеттің бағдарламасының дәл көшірмесі бола алмады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Келіссөздердің қатысушылары",
+          "learningObjective": "«Келіссөздердің қатысушылары» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "ХХ ғасырдың басындағы әлем. Бірінші дүниежүзілік соғыс: себептері мен салдары"
+        },
+        {
+          "id": "world-history-v1-18",
+          "subjectId": "world-history",
+          "topicId": "variant-one-section-5",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Мәтінде Вильсон Ұлттар Лигасын қолдағаны, ал АҚШ Сенаты Версаль шартын ратификацияламағаны айтылған. Осы екі деректен қандай қорытынды шығады?",
+          "answers": [
+            "Президенттің халықаралық бастамасы елдің шартты ратификациялауын қамтамасыз етпеді",
+            "Сенат Ұлттар Лигасын өзі құрды",
+            "Президент бастапқыдан Ұлттар Лигасына қарсы болды",
+            "Версаль келіссөздері АҚШ қатысуынсыз өтті"
+          ],
+          "correctIndex": 0,
+          "explanation": "Президенттің қолдауы мен Сенаттың ратификациясы бөлек саяси қадам болды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Office of the Historian, Paris Peace Conference",
+            "url": "https://history.state.gov/milestones/1914-1920/paris-peace"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Президенттің халықаралық бастамасы елдің шартты ратификациялауын қамтамасыз етпеді. Президенттің қолдауы мен Сенаттың ратификациясы бөлек саяси қадам болды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Дерек пен қорытынды",
+          "learningObjective": "«Дерек пен қорытынды» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "ХХ ғасырдың басындағы әлем. Бірінші дүниежүзілік соғыс: себептері мен салдары"
+        }
+      ]
+    },
+    {
+      "id": "variant-one-section-6",
+      "title": "Екі дүниежүзілік соғыстар арасындағы әлем",
+      "questions": [
+        {
+          "id": "world-history-v1-04",
+          "subjectId": "world-history",
+          "topicId": "variant-one-section-6",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі дүниежүзілік соғыс арасында жұмыс істеген халықаралық ұйымды таңда.",
+          "answers": [
+            "БҰҰ",
+            "Еуропалық Одақ",
+            "Ұлттар Лигасы",
+            "Дүниежүзілік сауда ұйымы"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ұлттар Лигасы Бірінші дүниежүзілік соғыстан кейін құрылды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "БҰҰ, Ұлттар Лигасы",
+            "url": "https://www.un.org/en/about-us/history-of-the-un/predecessor"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ұлттар Лигасы. Ұлттар Лигасы Бірінші дүниежүзілік соғыстан кейін құрылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Халықаралық ұйым",
+          "learningObjective": "«Халықаралық ұйым» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Екі дүниежүзілік соғыстар арасындағы әлем"
+        },
+        {
+          "id": "world-history-v1-11",
+          "subjectId": "world-history",
+          "topicId": "variant-one-section-6",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "АҚШ-тың Ұлттар Лигасына қосылмауы ұйымға қалай әсер етті?",
+          "answers": [
+            "Лиганы Біріккен Ұлттар Ұйымына айналдырды",
+            "Құрама Штаттарды автоматты түрде ұйым басшысына айналдырды",
+            "Лигаға бүкіл мемлекет бірден мүше болды",
+            "Ірі державаның ұйым сыртында қалуы оның әмбебаптығын әлсіретті"
+          ],
+          "correctIndex": 3,
+          "explanation": "АҚШ мүше болмағандықтан ұйымда бір ірі державаның өкілдігі мен қолдауы жетіспеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "БҰҰ, Ұлттар Лигасы",
+            "url": "https://www.un.org/en/about-us/history-of-the-un/predecessor"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ірі державаның ұйым сыртында қалуы оның әмбебаптығын әлсіретті. АҚШ мүше болмағандықтан ұйымда бір ірі державаның өкілдігі мен қолдауы жетіспеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Лиганың мүмкіндігі",
+          "learningObjective": "«Лиганың мүмкіндігі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Екі дүниежүзілік соғыстар арасындағы әлем"
+        },
+        {
+          "id": "world-history-v1-20",
+          "subjectId": "world-history",
+          "topicId": "variant-one-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ұлттар Лигасы мен БҰҰ-ны тарихи тұрғыдан салыстырғанда қай тұжырым дәл?",
+          "answers": [
+            "Екі атау ерте кезден бір ғана ұйымды білдірген",
+            "БҰҰ Лигадан бұрын құрылып, кейін атауын өзгертті",
+            "Ұқсас бейбітшілік мақсаттары бар, бірақ бөлек құрылтай құжаттары мен мүшелігі болған екі ұйым",
+            "Лига 1945 жылы БҰҰ құрамындағы аймақтық кеңес ретінде құрылды"
+          ],
+          "correctIndex": 2,
+          "explanation": "Лига — БҰҰ-ның тарихи ізашары. БҰҰ бөлек Жарғымен құрылған жаңа ұйым.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "БҰҰ, Ұлттар Лигасы",
+            "url": "https://www.un.org/en/about-us/history-of-the-un/predecessor"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ұқсас бейбітшілік мақсаттары бар, бірақ бөлек құрылтай құжаттары мен мүшелігі болған екі ұйым. Лига — БҰҰ-ның тарихи ізашары. БҰҰ бөлек Жарғымен құрылған жаңа ұйым."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Екі ұйымның сабақтастығы",
+          "learningObjective": "«Екі ұйымның сабақтастығы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Екі дүниежүзілік соғыстар арасындағы әлем"
+        }
+      ]
+    },
+    {
+      "id": "variant-one-section-8",
+      "title": "ХХ ғасырдың екінші жартысындағы әлем",
+      "questions": [
+        {
+          "id": "world-history-v1-05",
+          "subjectId": "world-history",
+          "topicId": "variant-one-section-8",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Біріккен Ұлттар Ұйымы қай жылы құрылған?",
+          "answers": [
+            "1919",
+            "1945",
+            "1933",
+            "1955"
+          ],
+          "correctIndex": 1,
+          "explanation": "БҰҰ Жарғысы 1945 жылғы 24 қазанда күшіне енді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "БҰҰ, Ұйымның тарихы",
+            "url": "https://www.un.org/about-us/history-of-the-un"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "1945. БҰҰ Жарғысы 1945 жылғы 24 қазанда күшіне енді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "БҰҰ-ның құрылуы",
+          "learningObjective": "«БҰҰ-ның құрылуы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "ХХ ғасырдың екінші жартысындағы әлем"
+        },
+        {
+          "id": "world-history-v1-07",
+          "subjectId": "world-history",
+          "topicId": "variant-one-section-8",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Отарсыздану» ұғымының анықтамасын тап.",
+          "answers": [
+            "Отарлық биліктің жаңадан таралуы",
+            "Елдер арасында кеден салығының өсуі",
+            "Ауыл халқының қалаға көшуі",
+            "Отарлық биліктің аяқталып, аумақтардың өзін-өзі басқаруға немесе тәуелсіздікке өтуі"
+          ],
+          "correctIndex": 3,
+          "explanation": "Отарсыздану отарға тәуелді халықтардың саяси мәртебесінің өзгеруін білдіреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "БҰҰ, Отарсыздану",
+            "url": "https://www.un.org/en/global-issues/decolonization"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Отарлық биліктің аяқталып, аумақтардың өзін-өзі басқаруға немесе тәуелсіздікке өтуі. Отарсыздану отарға тәуелді халықтардың саяси мәртебесінің өзгеруін білдіреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Отарсыздану",
+          "learningObjective": "«Отарсыздану» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "ХХ ғасырдың екінші жартысындағы әлем"
+        },
+        {
+          "id": "world-history-v1-10",
+          "subjectId": "world-history",
+          "topicId": "variant-one-section-8",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "БҰҰ құрудың негізгі мақсатына қандай тұжырым сәйкес келеді?",
+          "answers": [
+            "Халықаралық бейбітшілік пен қауіпсіздікті сақтау",
+            "Барлық елдің үкіметін ауыстыру",
+            "Дүниежүзінде бір валютаны енгізу",
+            "Мемлекеттердің шекарасын түгел өзгерту"
+          ],
+          "correctIndex": 0,
+          "explanation": "Халықаралық бейбітшілік пен қауіпсіздік — БҰҰ-ның негізгі міндеті.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "БҰҰ, Ұйымның тарихы",
+            "url": "https://www.un.org/about-us/history-of-the-un"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Халықаралық бейбітшілік пен қауіпсіздікті сақтау. Халықаралық бейбітшілік пен қауіпсіздік — БҰҰ-ның негізгі міндеті."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "1945 жылғы халықаралық тәртіп",
+          "learningObjective": "«1945 жылғы халықаралық тәртіп» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "ХХ ғасырдың екінші жартысындағы әлем"
+        },
+        {
+          "id": "world-history-v1-13",
+          "subjectId": "world-history",
+          "topicId": "variant-one-section-8",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "БҰҰ Бас Ассамблеясының 1960 жылғы отарсыздану декларациясы қандай қағиданы қолдады?",
+          "answers": [
+            "Отарлық аумақтардың мерзімсіз басқарылуын",
+            "Отар халықтарының өзін-өзі билеуін",
+            "Бұрынғы отарлардың теңіз саудасына тыйым салуды",
+            "Тәуелсіз елдерді қайта отарлауды"
+          ],
+          "correctIndex": 1,
+          "explanation": "1960 жылғы декларация отар елдер мен халықтардың тәуелсіздікке және өзін-өзі билеуге құқығын қолдады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "БҰҰ, Отарсыздану",
+            "url": "https://www.un.org/en/global-issues/decolonization"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Отар халықтарының өзін-өзі билеуін. 1960 жылғы декларация отар елдер мен халықтардың тәуелсіздікке және өзін-өзі билеуге құқығын қолдады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Отарсыздану декларациясы",
+          "learningObjective": "«Отарсыздану декларациясы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "ХХ ғасырдың екінші жартысындағы әлем"
+        },
+        {
+          "id": "world-history-v1-16",
+          "subjectId": "world-history",
+          "topicId": "variant-one-section-8",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Оқиғалардың ертеден кейінге қарай дұрыс ретін тап.",
+          "answers": [
+            "БҰҰ Жарғысының қабылдануы → Ұлттар Лигасының құрылуы → отарсыздану декларациясы",
+            "Отарсыздану декларациясы → Ұлттар Лигасының құрылуы → БҰҰ Жарғысының қабылдануы",
+            "Ұлттар Лигасының құрылуы → БҰҰ Жарғысының қабылдануы → отарсыздану декларациясы",
+            "Ұлттар Лигасының құрылуы → отарсыздану декларациясы → БҰҰ Жарғысының қабылдануы"
+          ],
+          "correctIndex": 2,
+          "explanation": "Лига Бірінші дүниежүзілік соғыстан кейін, БҰҰ 1945 жылы, декларация 1960 жылы пайда болды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "БҰҰ, Ұйымның тарихы",
+            "url": "https://www.un.org/about-us/history-of-the-un"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ұлттар Лигасының құрылуы → БҰҰ Жарғысының қабылдануы → отарсыздану декларациясы. Лига Бірінші дүниежүзілік соғыстан кейін, БҰҰ 1945 жылы, декларация 1960 жылы пайда болды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Халықаралық ұйымдар хронологиясы",
+          "learningObjective": "«Халықаралық ұйымдар хронологиясы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "ХХ ғасырдың екінші жартысындағы әлем"
+        },
+        {
+          "id": "world-history-v1-19",
+          "subjectId": "world-history",
+          "topicId": "variant-one-section-8",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Зерттеуші 1960 жылғы декларациядан кейін нақты бір аумақ тәуелсіз болғанын дәлелдегісі келеді. Қай қосымша дерек ең орынды?",
+          "answers": [
+            "Декларацияның басқа тілдегі аудармасы",
+            "БҰҰ ғимаратының фотосы",
+            "Хартияның алғашқы жобасындағы кіріспе",
+            "Сол аумақтың тәуелсіздігі туралы датасы көрсетілген акт немесе БҰҰ-ның ресми жазбасы"
+          ],
+          "correctIndex": 3,
+          "explanation": "Жалпы декларация қағиданы белгілейді, ал нақты аумақтың мәртебесі мен күнін сол оқиға туралы құжат көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "БҰҰ, Отарсыздану",
+            "url": "https://www.un.org/en/global-issues/decolonization"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Сол аумақтың тәуелсіздігі туралы датасы көрсетілген акт немесе БҰҰ-ның ресми жазбасы. Жалпы декларация қағиданы белгілейді, ал нақты аумақтың мәртебесі мен күнін сол оқиға туралы құжат көрсетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Декларацияның қолданысы",
+          "learningObjective": "«Декларацияның қолданысы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "ХХ ғасырдың екінші жартысындағы әлем"
+        }
+      ]
+    },
+    {
+      "id": "variant-one-section-7",
+      "title": "Екінші дүниежүзілік соғыс: себептері мен салдары",
+      "questions": [
+        {
+          "id": "world-history-v1-06",
+          "subjectId": "world-history",
+          "topicId": "variant-one-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1945 жылы БҰҰ Жарғысына қол қойылған конференция қай қалада өтті?",
+          "answers": [
+            "Сан-Франциско",
+            "Женева",
+            "Лондон",
+            "Вашингтон"
+          ],
+          "correctIndex": 0,
+          "explanation": "Жарғыны талқылау және оған қол қою Сан-Францискода өтті.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "БҰҰ, Ұйымның тарихы",
+            "url": "https://www.un.org/about-us/history-of-the-un"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Сан-Франциско. Жарғыны талқылау және оған қол қою Сан-Францискода өтті."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Сан-Франциско конференциясы",
+          "learningObjective": "«Сан-Франциско конференциясы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Екінші дүниежүзілік соғыс: себептері мен салдары"
+        },
+        {
+          "id": "world-history-v1-08",
+          "subjectId": "world-history",
+          "topicId": "variant-one-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1941 жылғы Атлантикалық хартияның бастамашылары кімдер?",
+          "answers": [
+            "Вудро Вильсон мен Жорж Клемансо",
+            "Гарри Трумэн мен Клемент Эттли",
+            "Франклин Рузвельт пен Уинстон Черчилль",
+            "Шарль де Голль мен Конрад Аденауэр"
+          ],
+          "correctIndex": 2,
+          "explanation": "АҚШ президенті Рузвельт пен Ұлыбритания премьер-министрі Черчилль 1941 жылы ортақ қағидаларын жариялады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "БҰҰ, Жарғының әзірленуі",
+            "url": "https://www.un.org/en/about-us/history-of-the-un/preparatory-years"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Франклин Рузвельт пен Уинстон Черчилль. АҚШ президенті Рузвельт пен Ұлыбритания премьер-министрі Черчилль 1941 жылы ортақ қағидаларын жариялады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Атлантикалық хартия",
+          "learningObjective": "«Атлантикалық хартия» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Екінші дүниежүзілік соғыс: себептері мен салдары"
+        },
+        {
+          "id": "world-history-v1-12",
+          "subjectId": "world-history",
+          "topicId": "variant-one-section-7",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Думбартон-Окс келіссөздері мен Сан-Франциско конференциясы арасында қандай байланыс бар?",
+          "answers": [
+            "Екеуінде де Германиямен Версаль шарты жасалды",
+            "Алғашқысында БҰҰ таратылып, екіншісінде Ұлттар Лигасы құрылды",
+            "Алғашқысында ұйым құрылымы ұсынылып, кейінгісінде Жарғы әзірленіп қабылданды",
+            "Екі кездесу де 1919 жылы өтті"
+          ],
+          "correctIndex": 2,
+          "explanation": "Думбартон-Окс ұсыныстары кейін Сан-Францискодағы Жарғы талқылауына негіз болды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "БҰҰ, Жарғының әзірленуі",
+            "url": "https://www.un.org/en/about-us/history-of-the-un/preparatory-years"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Алғашқысында ұйым құрылымы ұсынылып, кейінгісінде Жарғы әзірленіп қабылданды. Думбартон-Окс ұсыныстары кейін Сан-Францискодағы Жарғы талқылауына негіз болды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Соғыс кезеңіндегі дипломатия",
+          "learningObjective": "«Соғыс кезеңіндегі дипломатия» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Екінші дүниежүзілік соғыс: себептері мен салдары"
+        },
+        {
+          "id": "world-history-v1-17",
+          "subjectId": "world-history",
+          "topicId": "variant-one-section-7",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Зерттеуші БҰҰ құрудың жалпы ұстанымнан нақты ұйым жобасына қалай жеткенін көрсеткісі келеді. Қай жұп бұған тікелей көмектеседі?",
+          "answers": [
+            "Версаль шарты мен 1960 жылғы отарсыздану декларациясы",
+            "Атлантикалық хартия мен Думбартон-Окс ұсыныстары",
+            "Сан-Франциско Жарғысы мен кейінгі мерейтой сөзі",
+            "Ұлттар Лигасының таратылу құжаты мен 1960 жылғы декларация"
+          ],
+          "correctIndex": 1,
+          "explanation": "1941 жылғы хартия ортақ ұстанымдарды жариялады. 1944 жылғы ұсыныстар болашақ ұйымның құрылымын нақтылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "БҰҰ, Жарғының әзірленуі",
+            "url": "https://www.un.org/en/about-us/history-of-the-un/preparatory-years"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Атлантикалық хартия мен Думбартон-Окс ұсыныстары. 1941 жылғы хартия ортақ ұстанымдарды жариялады. 1944 жылғы ұсыныстар болашақ ұйымның құрылымын нақтылады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Қағидадан институтқа",
+          "learningObjective": "«Қағидадан институтқа» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Екінші дүниежүзілік соғыс: себептері мен салдары"
+        }
+      ]
     }
   ]
 }
