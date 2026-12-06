@@ -139,7 +139,7 @@ test("five local practice variants each require 20 unique questions and the 10/6
     for (let index = 0; index < 20; index += 1) {
       questions.push({
         id: `variant-${variant}-question-${index + 1}`, practiceVariant: variant, topicId: "topic-one",
-        reviewStatus: index % 2 ? "source-verified" : "auto-validated",
+        reviewStatus: "source-verified",
         difficulty: index < 10 ? "easy" : index < 16 ? "medium" : "hard", questionType: "single-choice",
         prompt: `Нұсқа ${variant}, дербес есеп ${index + 1}?`, answers: ["A", "B", "C", "D"], correctIndex: index % 4, maxPoints: 1,
       });
@@ -154,6 +154,8 @@ test("five local practice variants each require 20 unique questions and the 10/6
   assert.equal(selected.every((item) => item.practiceVariant === 4), true);
   assert.equal(isValidPracticeSelection(subject, bank, selected, { includeDevelopmentContent: true, variant: 4 }), true);
   assert.throws(() => preparePracticeQuestions(subject, bank, 20, () => 0.42, { variant: 4 }), /20 бірегей/);
+  questions.find((item) => item.practiceVariant === 4).reviewStatus = "auto-validated";
+  assert.equal(getPracticeVariantCounts(bank, { includeDevelopmentContent: true })[3].ready, false);
 });
 
 test("full exam builder assembles a 120 question, 140 point combo", async () => {
@@ -260,9 +262,9 @@ test("all manifest question banks validate and preserve their real review status
       }
     }
   }
-  assert.equal(count, 150);
+  assert.equal(count, 250);
   assert.equal(drafts, 50);
-  assert.equal(sourceVerified, 100);
+  assert.equal(sourceVerified, 200);
   const mathQuestions = mathBank.topics.flatMap((topic) => topic.questions);
   const bySubtopic = (name) => mathQuestions.filter((question) => question.subtopic === name && question.reviewStatus === "source-verified");
   assert.ok(bySubtopic("Деректер ауқымы").every((question) => question.topicId === "data-analysis"));

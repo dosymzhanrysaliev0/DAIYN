@@ -11,6 +11,7 @@ const specificationIndex = await readJson("site/data/subject-specifications.json
 const errors = [];
 const warnings = [];
 const all = [];
+const questionIds = new Set();
 const manifestIds = new Set(manifest.subjects.map((subject) => subject.id));
 const specificationIds = new Set(specificationIndex.subjects.map((subject) => subject.id));
 const specificationById = new Map(specificationIndex.subjects.map((subject) => [subject.id, subject]));
@@ -93,9 +94,21 @@ for (const subject of manifest.subjects) {
   const officialSections = new Set(specificationById.get(subject.id)?.officialSections || []);
   for (const question of questions) {
     errors.push(...validateQuestion(question, subject.id, topicIds));
+    if (questionIds.has(question.id)) errors.push(`Duplicate question ID: ${question.id}`);
+    questionIds.add(question.id);
     if (["auto-validated", "source-verified", "reviewed", "approved"].includes(question.reviewStatus) && !officialSections.has(question.officialSection)) errors.push(`${question.id}: officialSection осы пәннің 2026 спецификациясындағы бөліммен дәл сәйкес болуы керек`);
   }
-  const localCandidates = questions.filter((question) => ["auto-validated", "source-verified", "approved"].includes(question.reviewStatus) && Number.isInteger(question.practiceVariant));
+  const localCandidates = questions.filter((question) => ["source-verified", "approved"].includes(question.reviewStatus) && Number.isInteger(question.practiceVariant));
+  const templates = new Map();
+  for (const question of localCandidates) {
+    // Match near-identical wording even when punctuation, numbers or word order change.
+    const tokens = question.prompt.normalize("NFKC").toLowerCase().match(/[\p{L}\p{N}]+/gu) || [];
+    if (tokens.length < 6) continue;
+    const key = tokens.map((token) => /^\p{N}+$/u.test(token) ? "#" : token).sort().join(" ");
+    const previous = templates.get(key);
+    if (previous) warnings.push(`${subject.id}: мәтіні ұқсас тапсырмаларды салыстыр: ${previous} және ${question.id}.`);
+    else templates.set(key, question.id);
+  }
   for (let variant = 1; variant <= 5; variant += 1) {
     const group = localCandidates.filter((question) => question.practiceVariant === variant);
     if (!group.length) continue;

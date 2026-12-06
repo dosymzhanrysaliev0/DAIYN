@@ -83,7 +83,7 @@
       "name": "Оқу сауаттылығы",
       "icon": "¶",
       "mandatory": true,
-      "questionCount": 3,
+      "questionCount": 23,
       "approvedQuestionCount": 0,
       "file": "./questions/reading-literacy.json",
       "topics": [
@@ -101,6 +101,26 @@
           "id": "main-idea",
           "title": "Негізгі ойды анықтау",
           "questionCount": 1
+        },
+        {
+          "id": "text-book-exchange",
+          "title": "Кітап алмасу",
+          "questionCount": 5
+        },
+        {
+          "id": "text-garden",
+          "title": "Мектеп бағы",
+          "questionCount": 5
+        },
+        {
+          "id": "text-market",
+          "title": "Аула базары",
+          "questionCount": 5
+        },
+        {
+          "id": "text-recordings",
+          "title": "Ауыл дауысы",
+          "questionCount": 5
         }
       ],
       "approvedBreakdown": {
@@ -128,7 +148,7 @@
       "name": "Қазақстан тарихы",
       "icon": "⌁",
       "mandatory": true,
-      "questionCount": 4,
+      "questionCount": 24,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakhstan-history.json",
       "topics": [
@@ -151,6 +171,26 @@
           "id": "historical-law",
           "title": "Тарихи заңдар",
           "questionCount": 1
+        },
+        {
+          "id": "period-2",
+          "title": "Орта ғасыр кезеңі",
+          "questionCount": 6
+        },
+        {
+          "id": "period-3",
+          "title": "Жаңа заман",
+          "questionCount": 3
+        },
+        {
+          "id": "period-4",
+          "title": "Қазақстан ХХ ғасырдың бірінші жартысында",
+          "questionCount": 5
+        },
+        {
+          "id": "period-5",
+          "title": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан",
+          "questionCount": 6
         }
       ],
       "approvedBreakdown": {
@@ -178,7 +218,7 @@
       "name": "Математика",
       "icon": "∑",
       "mandatory": false,
-      "questionCount": 3,
+      "questionCount": 23,
       "approvedQuestionCount": 0,
       "file": "./questions/mathematics.json",
       "topics": [
@@ -196,6 +236,36 @@
           "id": "functions",
           "title": "Функциялар",
           "questionCount": 1
+        },
+        {
+          "id": "p0-section-1",
+          "title": "Сандар",
+          "questionCount": 3
+        },
+        {
+          "id": "p0-section-2",
+          "title": "Теңдеулер",
+          "questionCount": 5
+        },
+        {
+          "id": "p0-section-4",
+          "title": "Теңсіздіктер",
+          "questionCount": 1
+        },
+        {
+          "id": "p0-section-7",
+          "title": "Математикалық модельдеу мен талдау",
+          "questionCount": 6
+        },
+        {
+          "id": "p0-section-6",
+          "title": "Тізбектер",
+          "questionCount": 3
+        },
+        {
+          "id": "p0-section-8",
+          "title": "Планиметрия",
+          "questionCount": 2
         }
       ],
       "approvedBreakdown": {
@@ -223,7 +293,7 @@
       "name": "Физика",
       "icon": "ƒ",
       "mandatory": false,
-      "questionCount": 3,
+      "questionCount": 23,
       "approvedQuestionCount": 0,
       "file": "./questions/physics.json",
       "topics": [
@@ -241,6 +311,16 @@
           "id": "optics",
           "title": "Оптика",
           "questionCount": 1
+        },
+        {
+          "id": "new-section-1",
+          "title": "Механика",
+          "questionCount": 14
+        },
+        {
+          "id": "new-section-3",
+          "title": "Электр және магнетизм",
+          "questionCount": 6
         }
       ],
       "approvedBreakdown": {
@@ -268,7 +348,7 @@
       "name": "Информатика",
       "icon": "01",
       "mandatory": false,
-      "questionCount": 3,
+      "questionCount": 23,
       "approvedQuestionCount": 0,
       "file": "./questions/informatics.json",
       "topics": [
@@ -286,6 +366,11 @@
           "id": "spreadsheets",
           "title": "Электронды кесте",
           "questionCount": 1
+        },
+        {
+          "id": "new-section-3",
+          "title": "Компьютерлік ойлау",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {

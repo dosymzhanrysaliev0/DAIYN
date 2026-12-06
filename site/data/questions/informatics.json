@@ -101,6 +101,752 @@
           "license": "unresolved"
         }
       ]
+    },
+    {
+      "id": "new-section-3",
+      "title": "Компьютерлік ойлау",
+      "questions": [
+        {
+          "id": "informatics-v1-01",
+          "subjectId": "informatics",
+          "topicId": "new-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Python-да 17 // 5 өрнегінің мәні қандай?",
+          "answers": [
+            "2",
+            "3",
+            "3.4",
+            "4"
+          ],
+          "correctIndex": 1,
+          "explanation": "// бүтінге қарай төмен дөңгелектеп бөледі. 17/5=3,4 болғандықтан нәтиже 3.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3 ресми құжаттамасы",
+            "url": "https://docs.python.org/3/tutorial/introduction.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "// бүтінге қарай төмен дөңгелектеп бөледі. 17/5=3,4 болғандықтан нәтиже 3."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Бүтін бөлу",
+          "learningObjective": "Бүтін бөлу бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v1-02",
+          "subjectId": "informatics",
+          "topicId": "new-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Python-да \"DATA\"[-2] мәні қандай?",
+          "answers": [
+            "D",
+            "A",
+            "T",
+            "DA"
+          ],
+          "correctIndex": 2,
+          "explanation": "Теріс индекстер соңынан санайды: −1 соңғы A, −2 оның алдындағы T.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3 ресми құжаттамасы",
+            "url": "https://docs.python.org/3/tutorial/introduction.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Теріс индекстер соңынан санайды: −1 соңғы A, −2 оның алдындағы T."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Жолды индекстеу",
+          "learningObjective": "Жолды индекстеу бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v1-03",
+          "subjectId": "informatics",
+          "topicId": "new-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "a = [8, 4, 2, 6, 9] болса, a[1:4] мәнін тап.",
+          "answers": [
+            "[8, 4, 2]",
+            "[4, 2, 6, 9]",
+            "[2, 6, 9]",
+            "[4, 2, 6]"
+          ],
+          "correctIndex": 3,
+          "explanation": "Тілім 1 индексінен басталып, 4 индексін қоспайды. 1, 2, 3 индекстерінде 4, 2, 6 тұр.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3 ресми құжаттамасы",
+            "url": "https://docs.python.org/3/tutorial/introduction.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тілім 1 индексінен басталып, 4 индексін қоспайды. 1, 2, 3 индекстерінде 4, 2, 6 тұр."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Тілім",
+          "learningObjective": "Тілім бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v1-04",
+          "subjectId": "informatics",
+          "topicId": "new-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "list(range(2, 9, 3)) нәтижесі қандай?",
+          "answers": [
+            "[2, 5, 8]",
+            "[2, 5, 8, 9]",
+            "[3, 6, 9]",
+            "[2, 4, 6, 8]"
+          ],
+          "correctIndex": 0,
+          "explanation": "Аралық 2-ден басталып, 3-ке артады. 9 — жоғарғы шек, тізімге кірмейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3 ресми құжаттамасы",
+            "url": "https://docs.python.org/3/tutorial/controlflow.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Аралық 2-ден басталып, 3-ке артады. 9 — жоғарғы шек, тізімге кірмейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "range аралығы",
+          "learningObjective": "range аралығы бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v1-05",
+          "subjectId": "informatics",
+          "topicId": "new-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "a = [1, 2]; a.append([3, 4]) орындалғаннан кейін len(a) мәні қандай?",
+          "answers": [
+            "4",
+            "3",
+            "2",
+            "5"
+          ],
+          "correctIndex": 1,
+          "explanation": "append берілген тізімді бір элемент ретінде қосады. Нәтиже [1, 2, [3, 4]], ұзындығы 3.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3 ресми құжаттамасы",
+            "url": "https://docs.python.org/3/tutorial/datastructures.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "append берілген тізімді бір элемент ретінде қосады. Нәтиже [1, 2, [3, 4]], ұзындығы 3."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Тізімді толықтыру",
+          "learningObjective": "Тізімді толықтыру бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v1-06",
+          "subjectId": "informatics",
+          "topicId": "new-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "len({2, 5, 2, 7, 5}) мәнін тап.",
+          "answers": [
+            "5",
+            "2",
+            "3",
+            "4"
+          ],
+          "correctIndex": 2,
+          "explanation": "Жиын бірдей элементтерді біріктіреді. Онда 2, 5, 7 деген үш элемент қалады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3 ресми құжаттамасы",
+            "url": "https://docs.python.org/3/tutorial/datastructures.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жиын бірдей элементтерді біріктіреді. Онда 2, 5, 7 деген үш элемент қалады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Жиын",
+          "learningObjective": "Жиын бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v1-07",
+          "subjectId": "informatics",
+          "topicId": "new-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "d = {\"a\": 8, \"b\": 4} болса, d[\"b\"] неге тең?",
+          "answers": [
+            "8",
+            "b",
+            "2",
+            "4"
+          ],
+          "correctIndex": 3,
+          "explanation": "Сөздікте индекс кілт ретінде қолданылады. b кілтіне 4 мәні бекітілген.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3 ресми құжаттамасы",
+            "url": "https://docs.python.org/3/tutorial/datastructures.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Сөздікте индекс кілт ретінде қолданылады. b кілтіне 4 мәні бекітілген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Сөздік",
+          "learningObjective": "Сөздік бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v1-08",
+          "subjectId": "informatics",
+          "topicId": "new-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "x = 3, y = 5 болса, x < y and y == 4 мәні қандай?",
+          "answers": [
+            "False",
+            "True",
+            "None",
+            "4"
+          ],
+          "correctIndex": 0,
+          "explanation": "x < y — ақиқат. y == 4 — жалған. and екі шарт та ақиқат болғанда ғана ақиқат береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3 ресми құжаттамасы",
+            "url": "https://docs.python.org/3/library/stdtypes.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "x < y — ақиқат. y == 4 — жалған. and екі шарт та ақиқат болғанда ғана ақиқат береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Логикалық өрнек",
+          "learningObjective": "Логикалық өрнек бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v1-09",
+          "subjectId": "informatics",
+          "topicId": "new-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "\"at\" in \"data\" логикалық өрнегі қандай мән береді?",
+          "answers": [
+            "False",
+            "True",
+            "None",
+            "2"
+          ],
+          "correctIndex": 1,
+          "explanation": "in жолдың ішінен тұтас ішкі жолды іздейді. data сөзіндегі a мен t қатар орналасқан.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3 ресми құжаттамасы",
+            "url": "https://docs.python.org/3/library/stdtypes.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "in жолдың ішінен тұтас ішкі жолды іздейді. data сөзіндегі a мен t қатар орналасқан."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Мүшелікті тексеру",
+          "learningObjective": "Мүшелікті тексеру бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v1-10",
+          "subjectId": "informatics",
+          "topicId": "new-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "n = -2 болса, \"оң\" if n > 0 else \"оң емес\" нені қайтарады?",
+          "answers": [
+            "оң",
+            "False",
+            "оң емес",
+            "−2"
+          ],
+          "correctIndex": 2,
+          "explanation": "n > 0 шарты жалған болғандықтан else тармағындағы мәтін таңдалады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3 ресми құжаттамасы",
+            "url": "https://docs.python.org/3/tutorial/controlflow.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "n > 0 шарты жалған болғандықтан else тармағындағы мәтін таңдалады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Шартты өрнек",
+          "learningObjective": "Шартты өрнек бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v1-11",
+          "subjectId": "informatics",
+          "topicId": "new-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "n = 38 үшін n % 10 + n // 10 өрнегінің мәні қандай?",
+          "answers": [
+            "38",
+            "8",
+            "3",
+            "11"
+          ],
+          "correctIndex": 3,
+          "explanation": "10-ға бөлгендегі қалдық 8, бүтін бөлінді 3. Қосындысы 11.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3 ресми құжаттамасы",
+            "url": "https://docs.python.org/3/tutorial/introduction.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "10-ға бөлгендегі қалдық 8, бүтін бөлінді 3. Қосындысы 11."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Қалдық пен бүтін бөлу",
+          "learningObjective": "Қалдық пен бүтін бөлу бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v1-12",
+          "subjectId": "informatics",
+          "topicId": "new-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "[n*n for n in range(1, 7) if n % 2 == 0] нәтижесін тап.",
+          "answers": [
+            "[4, 16, 36]",
+            "[1, 9, 25]",
+            "[2, 4, 6]",
+            "[4, 16]"
+          ],
+          "correctIndex": 0,
+          "explanation": "range 1-ден 6-ға дейінгі сандарды береді. Жұп сандар 2, 4 және 6 квадратталды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3 ресми құжаттамасы",
+            "url": "https://docs.python.org/3/tutorial/datastructures.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "range 1-ден 6-ға дейінгі сандарды береді. Жұп сандар 2, 4 және 6 квадратталды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Тізім генераторы",
+          "learningObjective": "Тізім генераторы бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v1-13",
+          "subjectId": "informatics",
+          "topicId": "new-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "a = [1, 2]; b = a; b[0] = 5 орындалғанда a қандай болады?",
+          "answers": [
+            "[1, 2]",
+            "[5, 2]",
+            "[1, 5]",
+            "[2, 5]"
+          ],
+          "correctIndex": 1,
+          "explanation": "a мен b бір тізімге сілтеме жасайды. b[0] арқылы өзгерген элемент a арқылы да сол күйде көрінеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3 ресми құжаттамасы",
+            "url": "https://docs.python.org/3/tutorial/datastructures.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "a мен b бір тізімге сілтеме жасайды. b[0] арқылы өзгерген элемент a арқылы да сол күйде көрінеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Белгілеу және сілтеме",
+          "learningObjective": "Белгілеу және сілтеме бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v1-14",
+          "subjectId": "informatics",
+          "topicId": "new-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "d = {\"x\": 1}; d[\"x\"] += 4; d[\"y\"] = d[\"x\"] * 2. d[\"y\"] мәнін тап.",
+          "answers": [
+            "8",
+            "5",
+            "10",
+            "2"
+          ],
+          "correctIndex": 2,
+          "explanation": "Алдымен x мәні 1+4=5 болып өзгереді. Кейін y мәніне 5·2=10 жазылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3 ресми құжаттамасы",
+            "url": "https://docs.python.org/3/tutorial/datastructures.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Алдымен x мәні 1+4=5 болып өзгереді. Кейін y мәніне 5·2=10 жазылады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Сөздікті жаңарту",
+          "learningObjective": "Сөздікті жаңарту бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v1-15",
+          "subjectId": "informatics",
+          "topicId": "new-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "{1, 4, 6, 9} & {2, 4, 9, 10} нәтижесі қандай?",
+          "answers": [
+            "{1, 6}",
+            "{2, 10}",
+            "{1, 2, 4, 6, 9, 10}",
+            "{4, 9}"
+          ],
+          "correctIndex": 3,
+          "explanation": "& екі жиынға да кіретін элементтерді ғана қалдырады. Олар — 4 пен 9.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3 ресми құжаттамасы",
+            "url": "https://docs.python.org/3/library/stdtypes.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "& екі жиынға да кіретін элементтерді ғана қалдырады. Олар — 4 пен 9."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Жиындардың қиылысуы",
+          "learningObjective": "Жиындардың қиылысуы бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v1-16",
+          "subjectId": "informatics",
+          "topicId": "new-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "\"abcdef\"[::-2] нәтижесі қандай?",
+          "answers": [
+            "fdb",
+            "eca",
+            "bdf",
+            "fed"
+          ],
+          "correctIndex": 0,
+          "explanation": "Теріс қадам болғандықтан соңғы f-тен бастайды. Екі орын кері жүріп d, кейін b алынады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3 ресми құжаттамасы",
+            "url": "https://docs.python.org/3/library/stdtypes.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Теріс қадам болғандықтан соңғы f-тен бастайды. Екі орын кері жүріп d, кейін b алынады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Кері тілім",
+          "learningObjective": "Кері тілім бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v1-17",
+          "subjectId": "informatics",
+          "topicId": "new-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "a = [[1], [2]]; b = a[:]; b[0].append(9); b[1] = [7]. Соңында a мәнін тап.",
+          "answers": [
+            "[[1, 9], [7]]",
+            "[[1, 9], [2]]",
+            "[[1], [2]]",
+            "[[1], [7]]"
+          ],
+          "correctIndex": 1,
+          "explanation": "Тілім сыртқы тізімді көшіреді, ал ішкі тізімдер ортақ. append ортақ ішкі тізімді өзгертеді. b[1] үшін жаңа объект орнату тек b сыртқы тізіміне әсер етеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3 ресми құжаттамасы",
+            "url": "https://docs.python.org/3/tutorial/datastructures.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тілім сыртқы тізімді көшіреді, ал ішкі тізімдер ортақ. append ортақ ішкі тізімді өзгертеді. b[1] үшін жаңа объект орнату тек b сыртқы тізіміне әсер етеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Тізімдерді көшіру",
+          "learningObjective": "Тізімдерді көшіру бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v1-18",
+          "subjectId": "informatics",
+          "topicId": "new-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "[(x, y) for x in range(3) for y in range(3) if x < y and (x+y) % 2 == 0] нәтижесі қандай?",
+          "answers": [
+            "[(0, 1), (0, 2), (1, 2)]",
+            "[(2, 0)]",
+            "[(0, 2)]",
+            "[(0, 0), (1, 1), (2, 2)]"
+          ],
+          "correctIndex": 2,
+          "explanation": "x<y шартынан үш жұп қалады: (0,1), (0,2), (1,2). Олардың қосындылары 1, 2, 3; тек 2 жұп.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3 ресми құжаттамасы",
+            "url": "https://docs.python.org/3/tutorial/datastructures.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "x<y шартынан үш жұп қалады: (0,1), (0,2), (1,2). Олардың қосындылары 1, 2, 3; тек 2 жұп."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Кірістірілген генератор",
+          "learningObjective": "Кірістірілген генератор бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v1-19",
+          "subjectId": "informatics",
+          "topicId": "new-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "s = 0. Цикл i = 1, 2, …, 7 мәндерін ретімен қарайды. Жұп i кезінде continue, i = 5 кезінде break, басқа кезде s += i орындалады. Циклден кейін s неге тең?",
+          "answers": [
+            "9",
+            "16",
+            "6",
+            "4"
+          ],
+          "correctIndex": 3,
+          "explanation": "1 мен 3 қосылады, 2 мен 4 өткізіледі. 5 кезінде цикл қосу жасамай тоқтайды, сондықтан s=4.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3 ресми құжаттамасы",
+            "url": "https://docs.python.org/3/tutorial/controlflow.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "1 мен 3 қосылады, 2 мен 4 өткізіледі. 5 кезінде цикл қосу жасамай тоқтайды, сондықтан s=4."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Циклді үзу",
+          "learningObjective": "Циклді үзу бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v1-20",
+          "subjectId": "informatics",
+          "topicId": "new-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "A={1, 2, 3, 4}, B={3, 4, 5}, C={2, 5, 6}. (A | B) - (B & C) нәтижесі қандай?",
+          "answers": [
+            "{1, 2, 3, 4}",
+            "{1, 3, 4}",
+            "{1, 2, 5}",
+            "{1, 2, 3, 4, 5}"
+          ],
+          "correctIndex": 0,
+          "explanation": "A | B — {1,2,3,4,5}, ал B & C — {5}. Біріктіруден 5-ті алып тастағанда {1,2,3,4} қалады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python 3 ресми құжаттамасы",
+            "url": "https://docs.python.org/3/library/stdtypes.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "A | B — {1,2,3,4,5}, ал B & C — {5}. Біріктіруден 5-ті алып тастағанда {1,2,3,4} қалады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Жиындардың айырмасы",
+          "learningObjective": "Жиындардың айырмасы бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Компьютерлік ойлау"
+        }
+      ]
     }
   ]
 }

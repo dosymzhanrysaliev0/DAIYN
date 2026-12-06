@@ -296,7 +296,7 @@ export function prepareSubjectQuestions(subject, bank, plan, random = Math.rando
 }
 
 const APPROVED_PRACTICE_STATUSES = new Set(["approved"]);
-const LOCAL_PRACTICE_STATUSES = new Set(["approved", "auto-validated", "source-verified"]);
+const LOCAL_PRACTICE_STATUSES = new Set(["approved", "source-verified"]);
 
 function eligiblePracticeStatuses(includeDevelopmentContent = false) {
   return includeDevelopmentContent ? LOCAL_PRACTICE_STATUSES : APPROVED_PRACTICE_STATUSES;

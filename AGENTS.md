@@ -2,8 +2,9 @@
 
 - Keep this project static-first and usable without accounts, payment, ads, trackers, or required server APIs.
 - Keep access free and unlimited. Do not add required registration, advertising, tracking pixels, analytics SDKs, student-data sales, or paid API dependencies.
+- All tests are free and unlimited, with no daily or monthly cap, paid tiers, in-test ads, hidden tracking, personalized ads, or sale of student data. The required monthly infrastructure cost target is 0 KZT. Obtain explicit owner authorization before adding paid APIs, servers, databases, subscriptions, payments, domains, or billing details.
 - Keep all 16 subjects visible. Each subject card shows only its name and “20 сұрақ”; clicking opens its five numbered variants. Never repeat questions or count draft/rejected content to make a variant appear ready.
-- A one-subject variant is exactly 20 unique questions with the 10/6/4 easy/medium/hard split. In localhost development only, `auto-validated` and `source-verified` records can run with their status displayed. A public build may run only `approved` records. Full combo mode stays approved-only.
+- A one-subject variant is exactly 20 unique questions with the 10/6/4 easy/medium/hard split. In localhost development and in an authenticated, explicitly built private preview, `source-verified` records can run with their status displayed. Technical validation alone does not qualify content for these previews. A public build may run only `approved` records. Full combo mode stays approved-only.
 - Keep lesson/practice material separate from completed test attempts, and state plainly when a subject test is still being prepared.
 - Keep a user-controlled light/dark theme choice saved locally and apply it to every first-party page without a visible theme flash.
 - Do not deploy or publish unless the user explicitly asks in a separate request. Do not add paid services, card requirements, or surprise billing.
@@ -20,9 +21,9 @@
 
 - The current official reference is the NTC 2026 specification set checked on 2026-12-06. Do not present an unverified 2027 change as official; recheck the NTC before changing the blueprint.
 - Use `npm run coverage` for live bank and review-status counts. Never inflate question counts or alter review metadata to unlock any mode.
-- Full 20-question subject practice may use only 20 approved, unique questions with the 10/6/4 difficulty split. The 120-question/140-point exam also must satisfy each official subject, task-type, context, and score quota.
+- Public 20-question subject practice may use only 20 approved, unique questions with the 10/6/4 difficulty split. The 120-question/140-point exam also must satisfy each official subject, task-type, context, and score quota.
 - Before moving a question beyond `draft`, require subtopic, learning objective, exact official section, explanation, and answer-key validation. `source-verified` additionally requires a precise HTTPS source, the checked claim, and check date/method. `auto-validated` does not claim source verification; neither status means expert approval. Rights review and an identified human reviewer are required before `approved`.
-- Every ready single-subject bank contains at least 100 unique eligible questions organized into five complete 20-question variants.
+- P0 first delivers one complete variant per subject, then five per subject with at least 100 unique eligible questions.
 - The verified current Rule 18 scoring logic is documented in `docs/QUESTION_QUALITY.md`; retain its tests and do not claim demo results are official scores.
 - The progress import limit is 5,000,000 bytes (5 MB). Keep UI, code and docs aligned; validate imported data and keep it on-device.
 - Question reports are stored locally and prepared for the student to copy/send. Do not imply they are delivered to the project owner until a safe, configured delivery channel exists.

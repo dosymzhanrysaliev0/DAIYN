@@ -101,6 +101,782 @@
           "license": "unresolved"
         }
       ]
+    },
+    {
+      "id": "p0-section-1",
+      "title": "Сандар",
+      "questions": [
+        {
+          "id": "mathematics-v1-01",
+          "subjectId": "mathematics",
+          "topicId": "p0-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "(2a³b)² өрнегін ықшамда.",
+          "answers": [
+            "4a⁶b²",
+            "2a⁶b²",
+            "4a⁵b²",
+            "4a⁹b²"
+          ],
+          "correctIndex": 0,
+          "explanation": "Көбейтіндінің әр көбейткіші квадратталады: 2²=4, (a³)²=a⁶ және b².",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Есеп DAIYN үшін жазылды. Есептеу ережесі: OpenStax Algebra and Trigonometry 2e, 1-тарау.",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/1-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Көбейтіндінің әр көбейткіші квадратталады: 2²=4, (a³)²=a⁶ және b²."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Алгебралық өрнек",
+          "learningObjective": "Алгебралық өрнек бойынша тиісті ережені қолданып есептеу және нәтижені тексеру.",
+          "officialSection": "Сандар"
+        },
+        {
+          "id": "mathematics-v1-02",
+          "subjectId": "mathematics",
+          "topicId": "p0-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "81^(3/4) мәнін тап.",
+          "answers": [
+            "9",
+            "27",
+            "18",
+            "64"
+          ],
+          "correctIndex": 1,
+          "explanation": "81-дің төртінші түбірі — 3. Оны кубқа көтерсек, 27 шығады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Есеп DAIYN үшін жазылды. Есептеу ережесі: OpenStax Algebra and Trigonometry 2e, 2-тарау.",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "81-дің төртінші түбірі — 3. Оны кубқа көтерсек, 27 шығады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Рационал көрсеткіш",
+          "learningObjective": "Рационал көрсеткіш бойынша тиісті ережені қолданып есептеу және нәтижені тексеру.",
+          "officialSection": "Сандар"
+        },
+        {
+          "id": "mathematics-v1-09",
+          "subjectId": "mathematics",
+          "topicId": "p0-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "sin α=3/5, cos α=4/5. tan α мәнін тап.",
+          "answers": [
+            "3/4",
+            "4/3",
+            "12/25",
+            "1/5"
+          ],
+          "correctIndex": 0,
+          "explanation": "Тангенс синустың косинусқа қатынасы: (3/5)/(4/5)=3/4.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Есеп DAIYN үшін жазылды. Есептеу ережесі: OpenStax Algebra and Trigonometry 2e, 7-тарау.",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/7-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тангенс синустың косинусқа қатынасы: (3/5)/(4/5)=3/4."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Тригонометрия",
+          "learningObjective": "Тригонометрия бойынша тиісті ережені қолданып есептеу және нәтижені тексеру.",
+          "officialSection": "Сандар"
+        }
+      ]
+    },
+    {
+      "id": "p0-section-2",
+      "title": "Теңдеулер",
+      "questions": [
+        {
+          "id": "mathematics-v1-03",
+          "subjectId": "mathematics",
+          "topicId": "p0-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "x²−7x+10=0 теңдеуінің кіші түбірін тап.",
+          "answers": [
+            "5",
+            "−2",
+            "2",
+            "−5"
+          ],
+          "correctIndex": 2,
+          "explanation": "(x−2)(x−5)=0, сондықтан түбірлері 2 мен 5. Кішісі — 2.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Есеп DAIYN үшін жазылды. Есептеу ережесі: OpenStax Algebra and Trigonometry 2e, 2-тарау.",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "(x−2)(x−5)=0, сондықтан түбірлері 2 мен 5. Кішісі — 2."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Квадрат теңдеу",
+          "learningObjective": "Квадрат теңдеу бойынша тиісті ережені қолданып есептеу және нәтижені тексеру.",
+          "officialSection": "Теңдеулер"
+        },
+        {
+          "id": "mathematics-v1-13",
+          "subjectId": "mathematics",
+          "topicId": "p0-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "√(x+6)=x теңдеуінің нақты шешімін тап.",
+          "answers": [
+            "3",
+            "−2",
+            "−2 және 3",
+            "6"
+          ],
+          "correctIndex": 0,
+          "explanation": "Квадраттағанда x²−x−6=0 шығады. −2 бастапқы теңдікте оң жағын теріс етеді. x=3 үшін √9=3.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Есеп DAIYN үшін жазылды. Есептеу ережесі: OpenStax Algebra and Trigonometry 2e, 2-тарау.",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Квадраттағанда x²−x−6=0 шығады. −2 бастапқы теңдікте оң жағын теріс етеді. x=3 үшін √9=3."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Иррационал теңдеу",
+          "learningObjective": "Иррационал теңдеу бойынша тиісті ережені қолданып есептеу және нәтижені тексеру.",
+          "officialSection": "Теңдеулер"
+        },
+        {
+          "id": "mathematics-v1-16",
+          "subjectId": "mathematics",
+          "topicId": "p0-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2cos²x−1=0 теңдеуінің [0; 2π) аралығындағы ең үлкен түбірін тап.",
+          "answers": [
+            "5π/4",
+            "3π/2",
+            "π/4",
+            "7π/4"
+          ],
+          "correctIndex": 3,
+          "explanation": "cos²x=1/2, сондықтан cos x=±√2/2. Тиісті бұрыштар π/4, 3π/4, 5π/4, 7π/4.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Есеп DAIYN үшін жазылды. Есептеу ережесі: OpenStax Algebra and Trigonometry 2e, 9-тарау.",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/9-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "cos²x=1/2, сондықтан cos x=±√2/2. Тиісті бұрыштар π/4, 3π/4, 5π/4, 7π/4."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Тригонометриялық теңдеу",
+          "learningObjective": "Тригонометриялық теңдеу бойынша тиісті ережені қолданып есептеу және нәтижені тексеру.",
+          "officialSection": "Теңдеулер"
+        },
+        {
+          "id": "mathematics-v1-18",
+          "subjectId": "mathematics",
+          "topicId": "p0-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "x²−(k+1)x+k+4=0 теңдеуінің бір ғана нақты түбірі болуы үшін k қандай мәндер қабылдайды?",
+          "answers": [
+            "−5 және 3",
+            "−3 және 5",
+            "1 және 4",
+            "тек 5"
+          ],
+          "correctIndex": 1,
+          "explanation": "D=(k+1)²−4(k+4)=k²−2k−15=(k−5)(k+3). Бір нақты түбір үшін D=0.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Есеп DAIYN үшін жазылды. Есептеу ережесі: OpenStax Algebra and Trigonometry 2e, 2-тарау.",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "D=(k+1)²−4(k+4)=k²−2k−15=(k−5)(k+3). Бір нақты түбір үшін D=0."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Параметрлі теңдеу",
+          "learningObjective": "Параметрлі теңдеу бойынша тиісті ережені қолданып есептеу және нәтижені тексеру.",
+          "officialSection": "Теңдеулер"
+        },
+        {
+          "id": "mathematics-v1-20",
+          "subjectId": "mathematics",
+          "topicId": "p0-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "sin(2x)=cos x теңдеуінің [0; 2π) аралығында неше әртүрлі түбірі бар?",
+          "answers": [
+            "2",
+            "3",
+            "6",
+            "4"
+          ],
+          "correctIndex": 3,
+          "explanation": "sin(2x)=2sin x cos x, сондықтан cos x(2sin x−1)=0. cos x=0 екі, sin x=1/2 тағы екі бөлек түбір береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Есеп DAIYN үшін жазылды. Есептеу ережесі: OpenStax Algebra and Trigonometry 2e, 9-тарау.",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/9-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "sin(2x)=2sin x cos x, сондықтан cos x(2sin x−1)=0. cos x=0 екі, sin x=1/2 тағы екі бөлек түбір береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Тригонометриялық алмастыру",
+          "learningObjective": "Тригонометриялық алмастыру бойынша тиісті ережені қолданып есептеу және нәтижені тексеру.",
+          "officialSection": "Теңдеулер"
+        }
+      ]
+    },
+    {
+      "id": "p0-section-4",
+      "title": "Теңсіздіктер",
+      "questions": [
+        {
+          "id": "mathematics-v1-04",
+          "subjectId": "mathematics",
+          "topicId": "p0-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "−3x+4>10 теңсіздігін шеш.",
+          "answers": [
+            "x>−2",
+            "x<2",
+            "x>2",
+            "x<−2"
+          ],
+          "correctIndex": 3,
+          "explanation": "−3x>6. Теріс санға бөлгенде белгі ауысады: x<−2.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Есеп DAIYN үшін жазылды. Есептеу ережесі: OpenStax Algebra and Trigonometry 2e, 2-тарау.",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "−3x>6. Теріс санға бөлгенде белгі ауысады: x<−2."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Сызықтық теңсіздік",
+          "learningObjective": "Сызықтық теңсіздік бойынша тиісті ережені қолданып есептеу және нәтижені тексеру.",
+          "officialSection": "Теңсіздіктер"
+        }
+      ]
+    },
+    {
+      "id": "p0-section-7",
+      "title": "Математикалық модельдеу мен талдау",
+      "questions": [
+        {
+          "id": "mathematics-v1-05",
+          "subjectId": "mathematics",
+          "topicId": "p0-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "A(−2; 1) және B(4; 10) арқылы өтетін түзудің бұрыштық коэффициентін тап.",
+          "answers": [
+            "3/2",
+            "2/3",
+            "9/2",
+            "−3/2"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ординаталар айырмасы 9, абсциссалар айырмасы 6. Көлбеулік 9/6=3/2.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Есеп DAIYN үшін жазылды. Есептеу ережесі: OpenStax Algebra and Trigonometry 2e, 2-тарау.",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ординаталар айырмасы 9, абсциссалар айырмасы 6. Көлбеулік 9/6=3/2."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Графиктің көлбеулігі",
+          "learningObjective": "Графиктің көлбеулігі бойынша тиісті ережені қолданып есептеу және нәтижені тексеру.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v1-07",
+          "subjectId": "mathematics",
+          "topicId": "p0-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Алты қатысушыдан екі адамды ретін ескермей неше тәсілмен таңдауға болады?",
+          "answers": [
+            "12",
+            "30",
+            "15",
+            "36"
+          ],
+          "correctIndex": 2,
+          "explanation": "Алты адамның кез келгені бесеуімен жұптаса алады. Әр жұп екі рет саналғандықтан 6·5/2=15.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Есеп DAIYN үшін жазылды. Есептеу ережесі: OpenStax Algebra and Trigonometry 2e, 13-тарау.",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/13-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Алты адамның кез келгені бесеуімен жұптаса алады. Әр жұп екі рет саналғандықтан 6·5/2=15."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Комбинаторика",
+          "learningObjective": "Комбинаторика бойынша тиісті ережені қолданып есептеу және нәтижені тексеру.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v1-08",
+          "subjectId": "mathematics",
+          "topicId": "p0-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Әділ алты қырлы текшені бір рет лақтырғанда 4-тен үлкен сан түсу ықтималдығы қандай?",
+          "answers": [
+            "1/2",
+            "2/3",
+            "1/6",
+            "1/3"
+          ],
+          "correctIndex": 3,
+          "explanation": "Алты тең мүмкіндіктің екеуі қолайлы: 5 және 6. Сондықтан P=2/6=1/3.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Есеп DAIYN үшін жазылды. Есептеу ережесі: OpenStax Algebra and Trigonometry 2e, 13-тарау.",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/13-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Алты тең мүмкіндіктің екеуі қолайлы: 5 және 6. Сондықтан P=2/6=1/3."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Ықтималдық",
+          "learningObjective": "Ықтималдық бойынша тиісті ережені қолданып есептеу және нәтижені тексеру.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v1-12",
+          "subjectId": "mathematics",
+          "topicId": "p0-section-7",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Көлбеулігі 2 болатын, A(1; 3) арқылы өтетін түзу y=−x+7 түзуімен қай нүктеде қиылысады?",
+          "answers": [
+            "(2; 3)",
+            "(3; 4)",
+            "(−2; 9)",
+            "(2; 5)"
+          ],
+          "correctIndex": 3,
+          "explanation": "Бірінші түзу y=2x+1. 2x+1=−x+7 теңдігінен x=2, y=5.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Есеп DAIYN үшін жазылды. Есептеу ережесі: OpenStax Algebra and Trigonometry 2e, 2-тарау.",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бірінші түзу y=2x+1. 2x+1=−x+7 теңдігінен x=2, y=5."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Түзулердің қиылысуы",
+          "learningObjective": "Түзулердің қиылысуы бойынша тиісті ережені қолданып есептеу және нәтижені тексеру.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v1-14",
+          "subjectId": "mathematics",
+          "topicId": "p0-section-7",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "30 оқушының 18-і шахмат, 13-і дойбы ойнайды, 7-еуі екеуін де ойнайды. Кездейсоқ таңдалған оқушының кемінде бір ойын ойнау ықтималдығы қандай?",
+          "answers": [
+            "3/5",
+            "4/5",
+            "7/30",
+            "11/15"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ортақ 7 оқушы екі рет саналған. Кемінде біреуін ойнайтындар 18+13−7=24, үлесі 24/30=4/5.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Есеп DAIYN үшін жазылды. Есептеу ережесі: OpenStax Algebra and Trigonometry 2e, 13-тарау.",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/13-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ортақ 7 оқушы екі рет саналған. Кемінде біреуін ойнайтындар 18+13−7=24, үлесі 24/30=4/5."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Оқиғалардың бірігуі",
+          "learningObjective": "Оқиғалардың бірігуі бойынша тиісті ережені қолданып есептеу және нәтижені тексеру.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v1-17",
+          "subjectId": "mathematics",
+          "topicId": "p0-section-7",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Төрт қыз бен үш ұлдың арасынан үш адам таңдалады. Таңдалғандардың арасында кемінде бір ұл бар. Осы шартта дәл екі қыз таңдалу ықтималдығы қандай?",
+          "answers": [
+            "18/31",
+            "18/35",
+            "12/31",
+            "6/7"
+          ],
+          "correctIndex": 0,
+          "explanation": "Рұқсат етілген 35−4=31 үштік бар. Дәл екі қыз бен бір ұл болатын үштік саны C(4,2)·3=18.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Есеп DAIYN үшін жазылды. Есептеу ережесі: OpenStax Algebra and Trigonometry 2e, 13-тарау.",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/13-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Рұқсат етілген 35−4=31 үштік бар. Дәл екі қыз бен бір ұл болатын үштік саны C(4,2)·3=18."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Шартты санау",
+          "learningObjective": "Шартты санау бойынша тиісті ережені қолданып есептеу және нәтижені тексеру.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        }
+      ]
+    },
+    {
+      "id": "p0-section-6",
+      "title": "Тізбектер",
+      "questions": [
+        {
+          "id": "mathematics-v1-06",
+          "subjectId": "mathematics",
+          "topicId": "p0-section-6",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "a₁=7, d=−3 болатын арифметикалық прогрессияның бесінші мүшесін тап.",
+          "answers": [
+            "−8",
+            "−5",
+            "4",
+            "19"
+          ],
+          "correctIndex": 1,
+          "explanation": "Бірінші мүшеден бесіншіге жету үшін айырманы төрт рет қосамыз: 7+4·(−3)=−5.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Есеп DAIYN үшін жазылды. Есептеу ережесі: OpenStax Algebra and Trigonometry 2e, 13-тарау.",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/13-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бірінші мүшеден бесіншіге жету үшін айырманы төрт рет қосамыз: 7+4·(−3)=−5."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Арифметикалық прогрессия",
+          "learningObjective": "Арифметикалық прогрессия бойынша тиісті ережені қолданып есептеу және нәтижені тексеру.",
+          "officialSection": "Тізбектер"
+        },
+        {
+          "id": "mathematics-v1-11",
+          "subjectId": "mathematics",
+          "topicId": "p0-section-6",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Оң еселікті геометриялық прогрессияда b₂=6, b₅=162. Алғашқы төрт мүшесінің қосындысын тап.",
+          "answers": [
+            "78",
+            "54",
+            "80",
+            "72"
+          ],
+          "correctIndex": 2,
+          "explanation": "b₅/b₂=27=q³, демек q=3. Алғашқы төрт мүше 2, 6, 18, 54, қосындысы 80.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Есеп DAIYN үшін жазылды. Есептеу ережесі: OpenStax Algebra and Trigonometry 2e, 13-тарау.",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/13-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "b₅/b₂=27=q³, демек q=3. Алғашқы төрт мүше 2, 6, 18, 54, қосындысы 80."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Геометриялық прогрессия",
+          "learningObjective": "Геометриялық прогрессия бойынша тиісті ережені қолданып есептеу және нәтижені тексеру.",
+          "officialSection": "Тізбектер"
+        },
+        {
+          "id": "mathematics-v1-19",
+          "subjectId": "mathematics",
+          "topicId": "p0-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Арифметикалық прогрессияда a₃=11, a₈=26. Алғашқы n мүшесінің қосындысы 250-ден асатын ең кіші n-ді тап.",
+          "answers": [
+            "11",
+            "13",
+            "12",
+            "10"
+          ],
+          "correctIndex": 2,
+          "explanation": "d=3 және a₁=5. S₁₁=11(5+35)/2=220, S₁₂=12(5+38)/2=258. Барлық мүше оң, қосынды өспелі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Есеп DAIYN үшін жазылды. Есептеу ережесі: OpenStax Algebra and Trigonometry 2e, 13-тарау.",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/13-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "d=3 және a₁=5. S₁₁=11(5+35)/2=220, S₁₂=12(5+38)/2=258. Барлық мүше оң, қосынды өспелі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Прогрессия және шек",
+          "learningObjective": "Прогрессия және шек бойынша тиісті ережені қолданып есептеу және нәтижені тексеру.",
+          "officialSection": "Тізбектер"
+        }
+      ]
+    },
+    {
+      "id": "p0-section-8",
+      "title": "Планиметрия",
+      "questions": [
+        {
+          "id": "mathematics-v1-10",
+          "subjectId": "mathematics",
+          "topicId": "p0-section-8",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "P(1; −2) және Q(6; 10) нүктелерінің арақашықтығын тап.",
+          "answers": [
+            "12",
+            "13",
+            "17",
+            "√119"
+          ],
+          "correctIndex": 1,
+          "explanation": "Координата айырмалары 5 және 12. Арақашықтық √(25+144)=13.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Есеп DAIYN үшін жазылды. Есептеу ережесі: OpenStax Algebra and Trigonometry 2e, 2-тарау.",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Координата айырмалары 5 және 12. Арақашықтық √(25+144)=13."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Координаталық геометрия",
+          "learningObjective": "Координаталық геометрия бойынша тиісті ережені қолданып есептеу және нәтижені тексеру.",
+          "officialSection": "Планиметрия"
+        },
+        {
+          "id": "mathematics-v1-15",
+          "subjectId": "mathematics",
+          "topicId": "p0-section-8",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Диаметрінің ұштары (−3; 4) және (5; −2) болатын шеңбердің центрі мен радиусын тап.",
+          "answers": [
+            "(1; 1), r=10",
+            "(4; −3), r=5",
+            "(1; 1), r=5",
+            "(2; 2), r=5"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ортасы координаталардың орташа мәні — (1; 1). Диаметрі √(8²+6²)=10, сондықтан радиусы 5.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Есеп DAIYN үшін жазылды. Есептеу ережесі: OpenStax Algebra and Trigonometry 2e, 2-тарау.",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ортасы координаталардың орташа мәні — (1; 1). Диаметрі √(8²+6²)=10, сондықтан радиусы 5."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Шеңбердің центрі",
+          "learningObjective": "Шеңбердің центрі бойынша тиісті ережені қолданып есептеу және нәтижені тексеру.",
+          "officialSection": "Планиметрия"
+        }
+      ]
     }
   ]
 }

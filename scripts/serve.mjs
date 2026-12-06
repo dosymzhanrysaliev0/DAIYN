@@ -4,12 +4,13 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const selected = process.argv[2] || "site";
+const selected = process.argv[2] || "dist";
 const base = path.resolve(root, selected);
 if (!base.startsWith(`${root}${path.sep}`)) throw new Error("Serve path must stay inside project.");
 const mime = { ".html": "text/html; charset=utf-8", ".css": "text/css; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".json": "application/json; charset=utf-8", ".svg": "image/svg+xml", ".xml": "application/xml; charset=utf-8", ".txt": "text/plain; charset=utf-8", ".webmanifest": "application/manifest+json" };
 const port = Number(process.env.PORT || (selected === "admin" ? 4174 : 4173));
 const server = createServer(async (request, response) => {
+  if (selected === "dist-preview") response.setHeader("X-Robots-Tag", "noindex, nofollow");
   try {
     const raw = decodeURIComponent(new URL(request.url, "http://localhost").pathname);
     const relative = raw === "/" ? "index.html" : raw.replace(/^\/+/, "");

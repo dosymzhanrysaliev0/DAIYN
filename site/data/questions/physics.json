@@ -101,6 +101,758 @@
           "license": "unresolved"
         }
       ]
+    },
+    {
+      "id": "new-section-1",
+      "title": "Механика",
+      "questions": [
+        {
+          "id": "physics-v1-01",
+          "subjectId": "physics",
+          "topicId": "new-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Массасы 3 кг арбаға горизонталь бағытта 12 Н қорытқы күш әсер етеді. Үдеудің модулі қандай?",
+          "answers": [
+            "9 м/с²",
+            "4 м/с²",
+            "15 м/с²",
+            "36 м/с²"
+          ],
+          "correctIndex": 1,
+          "explanation": "Қорытқы күш пен масса арқылы a=12/3=4 м/с².",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics, 4-тарау",
+            "url": "https://openstax.org/books/physics/pages/4-section-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қорытқы күш пен масса арқылы a=12/3=4 м/с²."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Ньютонның екінші заңы",
+          "learningObjective": "Ньютонның екінші заңы бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v1-02",
+          "subjectId": "physics",
+          "topicId": "new-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Дене түзу сызық бойымен тұрақты жылдамдықпен қозғалады. Қорытқы күш неге тең?",
+          "answers": [
+            "Ауырлық күшіне",
+            "Үйкеліс күшіне",
+            "0 Н",
+            "Дененің импульсіне"
+          ],
+          "correctIndex": 2,
+          "explanation": "Жылдамдық векторы өзгермесе, үдеу нөл. Ньютонның екінші заңы бойынша қорытқы күш те нөл.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics, 4-тарау",
+            "url": "https://openstax.org/books/physics/pages/4-section-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жылдамдық векторы өзгермесе, үдеу нөл. Ньютонның екінші заңы бойынша қорытқы күш те нөл."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Инерция",
+          "learningObjective": "Инерция бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v1-03",
+          "subjectId": "physics",
+          "topicId": "new-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қол қабырғаға 30 Н күшпен әсер етеді. Қабырғаның қолға түсіретін күшін таңда.",
+          "answers": [
+            "30 Н, сол бағытта",
+            "15 Н, қарама-қарсы бағытта",
+            "0 Н, қабырға қозғалмайды",
+            "30 Н, қарама-қарсы бағытта"
+          ],
+          "correctIndex": 3,
+          "explanation": "Әрекет және қарсы әрекет екі денеге түседі. Модульдері бірдей, бағыттары қарама-қарсы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics, 4-тарау",
+            "url": "https://openstax.org/books/physics/pages/4-section-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Әрекет және қарсы әрекет екі денеге түседі. Модульдері бірдей, бағыттары қарама-қарсы."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Ньютонның үшінші заңы",
+          "learningObjective": "Ньютонның үшінші заңы бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v1-04",
+          "subjectId": "physics",
+          "topicId": "new-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Массасы 0,4 кг доп 5 м/с жылдамдықпен ұшады. Импульсінің модулі қандай?",
+          "answers": [
+            "2 кг·м/с",
+            "0,08 кг·м/с",
+            "4,6 кг·м/с",
+            "12,5 кг·м/с"
+          ],
+          "correctIndex": 0,
+          "explanation": "Импульс модулі масса мен жылдамдықтың көбейтіндісі: 0,4·5=2 кг·м/с.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics, 8-тарау",
+            "url": "https://openstax.org/books/physics/pages/8-section-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Импульс модулі масса мен жылдамдықтың көбейтіндісі: 0,4·5=2 кг·м/с."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Дене импульсі",
+          "learningObjective": "Дене импульсі бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v1-05",
+          "subjectId": "physics",
+          "topicId": "new-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Арбаға 0,25 с бойы 8 Н тұрақты қорытқы күш әсер етті. Осы уақыттағы импульс өзгерісінің модулін тап.",
+          "answers": [
+            "0,5 Н·с",
+            "2 Н·с",
+            "8 Н·с",
+            "32 Н·с"
+          ],
+          "correctIndex": 1,
+          "explanation": "Қорытқы күш импульсі қозғалыс мөлшерінің өзгерісіне тең: 8·0,25=2 Н·с.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics, 8-тарау",
+            "url": "https://openstax.org/books/physics/pages/8-section-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қорытқы күш импульсі қозғалыс мөлшерінің өзгерісіне тең: 8·0,25=2 Н·с."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Күш импульсі",
+          "learningObjective": "Күш импульсі бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v1-06",
+          "subjectId": "physics",
+          "topicId": "new-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Арбаны орын ауыстыру бағытымен 15 Н күш тартады. Ол 4 м жылжыса, осы күштің жұмысы қандай?",
+          "answers": [
+            "3,75 Дж",
+            "11 Дж",
+            "60 Дж",
+            "19 Дж"
+          ],
+          "correctIndex": 2,
+          "explanation": "Күш орын ауыстырумен бағыттас, сондықтан A=15·4=60 Дж.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics, 9-тарау",
+            "url": "https://openstax.org/books/physics/pages/9-section-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Күш орын ауыстырумен бағыттас, сондықтан A=15·4=60 Дж."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Механикалық жұмыс",
+          "learningObjective": "Механикалық жұмыс бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v1-07",
+          "subjectId": "physics",
+          "topicId": "new-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қозғалтқыш 5 секундта 120 Дж жұмыс атқарды. Орташа қуаты қандай?",
+          "answers": [
+            "600 Вт",
+            "115 Вт",
+            "125 Вт",
+            "24 Вт"
+          ],
+          "correctIndex": 3,
+          "explanation": "Қуат — жұмыс пен уақыттың қатынасы: 120/5=24 Вт.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics, 9-тарау",
+            "url": "https://openstax.org/books/physics/pages/9-section-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қуат — жұмыс пен уақыттың қатынасы: 120/5=24 Вт."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Қуат",
+          "learningObjective": "Қуат бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v1-11",
+          "subjectId": "physics",
+          "topicId": "new-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Массасы 500 г денеге шығысқа 6 Н және батысқа 2 Н күш әсер етеді. Үдеуі қандай?",
+          "answers": [
+            "2 м/с² шығысқа",
+            "4 м/с² батысқа",
+            "16 м/с² шығысқа",
+            "8 м/с² шығысқа"
+          ],
+          "correctIndex": 3,
+          "explanation": "Қорытқы күш шығысқа 4 Н. Масса 0,5 кг, сондықтан үдеу шығысқа 4/0,5=8 м/с².",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics, 4-тарау",
+            "url": "https://openstax.org/books/physics/pages/4-section-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қорытқы күш шығысқа 4 Н. Масса 0,5 кг, сондықтан үдеу шығысқа 4/0,5=8 м/с²."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Қорытқы күш және масса",
+          "learningObjective": "Қорытқы күш және масса бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v1-12",
+          "subjectId": "physics",
+          "topicId": "new-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2 кг арба 6 м/с жылдамдықпен тыныш тұрған 1 кг арбаға соғылып, онымен бірікті. Сыртқы импульс елеусіз болса, ортақ жылдамдық қандай?",
+          "answers": [
+            "4 м/с",
+            "2 м/с",
+            "3 м/с",
+            "6 м/с"
+          ],
+          "correctIndex": 0,
+          "explanation": "Бастапқы жүйенің импульсі 12 кг·м/с. Соқтығысқаннан кейін осы импульс жалпы массасы 3 кг жүйеге тиесілі: v=4 м/с.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics, 8-тарау",
+            "url": "https://openstax.org/books/physics/pages/8-section-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бастапқы жүйенің импульсі 12 кг·м/с. Соқтығысқаннан кейін осы импульс жалпы массасы 3 кг жүйеге тиесілі: v=4 м/с."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Серпімсіз соқтығыс",
+          "learningObjective": "Серпімсіз соқтығыс бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v1-13",
+          "subjectId": "physics",
+          "topicId": "new-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "0,5 кг доп шығысқа 8 м/с жылдамдықпен барып, батысқа 4 м/с жылдамдықпен қайтты. Импульс өзгерісі қандай?",
+          "answers": [
+            "2 кг·м/с батысқа",
+            "6 кг·м/с батысқа",
+            "6 кг·м/с шығысқа",
+            "2 кг·м/с шығысқа"
+          ],
+          "correctIndex": 1,
+          "explanation": "Шығыс оң бағыт болса, Δp=0,5·(−4−8)=−6 кг·м/с. Теріс таңба батысты көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics, 8-тарау",
+            "url": "https://openstax.org/books/physics/pages/8-section-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Шығыс оң бағыт болса, Δp=0,5·(−4−8)=−6 кг·м/с. Теріс таңба батысты көрсетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Импульс бағыты",
+          "learningObjective": "Импульс бағыты бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v1-14",
+          "subjectId": "physics",
+          "topicId": "new-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2 кг дене жерден 5 м биіктікте тыныш тұр. Үйкеліссіз төмендегенде жерден 2 м биіктікте оның кинетикалық энергиясы неше джоуль? g=10 м/с².",
+          "answers": [
+            "40 Дж",
+            "100 Дж",
+            "60 Дж",
+            "140 Дж"
+          ],
+          "correctIndex": 2,
+          "explanation": "Кинетикалық энергия жоғалған потенциалдық энергияға тең: mg·(5−2)=2·10·3=60 Дж.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics, 9-тарау",
+            "url": "https://openstax.org/books/physics/pages/9-section-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Кинетикалық энергия жоғалған потенциалдық энергияға тең: mg·(5−2)=2·10·3=60 Дж."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Механикалық энергия",
+          "learningObjective": "Механикалық энергия бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v1-17",
+          "subjectId": "physics",
+          "topicId": "new-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Оңға 4 м/с жылдамдықпен келе жатқан 2 кг арба солға 2 м/с жылдамдықпен келе жатқан 1 кг арбамен соқтығысып бірікті. Сыртқы импульс елеусіз. Кинетикалық энергия қаншаға азайды?",
+          "answers": [
+            "6 Дж",
+            "12 Дж",
+            "16 Дж",
+            "18 Дж"
+          ],
+          "correctIndex": 1,
+          "explanation": "Жүйе импульсі 2·4−1·2=6 кг·м/с. Біріккен массаның жылдамдығы 2 м/с. Бастапқы энергия 18 Дж, соңғысы 6 Дж, айырма 12 Дж.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics, 8-тарау",
+            "url": "https://openstax.org/books/physics/pages/8-section-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жүйе импульсі 2·4−1·2=6 кг·м/с. Біріккен массаның жылдамдығы 2 м/с. Бастапқы энергия 18 Дж, соңғысы 6 Дж, айырма 12 Дж."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Импульс пен энергия",
+          "learningObjective": "Импульс пен энергия бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v1-18",
+          "subjectId": "physics",
+          "topicId": "new-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Массасы 5 кг жүк бастапқы және соңғы сәтте тыныш. Көлбеу бойымен оны 3 м биіктікке көтеру үшін тарту күші 180 Дж жұмыс істеді. g=10 м/с². Үйкеліс күшінің жұмысы қандай?",
+          "answers": [
+            "30 Дж",
+            "−150 Дж",
+            "−30 Дж",
+            "−180 Дж"
+          ],
+          "correctIndex": 2,
+          "explanation": "Кинетикалық энергия өзгермейді. Ауырлық жұмысы −mgh=−150 Дж, нормаль күш жұмысы 0. 180−150+Aүйк=0, сондықтан Aүйк=−30 Дж.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics, 9-тарау",
+            "url": "https://openstax.org/books/physics/pages/9-section-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Кинетикалық энергия өзгермейді. Ауырлық жұмысы −mgh=−150 Дж, нормаль күш жұмысы 0. 180−150+Aүйк=0, сондықтан Aүйк=−30 Дж."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Көтеру және үйкелістің жұмысы",
+          "learningObjective": "Көтеру және үйкелістің жұмысы бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v1-20",
+          "subjectId": "physics",
+          "topicId": "new-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Массасы 0,2 кг доп қабырғаға перпендикуляр 10 м/с жылдамдықпен келіп, 7 м/с жылдамдықпен кері қайтты. Жанасу 0,02 с. Осы бағыттағы ауырлық импульсі елеусіз болса, қабырғаның допқа орташа күшінің модулі қандай?",
+          "answers": [
+            "170 Н",
+            "30 Н",
+            "70 Н",
+            "100 Н"
+          ],
+          "correctIndex": 0,
+          "explanation": "Қабырғаға қарай бағыт оң болса, Δp=0,2·(−7−10)=−3,4 Н·с. Модулін уақытқа бөлеміз: 3,4/0,02=170 Н.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics, 8-тарау",
+            "url": "https://openstax.org/books/physics/pages/8-section-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қабырғаға қарай бағыт оң болса, Δp=0,2·(−7−10)=−3,4 Н·с. Модулін уақытқа бөлеміз: 3,4/0,02=170 Н."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Орташа күш",
+          "learningObjective": "Орташа күш бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Механика"
+        }
+      ]
+    },
+    {
+      "id": "new-section-3",
+      "title": "Электр және магнетизм",
+      "questions": [
+        {
+          "id": "physics-v1-08",
+          "subjectId": "physics",
+          "topicId": "new-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Кернеуі 15 В болатын 5 Ом резистордағы ток күші қандай?",
+          "answers": [
+            "3 А",
+            "0,33 А",
+            "10 А",
+            "75 А"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ом заңы бойынша I=U/R=15/5=3 А.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics, 19-тарау",
+            "url": "https://openstax.org/books/physics/pages/19-section-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ом заңы бойынша I=U/R=15/5=3 А."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Ом заңы",
+          "learningObjective": "Ом заңы бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Электр және магнетизм"
+        },
+        {
+          "id": "physics-v1-09",
+          "subjectId": "physics",
+          "topicId": "new-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тізбектей жалғанған 2 Ом және 7 Ом резисторлардың баламалы кедергісі қандай?",
+          "answers": [
+            "5 Ом",
+            "9 Ом",
+            "14 Ом",
+            "14/9 Ом"
+          ],
+          "correctIndex": 1,
+          "explanation": "Тізбектей жалғауда кедергілер қосылады: 2+7=9 Ом.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics, 19-тарау",
+            "url": "https://openstax.org/books/physics/pages/19-section-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тізбектей жалғауда кедергілер қосылады: 2+7=9 Ом."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Тізбектей жалғау",
+          "learningObjective": "Тізбектей жалғау бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Электр және магнетизм"
+        },
+        {
+          "id": "physics-v1-10",
+          "subjectId": "physics",
+          "topicId": "new-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "6 Ом екі бірдей резисторды параллель жалғады. Баламалы кедергі қандай?",
+          "answers": [
+            "6 Ом",
+            "12 Ом",
+            "3 Ом",
+            "18 Ом"
+          ],
+          "correctIndex": 2,
+          "explanation": "Екі бірдей параллель тармақтың баламалы кедергісі R/2=3 Ом.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics, 19-тарау",
+            "url": "https://openstax.org/books/physics/pages/19-section-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Екі бірдей параллель тармақтың баламалы кедергісі R/2=3 Ом."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Параллель жалғау",
+          "learningObjective": "Параллель жалғау бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Электр және магнетизм"
+        },
+        {
+          "id": "physics-v1-15",
+          "subjectId": "physics",
+          "topicId": "new-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2 Ом және 4 Ом резисторлар 12 В идеал көзге тізбектей жалғанған. 4 Ом резистордағы кернеуді тап.",
+          "answers": [
+            "4 В",
+            "6 В",
+            "12 В",
+            "8 В"
+          ],
+          "correctIndex": 3,
+          "explanation": "Жалпы кедергі 6 Ом, ток 2 А. 4 Ом резистордағы кернеу 2·4=8 В.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics, 19-тарау",
+            "url": "https://openstax.org/books/physics/pages/19-section-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жалпы кедергі 6 Ом, ток 2 А. 4 Ом резистордағы кернеу 2·4=8 В."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Кернеудің бөлінуі",
+          "learningObjective": "Кернеудің бөлінуі бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Электр және магнетизм"
+        },
+        {
+          "id": "physics-v1-16",
+          "subjectId": "physics",
+          "topicId": "new-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "6 Ом резисторға 12 В берілген. Ол тұрақты режимде 10 с ішінде қанша энергия бөледі?",
+          "answers": [
+            "240 Дж",
+            "20 Дж",
+            "120 Дж",
+            "720 Дж"
+          ],
+          "correctIndex": 0,
+          "explanation": "I=12/6=2 А, P=UI=24 Вт, сондықтан E=Pt=240 Дж.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics, 19-тарау",
+            "url": "https://openstax.org/books/physics/pages/19-section-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "I=12/6=2 А, P=UI=24 Вт, сондықтан E=Pt=240 Дж."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Электр қуаты",
+          "learningObjective": "Электр қуаты бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Электр және магнетизм"
+        },
+        {
+          "id": "physics-v1-19",
+          "subjectId": "physics",
+          "topicId": "new-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "6 Ом және 3 Ом резисторлар параллель жалғанған. Бұл тармақтар блогы 4 Ом резистормен тізбектей, ал тізбекке 12 В берілген. 3 Ом тармағында қуат қандай?",
+          "answers": [
+            "8/3 Вт",
+            "12 Вт",
+            "48 Вт",
+            "16/3 Вт"
+          ],
+          "correctIndex": 3,
+          "explanation": "Параллель блок 2 Ом, жалпы кедергі 6 Ом, ток 2 А. Блоктағы кернеу 4 В, сондықтан 3 Ом тармақтың қуаты 4²/3=16/3 Вт.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics, 19-тарау",
+            "url": "https://openstax.org/books/physics/pages/19-section-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Параллель блок 2 Ом, жалпы кедергі 6 Ом, ток 2 А. Блоктағы кернеу 4 В, сондықтан 3 Ом тармақтың қуаты 4²/3=16/3 Вт."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Аралас тізбек",
+          "learningObjective": "Аралас тізбек бойынша тиісті ережені немесе алгоритмді қолдану.",
+          "officialSection": "Электр және магнетизм"
+        }
+      ]
     }
   ]
 }

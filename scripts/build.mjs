@@ -1,11 +1,14 @@
-import { cp, mkdir, readFile, rm, writeFile } from "node:fs/promises";
+import { createHash } from "node:crypto";
+import { readdir, cp, mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { getPracticeVariantCounts } from "../site/core.js";
 import { generateSubjectPages } from "./seo-pages.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const source = path.join(root, "site");
-const output = path.join(root, "dist");
+const privatePreview = process.argv[2] === "--private-preview";
+const output = path.join(root, privatePreview ? "dist-preview" : "dist");
 const rawUrl = process.env.SITE_URL || "http://localhost:4173";
 let siteUrl;
 try {
@@ -18,6 +21,25 @@ try {
 await rm(output, { recursive: true, force: true });
 await mkdir(output, { recursive: true });
 await cp(source, output, { recursive: true });
+const manifestPath = path.join(output, "data", "manifest.json");
+const manifest = JSON.parse(await readFile(manifestPath, "utf8"));
+manifest.privatePreview = privatePreview;
+const revision = createHash("sha256");
+for (const subject of manifest.subjects) {
+  const data = await readFile(path.join(output, "data", subject.file), "utf8");
+  const bank = JSON.parse(data);
+  subject.bankVersion = createHash("sha256").update(data).digest("hex").slice(0, 12);
+  revision.update(subject.bankVersion);
+  subject.practice = {
+    approved: getPracticeVariantCounts(bank).filter((variant) => variant.ready),
+    checked: getPracticeVariantCounts(bank, { includeDevelopmentContent: true }).filter((variant) => variant.ready),
+  };
+}
+await writeFile(manifestPath, JSON.stringify(manifest));
+const workerPath = path.join(output, "sw.js");
+const worker = await readFile(workerPath, "utf8");
+const cacheVersion = revision.update(String(privatePreview)).digest("hex").slice(0, 12);
+await writeFile(workerPath, worker.replace("shell-v22", `shell-v22-${cacheVersion}`));
 const publicUrls = await generateSubjectPages(output, siteUrl);
 const indexPath = path.join(output, "index.html");
 const siteData = JSON.stringify({ "@context": "https://schema.org", "@type": "WebSite", name: "Дайын — тегін ҰБТ дайындығы", url: `${siteUrl}/`, inLanguage: "kk" }).replace(/</g, "\\u003c");
@@ -31,4 +53,15 @@ if (siteUrl.startsWith("https://")) {
   const headersPath = path.join(output, "_headers");
   await writeFile(headersPath, `${await readFile(headersPath, "utf8")}  Strict-Transport-Security: max-age=31536000; includeSubDomains\n`);
 }
-console.log(`Static output built: ${path.relative(root, output)} (${publicUrls.length} indexable pages, SITE_URL=${siteUrl})`);
+if (privatePreview) {
+  const files = await readdir(output, { recursive: true });
+  for (const file of files.filter((entry) => entry.endsWith(".html"))) {
+    const page = path.join(output, file);
+    const html = await readFile(page, "utf8");
+    await writeFile(page, html.replace(/<head[^>]*>/i, '$&<meta name="robots" content="noindex, nofollow">'));
+  }
+  await writeFile(path.join(output, "robots.txt"), "User-agent: *\nDisallow: /\n");
+  const headersPath = path.join(output, "_headers");
+  await writeFile(headersPath, `${await readFile(headersPath, "utf8")}  X-Robots-Tag: noindex, nofollow\n`);
+}
+console.log(`Static output built: ${path.relative(root, output)} (${publicUrls.length} pages${privatePreview ? ", noindex" : ""}, SITE_URL=${siteUrl})`);
