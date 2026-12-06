@@ -688,7 +688,7 @@
       "name": "Химия",
       "icon": "⚗",
       "mandatory": false,
-      "questionCount": 43,
+      "questionCount": 63,
       "approvedQuestionCount": 0,
       "file": "./questions/chemistry.json",
       "topics": [
@@ -741,6 +741,16 @@
           "id": "variant-two-section-6",
           "title": "Есептер",
           "questionCount": 3
+        },
+        {
+          "id": "variant-three-section-2",
+          "title": "Химиялық реакциялардың жүру заңдылықтары",
+          "questionCount": 12
+        },
+        {
+          "id": "variant-three-section-6",
+          "title": "Есептер",
+          "questionCount": 8
         }
       ],
       "approvedBreakdown": {

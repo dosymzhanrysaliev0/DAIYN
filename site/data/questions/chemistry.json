@@ -1623,6 +1623,758 @@
           "officialSection": "Есептер"
         }
       ]
+    },
+    {
+      "id": "variant-three-section-2",
+      "title": "Химиялық реакциялардың жүру заңдылықтары",
+      "questions": [
+        {
+          "id": "chemistry-v3-01",
+          "subjectId": "chemistry",
+          "topicId": "variant-three-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бренстед–Лоури теориясы бойынша қышқылға қандай қасиет тән?",
+          "answers": [
+            "Протон қабылдау",
+            "Протон беру",
+            "Нейтрон беру",
+            "Электрон жұбын ғана беру"
+          ],
+          "correctIndex": 1,
+          "explanation": "Бренстед–Лоури анықтамасы бойынша қышқыл реакцияда H⁺ протонын береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Brønsted–Lowry Acids and Bases",
+            "url": "https://openstax.org/books/chemistry-2e/pages/14-1-bronsted-lowry-acids-and-bases"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Протон беру. Бренстед–Лоури анықтамасы бойынша қышқыл реакцияда H⁺ протонын береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Протон беру",
+          "learningObjective": "«Протон беру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v3-02",
+          "subjectId": "chemistry",
+          "topicId": "variant-three-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "H₂CO₃ бір протон бергенде қандай бөлшек түзіледі?",
+          "answers": [
+            "HCO₃⁻",
+            "CO₃²⁻",
+            "H₃CO₃⁺",
+            "OH⁻"
+          ],
+          "correctIndex": 0,
+          "explanation": "H₂CO₃-тен бір H⁺ бөлінгенде бір сутегі атомы және бір оң заряд кемиді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Brønsted–Lowry Acids and Bases",
+            "url": "https://openstax.org/books/chemistry-2e/pages/14-1-bronsted-lowry-acids-and-bases"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "HCO₃⁻. H₂CO₃-тен бір H⁺ бөлінгенде бір сутегі атомы және бір оң заряд кемиді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Қышқылға түйіндес негіз",
+          "learningObjective": "«Қышқылға түйіндес негіз» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v3-03",
+          "subjectId": "chemistry",
+          "topicId": "variant-three-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "NH₃ протон қабылдағанда қандай ионға айналады?",
+          "answers": [
+            "NH₂⁻",
+            "NO₃⁻",
+            "N₂H₄⁺",
+            "NH₄⁺"
+          ],
+          "correctIndex": 3,
+          "explanation": "NH₃-ке H⁺ қосылғанда сутек атомдарының саны төртке, заряд +1-ге жетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Brønsted–Lowry Acids and Bases",
+            "url": "https://openstax.org/books/chemistry-2e/pages/14-1-bronsted-lowry-acids-and-bases"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "NH₄⁺. NH₃-ке H⁺ қосылғанда сутек атомдарының саны төртке, заряд +1-ге жетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Негізге түйіндес қышқыл",
+          "learningObjective": "«Негізге түйіндес қышқыл» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v3-04",
+          "subjectId": "chemistry",
+          "topicId": "variant-three-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "HCl + H₂O → H₃O⁺ + Cl⁻ реакциясында су қандай рөл атқарады?",
+          "answers": [
+            "Протон беретін қышқыл",
+            "Электрон беретін тотықсыздандырғыш",
+            "Протон қабылдайтын негіз",
+            "Өзгермейтін катализатор"
+          ],
+          "correctIndex": 2,
+          "explanation": "Су HCl-ден протон алып, H₃O⁺ ионына айналады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Brønsted–Lowry Acids and Bases",
+            "url": "https://openstax.org/books/chemistry-2e/pages/14-1-bronsted-lowry-acids-and-bases"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Протон қабылдайтын негіз. Су HCl-ден протон алып, H₃O⁺ ионына айналады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Судың негіз ретіндегі рөлі",
+          "learningObjective": "«Судың негіз ретіндегі рөлі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v3-05",
+          "subjectId": "chemistry",
+          "topicId": "variant-three-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай бөлшек жағдайға қарай H⁺ беріп те, қабылдап та әрекеттесе алады?",
+          "answers": [
+            "Na⁺",
+            "HCO₃⁻",
+            "K⁺",
+            "NO₃⁻"
+          ],
+          "correctIndex": 1,
+          "explanation": "HCO₃⁻ протон беріп CO₃²⁻ немесе протон қабылдап H₂CO₃ түзе алады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Brønsted–Lowry Acids and Bases",
+            "url": "https://openstax.org/books/chemistry-2e/pages/14-1-bronsted-lowry-acids-and-bases"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "HCO₃⁻. HCO₃⁻ протон беріп CO₃²⁻ немесе протон қабылдап H₂CO₃ түзе алады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Амфипротонды бөлшек",
+          "learningObjective": "«Амфипротонды бөлшек» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v3-07",
+          "subjectId": "chemistry",
+          "topicId": "variant-three-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сулы ерітіндінің берілген температурада бейтарап болуының шарты қандай?",
+          "answers": [
+            "[H₃O⁺] > [OH⁻]",
+            "[H₃O⁺] < [OH⁻]",
+            "[H₃O⁺] = 0",
+            "[H₃O⁺] = [OH⁻]"
+          ],
+          "correctIndex": 3,
+          "explanation": "Бейтараптық гидроксоний мен гидроксид мөлшерінің теңдігін білдіреді. Бейтарап pH температураға тәуелді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · pH and pOH",
+            "url": "https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "[H₃O⁺] = [OH⁻]. Бейтараптық гидроксоний мен гидроксид мөлшерінің теңдігін білдіреді. Бейтарап pH температураға тәуелді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Бейтараптық шарты",
+          "learningObjective": "«Бейтараптық шарты» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v3-09",
+          "subjectId": "chemistry",
+          "topicId": "variant-three-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай екі бөлшек елеулі мөлшерде бірге болғанда буферлік жұп құрады?",
+          "answers": [
+            "Na⁺ және Cl⁻",
+            "CH₃COOH және CH₃COO⁻",
+            "H₃O⁺ және Cl⁻",
+            "K⁺ және OH⁻"
+          ],
+          "correctIndex": 1,
+          "explanation": "Буферге әлсіз қышқыл мен соған түйіндес негіздің елеулі мөлшері қажет. Ацетат сірке қышқылының түйіндес негізі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Acid-Base Equilibria Summary",
+            "url": "https://openstax.org/books/chemistry-2e/pages/14-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "CH₃COOH және CH₃COO⁻. Буферге әлсіз қышқыл мен соған түйіндес негіздің елеулі мөлшері қажет. Ацетат сірке қышқылының түйіндес негізі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Буфердің құрамы",
+          "learningObjective": "«Буфердің құрамы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v3-10",
+          "subjectId": "chemistry",
+          "topicId": "variant-three-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қышқыл-негіз титрлеуінде эквиваленттік нүкте нені білдіреді?",
+          "answers": [
+            "Реагенттер реакция теңдеуіндегі қатынасқа сай жұмсалған сәтті",
+            "Индикатордың кез келген түс өзгерісін",
+            "Қышқыл мен негіздің көлемдері тең болған сәтті",
+            "Ерітінді алғаш рет сұйылтылған сәтті"
+          ],
+          "correctIndex": 0,
+          "explanation": "Эквиваленттік нүктені реакция стехиометриясы анықтайды. Ерітінділердің концентрациясы әртүрлі болса, көлемдері тең болмауы мүмкін.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Acid-Base Titrations",
+            "url": "https://openstax.org/books/chemistry-2e/pages/14-7-acid-base-titrations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Реагенттер реакция теңдеуіндегі қатынасқа сай жұмсалған сәтті. Эквиваленттік нүктені реакция стехиометриясы анықтайды. Ерітінділердің концентрациясы әртүрлі болса, көлемдері тең болмауы мүмкін."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Эквиваленттік нүкте",
+          "learningObjective": "«Эквиваленттік нүкте» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v3-13",
+          "subjectId": "chemistry",
+          "topicId": "variant-three-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Натрий ацетатының судағы ерітіндісі неге сілтілік болады?",
+          "answers": [
+            "Натрий ионы судан протон қабылдап, OH⁻ түзеді",
+            "Ацетат судан протон қабылдап, OH⁻ түзеді",
+            "Ацетат протон беріп, H₃O⁺ түзеді",
+            "Екі ион да сумен әрекеттеспей, pH-ты арттырады"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ацетат әлсіз сірке қышқылының түйіндес негізі. Сумен әрекеттесіп CH₃COOH пен OH⁻ түзеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Acid-Base Equilibria Summary",
+            "url": "https://openstax.org/books/chemistry-2e/pages/14-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ацетат судан протон қабылдап, OH⁻ түзеді. Ацетат әлсіз сірке қышқылының түйіндес негізі. Сумен әрекеттесіп CH₃COOH пен OH⁻ түзеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Әлсіз қышқыл тұзы",
+          "learningObjective": "«Әлсіз қышқыл тұзы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v3-14",
+          "subjectId": "chemistry",
+          "topicId": "variant-three-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "CH₃COOH/CH₃COO⁻ буферіне аздаған OH⁻ қосылса, оны көбіне қай бөлшек бейтараптайды?",
+          "answers": [
+            "CH₃COOH",
+            "CH₃COO⁻",
+            "Na⁺",
+            "H₂O"
+          ],
+          "correctIndex": 0,
+          "explanation": "OH⁻ әлсіз қышқылдан протон алып, су түзеді. Осы кезде CH₃COOH-тың бір бөлігі ацетатқа айналады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Acid-Base Equilibria Summary",
+            "url": "https://openstax.org/books/chemistry-2e/pages/14-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "CH₃COOH. OH⁻ әлсіз қышқылдан протон алып, су түзеді. Осы кезде CH₃COOH-тың бір бөлігі ацетатқа айналады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Буферге негіз қосу",
+          "learningObjective": "«Буферге негіз қосу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v3-15",
+          "subjectId": "chemistry",
+          "topicId": "variant-three-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Әлсіз қышқыл күшті негізбен титрленеді. Эквиваленттік нүктеде 25 °C-та pH әдетте 7-ден жоғары. Неліктен?",
+          "answers": [
+            "Күшті негіз міндетті түрде стехиометриялық артық мөлшерде қалады",
+            "Түзілген түйіндес негіз судан H₃O⁺ түзеді",
+            "Индикатор ерітіндіге көп мөлшерде OH⁻ бөледі",
+            "Түзілген түйіндес негіз сумен әрекеттесіп, OH⁻ түзеді"
+          ],
+          "correctIndex": 3,
+          "explanation": "Эквиваленттік нүктеде артық титрантты жорамалдаудың қажеті жоқ. Әлсіз қышқылдың түйіндес негізі сумен әрекеттескенде pH өседі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Acid-Base Titrations",
+            "url": "https://openstax.org/books/chemistry-2e/pages/14-7-acid-base-titrations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Түзілген түйіндес негіз сумен әрекеттесіп, OH⁻ түзеді. Эквиваленттік нүктеде артық титрантты жорамалдаудың қажеті жоқ. Әлсіз қышқылдың түйіндес негізі сумен әрекеттескенде pH өседі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Титрлеу қисығы",
+          "learningObjective": "«Титрлеу қисығы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v3-20",
+          "subjectId": "chemistry",
+          "topicId": "variant-three-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бірдей көлем мен температурада A буферінде әлсіз қышқыл мен түйіндес негіздің әрқайсысы 0,10 моль/л, B буферінде әрқайсысы 0,010 моль/л. Бастапқы pH шамалас. Қайсысы қосылған қышқылдың көбірек мөлшеріне шыдайды?",
+          "answers": [
+            "B буфері",
+            "Екеуінің сыйымдылығы бірдей",
+            "A буфері",
+            "Алғашқы pH-ы шамалас болғандықтан анықтау мүмкін емес"
+          ],
+          "correctIndex": 2,
+          "explanation": "Құрамдастардың қатынасы бастапқы pH-ты жуықтап анықтайды. Бірдей көлемде A буферінде қосылған H⁺-ті байланыстыра алатын түйіндес негіз көбірек.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Acid-Base Equilibria Summary",
+            "url": "https://openstax.org/books/chemistry-2e/pages/14-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "A буфері. Құрамдастардың қатынасы бастапқы pH-ты жуықтап анықтайды. Бірдей көлемде A буферінде қосылған H⁺-ті байланыстыра алатын түйіндес негіз көбірек."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Буфердің сыйымдылығы",
+          "learningObjective": "«Буфердің сыйымдылығы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        }
+      ]
+    },
+    {
+      "id": "variant-three-section-6",
+      "title": "Есептер",
+      "questions": [
+        {
+          "id": "chemistry-v3-06",
+          "subjectId": "chemistry",
+          "topicId": "variant-three-section-6",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сұйылтылған ерітіндіде [H₃O⁺] = 10⁻⁴ моль/л. pH шамамен нешеге тең?",
+          "answers": [
+            "4",
+            "10",
+            "−4",
+            "0,0004"
+          ],
+          "correctIndex": 0,
+          "explanation": "Сұйылтылған ерітінді үшін pH ≈ −log₁₀[H₃O⁺]. Теріс логарифм 4-ке тең.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · pH and pOH",
+            "url": "https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "4. Сұйылтылған ерітінді үшін pH ≈ −log₁₀[H₃O⁺]. Теріс логарифм 4-ке тең."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "pH анықтамасы",
+          "learningObjective": "«pH анықтамасы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Есептер"
+        },
+        {
+          "id": "chemistry-v3-08",
+          "subjectId": "chemistry",
+          "topicId": "variant-three-section-6",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "25 °C-та ерітіндінің pOH-ы 3 болса, pH-ы нешеге тең?",
+          "answers": [
+            "3",
+            "7",
+            "11",
+            "17"
+          ],
+          "correctIndex": 2,
+          "explanation": "25 °C-та pH + pOH = 14. Сондықтан pH = 14 − 3 = 11.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · pH and pOH",
+            "url": "https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "11. 25 °C-та pH + pOH = 14. Сондықтан pH = 14 − 3 = 11."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "pOH-тан pH табу",
+          "learningObjective": "«pOH-тан pH табу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Есептер"
+        },
+        {
+          "id": "chemistry-v3-11",
+          "subjectId": "chemistry",
+          "topicId": "variant-three-section-6",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "A ерітіндісінің pH-ы 3, B ерітіндісінікі 5. Сұйылтылған бұл ерітінділерде A-дағы [H₃O⁺] B-дағыдан қанша есе артық?",
+          "answers": [
+            "2 есе",
+            "10 есе",
+            "1000 есе",
+            "100 есе"
+          ],
+          "correctIndex": 3,
+          "explanation": "pH айырмасы 2 бірлік болғандықтан концентрациялар қатынасы 10² = 100.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · pH and pOH",
+            "url": "https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "100 есе. pH айырмасы 2 бірлік болғандықтан концентрациялар қатынасы 10² = 100."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Логарифмдік шкала",
+          "learningObjective": "«Логарифмдік шкала» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Есептер"
+        },
+        {
+          "id": "chemistry-v3-12",
+          "subjectId": "chemistry",
+          "topicId": "variant-three-section-6",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "25 °C-та 0,0050 моль/л Ba(OH)₂ ерітіндісі толық диссоциацияланды. [OH⁻] қандай?",
+          "answers": [
+            "0,0050 моль/л",
+            "0,0025 моль/л",
+            "0,010 моль/л",
+            "0,020 моль/л"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ba(OH)₂-нің бір формулалық бірлігі ерітіндіге екі OH⁻ ионын береді. Сондықтан 2 × 0,0050 = 0,010 моль/л.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · pH and pOH",
+            "url": "https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "0,010 моль/л. Ba(OH)₂-нің бір формулалық бірлігі ерітіндіге екі OH⁻ ионын береді. Сондықтан 2 × 0,0050 = 0,010 моль/л."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Толық диссоциация",
+          "learningObjective": "«Толық диссоциация» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Есептер"
+        },
+        {
+          "id": "chemistry-v3-16",
+          "subjectId": "chemistry",
+          "topicId": "variant-three-section-6",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "20,0 мл 0,150 моль/л H₂SO₄ ерітіндісіндегі екі протонды да бейтараптау үшін 0,200 моль/л NaOH ерітіндісінің қанша көлемі керек?",
+          "answers": [
+            "15,0 мл",
+            "20,0 мл",
+            "30,0 мл",
+            "60,0 мл"
+          ],
+          "correctIndex": 2,
+          "explanation": "Қышқыл мөлшері 0,0200 × 0,150 = 0,00300 моль. Екі протонға 0,00600 моль NaOH қажет, көлемі 0,00600/0,200 = 0,0300 л.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Acid-Base Titrations",
+            "url": "https://openstax.org/books/chemistry-2e/pages/14-7-acid-base-titrations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "30,0 мл. Қышқыл мөлшері 0,0200 × 0,150 = 0,00300 моль. Екі протонға 0,00600 моль NaOH қажет, көлемі 0,00600/0,200 = 0,0300 л."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Стехиометриялық қатынас",
+          "learningObjective": "«Стехиометриялық қатынас» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Есептер"
+        },
+        {
+          "id": "chemistry-v3-17",
+          "subjectId": "chemistry",
+          "topicId": "variant-three-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "40 мл 0,10 моль/л HCl мен 60 мл 0,050 моль/л NaOH араластырылды. Көлемдер қосылады деп алғанда ерітіндінің pH-ы шамамен қандай?",
+          "answers": [
+            "3",
+            "2",
+            "7",
+            "12"
+          ],
+          "correctIndex": 1,
+          "explanation": "Бастапқыда 4 ммоль HCl және 3 ммоль NaOH бар. 1 ммоль артық қышқыл 0,100 л көлемде 0,010 моль/л береді, pH ≈ 2.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Acid-Base Titrations",
+            "url": "https://openstax.org/books/chemistry-2e/pages/14-7-acid-base-titrations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "2. Бастапқыда 4 ммоль HCl және 3 ммоль NaOH бар. 1 ммоль артық қышқыл 0,100 л көлемде 0,010 моль/л береді, pH ≈ 2."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Араластырғаннан кейінгі артық қышқыл",
+          "learningObjective": "«Араластырғаннан кейінгі артық қышқыл» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Есептер"
+        },
+        {
+          "id": "chemistry-v3-18",
+          "subjectId": "chemistry",
+          "topicId": "variant-three-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Монопротонды әлсіз HA қышқылын күшті негізбен титрлеуде эквиваленттік көлем 32 мл, ал pKₐ = 4,8. 16 мл титрант қосылғандағы pH шамамен қандай?",
+          "answers": [
+            "4,8",
+            "2,4",
+            "7,0",
+            "9,2"
+          ],
+          "correctIndex": 0,
+          "explanation": "Жартылай эквиваленттік нүктеде HA мөлшерінің жартысы A⁻ түріне өтеді. Қатынас [A⁻]/[HA] ≈ 1 болғанда pH ≈ pKₐ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Acid-Base Titrations",
+            "url": "https://openstax.org/books/chemistry-2e/pages/14-7-acid-base-titrations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "4,8. Жартылай эквиваленттік нүктеде HA мөлшерінің жартысы A⁻ түріне өтеді. Қатынас [A⁻]/[HA] ≈ 1 болғанда pH ≈ pKₐ."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Жартылай эквиваленттік нүкте",
+          "learningObjective": "«Жартылай эквиваленттік нүкте» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Есептер"
+        },
+        {
+          "id": "chemistry-v3-19",
+          "subjectId": "chemistry",
+          "topicId": "variant-three-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір температурада судың иондық көбейтіндісі Kᵥ = 4,0 × 10⁻¹⁴. Сол температурада таза судың pH-ы шамамен қандай?",
+          "answers": [
+            "7,00 және су бейтарап",
+            "6,70 және су қышқыл",
+            "7,30 және су сілтілік",
+            "6,70 және су бейтарап"
+          ],
+          "correctIndex": 3,
+          "explanation": "Таза суда [H₃O⁺] = [OH⁻] = √Kᵥ = 2,0 × 10⁻⁷ моль/л. Теңдік бейтараптықты білдіреді, ал теріс логарифм ≈ 6,70.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · pH and pOH",
+            "url": "https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "6,70 және су бейтарап. Таза суда [H₃O⁺] = [OH⁻] = √Kᵥ = 2,0 × 10⁻⁷ моль/л. Теңдік бейтараптықты білдіреді, ал теріс логарифм ≈ 6,70."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Температура және бейтарап pH",
+          "learningObjective": "«Температура және бейтарап pH» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Есептер"
+        }
+      ]
     }
   ]
 }
