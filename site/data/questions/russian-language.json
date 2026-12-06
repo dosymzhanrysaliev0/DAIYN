@@ -853,6 +853,758 @@
           "officialSection": "Грамматические и пунктуационные нормы"
         }
       ]
+    },
+    {
+      "id": "variant-two-section-1",
+      "title": "Орфографические нормы",
+      "questions": [
+        {
+          "id": "russian-language-v2-01",
+          "subjectId": "russian-language",
+          "topicId": "variant-two-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Выберите нормативное написание слова со значением «письменное извещение».",
+          "answers": [
+            "обьявление",
+            "объявление",
+            "обявление",
+            "обияявление"
+          ],
+          "correctIndex": 1,
+          "explanation": "После приставки об-, оканчивающейся на согласную, перед я пишется разделительный ъ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, функции ъ и ь",
+            "url": "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/funkcii-i-pravopisanie-myagkogo-i-tverdogo-znakov"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "объявление. После приставки об-, оканчивающейся на согласную, перед я пишется разделительный ъ."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Разделительный твёрдый знак",
+          "learningObjective": "Применить и объяснить понятие «Разделительный твёрдый знак» на примере.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v2-02",
+          "subjectId": "russian-language",
+          "topicId": "variant-two-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Выберите нормативную форму множественного числа слова «семья».",
+          "answers": [
+            "семьи",
+            "семъи",
+            "семи",
+            "семйи"
+          ],
+          "correctIndex": 0,
+          "explanation": "В слове семьи мягкий знак отделяет согласную м от и и пишется внутри корня.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, функции ъ и ь",
+            "url": "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/funkcii-i-pravopisanie-myagkogo-i-tverdogo-znakov"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "семьи. В слове семьи мягкий знак отделяет согласную м от и и пишется внутри корня."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Разделительный мягкий знак",
+          "learningObjective": "Применить и объяснить понятие «Разделительный мягкий знак» на примере.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v2-03",
+          "subjectId": "russian-language",
+          "topicId": "variant-two-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Как пишется глагол в предложении «Поезд скоро … на станцию»?",
+          "answers": [
+            "преедет",
+            "приехает",
+            "прейдёт",
+            "приедет"
+          ],
+          "correctIndex": 3,
+          "explanation": "В слове приедет приставка при- указывает на приближение к месту назначения.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, гласные в приставках пре- и при-",
+            "url": "https://gramota.ru/uchebnik/pravila/glasnye-v-pristavkakh-pre-i-pri"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "приедет. В слове приедет приставка при- указывает на приближение к месту назначения."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Приставка приближения",
+          "learningObjective": "Применить и объяснить понятие «Приставка приближения» на примере.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v2-04",
+          "subjectId": "russian-language",
+          "topicId": "variant-two-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Как написать глагол со значением «прикрепить клеем»?",
+          "answers": [
+            "преклеить",
+            "при клеить",
+            "приклеить",
+            "при-клеить"
+          ],
+          "correctIndex": 2,
+          "explanation": "При- обозначает присоединение предмета к поверхности. Приставка пишется слитно.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, гласные в приставках пре- и при-",
+            "url": "https://gramota.ru/uchebnik/pravila/glasnye-v-pristavkakh-pre-i-pri"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "приклеить. При- обозначает присоединение предмета к поверхности. Приставка пишется слитно."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Приставка присоединения",
+          "learningObjective": "Применить и объяснить понятие «Приставка присоединения» на примере.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v2-05",
+          "subjectId": "russian-language",
+          "topicId": "variant-two-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Выберите слово, означающее «очень добрый».",
+          "answers": [
+            "придобрый",
+            "предобрый",
+            "пре добрый",
+            "пре-добрый"
+          ],
+          "correctIndex": 1,
+          "explanation": "Пре- может обозначать высокую степень качества и быть близкой по значению к слову очень.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, гласные в приставках пре- и при-",
+            "url": "https://gramota.ru/uchebnik/pravila/glasnye-v-pristavkakh-pre-i-pri"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "предобрый. Пре- может обозначать высокую степень качества и быть близкой по значению к слову очень."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Высокая степень признака",
+          "learningObjective": "Применить и объяснить понятие «Высокая степень признака» на примере.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v2-09",
+          "subjectId": "russian-language",
+          "topicId": "variant-two-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "В каком слове ь обозначает мягкость предшествующей согласной, а не разделение?",
+          "answers": [
+            "вьюга",
+            "конь",
+            "семья",
+            "ручьи"
+          ],
+          "correctIndex": 1,
+          "explanation": "В слове конь ь стоит в конце и передаёт мягкость н. В остальных словах он разделяет согласную и последующую гласную.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, функции ъ и ь",
+            "url": "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/funkcii-i-pravopisanie-myagkogo-i-tverdogo-znakov"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "конь. В слове конь ь стоит в конце и передаёт мягкость н. В остальных словах он разделяет согласную и последующую гласную."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Мягкость согласной",
+          "learningObjective": "Применить и объяснить понятие «Мягкость согласной» на примере.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v2-13",
+          "subjectId": "russian-language",
+          "topicId": "variant-two-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Как правильно написать слово в значении «закрыть не до конца»?",
+          "answers": [
+            "прекрыть",
+            "прикрыть",
+            "при крыть",
+            "при-крыть"
+          ],
+          "correctIndex": 1,
+          "explanation": "При- может обозначать неполноту действия: прикрыть значит закрыть слегка или не полностью.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, гласные в приставках пре- и при-",
+            "url": "https://gramota.ru/uchebnik/pravila/glasnye-v-pristavkakh-pre-i-pri"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "прикрыть. При- может обозначать неполноту действия: прикрыть значит закрыть слегка или не полностью."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Неполнота действия",
+          "learningObjective": "Применить и объяснить понятие «Неполнота действия» на примере.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v2-14",
+          "subjectId": "russian-language",
+          "topicId": "variant-two-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Вставьте букву: «Перед поездкой мы осмотрели под…езд к дому».",
+          "answers": [
+            "ъ",
+            "ь",
+            "и",
+            "э"
+          ],
+          "correctIndex": 0,
+          "explanation": "В слове подъезд после приставки под- на согласную перед е пишется разделительный ъ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, функции ъ и ь",
+            "url": "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/funkcii-i-pravopisanie-myagkogo-i-tverdogo-znakov"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "ъ. В слове подъезд после приставки под- на согласную перед е пишется разделительный ъ."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Знак перед е после приставки",
+          "learningObjective": "Применить и объяснить понятие «Знак перед е после приставки» на примере.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v2-18",
+          "subjectId": "russian-language",
+          "topicId": "variant-two-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "В какой паре обе формы написаны верно и знаки выполняют разделительную функцию?",
+          "answers": [
+            "съёмка, вьюга",
+            "сьёмка, вьюга",
+            "съёмка, въюга",
+            "сьёмка, въюга"
+          ],
+          "correctIndex": 0,
+          "explanation": "В съёмке ъ стоит после приставки с- перед ё. Во вьюге внутри корня перед ю пишется ь.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, функции ъ и ь",
+            "url": "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/funkcii-i-pravopisanie-myagkogo-i-tverdogo-znakov"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "съёмка, вьюга. В съёмке ъ стоит после приставки с- перед ё. Во вьюге внутри корня перед ю пишется ь."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Сопоставление разделительных знаков",
+          "learningObjective": "Применить и объяснить понятие «Сопоставление разделительных знаков» на примере.",
+          "officialSection": "Орфографические нормы"
+        }
+      ]
+    },
+    {
+      "id": "variant-two-section-2",
+      "title": "Грамматические и пунктуационные нормы",
+      "questions": [
+        {
+          "id": "russian-language-v2-06",
+          "subjectId": "russian-language",
+          "topicId": "variant-two-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Какой знак нужен вместо многоточия: «Тренер сказал… “Начинаем разминку”»?",
+          "answers": [
+            "Двоеточие",
+            "Точка с запятой",
+            "Тире",
+            "Запятая"
+          ],
+          "correctIndex": 0,
+          "explanation": "После слов автора, которые вводят прямую речь, перед открывающими кавычками ставится двоеточие.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, знаки при прямой речи",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoj-orfografii-i-punktuacii/znaki-pri-pryamoj-rechi"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Двоеточие. После слов автора, которые вводят прямую речь, перед открывающими кавычками ставится двоеточие."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Двоеточие перед прямой речью",
+          "learningObjective": "Применить и объяснить понятие «Двоеточие перед прямой речью» на примере.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v2-07",
+          "subjectId": "russian-language",
+          "topicId": "variant-two-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Какой знак отмечает заимствованные без изменения слова внутри авторского предложения?",
+          "answers": [
+            "Скобки",
+            "Дефис",
+            "Точка с запятой",
+            "Кавычки"
+          ],
+          "correctIndex": 3,
+          "explanation": "Дословно процитированные слова в тексте обычно выделяются кавычками.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, оформление цитат",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/vydelenie-kavychkami-tsitat-i-chuzhikh-slov"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Кавычки. Дословно процитированные слова в тексте обычно выделяются кавычками."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Границы цитаты",
+          "learningObjective": "Применить и объяснить понятие «Границы цитаты» на примере.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v2-08",
+          "subjectId": "russian-language",
+          "topicId": "variant-two-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Какой знак ставится перед каждой новой репликой диалога, когда она начинается с отдельного абзаца без кавычек?",
+          "answers": [
+            "Запятая",
+            "Двоеточие",
+            "Тире",
+            "Скобка"
+          ],
+          "correctIndex": 2,
+          "explanation": "Оформленные с новой строки реплики диалога начинаются с тире.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, знаки при прямой речи",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoj-orfografii-i-punktuacii/znaki-pri-pryamoj-rechi"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тире. Оформленные с новой строки реплики диалога начинаются с тире."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Начало реплики диалога",
+          "learningObjective": "Применить и объяснить понятие «Начало реплики диалога» на примере.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v2-10",
+          "subjectId": "russian-language",
+          "topicId": "variant-two-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Какое сочетание прямо указывает, что дальше последует переформулировка предыдущей мысли?",
+          "answers": [
+            "то есть",
+            "как будто",
+            "потому что",
+            "несмотря на то что"
+          ],
+          "correctIndex": 0,
+          "explanation": "Сочетание то есть вводит пояснение, по-другому выражающее уже названное.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, пояснительные конструкции",
+            "url": "https://gramota.ru/uchebnik/pravila/poyasnitelnye-konstruktsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "то есть. Сочетание то есть вводит пояснение, по-другому выражающее уже названное."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Пояснительный союз",
+          "learningObjective": "Применить и объяснить понятие «Пояснительный союз» на примере.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v2-11",
+          "subjectId": "russian-language",
+          "topicId": "variant-two-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Выберите запись, в которой вопросительный знак относится к словам девочки.",
+          "answers": [
+            "«Когда вернётся автобус», — спросила девочка?",
+            "«Когда вернётся автобус?» спросила, девочка.",
+            "Когда вернётся автобус — «спросила девочка»?",
+            "«Когда вернётся автобус?» — спросила девочка."
+          ],
+          "correctIndex": 3,
+          "explanation": "Вопросительный знак ставят внутри кавычек. После них следует тире, а слова автора начинаются со строчной буквы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, знаки при прямой речи",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoj-orfografii-i-punktuacii/znaki-pri-pryamoj-rechi"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Когда вернётся автобус?» — спросила девочка.. Вопросительный знак ставят внутри кавычек. После них следует тире, а слова автора начинаются со строчной буквы."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Слова автора после вопроса",
+          "learningObjective": "Применить и объяснить понятие «Слова автора после вопроса» на примере.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v2-12",
+          "subjectId": "russian-language",
+          "topicId": "variant-two-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Как оформить сообщение Пети, если слова автора следуют за прямой речью?",
+          "answers": [
+            "«Я принесу книгу.» — пообещал Петя.",
+            "«Я принесу книгу», пообещал Петя.",
+            "«Я принесу книгу», — пообещал Петя.",
+            "Я принесу книгу: «пообещал Петя»."
+          ],
+          "correctIndex": 2,
+          "explanation": "В повествовательной прямой речи перед словами автора точка заменяется запятой после кавычек, затем ставится тире.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, знаки при прямой речи",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoj-orfografii-i-punktuacii/znaki-pri-pryamoj-rechi"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Я принесу книгу», — пообещал Петя.. В повествовательной прямой речи перед словами автора точка заменяется запятой после кавычек, затем ставится тире."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Реплика перед словами автора",
+          "learningObjective": "Применить и объяснить понятие «Реплика перед словами автора» на примере.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v2-15",
+          "subjectId": "russian-language",
+          "topicId": "variant-two-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Где ставится запятая: «Мы выбрали короткий путь а именно старую тропу»?",
+          "answers": [
+            "Между «а» и «именно»",
+            "После «именно»",
+            "После «старую»",
+            "Перед «а именно»"
+          ],
+          "correctIndex": 3,
+          "explanation": "Оборот а именно старую тропу поясняет слова короткий путь и отделяется запятой перед союзом.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, пояснительные конструкции",
+            "url": "https://gramota.ru/uchebnik/pravila/poyasnitelnye-konstruktsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Перед «а именно». Оборот а именно старую тропу поясняет слова короткий путь и отделяется запятой перед союзом."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Пояснение с «а именно»",
+          "learningObjective": "Применить и объяснить понятие «Пояснение с «а именно»» на примере.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v2-16",
+          "subjectId": "russian-language",
+          "topicId": "variant-two-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "В каком варианте кавычки выделяют только процитированную фразу, встроенную в предложение?",
+          "answers": [
+            "«В отчёте ситуацию назвали хорошим началом».",
+            "В отчёте «ситуацию назвали хорошим началом».",
+            "В отчёте ситуацию назвали «хорошим началом».",
+            "В отчёте ситуацию «назвали» хорошим началом."
+          ],
+          "correctIndex": 2,
+          "explanation": "По условию цитируется только оценка хорошим началом, поэтому кавычки охватывают именно её.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, оформление цитат",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/vydelenie-kavychkami-tsitat-i-chuzhikh-slov"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "В отчёте ситуацию назвали «хорошим началом».. По условию цитируется только оценка хорошим началом, поэтому кавычки охватывают именно её."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Цитата внутри предложения",
+          "learningObjective": "Применить и объяснить понятие «Цитата внутри предложения» на примере.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v2-17",
+          "subjectId": "russian-language",
+          "topicId": "variant-two-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Авторские слова разрывают одну реплику «Я, наверное, забыл ключ на столе». Выберите правильное оформление.",
+          "answers": [
+            "«Я, наверное, — сказал Илья. — Забыл ключ на столе».",
+            "«Я, наверное, — сказал Илья, — забыл ключ на столе».",
+            "«Я, наверное: сказал Илья, забыл ключ на столе».",
+            "«Я, наверное», — сказал Илья. «Забыл ключ на столе»."
+          ],
+          "correctIndex": 1,
+          "explanation": "Слова автора внутри единого предложения отделяются запятыми и тире с обеих сторон. Продолжение забыл начинается со строчной.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, знаки при прямой речи",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoj-orfografii-i-punktuacii/znaki-pri-pryamoj-rechi"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Я, наверное, — сказал Илья, — забыл ключ на столе».. Слова автора внутри единого предложения отделяются запятыми и тире с обеих сторон. Продолжение забыл начинается со строчной."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Слова автора внутри одного предложения",
+          "learningObjective": "Применить и объяснить понятие «Слова автора внутри одного предложения» на примере.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v2-19",
+          "subjectId": "russian-language",
+          "topicId": "variant-two-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Аня сказала Борису: «Я принесу твою тетрадь завтра». Как передать это со слов третьего лица спустя два дня, сохранив участников и время?",
+          "answers": [
+            "Аня сказала Борису, что он принесёт её тетрадь на следующий день.",
+            "Аня сказала Борису, что принесёт её тетрадь в тот же день.",
+            "Аня сказала Борису, что он уже принёс свою тетрадь.",
+            "Аня сказала Борису, что принесёт его тетрадь на следующий день."
+          ],
+          "correctIndex": 3,
+          "explanation": "Аня остаётся исполнителем, тетрадь принадлежит Борису. На следующий день передаёт завтра относительно дня первоначальной реплики.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, знаки при прямой речи",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoj-orfografii-i-punktuacii/znaki-pri-pryamoj-rechi"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Аня сказала Борису, что принесёт его тетрадь на следующий день.. Аня остаётся исполнителем, тетрадь принадлежит Борису. На следующий день передаёт завтра относительно дня первоначальной реплики."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Переход в косвенную речь",
+          "learningObjective": "Применить и объяснить понятие «Переход в косвенную речь» на примере.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v2-20",
+          "subjectId": "russian-language",
+          "topicId": "variant-two-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Как записать предложение, если журналист и корреспондент здесь обозначают одну профессию, а не выбор между профессиями?",
+          "answers": [
+            "Мой брат работает корреспондентом или журналистом.",
+            "Мой брат работает корреспондентом, или, журналистом.",
+            "Мой брат работает корреспондентом, или журналистом.",
+            "Мой брат, работает корреспондентом или журналистом."
+          ],
+          "correctIndex": 2,
+          "explanation": "При пояснительном значении или можно заменить на то есть. Запятая ставится перед пояснением.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, пояснительные конструкции",
+            "url": "https://gramota.ru/uchebnik/pravila/poyasnitelnye-konstruktsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Мой брат работает корреспондентом, или журналистом.. При пояснительном значении или можно заменить на то есть. Запятая ставится перед пояснением."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Разные функции союза «или»",
+          "learningObjective": "Применить и объяснить понятие «Разные функции союза «или»» на примере.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        }
+      ]
     }
   ]
 }

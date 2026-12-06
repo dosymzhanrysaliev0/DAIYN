@@ -778,7 +778,7 @@
       "name": "Құқық негіздері",
       "icon": "§",
       "mandatory": false,
-      "questionCount": 23,
+      "questionCount": 43,
       "approvedQuestionCount": 0,
       "file": "./questions/law.json",
       "topics": [
@@ -826,6 +826,26 @@
           "id": "variant-one-section-6",
           "title": "Құқық бойынша контекстік тапсырмалар",
           "questionCount": 3
+        },
+        {
+          "id": "variant-two-section-2",
+          "title": "Жария құқық",
+          "questionCount": 4
+        },
+        {
+          "id": "variant-two-section-1",
+          "title": "Мемлекет және құқық",
+          "questionCount": 11
+        },
+        {
+          "id": "variant-two-section-4",
+          "title": "Іс жүргізу құқығының негіздері",
+          "questionCount": 1
+        },
+        {
+          "id": "variant-two-section-6",
+          "title": "Құқық бойынша контекстік тапсырмалар",
+          "questionCount": 4
         }
       ],
       "approvedBreakdown": {
@@ -928,7 +948,7 @@
       "name": "Қазақ тілі",
       "icon": "Қ",
       "mandatory": false,
-      "questionCount": 23,
+      "questionCount": 43,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakh-language.json",
       "topics": [
@@ -956,6 +976,16 @@
           "id": "variant-one-section-5",
           "title": "Пунктуациялық норма",
           "questionCount": 11
+        },
+        {
+          "id": "variant-two-section-5",
+          "title": "Пунктуациялық норма",
+          "questionCount": 15
+        },
+        {
+          "id": "variant-two-section-1",
+          "title": "Орфографиялық және орфоэпиялық норма",
+          "questionCount": 5
         }
       ],
       "approvedBreakdown": {
@@ -983,7 +1013,7 @@
       "name": "Қазақ әдебиеті",
       "icon": "Ә",
       "mandatory": false,
-      "questionCount": 23,
+      "questionCount": 43,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakh-literature.json",
       "topics": [
@@ -1016,6 +1046,21 @@
           "id": "variant-one-section-8",
           "title": "Көркем шығарма үзіндісімен жұмыс",
           "questionCount": 8
+        },
+        {
+          "id": "variant-two-section-5",
+          "title": "ХХ ғасырдың бірінші жартысындағы әдебиет",
+          "questionCount": 8
+        },
+        {
+          "id": "variant-two-section-4",
+          "title": "ХІХ ғасыр әдебиеті",
+          "questionCount": 6
+        },
+        {
+          "id": "variant-two-section-8",
+          "title": "Көркем шығарма үзіндісімен жұмыс",
+          "questionCount": 6
         }
       ],
       "approvedBreakdown": {
@@ -1043,7 +1088,7 @@
       "name": "Орыс тілі",
       "icon": "Я",
       "mandatory": false,
-      "questionCount": 23,
+      "questionCount": 43,
       "approvedQuestionCount": 0,
       "file": "./questions/russian-language.json",
       "topics": [
@@ -1071,6 +1116,16 @@
           "id": "variant-one-section-2",
           "title": "Грамматические и пунктуационные нормы",
           "questionCount": 14
+        },
+        {
+          "id": "variant-two-section-1",
+          "title": "Орфографические нормы",
+          "questionCount": 9
+        },
+        {
+          "id": "variant-two-section-2",
+          "title": "Грамматические и пунктуационные нормы",
+          "questionCount": 11
         }
       ],
       "approvedBreakdown": {
@@ -1098,7 +1153,7 @@
       "name": "Орыс әдебиеті",
       "icon": "Л",
       "mandatory": false,
-      "questionCount": 23,
+      "questionCount": 43,
       "approvedQuestionCount": 0,
       "file": "./questions/russian-literature.json",
       "topics": [
@@ -1141,6 +1196,31 @@
           "id": "variant-one-section-6",
           "title": "06 · Туризм; Экотуризм; Человек и Родина; Наука и этика; Планета Земля. Океаны; Литература и искусство; Тема социального неравенства в литературе; Развитие общества: экономика и сотрудничество; Значение труда в жизни человека и общества",
           "questionCount": 4
+        },
+        {
+          "id": "variant-two-section-2",
+          "title": "02 · В человеке всё должно быть прекрасно; Живой мир вокруг нас; Климат: погода и времена года; Чудеса света; Древние и современные цивилизации; Язык и общение; Герои и антигерои: реальность и выдуманные истории; Планеты и спутники; Человек и мир техники",
+          "questionCount": 6
+        },
+        {
+          "id": "variant-two-section-1",
+          "title": "01 · Климат и природа; Семья; Ценности: дружба и любовь; Кем я хочу стать?; Жизнь и творчество; Культура одежды; Мир фантазии; Мы выбираем спорт; Каникулы и отдых",
+          "questionCount": 3
+        },
+        {
+          "id": "variant-two-section-3",
+          "title": "03 · Путешествия и достопримечательности; Жара и холод: страна и образ жизни; Культура: характер и личность; Здоровый образ жизни: спорт и здоровое питание; Национальные традиции и праздники; Хобби и свободное время; Музыка в нашей жизни; День Победы: никто не забыт, ничто не забыто; Культура: молодёжь в современном мире",
+          "questionCount": 4
+        },
+        {
+          "id": "variant-two-section-6",
+          "title": "06 · Туризм; Экотуризм; Человек и Родина; Наука и этика; Планета Земля. Океаны; Литература и искусство; Тема социального неравенства в литературе; Развитие общества: экономика и сотрудничество; Значение труда в жизни человека и общества",
+          "questionCount": 4
+        },
+        {
+          "id": "variant-two-section-5",
+          "title": "05 · Культура народов мира; Природные ресурсы планеты Земля; История и личность; Реальность и фантазия; Отцы и дети: диалог и конфликт поколений; Молодёжь и средства массовой информации; Мир един: глобализация; Знаменитые люди",
+          "questionCount": 3
         }
       ],
       "approvedBreakdown": {

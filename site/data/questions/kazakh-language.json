@@ -853,6 +853,758 @@
           "officialSection": "Пунктуациялық норма"
         }
       ]
+    },
+    {
+      "id": "variant-two-section-5",
+      "title": "Пунктуациялық норма",
+      "questions": [
+        {
+          "id": "kazakh-language-v2-01",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-two-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сөйлемде поэманың атауы дұрыс берілген нұсқаны таңда.",
+          "answers": [
+            "Сынып Құлагер поэмасын оқыды.",
+            "Сынып «Құлагер» поэмасын оқыды.",
+            "Сынып Құлагер — поэмасын оқыды.",
+            "Сынып «Құлагер поэмасын оқыды»."
+          ],
+          "correctIndex": 1,
+          "explanation": "Көркем шығарманың жеке атауы тырнақшаға алынады, поэма деген жанр атауы сыртында қалады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, тырнақша",
+            "url": "https://emle.kz/kz/punctuation?id=3"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Сынып «Құлагер» поэмасын оқыды.. Көркем шығарманың жеке атауы тырнақшаға алынады, поэма деген жанр атауы сыртында қалады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Шығарма атауы",
+          "learningObjective": "«Шығарма атауы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Пунктуациялық норма"
+        },
+        {
+          "id": "kazakh-language-v2-02",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-two-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Төл сөзді автор сөзінен кейін дұрыс орналастыр.",
+          "answers": [
+            "Еркін айтты: «Мен бүгін келемін».",
+            "Еркін айтты, «Мен бүгін келемін».",
+            "Еркін айтты «Мен бүгін келемін».",
+            "Еркін «айтты: Мен бүгін келемін»."
+          ],
+          "correctIndex": 0,
+          "explanation": "Автор сөзі алда тұрса, одан кейін қос нүкте қойылады. Кейіпкер сөзі тырнақшаға алынады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, төл сөз тыныс белгілері",
+            "url": "https://emle.kz/uploads/books/767f84253bd59368c0d3f8a69b50ecc0.pdf#page=169"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Еркін айтты: «Мен бүгін келемін».. Автор сөзі алда тұрса, одан кейін қос нүкте қойылады. Кейіпкер сөзі тырнақшаға алынады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Автор сөзі алдындағы төл сөз",
+          "learningObjective": "«Автор сөзі алдындағы төл сөз» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Пунктуациялық норма"
+        },
+        {
+          "id": "kazakh-language-v2-03",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-two-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Үстелде алма алмұрт өрік жатты» сөйлемін дұрыс жаз.",
+          "answers": [
+            "Үстелде, алма, алмұрт өрік жатты.",
+            "Үстелде алма алмұрт, өрік жатты.",
+            "Үстелде алма алмұрт өрік, жатты.",
+            "Үстелде алма, алмұрт, өрік жатты."
+          ],
+          "correctIndex": 3,
+          "explanation": "Жалғаулықсыз санамаланған бірыңғай мүшелер бір-бірінен үтірмен бөлінеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, үтір",
+            "url": "https://emle.kz/kz/punctuation?id=10"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Үстелде алма, алмұрт, өрік жатты.. Жалғаулықсыз санамаланған бірыңғай мүшелер бір-бірінен үтірмен бөлінеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Жалғаулықсыз бірыңғай мүшелер",
+          "learningObjective": "«Жалғаулықсыз бірыңғай мүшелер» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Пунктуациялық норма"
+        },
+        {
+          "id": "kazakh-language-v2-07",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-two-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Марат кітап пен дәптер әкелді» сөйлемінде бірыңғай толықтауыштардың арасына үтір қойыла ма?",
+          "answers": [
+            "Қойылады, әр толықтауыштан кейін қажет.",
+            "Қойылады, өйткені «пен» — қаратпа сөз.",
+            "Қойылады, «дәптер» — қыстырма сөз.",
+            "Қойылмайды, оларды бір рет келген «пен» байланыстырады."
+          ],
+          "correctIndex": 3,
+          "explanation": "Қайталанбай қолданылған жалғаулық екі бірыңғай мүшені үтірсіз байланыстырады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, үтір",
+            "url": "https://emle.kz/kz/punctuation?id=10"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қойылмайды, оларды бір рет келген «пен» байланыстырады.. Қайталанбай қолданылған жалғаулық екі бірыңғай мүшені үтірсіз байланыстырады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Бір жалғаулық",
+          "learningObjective": "«Бір жалғаулық» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Пунктуациялық норма"
+        },
+        {
+          "id": "kazakh-language-v2-08",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-two-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Мұғалім: “Үйге бір бет оқыңдар”, — деді» сөйлемінде төл сөз қай бөлік?",
+          "answers": [
+            "Мұғалім деді.",
+            "Үйге бір бет.",
+            "Үйге бір бет оқыңдар.",
+            "Мұғалім: Үйге."
+          ],
+          "correctIndex": 2,
+          "explanation": "Төл сөз сөйлеушінің сөзін тікелей береді. Мұғалім мен деді автор сөзіне жатады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, төл сөз тыныс белгілері",
+            "url": "https://emle.kz/uploads/books/767f84253bd59368c0d3f8a69b50ecc0.pdf#page=169"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Үйге бір бет оқыңдар.. Төл сөз сөйлеушінің сөзін тікелей береді. Мұғалім мен деді автор сөзіне жатады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Төл сөздің шегі",
+          "learningObjective": "«Төл сөздің шегі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Пунктуациялық норма"
+        },
+        {
+          "id": "kazakh-language-v2-10",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-two-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Көмір туралы «қара алтын» атауы қолданылған. Бейнелі атауды тырнақшамен беретін нұсқаны тап.",
+          "answers": [
+            "Ауылда «қара алтын» өндірілді.",
+            "Ауылда қара «алтын өндірілді».",
+            "«Ауылда қара алтын» өндірілді.",
+            "Ауылда қара — алтын өндірілді."
+          ],
+          "correctIndex": 0,
+          "explanation": "Ауыспалы мағынадағы тұтас қара алтын тіркесі тырнақшаға алынады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, тырнақша",
+            "url": "https://emle.kz/kz/punctuation?id=3"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ауылда «қара алтын» өндірілді.. Ауыспалы мағынадағы тұтас қара алтын тіркесі тырнақшаға алынады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Ауыспалы мәндегі сөз",
+          "learningObjective": "«Ауыспалы мәндегі сөз» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Пунктуациялық норма"
+        },
+        {
+          "id": "kazakh-language-v2-11",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-two-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Авторы төл сөзден кейін келетін сұрақтың дұрыс рәсімделуін таңда.",
+          "answers": [
+            "«Көрме қашан ашылады», — деп сұрады Айнұр?",
+            "«Көрме қашан ашылады?» деп, сұрады Айнұр.",
+            "Көрме қашан ашылады? «Деп сұрады Айнұр».",
+            "«Көрме қашан ашылады?» — деп сұрады Айнұр."
+          ],
+          "correctIndex": 3,
+          "explanation": "Сұрау белгісі төл сөздің өзіне тиесілі, сондықтан тырнақшаның ішінде тұрады. Автор сөзі сызықшадан кейін жалғасады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, төл сөз тыныс белгілері",
+            "url": "https://emle.kz/uploads/books/767f84253bd59368c0d3f8a69b50ecc0.pdf#page=169"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Көрме қашан ашылады?» — деп сұрады Айнұр.. Сұрау белгісі төл сөздің өзіне тиесілі, сондықтан тырнақшаның ішінде тұрады. Автор сөзі сызықшадан кейін жалғасады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Сұраулы төл сөз",
+          "learningObjective": "«Сұраулы төл сөз» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Пунктуациялық норма"
+        },
+        {
+          "id": "kazakh-language-v2-12",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-two-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Сол жақта терек, үйеңкі, қайың өседі … оң жақта қарағай, шырша, балқарағай өседі». Ішкі үтірлері бар екі дербес бөлікті айқын бөлуге қай белгі сәйкес?",
+          "answers": [
+            "Дефис",
+            "Тырнақша",
+            "Нүктелі үтір",
+            "Сұрау белгісі"
+          ],
+          "correctIndex": 2,
+          "explanation": "Әр бөлікте ішкі санамалау бар. Нүктелі үтір сол үтірлерден жоғары деңгейдегі шекараны көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, нүктелі үтір",
+            "url": "https://emle.kz/kz/punctuation?id=9"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Нүктелі үтір. Әр бөлікте ішкі санамалау бар. Нүктелі үтір сол үтірлерден жоғары деңгейдегі шекараны көрсетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Күрделі бөліктерді ажырату",
+          "learningObjective": "«Күрделі бөліктерді ажырату» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Пунктуациялық норма"
+        },
+        {
+          "id": "kazakh-language-v2-13",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-two-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай сөйлемде «бәлкім» сөзін үтірмен бөлу дұрыс?",
+          "answers": [
+            "Жол бәлкім ертең, ашылар.",
+            "Жол, бәлкім, ертең ашылар.",
+            "Жол бәлкім, ертең ашылар.",
+            "Жол, бәлкім ертең ашылар."
+          ],
+          "correctIndex": 1,
+          "explanation": "Бәлкім — болжалды білдіретін қыстырма. Сөйлем ортасында екі жағынан үтір қойылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, үтір",
+            "url": "https://emle.kz/kz/punctuation?id=10"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жол, бәлкім, ертең ашылар.. Бәлкім — болжалды білдіретін қыстырма. Сөйлем ортасында екі жағынан үтір қойылады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Қыстырма мен мүше",
+          "learningObjective": "«Қыстырма мен мүше» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Пунктуациялық норма"
+        },
+        {
+          "id": "kazakh-language-v2-14",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-two-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Газет атауы дұрыс берілгенін тап.",
+          "answers": [
+            "Әкем «Егемен Қазақстан» газетін оқиды.",
+            "Әкем Егемен «Қазақстан газетін» оқиды.",
+            "Әкем Егемен Қазақстан газетін оқиды.",
+            "«Әкем Егемен Қазақстан» газетін оқиды."
+          ],
+          "correctIndex": 0,
+          "explanation": "Басылымның тұтас жеке атауы тырнақшаға алынады, газеті деген жалпы атау тырнақшаға кірмейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, тырнақша",
+            "url": "https://emle.kz/kz/punctuation?id=3"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Әкем «Егемен Қазақстан» газетін оқиды.. Басылымның тұтас жеке атауы тырнақшаға алынады, газеті деген жалпы атау тырнақшаға кірмейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Мерзімді басылым",
+          "learningObjective": "«Мерзімді басылым» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Пунктуациялық норма"
+        },
+        {
+          "id": "kazakh-language-v2-15",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-two-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай сөйлем кейіпкердің сөзін төлеу сөз түрінде береді?",
+          "answers": [
+            "Әлия айтты: «Ертең келемін».",
+            "«Ертең келемін», — деді Әлия.",
+            "«Ертең келемін!» — деді Әлия.",
+            "Әлия ертең келетінін айтты."
+          ],
+          "correctIndex": 3,
+          "explanation": "Төлеу сөзде сөйлеушінің ойы автор сөйлеміне келетінін тұлғасы арқылы кіріктірілген және тырнақша қолданылмайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, төл сөз тыныс белгілері",
+            "url": "https://emle.kz/uploads/books/767f84253bd59368c0d3f8a69b50ecc0.pdf#page=169"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Әлия ертең келетінін айтты.. Төлеу сөзде сөйлеушінің ойы автор сөйлеміне келетінін тұлғасы арқылы кіріктірілген және тырнақша қолданылмайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Төл сөз және төлеу сөз",
+          "learningObjective": "«Төл сөз және төлеу сөз» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Пунктуациялық норма"
+        },
+        {
+          "id": "kazakh-language-v2-17",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-two-section-5",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Төл сөз бір хабарлы сөйлем, автор сөзі соңында тұр. Дұрыс нұсқаны таңда.",
+          "answers": [
+            "«Мен дәптерді әкелдім.» — деді Сая.",
+            "«Мен дәптерді әкелдім», — деді Сая.",
+            "«Мен дәптерді әкелдім», деді Сая.",
+            "Мен дәптерді әкелдім: «деді Сая»."
+          ],
+          "correctIndex": 1,
+          "explanation": "Хабарлы төл сөзден кейін тіркелген автор сөзі үтір мен сызықша арқылы жалғасады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, төл сөз тыныс белгілері",
+            "url": "https://emle.kz/uploads/books/767f84253bd59368c0d3f8a69b50ecc0.pdf#page=169"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Мен дәптерді әкелдім», — деді Сая.. Хабарлы төл сөзден кейін тіркелген автор сөзі үтір мен сызықша арқылы жалғасады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Автор сөзінің орны",
+          "learningObjective": "«Автор сөзінің орны» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Пунктуациялық норма"
+        },
+        {
+          "id": "kazakh-language-v2-18",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-two-section-5",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Таза су» деген мақалаға сілтеме жасаған дұрыс нұсқаны таңда.",
+          "answers": [
+            "«Таза су» мақаласында жаңа дерек бар.",
+            "«Таза су мақаласында» жаңа дерек бар.",
+            "Таза «су» мақаласында жаңа дерек бар.",
+            "Таза су мақаласында «жаңа дерек» бар."
+          ],
+          "correctIndex": 0,
+          "explanation": "Тек ресми атау тырнақшаға алынады. Мақаласында сөзі сөйлемнің өзіне жатады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, тырнақша",
+            "url": "https://emle.kz/kz/punctuation?id=3"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Таза су» мақаласында жаңа дерек бар.. Тек ресми атау тырнақшаға алынады. Мақаласында сөзі сөйлемнің өзіне жатады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Мақала атауы және жалғау",
+          "learningObjective": "«Мақала атауы және жалғау» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Пунктуациялық норма"
+        },
+        {
+          "id": "kazakh-language-v2-19",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-two-section-5",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қаратпа сөз бен жалғаулықсыз санамалаудың тынысын бірге дұрыс қой.",
+          "answers": [
+            "Балалар сызғыш, өшіргіш, қарындаш алыңдар.",
+            "Балалар, сызғыш өшіргіш, қарындаш алыңдар.",
+            "Балалар, сызғыш, өшіргіш қарындаш алыңдар.",
+            "Балалар, сызғыш, өшіргіш, қарындаш алыңдар."
+          ],
+          "correctIndex": 3,
+          "explanation": "Балалар — тыңдаушыға қарата айтылған сөз. Құрал атаулары жалғаулықсыз санамаланып, араларына үтір қойылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, үтір",
+            "url": "https://emle.kz/kz/punctuation?id=10"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Балалар, сызғыш, өшіргіш, қарындаш алыңдар.. Балалар — тыңдаушыға қарата айтылған сөз. Құрал атаулары жалғаулықсыз санамаланып, араларына үтір қойылады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Қаратпа және бірыңғай мүшелер",
+          "learningObjective": "«Қаратпа және бірыңғай мүшелер» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Пунктуациялық норма"
+        },
+        {
+          "id": "kazakh-language-v2-20",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-two-section-5",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Сабақ басталды!» деген төл сөзді одан кейін келетін автор сөзімен бірге дұрыс жаз.",
+          "answers": [
+            "«Сабақ басталды», — деді мұғалім!",
+            "«Сабақ басталды! — деді мұғалім».",
+            "«Сабақ басталды!» — деді мұғалім.",
+            "Сабақ басталды — «деді мұғалім!»"
+          ],
+          "correctIndex": 2,
+          "explanation": "Леп белгісі айтылған сөздің интонациясын сақтап, тырнақша ішінде қалады. Автор сөзі сыртында сызықшадан кейін беріледі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, төл сөз тыныс белгілері",
+            "url": "https://emle.kz/uploads/books/767f84253bd59368c0d3f8a69b50ecc0.pdf#page=169"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Сабақ басталды!» — деді мұғалім.. Леп белгісі айтылған сөздің интонациясын сақтап, тырнақша ішінде қалады. Автор сөзі сыртында сызықшадан кейін беріледі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Лепті төл сөз",
+          "learningObjective": "«Лепті төл сөз» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Пунктуациялық норма"
+        }
+      ]
+    },
+    {
+      "id": "variant-two-section-1",
+      "title": "Орфографиялық және орфоэпиялық норма",
+      "questions": [
+        {
+          "id": "kazakh-language-v2-04",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-two-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Қою реңкті қызыл» мағынасындағы түсті қалай дұрыс жазамыз?",
+          "answers": [
+            "қоюқызыл",
+            "қою-қызыл",
+            "қою қызыл",
+            "қою — қызыл"
+          ],
+          "correctIndex": 2,
+          "explanation": "Негізгі түстің реңкін білдіретін тіркескен күрделі сын есімнің сыңарлары бөлек жазылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, негізгі емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "қою қызыл. Негізгі түстің реңкін білдіретін тіркескен күрделі сын есімнің сыңарлары бөлек жазылады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Күрделі сын есім",
+          "learningObjective": "«Күрделі сын есім» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма"
+        },
+        {
+          "id": "kazakh-language-v2-05",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-two-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қимылдың бірнеше рет болғанын білдіретін қос сөзді дұрыс жаз.",
+          "answers": [
+            "қайта қайта",
+            "қайта-қайта",
+            "қайтақайта",
+            "қайта: қайта"
+          ],
+          "correctIndex": 1,
+          "explanation": "Бір сөз қайталанып жасалған қос сөз дефис арқылы жазылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, негізгі емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "қайта-қайта. Бір сөз қайталанып жасалған қос сөз дефис арқылы жазылады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Қосарланған үстеу",
+          "learningObjective": "«Қосарланған үстеу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма"
+        },
+        {
+          "id": "kazakh-language-v2-06",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-two-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Өзен атауы дұрыс жазылған нұсқаны таңда.",
+          "answers": [
+            "Іле өзені",
+            "Іле-өзені",
+            "Ілеөзені",
+            "«Іле өзені»"
+          ],
+          "correctIndex": 0,
+          "explanation": "Жалқы географиялық атау Іле бас әріппен, жалпы атау өзені кіші әріппен жазылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, негізгі емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Іле өзені. Жалқы географиялық атау Іле бас әріппен, жалпы атау өзені кіші әріппен жазылады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Бас әріп және жер-су атауы",
+          "learningObjective": "«Бас әріп және жер-су атауы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма"
+        },
+        {
+          "id": "kazakh-language-v2-09",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-two-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ел атауы дұрыс берілген нұсқаны тап.",
+          "answers": [
+            "Қазақстан-Республикасы",
+            "Қазақстан Республикасы",
+            "ҚазақстанРеспубликасы",
+            "«Қазақстан Республикасы»"
+          ],
+          "correctIndex": 1,
+          "explanation": "Мемлекеттің ресми атауындағы Қазақстан мен Республикасы сөздері бас әріппен жазылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, негізгі емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қазақстан Республикасы. Мемлекеттің ресми атауындағы Қазақстан мен Республикасы сөздері бас әріппен жазылады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Атаудағы бас әріп",
+          "learningObjective": "«Атаудағы бас әріп» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма"
+        },
+        {
+          "id": "kazakh-language-v2-16",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-two-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "БҰҰ атауына барыс септік жалғауы дұрыс жалғанған нұсқаны тап.",
+          "answers": [
+            "БҰҰға",
+            "БҰҰ ға",
+            "БҰҰ-ға",
+            "БҰҰ:ға"
+          ],
+          "correctIndex": 2,
+          "explanation": "Бас әріптерден жасалған қысқарған атаудан кейінгі жалғау дефис арқылы жазылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, негізгі емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "БҰҰ-ға. Бас әріптерден жасалған қысқарған атаудан кейінгі жалғау дефис арқылы жазылады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Қысқарған атау жалғауы",
+          "learningObjective": "«Қысқарған атау жалғауы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма"
+        }
+      ]
     }
   ]
 }

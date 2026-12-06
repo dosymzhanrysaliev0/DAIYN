@@ -877,6 +877,770 @@
           "officialSection": "Құқық бойынша контекстік тапсырмалар"
         }
       ]
+    },
+    {
+      "id": "variant-two-section-2",
+      "title": "Жария құқық",
+      "questions": [
+        {
+          "id": "law-v2-01",
+          "subjectId": "law",
+          "topicId": "variant-two-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "33-бап орта білімді қай жерде ақы төлемей алуға кепілдік береді?",
+          "answers": [
+            "Барлық елдің жеке мектептерінде",
+            "Мемлекеттік оқу орындарында",
+            "Тек шетелдік университеттерде",
+            "Тек қосымша курстарда"
+          ],
+          "correctIndex": 1,
+          "explanation": "33-бап мемлекеттік оқу орындарында азаматтарға ақысыз орта білім алуына кепілдік береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы, 2026 жылғы мәтін",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Мемлекеттік оқу орындарында. 33-бап мемлекеттік оқу орындарында азаматтарға ақысыз орта білім алуына кепілдік береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Орта білімге кепілдік",
+          "learningObjective": "«Орта білімге кепілдік» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Жария құқық"
+        },
+        {
+          "id": "law-v2-02",
+          "subjectId": "law",
+          "topicId": "variant-two-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "33-бапта білімнің қай деңгейлері міндетті деп көрсетілген?",
+          "answers": [
+            "Бастауыш және негізгі орта білім",
+            "Тек мектепке дейінгі білім",
+            "Барлық жоғары оқу деңгейі",
+            "Тек жоғары оқу орнынан кейінгі білім"
+          ],
+          "correctIndex": 0,
+          "explanation": "Бап бастауыш және негізгі орта білімді міндетті деп белгілейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы, 2026 жылғы мәтін",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бастауыш және негізгі орта білім. Бап бастауыш және негізгі орта білімді міндетті деп белгілейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Міндетті білім",
+          "learningObjective": "«Міндетті білім» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Жария құқық"
+        },
+        {
+          "id": "law-v2-03",
+          "subjectId": "law",
+          "topicId": "variant-two-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "32-бап бойынша азаматтардың медициналық көмекті ақысыз алу шегі қалай анықталады?",
+          "answers": [
+            "Жеке клиниканың кез келген тарифімен",
+            "Тек мектеп ережесімен",
+            "Қызметкердің ауызша шешімімен",
+            "Заңда белгіленген медициналық көмек көлемімен"
+          ],
+          "correctIndex": 3,
+          "explanation": "Конституция азаматтардың заңда белгіленген медициналық көмекті ақы төлемей алу құқығын бекітеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы, 2026 жылғы мәтін",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Заңда белгіленген медициналық көмек көлемімен. Конституция азаматтардың заңда белгіленген медициналық көмекті ақы төлемей алу құқығын бекітеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Денсаулық сақтау құқығы",
+          "learningObjective": "«Денсаулық сақтау құқығы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Жария құқық"
+        },
+        {
+          "id": "law-v2-15",
+          "subjectId": "law",
+          "topicId": "variant-two-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "31-бап бойынша азаматқа әлеуметтік қамсыздандыру қандай жағдайда кепілдендірілуі мүмкін?",
+          "answers": [
+            "Тек жеке кәсіп ашпақ болғанда",
+            "Тек ақылы демалыс алу үшін",
+            "Тек сайлау науқанына қатысқанда",
+            "Жасына, мүгедектігіне немесе асыраушысынан айырылуына байланысты"
+          ],
+          "correctIndex": 3,
+          "explanation": "31-бап жасы, науқастануы, мүгедектігі, асыраушысынан айырылуы және басқа заңды негіздер бойынша кепілдік береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы, 2026 жылғы мәтін",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жасына, мүгедектігіне немесе асыраушысынан айырылуына байланысты. 31-бап жасы, науқастануы, мүгедектігі, асыраушысынан айырылуы және басқа заңды негіздер бойынша кепілдік береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Әлеуметтік қамсыздандыру",
+          "learningObjective": "«Әлеуметтік қамсыздандыру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Жария құқық"
+        }
+      ]
+    },
+    {
+      "id": "variant-two-section-1",
+      "title": "Мемлекет және құқық",
+      "questions": [
+        {
+          "id": "law-v2-04",
+          "subjectId": "law",
+          "topicId": "variant-two-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "52-бап бойынша заң шығару билігін жүзеге асыратын жоғары өкілді орган қайсы?",
+          "answers": [
+            "Үкімет",
+            "Жоғарғы Сот",
+            "Құрылтай",
+            "Әкімдік"
+          ],
+          "correctIndex": 2,
+          "explanation": "52-бап Құрылтайды заң шығару билігін жүзеге асыратын жоғары өкілді орган деп белгілейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы, 2026 жылғы мәтін",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Құрылтай. 52-бап Құрылтайды заң шығару билігін жүзеге асыратын жоғары өкілді орган деп белгілейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Заң шығарушы орган",
+          "learningObjective": "«Заң шығарушы орган» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Мемлекет және құқық"
+        },
+        {
+          "id": "law-v2-05",
+          "subjectId": "law",
+          "topicId": "variant-two-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Конституцияның 53-бабына сәйкес Құрылтай неше депутаттан тұрады?",
+          "answers": [
+            "98",
+            "145",
+            "120",
+            "150"
+          ],
+          "correctIndex": 1,
+          "explanation": "53-бапта Құрылтай құрамы 145 депутат деп көрсетілген.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы, 2026 жылғы мәтін",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "145. 53-бапта Құрылтай құрамы 145 депутат деп көрсетілген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Депутаттардың саны",
+          "learningObjective": "«Депутаттардың саны» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Мемлекет және құқық"
+        },
+        {
+          "id": "law-v2-06",
+          "subjectId": "law",
+          "topicId": "variant-two-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Құрылтай депутатының Конституцияда көрсетілген өкілеттік мерзімі қанша?",
+          "answers": [
+            "Бес жыл",
+            "Үш жыл",
+            "Төрт жыл",
+            "Жеті жыл"
+          ],
+          "correctIndex": 0,
+          "explanation": "53-баптың 2-тармағында депутат өкілеттігіне бес жыл белгіленген.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы, 2026 жылғы мәтін",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бес жыл. 53-баптың 2-тармағында депутат өкілеттігіне бес жыл белгіленген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Құрылтай депутаттарының мерзімі",
+          "learningObjective": "«Құрылтай депутаттарының мерзімі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Мемлекет және құқық"
+        },
+        {
+          "id": "law-v2-07",
+          "subjectId": "law",
+          "topicId": "variant-two-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Әкімшілік-аумақтық бірлік халқының еркін білдіретін жергілікті өкілді орган қалай аталады?",
+          "answers": [
+            "Әкімдік",
+            "Министрлік",
+            "Прокуратура",
+            "Мәслихат"
+          ],
+          "correctIndex": 3,
+          "explanation": "Конституция жергілікті өкілді органдарды мәслихат деп атайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы, 2026 жылғы мәтін",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Мәслихат. Конституция жергілікті өкілді органдарды мәслихат деп атайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Жергілікті өкілді орган",
+          "learningObjective": "«Жергілікті өкілді орган» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Мемлекет және құқық"
+        },
+        {
+          "id": "law-v2-08",
+          "subjectId": "law",
+          "topicId": "variant-two-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Халық мәслихатты қандай мерзімге сайлайды?",
+          "answers": [
+            "Екі жылға",
+            "Төрт жылға",
+            "Бес жылға",
+            "Жеті жылға"
+          ],
+          "correctIndex": 2,
+          "explanation": "Конституция жергілікті мәслихат депутаттарын бес жылға сайлауды көздейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы, 2026 жылғы мәтін",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бес жылға. Конституция жергілікті мәслихат депутаттарын бес жылға сайлауды көздейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Мәслихаттың сайлануы",
+          "learningObjective": "«Мәслихаттың сайлануы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Мемлекет және құқық"
+        },
+        {
+          "id": "law-v2-10",
+          "subjectId": "law",
+          "topicId": "variant-two-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Құрылтай депутаттарын сайлауда дауыс берудің Конституцияда көрсетілген түрі қайсы?",
+          "answers": [
+            "Жасырын",
+            "Міндетті түрде ашық",
+            "Тек жазбаша сенімхатпен",
+            "Қол көтеру арқылы ғана"
+          ],
+          "correctIndex": 0,
+          "explanation": "54-бап Құрылтай депутаттарын жасырын дауыс беру арқылы сайлауды көздейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы, 2026 жылғы мәтін",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жасырын. 54-бап Құрылтай депутаттарын жасырын дауыс беру арқылы сайлауды көздейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Құрылтайдағы дауыс құпиясы",
+          "learningObjective": "«Құрылтайдағы дауыс құпиясы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Мемлекет және құқық"
+        },
+        {
+          "id": "law-v2-11",
+          "subjectId": "law",
+          "topicId": "variant-two-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстан азаматы 24 жаста және елде соңғы 12 жыл бойы тұрақты тұрады. 54-баптағы жас талабына сай келе ме?",
+          "answers": [
+            "Иә, 18 жастан жеткілікті.",
+            "Иә, тұрақты тұру мерзімі жас шегін алмастырады.",
+            "Жоқ, ең төменгі жас — 35.",
+            "Жоқ, ең төменгі жас — 25."
+          ],
+          "correctIndex": 3,
+          "explanation": "54-бап жастың 25-ке толуын және тұрақты тұру талабын бірге қояды. Бір шарт екіншісін алмастырмайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы, 2026 жылғы мәтін",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жоқ, ең төменгі жас — 25.. 54-бап жастың 25-ке толуын және тұрақты тұру талабын бірге қояды. Бір шарт екіншісін алмастырмайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Құрылтай кандидатының жасы",
+          "learningObjective": "«Құрылтай кандидатының жасы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Мемлекет және құқық"
+        },
+        {
+          "id": "law-v2-12",
+          "subjectId": "law",
+          "topicId": "variant-two-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстан азаматы мәслихат депутаты болып сайлану үшін Конституциядағы жас шегіне қашан жетеді?",
+          "answers": [
+            "18 жасқа толғанда",
+            "21 жасқа толғанда",
+            "20 жасқа толғанда",
+            "25 жасқа толғанда"
+          ],
+          "correctIndex": 2,
+          "explanation": "Мәслихат депутаты үшін Конституцияда 20 жас белгіленген. Бұл Құрылтайға қойылатын 25 жас талабынан бөлек.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы, 2026 жылғы мәтін",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "20 жасқа толғанда. Мәслихат депутаты үшін Конституцияда 20 жас белгіленген. Бұл Құрылтайға қойылатын 25 жас талабынан бөлек."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Мәслихат кандидатының жасы",
+          "learningObjective": "«Мәслихат кандидатының жасы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Мемлекет және құқық"
+        },
+        {
+          "id": "law-v2-13",
+          "subjectId": "law",
+          "topicId": "variant-two-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Құрылтай депутаты отырысқа қатыса алмай, өз дауысын басқа депутатқа бергісі келді. Конституциялық талап қандай?",
+          "answers": [
+            "Дауыс құқығын жазбаша өтінішпен беруге болады.",
+            "Депутат Құрылтайда жеке өзі дауыс береді.",
+            "Дауыс құқығын басқа депутат автоматты қабылдайды.",
+            "Тек бір отырыста дауыс беруді заңды түрде тапсыруға болады."
+          ],
+          "correctIndex": 1,
+          "explanation": "55-бап депутаттың өзі дауыс беруін талап етеді. Дауыс беру құқығын басқаға беру заңда көзделген шараларға алып келеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы, 2026 жылғы мәтін",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Депутат Құрылтайда жеке өзі дауыс береді.. 55-бап депутаттың өзі дауыс беруін талап етеді. Дауыс беру құқығын басқаға беру заңда көзделген шараларға алып келеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Депутаттың жеке дауысы",
+          "learningObjective": "«Депутаттың жеке дауысы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Мемлекет және құқық"
+        },
+        {
+          "id": "law-v2-14",
+          "subjectId": "law",
+          "topicId": "variant-two-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Әкімшілік-аумақтық бірліктегі жергілікті атқарушы органға кім басшылық етеді?",
+          "answers": [
+            "Әкім",
+            "Мәслихат төрағасы",
+            "Сот төрағасы",
+            "Құрылтай төрағасы"
+          ],
+          "correctIndex": 0,
+          "explanation": "Конституция жергілікті атқарушы органды тиісті аумақтың әкімі басқаратынын белгілейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы, 2026 жылғы мәтін",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Әкім. Конституция жергілікті атқарушы органды тиісті аумақтың әкімі басқаратынын белгілейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Жергілікті атқарушы басшы",
+          "learningObjective": "«Жергілікті атқарушы басшы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Мемлекет және құқық"
+        },
+        {
+          "id": "law-v2-16",
+          "subjectId": "law",
+          "topicId": "variant-two-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Құрылтайдың өкілеттігі мерзімінен бұрын тоқтатылды. 54-бап бойынша кезектен тыс сайлау қашан өтеді?",
+          "answers": [
+            "Тоқтатылған күннен бастап бір жыл ішінде",
+            "Алдыңғы кезекті сайлаудан соң бес жыл өткенде ғана",
+            "Тоқтатылған күннен бастап екі ай ішінде",
+            "Үкіметтің есебі жарияланғаннан соң ғана"
+          ],
+          "correctIndex": 2,
+          "explanation": "54-бап кезектен тыс сайлауға өкілеттік мерзімінен бұрын тоқтаған күннен бастап екі ай береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы, 2026 жылғы мәтін",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тоқтатылған күннен бастап екі ай ішінде. 54-бап кезектен тыс сайлауға өкілеттік мерзімінен бұрын тоқтаған күннен бастап екі ай береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Кезектен тыс сайлау мерзімі",
+          "learningObjective": "«Кезектен тыс сайлау мерзімі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Мемлекет және құқық"
+        }
+      ]
+    },
+    {
+      "id": "variant-two-section-4",
+      "title": "Іс жүргізу құқығының негіздері",
+      "questions": [
+        {
+          "id": "law-v2-09",
+          "subjectId": "law",
+          "topicId": "variant-two-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Конституция бойынша адвокатура адамның қандай құқығын іске асыруға жәрдемдеседі?",
+          "answers": [
+            "Сот үкімін өз бетінше шығару құқығын",
+            "Сот арқылы қорғану және заң көмегін алу құқығын",
+            "Қылмыстық жазаны өзі белгілеу құқығын",
+            "Депутат атынан дауыс беру құқығын"
+          ],
+          "correctIndex": 1,
+          "explanation": "Адвокатура сот арқылы қорғалу мен заң көмегін алу құқығын іске асыруға көмектеседі. Сот актісін адвокат шығармайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы, 2026 жылғы мәтін",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Сот арқылы қорғану және заң көмегін алу құқығын. Адвокатура сот арқылы қорғалу мен заң көмегін алу құқығын іске асыруға көмектеседі. Сот актісін адвокат шығармайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Заң көмегіне қол жеткізу",
+          "learningObjective": "«Заң көмегіне қол жеткізу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Іс жүргізу құқығының негіздері"
+        }
+      ]
+    },
+    {
+      "id": "variant-two-section-6",
+      "title": "Құқық бойынша контекстік тапсырмалар",
+      "questions": [
+        {
+          "id": "law-v2-17",
+          "subjectId": "law",
+          "topicId": "variant-two-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Құрылтай депутаты ақылы дәріс оқуды және коммерциялық ұйымның басшы органына кіруді жоспарлады. 55-бап бойынша екеуінің айырмасы қандай?",
+          "answers": [
+            "Екеуіне де толық рұқсат берілген.",
+            "Оқытушылық ерекшелікке жатады, коммерциялық ұйымның басшы органына кіруге тыйым салынған.",
+            "Дәріске тыйым салынған, басшы органға кіруге болады.",
+            "Мәслихаттың келісімімен екеуіне де рұқсат беріледі."
+          ],
+          "correctIndex": 1,
+          "explanation": "55-бап ақылы лауазымдарға шектеу қойып, оқытушылық, ғылыми және шығармашылық жұмысты ерекшелік етеді. Коммерциялық ұйымның басшы органына кіру бөлек тыйыммен қамтылған.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы, 2026 жылғы мәтін",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Оқытушылық ерекшелікке жатады, коммерциялық ұйымның басшы органына кіруге тыйым салынған.. 55-бап ақылы лауазымдарға шектеу қойып, оқытушылық, ғылыми және шығармашылық жұмысты ерекшелік етеді. Коммерциялық ұйымның басшы органына кіру бөлек тыйыммен қамтылған."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Депутаттың сыйыспайтын қызметі",
+          "learningObjective": "«Депутаттың сыйыспайтын қызметі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Құқық бойынша контекстік тапсырмалар"
+        },
+        {
+          "id": "law-v2-18",
+          "subjectId": "law",
+          "topicId": "variant-two-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Үкіметке сенімсіздік вотумына Құрылтайдың 145 депутатының 29-ы бастама жасады, 72-сі қолдады. Қай қорытынды дұрыс?",
+          "answers": [
+            "Бастамаға дауыс жетті, шешім қабылдауға көпшілік дауыс жетпеді.",
+            "Бастамаға да, шешімге де дауыс жеткілікті.",
+            "Бастамаға дауыс жетпеді, бірақ шешім қабылданды.",
+            "Екі талапқа да 72 дауыс жеткілікті."
+          ],
+          "correctIndex": 0,
+          "explanation": "145-тің бестен бірі — 29. Қабылдау үшін жалпы санның көпшілігі, кемінде 73 дауыс қажет.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы, 2026 жылғы мәтін",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бастамаға дауыс жетті, шешім қабылдауға көпшілік дауыс жетпеді.. 145-тің бестен бірі — 29. Қабылдау үшін жалпы санның көпшілігі, кемінде 73 дауыс қажет."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Сенімсіздік вотумының екі талабы",
+          "learningObjective": "«Сенімсіздік вотумының екі талабы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Құқық бойынша контекстік тапсырмалар"
+        },
+        {
+          "id": "law-v2-19",
+          "subjectId": "law",
+          "topicId": "variant-two-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Облыс әкіміне ұсынылған бірнеше кандидаттың бірі дауыс беруге қатысқан мәслихат депутаттарының көпшілігін алды. Конституция бойынша одан кейін кім тағайындайды?",
+          "answers": [
+            "Дауыс берген мәслихаттың өзі",
+            "Жергілікті сот",
+            "Сайлау комиссиясы",
+            "Президент"
+          ],
+          "correctIndex": 3,
+          "explanation": "Тиісті мәслихат депутаттары келісім береді. Тағайындауды Президент жүзеге асырады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы, 2026 жылғы мәтін",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Президент. Тиісті мәслихат депутаттары келісім береді. Тағайындауды Президент жүзеге асырады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Аймақ әкімін тағайындау",
+          "learningObjective": "«Аймақ әкімін тағайындау» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Құқық бойынша контекстік тапсырмалар"
+        },
+        {
+          "id": "law-v2-20",
+          "subjectId": "law",
+          "topicId": "variant-two-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жеке мектеп ақылы болғандықтан мемлекеттік міндетті білім стандарттары оған қолданылмайды дейді. 33-бап бойынша қай тұжырым дұрыс?",
+          "answers": [
+            "Стандарттар тек ақысыз мемлекеттік мектептерге қолданылады.",
+            "Ақылы оқу орны міндетті стандарттарды өзі жоя алады.",
+            "Міндетті стандарттар барлық оқу орнына қолданылады.",
+            "Стандарттарды тек жоғары оқу орындары ұстанады."
+          ],
+          "correctIndex": 2,
+          "explanation": "33-бап жекеменшік оқу орындарында ақылы оқуға жол береді және барлық оқу орнының қызметі жалпы міндетті стандарттарға сай болуын талап етеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы, 2026 жылғы мәтін",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Міндетті стандарттар барлық оқу орнына қолданылады.. 33-бап жекеменшік оқу орындарында ақылы оқуға жол береді және барлық оқу орнының қызметі жалпы міндетті стандарттарға сай болуын талап етеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 2,
+          "subtopic": "Білім стандарты және меншік нысаны",
+          "learningObjective": "«Білім стандарты және меншік нысаны» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Құқық бойынша контекстік тапсырмалар"
+        }
+      ]
     }
   ]
 }
