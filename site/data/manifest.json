@@ -83,7 +83,7 @@
       "name": "Оқу сауаттылығы",
       "icon": "¶",
       "mandatory": true,
-      "questionCount": 43,
+      "questionCount": 63,
       "approvedQuestionCount": 0,
       "file": "./questions/reading-literacy.json",
       "topics": [
@@ -140,6 +140,26 @@
         {
           "id": "text-bus-stops",
           "title": "Аялдамадағы кесте",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-seed",
+          "title": "Мектеп бағындағы тәжірибе",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-repair",
+          "title": "Жөндеу шеберханасы",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-pond",
+          "title": "Тоған жанындағы соқпақ",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-voices",
+          "title": "Ауызша естеліктер",
           "questionCount": 5
         }
       ],
