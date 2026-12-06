@@ -398,7 +398,7 @@
       "name": "География",
       "icon": "◎",
       "mandatory": false,
-      "questionCount": 3,
+      "questionCount": 23,
       "approvedQuestionCount": 0,
       "file": "./questions/geography.json",
       "topics": [
@@ -416,6 +416,21 @@
           "id": "map-scale",
           "title": "Карта масштабы",
           "questionCount": 1
+        },
+        {
+          "id": "curriculum-section-2",
+          "title": "Картография және геоинформатика",
+          "questionCount": 9
+        },
+        {
+          "id": "curriculum-section-3",
+          "title": "Физикалық география. Табиғатты пайдалану және геоэкология",
+          "questionCount": 9
+        },
+        {
+          "id": "curriculum-section-1",
+          "title": "Географиялық зерттеу әдістері",
+          "questionCount": 2
         }
       ],
       "approvedBreakdown": {
@@ -443,7 +458,7 @@
       "name": "Биология",
       "icon": "◉",
       "mandatory": false,
-      "questionCount": 3,
+      "questionCount": 23,
       "approvedQuestionCount": 0,
       "file": "./questions/biology.json",
       "topics": [
@@ -461,6 +476,16 @@
           "id": "genetics",
           "title": "Тұқымқуалаушылық",
           "questionCount": 1
+        },
+        {
+          "id": "curriculum-section-1",
+          "title": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "questionCount": 14
+        },
+        {
+          "id": "curriculum-section-2",
+          "title": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму",
+          "questionCount": 6
         }
       ],
       "approvedBreakdown": {
@@ -488,7 +513,7 @@
       "name": "Химия",
       "icon": "⚗",
       "mandatory": false,
-      "questionCount": 3,
+      "questionCount": 23,
       "approvedQuestionCount": 0,
       "file": "./questions/chemistry.json",
       "topics": [
@@ -506,6 +531,21 @@
           "id": "salts",
           "title": "Тұздар",
           "questionCount": 1
+        },
+        {
+          "id": "curriculum-section-1",
+          "title": "Заттардың бөлшектері",
+          "questionCount": 7
+        },
+        {
+          "id": "curriculum-section-2",
+          "title": "Химиялық реакциялардың жүру заңдылықтары",
+          "questionCount": 5
+        },
+        {
+          "id": "curriculum-section-6",
+          "title": "Есептер",
+          "questionCount": 8
         }
       ],
       "approvedBreakdown": {

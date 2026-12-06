@@ -101,6 +101,764 @@
           "license": "unresolved"
         }
       ]
+    },
+    {
+      "id": "curriculum-section-1",
+      "title": "Заттардың бөлшектері",
+      "questions": [
+        {
+          "id": "chemistry-v1-01",
+          "subjectId": "chemistry",
+          "topicId": "curriculum-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Атом нөмірі 13 болған бейтарап атомның ядросында неше протон бар?",
+          "answers": [
+            "26",
+            "14",
+            "13",
+            "27"
+          ],
+          "correctIndex": 2,
+          "explanation": "Атом нөмірі элемент ядросындағы протондар санын көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 2-тарау",
+            "url": "https://openstax.org/books/chemistry-2e/pages/2-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Атом нөмірі элемент ядросындағы протондар санын көрсетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Атом нөмірі",
+          "learningObjective": "Атом нөмірі бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Заттардың бөлшектері"
+        },
+        {
+          "id": "chemistry-v1-02",
+          "subjectId": "chemistry",
+          "topicId": "curriculum-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Массалық саны 37 және атом нөмірі 17 хлор изотопында неше нейтрон бар?",
+          "answers": [
+            "17",
+            "37",
+            "54",
+            "20"
+          ],
+          "correctIndex": 3,
+          "explanation": "Массалық сан — протондар мен нейтрондардың қосындысы. Нейтрон саны 37−17=20.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 2-тарау",
+            "url": "https://openstax.org/books/chemistry-2e/pages/2-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Массалық сан — протондар мен нейтрондардың қосындысы. Нейтрон саны 37−17=20."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Изотоптағы нейтрондар",
+          "learningObjective": "Изотоптағы нейтрондар бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Заттардың бөлшектері"
+        },
+        {
+          "id": "chemistry-v1-03",
+          "subjectId": "chemistry",
+          "topicId": "curriculum-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Mg²⁺ ионында неше электрон бар? Магнийдің атом нөмірі 12.",
+          "answers": [
+            "10",
+            "12",
+            "14",
+            "24"
+          ],
+          "correctIndex": 0,
+          "explanation": "Бейтарап атомда 12 электрон бар. 2+ заряды екі электрон кеткенін көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 2-тарау",
+            "url": "https://openstax.org/books/chemistry-2e/pages/2-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бейтарап атомда 12 электрон бар. 2+ заряды екі электрон кеткенін көрсетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Иондағы электрондар",
+          "learningObjective": "Иондағы электрондар бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Заттардың бөлшектері"
+        },
+        {
+          "id": "chemistry-v1-04",
+          "subjectId": "chemistry",
+          "topicId": "curriculum-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай заттың кристалы оң және теріс зарядталған иондардан құралған?",
+          "answers": [
+            "CO₂",
+            "KBr",
+            "CH₄",
+            "N₂"
+          ],
+          "correctIndex": 1,
+          "explanation": "KBr кристалын K⁺ және Br⁻ иондары түзеді. Қалған нұсқалар ковалентті молекулалардан тұрады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 2-тарау",
+            "url": "https://openstax.org/books/chemistry-2e/pages/2-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "KBr кристалын K⁺ және Br⁻ иондары түзеді. Қалған нұсқалар ковалентті молекулалардан тұрады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Иондық қосылыс",
+          "learningObjective": "Иондық қосылыс бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Заттардың бөлшектері"
+        },
+        {
+          "id": "chemistry-v1-09",
+          "subjectId": "chemistry",
+          "topicId": "curriculum-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Химиялық элементтердің периодтық жүйедегі тік бағандары қалай аталады?",
+          "answers": [
+            "Периодтар",
+            "Изотоптар",
+            "Топтар",
+            "Қатарлар"
+          ],
+          "correctIndex": 2,
+          "explanation": "Тік бағандар — топтар. Периодтар көлденең қатарлармен беріледі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 2-тарау",
+            "url": "https://openstax.org/books/chemistry-2e/pages/2-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тік бағандар — топтар. Периодтар көлденең қатарлармен беріледі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Периодтық жүйе",
+          "learningObjective": "Периодтық жүйе бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Заттардың бөлшектері"
+        },
+        {
+          "id": "chemistry-v1-10",
+          "subjectId": "chemistry",
+          "topicId": "curriculum-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір элементтің екі изотопында қандай шама міндетті түрде бірдей?",
+          "answers": [
+            "Нейтрон саны",
+            "Массалық сан",
+            "Нуклон саны",
+            "Протон саны"
+          ],
+          "correctIndex": 3,
+          "explanation": "Химиялық элемент түрін протон саны анықтайды. Нейтрон саны мен массалық сан изотоптарда әртүрлі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 2-тарау",
+            "url": "https://openstax.org/books/chemistry-2e/pages/2-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Химиялық элемент түрін протон саны анықтайды. Нейтрон саны мен массалық сан изотоптарда әртүрлі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Изотоптардың ортақ сипаты",
+          "learningObjective": "Изотоптардың ортақ сипаты бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Заттардың бөлшектері"
+        },
+        {
+          "id": "chemistry-v1-15",
+          "subjectId": "chemistry",
+          "topicId": "curriculum-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ca²⁺ және Cl⁻ иондарынан түзілген бейтарап қосылыстың формуласын тап.",
+          "answers": [
+            "CaCl₂",
+            "CaCl",
+            "Ca₂Cl",
+            "Ca₂Cl₃"
+          ],
+          "correctIndex": 0,
+          "explanation": "Бір Ca²⁺ ионының +2 заряды екі Cl⁻ ионының −2 зарядын теңестіреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 2-тарау",
+            "url": "https://openstax.org/books/chemistry-2e/pages/2-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бір Ca²⁺ ионының +2 заряды екі Cl⁻ ионының −2 зарядын теңестіреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Жай ионның формуласы",
+          "learningObjective": "Жай ионның формуласы бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Заттардың бөлшектері"
+        }
+      ]
+    },
+    {
+      "id": "curriculum-section-2",
+      "title": "Химиялық реакциялардың жүру заңдылықтары",
+      "questions": [
+        {
+          "id": "chemistry-v1-08",
+          "subjectId": "chemistry",
+          "topicId": "curriculum-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2Mg + O₂ → 2MgO теңдеуі бойынша 1 моль O₂ толық жұмсалса, қанша моль MgO түзіледі?",
+          "answers": [
+            "1 моль",
+            "2 моль",
+            "0,5 моль",
+            "4 моль"
+          ],
+          "correctIndex": 1,
+          "explanation": "Теңдеудегі коэффициенттер O₂ мен MgO зат мөлшерінің 1:2 қатынасын көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 4-тарау",
+            "url": "https://openstax.org/books/chemistry-2e/pages/4-3-reaction-stoichiometry"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Теңдеудегі коэффициенттер O₂ мен MgO зат мөлшерінің 1:2 қатынасын көрсетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Теңдеудегі коэффициент",
+          "learningObjective": "Теңдеудегі коэффициент бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v1-13",
+          "subjectId": "chemistry",
+          "topicId": "curriculum-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "CaCO₃ → CaO + CO₂ теңдеуі бойынша 25 г CaCO₃ толық ыдыраса, қанша грамм CO₂ түзіледі? M(CaCO₃)=100, M(CO₂)=44 г/моль.",
+          "answers": [
+            "22 г",
+            "25 г",
+            "11 г",
+            "44 г"
+          ],
+          "correctIndex": 2,
+          "explanation": "25 г CaCO₃ — 0,25 моль. Теңдеу қатынасы 1:1, сондықтан CO₂ массасы 0,25·44=11 г.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 4-тарау",
+            "url": "https://openstax.org/books/chemistry-2e/pages/4-3-reaction-stoichiometry"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "25 г CaCO₃ — 0,25 моль. Теңдеу қатынасы 1:1, сондықтан CO₂ массасы 0,25·44=11 г."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Теңдеу және масса",
+          "learningObjective": "Теңдеу және масса бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v1-14",
+          "subjectId": "chemistry",
+          "topicId": "curriculum-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Теориялық есеп бойынша 40 г өнім түсуі тиіс, өлшенген өнім 34 г. Өнім шығымы қанша?",
+          "answers": [
+            "75%",
+            "15%",
+            "117,6%",
+            "85%"
+          ],
+          "correctIndex": 3,
+          "explanation": "Шығым = нақты өнім / теориялық өнім · 100% = 34/40·100%=85%.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 4-тарау",
+            "url": "https://openstax.org/books/chemistry-2e/pages/4-4-reaction-yields"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Шығым = нақты өнім / теориялық өнім · 100% = 34/40·100%=85%."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Реакция өнімі шығымы",
+          "learningObjective": "Реакция өнімі шығымы бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v1-17",
+          "subjectId": "chemistry",
+          "topicId": "curriculum-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2Mg + O₂ → 2MgO реакциясына 0,60 моль Mg және 0,20 моль O₂ берілді. Нақты шығым 80%. Түзілген MgO массасы қандай? M(MgO)=40 г/моль.",
+          "answers": [
+            "16,0 г",
+            "19,2 г",
+            "12,8 г",
+            "9,6 г"
+          ],
+          "correctIndex": 2,
+          "explanation": "0,20 моль O₂-ге 0,40 моль Mg қажет, сондықтан O₂ шектеуші. Теориялық MgO — 0,40 моль немесе 16 г. Нақты өнім 16·0,80=12,8 г.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 4-тарау",
+            "url": "https://openstax.org/books/chemistry-2e/pages/4-4-reaction-yields"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "0,20 моль O₂-ге 0,40 моль Mg қажет, сондықтан O₂ шектеуші. Теориялық MgO — 0,40 моль немесе 16 г. Нақты өнім 16·0,80=12,8 г."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Шектеуші реагент және шығым",
+          "learningObjective": "Шектеуші реагент және шығым бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v1-20",
+          "subjectId": "chemistry",
+          "topicId": "curriculum-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2NaHCO₃ → Na₂CO₃ + CO₂ + H₂O реакциясында бастапқы 42 г NaHCO₃-тің 60%-ы ыдырады. Түзілген CO₂ массасын тап. M(NaHCO₃)=84, M(CO₂)=44 г/моль.",
+          "answers": [
+            "11,0 г",
+            "6,6 г",
+            "13,2 г",
+            "22,0 г"
+          ],
+          "correctIndex": 1,
+          "explanation": "Бастапқы NaHCO₃ мөлшері 0,50 моль, ыдырағаны 0,30 моль. Теңдеу бойынша CO₂ 0,15 моль, массасы 0,15·44=6,6 г.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 4-тарау",
+            "url": "https://openstax.org/books/chemistry-2e/pages/4-3-reaction-stoichiometry"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бастапқы NaHCO₃ мөлшері 0,50 моль, ыдырағаны 0,30 моль. Теңдеу бойынша CO₂ 0,15 моль, массасы 0,15·44=6,6 г."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Заттың ыдыраған үлесі",
+          "learningObjective": "Ыдыраған үлес пен реакция коэффициенттерін пайдаланып өнім массасын есептеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        }
+      ]
+    },
+    {
+      "id": "curriculum-section-6",
+      "title": "Есептер",
+      "questions": [
+        {
+          "id": "chemistry-v1-05",
+          "subjectId": "chemistry",
+          "topicId": "curriculum-section-6",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "NH₃ затының молярлық массасын тап. Ar(N)=14, Ar(H)=1.",
+          "answers": [
+            "15 г/моль",
+            "42 г/моль",
+            "17 г/моль",
+            "45 г/моль"
+          ],
+          "correctIndex": 2,
+          "explanation": "Бір формулаға бір азот және үш сутек кіреді: 14+3·1=17 г/моль.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 3-тарау",
+            "url": "https://openstax.org/books/chemistry-2e/pages/3-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бір формулаға бір азот және үш сутек кіреді: 14+3·1=17 г/моль."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Молярлық масса",
+          "learningObjective": "Молярлық масса бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Есептер"
+        },
+        {
+          "id": "chemistry-v1-06",
+          "subjectId": "chemistry",
+          "topicId": "curriculum-section-6",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "36 г H₂O-да неше моль су бар? M(H₂O)=18 г/моль.",
+          "answers": [
+            "0,5 моль",
+            "18 моль",
+            "54 моль",
+            "2 моль"
+          ],
+          "correctIndex": 3,
+          "explanation": "Массаны молярлық массаға бөлеміз: n=36/18=2 моль.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 3-тарау",
+            "url": "https://openstax.org/books/chemistry-2e/pages/3-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Массаны молярлық массаға бөлеміз: n=36/18=2 моль."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Зат мөлшері",
+          "learningObjective": "Зат мөлшері бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Есептер"
+        },
+        {
+          "id": "chemistry-v1-07",
+          "subjectId": "chemistry",
+          "topicId": "curriculum-section-6",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1,5 л ерітіндіде 0,30 моль еріген зат бар. Молярлық концентрация қандай?",
+          "answers": [
+            "0,20 моль/л",
+            "0,45 моль/л",
+            "0,50 моль/л",
+            "5,0 моль/л"
+          ],
+          "correctIndex": 0,
+          "explanation": "Молярлық концентрация n/V=0,30/1,5=0,20 моль/л.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 3-тарау",
+            "url": "https://openstax.org/books/chemistry-2e/pages/3-3-molarity"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Молярлық концентрация n/V=0,30/1,5=0,20 моль/л."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Молярлық концентрация",
+          "learningObjective": "Молярлық концентрация бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Есептер"
+        },
+        {
+          "id": "chemistry-v1-11",
+          "subjectId": "chemistry",
+          "topicId": "curriculum-section-6",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "CO₂ құрамындағы оттектің массалық үлесі ондыққа дейін қанша пайыз? Ar(C)=12, Ar(O)=16.",
+          "answers": [
+            "72,7%",
+            "36,4%",
+            "27,3%",
+            "57,1%"
+          ],
+          "correctIndex": 0,
+          "explanation": "M(CO₂)=44 г/моль, оттектің үлесіне 32 г/моль келеді. 32/44·100%≈72,7%.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 3-тарау",
+            "url": "https://openstax.org/books/chemistry-2e/pages/3-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "M(CO₂)=44 г/моль, оттектің үлесіне 32 г/моль келеді. 32/44·100%≈72,7%."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Массалық үлес",
+          "learningObjective": "Массалық үлес бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Есептер"
+        },
+        {
+          "id": "chemistry-v1-12",
+          "subjectId": "chemistry",
+          "topicId": "curriculum-section-6",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "0,80 моль/л ерітіндінің 100 мл бөлігін 400 мл-ге дейін сумен сұйылтты. Соңғы концентрация қандай?",
+          "answers": [
+            "0,32 моль/л",
+            "0,20 моль/л",
+            "0,80 моль/л",
+            "3,20 моль/л"
+          ],
+          "correctIndex": 1,
+          "explanation": "Еріген зат мөлшері сақталады. Көлем төрт есе артса, концентрация төрт есе азаяды: 0,80/4=0,20 моль/л.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 3-тарау",
+            "url": "https://openstax.org/books/chemistry-2e/pages/3-3-molarity"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Еріген зат мөлшері сақталады. Көлем төрт есе артса, концентрация төрт есе азаяды: 0,80/4=0,20 моль/л."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Ерітіндіні сұйылту",
+          "learningObjective": "Ерітіндіні сұйылту бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Есептер"
+        },
+        {
+          "id": "chemistry-v1-16",
+          "subjectId": "chemistry",
+          "topicId": "curriculum-section-6",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "0,25 моль N₂ молекуласында неше моль азот атомы бар?",
+          "answers": [
+            "0,25 моль",
+            "0,50 моль",
+            "0,125 моль",
+            "1,0 моль"
+          ],
+          "correctIndex": 1,
+          "explanation": "Әр азот молекуласында екі азот атомы бар, сондықтан атом мөлшері 2·0,25=0,50 моль.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 3-тарау",
+            "url": "https://openstax.org/books/chemistry-2e/pages/3-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Әр азот молекуласында екі азот атомы бар, сондықтан атом мөлшері 2·0,25=0,50 моль."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Атомдар мен молекулалар",
+          "learningObjective": "Атомдар мен молекулалар бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Есептер"
+        },
+        {
+          "id": "chemistry-v1-18",
+          "subjectId": "chemistry",
+          "topicId": "curriculum-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір заттың 200 мл 0,30 моль/л ерітіндісін 300 мл 0,10 моль/л ерітіндісімен араластырды. Көлемдер қосылады, реакция жоқ. Қоспа концентрациясын тап.",
+          "answers": [
+            "0,20 моль/л",
+            "0,09 моль/л",
+            "0,40 моль/л",
+            "0,18 моль/л"
+          ],
+          "correctIndex": 3,
+          "explanation": "Зат мөлшерлері 0,200·0,30=0,060 және 0,300·0,10=0,030 моль. Қоспада 0,090 моль / 0,500 л = 0,18 моль/л.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 3-тарау",
+            "url": "https://openstax.org/books/chemistry-2e/pages/3-3-molarity"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Зат мөлшерлері 0,200·0,30=0,060 және 0,300·0,10=0,030 моль. Қоспада 0,090 моль / 0,500 л = 0,18 моль/л."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Ерітінділерді араластыру",
+          "learningObjective": "Ерітінділерді араластыру бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Есептер"
+        },
+        {
+          "id": "chemistry-v1-19",
+          "subjectId": "chemistry",
+          "topicId": "curriculum-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тек көміртек пен оттектен тұратын 14 г затта 6 г көміртек бар. Ең қарапайым формуласын тап. Ar(C)=12, Ar(O)=16.",
+          "answers": [
+            "CO",
+            "CO₂",
+            "C₂O",
+            "C₂O₃"
+          ],
+          "correctIndex": 0,
+          "explanation": "Көміртек 6/12=0,5 моль, оттек (14−6)/16=0,5 моль. Мольдік қатынас 1:1, сондықтан эмпирикалық формула CO.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 3-тарау",
+            "url": "https://openstax.org/books/chemistry-2e/pages/3-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Көміртек 6/12=0,5 моль, оттек (14−6)/16=0,5 моль. Мольдік қатынас 1:1, сондықтан эмпирикалық формула CO."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Эмпирикалық формула",
+          "learningObjective": "Эмпирикалық формула бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Есептер"
+        }
+      ]
     }
   ]
 }

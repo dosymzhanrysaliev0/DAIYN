@@ -262,9 +262,9 @@ test("all manifest question banks validate and preserve their real review status
       }
     }
   }
-  assert.equal(count, 250);
+  assert.equal(count, 310);
   assert.equal(drafts, 50);
-  assert.equal(sourceVerified, 200);
+  assert.equal(sourceVerified, 260);
   const mathQuestions = mathBank.topics.flatMap((topic) => topic.questions);
   const bySubtopic = (name) => mathQuestions.filter((question) => question.subtopic === name && question.reviewStatus === "source-verified");
   assert.ok(bySubtopic("Деректер ауқымы").every((question) => question.topicId === "data-analysis"));

@@ -101,6 +101,758 @@
           "license": "unresolved"
         }
       ]
+    },
+    {
+      "id": "curriculum-section-1",
+      "title": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+      "questions": [
+        {
+          "id": "biology-v1-01",
+          "subjectId": "biology",
+          "topicId": "curriculum-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жасушада аминқышқылдарынан нәруыз тізбегі қай құрылымда жиналады?",
+          "answers": [
+            "Лизосомада",
+            "Вакуольде",
+            "Рибосомада",
+            "Центриольде"
+          ],
+          "correctIndex": 2,
+          "explanation": "Рибосома ақпараттық РНҚ-дағы ретті оқып, аминқышқылдарын нәруыз тізбегіне біріктіреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 4-тарау",
+            "url": "https://openstax.org/books/biology-2e/pages/4-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Рибосома ақпараттық РНҚ-дағы ретті оқып, аминқышқылдарын нәруыз тізбегіне біріктіреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Жасушадағы нәруыз синтезі",
+          "learningObjective": "Жасушадағы нәруыз синтезі бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v1-02",
+          "subjectId": "biology",
+          "topicId": "curriculum-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Эукариот жасушасына тән, бактерия жасушасында болмайтын құрылымды тап.",
+          "answers": [
+            "Плазмалық мембрана",
+            "Рибосома",
+            "ДНҚ",
+            "Мембранамен қоршалған ядро"
+          ],
+          "correctIndex": 3,
+          "explanation": "Бактерияда ДНҚ бар, бірақ ол мембранамен қоршалған ядро ішінде орналаспаған.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 4-тарау",
+            "url": "https://openstax.org/books/biology-2e/pages/4-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бактерияда ДНҚ бар, бірақ ол мембранамен қоршалған ядро ішінде орналаспаған."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Жасушалар айырмашылығы",
+          "learningObjective": "Жасушалар айырмашылығы бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v1-03",
+          "subjectId": "biology",
+          "topicId": "curriculum-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жарық энергиясын пайдаланатын фотосинтез өсімдік жасушасының қай органоидында жүреді?",
+          "answers": [
+            "Хлоропластта",
+            "Митохондрияда",
+            "Гольджи аппаратында",
+            "Тегіс эндоплазмалық торда"
+          ],
+          "correctIndex": 0,
+          "explanation": "Хлоропласт жарықты сіңіретін пигменттер мен фотосинтезге қажет құрылымдарды қамтиды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 4-тарау",
+            "url": "https://openstax.org/books/biology-2e/pages/4-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Хлоропласт жарықты сіңіретін пигменттер мен фотосинтезге қажет құрылымдарды қамтиды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Фотосинтез органоиды",
+          "learningObjective": "Фотосинтез органоиды бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v1-04",
+          "subjectId": "biology",
+          "topicId": "curriculum-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бөлінуге арналған нәруыздарды өзгертіп, сұрыптау және қаптау қызметі қай құрылымға тән?",
+          "answers": [
+            "Центросома",
+            "Гольджи аппараты",
+            "Ядрошық",
+            "Хлоропласт"
+          ],
+          "correctIndex": 1,
+          "explanation": "Гольджи аппараты эндоплазмалық тордан келген молекулаларды өңдеп, бағыттайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 4-тарау",
+            "url": "https://openstax.org/books/biology-2e/pages/4-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Гольджи аппараты эндоплазмалық тордан келген молекулаларды өңдеп, бағыттайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Гольджи аппараты",
+          "learningObjective": "Гольджи аппараты бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v1-05",
+          "subjectId": "biology",
+          "topicId": "curriculum-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Диффузия кезінде бөлшектердің нәтижелік қозғалысы қай бағытта жүреді?",
+          "answers": [
+            "Төмен концентрациядан жоғары концентрацияға",
+            "Мембрана потенциалы жоқ жерде тек жоғары бағытқа",
+            "Жоғары концентрациядан төмен концентрацияға",
+            "Концентрацияға тәуелсіз тек мембрана ішіне"
+          ],
+          "correctIndex": 2,
+          "explanation": "Бөлшектер екі бағытта қозғалады, бірақ таза ағын концентрациясы жоғары жерден төмен жерге бағытталады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 5-тарау",
+            "url": "https://openstax.org/books/biology-2e/pages/5-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бөлшектер екі бағытта қозғалады, бірақ таза ағын концентрациясы жоғары жерден төмен жерге бағытталады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Диффузия",
+          "learningObjective": "Диффузия бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v1-06",
+          "subjectId": "biology",
+          "topicId": "curriculum-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Осмос кезінде таңдамалы өткізгіш мембрана арқылы негізінен қандай молекула қозғалады?",
+          "answers": [
+            "ДНҚ",
+            "Нәруыз",
+            "Крахмал",
+            "Су"
+          ],
+          "correctIndex": 3,
+          "explanation": "Осмос — су молекулаларының мембрана арқылы таза өтуі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 5-тарау",
+            "url": "https://openstax.org/books/biology-2e/pages/5-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Осмос — су молекулаларының мембрана арқылы таза өтуі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Осмос",
+          "learningObjective": "Осмос бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v1-09",
+          "subjectId": "biology",
+          "topicId": "curriculum-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Көлде белгілі бір уақытта бірге тіршілік ететін бір түрдің даралары қандай топ құрайды?",
+          "answers": [
+            "Қауымдастық",
+            "Экожүйе",
+            "Популяция",
+            "Биом"
+          ],
+          "correctIndex": 2,
+          "explanation": "Популяция белгілі аумақтағы бір түр дараларынан тұрады. Қауымдастық бірнеше түрді қамтиды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 45-тарау",
+            "url": "https://openstax.org/books/biology-2e/pages/45-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Популяция белгілі аумақтағы бір түр дараларынан тұрады. Қауымдастық бірнеше түрді қамтиды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Популяция",
+          "learningObjective": "Популяция бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v1-10",
+          "subjectId": "biology",
+          "topicId": "curriculum-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Орта ресурстары ұзақ уақыт бойы асырай алатын популяцияның шамамен жоғарғы саны қалай аталады?",
+          "answers": [
+            "Туылым коэффициенті",
+            "Таралу аймағы",
+            "Жас құрылымы",
+            "Ортаның сыйымдылығы"
+          ],
+          "correctIndex": 3,
+          "explanation": "Ортаның сыйымдылығы ресурстар мен орта шарттары қолдайтын популяция мөлшерін сипаттайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 45-тарау",
+            "url": "https://openstax.org/books/biology-2e/pages/45-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ортаның сыйымдылығы ресурстар мен орта шарттары қолдайтын популяция мөлшерін сипаттайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Орта сыйымдылығы",
+          "learningObjective": "Орта сыйымдылығы бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v1-11",
+          "subjectId": "biology",
+          "topicId": "curriculum-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Эритроцитті оған қарағанда еріген зат концентрациясы төмен ерітіндіге салды. Мембрана суды өткізеді, еріген затты өткізбейді. Бастапқыда не болады?",
+          "answers": [
+            "Су жасушаға кіріп, көлемі ұлғаяды",
+            "Су жасушадан шығып, көлемі кішірейеді",
+            "Су өтпей, көлемі өзгермейді",
+            "Су жасушадан шығып, көлемі ұлғаяды"
+          ],
+          "correctIndex": 0,
+          "explanation": "Сырттағы ерітінді гипотониялық, сондықтан су эритроцитке кіреді. Қабырғасы жоқ жасушаның көлемі ұлғаяды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 5-тарау",
+            "url": "https://openstax.org/books/biology-2e/pages/5-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Сырттағы ерітінді гипотониялық, сондықтан су эритроцитке кіреді. Қабырғасы жоқ жасушаның көлемі ұлғаяды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Жануар жасушасының осмосы",
+          "learningObjective": "Жануар жасушасының осмосы бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v1-12",
+          "subjectId": "biology",
+          "topicId": "curriculum-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жасуша тасымалдаушы нәруыздың көмегімен ионды оның электрохимиялық градиентіне қарсы жинайды. Тасымалдың қандай ерекшелігі міндетті?",
+          "answers": [
+            "Ион мембранадан тек жай диффузиямен өтеді",
+            "Энергияны тікелей немесе жанама пайдаланады",
+            "Ионның концентрациясы сыртта міндетті түрде артады",
+            "Тасымалдаушы концентрация градиентін ескермейді"
+          ],
+          "correctIndex": 1,
+          "explanation": "Градиентке қарсы таза тасымал өздігінен жүрмейді. Энергия АТФ-тен немесе басқа градиенттен алынуы мүмкін.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 5-тарау",
+            "url": "https://openstax.org/books/biology-2e/pages/5-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Градиентке қарсы таза тасымал өздігінен жүрмейді. Энергия АТФ-тен немесе басқа градиенттен алынуы мүмкін."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Белсенді тасымал",
+          "learningObjective": "Белсенді тасымал бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v1-15",
+          "subjectId": "biology",
+          "topicId": "curriculum-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жасушадан шығарылатын нәруыз синтезделген соң әдетте қандай бағытпен өтеді?",
+          "answers": [
+            "Түйіршікті эндоплазмалық тор → Гольджи аппараты → секрециялық көпіршік",
+            "Ядрошық → лизосома → митохондрия",
+            "Гольджи аппараты → ядро → рибосома",
+            "Тегіс эндоплазмалық тор → хлоропласт → ядро"
+          ],
+          "correctIndex": 0,
+          "explanation": "Секрециялық нәруыз түйіршікті торда синтезделіп, Гольджиде өңделеді. Көпіршік оны плазмалық мембранаға жеткізеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 4-тарау",
+            "url": "https://openstax.org/books/biology-2e/pages/4-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Секрециялық нәруыз түйіршікті торда синтезделіп, Гольджиде өңделеді. Көпіршік оны плазмалық мембранаға жеткізеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Бөлінетін нәруыздың жолы",
+          "learningObjective": "Бөлінетін нәруыздың жолы бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v1-16",
+          "subjectId": "biology",
+          "topicId": "curriculum-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Шалғында 120 дара бар. Кезең ішінде 30-ы туып, 18-і өлді, сырттан 4 дара келіп, 7 дара көшті. Соңғы сан қандай?",
+          "answers": [
+            "125",
+            "129",
+            "136",
+            "115"
+          ],
+          "correctIndex": 1,
+          "explanation": "Туылым мен келу санды арттырады, өлім мен көшу азайтады: 120+30−18+4−7=129.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 45-тарау",
+            "url": "https://openstax.org/books/biology-2e/pages/45-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Туылым мен келу санды арттырады, өлім мен көшу азайтады: 120+30−18+4−7=129."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Популяция балансы",
+          "learningObjective": "Популяция балансы бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v1-19",
+          "subjectId": "biology",
+          "topicId": "curriculum-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі аралда бастапқыда 100 дарадан бар. Біріншісінде 20 туып, 5 өлді, 10 көшіп кетті. Екіншісінде 12 туып, 3 өлді, 8 дара келді. Аталмаған көші-қон болмады. Екінші аралдың соңғы тығыздығы біріншісінен міндетті түрде жоғары ма?",
+          "answers": [
+            "Аралдардың аудандары белгісіз, сондықтан тығыздықты салыстыру мүмкін емес",
+            "Иә, өйткені екінші аралдағы соңғы сан 117",
+            "Жоқ, өйткені бірінші аралда көбірек дара туды",
+            "Иә, өйткені екеуінің бастапқы саны тең"
+          ],
+          "correctIndex": 0,
+          "explanation": "Соңғы сандар 105 және 117. Тығыздық — аудан бірлігіне шаққандағы даралар саны, сондықтан аралдардың ауданы керек.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 45-тарау",
+            "url": "https://openstax.org/books/biology-2e/pages/45-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Соңғы сандар 105 және 117. Тығыздық — аудан бірлігіне шаққандағы даралар саны, сондықтан аралдардың ауданы керек."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Популяция өсімін салыстыру",
+          "learningObjective": "Популяция өсімін салыстыру бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v1-20",
+          "subjectId": "biology",
+          "topicId": "curriculum-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тең көлемді А және Б бөліктерін мембрана бөліп тұр. Ол глюкозаны өткізеді, крахмалды өткізбейді. Көлемдер өзгермейді. Бастапқыда А-да 8 шартты бірлік глюкоза және 4 крахмал, Б-да 2 глюкоза және 1 крахмал бар. Тепе-теңдікте А бөлігіндегі шамалар қандай?",
+          "answers": [
+            "8 глюкоза, 4 крахмал",
+            "5 глюкоза, 4 крахмал",
+            "5 глюкоза, 2,5 крахмал",
+            "2 глюкоза, 4 крахмал"
+          ],
+          "correctIndex": 1,
+          "explanation": "Глюкоза тең көлемдерде тең бөлінеді: (8+2)/2=5. Крахмал мембранадан өтпегендіктен А-да 4 бірлік қалады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 5-тарау",
+            "url": "https://openstax.org/books/biology-2e/pages/5-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Глюкоза тең көлемдерде тең бөлінеді: (8+2)/2=5. Крахмал мембранадан өтпегендіктен А-да 4 бірлік қалады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Диффузия және мембрана таңдағыштығы",
+          "learningObjective": "Диффузия және мембрана таңдағыштығы бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        }
+      ]
+    },
+    {
+      "id": "curriculum-section-2",
+      "title": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму",
+      "questions": [
+        {
+          "id": "biology-v1-07",
+          "subjectId": "biology",
+          "topicId": "curriculum-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Aa генотипі берілген. Осы ген бойынша ағза қалай аталады?",
+          "answers": [
+            "Гетерозигота",
+            "Доминантты гомозигота",
+            "Рецессивті гомозигота",
+            "Гемизигота"
+          ],
+          "correctIndex": 0,
+          "explanation": "Гетерозиготада геннің екі аллелі әртүрлі, мұнда олар A және a.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 12-тарау",
+            "url": "https://openstax.org/books/biology-2e/pages/12-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Гетерозиготада геннің екі аллелі әртүрлі, мұнда олар A және a."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Генотип",
+          "learningObjective": "Генотип бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v1-08",
+          "subjectId": "biology",
+          "topicId": "curriculum-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір ген бойынша Aa дарасының қалыпты гаметасына неше аллель түседі?",
+          "answers": [
+            "Екі",
+            "Бір",
+            "Үш",
+            "Төрт"
+          ],
+          "correctIndex": 1,
+          "explanation": "Мейозда аллельдер ажырайды. Бір гаметаға осы геннің A немесе a аллелінің біреуі түседі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 12-тарау",
+            "url": "https://openstax.org/books/biology-2e/pages/12-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Мейозда аллельдер ажырайды. Бір гаметаға осы геннің A немесе a аллелінің біреуі түседі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Гаметадағы аллель",
+          "learningObjective": "Гаметадағы аллель бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v1-13",
+          "subjectId": "biology",
+          "topicId": "curriculum-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Толық доминанттылықта Aa × Aa жұбынан фенотипі рецессивті ұрпақ шығу ықтималдығын тап.",
+          "answers": [
+            "1/2",
+            "3/4",
+            "1/4",
+            "1"
+          ],
+          "correctIndex": 2,
+          "explanation": "Генотиптер 1 AA : 2 Aa : 1 aa қатынасымен күтіледі. Тек aa рецессивті фенотип береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 12-тарау",
+            "url": "https://openstax.org/books/biology-2e/pages/12-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Генотиптер 1 AA : 2 Aa : 1 aa қатынасымен күтіледі. Тек aa рецессивті фенотип береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Моногибридті будандастыру",
+          "learningObjective": "Моногибридті будандастыру бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v1-14",
+          "subjectId": "biology",
+          "topicId": "curriculum-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Фенотиптері толық доминанттылыққа бағынады. Белгісіз доминантты дараны aa дарасымен шағылыстырғанда ұрпақтың бір бөлігі рецессивті болды. Белгісіз дараның генотипі қандай?",
+          "answers": [
+            "AA (доминантты гомозигота)",
+            "aa (рецессивті гомозигота)",
+            "A (бір аллель)",
+            "Aa (гетерозигота)"
+          ],
+          "correctIndex": 3,
+          "explanation": "Рецессивті ұрпақ бір a аллелін aa ата-анадан, екіншісін белгісіз ата-анадан алған. Доминантты фенотипі бар белгісіз дарада A да болуы керек.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 12-тарау",
+            "url": "https://openstax.org/books/biology-2e/pages/12-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Рецессивті ұрпақ бір a аллелін aa ата-анадан, екіншісін белгісіз ата-анадан алған. Доминантты фенотипі бар белгісіз дарада A да болуы керек."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Талдаушы будандастыру",
+          "learningObjective": "Талдаушы будандастыру бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v1-17",
+          "subjectId": "biology",
+          "topicId": "curriculum-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "A және B гендері тәуелсіз ажырайды, доминанттылық толық. AaBb × aaBb будандастыруында екі белгісі де доминантты ұрпақтың ықтималдығын тап.",
+          "answers": [
+            "1/8",
+            "1/2",
+            "3/8",
+            "3/4"
+          ],
+          "correctIndex": 2,
+          "explanation": "Aa × aa жұбында доминантты фенотип ықтималдығы 1/2, Bb × Bb жұбында 3/4. Тәуелсіз болғандықтан көбейтінді 3/8.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 12-тарау",
+            "url": "https://openstax.org/books/biology-2e/pages/12-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Aa × aa жұбында доминантты фенотип ықтималдығы 1/2, Bb × Bb жұбында 3/4. Тәуелсіз болғандықтан көбейтінді 3/8."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Екі тәуелсіз белгі",
+          "learningObjective": "Екі тәуелсіз белгі бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v1-18",
+          "subjectId": "biology",
+          "topicId": "curriculum-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Aa × Aa будандастыруында A толық доминантты. Доминантты фенотипті ұрпақтың арасынан кездейсоқ алынған дараның гетерозигота болу ықтималдығы қандай?",
+          "answers": [
+            "1/2",
+            "1/4",
+            "3/4",
+            "2/3"
+          ],
+          "correctIndex": 3,
+          "explanation": "Доминантты үш ықтимал комбинацияның біреуі AA, екеуі Aa. Тек осы топты қарағанда гетерозиготаның үлесі 2/3.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 12-тарау",
+            "url": "https://openstax.org/books/biology-2e/pages/12-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Доминантты үш ықтимал комбинацияның біреуі AA, екеуі Aa. Тек осы топты қарағанда гетерозиготаның үлесі 2/3."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Шартты ықтималдық және генотип",
+          "learningObjective": "Шартты ықтималдық және генотип бойынша ұғымды қолдану және қорытындыны негіздеу.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        }
+      ]
     }
   ]
 }

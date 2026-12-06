@@ -101,6 +101,764 @@
           "license": "unresolved"
         }
       ]
+    },
+    {
+      "id": "curriculum-section-2",
+      "title": "Картография және геоинформатика",
+      "questions": [
+        {
+          "id": "geography-v1-01",
+          "subjectId": "geography",
+          "topicId": "curriculum-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Топографиялық картадағы бір горизонталь сызықтың бойындағы нүктелерге ортақ шама қандай?",
+          "answers": [
+            "Абсолют биіктік",
+            "Географиялық ендік",
+            "Географиялық бойлық",
+            "Бақылау уақыты"
+          ],
+          "correctIndex": 0,
+          "explanation": "Горизонталь жер бетіндегі абсолют биіктігі бірдей нүктелерді қосады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS, Topographic Mapping",
+            "url": "https://www.usgs.gov/educational-resources/topographic-mapping"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Горизонталь жер бетіндегі абсолют биіктігі бірдей нүктелерді қосады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Горизонталь",
+          "learningObjective": "Горизонталь бойынша географиялық ұғымды қолдану және деректерді түсіндіру.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v1-02",
+          "subjectId": "geography",
+          "topicId": "curriculum-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1:50 000 масштабындағы картада 1 см нақты жердегі қандай қашықтыққа сәйкес?",
+          "answers": [
+            "50 м",
+            "5 км",
+            "50 км",
+            "500 м"
+          ],
+          "correctIndex": 3,
+          "explanation": "Картадағы 1 см жерде 50 000 см-ге, яғни 500 м-ге тең.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS, шамалар мен картаның масштабы",
+            "url": "https://www.usgs.gov/faqs/why-are-usgs-topographic-maps-called-quadrangles"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Картадағы 1 см жерде 50 000 см-ге, яғни 500 м-ге тең."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Сандық масштаб",
+          "learningObjective": "Сандық масштаб бойынша географиялық ұғымды қолдану және деректерді түсіндіру.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v1-03",
+          "subjectId": "geography",
+          "topicId": "curriculum-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "30° оңтүстік ендіктегі нүкте экватордың қай жағында орналасқан?",
+          "answers": [
+            "Солтүстігінде",
+            "Шығысында",
+            "Оңтүстігінде",
+            "Батысында"
+          ],
+          "correctIndex": 2,
+          "explanation": "Оңтүстік ендік экватордан оңтүстікке қарай өлшенеді. Шығыс пен батыс географиялық бойлыққа қатысты.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS, топографиялық картадағы географиялық координаталар",
+            "url": "https://www.usgs.gov/media/images/utm-and-latitudelongitude-coordinates-a-topographic-map"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Оңтүстік ендік экватордан оңтүстікке қарай өлшенеді. Шығыс пен батыс географиялық бойлыққа қатысты."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Географиялық ендік",
+          "learningObjective": "Географиялық ендік бойынша географиялық ұғымды қолдану және деректерді түсіндіру.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v1-09",
+          "subjectId": "geography",
+          "topicId": "curriculum-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі нүктенің ендігі бірдей, бойлығы әртүрлі. Олар қай географиялық сызықта бірге орналасады?",
+          "answers": [
+            "Бір параллельде",
+            "Бір меридианда",
+            "Бастапқы меридианда",
+            "Экваторда міндетті түрде"
+          ],
+          "correctIndex": 0,
+          "explanation": "Бір ендіктегі нүктелер бір параллельде жатады. Бір меридианда жатқан нүктелердің бойлығы ортақ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS, топографиялық картадағы географиялық координаталар",
+            "url": "https://www.usgs.gov/media/images/utm-and-latitudelongitude-coordinates-a-topographic-map"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бір ендіктегі нүктелер бір параллельде жатады. Бір меридианда жатқан нүктелердің бойлығы ортақ."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Географиялық бойлық",
+          "learningObjective": "Географиялық бойлық бойынша географиялық ұғымды қолдану және деректерді түсіндіру.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v1-11",
+          "subjectId": "geography",
+          "topicId": "curriculum-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір картадағы тең қималы горизонтальдар А беткейінде Б беткейіне қарағанда жиі орналасқан. Қай қорытынды дұрыс?",
+          "answers": [
+            "Б беткейі тіктеу",
+            "Екі беткейдің тіктігі тең",
+            "А беткейі тіктеу",
+            "А беткейі міндетті түрде биігірек"
+          ],
+          "correctIndex": 2,
+          "explanation": "Тең биіктік айырмасы жердегі қысқа көлденең аралыққа сыйса, сол беткей тіктеу болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS, Topographic Mapping",
+            "url": "https://www.usgs.gov/educational-resources/topographic-mapping"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тең биіктік айырмасы жердегі қысқа көлденең аралыққа сыйса, сол беткей тіктеу болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Беткейдің тіктігі",
+          "learningObjective": "Беткейдің тіктігі бойынша географиялық ұғымды қолдану және деректерді түсіндіру.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v1-12",
+          "subjectId": "geography",
+          "topicId": "curriculum-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір түзу соқпақ 1:25 000 картада 8 см. Сол соқпақ 1:100 000 картада неше сантиметр болады?",
+          "answers": [
+            "4 см",
+            "2 см",
+            "8 см",
+            "32 см"
+          ],
+          "correctIndex": 1,
+          "explanation": "Нақты қашықтық 8·25 000=200 000 см. Екінші картада 200 000/100 000=2 см.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS, шамалар мен картаның масштабы",
+            "url": "https://www.usgs.gov/faqs/why-are-usgs-topographic-maps-called-quadrangles"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Нақты қашықтық 8·25 000=200 000 см. Екінші картада 200 000/100 000=2 см."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Масштабтарды салыстыру",
+          "learningObjective": "Масштабтарды салыстыру бойынша географиялық ұғымды қолдану және деректерді түсіндіру.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v1-15",
+          "subjectId": "geography",
+          "topicId": "curriculum-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "А және Б 45° солтүстік ендікте орналасқан. А — 65° шығыс бойлықта, Б — 72° шығыс бойлықта. Б нүктесі А-дан қай бағытта?",
+          "answers": [
+            "Батысқа",
+            "Солтүстікке",
+            "Шығысқа",
+            "Оңтүстікке"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ендіктер бірдей, ал осы аралықта шығыс бойлық 65°-тан 72°-қа өседі. Бағыт — шығыс.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS, топографиялық картадағы географиялық координаталар",
+            "url": "https://www.usgs.gov/media/images/utm-and-latitudelongitude-coordinates-a-topographic-map"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ендіктер бірдей, ал осы аралықта шығыс бойлық 65°-тан 72°-қа өседі. Бағыт — шығыс."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Координаталық бағыт",
+          "learningObjective": "Координаталық бағыт бойынша географиялық ұғымды қолдану және деректерді түсіндіру.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v1-17",
+          "subjectId": "geography",
+          "topicId": "curriculum-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1:50 000 картада А–Б арасы 4 см және биіктік айырмасы 40 м. 1:25 000 картада В–Г арасы 4 см және биіктік айырмасы 30 м. Қай кесіндінің орташа еңісі үлкен?",
+          "answers": [
+            "В–Г, 3%",
+            "А–Б, 4%",
+            "Екеуі де 2%",
+            "Екеуі де 3%"
+          ],
+          "correctIndex": 0,
+          "explanation": "А–Б көлденең арасы 2 000 м, еңісі 40/2000=2%. В–Г арасы 1 000 м, еңісі 30/1000=3%.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS, Topographic Mapping",
+            "url": "https://www.usgs.gov/educational-resources/topographic-mapping"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "А–Б көлденең арасы 2 000 м, еңісі 40/2000=2%. В–Г арасы 1 000 м, еңісі 30/1000=3%."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Тіктік пен масштабты бірге қолдану",
+          "learningObjective": "Тіктік пен масштабты бірге қолдану бойынша географиялық ұғымды қолдану және деректерді түсіндіру.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v1-20",
+          "subjectId": "geography",
+          "topicId": "curriculum-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1:20 000 картада А бағытының бөліктері 3 см және 7 см. 1:50 000 картада Б бағытының бөліктері 2 см және 2,4 см. Нақты жердегі қай бағыт қысқа және қаншаға?",
+          "answers": [
+            "Б бағыты 200 м қысқа",
+            "А бағыты 200 м қысқа",
+            "А бағыты 800 м қысқа",
+            "Екеуінің қашықтығы тең"
+          ],
+          "correctIndex": 1,
+          "explanation": "А ұзындығы (3+7)·200=2 000 м. Б ұзындығы (2+2,4)·500=2 200 м. А 200 м қысқа.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS, шамалар мен картаның масштабы",
+            "url": "https://www.usgs.gov/faqs/why-are-usgs-topographic-maps-called-quadrangles"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "А ұзындығы (3+7)·200=2 000 м. Б ұзындығы (2+2,4)·500=2 200 м. А 200 м қысқа."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Жол нұсқаларын салыстыру",
+          "learningObjective": "Жол нұсқаларын салыстыру бойынша географиялық ұғымды қолдану және деректерді түсіндіру.",
+          "officialSection": "Картография және геоинформатика"
+        }
+      ]
+    },
+    {
+      "id": "curriculum-section-3",
+      "title": "Физикалық география. Табиғатты пайдалану және геоэкология",
+      "questions": [
+        {
+          "id": "geography-v1-04",
+          "subjectId": "geography",
+          "topicId": "curriculum-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай мәлімет елді мекеннің ауа райын сипаттайды?",
+          "answers": [
+            "Отыз жылдық орташа қаңтар температурасы −8 °C",
+            "Бүгін түстен кейін жаңбыр жауды",
+            "Өңірде қыс әдетте жауын-шашынды",
+            "Өңірдің көпжылдық жылдық жауын-шашыны 320 мм"
+          ],
+          "correctIndex": 1,
+          "explanation": "Бүгінгі жаңбыр қысқа мерзімді құбылыс. Қалған нұсқалар көпжылдық жағдайды сипаттайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NOAA, ауа райы мен климатты салыстыру",
+            "url": "https://www.noaa.gov/explainers/what-s-difference-between-climate-and-weather"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бүгінгі жаңбыр қысқа мерзімді құбылыс. Қалған нұсқалар көпжылдық жағдайды сипаттайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Ауа райы",
+          "learningObjective": "Ауа райы бойынша географиялық ұғымды қолдану және деректерді түсіндіру.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v1-05",
+          "subjectId": "geography",
+          "topicId": "curriculum-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ауадағы су буы салқындап, сұйық тамшылар түзді. Бұл қандай процесс?",
+          "answers": [
+            "Конденсация",
+            "Булану",
+            "Еру",
+            "Инфильтрация"
+          ],
+          "correctIndex": 0,
+          "explanation": "Газ күйіндегі су сұйыққа айналғанда конденсация жүреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NOAA, су айналымы",
+            "url": "https://www.noaa.gov/education/resource-collections/freshwater/water-cycle"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Газ күйіндегі су сұйыққа айналғанда конденсация жүреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Конденсация",
+          "learningObjective": "Конденсация бойынша географиялық ұғымды қолдану және деректерді түсіндіру.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v1-06",
+          "subjectId": "geography",
+          "topicId": "curriculum-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Көл бетіндегі су буға айналып, атмосфераға көтерілді. Осы саты қалай аталады?",
+          "answers": [
+            "Жауын-шашын",
+            "Жерге сіңу",
+            "Конденсация",
+            "Булану"
+          ],
+          "correctIndex": 3,
+          "explanation": "Булану кезінде су сұйық күйден газ күйіне ауысады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NOAA, су айналымы",
+            "url": "https://www.noaa.gov/education/resource-collections/freshwater/water-cycle"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Булану кезінде су сұйық күйден газ күйіне ауысады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Булану",
+          "learningObjective": "Булану бойынша географиялық ұғымды қолдану және деректерді түсіндіру.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v1-07",
+          "subjectId": "geography",
+          "topicId": "curriculum-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Гольфстримнің Солтүстік Атланттағы климаттық әсерін түсіндіретін қасиеті қандай?",
+          "answers": [
+            "Жер асты суын мұхит түбіне айдауы",
+            "Мұхит бетін біркелкі салқындатуы",
+            "Жылы суды жоғары ендіктерге тасымалдауы",
+            "Атмосферада су буының түзілуін тоқтатуы"
+          ],
+          "correctIndex": 2,
+          "explanation": "NOAA дерегінде Гольфстрим жылы суды жоғары ендіктерге тасымалдайтын ағыс ретінде сипатталған.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NOAA, мұхит ағыстары",
+            "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts/ocean-currents"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "NOAA дерегінде Гольфстрим жылы суды жоғары ендіктерге тасымалдайтын ағыс ретінде сипатталған."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Мұхит ағыстары",
+          "learningObjective": "Мұхит ағыстары бойынша географиялық ұғымды қолдану және деректерді түсіндіру.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v1-10",
+          "subjectId": "geography",
+          "topicId": "curriculum-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Су айналымының қай сатысында атмосферадағы су қар немесе жаңбыр түрінде жер бетіне түседі?",
+          "answers": [
+            "Транспирация",
+            "Конденсация",
+            "Жер асты ағыны",
+            "Жауын-шашын"
+          ],
+          "correctIndex": 3,
+          "explanation": "Қар мен жаңбырдың атмосферадан жерге түсуі жауын-шашынға жатады. Конденсация кезінде тамшы пайда болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NOAA, су айналымы",
+            "url": "https://www.noaa.gov/education/resource-collections/freshwater/water-cycle"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қар мен жаңбырдың атмосферадан жерге түсуі жауын-шашынға жатады. Конденсация кезінде тамшы пайда болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Жауын-шашын",
+          "learningObjective": "Жауын-шашын бойынша географиялық ұғымды қолдану және деректерді түсіндіру.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v1-13",
+          "subjectId": "geography",
+          "topicId": "curriculum-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "А қаласында бір апта Б қаласынан ыстық болды. Екі қаланың жазғы климаты туралы қорытындыға не керек?",
+          "answers": [
+            "Бірдей көпжылдық кезеңдегі жазғы температура деректері",
+            "Екі қаланың ертеңгі ең жоғары температуралары",
+            "А қаласының дәл сол аптадағы жел бағыты",
+            "Б қаласының жалғыз күндегі жауын-шашыны"
+          ],
+          "correctIndex": 0,
+          "explanation": "Климатты салыстыру үшін бірдей маусым мен бірдей ұзақ мерзімді өлшемдер қажет. Бір апта қысқа мерзімді ауа райын сипаттайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NOAA, ауа райы мен климатты салыстыру",
+            "url": "https://www.noaa.gov/explainers/what-s-difference-between-climate-and-weather"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Климатты салыстыру үшін бірдей маусым мен бірдей ұзақ мерзімді өлшемдер қажет. Бір апта қысқа мерзімді ауа райын сипаттайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Климаттық салыстыру",
+          "learningObjective": "Климаттық салыстыру бойынша географиялық ұғымды қолдану және деректерді түсіндіру.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v1-14",
+          "subjectId": "geography",
+          "topicId": "curriculum-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бірдей жаңбыр жауған екі учаскенің біреуіне су өткізбейтін жабын төселді. Басқа жағдайлар бірдей болса, сол учаскеде қандай өзгеріс ықтимал?",
+          "answers": [
+            "Судың сіңуі де, беткі ағын да азаюы",
+            "Судың сіңуі артып, беткі ағын азаюы",
+            "Жауын-шашын көлемінің міндетті түрде артуы",
+            "Судың сіңуі азайып, беткі ағын көбеюі"
+          ],
+          "correctIndex": 3,
+          "explanation": "Су өткізбейтін жабын жерге сіңуді шектейді. Бірдей жауын кезінде судың көбірек бөлігі бетпен ағады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NOAA, су айналымы",
+            "url": "https://www.noaa.gov/education/resource-collections/freshwater/water-cycle"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Су өткізбейтін жабын жерге сіңуді шектейді. Бірдей жауын кезінде судың көбірек бөлігі бетпен ағады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Жерүсті ағыны",
+          "learningObjective": "Жерүсті ағыны бойынша географиялық ұғымды қолдану және деректерді түсіндіру.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v1-16",
+          "subjectId": "geography",
+          "topicId": "curriculum-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жылы ағыс төмен ендіктерден жоғары ендіктерге жылжығанда қай өзгеріске үлес қосады?",
+          "answers": [
+            "Мұхит жылуын жоғары ендіктен тек экваторға жинайды",
+            "Мұхит жылуын экваторға жақын аймақтан алысырақ таратады",
+            "Жағалаудағы ауа температурасын әрдайым төмендетеді",
+            "Мұхиттың бүкіл бетінің температурасын бірден теңестіреді"
+          ],
+          "correctIndex": 1,
+          "explanation": "Жылы ағыс суды өзімен бірге жылжытып, жылудың кеңістікте қайта таралуына қатысады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NOAA, мұхит ағыстары",
+            "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts/ocean-currents"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жылы ағыс суды өзімен бірге жылжытып, жылудың кеңістікте қайта таралуына қатысады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Ағыс және жылу тасымалы",
+          "learningObjective": "Ағыс және жылу тасымалы бойынша географиялық ұғымды қолдану және деректерді түсіндіру.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v1-19",
+          "subjectId": "geography",
+          "topicId": "curriculum-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі жылда алапқа 800 мм жауын түсті, жерасты ағыны тең, қор өзгермеді. Бірінші жылы 420 мм буланды, екінші жылы 500 мм буланды. Екінші жылдың беткі ағыны бірінші жылдан қаншаға өзгерді?",
+          "answers": [
+            "80 мм көбейді",
+            "120 мм азайды",
+            "80 мм азайды",
+            "Өзгерген жоқ"
+          ],
+          "correctIndex": 2,
+          "explanation": "Жауын, жер асты ағыны мен қор өзгерісі бірдей. Буланудың 500−420=80 мм-ге артуы беткі ағынды соншаға азайтады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NOAA, су айналымы",
+            "url": "https://www.noaa.gov/education/resource-collections/freshwater/water-cycle"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауын, жер асты ағыны мен қор өзгерісі бірдей. Буланудың 500−420=80 мм-ге артуы беткі ағынды соншаға азайтады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Су балансы",
+          "learningObjective": "Су балансы бойынша географиялық ұғымды қолдану және деректерді түсіндіру.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        }
+      ]
+    },
+    {
+      "id": "curriculum-section-1",
+      "title": "Географиялық зерттеу әдістері",
+      "questions": [
+        {
+          "id": "geography-v1-08",
+          "subjectId": "geography",
+          "topicId": "curriculum-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тұрақты метеостанцияның көпжылдық температура қатары ең алдымен нені бағалауға көмектеседі?",
+          "answers": [
+            "Ертең жаңбыр басталатын нақты минутты",
+            "Белгілі жердің ұзақ мерзімді температура өзгерісін",
+            "Мұхит түбінің биіктігін",
+            "Жердің минералдық құрамын"
+          ],
+          "correctIndex": 1,
+          "explanation": "Бір жердегі ұзақ өлшем қатарынан температураның орташа мәні мен уақыт бойынша өзгерісін есептеуге болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NOAA, климат деректерін бақылау",
+            "url": "https://www.noaa.gov/education/resource-collections/climate/climate-data-monitoring"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бір жердегі ұзақ өлшем қатарынан температураның орташа мәні мен уақыт бойынша өзгерісін есептеуге болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Климатты бақылау",
+          "learningObjective": "Климатты бақылау бойынша географиялық ұғымды қолдану және деректерді түсіндіру.",
+          "officialSection": "Географиялық зерттеу әдістері"
+        },
+        {
+          "id": "geography-v1-18",
+          "subjectId": "geography",
+          "topicId": "curriculum-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Станция қала орталығынан салқын ашық далаға көшірілген жылы орташа температура күрт төмендеді. Шынайы климат өзгерісін көшу әсерінен ажыратудың ең орынды тәсілі қандай?",
+          "answers": [
+            "Жаңа өлшемдерді ескі қатарға бірден түзетусіз қосу",
+            "Тек станция көшкен айдың тәуліктік максимумдарын пайдалану",
+            "Ескі деректерді өшіріп, соңғы бір жылды климат деп алу",
+            "Көшірілген күнді ескеріп, қатарды көршілес тұрақты станциялармен салыстыру"
+          ],
+          "correctIndex": 3,
+          "explanation": "Орын ауыстырған жылдағы үзіліс микроклиматпен байланысты болуы ықтимал. Тұрақты көршілес станциялар кең аумақтық өзгерісті жергілікті үзілістен ажыратуға көмектеседі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NOAA, климат деректерін бақылау",
+            "url": "https://www.noaa.gov/education/resource-collections/climate/climate-data-monitoring"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Орын ауыстырған жылдағы үзіліс микроклиматпен байланысты болуы ықтимал. Тұрақты көршілес станциялар кең аумақтық өзгерісті жергілікті үзілістен ажыратуға көмектеседі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 1,
+          "subtopic": "Климаттық қатардың біртектілігі",
+          "learningObjective": "Климаттық қатардың біртектілігі бойынша географиялық ұғымды қолдану және деректерді түсіндіру.",
+          "officialSection": "Географиялық зерттеу әдістері"
+        }
+      ]
     }
   ]
 }
