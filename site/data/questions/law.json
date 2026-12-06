@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "subjectId": "law",
+  "subject": "Құқық негіздері",
+  "topics": [
+    {
+      "id": "constitution",
+      "title": "Конституция",
+      "questions": [
+        {
+          "id": "law-constitution-01",
+          "subjectId": "law",
+          "topicId": "constitution",
+          "difficulty": "easy",
+          "prompt": "Мемлекеттің негізгі заңы қалай аталады?",
+          "answers": [
+            "Жарлық",
+            "Конституция",
+            "Ереже",
+            "Шарт"
+          ],
+          "correctIndex": 1,
+          "explanation": "Конституция мемлекеттің негізгі заңы болып саналады.",
+          "reviewStatus": "draft",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "Анықталмаған — мазмұн сараптамасын қажет етеді",
+          "source": {
+            "type": "unverified-demo",
+            "reference": "Сыртқы дереккөз бен нақты автор әлі тіркелмеген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "legal-norms",
+      "title": "Құқықтық нормалар",
+      "questions": [
+        {
+          "id": "law-legal-norms-01",
+          "subjectId": "law",
+          "topicId": "legal-norms",
+          "difficulty": "medium",
+          "prompt": "Құқықтық норма нені белгілейді?",
+          "answers": [
+            "Қоғамдағы мінез-құлық ережесін",
+            "Тек ауа райын",
+            "Жеке адамның талғамын",
+            "Спорт жарысының есебін"
+          ],
+          "correctIndex": 0,
+          "explanation": "Құқықтық норма адамдар мен ұйымдардың мінез-құлқына қойылатын жалпы ережені белгілейді.",
+          "reviewStatus": "draft",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "Анықталмаған — мазмұн сараптамасын қажет етеді",
+          "source": {
+            "type": "unverified-demo",
+            "reference": "Сыртқы дереккөз бен нақты автор әлі тіркелмеген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "equality-before-law",
+      "title": "Заң алдындағы теңдік",
+      "questions": [
+        {
+          "id": "law-equality-before-law-01",
+          "subjectId": "law",
+          "topicId": "equality-before-law",
+          "difficulty": "medium",
+          "prompt": "Заң алдында азаматтардың теңдігі нені білдіреді?",
+          "answers": [
+            "Заң ережелері барлығына бірдей қолданылады",
+            "Әр адамға бөлек заң жазылады",
+            "Заңды тек мемлекеттік орган сақтайды",
+            "Ереже тек қалада жүреді"
+          ],
+          "correctIndex": 0,
+          "explanation": "Заң алдында теңдік — құқықтар мен міндеттердің заңда ортақ белгіленуін білдіреді.",
+          "reviewStatus": "draft",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "Анықталмаған — мазмұн сараптамасын қажет етеді",
+          "source": {
+            "type": "unverified-demo",
+            "reference": "Сыртқы дереккөз бен нақты автор әлі тіркелмеген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved"
+        }
+      ]
+    }
+  ]
+}

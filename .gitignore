@@ -1,0 +1,13 @@
+dist/
+node_modules/
+admin/history.json
+backups/
+ai-review-bundle*/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.swp

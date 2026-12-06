@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "subjectId": "reading-literacy",
+  "subject": "Оқу сауаттылығы",
+  "topics": [
+    {
+      "id": "finding-information",
+      "title": "Мәтіннен ақпарат табу",
+      "questions": [
+        {
+          "id": "reading-literacy-finding-information-01",
+          "subjectId": "reading-literacy",
+          "topicId": "finding-information",
+          "difficulty": "easy",
+          "prompt": "Кітапты алдын ала брондау үшін қандай құрал қолданылады?",
+          "context": "Қалалық кітапхана сенбі күні 10:00-ден 18:00-ге дейін ашық. Оқырман кітапты электронды каталогтан іздеп, алдын ала брондай алады.",
+          "answers": [
+            "Телефон анықтамалығы",
+            "Электронды каталог",
+            "Кітапхана картасы",
+            "Қағаз күнделік"
+          ],
+          "correctIndex": 1,
+          "explanation": "Мәтінде кітапты электронды каталог арқылы брондауға болатыны айтылған.",
+          "reviewStatus": "draft",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "Анықталмаған — мазмұн сараптамасын қажет етеді",
+          "source": {
+            "type": "unverified-demo",
+            "reference": "Сыртқы дереккөз бен нақты автор әлі тіркелмеген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "contextId": "reading-literacy-finding-information-01-context"
+        }
+      ]
+    },
+    {
+      "id": "reading-details",
+      "title": "Мәтін дерегін түсіну",
+      "questions": [
+        {
+          "id": "reading-literacy-reading-details-01",
+          "subjectId": "reading-literacy",
+          "topicId": "reading-details",
+          "difficulty": "easy",
+          "prompt": "Мәтін бойынша кітапхана сенбіде нешеде жабылады?",
+          "context": "Қалалық кітапхана сенбі күні 10:00-ден 18:00-ге дейін ашық. Оқырман кітапты электронды каталогтан іздеп, алдын ала брондай алады.",
+          "answers": [
+            "16:00",
+            "17:00",
+            "18:00",
+            "19:00"
+          ],
+          "correctIndex": 2,
+          "explanation": "Кітапхана 18:00-ге дейін жұмыс істейді.",
+          "reviewStatus": "draft",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "Анықталмаған — мазмұн сараптамасын қажет етеді",
+          "source": {
+            "type": "unverified-demo",
+            "reference": "Сыртқы дереккөз бен нақты автор әлі тіркелмеген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "contextId": "reading-literacy-reading-details-01-context"
+        }
+      ]
+    },
+    {
+      "id": "main-idea",
+      "title": "Негізгі ойды анықтау",
+      "questions": [
+        {
+          "id": "reading-literacy-main-idea-01",
+          "subjectId": "reading-literacy",
+          "topicId": "main-idea",
+          "difficulty": "medium",
+          "prompt": "Мәтіндегі негізгі ойды таңда.",
+          "context": "Ағаштар көлеңке беріп қана қоймайды. Жапырақтары көмірқышқыл газын сіңіріп, оттегін бөледі. Қалада ағаш көп болған сайын жазғы ыстықтың әсері де азаяды.",
+          "answers": [
+            "Ағаштар тек сән үшін отырғызылады",
+            "Қала ағаштары қоршаған ортаға бірнеше пайда береді",
+            "Жазда ағаштарды суаруға болмайды",
+            "Оттегі тек орманда болады"
+          ],
+          "correctIndex": 1,
+          "explanation": "Мәтінде ағаштардың көлеңке, ауа және температураға қатысты бірнеше пайдасы келтірілген.",
+          "reviewStatus": "draft",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "Анықталмаған — мазмұн сараптамасын қажет етеді",
+          "source": {
+            "type": "unverified-demo",
+            "reference": "Сыртқы дереккөз бен нақты автор әлі тіркелмеген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "contextId": "reading-literacy-main-idea-01-context"
+        }
+      ]
+    }
+  ]
+}

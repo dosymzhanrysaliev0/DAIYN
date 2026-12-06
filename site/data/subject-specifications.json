@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 1,
+  "checkedOn": "2026-12-06",
+  "sourcePageUrl": "https://new.testcenter.kz/?page_id=23376",
+  "subjects": [
+    {
+      "id": "math-literacy",
+      "name": "Математикалық сауаттылық",
+      "specificationUrl": "https://new.testcenter.kz/wp-content/uploads/2025/10/07_%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0%D0%BB%D1%8B%D2%9B-%D1%81%D0%B0%D1%83%D0%B0%D1%82%D1%82%D1%8B%D0%BB%D1%8B%D2%9B.pdf",
+      "appliesFrom": "2026",
+      "officialSections": [
+        "Сандық талқылау",
+        "Анықсыздық",
+        "Өзгерістер мен тәуелділіктер",
+        "Кеңістік пен форма"
+      ],
+      "topicCoverageStatus": "section-headings-extracted-from-official-2026-pdf",
+      "formatPlanId": "mandatory",
+      "starterQuestionMappingStatus": "not-reviewed"
+    },
+    {
+      "id": "reading-literacy",
+      "name": "Оқу сауаттылығы",
+      "specificationUrl": "https://new.testcenter.kz/wp-content/uploads/2025/10/00_%D0%9E%D2%9B%D1%83-%D1%81%D0%B0%D1%83%D0%B0%D1%82%D1%82%D1%8B%D0%BB%D1%8B%D2%93%D1%8B_%D0%BA%D0%B0%D0%B7.pdf",
+      "appliesFrom": "2026",
+      "officialSections": [
+        "Адам және оның қоршаған ортасы. Табиғат",
+        "Білім және ғылым. Тарих. Мәдени мұра",
+        "Мемлекеттер мен қалалар. Әлеуметтік қарым-қатынас"
+      ],
+      "topicCoverageStatus": "section-headings-extracted-from-official-2026-pdf",
+      "formatPlanId": "mandatory",
+      "starterQuestionMappingStatus": "not-reviewed"
+    },
+    {
+      "id": "kazakhstan-history",
+      "name": "Қазақстан тарихы",
+      "specificationUrl": "https://new.testcenter.kz/wp-content/uploads/2025/10/22_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B.pdf",
+      "appliesFrom": "2026",
+      "officialSections": [
+        "Ежелгі кезең",
+        "Орта ғасыр кезеңі",
+        "Жаңа заман",
+        "Қазақстан ХХ ғасырдың бірінші жартысында",
+        "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+      ],
+      "topicCoverageStatus": "section-headings-extracted-from-official-2026-pdf",
+      "formatPlanId": "mandatory",
+      "starterQuestionMappingStatus": "not-reviewed"
+    },
+    {
+      "id": "mathematics",
+      "name": "Математика",
+      "specificationUrl": "https://new.testcenter.kz/wp-content/uploads/2025/10/09_%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0_%D0%BA%D0%B0%D0%B7.pdf",
+      "appliesFrom": "2026",
+      "officialSections": [
+        "Сандар",
+        "Теңдеулер",
+        "Теңдеулер жүйесі",
+        "Теңсіздіктер",
+        "Теңсіздіктер жүйесі",
+        "Тізбектер",
+        "Математикалық модельдеу мен талдау",
+        "Планиметрия",
+        "Стереометрия",
+        "Кеңістіктегі векторлар мен түрлендірулер"
+      ],
+      "topicCoverageStatus": "section-headings-extracted-from-official-2026-pdf",
+      "formatPlanId": "profileSubject",
+      "starterQuestionMappingStatus": "not-reviewed"
+    },
+    {
+      "id": "physics",
+      "name": "Физика",
+      "specificationUrl": "https://new.testcenter.kz/wp-content/uploads/2025/10/11_%D0%A4%D0%B8%D0%B7%D0%B8%D0%BA%D0%B0_%D0%BA%D0%B0%D0%B7.pdf",
+      "appliesFrom": "2026",
+      "officialSections": [
+        "Механика",
+        "Жылу физикасы",
+        "Электр және магнетизм",
+        "Электромагниттік тербелістер",
+        "Электромагниттік толқындар",
+        "Оптика",
+        "Салыстырмалылық теориясының элементтері",
+        "Кванттық физика",
+        "Нанотехнология және наноматериалдар",
+        "Космология"
+      ],
+      "topicCoverageStatus": "section-headings-extracted-from-official-2026-pdf",
+      "formatPlanId": "profileSubject",
+      "starterQuestionMappingStatus": "not-reviewed"
+    },
+    {
+      "id": "chemistry",
+      "name": "Химия",
+      "specificationUrl": "https://new.testcenter.kz/wp-content/uploads/2025/11/13_%D0%A5%D0%B8%D0%BC%D0%B8%D1%8F_%D0%BA%D0%B0%D0%B7.pdf",
+      "appliesFrom": "2026",
+      "officialSections": [
+        "Заттардың бөлшектері",
+        "Химиялық реакциялардың жүру заңдылықтары",
+        "Химиялық реакциялардың энергетикасы",
+        "Химия және өмір",
+        "Химия және қоршаған орта",
+        "Есептер"
+      ],
+      "topicCoverageStatus": "section-headings-extracted-from-official-2026-pdf",
+      "formatPlanId": "profileSubject",
+      "starterQuestionMappingStatus": "not-reviewed"
+    },
+    {
+      "id": "geography",
+      "name": "География",
+      "specificationUrl": "https://new.testcenter.kz/wp-content/uploads/2025/10/16_%D0%93%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F_%D0%BA%D0%B0%D0%B7.pdf",
+      "appliesFrom": "2026",
+      "officialSections": [
+        "Географиялық зерттеу әдістері",
+        "Картография және геоинформатика",
+        "Физикалық география. Табиғатты пайдалану және геоэкология",
+        "Әлеуметтік география",
+        "Экономикалық география. Геоэкономика",
+        "Елтану және саяси география негіздері. Геосаясат",
+        "Адамзаттың ғаламдық проблемалары"
+      ],
+      "topicCoverageStatus": "section-headings-extracted-from-official-2026-pdf",
+      "formatPlanId": "profileSubject",
+      "starterQuestionMappingStatus": "not-reviewed"
+    },
+    {
+      "id": "law",
+      "name": "Құқық негіздері",
+      "specificationUrl": "https://new.testcenter.kz/wp-content/uploads/2025/10/18_%D2%9A%D2%B1%D2%9B%D1%8B%D2%9B-%D0%BD%D0%B5%D0%B3%D1%96%D0%B7%D0%B4%D0%B5%D1%80%D1%96.pdf",
+      "appliesFrom": "2026",
+      "officialSections": [
+        "Мемлекет және құқық",
+        "Жария құқық",
+        "Жеке құқық",
+        "Іс жүргізу құқығының негіздері",
+        "Халықаралық құқық",
+        "Құқық бойынша контекстік тапсырмалар"
+      ],
+      "topicCoverageStatus": "section-headings-extracted-from-official-2026-pdf",
+      "formatPlanId": "profileSubject",
+      "starterQuestionMappingStatus": "not-reviewed"
+    },
+    {
+      "id": "world-history",
+      "name": "Дүниежүзі тарихы",
+      "specificationUrl": "https://new.testcenter.kz/wp-content/uploads/2025/10/20_%D0%94%D2%AF%D0%BD%D0%B8%D0%B5%D0%B6%D2%AF%D0%B7%D1%96-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B.pdf",
+      "appliesFrom": "2026",
+      "officialSections": [
+        "Ежелгі әлем өркениеттері",
+        "Орта ғасырлар кезеңі",
+        "Ұлы географиялық ашылулар және олардың салдары",
+        "Жаңа заман",
+        "ХХ ғасырдың басындағы әлем. Бірінші дүниежүзілік соғыс: себептері мен салдары",
+        "Екі дүниежүзілік соғыстар арасындағы әлем",
+        "Екінші дүниежүзілік соғыс: себептері мен салдары",
+        "ХХ ғасырдың екінші жартысындағы әлем",
+        "Ежелгі әлем мәдениетінің дамуы",
+        "Ортағасырдағы мәдениеттің дамуы",
+        "Жаңа заманда мәдениеттің дамуы",
+        "ХХ ғасыр – ХХІ ғасырдың басындағы мәдениет пен ғылым",
+        "Контекстік тапсырмалар"
+      ],
+      "topicCoverageStatus": "section-headings-extracted-from-official-2026-pdf",
+      "formatPlanId": "profileSubject",
+      "starterQuestionMappingStatus": "not-reviewed"
+    },
+    {
+      "id": "english",
+      "name": "Ағылшын тілі",
+      "specificationUrl": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf",
+      "appliesFrom": "2026",
+      "officialSections": [
+        "Vocabulary and orthography",
+        "Morphology",
+        "Syntax",
+        "Synthesis and analysis",
+        "Reading"
+      ],
+      "topicCoverageStatus": "section-headings-extracted-from-official-2026-pdf",
+      "formatPlanId": "profileSubject",
+      "starterQuestionMappingStatus": "not-reviewed"
+    },
+    {
+      "id": "biology",
+      "name": "Биология",
+      "specificationUrl": "https://new.testcenter.kz/wp-content/uploads/2025/10/26_%D0%91%D0%B8%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F_%D0%BA%D0%B0%D0%B7.pdf",
+      "appliesFrom": "2026",
+      "officialSections": [
+        "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+        "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму",
+        "Қолданбалы кіріктірілген ғылымдар"
+      ],
+      "topicCoverageStatus": "section-headings-extracted-from-official-2026-pdf",
+      "formatPlanId": "profileSubject",
+      "starterQuestionMappingStatus": "not-reviewed"
+    },
+    {
+      "id": "informatics",
+      "name": "Информатика",
+      "specificationUrl": "https://new.testcenter.kz/wp-content/uploads/2025/10/28_%D0%98%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0_%D0%BA%D0%B0%D0%B7.pdf",
+      "appliesFrom": "2026",
+      "officialSections": [
+        "Компьютерлік жүйелер",
+        "Ақпараттық процестер",
+        "Компьютерлік ойлау",
+        "Аппараттық және программалық қамтамасыз ету",
+        "Ақпараттық процестер мен жүйелер",
+        "Ақпараттық объектілерді құру және түрлендіру"
+      ],
+      "topicCoverageStatus": "section-headings-extracted-from-official-2026-pdf",
+      "formatPlanId": "profileSubject",
+      "starterQuestionMappingStatus": "not-reviewed"
+    },
+    {
+      "id": "kazakh-language",
+      "name": "Қазақ тілі",
+      "specificationUrl": "https://new.testcenter.kz/wp-content/uploads/2025/10/01_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D1%82%D1%96%D0%BB%D1%96_%D0%BA%D0%B0%D0%B7.pdf",
+      "appliesFrom": "2026",
+      "officialSections": [
+        "Орфографиялық және орфоэпиялық норма",
+        "Лексикалық норма",
+        "Грамматикалық норма: морфология және сөзжасам",
+        "Грамматикалық норма: синтаксис",
+        "Пунктуациялық норма",
+        "Оқылым"
+      ],
+      "topicCoverageStatus": "section-headings-extracted-from-official-2026-pdf",
+      "formatPlanId": "profileSubject",
+      "starterQuestionMappingStatus": "not-reviewed"
+    },
+    {
+      "id": "kazakh-literature",
+      "name": "Қазақ әдебиеті",
+      "specificationUrl": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf",
+      "appliesFrom": "2026",
+      "officialSections": [
+        "Ежелгі дәуір әдебиеті",
+        "Халық ауыз әдебиеті",
+        "Жыраулар поэзиясы",
+        "ХІХ ғасыр әдебиеті",
+        "ХХ ғасырдың бірінші жартысындағы әдебиет",
+        "ХХ ғасырдың екінші жартысындағы әдебиет",
+        "Қазіргі заман әдебиеті",
+        "Көркем шығарма үзіндісімен жұмыс"
+      ],
+      "topicCoverageStatus": "section-headings-extracted-from-official-2026-pdf",
+      "formatPlanId": "profileSubject",
+      "starterQuestionMappingStatus": "not-reviewed"
+    },
+    {
+      "id": "russian-language",
+      "name": "Орыс тілі",
+      "specificationUrl": "https://new.testcenter.kz/wp-content/uploads/2025/10/06_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7%D1%8B%D0%BA%D0%BE%D0%BC-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf",
+      "appliesFrom": "2026",
+      "officialSections": [
+        "Орфографические нормы",
+        "Грамматические и пунктуационные нормы",
+        "Чтение"
+      ],
+      "topicCoverageStatus": "section-headings-extracted-from-official-2026-pdf",
+      "formatPlanId": "profileSubject",
+      "starterQuestionMappingStatus": "not-reviewed"
+    },
+    {
+      "id": "russian-literature",
+      "name": "Орыс әдебиеті",
+      "specificationUrl": "https://new.testcenter.kz/wp-content/uploads/2025/10/03_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F-%D0%BB%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7.-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf",
+      "appliesFrom": "2026",
+      "officialSections": [
+        "01 · Климат и природа; Семья; Ценности: дружба и любовь; Кем я хочу стать?; Жизнь и творчество; Культура одежды; Мир фантазии; Мы выбираем спорт; Каникулы и отдых",
+        "02 · В человеке всё должно быть прекрасно; Живой мир вокруг нас; Климат: погода и времена года; Чудеса света; Древние и современные цивилизации; Язык и общение; Герои и антигерои: реальность и выдуманные истории; Планеты и спутники; Человек и мир техники",
+        "03 · Путешествия и достопримечательности; Жара и холод: страна и образ жизни; Культура: характер и личность; Здоровый образ жизни: спорт и здоровое питание; Национальные традиции и праздники; Хобби и свободное время; Музыка в нашей жизни; День Победы: никто не забыт, ничто не забыто; Культура: молодёжь в современном мире",
+        "04 · Семья и подросток; Спорт и отдых; Мир труда; Через тернии к звёздам; Мир живой природы; Вода — источник жизни; Культура питания; Сила искусства; Научные открытия и технологии",
+        "05 · Культура народов мира; Природные ресурсы планеты Земля; История и личность; Реальность и фантазия; Отцы и дети: диалог и конфликт поколений; Молодёжь и средства массовой информации; Мир един: глобализация; Знаменитые люди",
+        "06 · Туризм; Экотуризм; Человек и Родина; Наука и этика; Планета Земля. Океаны; Литература и искусство; Тема социального неравенства в литературе; Развитие общества: экономика и сотрудничество; Значение труда в жизни человека и общества",
+        "07 · Показатель развития общества: экология, биоресурсы; Показатель развития общества: свободное время; Человек и история; Энергия будущего; Энергия слова; Мир и безопасность; Театр и кино в современном мире; Высшая ценность — права человека; Современное общество: миграция",
+        "08 · Чтение"
+      ],
+      "topicCoverageStatus": "section-headings-extracted-from-official-2026-pdf",
+      "formatPlanId": "profileSubject",
+      "starterQuestionMappingStatus": "not-reviewed"
+    }
+  ]
+}

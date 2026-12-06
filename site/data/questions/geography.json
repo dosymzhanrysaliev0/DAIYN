@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "subjectId": "geography",
+  "subject": "География",
+  "topics": [
+    {
+      "id": "earth-zones",
+      "title": "Жердің географиялық белдеулері",
+      "questions": [
+        {
+          "id": "geography-earth-zones-01",
+          "subjectId": "geography",
+          "topicId": "earth-zones",
+          "difficulty": "easy",
+          "prompt": "Экватор Жерді қандай жарты шарларға бөледі?",
+          "answers": [
+            "Шығыс және батыс",
+            "Солтүстік және оңтүстік",
+            "Құрлық және мұхит",
+            "Таулы және жазық"
+          ],
+          "correctIndex": 1,
+          "explanation": "Экватор Жерді солтүстік және оңтүстік жарты шарларға бөледі.",
+          "reviewStatus": "draft",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "Анықталмаған — мазмұн сараптамасын қажет етеді",
+          "source": {
+            "type": "unverified-demo",
+            "reference": "Сыртқы дереккөз бен нақты автор әлі тіркелмеген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "kazakhstan-relief",
+      "title": "Қазақстан жер бедері",
+      "questions": [
+        {
+          "id": "geography-kazakhstan-relief-01",
+          "subjectId": "geography",
+          "topicId": "kazakhstan-relief",
+          "difficulty": "easy",
+          "prompt": "Қазақстанның ең биік нүктесі қай шың?",
+          "answers": [
+            "Хан Тәңірі",
+            "Мұзтау",
+            "Бесбақан",
+            "Қаратау"
+          ],
+          "correctIndex": 0,
+          "explanation": "Қазақстанның ең биік нүктесі — Хан Тәңірі шыңы.",
+          "reviewStatus": "draft",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "Анықталмаған — мазмұн сараптамасын қажет етеді",
+          "source": {
+            "type": "unverified-demo",
+            "reference": "Сыртқы дереккөз бен нақты автор әлі тіркелмеген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "map-scale",
+      "title": "Карта масштабы",
+      "questions": [
+        {
+          "id": "geography-map-scale-01",
+          "subjectId": "geography",
+          "topicId": "map-scale",
+          "difficulty": "medium",
+          "prompt": "Картадағы масштаб нені көрсетеді?",
+          "answers": [
+            "Жер бедерінің биіктігін",
+            "Картадағы қашықтықтың жердегі қашықтыққа қатынасын",
+            "Жылдық жауын мөлшерін",
+            "Халық санын"
+          ],
+          "correctIndex": 1,
+          "explanation": "Масштаб картадағы өлшем мен жер бетіндегі нақты қашықтықтың арақатынасын көрсетеді.",
+          "reviewStatus": "draft",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "Анықталмаған — мазмұн сараптамасын қажет етеді",
+          "source": {
+            "type": "unverified-demo",
+            "reference": "Сыртқы дереккөз бен нақты автор әлі тіркелмеген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved"
+        }
+      ]
+    }
+  ]
+}

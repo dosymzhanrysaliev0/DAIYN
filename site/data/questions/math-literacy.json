@@ -1,0 +1,3863 @@
+{
+  "schemaVersion": 1,
+  "subjectId": "math-literacy",
+  "subject": "Математикалық сауаттылық",
+  "topics": [
+    {
+      "id": "percent-discounts",
+      "title": "Пайыз және жеңілдік",
+      "questions": [
+        {
+          "id": "math-literacy-source-001",
+          "subjectId": "math-literacy",
+          "topicId": "percent-discounts",
+          "practiceVariant": 1,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Дүкендегі оқу құралдарының жинағы 14400 ₸ тұрады. Кассир 25% жеңілдік берді. Төленетін баға қанша?",
+          "answers": [
+            "3600 ₸",
+            "14375 ₸",
+            "10800 ₸",
+            "10080 ₸"
+          ],
+          "correctIndex": 2,
+          "explanation": "Есептеу: 14400 × (100 − 25) / 100 = 10800 ₸. Жауап: 10800 ₸.",
+          "subtopic": "Жеңілдіктен кейінгі баға",
+          "learningObjective": "Жеңілдікті шегеріп, соңғы бағаны табу",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 6.2 Solve General Applications of Percent",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жеңілдіктен кейінгі баға = бастапқы баға × (100 − жеңілдік пайызы) / 100. 14400 × (100 − 25) / 100 = 10800 ₸. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-011",
+          "subjectId": "math-literacy",
+          "topicId": "percent-discounts",
+          "practiceVariant": 1,
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сынып жәрмеңкесінде жиналған ақшаның 20% бөлігі 1500 ₸ болып шықты. Барлығы қанша ақша жиналды?",
+          "answers": [
+            "300 ₸",
+            "9000 ₸",
+            "6000 ₸",
+            "7500 ₸"
+          ],
+          "correctIndex": 3,
+          "explanation": "Есептеу: 1500 / (20 / 100) = 7500 ₸. Жауап: 7500 ₸.",
+          "subtopic": "Пайыз бойынша бүтінді табу",
+          "learningObjective": "Белгілі үлес арқылы бастапқы санды қалпына келтіру",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 6.2 Solve General Applications of Percent",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бүтін сан = белгілі бөлік / (пайыз / 100). 1500 / (20 / 100) = 7500 ₸. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-012",
+          "subjectId": "math-literacy",
+          "topicId": "percent-discounts",
+          "practiceVariant": 1,
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Кітапхана өткен айда 24000 бет кітап тіркеді. Осы айда саны 20% өсті. Жаңа саны қанша?",
+          "answers": [
+            "28800 бет",
+            "4800 бет",
+            "19200 бет",
+            "24020 бет"
+          ],
+          "correctIndex": 0,
+          "explanation": "Есептеу: 24000 × (100 + 20) / 100 = 28800 бет. Жауап: 28800 бет.",
+          "subtopic": "Пайыздық өсім",
+          "learningObjective": "Пайыздық өсімнен кейінгі шаманы есептеу",
+          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 6.2 Solve General Applications of Percent",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Өсімнен кейінгі шама = бастапқы шама × (1 + өсім пайызы / 100). 24000 × (100 + 20) / 100 = 28800 бет. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-021",
+          "subjectId": "math-literacy",
+          "topicId": "percent-discounts",
+          "practiceVariant": 2,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Оқу орталығы 480 бет материалдың 25% бөлігін бүгін өңдеді. Бүгін неше бет өңдеді?",
+          "answers": [
+            "360 бет",
+            "19.2 бет",
+            "120 бет",
+            "12000 бет"
+          ],
+          "correctIndex": 2,
+          "explanation": "Есептеу: 480 × 25 / 100 = 120. Жауап: 120 бет.",
+          "subtopic": "Санның пайызын табу",
+          "learningObjective": "Берілген санның пайыздық бөлігін есептеу",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 6.2 Solve General Applications of Percent",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Пайыздық бөлік = бүтін сан × пайыз / 100. 480 × 25 / 100 = 120. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-037",
+          "subjectId": "math-literacy",
+          "topicId": "percent-discounts",
+          "practiceVariant": 2,
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Оқушы жинаққа 240000 ₸ салды. Жылдық қарапайым өсім мөлшері 8%, мерзімі 1 жыл. Өсіммен қосылған жалпы сома қанша?",
+          "answers": [
+            "19200 ₸",
+            "259201 ₸",
+            "259200 ₸",
+            "259199 ₸"
+          ],
+          "correctIndex": 2,
+          "explanation": "Есептеу: 240000 + (240000 × 8% × 1) = 259200 ₸. Жауап: 259200 ₸.",
+          "subtopic": "Қарапайым пайыздық өсім",
+          "learningObjective": "Жылдық қарапайым өсім мөлшерін анықтау",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 6.2 Solve General Applications of Percent",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қарапайым пайыз өсімі I = негізгі сома × жылдық мөлшер × уақыт. 240000 + (240000 × 8% × 1) = 259200 ₸. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-041",
+          "subjectId": "math-literacy",
+          "topicId": "percent-discounts",
+          "practiceVariant": 3,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Оқу орталығы 640 бет материалдың 12.5% бөлігін бүгін өңдеді. Бүгін неше бет өңдеді?",
+          "answers": [
+            "560 бет",
+            "51.2 бет",
+            "8000 бет",
+            "80 бет"
+          ],
+          "correctIndex": 3,
+          "explanation": "Есептеу: 640 × 12.5 / 100 = 80. Жауап: 80 бет.",
+          "subtopic": "Санның пайызын табу",
+          "learningObjective": "Берілген санның пайыздық бөлігін есептеу",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 6.2 Solve General Applications of Percent",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Пайыздық бөлік = бүтін сан × пайыз / 100. 640 × 12.5 / 100 = 80. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-042",
+          "subjectId": "math-literacy",
+          "topicId": "percent-discounts",
+          "practiceVariant": 3,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Дүкендегі оқу құралдарының жинағы 8400 ₸ тұрады. Кассир 10% жеңілдік берді. Төленетін баға қанша?",
+          "answers": [
+            "7560 ₸",
+            "840 ₸",
+            "8390 ₸",
+            "7140 ₸"
+          ],
+          "correctIndex": 0,
+          "explanation": "Есептеу: 8400 × (100 − 10) / 100 = 7560 ₸. Жауап: 7560 ₸.",
+          "subtopic": "Жеңілдіктен кейінгі баға",
+          "learningObjective": "Жеңілдікті шегеріп, соңғы бағаны табу",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 6.2 Solve General Applications of Percent",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жеңілдіктен кейінгі баға = бастапқы баға × (100 − жеңілдік пайызы) / 100. 8400 × (100 − 10) / 100 = 7560 ₸. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-057",
+          "subjectId": "math-literacy",
+          "topicId": "percent-discounts",
+          "practiceVariant": 3,
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Оқушы жинаққа 320000 ₸ салды. Жылдық қарапайым өсім мөлшері 10%, мерзімі 2 жыл. Өсіммен қосылған жалпы сома қанша?",
+          "answers": [
+            "64000 ₸",
+            "352000 ₸",
+            "384001 ₸",
+            "384000 ₸"
+          ],
+          "correctIndex": 3,
+          "explanation": "Есептеу: 320000 + (320000 × 10% × 2) = 384000 ₸. Жауап: 384000 ₸.",
+          "subtopic": "Қарапайым пайыздық өсім",
+          "learningObjective": "Жылдық қарапайым өсім мөлшерін анықтау",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 6.2 Solve General Applications of Percent",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қарапайым пайыз өсімі I = негізгі сома × жылдық мөлшер × уақыт. 320000 + (320000 × 10% × 2) = 384000 ₸. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-061",
+          "subjectId": "math-literacy",
+          "topicId": "percent-discounts",
+          "practiceVariant": 4,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Оқу орталығы 720 бет материалдың 20% бөлігін бүгін өңдеді. Бүгін неше бет өңдеді?",
+          "answers": [
+            "144 бет",
+            "576 бет",
+            "36 бет",
+            "14400 бет"
+          ],
+          "correctIndex": 0,
+          "explanation": "Есептеу: 720 × 20 / 100 = 144. Жауап: 144 бет.",
+          "subtopic": "Санның пайызын табу",
+          "learningObjective": "Берілген санның пайыздық бөлігін есептеу",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 6.2 Solve General Applications of Percent",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Пайыздық бөлік = бүтін сан × пайыз / 100. 720 × 20 / 100 = 144. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-062",
+          "subjectId": "math-literacy",
+          "topicId": "percent-discounts",
+          "practiceVariant": 4,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Дүкендегі оқу құралдарының жинағы 9600 ₸ тұрады. Кассир 15% жеңілдік берді. Төленетін баға қанша?",
+          "answers": [
+            "1440 ₸",
+            "8160 ₸",
+            "9585 ₸",
+            "7680 ₸"
+          ],
+          "correctIndex": 1,
+          "explanation": "Есептеу: 9600 × (100 − 15) / 100 = 8160 ₸. Жауап: 8160 ₸.",
+          "subtopic": "Жеңілдіктен кейінгі баға",
+          "learningObjective": "Жеңілдікті шегеріп, соңғы бағаны табу",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 6.2 Solve General Applications of Percent",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жеңілдіктен кейінгі баға = бастапқы баға × (100 − жеңілдік пайызы) / 100. 9600 × (100 − 15) / 100 = 8160 ₸. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-075",
+          "subjectId": "math-literacy",
+          "topicId": "percent-discounts",
+          "practiceVariant": 4,
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сынып жәрмеңкесінде жиналған ақшаның 60% бөлігі 7200 ₸ болып шықты. Барлығы қанша ақша жиналды?",
+          "answers": [
+            "4320 ₸",
+            "19200 ₸",
+            "12000 ₸",
+            "4800 ₸"
+          ],
+          "correctIndex": 2,
+          "explanation": "Есептеу: 7200 / (60 / 100) = 12000 ₸. Жауап: 12000 ₸.",
+          "subtopic": "Пайыз бойынша бүтінді табу",
+          "learningObjective": "Белгілі үлес арқылы бастапқы санды қалпына келтіру",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 6.2 Solve General Applications of Percent",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бүтін сан = белгілі бөлік / (пайыз / 100). 7200 / (60 / 100) = 12000 ₸. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-076",
+          "subjectId": "math-literacy",
+          "topicId": "percent-discounts",
+          "practiceVariant": 4,
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Кітапхана өткен айда 16000 бет кітап тіркеді. Осы айда саны 12.5% өсті. Жаңа саны қанша?",
+          "answers": [
+            "2000 бет",
+            "14000 бет",
+            "16012.5 бет",
+            "18000 бет"
+          ],
+          "correctIndex": 3,
+          "explanation": "Есептеу: 16000 × (100 + 12.5) / 100 = 18000 бет. Жауап: 18000 бет.",
+          "subtopic": "Пайыздық өсім",
+          "learningObjective": "Пайыздық өсімнен кейінгі шаманы есептеу",
+          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 6.2 Solve General Applications of Percent",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Өсімнен кейінгі шама = бастапқы шама × (1 + өсім пайызы / 100). 16000 × (100 + 12.5) / 100 = 18000 бет. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-077",
+          "subjectId": "math-literacy",
+          "topicId": "percent-discounts",
+          "practiceVariant": 4,
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Оқушы жинаққа 120000 ₸ салды. Жылдық қарапайым өсім мөлшері 5%, мерзімі 2 жыл. Өсіммен қосылған жалпы сома қанша?",
+          "answers": [
+            "132000 ₸",
+            "12000 ₸",
+            "126000 ₸",
+            "132001 ₸"
+          ],
+          "correctIndex": 0,
+          "explanation": "Есептеу: 120000 + (120000 × 5% × 2) = 132000 ₸. Жауап: 132000 ₸.",
+          "subtopic": "Қарапайым пайыздық өсім",
+          "learningObjective": "Жылдық қарапайым өсім мөлшерін анықтау",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 6.2 Solve General Applications of Percent",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қарапайым пайыз өсімі I = негізгі сома × жылдық мөлшер × уақыт. 120000 + (120000 × 5% × 2) = 132000 ₸. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-081",
+          "subjectId": "math-literacy",
+          "topicId": "percent-discounts",
+          "practiceVariant": 5,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Оқу орталығы 840 бет материалдың 35% бөлігін бүгін өңдеді. Бүгін неше бет өңдеді?",
+          "answers": [
+            "546 бет",
+            "294 бет",
+            "24 бет",
+            "29400 бет"
+          ],
+          "correctIndex": 1,
+          "explanation": "Есептеу: 840 × 35 / 100 = 294. Жауап: 294 бет.",
+          "subtopic": "Санның пайызын табу",
+          "learningObjective": "Берілген санның пайыздық бөлігін есептеу",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 6.2 Solve General Applications of Percent",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Пайыздық бөлік = бүтін сан × пайыз / 100. 840 × 35 / 100 = 294. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-082",
+          "subjectId": "math-literacy",
+          "topicId": "percent-discounts",
+          "practiceVariant": 5,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Дүкендегі оқу құралдарының жинағы 12500 ₸ тұрады. Кассир 20% жеңілдік берді. Төленетін баға қанша?",
+          "answers": [
+            "2500 ₸",
+            "12480 ₸",
+            "10000 ₸",
+            "9375 ₸"
+          ],
+          "correctIndex": 2,
+          "explanation": "Есептеу: 12500 × (100 − 20) / 100 = 10000 ₸. Жауап: 10000 ₸.",
+          "subtopic": "Жеңілдіктен кейінгі баға",
+          "learningObjective": "Жеңілдікті шегеріп, соңғы бағаны табу",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 6.2 Solve General Applications of Percent",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жеңілдіктен кейінгі баға = бастапқы баға × (100 − жеңілдік пайызы) / 100. 12500 × (100 − 20) / 100 = 10000 ₸. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-093",
+          "subjectId": "math-literacy",
+          "topicId": "percent-discounts",
+          "practiceVariant": 5,
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сынып жәрмеңкесінде жиналған ақшаның 25% бөлігі 1600 ₸ болып шықты. Барлығы қанша ақша жиналды?",
+          "answers": [
+            "400 ₸",
+            "8000 ₸",
+            "4800 ₸",
+            "6400 ₸"
+          ],
+          "correctIndex": 3,
+          "explanation": "Есептеу: 1600 / (25 / 100) = 6400 ₸. Жауап: 6400 ₸.",
+          "subtopic": "Пайыз бойынша бүтінді табу",
+          "learningObjective": "Белгілі үлес арқылы бастапқы санды қалпына келтіру",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 6.2 Solve General Applications of Percent",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бүтін сан = белгілі бөлік / (пайыз / 100). 1600 / (25 / 100) = 6400 ₸. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-094",
+          "subjectId": "math-literacy",
+          "topicId": "percent-discounts",
+          "practiceVariant": 5,
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Кітапхана өткен айда 20000 бет кітап тіркеді. Осы айда саны 15% өсті. Жаңа саны қанша?",
+          "answers": [
+            "23000 бет",
+            "3000 бет",
+            "17000 бет",
+            "20015 бет"
+          ],
+          "correctIndex": 0,
+          "explanation": "Есептеу: 20000 × (100 + 15) / 100 = 23000 бет. Жауап: 23000 бет.",
+          "subtopic": "Пайыздық өсім",
+          "learningObjective": "Пайыздық өсімнен кейінгі шаманы есептеу",
+          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 6.2 Solve General Applications of Percent",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Өсімнен кейінгі шама = бастапқы шама × (1 + өсім пайызы / 100). 20000 × (100 + 15) / 100 = 23000 бет. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-097",
+          "subjectId": "math-literacy",
+          "topicId": "percent-discounts",
+          "practiceVariant": 5,
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Оқушы жинаққа 150000 ₸ салды. Жылдық қарапайым өсім мөлшері 6%, мерзімі 3 жыл. Өсіммен қосылған жалпы сома қанша?",
+          "answers": [
+            "27000 ₸",
+            "177000 ₸",
+            "159000 ₸",
+            "177001 ₸"
+          ],
+          "correctIndex": 1,
+          "explanation": "Есептеу: 150000 + (150000 × 6% × 3) = 177000 ₸. Жауап: 177000 ₸.",
+          "subtopic": "Қарапайым пайыздық өсім",
+          "learningObjective": "Жылдық қарапайым өсім мөлшерін анықтау",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 6.2 Solve General Applications of Percent",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қарапайым пайыз өсімі I = негізгі сома × жылдық мөлшер × уақыт. 150000 + (150000 × 6% × 3) = 177000 ₸. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-percent-discounts-01",
+          "subjectId": "math-literacy",
+          "topicId": "percent-discounts",
+          "difficulty": "easy",
+          "prompt": "Дәптердің бағасы 1 200 ₸. Оған 25% жеңілдік жасалды. Жаңа бағасы қанша?",
+          "answers": [
+            "900 ₸",
+            "950 ₸",
+            "1 000 ₸",
+            "1 100 ₸"
+          ],
+          "correctIndex": 0,
+          "explanation": "1 200-дің 25%-ы — 300. 1 200 − 300 = 900 ₸.",
+          "reviewStatus": "draft",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "Анықталмаған — мазмұн сараптамасын қажет етеді",
+          "source": {
+            "type": "unverified-demo",
+            "reference": "Сыртқы дереккөз бен нақты автор әлі тіркелмеген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "speed-distance",
+      "title": "Жылдамдық пен қашықтық",
+      "questions": [
+        {
+          "id": "math-literacy-source-005",
+          "subjectId": "math-literacy",
+          "topicId": "speed-distance",
+          "practiceVariant": 1,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Велосипедші 300 км жолды 5 сағатта жүрді. Оның орташа жылдамдығы қандай?",
+          "answers": [
+            "1500 км/сағ",
+            "60 км/сағ",
+            "0.02 км/сағ",
+            "70 км/сағ"
+          ],
+          "correctIndex": 1,
+          "explanation": "Есептеу: 300 / 5 = 60 км/сағ. Жауап: 60 км/сағ.",
+          "subtopic": "Бірлік жылдамдық",
+          "learningObjective": "Жол мен уақыт арқылы орташа жылдамдықты есептеу",
+          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.6 Ratios and Rate",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бірлік жылдамдық = жүрілген жол / уақыт. 300 / 5 = 60 км/сағ. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-006",
+          "subjectId": "math-literacy",
+          "topicId": "speed-distance",
+          "practiceVariant": 1,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Пойыз 60 км/сағ жылдамдықпен 2 сағат жүрді. Ол қанша жол жүрді?",
+          "answers": [
+            "30 км",
+            "62 км",
+            "120 км",
+            "180 км"
+          ],
+          "correctIndex": 2,
+          "explanation": "Есептеу: 60 × 2 = 120 км. Жауап: 120 км.",
+          "subtopic": "Қашықтықты есептеу",
+          "learningObjective": "Жылдамдық пен уақыт бойынша жүрген жолды табу",
+          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.6 Ratios and Rate",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жол = жылдамдық × уақыт. 60 × 2 = 120 км. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-007",
+          "subjectId": "math-literacy",
+          "topicId": "speed-distance",
+          "practiceVariant": 1,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Оқу видеосы 1 сағат 25 минутқа созылады. Бұл неше минут?",
+          "answers": [
+            "26 минут",
+            "35 минут",
+            "145 минут",
+            "85 минут"
+          ],
+          "correctIndex": 3,
+          "explanation": "Есептеу: 1 × 60 + 25 = 85 минут. Жауап: 85 минут.",
+          "subtopic": "Уақыт өлшемдерін түрлендіру",
+          "learningObjective": "Сағат пен минут арақатынасын қолдану",
+          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "NIST Special Publication 330, Section 4: 1 h = 60 min",
+            "url": "https://www.nist.gov/pml/special-publication-330/sp-330-section-4"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "1 сағат = 60 минут; уақыт айырмасы минутпен есептеледі. 1 × 60 + 25 = 85 минут. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-013",
+          "subjectId": "math-literacy",
+          "topicId": "speed-distance",
+          "practiceVariant": 1,
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Карта масштабы 1:50000. Картада ауылдар арасы 5.2 см. Нақты арақашықтық неше км?",
+          "answers": [
+            "2.6 км",
+            "0.26 км",
+            "26 км",
+            "0.01 км"
+          ],
+          "correctIndex": 0,
+          "explanation": "Есептеу: 5.2 см × 50000 = 260000 см = 2.6 км. Жауап: 2.6 км.",
+          "subtopic": "Масштаб және қашықтық",
+          "learningObjective": "Масштаб қатынасын нақты қашықтыққа айналдыру",
+          "officialSection": "Кеңістік пен форма",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.6 Ratios and Rate; карта масштабына қолданылған қатынас",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "1:n масштабта нақты қашықтық = картадағы ұзындық × n. 5.2 см × 50000 = 260000 см = 2.6 км. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-020",
+          "subjectId": "math-literacy",
+          "topicId": "speed-distance",
+          "practiceVariant": 1,
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "4 ерікті мектеп кітапханасын реттеуге 9 сағат жұмсайды. Сол өнімділікпен 6 ерікті істесе, осы жұмысты неше сағатта аяқтайды?",
+          "answers": [
+            "13.5 сағат",
+            "13 сағат",
+            "7 сағат",
+            "6 сағат"
+          ],
+          "correctIndex": 3,
+          "explanation": "Есептеу: 4 × 9 / 6 = 6 сағат. Жауап: 6 сағат.",
+          "subtopic": "Бірлескен жұмыс өнімділігі",
+          "learningObjective": "Өнімділік пен уақыттың кері пропорционал байланысын қолдану",
+          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.6 Ratios and Rate",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тұрақты жұмыс көлемі үшін жұмысшылар саны × уақыт тұрақты; жұмысшылар саны артса, уақыт кері пропорционал өзгереді. 4 × 9 / 6 = 6 сағат. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-025",
+          "subjectId": "math-literacy",
+          "topicId": "speed-distance",
+          "practiceVariant": 2,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Велосипедші 120 км жолды 2 сағатта жүрді. Оның орташа жылдамдығы қандай?",
+          "answers": [
+            "240 км/сағ",
+            "0.02 км/сағ",
+            "60 км/сағ",
+            "70 км/сағ"
+          ],
+          "correctIndex": 2,
+          "explanation": "Есептеу: 120 / 2 = 60 км/сағ. Жауап: 60 км/сағ.",
+          "subtopic": "Бірлік жылдамдық",
+          "learningObjective": "Жол мен уақыт арқылы орташа жылдамдықты есептеу",
+          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.6 Ratios and Rate",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бірлік жылдамдық = жүрілген жол / уақыт. 120 / 2 = 60 км/сағ. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-026",
+          "subjectId": "math-literacy",
+          "topicId": "speed-distance",
+          "practiceVariant": 2,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Пойыз 72 км/сағ жылдамдықпен 5 сағат жүрді. Ол қанша жол жүрді?",
+          "answers": [
+            "14.4 км",
+            "77 км",
+            "432 км",
+            "360 км"
+          ],
+          "correctIndex": 3,
+          "explanation": "Есептеу: 72 × 5 = 360 км. Жауап: 360 км.",
+          "subtopic": "Қашықтықты есептеу",
+          "learningObjective": "Жылдамдық пен уақыт бойынша жүрген жолды табу",
+          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.6 Ratios and Rate",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жол = жылдамдық × уақыт. 72 × 5 = 360 км. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-027",
+          "subjectId": "math-literacy",
+          "topicId": "speed-distance",
+          "practiceVariant": 2,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Оқу видеосы 2 сағат 40 минутқа созылады. Бұл неше минут?",
+          "answers": [
+            "160 минут",
+            "42 минут",
+            "80 минут",
+            "220 минут"
+          ],
+          "correctIndex": 0,
+          "explanation": "Есептеу: 2 × 60 + 40 = 160 минут. Жауап: 160 минут.",
+          "subtopic": "Уақыт өлшемдерін түрлендіру",
+          "learningObjective": "Сағат пен минут арақатынасын қолдану",
+          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "NIST Special Publication 330, Section 4: 1 h = 60 min",
+            "url": "https://www.nist.gov/pml/special-publication-330/sp-330-section-4"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "1 сағат = 60 минут; уақыт айырмасы минутпен есептеледі. 2 × 60 + 40 = 160 минут. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-031",
+          "subjectId": "math-literacy",
+          "topicId": "speed-distance",
+          "practiceVariant": 2,
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Карта масштабы 1:25000. Картада ауылдар арасы 6.4 см. Нақты арақашықтық неше км?",
+          "answers": [
+            "0.16 км",
+            "1.6 км",
+            "16 км",
+            "0.03 км"
+          ],
+          "correctIndex": 1,
+          "explanation": "Есептеу: 6.4 см × 25000 = 160000 см = 1.6 км. Жауап: 1.6 км.",
+          "subtopic": "Масштаб және қашықтық",
+          "learningObjective": "Масштаб қатынасын нақты қашықтыққа айналдыру",
+          "officialSection": "Кеңістік пен форма",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.6 Ratios and Rate; карта масштабына қолданылған қатынас",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "1:n масштабта нақты қашықтық = картадағы ұзындық × n. 6.4 см × 25000 = 160000 см = 1.6 км. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-040",
+          "subjectId": "math-literacy",
+          "topicId": "speed-distance",
+          "practiceVariant": 2,
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "5 ерікті мектеп кітапханасын реттеуге 12 сағат жұмсайды. Сол өнімділікпен 10 ерікті істесе, осы жұмысты неше сағатта аяқтайды?",
+          "answers": [
+            "6 сағат",
+            "24 сағат",
+            "17 сағат",
+            "7 сағат"
+          ],
+          "correctIndex": 0,
+          "explanation": "Есептеу: 5 × 12 / 10 = 6 сағат. Жауап: 6 сағат.",
+          "subtopic": "Бірлескен жұмыс өнімділігі",
+          "learningObjective": "Өнімділік пен уақыттың кері пропорционал байланысын қолдану",
+          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.6 Ratios and Rate",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тұрақты жұмыс көлемі үшін жұмысшылар саны × уақыт тұрақты; жұмысшылар саны артса, уақыт кері пропорционал өзгереді. 5 × 12 / 10 = 6 сағат. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-045",
+          "subjectId": "math-literacy",
+          "topicId": "speed-distance",
+          "practiceVariant": 3,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Велосипедші 180 км жолды 3 сағатта жүрді. Оның орташа жылдамдығы қандай?",
+          "answers": [
+            "540 км/сағ",
+            "0.02 км/сағ",
+            "70 км/сағ",
+            "60 км/сағ"
+          ],
+          "correctIndex": 3,
+          "explanation": "Есептеу: 180 / 3 = 60 км/сағ. Жауап: 60 км/сағ.",
+          "subtopic": "Бірлік жылдамдық",
+          "learningObjective": "Жол мен уақыт арқылы орташа жылдамдықты есептеу",
+          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.6 Ratios and Rate",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бірлік жылдамдық = жүрілген жол / уақыт. 180 / 3 = 60 км/сағ. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-046",
+          "subjectId": "math-literacy",
+          "topicId": "speed-distance",
+          "practiceVariant": 3,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Пойыз 80 км/сағ жылдамдықпен 3 сағат жүрді. Ол қанша жол жүрді?",
+          "answers": [
+            "240 км",
+            "26.67 км",
+            "83 км",
+            "320 км"
+          ],
+          "correctIndex": 0,
+          "explanation": "Есептеу: 80 × 3 = 240 км. Жауап: 240 км.",
+          "subtopic": "Қашықтықты есептеу",
+          "learningObjective": "Жылдамдық пен уақыт бойынша жүрген жолды табу",
+          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.6 Ratios and Rate",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жол = жылдамдық × уақыт. 80 × 3 = 240 км. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-047",
+          "subjectId": "math-literacy",
+          "topicId": "speed-distance",
+          "practiceVariant": 3,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Оқу видеосы 3 сағат 15 минутқа созылады. Бұл неше минут?",
+          "answers": [
+            "18 минут",
+            "195 минут",
+            "165 минут",
+            "255 минут"
+          ],
+          "correctIndex": 1,
+          "explanation": "Есептеу: 3 × 60 + 15 = 195 минут. Жауап: 195 минут.",
+          "subtopic": "Уақыт өлшемдерін түрлендіру",
+          "learningObjective": "Сағат пен минут арақатынасын қолдану",
+          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "NIST Special Publication 330, Section 4: 1 h = 60 min",
+            "url": "https://www.nist.gov/pml/special-publication-330/sp-330-section-4"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "1 сағат = 60 минут; уақыт айырмасы минутпен есептеледі. 3 × 60 + 15 = 195 минут. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-056",
+          "subjectId": "math-literacy",
+          "topicId": "speed-distance",
+          "practiceVariant": 3,
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Автобус 540 км жолды 120 км/сағ орташа жылдамдықпен жүрді. Жолға неше сағат кетті?",
+          "answers": [
+            "64800 сағат",
+            "0.22 сағат",
+            "5.5 сағат",
+            "4.5 сағат"
+          ],
+          "correctIndex": 3,
+          "explanation": "Есептеу: 540/120 = 4.5 сағат. Жауап: 4.5 сағат.",
+          "subtopic": "Қашықтық, жылдамдық және уақыт",
+          "learningObjective": "Қозғалыс формуласынан уақытты табу",
+          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.6 Ratios and Rate",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Уақыт = қашықтық / тұрақты жылдамдық. 540/120 = 4.5 сағат. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-060",
+          "subjectId": "math-literacy",
+          "topicId": "speed-distance",
+          "practiceVariant": 3,
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "6 ерікті мектеп кітапханасын реттеуге 10 сағат жұмсайды. Сол өнімділікпен 12 ерікті істесе, осы жұмысты неше сағатта аяқтайды?",
+          "answers": [
+            "20 сағат",
+            "5 сағат",
+            "16 сағат",
+            "2 сағат"
+          ],
+          "correctIndex": 1,
+          "explanation": "Есептеу: 6 × 10 / 12 = 5 сағат. Жауап: 5 сағат.",
+          "subtopic": "Бірлескен жұмыс өнімділігі",
+          "learningObjective": "Өнімділік пен уақыттың кері пропорционал байланысын қолдану",
+          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.6 Ratios and Rate",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тұрақты жұмыс көлемі үшін жұмысшылар саны × уақыт тұрақты; жұмысшылар саны артса, уақыт кері пропорционал өзгереді. 6 × 10 / 12 = 5 сағат. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-065",
+          "subjectId": "math-literacy",
+          "topicId": "speed-distance",
+          "practiceVariant": 4,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Велосипедші 210 км жолды 3 сағатта жүрді. Оның орташа жылдамдығы қандай?",
+          "answers": [
+            "70 км/сағ",
+            "630 км/сағ",
+            "0.01 км/сағ",
+            "80 км/сағ"
+          ],
+          "correctIndex": 0,
+          "explanation": "Есептеу: 210 / 3 = 70 км/сағ. Жауап: 70 км/сағ.",
+          "subtopic": "Бірлік жылдамдық",
+          "learningObjective": "Жол мен уақыт арқылы орташа жылдамдықты есептеу",
+          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.6 Ratios and Rate",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бірлік жылдамдық = жүрілген жол / уақыт. 210 / 3 = 70 км/сағ. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-066",
+          "subjectId": "math-literacy",
+          "topicId": "speed-distance",
+          "practiceVariant": 4,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Пойыз 48 км/сағ жылдамдықпен 3 сағат жүрді. Ол қанша жол жүрді?",
+          "answers": [
+            "16 км",
+            "144 км",
+            "51 км",
+            "192 км"
+          ],
+          "correctIndex": 1,
+          "explanation": "Есептеу: 48 × 3 = 144 км. Жауап: 144 км.",
+          "subtopic": "Қашықтықты есептеу",
+          "learningObjective": "Жылдамдық пен уақыт бойынша жүрген жолды табу",
+          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.6 Ratios and Rate",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жол = жылдамдық × уақыт. 48 × 3 = 144 км. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-067",
+          "subjectId": "math-literacy",
+          "topicId": "speed-distance",
+          "practiceVariant": 4,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Оқу видеосы 4 сағат 35 минутқа созылады. Бұл неше минут?",
+          "answers": [
+            "39 минут",
+            "205 минут",
+            "275 минут",
+            "335 минут"
+          ],
+          "correctIndex": 2,
+          "explanation": "Есептеу: 4 × 60 + 35 = 275 минут. Жауап: 275 минут.",
+          "subtopic": "Уақыт өлшемдерін түрлендіру",
+          "learningObjective": "Сағат пен минут арақатынасын қолдану",
+          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "NIST Special Publication 330, Section 4: 1 h = 60 min",
+            "url": "https://www.nist.gov/pml/special-publication-330/sp-330-section-4"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "1 сағат = 60 минут; уақыт айырмасы минутпен есептеледі. 4 × 60 + 35 = 275 минут. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-074",
+          "subjectId": "math-literacy",
+          "topicId": "speed-distance",
+          "practiceVariant": 4,
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Автобус 210 км жолды 70 км/сағ орташа жылдамдықпен жүрді. Жолға неше сағат кетті?",
+          "answers": [
+            "3 сағат",
+            "14700 сағат",
+            "0.33 сағат",
+            "4 сағат"
+          ],
+          "correctIndex": 0,
+          "explanation": "Есептеу: 210/70 = 3 сағат. Жауап: 3 сағат.",
+          "subtopic": "Қашықтық, жылдамдық және уақыт",
+          "learningObjective": "Қозғалыс формуласынан уақытты табу",
+          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.6 Ratios and Rate",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Уақыт = қашықтық / тұрақты жылдамдық. 210/70 = 3 сағат. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-080",
+          "subjectId": "math-literacy",
+          "topicId": "speed-distance",
+          "practiceVariant": 4,
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "8 ерікті мектеп кітапханасын реттеуге 15 сағат жұмсайды. Сол өнімділікпен 16 ерікті істесе, осы жұмысты неше сағатта аяқтайды?",
+          "answers": [
+            "30 сағат",
+            "23 сағат",
+            "7.5 сағат",
+            "1 сағат"
+          ],
+          "correctIndex": 2,
+          "explanation": "Есептеу: 8 × 15 / 16 = 7.5 сағат. Жауап: 7.5 сағат.",
+          "subtopic": "Бірлескен жұмыс өнімділігі",
+          "learningObjective": "Өнімділік пен уақыттың кері пропорционал байланысын қолдану",
+          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.6 Ratios and Rate",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тұрақты жұмыс көлемі үшін жұмысшылар саны × уақыт тұрақты; жұмысшылар саны артса, уақыт кері пропорционал өзгереді. 8 × 15 / 16 = 7.5 сағат. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-085",
+          "subjectId": "math-literacy",
+          "topicId": "speed-distance",
+          "practiceVariant": 5,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Велосипедші 240 км жолды 4 сағатта жүрді. Оның орташа жылдамдығы қандай?",
+          "answers": [
+            "960 км/сағ",
+            "60 км/сағ",
+            "0.02 км/сағ",
+            "70 км/сағ"
+          ],
+          "correctIndex": 1,
+          "explanation": "Есептеу: 240 / 4 = 60 км/сағ. Жауап: 60 км/сағ.",
+          "subtopic": "Бірлік жылдамдық",
+          "learningObjective": "Жол мен уақыт арқылы орташа жылдамдықты есептеу",
+          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.6 Ratios and Rate",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бірлік жылдамдық = жүрілген жол / уақыт. 240 / 4 = 60 км/сағ. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-086",
+          "subjectId": "math-literacy",
+          "topicId": "speed-distance",
+          "practiceVariant": 5,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Пойыз 54 км/сағ жылдамдықпен 4 сағат жүрді. Ол қанша жол жүрді?",
+          "answers": [
+            "13.5 км",
+            "58 км",
+            "216 км",
+            "270 км"
+          ],
+          "correctIndex": 2,
+          "explanation": "Есептеу: 54 × 4 = 216 км. Жауап: 216 км.",
+          "subtopic": "Қашықтықты есептеу",
+          "learningObjective": "Жылдамдық пен уақыт бойынша жүрген жолды табу",
+          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.6 Ratios and Rate",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жол = жылдамдық × уақыт. 54 × 4 = 216 км. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-087",
+          "subjectId": "math-literacy",
+          "topicId": "speed-distance",
+          "practiceVariant": 5,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Оқу видеосы 5 сағат 20 минутқа созылады. Бұл неше минут?",
+          "answers": [
+            "25 минут",
+            "280 минут",
+            "380 минут",
+            "320 минут"
+          ],
+          "correctIndex": 3,
+          "explanation": "Есептеу: 5 × 60 + 20 = 320 минут. Жауап: 320 минут.",
+          "subtopic": "Уақыт өлшемдерін түрлендіру",
+          "learningObjective": "Сағат пен минут арақатынасын қолдану",
+          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "NIST Special Publication 330, Section 4: 1 h = 60 min",
+            "url": "https://www.nist.gov/pml/special-publication-330/sp-330-section-4"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "1 сағат = 60 минут; уақыт айырмасы минутпен есептеледі. 5 × 60 + 20 = 320 минут. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-092",
+          "subjectId": "math-literacy",
+          "topicId": "speed-distance",
+          "practiceVariant": 5,
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Автобус 280 км жолды 80 км/сағ орташа жылдамдықпен жүрді. Жолға неше сағат кетті?",
+          "answers": [
+            "22400 сағат",
+            "3.5 сағат",
+            "0.29 сағат",
+            "4.5 сағат"
+          ],
+          "correctIndex": 1,
+          "explanation": "Есептеу: 280/80 = 3.5 сағат. Жауап: 3.5 сағат.",
+          "subtopic": "Қашықтық, жылдамдық және уақыт",
+          "learningObjective": "Қозғалыс формуласынан уақытты табу",
+          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.6 Ratios and Rate",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Уақыт = қашықтық / тұрақты жылдамдық. 280/80 = 3.5 сағат. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-095",
+          "subjectId": "math-literacy",
+          "topicId": "speed-distance",
+          "practiceVariant": 5,
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Карта масштабы 1:40000. Картада ауылдар арасы 4.2 см. Нақты арақашықтық неше км?",
+          "answers": [
+            "1.68 км",
+            "0.17 км",
+            "16.8 км",
+            "0.01 км"
+          ],
+          "correctIndex": 0,
+          "explanation": "Есептеу: 4.2 см × 40000 = 168000 см = 1.68 км. Жауап: 1.68 км.",
+          "subtopic": "Масштаб және қашықтық",
+          "learningObjective": "Масштаб қатынасын нақты қашықтыққа айналдыру",
+          "officialSection": "Кеңістік пен форма",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.6 Ratios and Rate; карта масштабына қолданылған қатынас",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "1:n масштабта нақты қашықтық = картадағы ұзындық × n. 4.2 см × 40000 = 168000 см = 1.68 км. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-speed-distance-01",
+          "subjectId": "math-literacy",
+          "topicId": "speed-distance",
+          "difficulty": "easy",
+          "prompt": "Автобус 3 сағатта 180 км жүрді. Орташа жылдамдығы қанша?",
+          "answers": [
+            "50 км/сағ",
+            "60 км/сағ",
+            "90 км/сағ",
+            "540 км/сағ"
+          ],
+          "correctIndex": 1,
+          "explanation": "Жылдамдық = жол ÷ уақыт: 180 ÷ 3 = 60 км/сағ.",
+          "reviewStatus": "draft",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "Анықталмаған — мазмұн сараптамасын қажет етеді",
+          "source": {
+            "type": "unverified-demo",
+            "reference": "Сыртқы дереккөз бен нақты автор әлі тіркелмеген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "probability",
+      "title": "Ықтималдық",
+      "questions": [
+        {
+          "id": "math-literacy-source-004",
+          "subjectId": "math-literacy",
+          "topicId": "probability",
+          "practiceVariant": 1,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қорапта 4 жасыл және 6 сары қарындаш бар. Кездейсоқ бір қарындаш алынды. Жасыл қарындаш шығу ықтималдығын ықшамдалған бөлшекпен көрсет.",
+          "answers": [
+            "2/5",
+            "3/5",
+            "4/6",
+            "1/10"
+          ],
+          "correctIndex": 0,
+          "explanation": "Есептеу: 4 қолайлы нәтиже / 10 қарындаш = 2/5. Жауап: 2/5.",
+          "subtopic": "Тең мүмкіндікті оқиғалар ықтималдығы",
+          "learningObjective": "Қолайлы жағдайлар арқылы ықтималдықты есептеу",
+          "officialSection": "Анықсыздық",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.5 Averages and Probability",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-5-averages-and-probability"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ықтималдық = қолайлы нәтижелер саны / барлық тең мүмкіндікті нәтижелер саны. 4 қолайлы нәтиже / 10 қарындаш = 2/5. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-015",
+          "subjectId": "math-literacy",
+          "topicId": "probability",
+          "practiceVariant": 1,
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сөмкеде 9 ақ және 15 қара белгі бар. Біреуін кездейсоқ алады. Ақ белгі алу ықтималдығын ықшамдалған бөлшекпен көрсет.",
+          "answers": [
+            "5/8",
+            "9/15",
+            "3/8",
+            "1/24"
+          ],
+          "correctIndex": 2,
+          "explanation": "Есептеу: 9 / 24 = 3/8. Жауап: 3/8.",
+          "subtopic": "Таңдаудың ықтималдығы",
+          "learningObjective": "Кездейсоқ таңдауда қолайлы нәтижелер үлесін табу",
+          "officialSection": "Анықсыздық",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.5 Averages and Probability",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-5-averages-and-probability"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тең ықтималды таңдауда P(A) = қолайлы нәтиже / барлық нәтиже. 9 / 24 = 3/8. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-024",
+          "subjectId": "math-literacy",
+          "topicId": "probability",
+          "practiceVariant": 2,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қорапта 5 жасыл және 7 сары қарындаш бар. Кездейсоқ бір қарындаш алынды. Жасыл қарындаш шығу ықтималдығын ықшамдалған бөлшекпен көрсет.",
+          "answers": [
+            "7/12",
+            "5/12",
+            "5/7",
+            "1/12"
+          ],
+          "correctIndex": 1,
+          "explanation": "Есептеу: 5 қолайлы нәтиже / 12 қарындаш = 5/12. Жауап: 5/12.",
+          "subtopic": "Тең мүмкіндікті оқиғалар ықтималдығы",
+          "learningObjective": "Қолайлы жағдайлар арқылы ықтималдықты есептеу",
+          "officialSection": "Анықсыздық",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.5 Averages and Probability",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-5-averages-and-probability"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ықтималдық = қолайлы нәтижелер саны / барлық тең мүмкіндікті нәтижелер саны. 5 қолайлы нәтиже / 12 қарындаш = 5/12. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-033",
+          "subjectId": "math-literacy",
+          "topicId": "probability",
+          "practiceVariant": 2,
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сөмкеде 4 ақ және 6 қара белгі бар. Біреуін кездейсоқ алады. Ақ белгі алу ықтималдығын ықшамдалған бөлшекпен көрсет.",
+          "answers": [
+            "3/5",
+            "4/6",
+            "1/10",
+            "2/5"
+          ],
+          "correctIndex": 3,
+          "explanation": "Есептеу: 4 / 10 = 2/5. Жауап: 2/5.",
+          "subtopic": "Таңдаудың ықтималдығы",
+          "learningObjective": "Кездейсоқ таңдауда қолайлы нәтижелер үлесін табу",
+          "officialSection": "Анықсыздық",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.5 Averages and Probability",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-5-averages-and-probability"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тең ықтималды таңдауда P(A) = қолайлы нәтиже / барлық нәтиже. 4 / 10 = 2/5. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-044",
+          "subjectId": "math-literacy",
+          "topicId": "probability",
+          "practiceVariant": 3,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қорапта 7 жасыл және 9 сары қарындаш бар. Кездейсоқ бір қарындаш алынды. Жасыл қарындаш шығу ықтималдығын ықшамдалған бөлшекпен көрсет.",
+          "answers": [
+            "9/16",
+            "7/9",
+            "7/16",
+            "1/16"
+          ],
+          "correctIndex": 2,
+          "explanation": "Есептеу: 7 қолайлы нәтиже / 16 қарындаш = 7/16. Жауап: 7/16.",
+          "subtopic": "Тең мүмкіндікті оқиғалар ықтималдығы",
+          "learningObjective": "Қолайлы жағдайлар арқылы ықтималдықты есептеу",
+          "officialSection": "Анықсыздық",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.5 Averages and Probability",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-5-averages-and-probability"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ықтималдық = қолайлы нәтижелер саны / барлық тең мүмкіндікті нәтижелер саны. 7 қолайлы нәтиже / 16 қарындаш = 7/16. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-051",
+          "subjectId": "math-literacy",
+          "topicId": "probability",
+          "practiceVariant": 3,
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сөмкеде 5 ақ және 7 қара белгі бар. Біреуін кездейсоқ алады. Ақ белгі алу ықтималдығын ықшамдалған бөлшекпен көрсет.",
+          "answers": [
+            "5/12",
+            "7/12",
+            "5/7",
+            "1/12"
+          ],
+          "correctIndex": 0,
+          "explanation": "Есептеу: 5 / 12 = 5/12. Жауап: 5/12.",
+          "subtopic": "Таңдаудың ықтималдығы",
+          "learningObjective": "Кездейсоқ таңдауда қолайлы нәтижелер үлесін табу",
+          "officialSection": "Анықсыздық",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.5 Averages and Probability",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-5-averages-and-probability"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тең ықтималды таңдауда P(A) = қолайлы нәтиже / барлық нәтиже. 5 / 12 = 5/12. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-055",
+          "subjectId": "math-literacy",
+          "topicId": "probability",
+          "practiceVariant": 3,
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Лотерея барабанында 5 бірдей шар бар, оның 2-еуі ұтыс белгісімен белгіленген. Ұтыс шығу ықтималдығы неше пайыз?",
+          "answers": [
+            "0.4%",
+            "60%",
+            "40%",
+            "250%"
+          ],
+          "correctIndex": 2,
+          "explanation": "Есептеу: 2/5 × 100% = 40%. Жауап: 40%.",
+          "subtopic": "Ықтималдықты пайызға айналдыру",
+          "learningObjective": "Ықтималдық бөлшегін пайыз түрінде көрсету",
+          "officialSection": "Анықсыздық",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.5 Averages and Probability",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-5-averages-and-probability"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бөлшек ықтималдықты пайызға айналдыру үшін 100%-ға көбейтеді. 2/5 × 100% = 40%. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-064",
+          "subjectId": "math-literacy",
+          "topicId": "probability",
+          "practiceVariant": 4,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қорапта 8 жасыл және 12 сары қарындаш бар. Кездейсоқ бір қарындаш алынды. Жасыл қарындаш шығу ықтималдығын ықшамдалған бөлшекпен көрсет.",
+          "answers": [
+            "3/5",
+            "8/12",
+            "1/20",
+            "2/5"
+          ],
+          "correctIndex": 3,
+          "explanation": "Есептеу: 8 қолайлы нәтиже / 20 қарындаш = 2/5. Жауап: 2/5.",
+          "subtopic": "Тең мүмкіндікті оқиғалар ықтималдығы",
+          "learningObjective": "Қолайлы жағдайлар арқылы ықтималдықты есептеу",
+          "officialSection": "Анықсыздық",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.5 Averages and Probability",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-5-averages-and-probability"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ықтималдық = қолайлы нәтижелер саны / барлық тең мүмкіндікті нәтижелер саны. 8 қолайлы нәтиже / 20 қарындаш = 2/5. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-073",
+          "subjectId": "math-literacy",
+          "topicId": "probability",
+          "practiceVariant": 4,
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Лотерея барабанында 8 бірдей шар бар, оның 3-еуі ұтыс белгісімен белгіленген. Ұтыс шығу ықтималдығы неше пайыз?",
+          "answers": [
+            "0.38%",
+            "62.5%",
+            "266.67%",
+            "37.5%"
+          ],
+          "correctIndex": 3,
+          "explanation": "Есептеу: 3/8 × 100% = 37.5%. Жауап: 37.5%.",
+          "subtopic": "Ықтималдықты пайызға айналдыру",
+          "learningObjective": "Ықтималдық бөлшегін пайыз түрінде көрсету",
+          "officialSection": "Анықсыздық",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.5 Averages and Probability",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-5-averages-and-probability"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бөлшек ықтималдықты пайызға айналдыру үшін 100%-ға көбейтеді. 3/8 × 100% = 37.5%. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-091",
+          "subjectId": "math-literacy",
+          "topicId": "probability",
+          "practiceVariant": 5,
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Лотерея барабанында 10 бірдей шар бар, оның 4-еуі ұтыс белгісімен белгіленген. Ұтыс шығу ықтималдығы неше пайыз?",
+          "answers": [
+            "40%",
+            "0.4%",
+            "60%",
+            "250%"
+          ],
+          "correctIndex": 0,
+          "explanation": "Есептеу: 4/10 × 100% = 40%. Жауап: 40%.",
+          "subtopic": "Ықтималдықты пайызға айналдыру",
+          "learningObjective": "Ықтималдық бөлшегін пайыз түрінде көрсету",
+          "officialSection": "Анықсыздық",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.5 Averages and Probability",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-5-averages-and-probability"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бөлшек ықтималдықты пайызға айналдыру үшін 100%-ға көбейтеді. 4/10 × 100% = 40%. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-probability-01",
+          "subjectId": "math-literacy",
+          "topicId": "probability",
+          "difficulty": "medium",
+          "prompt": "Қорапта 2 қызыл және 3 көк шар бар. Кездейсоқ алынған шардың қызыл болуының ықтималдығы қандай?",
+          "answers": [
+            "2/3",
+            "3/5",
+            "2/5",
+            "1/2"
+          ],
+          "correctIndex": 2,
+          "explanation": "Барлығы 5 шар, қызылы 2. Ықтималдық = қолайлы жағдай / барлық жағдай = 2/5.",
+          "reviewStatus": "draft",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "Анықталмаған — мазмұн сараптамасын қажет етеді",
+          "source": {
+            "type": "unverified-demo",
+            "reference": "Сыртқы дереккөз бен нақты автор әлі тіркелмеген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "fractions",
+      "title": "Бөлшек және үлес",
+      "questions": [
+        {
+          "id": "math-literacy-source-002",
+          "subjectId": "math-literacy",
+          "topicId": "fractions",
+          "practiceVariant": 1,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Үйірмедегі ұлдар мен қыздардың қатынасы 2:4. Барлығы 36 оқушы болса, ұлдар саны қанша?",
+          "answers": [
+            "24 оқушы",
+            "18 оқушы",
+            "12 оқушы",
+            "13 оқушы"
+          ],
+          "correctIndex": 2,
+          "explanation": "Есептеу: 36 × 2 / (2 + 4) = 12. Жауап: 12 оқушы.",
+          "subtopic": "Қатынасты бөлікке бөлу",
+          "learningObjective": "Қатынастың белгілі бөлігіне сәйкес шаманы табу",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.6 Ratios and Rate",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "a:b қатынасындағы a санына тиесілі бөлік = жалпы сан × a/(a+b). 36 × 2 / (2 + 4) = 12. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-003",
+          "subjectId": "math-literacy",
+          "topicId": "fractions",
+          "practiceVariant": 1,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жобаға бөлінген 72 минуттың 5/9 бөлігі дерек жинауға жұмсалды. Дерек жинауға неше минут кетті?",
+          "answers": [
+            "129.6 минут",
+            "32 минут",
+            "14.4 минут",
+            "40 минут"
+          ],
+          "correctIndex": 3,
+          "explanation": "Есептеу: 72 × 5/9 = 40 минут. Жауап: 40 минут.",
+          "subtopic": "Бөлшек бөлігі",
+          "learningObjective": "Санның жай бөлшек бөлігін есептеу",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.3 Decimals and Fractions",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-3-decimals-and-fractions"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Санның a/b бөлігі = сан × a / b. 72 × 5/9 = 40 минут. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-014",
+          "subjectId": "math-literacy",
+          "topicId": "fractions",
+          "practiceVariant": 1,
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сыныптағы кітап оқу жоспарының 2/15 бөлігі таңертең, 4/15 бөлігі кешке орындалды. Барлығы жоспардың қандай бөлігі орындалды? Жауапты ықшамда.",
+          "answers": [
+            "6/30",
+            "2/5",
+            "2/15",
+            "8/15"
+          ],
+          "correctIndex": 1,
+          "explanation": "Есептеу: 2/15 + 4/15 = 6/15 = 2/5. Жауап: 2/5.",
+          "subtopic": "Бөлшектерді қосу",
+          "learningObjective": "Ортақ бөлімге келтіріп бөлшектерді қосу",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.3 Decimals and Fractions",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-3-decimals-and-fractions"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бөлшектерді қосу үшін ортақ бөлім тауып, алымдарын қосады; нәтижені ықшамдауға болады. 2/15 + 4/15 = 6/15 = 2/5. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-022",
+          "subjectId": "math-literacy",
+          "topicId": "fractions",
+          "practiceVariant": 2,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Үйірмедегі ұлдар мен қыздардың қатынасы 4:5. Барлығы 45 оқушы болса, ұлдар саны қанша?",
+          "answers": [
+            "25 оқушы",
+            "11.25 оқушы",
+            "36 оқушы",
+            "20 оқушы"
+          ],
+          "correctIndex": 3,
+          "explanation": "Есептеу: 45 × 4 / (4 + 5) = 20. Жауап: 20 оқушы.",
+          "subtopic": "Қатынасты бөлікке бөлу",
+          "learningObjective": "Қатынастың белгілі бөлігіне сәйкес шаманы табу",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.6 Ratios and Rate",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "a:b қатынасындағы a санына тиесілі бөлік = жалпы сан × a/(a+b). 45 × 4 / (4 + 5) = 20. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-023",
+          "subjectId": "math-literacy",
+          "topicId": "fractions",
+          "practiceVariant": 2,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жобаға бөлінген 96 минуттың 7/12 бөлігі дерек жинауға жұмсалды. Дерек жинауға неше минут кетті?",
+          "answers": [
+            "56 минут",
+            "164.57 минут",
+            "40 минут",
+            "13.71 минут"
+          ],
+          "correctIndex": 0,
+          "explanation": "Есептеу: 96 × 7/12 = 56 минут. Жауап: 56 минут.",
+          "subtopic": "Бөлшек бөлігі",
+          "learningObjective": "Санның жай бөлшек бөлігін есептеу",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.3 Decimals and Fractions",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-3-decimals-and-fractions"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Санның a/b бөлігі = сан × a / b. 96 × 7/12 = 56 минут. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-032",
+          "subjectId": "math-literacy",
+          "topicId": "fractions",
+          "practiceVariant": 2,
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сыныптағы кітап оқу жоспарының 3/20 бөлігі таңертең, 5/20 бөлігі кешке орындалды. Барлығы жоспардың қандай бөлігі орындалды? Жауапты ықшамда.",
+          "answers": [
+            "8/40",
+            "2/20",
+            "2/5",
+            "15/20"
+          ],
+          "correctIndex": 2,
+          "explanation": "Есептеу: 3/20 + 5/20 = 8/20 = 2/5. Жауап: 2/5.",
+          "subtopic": "Бөлшектерді қосу",
+          "learningObjective": "Ортақ бөлімге келтіріп бөлшектерді қосу",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.3 Decimals and Fractions",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-3-decimals-and-fractions"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бөлшектерді қосу үшін ортақ бөлім тауып, алымдарын қосады; нәтижені ықшамдауға болады. 3/20 + 5/20 = 8/20 = 2/5. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-043",
+          "subjectId": "math-literacy",
+          "topicId": "fractions",
+          "practiceVariant": 3,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жобаға бөлінген 32 минуттың 3/8 бөлігі дерек жинауға жұмсалды. Дерек жинауға неше минут кетті?",
+          "answers": [
+            "85.33 минут",
+            "12 минут",
+            "20 минут",
+            "10.67 минут"
+          ],
+          "correctIndex": 1,
+          "explanation": "Есептеу: 32 × 3/8 = 12 минут. Жауап: 12 минут.",
+          "subtopic": "Бөлшек бөлігі",
+          "learningObjective": "Санның жай бөлшек бөлігін есептеу",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.3 Decimals and Fractions",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-3-decimals-and-fractions"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Санның a/b бөлігі = сан × a / b. 32 × 3/8 = 12 минут. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-063",
+          "subjectId": "math-literacy",
+          "topicId": "fractions",
+          "practiceVariant": 4,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Үйірмедегі ұлдар мен қыздардың қатынасы 5:7. Барлығы 72 оқушы болса, ұлдар саны қанша?",
+          "answers": [
+            "42 оқушы",
+            "30 оқушы",
+            "14.4 оқушы",
+            "51.43 оқушы"
+          ],
+          "correctIndex": 1,
+          "explanation": "Есептеу: 72 × 5 / (5 + 7) = 30. Жауап: 30 оқушы.",
+          "subtopic": "Қатынасты бөлікке бөлу",
+          "learningObjective": "Қатынастың белгілі бөлігіне сәйкес шаманы табу",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.6 Ratios and Rate",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "a:b қатынасындағы a санына тиесілі бөлік = жалпы сан × a/(a+b). 72 × 5 / (5 + 7) = 30. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-083",
+          "subjectId": "math-literacy",
+          "topicId": "fractions",
+          "practiceVariant": 5,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Үйірмедегі ұлдар мен қыздардың қатынасы 4:6. Барлығы 90 оқушы болса, ұлдар саны қанша?",
+          "answers": [
+            "54 оқушы",
+            "22.5 оқушы",
+            "36 оқушы",
+            "60 оқушы"
+          ],
+          "correctIndex": 2,
+          "explanation": "Есептеу: 90 × 4 / (4 + 6) = 36. Жауап: 36 оқушы.",
+          "subtopic": "Қатынасты бөлікке бөлу",
+          "learningObjective": "Қатынастың белгілі бөлігіне сәйкес шаманы табу",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.6 Ratios and Rate",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "a:b қатынасындағы a санына тиесілі бөлік = жалпы сан × a/(a+b). 90 × 4 / (4 + 6) = 36. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-084",
+          "subjectId": "math-literacy",
+          "topicId": "fractions",
+          "practiceVariant": 5,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жобаға бөлінген 56 минуттың 5/8 бөлігі дерек жинауға жұмсалды. Дерек жинауға неше минут кетті?",
+          "answers": [
+            "89.6 минут",
+            "21 минут",
+            "11.2 минут",
+            "35 минут"
+          ],
+          "correctIndex": 3,
+          "explanation": "Есептеу: 56 × 5/8 = 35 минут. Жауап: 35 минут.",
+          "subtopic": "Бөлшек бөлігі",
+          "learningObjective": "Санның жай бөлшек бөлігін есептеу",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.3 Decimals and Fractions",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-3-decimals-and-fractions"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Санның a/b бөлігі = сан × a / b. 56 × 5/8 = 35 минут. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-096",
+          "subjectId": "math-literacy",
+          "topicId": "fractions",
+          "practiceVariant": 5,
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сыныптағы кітап оқу жоспарының 1/12 бөлігі таңертең, 5/12 бөлігі кешке орындалды. Барлығы жоспардың қандай бөлігі орындалды? Жауапты ықшамда.",
+          "answers": [
+            "6/24",
+            "1/2",
+            "4/12",
+            "5/12"
+          ],
+          "correctIndex": 1,
+          "explanation": "Есептеу: 1/12 + 5/12 = 6/12 = 1/2. Жауап: 1/2.",
+          "subtopic": "Бөлшектерді қосу",
+          "learningObjective": "Ортақ бөлімге келтіріп бөлшектерді қосу",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.3 Decimals and Fractions",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-3-decimals-and-fractions"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бөлшектерді қосу үшін ортақ бөлім тауып, алымдарын қосады; нәтижені ықшамдауға болады. 1/12 + 5/12 = 6/12 = 1/2. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-fractions-01",
+          "subjectId": "math-literacy",
+          "topicId": "fractions",
+          "difficulty": "easy",
+          "prompt": "Сыныптағы 24 оқушының 3/8 бөлігі үйірмеге қатысады. Неше оқушы қатысады?",
+          "answers": [
+            "6",
+            "8",
+            "9",
+            "12"
+          ],
+          "correctIndex": 2,
+          "explanation": "24 × 3/8 = 9 оқушы.",
+          "reviewStatus": "draft",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "Анықталмаған — мазмұн сараптамасын қажет етеді",
+          "source": {
+            "type": "unverified-demo",
+            "reference": "Сыртқы дереккөз бен нақты автор әлі тіркелмеген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "data-analysis",
+      "title": "Деректерді талдау",
+      "questions": [
+        {
+          "id": "math-literacy-source-008",
+          "subjectId": "math-literacy",
+          "topicId": "data-analysis",
+          "practiceVariant": 1,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Оқушы төрт күнде 8, 12, 16, 20 беттен оқыды. Бір күндегі орташа оқылған бет санын тап.",
+          "answers": [
+            "56 бет",
+            "20 бет",
+            "8 бет",
+            "14 бет"
+          ],
+          "correctIndex": 3,
+          "explanation": "Есептеу: (8 + 12 + 16 + 20) / 4 = 14. Жауап: 14 бет.",
+          "subtopic": "Арифметикалық орта",
+          "learningObjective": "Деректер жиынының орташа мәнін есептеу",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.5 Averages and Probability",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-5-averages-and-probability"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Арифметикалық орта = мәндер қосындысы / мәндер саны. (8 + 12 + 16 + 20) / 4 = 14. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-010",
+          "subjectId": "math-literacy",
+          "topicId": "data-analysis",
+          "practiceVariant": 1,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Күнделікті оқылған бет сандары: 12, 8, 19, 15. Ең үлкен және ең кіші мәндердің айырмасын тап.",
+          "answers": [
+            "19 бет",
+            "8 бет",
+            "11 бет",
+            "54 бет"
+          ],
+          "correctIndex": 2,
+          "explanation": "Есептеу: 19 − 8 = 11. Жауап: 11 бет.",
+          "subtopic": "Деректер ауқымы",
+          "learningObjective": "Ең үлкен және ең кіші мән айырмасын табу",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, Chapter 5 Key Terms (data summaries)",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-key-terms"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ауқым = деректердегі ең үлкен мән − ең кіші мән. 19 − 8 = 11. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-016",
+          "subjectId": "math-literacy",
+          "topicId": "data-analysis",
+          "practiceVariant": 1,
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бес күнде шешілген жаттығулар саны: 18, 9, 14, 11, 20. Осы деректердің медианасын тап.",
+          "answers": [
+            "14 жаттығу",
+            "11 жаттығу",
+            "18 жаттығу",
+            "14.4 жаттығу"
+          ],
+          "correctIndex": 0,
+          "explanation": "Есептеу: Реттелген қатар 9, 11, 14, 18, 20; ортасындағы мән 14. Жауап: 14 жаттығу.",
+          "subtopic": "Медиана",
+          "learningObjective": "Реттелген деректердің ортасындағы мәнді анықтау",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, Chapter 5 Key Terms",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-key-terms"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Медиана — өсу ретімен қойылған деректердегі ортаңғы мән. Реттелген қатар 9, 11, 14, 18, 20; ортасындағы мән 14. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-028",
+          "subjectId": "math-literacy",
+          "topicId": "data-analysis",
+          "practiceVariant": 2,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Оқушы төрт күнде 11, 14, 17, 22 беттен оқыды. Бір күндегі орташа оқылған бет санын тап.",
+          "answers": [
+            "16 бет",
+            "64 бет",
+            "22 бет",
+            "11 бет"
+          ],
+          "correctIndex": 0,
+          "explanation": "Есептеу: (11 + 14 + 17 + 22) / 4 = 16. Жауап: 16 бет.",
+          "subtopic": "Арифметикалық орта",
+          "learningObjective": "Деректер жиынының орташа мәнін есептеу",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.5 Averages and Probability",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-5-averages-and-probability"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Арифметикалық орта = мәндер қосындысы / мәндер саны. (11 + 14 + 17 + 22) / 4 = 16. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-030",
+          "subjectId": "math-literacy",
+          "topicId": "data-analysis",
+          "practiceVariant": 2,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Күнделікті оқылған бет сандары: 24, 17, 31, 22. Ең үлкен және ең кіші мәндердің айырмасын тап.",
+          "answers": [
+            "31 бет",
+            "17 бет",
+            "94 бет",
+            "14 бет"
+          ],
+          "correctIndex": 3,
+          "explanation": "Есептеу: 31 − 17 = 14. Жауап: 14 бет.",
+          "subtopic": "Деректер ауқымы",
+          "learningObjective": "Ең үлкен және ең кіші мән айырмасын табу",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, Chapter 5 Key Terms (data summaries)",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-key-terms"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ауқым = деректердегі ең үлкен мән − ең кіші мән. 31 − 17 = 14. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-034",
+          "subjectId": "math-literacy",
+          "topicId": "data-analysis",
+          "practiceVariant": 2,
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бес күнде шешілген жаттығулар саны: 26, 17, 23, 19, 31. Осы деректердің медианасын тап.",
+          "answers": [
+            "19 жаттығу",
+            "23 жаттығу",
+            "26 жаттығу",
+            "23.2 жаттығу"
+          ],
+          "correctIndex": 1,
+          "explanation": "Есептеу: Реттелген қатар 17, 19, 23, 26, 31; ортасындағы мән 23. Жауап: 23 жаттығу.",
+          "subtopic": "Медиана",
+          "learningObjective": "Реттелген деректердің ортасындағы мәнді анықтау",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, Chapter 5 Key Terms",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-key-terms"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Медиана — өсу ретімен қойылған деректердегі ортаңғы мән. Реттелген қатар 17, 19, 23, 26, 31; ортасындағы мән 23. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-048",
+          "subjectId": "math-literacy",
+          "topicId": "data-analysis",
+          "practiceVariant": 3,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Оқушы төрт күнде 15, 18, 21, 26 беттен оқыды. Бір күндегі орташа оқылған бет санын тап.",
+          "answers": [
+            "80 бет",
+            "20 бет",
+            "26 бет",
+            "15 бет"
+          ],
+          "correctIndex": 1,
+          "explanation": "Есептеу: (15 + 18 + 21 + 26) / 4 = 20. Жауап: 20 бет.",
+          "subtopic": "Арифметикалық орта",
+          "learningObjective": "Деректер жиынының орташа мәнін есептеу",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.5 Averages and Probability",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-5-averages-and-probability"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Арифметикалық орта = мәндер қосындысы / мәндер саны. (15 + 18 + 21 + 26) / 4 = 20. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-050",
+          "subjectId": "math-literacy",
+          "topicId": "data-analysis",
+          "practiceVariant": 3,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Күнделікті оқылған бет сандары: 35, 28, 42, 30. Ең үлкен және ең кіші мәндердің айырмасын тап.",
+          "answers": [
+            "14 бет",
+            "42 бет",
+            "28 бет",
+            "135 бет"
+          ],
+          "correctIndex": 0,
+          "explanation": "Есептеу: 42 − 28 = 14. Жауап: 14 бет.",
+          "subtopic": "Деректер ауқымы",
+          "learningObjective": "Ең үлкен және ең кіші мән айырмасын табу",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, Chapter 5 Key Terms (data summaries)",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-key-terms"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ауқым = деректердегі ең үлкен мән − ең кіші мән. 42 − 28 = 14. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-052",
+          "subjectId": "math-literacy",
+          "topicId": "data-analysis",
+          "practiceVariant": 3,
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бес күнде шешілген жаттығулар саны: 42, 28, 35, 30, 47. Осы деректердің медианасын тап.",
+          "answers": [
+            "30 жаттығу",
+            "42 жаттығу",
+            "35 жаттығу",
+            "36.4 жаттығу"
+          ],
+          "correctIndex": 2,
+          "explanation": "Есептеу: Реттелген қатар 28, 30, 35, 42, 47; ортасындағы мән 35. Жауап: 35 жаттығу.",
+          "subtopic": "Медиана",
+          "learningObjective": "Реттелген деректердің ортасындағы мәнді анықтау",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, Chapter 5 Key Terms",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-key-terms"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Медиана — өсу ретімен қойылған деректердегі ортаңғы мән. Реттелген қатар 28, 30, 35, 42, 47; ортасындағы мән 35. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-068",
+          "subjectId": "math-literacy",
+          "topicId": "data-analysis",
+          "practiceVariant": 4,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Оқушы төрт күнде 12, 15, 18, 20 беттен оқыды. Бір күндегі орташа оқылған бет санын тап.",
+          "answers": [
+            "65 бет",
+            "20 бет",
+            "16.25 бет",
+            "12 бет"
+          ],
+          "correctIndex": 2,
+          "explanation": "Есептеу: (12 + 15 + 18 + 20) / 4 = 16.25. Жауап: 16.25 бет.",
+          "subtopic": "Арифметикалық орта",
+          "learningObjective": "Деректер жиынының орташа мәнін есептеу",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.5 Averages and Probability",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-5-averages-and-probability"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Арифметикалық орта = мәндер қосындысы / мәндер саны. (12 + 15 + 18 + 20) / 4 = 16.25. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-070",
+          "subjectId": "math-literacy",
+          "topicId": "data-analysis",
+          "practiceVariant": 4,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Күнделікті оқылған бет сандары: 16, 11, 27, 19. Ең үлкен және ең кіші мәндердің айырмасын тап.",
+          "answers": [
+            "27 бет",
+            "16 бет",
+            "11 бет",
+            "73 бет"
+          ],
+          "correctIndex": 1,
+          "explanation": "Есептеу: 27 − 11 = 16. Жауап: 16 бет.",
+          "subtopic": "Деректер ауқымы",
+          "learningObjective": "Ең үлкен және ең кіші мән айырмасын табу",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, Chapter 5 Key Terms (data summaries)",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-key-terms"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ауқым = деректердегі ең үлкен мән − ең кіші мән. 27 − 11 = 16. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-088",
+          "subjectId": "math-literacy",
+          "topicId": "data-analysis",
+          "practiceVariant": 5,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Оқушы төрт күнде 14, 16, 18, 20 беттен оқыды. Бір күндегі орташа оқылған бет санын тап.",
+          "answers": [
+            "68 бет",
+            "20 бет",
+            "14 бет",
+            "17 бет"
+          ],
+          "correctIndex": 3,
+          "explanation": "Есептеу: (14 + 16 + 18 + 20) / 4 = 17. Жауап: 17 бет.",
+          "subtopic": "Арифметикалық орта",
+          "learningObjective": "Деректер жиынының орташа мәнін есептеу",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.5 Averages and Probability",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-5-averages-and-probability"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Арифметикалық орта = мәндер қосындысы / мәндер саны. (14 + 16 + 18 + 20) / 4 = 17. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-090",
+          "subjectId": "math-literacy",
+          "topicId": "data-analysis",
+          "practiceVariant": 5,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Күнделікті оқылған бет сандары: 45, 33, 52, 41. Ең үлкен және ең кіші мәндердің айырмасын тап.",
+          "answers": [
+            "52 бет",
+            "33 бет",
+            "19 бет",
+            "171 бет"
+          ],
+          "correctIndex": 2,
+          "explanation": "Есептеу: 52 − 33 = 19. Жауап: 19 бет.",
+          "subtopic": "Деректер ауқымы",
+          "learningObjective": "Ең үлкен және ең кіші мән айырмасын табу",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, Chapter 5 Key Terms (data summaries)",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-key-terms"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ауқым = деректердегі ең үлкен мән − ең кіші мән. 52 − 33 = 19. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        }
+      ]
+    },
+    {
+      "id": "geometry",
+      "title": "Геометрия",
+      "questions": [
+        {
+          "id": "math-literacy-source-009",
+          "subjectId": "math-literacy",
+          "topicId": "geometry",
+          "practiceVariant": 1,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ұзындығы 12 м, ені 7 м болатын оқу алаңының қоршау периметрі қанша?",
+          "answers": [
+            "84 м",
+            "19 м",
+            "38 м",
+            "31 м"
+          ],
+          "correctIndex": 2,
+          "explanation": "Есептеу: 2 × (12 + 7) = 38 м. Жауап: 38 м.",
+          "subtopic": "Тік төртбұрыш периметрі",
+          "learningObjective": "Тік төртбұрыштың периметрін табу",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 9.4 Use Properties of Rectangles, Triangles, and Trapezoids",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тік төртбұрыш периметрі P = 2 × (ұзындық + ен). 2 × (12 + 7) = 38 м. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-017",
+          "subjectId": "math-literacy",
+          "topicId": "geometry",
+          "practiceVariant": 1,
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Үшбұрышты панноның ауданы 81 см², табаны 18 см. Табанына түсірілген биіктігін тап.",
+          "answers": [
+            "9 см",
+            "4.5 см",
+            "162 см",
+            "0.22 см"
+          ],
+          "correctIndex": 0,
+          "explanation": "Есептеу: 2 × 81 / 18 = 9 см. Жауап: 9 см.",
+          "subtopic": "Үшбұрыштың белгісіз биіктігі",
+          "learningObjective": "Аудан формуласы арқылы биіктікті табу",
+          "officialSection": "Кеңістік пен форма",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 9.4 Use Properties of Rectangles, Triangles, and Trapezoids",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "S = b×h/2 болғандықтан h = 2S/b. 2 × 81 / 18 = 9 см. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-018",
+          "subjectId": "math-literacy",
+          "topicId": "geometry",
+          "practiceVariant": 1,
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Өлшемдері 8 см × 5 см × 3 см болатын қораптың көлемі қанша?",
+          "answers": [
+            "240 см³",
+            "120 см³",
+            "43 см³",
+            "16 см³"
+          ],
+          "correctIndex": 1,
+          "explanation": "Есептеу: 8 × 5 × 3 = 120 см³. Жауап: 120 см³.",
+          "subtopic": "Тікбұрышты параллелепипед көлемі",
+          "learningObjective": "Ұзындық, ен және биіктік арқылы көлемді табу",
+          "officialSection": "Кеңістік пен форма",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 9.6 Solve Geometry Applications: Volume and Surface Area",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тікбұрышты параллелепипед көлемі V = ұзындық × ен × биіктік. 8 × 5 × 3 = 120 см³. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-029",
+          "subjectId": "math-literacy",
+          "topicId": "geometry",
+          "practiceVariant": 2,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ұзындығы 15 м, ені 9 м болатын оқу алаңының қоршау периметрі қанша?",
+          "answers": [
+            "135 м",
+            "24 м",
+            "39 м",
+            "48 м"
+          ],
+          "correctIndex": 3,
+          "explanation": "Есептеу: 2 × (15 + 9) = 48 м. Жауап: 48 м.",
+          "subtopic": "Тік төртбұрыш периметрі",
+          "learningObjective": "Тік төртбұрыштың периметрін табу",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 9.4 Use Properties of Rectangles, Triangles, and Trapezoids",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тік төртбұрыш периметрі P = 2 × (ұзындық + ен). 2 × (15 + 9) = 48 м. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-036",
+          "subjectId": "math-literacy",
+          "topicId": "geometry",
+          "practiceVariant": 2,
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жәрмеңкеге арналған үшбұрышты жалаушаның табаны 14 см, оған түсірілген биіктігі 5 см. Ауданы қанша?",
+          "answers": [
+            "35 см²",
+            "70 см²",
+            "19 см²",
+            "9.5 см²"
+          ],
+          "correctIndex": 0,
+          "explanation": "Есептеу: 14 × 5 / 2 = 35 см². Жауап: 35 см².",
+          "subtopic": "Үшбұрыш ауданы",
+          "learningObjective": "Табан мен биіктік арқылы үшбұрыш ауданын есептеу",
+          "officialSection": "Кеңістік пен форма",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 9.4 Use Properties of Rectangles, Triangles, and Trapezoids",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Үшбұрыш ауданы S = табан × биіктік / 2. 14 × 5 / 2 = 35 см². Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-038",
+          "subjectId": "math-literacy",
+          "topicId": "geometry",
+          "practiceVariant": 2,
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Өлшемдері 9 см × 6 см × 4 см болатын қораптың көлемі қанша?",
+          "answers": [
+            "432 см³",
+            "58 см³",
+            "216 см³",
+            "19 см³"
+          ],
+          "correctIndex": 2,
+          "explanation": "Есептеу: 9 × 6 × 4 = 216 см³. Жауап: 216 см³.",
+          "subtopic": "Тікбұрышты параллелепипед көлемі",
+          "learningObjective": "Ұзындық, ен және биіктік арқылы көлемді табу",
+          "officialSection": "Кеңістік пен форма",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 9.6 Solve Geometry Applications: Volume and Surface Area",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тікбұрышты параллелепипед көлемі V = ұзындық × ен × биіктік. 9 × 6 × 4 = 216 см³. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-049",
+          "subjectId": "math-literacy",
+          "topicId": "geometry",
+          "practiceVariant": 3,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ұзындығы 18 м, ені 11 м болатын оқу алаңының қоршау периметрі қанша?",
+          "answers": [
+            "58 м",
+            "198 м",
+            "29 м",
+            "47 м"
+          ],
+          "correctIndex": 0,
+          "explanation": "Есептеу: 2 × (18 + 11) = 58 м. Жауап: 58 м.",
+          "subtopic": "Тік төртбұрыш периметрі",
+          "learningObjective": "Тік төртбұрыштың периметрін табу",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 9.4 Use Properties of Rectangles, Triangles, and Trapezoids",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тік төртбұрыш периметрі P = 2 × (ұзындық + ен). 2 × (18 + 11) = 58 м. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-054",
+          "subjectId": "math-literacy",
+          "topicId": "geometry",
+          "practiceVariant": 3,
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жәрмеңкеге арналған үшбұрышты жалаушаның табаны 18 см, оған түсірілген биіктігі 7 см. Ауданы қанша?",
+          "answers": [
+            "126 см²",
+            "63 см²",
+            "25 см²",
+            "12.5 см²"
+          ],
+          "correctIndex": 1,
+          "explanation": "Есептеу: 18 × 7 / 2 = 63 см². Жауап: 63 см².",
+          "subtopic": "Үшбұрыш ауданы",
+          "learningObjective": "Табан мен биіктік арқылы үшбұрыш ауданын есептеу",
+          "officialSection": "Кеңістік пен форма",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 9.4 Use Properties of Rectangles, Triangles, and Trapezoids",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Үшбұрыш ауданы S = табан × биіктік / 2. 18 × 7 / 2 = 63 см². Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-058",
+          "subjectId": "math-literacy",
+          "topicId": "geometry",
+          "practiceVariant": 3,
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Үшбұрышты панноның ауданы 156 см², табаны 24 см. Табанына түсірілген биіктігін тап.",
+          "answers": [
+            "6.5 см",
+            "312 см",
+            "13 см",
+            "0.15 см"
+          ],
+          "correctIndex": 2,
+          "explanation": "Есептеу: 2 × 156 / 24 = 13 см. Жауап: 13 см.",
+          "subtopic": "Үшбұрыштың белгісіз биіктігі",
+          "learningObjective": "Аудан формуласы арқылы биіктікті табу",
+          "officialSection": "Кеңістік пен форма",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 9.4 Use Properties of Rectangles, Triangles, and Trapezoids",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "S = b×h/2 болғандықтан h = 2S/b. 2 × 156 / 24 = 13 см. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-069",
+          "subjectId": "math-literacy",
+          "topicId": "geometry",
+          "practiceVariant": 4,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ұзындығы 21 м, ені 13 м болатын оқу алаңының қоршау периметрі қанша?",
+          "answers": [
+            "273 м",
+            "68 м",
+            "34 м",
+            "55 м"
+          ],
+          "correctIndex": 1,
+          "explanation": "Есептеу: 2 × (21 + 13) = 68 м. Жауап: 68 м.",
+          "subtopic": "Тік төртбұрыш периметрі",
+          "learningObjective": "Тік төртбұрыштың периметрін табу",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 9.4 Use Properties of Rectangles, Triangles, and Trapezoids",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тік төртбұрыш периметрі P = 2 × (ұзындық + ен). 2 × (21 + 13) = 68 м. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-072",
+          "subjectId": "math-literacy",
+          "topicId": "geometry",
+          "practiceVariant": 4,
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жәрмеңкеге арналған үшбұрышты жалаушаның табаны 22 см, оған түсірілген биіктігі 9 см. Ауданы қанша?",
+          "answers": [
+            "198 см²",
+            "31 см²",
+            "99 см²",
+            "15.5 см²"
+          ],
+          "correctIndex": 2,
+          "explanation": "Есептеу: 22 × 9 / 2 = 99 см². Жауап: 99 см².",
+          "subtopic": "Үшбұрыш ауданы",
+          "learningObjective": "Табан мен биіктік арқылы үшбұрыш ауданын есептеу",
+          "officialSection": "Кеңістік пен форма",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 9.4 Use Properties of Rectangles, Triangles, and Trapezoids",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Үшбұрыш ауданы S = табан × биіктік / 2. 22 × 9 / 2 = 99 см². Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-078",
+          "subjectId": "math-literacy",
+          "topicId": "geometry",
+          "practiceVariant": 4,
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Үшбұрышты панноның ауданы 42 см², табаны 12 см. Табанына түсірілген биіктігін тап.",
+          "answers": [
+            "3.5 см",
+            "84 см",
+            "0.29 см",
+            "7 см"
+          ],
+          "correctIndex": 3,
+          "explanation": "Есептеу: 2 × 42 / 12 = 7 см. Жауап: 7 см.",
+          "subtopic": "Үшбұрыштың белгісіз биіктігі",
+          "learningObjective": "Аудан формуласы арқылы биіктікті табу",
+          "officialSection": "Кеңістік пен форма",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 9.4 Use Properties of Rectangles, Triangles, and Trapezoids",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "S = b×h/2 болғандықтан h = 2S/b. 2 × 42 / 12 = 7 см. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-079",
+          "subjectId": "math-literacy",
+          "topicId": "geometry",
+          "practiceVariant": 4,
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Өлшемдері 12 см × 5 см × 4 см болатын қораптың көлемі қанша?",
+          "answers": [
+            "240 см³",
+            "480 см³",
+            "64 см³",
+            "21 см³"
+          ],
+          "correctIndex": 0,
+          "explanation": "Есептеу: 12 × 5 × 4 = 240 см³. Жауап: 240 см³.",
+          "subtopic": "Тікбұрышты параллелепипед көлемі",
+          "learningObjective": "Ұзындық, ен және биіктік арқылы көлемді табу",
+          "officialSection": "Кеңістік пен форма",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 9.6 Solve Geometry Applications: Volume and Surface Area",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тікбұрышты параллелепипед көлемі V = ұзындық × ен × биіктік. 12 × 5 × 4 = 240 см³. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-089",
+          "subjectId": "math-literacy",
+          "topicId": "geometry",
+          "practiceVariant": 5,
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ұзындығы 8 м, ені 5 м болатын оқу алаңының қоршау периметрі қанша?",
+          "answers": [
+            "40 м",
+            "13 м",
+            "26 м",
+            "21 м"
+          ],
+          "correctIndex": 2,
+          "explanation": "Есептеу: 2 × (8 + 5) = 26 м. Жауап: 26 м.",
+          "subtopic": "Тік төртбұрыш периметрі",
+          "learningObjective": "Тік төртбұрыштың периметрін табу",
+          "officialSection": "Сандық талқылау",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 9.4 Use Properties of Rectangles, Triangles, and Trapezoids",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тік төртбұрыш периметрі P = 2 × (ұзындық + ен). 2 × (8 + 5) = 26 м. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-098",
+          "subjectId": "math-literacy",
+          "topicId": "geometry",
+          "practiceVariant": 5,
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Үшбұрышты панноның ауданы 60 см², табаны 15 см. Табанына түсірілген биіктігін тап.",
+          "answers": [
+            "8 см",
+            "4 см",
+            "120 см",
+            "0.25 см"
+          ],
+          "correctIndex": 0,
+          "explanation": "Есептеу: 2 × 60 / 15 = 8 см. Жауап: 8 см.",
+          "subtopic": "Үшбұрыштың белгісіз биіктігі",
+          "learningObjective": "Аудан формуласы арқылы биіктікті табу",
+          "officialSection": "Кеңістік пен форма",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 9.4 Use Properties of Rectangles, Triangles, and Trapezoids",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "S = b×h/2 болғандықтан h = 2S/b. 2 × 60 / 15 = 8 см. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-099",
+          "subjectId": "math-literacy",
+          "topicId": "geometry",
+          "practiceVariant": 5,
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Өлшемдері 14 см × 6 см × 5 см болатын қораптың көлемі қанша?",
+          "answers": [
+            "840 см³",
+            "420 см³",
+            "89 см³",
+            "25 см³"
+          ],
+          "correctIndex": 1,
+          "explanation": "Есептеу: 14 × 6 × 5 = 420 см³. Жауап: 420 см³.",
+          "subtopic": "Тікбұрышты параллелепипед көлемі",
+          "learningObjective": "Ұзындық, ен және биіктік арқылы көлемді табу",
+          "officialSection": "Кеңістік пен форма",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 9.6 Solve Geometry Applications: Volume and Surface Area",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тікбұрышты параллелепипед көлемі V = ұзындық × ен × биіктік. 14 × 6 × 5 = 420 см³. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        }
+      ]
+    },
+    {
+      "id": "algebra",
+      "title": "Теңдеу және тәуелділік",
+      "questions": [
+        {
+          "id": "math-literacy-source-019",
+          "subjectId": "math-literacy",
+          "topicId": "algebra",
+          "practiceVariant": 1,
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Кітап жеткізу қызметі 650 ₸ тұрақты ақы және әр кітап үшін 220 ₸ алады. Тапсырысқа 2410 ₸ төленсе, неше кітап жеткізілді?",
+          "answers": [
+            "9 кітап",
+            "7 кітап",
+            "8 кітап",
+            "10 кітап"
+          ],
+          "correctIndex": 2,
+          "explanation": "Есептеу: 650 + 220n = 2410; n = (2410−650)/220 = 8. Жауап: 8 кітап.",
+          "subtopic": "Сызықтық тәуелділік",
+          "learningObjective": "Тұрақты және бірлік төлемнен теңдеу құрып шешу",
+          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, Chapter 8: Solving Linear Equations",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/8-1-solve-equations-using-the-subtraction-and-addition-properties-of-equality"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тұрақты төлем + бірлік баға × саны = жалпы төлем; теңдеуді кері амалмен шешеді. 650 + 220n = 2410; n = (2410−650)/220 = 8. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-039",
+          "subjectId": "math-literacy",
+          "topicId": "algebra",
+          "practiceVariant": 2,
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Кітап жеткізу қызметі 720 ₸ тұрақты ақы және әр кітап үшін 240 ₸ алады. Тапсырысқа 2880 ₸ төленсе, неше кітап жеткізілді?",
+          "answers": [
+            "10 кітап",
+            "8 кітап",
+            "11 кітап",
+            "9 кітап"
+          ],
+          "correctIndex": 3,
+          "explanation": "Есептеу: 720 + 240n = 2880; n = (2880−720)/240 = 9. Жауап: 9 кітап.",
+          "subtopic": "Сызықтық тәуелділік",
+          "learningObjective": "Тұрақты және бірлік төлемнен теңдеу құрып шешу",
+          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, Chapter 8: Solving Linear Equations",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/8-1-solve-equations-using-the-subtraction-and-addition-properties-of-equality"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тұрақты төлем + бірлік баға × саны = жалпы төлем; теңдеуді кері амалмен шешеді. 720 + 240n = 2880; n = (2880−720)/240 = 9. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-059",
+          "subjectId": "math-literacy",
+          "topicId": "algebra",
+          "practiceVariant": 3,
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Кітап жеткізу қызметі 300 ₸ тұрақты ақы және әр кітап үшін 120 ₸ алады. Тапсырысқа 900 ₸ төленсе, неше кітап жеткізілді?",
+          "answers": [
+            "5 кітап",
+            "6 кітап",
+            "4 кітап",
+            "7 кітап"
+          ],
+          "correctIndex": 0,
+          "explanation": "Есептеу: 300 + 120n = 900; n = (900−300)/120 = 5. Жауап: 5 кітап.",
+          "subtopic": "Сызықтық тәуелділік",
+          "learningObjective": "Тұрақты және бірлік төлемнен теңдеу құрып шешу",
+          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, Chapter 8: Solving Linear Equations",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/8-1-solve-equations-using-the-subtraction-and-addition-properties-of-equality"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тұрақты төлем + бірлік баға × саны = жалпы төлем; теңдеуді кері амалмен шешеді. 300 + 120n = 900; n = (900−300)/120 = 5. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-100",
+          "subjectId": "math-literacy",
+          "topicId": "algebra",
+          "practiceVariant": 5,
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Кітап жеткізу қызметі 500 ₸ тұрақты ақы және әр кітап үшін 180 ₸ алады. Тапсырысқа 1760 ₸ төленсе, неше кітап жеткізілді?",
+          "answers": [
+            "8 кітап",
+            "6 кітап",
+            "7 кітап",
+            "9 кітап"
+          ],
+          "correctIndex": 2,
+          "explanation": "Есептеу: 500 + 180n = 1760; n = (1760−500)/180 = 7. Жауап: 7 кітап.",
+          "subtopic": "Сызықтық тәуелділік",
+          "learningObjective": "Тұрақты және бірлік төлемнен теңдеу құрып шешу",
+          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, Chapter 8: Solving Linear Equations",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/8-1-solve-equations-using-the-subtraction-and-addition-properties-of-equality"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тұрақты төлем + бірлік баға × саны = жалпы төлем; теңдеуді кері амалмен шешеді. 500 + 180n = 1760; n = (1760−500)/180 = 7. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        }
+      ]
+    },
+    {
+      "id": "unit-rates",
+      "title": "Қатынас және бірлік баға",
+      "questions": [
+        {
+          "id": "math-literacy-source-035",
+          "subjectId": "math-literacy",
+          "topicId": "unit-rates",
+          "practiceVariant": 2,
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай дәптер қаптамасының бір дәптерге шаққандағы бағасы төмен: 5 данасы 925 ₸ тұратын қаптама ма, әлде 6 данасы 1080 ₸ тұратын қаптама ма?",
+          "answers": [
+            "1-қаптама",
+            "Екеуінің бірлік бағасы бірдей",
+            "2-қаптама",
+            "Мәлімет жеткіліксіз"
+          ],
+          "correctIndex": 2,
+          "explanation": "Есептеу: 925/5=185 ₸/дана; 1080/6=180 ₸/дана; төмен бірлік баға: 2-қаптама. Жауап: 2-қаптама.",
+          "subtopic": "Бірлік баға",
+          "learningObjective": "Әртүрлі қаптаманың бірлік бағасын салыстыру",
+          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.6 Ratios and Rate",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бірлік баға = жалпы баға / зат саны. 925/5=185 ₸/дана; 1080/6=180 ₸/дана; төмен бірлік баға: 2-қаптама. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-053",
+          "subjectId": "math-literacy",
+          "topicId": "unit-rates",
+          "practiceVariant": 3,
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай дәптер қаптамасының бір дәптерге шаққандағы бағасы төмен: 6 данасы 900 ₸ тұратын қаптама ма, әлде 8 данасы 1120 ₸ тұратын қаптама ма?",
+          "answers": [
+            "1-қаптама",
+            "Екеуінің бірлік бағасы бірдей",
+            "Мәлімет жеткіліксіз",
+            "2-қаптама"
+          ],
+          "correctIndex": 3,
+          "explanation": "Есептеу: 900/6=150 ₸/дана; 1120/8=140 ₸/дана; төмен бірлік баға: 2-қаптама. Жауап: 2-қаптама.",
+          "subtopic": "Бірлік баға",
+          "learningObjective": "Әртүрлі қаптаманың бірлік бағасын салыстыру",
+          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.6 Ratios and Rate",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бірлік баға = жалпы баға / зат саны. 900/6=150 ₸/дана; 1120/8=140 ₸/дана; төмен бірлік баға: 2-қаптама. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        },
+        {
+          "id": "math-literacy-source-071",
+          "subjectId": "math-literacy",
+          "topicId": "unit-rates",
+          "practiceVariant": 4,
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай дәптер қаптамасының бір дәптерге шаққандағы бағасы төмен: 4 данасы 680 ₸ тұратын қаптама ма, әлде 5 данасы 800 ₸ тұратын қаптама ма?",
+          "answers": [
+            "2-қаптама",
+            "1-қаптама",
+            "Екеуінің бірлік бағасы бірдей",
+            "Мәлімет жеткіліксіз"
+          ],
+          "correctIndex": 0,
+          "explanation": "Есептеу: 680/4=170 ₸/дана; 800/5=160 ₸/дана; төмен бірлік баға: 2-қаптама. Жауап: 2-қаптама.",
+          "subtopic": "Бірлік баға",
+          "learningObjective": "Әртүрлі қаптаманың бірлік бағасын салыстыру",
+          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "author": "DAIYN авторлық тапсырмасы (AI көмегімен құрастырылды)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, 5.6 Ratios and Rate",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бірлік баға = жалпы баға / зат саны. 680/4=170 ₸/дана; 800/5=160 ₸/дана; төмен бірлік баға: 2-қаптама. Есеп нәтижесі қайта есептеліп, дереккөздегі ережемен салыстырылды."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "Түпнұсқа сұрақ; тарату құқығын редакциялау қажет",
+          "maxPoints": 1
+        }
+      ]
+    }
+  ]
+}

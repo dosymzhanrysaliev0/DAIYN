@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "subjectId": "chemistry",
+  "subject": "Химия",
+  "topics": [
+    {
+      "id": "chemical-formulas",
+      "title": "Химиялық формулалар",
+      "questions": [
+        {
+          "id": "chemistry-chemical-formulas-01",
+          "subjectId": "chemistry",
+          "topicId": "chemical-formulas",
+          "difficulty": "easy",
+          "prompt": "Судың химиялық формуласы қандай?",
+          "answers": [
+            "CO₂",
+            "H₂O",
+            "O₂",
+            "NaCl"
+          ],
+          "correctIndex": 1,
+          "explanation": "Су молекуласы екі сутек және бір оттек атомынан тұрады: H₂O.",
+          "reviewStatus": "draft",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "Анықталмаған — мазмұн сараптамасын қажет етеді",
+          "source": {
+            "type": "unverified-demo",
+            "reference": "Сыртқы дереккөз бен нақты автор әлі тіркелмеген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "atomic-structure",
+      "title": "Атом құрылысы",
+      "questions": [
+        {
+          "id": "chemistry-atomic-structure-01",
+          "subjectId": "chemistry",
+          "topicId": "atomic-structure",
+          "difficulty": "easy",
+          "prompt": "Бейтарап атомда протон саны электрон санына қатысты қандай?",
+          "answers": [
+            "Екі есе көп",
+            "Тең",
+            "Әрдайым аз",
+            "Байланысы жоқ"
+          ],
+          "correctIndex": 1,
+          "explanation": "Электрлік бейтарап атомда оң зарядты протондар саны теріс зарядты электрондар санына тең.",
+          "reviewStatus": "draft",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "Анықталмаған — мазмұн сараптамасын қажет етеді",
+          "source": {
+            "type": "unverified-demo",
+            "reference": "Сыртқы дереккөз бен нақты автор әлі тіркелмеген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "salts",
+      "title": "Тұздар",
+      "questions": [
+        {
+          "id": "chemistry-salts-01",
+          "subjectId": "chemistry",
+          "topicId": "salts",
+          "difficulty": "easy",
+          "prompt": "Ас тұзының формуласы қайсы?",
+          "answers": [
+            "NaCl",
+            "HCl",
+            "KOH",
+            "CaCO₃"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ас тұзы — натрий хлориді, формуласы NaCl.",
+          "reviewStatus": "draft",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "Анықталмаған — мазмұн сараптамасын қажет етеді",
+          "source": {
+            "type": "unverified-demo",
+            "reference": "Сыртқы дереккөз бен нақты автор әлі тіркелмеген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved"
+        }
+      ]
+    }
+  ]
+}

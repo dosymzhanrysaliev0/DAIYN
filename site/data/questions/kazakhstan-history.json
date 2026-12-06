@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "subjectId": "kazakhstan-history",
+  "subject": "Қазақстан тарихы",
+  "topics": [
+    {
+      "id": "kazakh-khanate",
+      "title": "Қазақ хандығы",
+      "questions": [
+        {
+          "id": "kazakhstan-history-kazakh-khanate-01",
+          "subjectId": "kazakhstan-history",
+          "topicId": "kazakh-khanate",
+          "difficulty": "easy",
+          "prompt": "Қазақ хандығының негізін қалаған хандарды белгіле.",
+          "answers": [
+            "Керей мен Жәнібек",
+            "Абылай мен Әбілқайыр",
+            "Қасым мен Хақназар",
+            "Тәуке мен Есім"
+          ],
+          "correctIndex": 0,
+          "explanation": "Қазақ хандығының негізін Керей мен Жәнібек хандар қалады.",
+          "reviewStatus": "draft",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "Анықталмаған — мазмұн сараптамасын қажет етеді",
+          "source": {
+            "type": "unverified-demo",
+            "reference": "Сыртқы дереккөз бен нақты автор әлі тіркелмеген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "modern-state",
+      "title": "Қазіргі Қазақстан",
+      "questions": [
+        {
+          "id": "kazakhstan-history-modern-state-01",
+          "subjectId": "kazakhstan-history",
+          "topicId": "modern-state",
+          "difficulty": "easy",
+          "prompt": "Қазақстан Республикасының қазіргі Конституциясы қай жылы қабылданды?",
+          "answers": [
+            "1991 жылы",
+            "1993 жылы",
+            "1995 жылы",
+            "1998 жылы"
+          ],
+          "correctIndex": 2,
+          "explanation": "Қазақстан Республикасының қазіргі Конституциясы 1995 жылы қабылданды.",
+          "reviewStatus": "draft",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "Анықталмаған — мазмұн сараптамасын қажет етеді",
+          "source": {
+            "type": "unverified-demo",
+            "reference": "Сыртқы дереккөз бен нақты автор әлі тіркелмеген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "archaeology",
+      "title": "Археология мұрасы",
+      "questions": [
+        {
+          "id": "kazakhstan-history-archaeology-01",
+          "subjectId": "kazakhstan-history",
+          "topicId": "archaeology",
+          "difficulty": "easy",
+          "prompt": "«Алтын адам» табылған Есік қорғаны қай өңірде орналасқан?",
+          "answers": [
+            "Алматы облысында",
+            "Ақмола облысында",
+            "Атырау облысында",
+            "Қостанай облысында"
+          ],
+          "correctIndex": 0,
+          "explanation": "Есік қорғаны Алматы облысындағы Есік қаласының маңында орналасқан.",
+          "reviewStatus": "draft",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "Анықталмаған — мазмұн сараптамасын қажет етеді",
+          "source": {
+            "type": "unverified-demo",
+            "reference": "Сыртқы дереккөз бен нақты автор әлі тіркелмеген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "historical-law",
+      "title": "Тарихи заңдар",
+      "questions": [
+        {
+          "id": "kazakhstan-history-historical-law-01",
+          "subjectId": "kazakhstan-history",
+          "topicId": "historical-law",
+          "difficulty": "medium",
+          "prompt": "«Жеті жарғы» заңдар жинағы қай ханның тұсында жүйеленді?",
+          "answers": [
+            "Қасым хан",
+            "Есім хан",
+            "Тәуке хан",
+            "Абылай хан"
+          ],
+          "correctIndex": 2,
+          "explanation": "Тәуке хан тұсында «Жеті жарғы» заңдар жинағы жүйеленді.",
+          "reviewStatus": "draft",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "Анықталмаған — мазмұн сараптамасын қажет етеді",
+          "source": {
+            "type": "unverified-demo",
+            "reference": "Сыртқы дереккөз бен нақты автор әлі тіркелмеген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved"
+        }
+      ]
+    }
+  ]
+}

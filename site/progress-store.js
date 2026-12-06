@@ -1,0 +1,205 @@
+import { scoreTest } from "./core.js";
+
+const DATABASE = "daiyn-ubt-progress";
+const DATABASE_VERSION = 1;
+const STORE_NAME = "records";
+const STATE_KEY = "student-state";
+const LEGACY_KEY = "daiyn-ubt-progress-v1";
+const MAX_IMPORT_BYTES = 5_000_000;
+const MAX_TASKS = 200;
+const REPORT_ERROR_TYPES = new Set(["answer-key", "question-wording", "answer-options", "explanation", "other"]);
+
+export function emptyProgress() {
+  return { schemaVersion: 2, attempts: [], checks: {}, tasks: [], minutesByDate: {}, readMaterials: [], reports: [], activeTest: null, latestResult: null };
+}
+
+export function normalizeProgress(value) { return cleanProgress(value); }
+
+function cleanProgress(value) {
+  const empty = emptyProgress();
+  if (!value || typeof value !== "object" || Array.isArray(value)) return empty;
+  const attempts = Array.isArray(value.attempts) ? value.attempts.filter(isValidAttempt).map((item) => ({ id: item.id, title: item.title, date: item.date, correct: item.correct, partial: item.partial || 0, points: item.points || 0, maxPoints: item.maxPoints || item.total, percent: item.percent, total: item.total, elapsedMinutes: item.elapsedMinutes || 0, bySubject: cleanStats(item.bySubject), byTopic: cleanStats(item.byTopic) })) : [];
+  const tasks = Array.isArray(value.tasks) ? value.tasks.slice(0, MAX_TASKS).filter(isValidTask).map((item) => ({ id: item.id, date: item.date, subject: item.subject, minutes: item.minutes, done: item.done })) : [];
+  const checks = isRecord(value.checks) ? Object.fromEntries(Object.entries(value.checks).slice(0, 500).filter(([, flag]) => typeof flag === "boolean")) : {};
+  const minutesByDate = isRecord(value.minutesByDate) ? Object.fromEntries(Object.entries(value.minutesByDate).slice(0, 400).filter(([date, minutes]) => isDateKey(date) && Number.isFinite(minutes) && minutes >= 0 && minutes <= 1440)) : {};
+  const readMaterials = Array.isArray(value.readMaterials) ? [...new Set(value.readMaterials.filter((item) => typeof item === "string" && item.length <= 100))].slice(0, 200) : [];
+  const reports = Array.isArray(value.reports) ? value.reports.filter((item) => isRecord(item) && typeof item.id === "string" && item.id.length <= 120 && typeof item.type === "string" && item.type.length <= 60 && typeof item.reportedAt === "string").slice(-500).map((item) => ({ id: item.id, type: item.type, reportedAt: item.reportedAt.slice(0, 40), questionId: typeof item.questionId === "string" ? item.questionId.slice(0, 120) : undefined, version: Number.isInteger(item.version) && item.version > 0 ? item.version : undefined, topicId: typeof item.topicId === "string" ? item.topicId.slice(0, 120) : undefined, errorType: REPORT_ERROR_TYPES.has(item.errorType) ? item.errorType : undefined, description: typeof item.description === "string" ? item.description.slice(0, 500) : undefined })) : [];
+  const activeTest = sanitizeTest(value.activeTest, false);
+  const latestResult = sanitizeTest(value.latestResult, true);
+  return { schemaVersion: 2, attempts, checks, tasks, minutesByDate, readMaterials, reports, activeTest, latestResult };
+}
+
+function isRecord(value) { return Boolean(value) && typeof value === "object" && !Array.isArray(value); }
+function isDateKey(value) {
+  if (typeof value !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
+  const date = new Date(`${value}T12:00:00Z`);
+  return !Number.isNaN(date.valueOf()) && date.toISOString().slice(0, 10) === value;
+}
+function isSafeId(value) { return typeof value === "string" && value.length <= 120 && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(value); }
+function isValidAttempt(item) { return isRecord(item) && isSafeId(item.id) && typeof item.title === "string" && item.title.length <= 200 && isDateKey(item.date) && Number.isInteger(item.correct) && item.correct >= 0 && Number.isInteger(item.total) && item.total > 0 && item.total <= 120 && Number.isFinite(item.percent) && item.percent >= 0 && item.percent <= 100; }
+function isValidTask(item) { return isRecord(item) && isSafeId(item.id) && isDateKey(item.date) && typeof item.subject === "string" && item.subject.length <= 160 && Number.isInteger(item.minutes) && item.minutes > 0 && item.minutes <= 360 && typeof item.done === "boolean"; }
+function cleanStats(items) { return Array.isArray(items) ? items.filter((item) => isRecord(item) && typeof item.subject === "string" && item.subject.length <= 160 && Number.isFinite(item.points) && Number.isFinite(item.maxPoints) && item.maxPoints > 0).slice(0, 120).map((item) => ({ subject: item.subject, subjectId: typeof item.subjectId === "string" ? item.subjectId.slice(0, 120) : "", topic: typeof item.topic === "string" ? item.topic.slice(0, 200) : "", topicId: typeof item.topicId === "string" ? item.topicId.slice(0, 120) : "", points: item.points, maxPoints: item.maxPoints, correct: Number(item.correct) || 0, partial: Number(item.partial) || 0, incorrect: Number(item.incorrect) || 0, unanswered: Number(item.unanswered) || 0, total: Number(item.total) || 0 })) : []; }
+function sanitizeTest(test, requireFinished) {
+  if (!isRecord(test) || !Array.isArray(test.questions) || !test.questions.length || test.questions.length > 120) return null;
+  if (typeof test.title !== "string" || test.title.length > 200 || !Number.isFinite(test.startedAt) || !Number.isFinite(test.endsAt) || Math.abs(test.startedAt) > 8.64e15 || Math.abs(test.endsAt) > 8.64e15 || !["combo", "single", "single-demo", "subject-practice", "full-exam", "review"].includes(test.mode) || (requireFinished && test.finished !== true)) return null;
+  const allowedTypes = new Set(["single-choice", "context-single-choice", "multiple-select", "matching"]);
+  const questions = [];
+  for (const input of test.questions) {
+    if (!isRecord(input) || !isSafeId(input.id) || typeof input.prompt !== "string" || input.prompt.length > 5000 || !allowedTypes.has(input.questionType) || !isSafeId(input.subjectId) || typeof input.subject !== "string" || input.subject.length > 160) return null;
+    const question = { id: input.id, subjectId: input.subjectId, subject: input.subject, topicId: typeof input.topicId === "string" ? input.topicId.slice(0, 120) : "untagged", topicTitle: typeof input.topicTitle === "string" ? input.topicTitle.slice(0, 200) : "Тақырып", difficulty: ["easy", "medium", "hard"].includes(input.difficulty) ? input.difficulty : "medium", questionType: input.questionType, prompt: input.prompt, maxPoints: Number.isInteger(input.maxPoints) && input.maxPoints >= 1 && input.maxPoints <= 10 ? input.maxPoints : 1 };
+    if (typeof input.context === "string") question.context = input.context.slice(0, 12000);
+    if (typeof input.explanation === "string") question.explanation = input.explanation.slice(0, 5000);
+    if (input.media && typeof input.media.src === "string" && /^\.\/media\/[a-zA-Z0-9_./-]+\.(svg|png|webp|avif)$/.test(input.media.src) && typeof input.media.alt === "string") question.media = { src: input.media.src, alt: input.media.alt.slice(0, 500) };
+    if (["single-choice", "context-single-choice", "multiple-select"].includes(input.questionType)) {
+      if (!Array.isArray(input.answers) || input.answers.length < 2 || input.answers.length > 12 || input.answers.some((answer) => typeof answer !== "string" || answer.length > 1000)) return null;
+      question.answers = input.answers;
+    }
+    if (["single-choice", "context-single-choice"].includes(input.questionType)) {
+      if (!Number.isInteger(input.correctIndex) || input.correctIndex < 0 || input.correctIndex >= question.answers.length) return null;
+      question.correctIndex = input.correctIndex;
+    }
+    if (input.questionType === "multiple-select") {
+      if (!Array.isArray(input.correctIndices) || !input.correctIndices.length || input.correctIndices.some((index) => !Number.isInteger(index) || index < 0 || index >= question.answers.length)) return null;
+      question.correctIndices = input.correctIndices;
+    }
+    if (input.questionType === "matching") {
+      if (!Array.isArray(input.pairs) || input.pairs.length < 1 || input.pairs.length > 12 || input.pairs.some((pair) => !isRecord(pair) || typeof pair.leftId !== "string" || typeof pair.rightId !== "string" || typeof pair.left !== "string" || typeof pair.right !== "string")) return null;
+      question.pairs = input.pairs.map((pair) => ({ leftId: pair.leftId, rightId: pair.rightId, left: pair.left.slice(0, 1000), right: pair.right.slice(0, 1000) }));
+      question.matchOptions = Array.isArray(input.matchOptions) ? input.matchOptions.filter((item) => isRecord(item) && typeof item.id === "string" && typeof item.text === "string").slice(0, 12).map((item) => ({ id: item.id, text: item.text.slice(0, 1000) })) : [];
+    }
+    questions.push(question);
+  }
+  const answers = {};
+  if (isRecord(test.answers)) {
+    for (const [key, response] of Object.entries(test.answers).slice(0, questions.length)) {
+      const index = Number(key);
+      if (!Number.isInteger(index) || index < 0 || index >= questions.length) continue;
+      const question = questions[index];
+      if (["single-choice", "context-single-choice"].includes(question.questionType) && Number.isInteger(response) && response >= 0 && response < question.answers.length) answers[index] = response;
+      else if (question.questionType === "multiple-select" && Array.isArray(response) && response.every((choice) => Number.isInteger(choice) && choice >= 0 && choice < question.answers.length)) answers[index] = [...new Set(response)];
+      else if (question.questionType === "matching" && isRecord(response)) {
+        const pairIds = new Set(question.pairs.map((pair) => pair.leftId));
+        const optionIds = new Set(question.pairs.map((pair) => pair.rightId));
+        answers[index] = Object.fromEntries(Object.entries(response).filter(([left, right]) => pairIds.has(left) && optionIds.has(right)));
+      }
+    }
+  }
+  const finished = test.finished === true;
+  const scoring = finished ? scoreTest(questions, answers) : null;
+  if (requireFinished && !scoring) return null;
+  const safe = { mode: test.mode, title: test.title, subjectIds: [...new Set(questions.map((question) => question.subjectId))], subjects: [...new Set(questions.map((question) => question.subject))], profileSubjectIds: Array.isArray(test.profileSubjectIds) ? test.profileSubjectIds.filter((id) => typeof id === "string").slice(0, 2) : [], questions, answers, lastBySubject: isRecord(test.lastBySubject) ? Object.fromEntries(Object.entries(test.lastBySubject).filter(([id, index]) => questions.some((question) => question.subjectId === id) && Number.isInteger(index) && index >= 0 && index < questions.length)) : {}, index: Number.isInteger(test.index) && test.index >= 0 && test.index < questions.length ? test.index : 0, startedAt: test.startedAt, endsAt: test.endsAt, finished };
+  if (finished) Object.assign(safe, { scoring, correct: scoring.correct, partial: scoring.partial, points: scoring.points, maxPoints: scoring.maxPoints, percent: scoring.percent, total: questions.length, date: isDateKey(test.date) ? test.date : new Date(test.startedAt).toISOString().slice(0, 10), elapsedMinutes: Number.isInteger(test.elapsedMinutes) && test.elapsedMinutes >= 0 && test.elapsedMinutes < 100000 ? test.elapsedMinutes : 0, bySubject: scoring.bySubject, byTopic: scoring.byTopic });
+  return safe;
+}
+
+function requestResult(request) {
+  return new Promise((resolve, reject) => {
+    request.onsuccess = () => resolve(request.result);
+    request.onerror = () => reject(request.error || new Error("IndexedDB request failed"));
+  });
+}
+
+function openDatabase() {
+  return new Promise((resolve, reject) => {
+    if (!globalThis.indexedDB) return reject(new Error("IndexedDB unavailable"));
+    const request = indexedDB.open(DATABASE, DATABASE_VERSION);
+    request.onupgradeneeded = () => {
+      const db = request.result;
+      if (!db.objectStoreNames.contains(STORE_NAME)) db.createObjectStore(STORE_NAME, { keyPath: "id" });
+    };
+    request.onsuccess = () => resolve(request.result);
+    request.onerror = () => reject(request.error || new Error("IndexedDB open failed"));
+  });
+}
+
+async function idbRead() {
+  const db = await openDatabase();
+  try {
+    const tx = db.transaction(STORE_NAME, "readonly");
+    const record = await requestResult(tx.objectStore(STORE_NAME).get(STATE_KEY));
+    return record?.value ? cleanProgress(record.value) : null;
+  } finally { db.close(); }
+}
+
+async function idbWrite(value) {
+  const db = await openDatabase();
+  try {
+    const tx = db.transaction(STORE_NAME, "readwrite");
+    const request = tx.objectStore(STORE_NAME).put({ id: STATE_KEY, value: cleanProgress(value) });
+    await requestResult(request);
+    await new Promise((resolve, reject) => { tx.oncomplete = resolve; tx.onerror = () => reject(tx.error); tx.onabort = () => reject(tx.error); });
+    return true;
+  } finally { db.close(); }
+}
+
+export async function loadSavedProgress() {
+  try {
+    const saved = await idbRead();
+    if (saved) return saved;
+    const legacyText = localStorage.getItem(LEGACY_KEY);
+    if (legacyText) {
+      const migrated = cleanProgress(JSON.parse(legacyText));
+      await idbWrite(migrated);
+      localStorage.removeItem(LEGACY_KEY);
+      return migrated;
+    }
+    return emptyProgress();
+  } catch {
+    try {
+      const text = localStorage.getItem(LEGACY_KEY);
+      return text ? cleanProgress(JSON.parse(text)) : emptyProgress();
+    } catch { return emptyProgress(); }
+  }
+}
+
+export async function saveSavedProgress(value) {
+  const safe = cleanProgress(value);
+  try { return await idbWrite(safe); }
+  catch {
+    try { localStorage.setItem(LEGACY_KEY, JSON.stringify(safe)); return true; }
+    catch { return false; }
+  }
+}
+
+export async function exportSavedProgress() {
+  return { format: "daiyn-ubt-progress", schemaVersion: 2, exportedAt: new Date().toISOString(), data: cleanProgress(await loadSavedProgress()) };
+}
+
+export async function importSavedProgress(input) {
+  let parsed = input;
+  if (typeof input === "string") {
+    if (new Blob([input]).size > MAX_IMPORT_BYTES) throw new RangeError("Файл 5 МБ-тан үлкен.");
+    parsed = JSON.parse(input);
+  }
+  if (!isRecord(parsed) || parsed.format !== "daiyn-ubt-progress" || ![1, 2].includes(parsed.schemaVersion) || !isRecord(parsed.data)) throw new TypeError("Бұл файл Дайын деректерінің танылатын көшірмесі емес.");
+  const incoming = cleanProgress(parsed.data);
+  const existing = await loadSavedProgress();
+  const mergeById = (left, right) => [...new Map([...left, ...right].filter((item) => typeof item.id === "string").map((item) => [item.id, item])).values()];
+  const merged = cleanProgress({
+    ...existing,
+    attempts: mergeById(existing.attempts, incoming.attempts),
+    tasks: [...new Map([...existing.tasks, ...incoming.tasks].filter((item) => typeof item.id === "string").map((item) => [item.id, item])).values()].slice(0, MAX_TASKS),
+    checks: { ...existing.checks, ...incoming.checks },
+    minutesByDate: Object.fromEntries([...new Set([...Object.keys(existing.minutesByDate), ...Object.keys(incoming.minutesByDate)])].map((date) => [date, Math.max(existing.minutesByDate[date] || 0, incoming.minutesByDate[date] || 0)])),
+    readMaterials: [...new Set([...existing.readMaterials, ...incoming.readMaterials])],
+    reports: [...existing.reports, ...incoming.reports].slice(-500),
+    activeTest: incoming.activeTest || existing.activeTest,
+    latestResult: incoming.latestResult || existing.latestResult,
+  });
+  if (!await saveSavedProgress(merged)) throw new Error("Құрылғыға сақтау мүмкін болмады.");
+  return merged;
+}
+
+export async function clearSavedProgress() {
+  let fallbackCleared = false;
+  try { localStorage.removeItem(LEGACY_KEY); fallbackCleared = true; } catch { /* storage may be disabled */ }
+  try {
+    const db = await openDatabase();
+    try {
+      const tx = db.transaction(STORE_NAME, "readwrite");
+      tx.objectStore(STORE_NAME).delete(STATE_KEY);
+      await new Promise((resolve, reject) => { tx.oncomplete = resolve; tx.onerror = () => reject(tx.error); tx.onabort = () => reject(tx.error); });
+    } finally { db.close(); }
+    return true;
+  } catch { return fallbackCleared; }
+}

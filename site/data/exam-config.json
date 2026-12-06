@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "formatId": "unt-full-noncreative-2026",
+  "title": "ҰБТ · толық оқу мерзімі · 2026",
+  "status": "reference-only-content-incomplete",
+  "source": "https://testcenter.kz/?page_id=23360",
+  "checkedOn": "2026-12-06",
+  "durationSeconds": 14400,
+  "totalQuestions": 120,
+  "maxPoints": 140,
+  "mandatory": [
+    {
+      "subjectId": "kazakhstan-history",
+      "questions": 20,
+      "maxPoints": 20,
+      "minPoints": 5,
+      "questionTypes": {
+        "single-choice": 20
+      }
+    },
+    {
+      "subjectId": "reading-literacy",
+      "questions": 10,
+      "maxPoints": 10,
+      "minPoints": 3,
+      "questionTypes": {
+        "single-choice": 10
+      }
+    },
+    {
+      "subjectId": "math-literacy",
+      "questions": 10,
+      "maxPoints": 10,
+      "minPoints": 3,
+      "questionTypes": {
+        "single-choice": 10
+      }
+    }
+  ],
+  "profileSubject": {
+    "questionCount": 40,
+    "questions": 40,
+    "maxPoints": 50,
+    "minPoints": 5,
+    "difficulty": {
+      "easy": 20,
+      "medium": 12,
+      "hard": 8
+    },
+    "questionTypes": {
+      "single-choice": 25,
+      "context-single-choice": 5,
+      "matching": 5,
+      "multiple-select": 5
+    },
+    "contextGroups": [
+      {
+        "questionType": "context-single-choice",
+        "size": 5,
+        "sets": 1
+      }
+    ],
+    "pointValues": {
+      "single-choice": 1,
+      "context-single-choice": 1,
+      "matching": 2,
+      "multiple-select": 2
+    },
+    "partialScoringStatus": "verified-against-current-rule-18"
+  },
+  "profileCombos": [
+    [
+      "mathematics",
+      "physics"
+    ],
+    [
+      "mathematics",
+      "informatics"
+    ],
+    [
+      "mathematics",
+      "geography"
+    ],
+    [
+      "biology",
+      "chemistry"
+    ],
+    [
+      "biology",
+      "geography"
+    ],
+    [
+      "english",
+      "world-history"
+    ],
+    [
+      "geography",
+      "english"
+    ],
+    [
+      "world-history",
+      "law"
+    ],
+    [
+      "world-history",
+      "geography"
+    ],
+    [
+      "kazakh-language",
+      "kazakh-literature"
+    ],
+    [
+      "russian-language",
+      "russian-literature"
+    ],
+    [
+      "chemistry",
+      "physics"
+    ]
+  ],
+  "notes": [
+    "2027 жылғы ҰТО хабарламасында пән саны мен шекті балдар жарияланған; басқа формат өзгерісі расталмаған. Толық 120/140/240 жоспары қолданыстағы ҰТО формат парағына сүйенеді.",
+    "Міндетті және бейіндік пәндер үшін 50/30/20 A/B/C қиындық үлесі 2026 жылдан қолданылатын ҰТО спецификацияларында берілген.",
+    "Full exam generation uses only approved questions and remains unavailable until every subject has the exact difficulty/type/context-group coverage.",
+    "Demo and local practice scores are not official ҰБТ scores."
+  ],
+  "formatYear": 2027,
+  "mandatorySubjectIds": [
+    "math-literacy",
+    "reading-literacy",
+    "kazakhstan-history"
+  ],
+  "formatSource": "https://testcenter.kz/?page_id=23360",
+  "scoringRuleSource": "https://old.adilet.zan.kz/kaz/docs/V1700015173",
+  "partialScoringStatus": "verified-against-current-rule-18",
+  "subjectBlueprints": {
+    "math-literacy": {
+      "questionCount": 10,
+      "maxPoints": 10,
+      "minPoints": 3,
+      "difficulty": {
+        "easy": 5,
+        "medium": 3,
+        "hard": 2
+      },
+      "questionTypes": {
+        "single-choice": 10
+      }
+    },
+    "reading-literacy": {
+      "questionCount": 10,
+      "maxPoints": 10,
+      "minPoints": 3,
+      "difficulty": {
+        "easy": 5,
+        "medium": 3,
+        "hard": 2
+      },
+      "questionTypes": {
+        "single-choice": 10
+      },
+      "contextGroups": [
+        {
+          "questionType": "single-choice",
+          "size": 2,
+          "sets": 1
+        },
+        {
+          "questionType": "single-choice",
+          "size": 3,
+          "sets": 1
+        },
+        {
+          "questionType": "single-choice",
+          "size": 5,
+          "sets": 1
+        }
+      ]
+    },
+    "kazakhstan-history": {
+      "questionCount": 20,
+      "maxPoints": 20,
+      "minPoints": 5,
+      "difficulty": {
+        "easy": 10,
+        "medium": 6,
+        "hard": 4
+      },
+      "questionTypes": {
+        "single-choice": 10,
+        "context-single-choice": 10
+      },
+      "contextGroups": [
+        {
+          "questionType": "context-single-choice",
+          "size": 5,
+          "sets": 2
+        }
+      ]
+    }
+  }
+}

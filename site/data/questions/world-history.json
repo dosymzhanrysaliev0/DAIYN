@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "subjectId": "world-history",
+  "subject": "Дүниежүзі тарихы",
+  "topics": [
+    {
+      "id": "world-wars",
+      "title": "Дүниежүзілік соғыстар",
+      "questions": [
+        {
+          "id": "world-history-world-wars-01",
+          "subjectId": "world-history",
+          "topicId": "world-wars",
+          "difficulty": "easy",
+          "prompt": "Бірінші дүниежүзілік соғыс қай жылы басталды?",
+          "answers": [
+            "1905 жылы",
+            "1914 жылы",
+            "1918 жылы",
+            "1939 жылы"
+          ],
+          "correctIndex": 1,
+          "explanation": "Бірінші дүниежүзілік соғыс 1914 жылы басталды.",
+          "reviewStatus": "draft",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "Анықталмаған — мазмұн сараптамасын қажет етеді",
+          "source": {
+            "type": "unverified-demo",
+            "reference": "Сыртқы дереккөз бен нақты автор әлі тіркелмеген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "renaissance",
+      "title": "Қайта өрлеу дәуірі",
+      "questions": [
+        {
+          "id": "world-history-renaissance-01",
+          "subjectId": "world-history",
+          "topicId": "renaissance",
+          "difficulty": "easy",
+          "prompt": "Қайта өрлеу дәуірі алғаш кең өріс алған өңірді таңда.",
+          "answers": [
+            "Италия",
+            "Скандинавия",
+            "Орталық Азия",
+            "Канада"
+          ],
+          "correctIndex": 0,
+          "explanation": "Қайта өрлеу дәуірі XIV ғасырда Италияда басталып, кейін Еуропаға тарады.",
+          "reviewStatus": "draft",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "Анықталмаған — мазмұн сараптамасын қажет етеді",
+          "source": {
+            "type": "unverified-demo",
+            "reference": "Сыртқы дереккөз бен нақты автор әлі тіркелмеген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "industrialization",
+      "title": "Өнеркәсіп төңкерісі",
+      "questions": [
+        {
+          "id": "world-history-industrialization-01",
+          "subjectId": "world-history",
+          "topicId": "industrialization",
+          "difficulty": "easy",
+          "prompt": "Өнеркәсіп төңкерісі алғаш басталған ел қайсы?",
+          "answers": [
+            "Франция",
+            "Ұлыбритания",
+            "Испания",
+            "Жапония"
+          ],
+          "correctIndex": 1,
+          "explanation": "Өнеркәсіп төңкерісі XVIII ғасырда Ұлыбританияда басталды.",
+          "reviewStatus": "draft",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "Анықталмаған — мазмұн сараптамасын қажет етеді",
+          "source": {
+            "type": "unverified-demo",
+            "reference": "Сыртқы дереккөз бен нақты автор әлі тіркелмеген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved"
+        }
+      ]
+    }
+  ]
+}

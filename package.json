@@ -1,0 +1,21 @@
+{
+  "name": "daiyn-ubt-free",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Static-first free ҰБТ study demo",
+  "scripts": {
+    "dev": "npm run build && node scripts/serve.mjs dist",
+    "admin": "node scripts/admin.mjs",
+    "validate": "node scripts/validate.mjs",
+    "coverage": "node scripts/coverage-report.mjs",
+    "test": "node --test test/core.test.js",
+    "build": "node scripts/build.mjs",
+    "check:build": "node scripts/check-build.mjs",
+    "preview": "node scripts/serve.mjs dist",
+    "backup": "node scripts/backup.mjs",
+    "clean": "node scripts/clean.mjs",
+    "typecheck": "node --check site/app.js && node --check site/core.js && node --check site/progress-store.js && node --check site/sw.js && node --check site/theme.js",
+    "lint": "node scripts/lint.mjs"
+  }
+}
