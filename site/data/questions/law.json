@@ -2399,6 +2399,752 @@
           "officialSection": "Құқық бойынша контекстік тапсырмалар"
         }
       ]
+    },
+    {
+      "id": "variant-four-section-5",
+      "title": "Халықаралық құқық",
+      "questions": [
+        {
+          "id": "law-v4-01",
+          "subjectId": "law",
+          "topicId": "variant-four-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Декларацияның 6-бабы әр адамның қандай мәртебесін тануды көздейді?",
+          "answers": [
+            "Мемлекеттік қызметші болып танылуын",
+            "Құқық субъектісі ретінде танылуын",
+            "Сайлау комиссиясының мүшесі болуын",
+            "Азат аймақтың тұрғыны болып танылуын"
+          ],
+          "correctIndex": 1,
+          "explanation": "6-бап әр адамның қай жерде болса да заң алдында құқық субъектісі ретінде танылу құқығын бекітеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · ағылшын мәтіні, Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Құқық субъектісі ретінде танылуын. 6-бап әр адамның қай жерде болса да заң алдында құқық субъектісі ретінде танылу құқығын бекітеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Құқық субъектісі ретінде танылу",
+          "learningObjective": "«Құқық субъектісі ретінде танылу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v4-02",
+          "subjectId": "law",
+          "topicId": "variant-four-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "13-бап елден кету еркіндігімен қатар қандай құқықты атайды?",
+          "answers": [
+            "Өз еліне қайтып оралу құқығын",
+            "Кез келген елдің азаматтығын автоматты алу құқығын",
+            "Шетелдегі кез келген қызметті иелену құқығын",
+            "Басқа елдің сайлауына міндетті түрде қатысу құқығын"
+          ],
+          "correctIndex": 0,
+          "explanation": "13-баптың 2-тармағында кез келген елден кету және өз еліне оралу құқығы аталады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · ағылшын мәтіні, Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Өз еліне қайтып оралу құқығын. 13-баптың 2-тармағында кез келген елден кету және өз еліне оралу құқығы аталады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Өз еліне оралу",
+          "learningObjective": "«Өз еліне оралу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v4-03",
+          "subjectId": "law",
+          "topicId": "variant-four-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "14-бап бойынша қудаланған адам не істей алады?",
+          "answers": [
+            "Басқа елдің азаматтығын бірден иеленеді.",
+            "Өз елінің барлық заңынан босатылады.",
+            "Кез келген елдің басқару органына мүше болады.",
+            "Басқа елдерден баспана іздей алады."
+          ],
+          "correctIndex": 3,
+          "explanation": "14-бап қудалаудан басқа елде баспана іздеу және оны пайдалану құқығын белгілейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · ағылшын мәтіні, Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Басқа елдерден баспана іздей алады.. 14-бап қудалаудан басқа елде баспана іздеу және оны пайдалану құқығын белгілейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Баспана іздеу",
+          "learningObjective": "«Баспана іздеу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v4-04",
+          "subjectId": "law",
+          "topicId": "variant-four-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "15-бап азаматтықтан айырудың қай түріне тыйым салады?",
+          "answers": [
+            "Адамның азаматтықты өзі өзгертуіне",
+            "Азаматтық туралы өтініш беруге",
+            "Негізсіз айыруға",
+            "Азаматтықтың бар екенін растауға"
+          ],
+          "correctIndex": 2,
+          "explanation": "15-бап бойынша адамды азаматтығынан негізсіз айыруға және оны өзгерту құқығынан бас тартуға болмайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · ағылшын мәтіні, Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Негізсіз айыруға. 15-бап бойынша адамды азаматтығынан негізсіз айыруға және оны өзгерту құқығынан бас тартуға болмайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Азаматтықтан айыру",
+          "learningObjective": "«Азаматтықтан айыру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v4-05",
+          "subjectId": "law",
+          "topicId": "variant-four-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "16-бап бойынша неке қию үшін қандай келісім қажет?",
+          "answers": [
+            "Тек куәлардың жазбаша келісімі",
+            "Болашақ жұбайлардың еркін әрі толық келісімі",
+            "Тек бір тараптың туыстарының келісімі",
+            "Тек жұмыс берушінің келісімі"
+          ],
+          "correctIndex": 1,
+          "explanation": "Декларация ерлі-зайыпты болатын екі адамның еркін әрі толық келісімін талап етеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · ағылшын мәтіні, Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Болашақ жұбайлардың еркін әрі толық келісімі. Декларация ерлі-зайыпты болатын екі адамның еркін әрі толық келісімін талап етеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Неке және келісім",
+          "learningObjective": "«Неке және келісім» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v4-06",
+          "subjectId": "law",
+          "topicId": "variant-four-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "18-бап ой, ар-ождан және дін бостандығына қандай мүмкіндікті жатқызады?",
+          "answers": [
+            "Өз дінін немесе сенімін өзгерту мүмкіндігін",
+            "Өз сенімін өзгелерге күштеп қабылдатуды",
+            "Сенім туралы пікірдің бәрін мемлекеттік шешімге айналдыруды",
+            "Өзгелердің ар-ождан бостандығын жоюды"
+          ],
+          "correctIndex": 0,
+          "explanation": "18-бап дінді немесе сенімді өзгерту еркіндігін тікелей атайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · ағылшын мәтіні, Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Өз дінін немесе сенімін өзгерту мүмкіндігін. 18-бап дінді немесе сенімді өзгерту еркіндігін тікелей атайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Ар-ождан және сенім",
+          "learningObjective": "«Ар-ождан және сенім» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v4-07",
+          "subjectId": "law",
+          "topicId": "variant-four-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "20-бап жиналыстардың қандай түрінің еркіндігін атайды?",
+          "answers": [
+            "Кез келген мәжбүрлі жиналыстың",
+            "Тек қызметтік жиналыстардың",
+            "Тек жабық отырыстардың",
+            "Бейбіт жиналыстардың"
+          ],
+          "correctIndex": 3,
+          "explanation": "20-бап бейбіт жиналыс пен бірлестік бостандығын қарастырады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · ағылшын мәтіні, Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бейбіт жиналыстардың. 20-бап бейбіт жиналыс пен бірлестік бостандығын қарастырады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Бейбіт жиналыс",
+          "learningObjective": "«Бейбіт жиналыс» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v4-08",
+          "subjectId": "law",
+          "topicId": "variant-four-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "21-бап халық еркін білдіретін сайлауда дауыс берудің қандай тәсілін атайды?",
+          "answers": [
+            "Тек қол көтеріп ашық дауыс беруді",
+            "Бір адамның атынан бірнеше дауыс беруді",
+            "Құпия дауыс беруді",
+            "Дауыс берушінің таңдауын жариялауды"
+          ],
+          "correctIndex": 2,
+          "explanation": "21-бап құпия дауыс беруді немесе еркіндікті бірдей қамтамасыз ететін балама тәсілді атайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · ағылшын мәтіні, Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Құпия дауыс беруді. 21-бап құпия дауыс беруді немесе еркіндікті бірдей қамтамасыз ететін балама тәсілді атайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Дауыс беру құпиясы",
+          "learningObjective": "«Дауыс беру құпиясы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v4-09",
+          "subjectId": "law",
+          "topicId": "variant-four-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "24-бап демалыс құқығын іске асырудың қай мысалын атайды?",
+          "answers": [
+            "Шектеусіз жұмыс күнін",
+            "Мерзімді ақылы демалысты",
+            "Демалыстың орнына міндетті жұмыс істеуді",
+            "Әр демалыс үшін жұмыскерден ақы алуды"
+          ],
+          "correctIndex": 1,
+          "explanation": "24-бап жұмыс уақытын ақылға қонымды шектеу мен ақылы мерзімді демалысты қамтиды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · ағылшын мәтіні, Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Мерзімді ақылы демалысты. 24-бап жұмыс уақытын ақылға қонымды шектеу мен ақылы мерзімді демалысты қамтиды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Еңбек пен демалыс",
+          "learningObjective": "«Еңбек пен демалыс» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v4-10",
+          "subjectId": "law",
+          "topicId": "variant-four-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "27-баптағы мәдени құқықтардың бірін тап.",
+          "answers": [
+            "Ғылыми ілгерілеуге қатысу және игілігін пайдалану",
+            "Кез келген ғылыми еңбекті авторсыз иемдену",
+            "Жоғары білімге емтихансыз міндетті қабылдану",
+            "Мемлекеттік қызмет атқаруға міндеттелу"
+          ],
+          "correctIndex": 0,
+          "explanation": "27-бап ғылыми жетістіктерге қатысу және олардың жемісін пайдалану құқығын мәдени өмірмен бірге атайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · ағылшын мәтіні, Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ғылыми ілгерілеуге қатысу және игілігін пайдалану. 27-бап ғылыми жетістіктерге қатысу және олардың жемісін пайдалану құқығын мәдени өмірмен бірге атайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Ғылыми жетістікке қатысу",
+          "learningObjective": "«Ғылыми жетістікке қатысу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v4-11",
+          "subjectId": "law",
+          "topicId": "variant-four-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Заңмен берілген негізгі құқық бұзылғанда, 8-бап қандай тетікті атайды?",
+          "answers": [
+            "Кез келген жеке ұйымның түпкілікті шешімін",
+            "Дауыс беру арқылы әрбір дауды шешуді",
+            "Шетел азаматтығын автоматты ауыстыруды",
+            "Құзыретті ұлттық соттар арқылы тиімді қорғауды"
+          ],
+          "correctIndex": 3,
+          "explanation": "8-бап конституция немесе заң берген негізгі құқықтарды бұзатын әрекеттерге қарсы құзыретті ұлттық соттардағы тиімді қорғауды көздейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · ағылшын мәтіні, Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Құзыретті ұлттық соттар арқылы тиімді қорғауды. 8-бап конституция немесе заң берген негізгі құқықтарды бұзатын әрекеттерге қарсы құзыретті ұлттық соттардағы тиімді қорғауды көздейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Тиімді құқықтық қорғау",
+          "learningObjective": "«Тиімді құқықтық қорғау» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v4-12",
+          "subjectId": "law",
+          "topicId": "variant-four-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Мәдени орталық үйірмеге бару үшін адамнан тәуелсіз қоғамдық бірлестікке міндетті түрде мүше болуды талап етті. Осы талапты 20-баптың қай қағидасымен салыстыру керек?",
+          "answers": [
+            "Барлық үйірме тек мемлекеттік болуы тиіс.",
+            "Мәртебені бірлестік төрағасы тағайындайды.",
+            "Ешкімді бірлестікке кіруге мәжбүрлеуге болмайды.",
+            "Бірлестіктерге тек сайлау кезінде кіреді."
+          ],
+          "correctIndex": 2,
+          "explanation": "20-бап бірлесу еркіндігімен бірге бірлестік мүшелігін мәжбүрлеп таңуға тыйым салады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · ағылшын мәтіні, Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ешкімді бірлестікке кіруге мәжбүрлеуге болмайды.. 20-бап бірлесу еркіндігімен бірге бірлестік мүшелігін мәжбүрлеп таңуға тыйым салады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Бірлестікке мәжбүрлемеу",
+          "learningObjective": "«Бірлестікке мәжбүрлемеу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v4-13",
+          "subjectId": "law",
+          "topicId": "variant-four-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі үміткердің мемлекеттік қызметке қатысу мүмкіндігі талқыланды. 21-бап қай қағиданы бекітеді?",
+          "answers": [
+            "Үміткерлердің барлығын бір қызметке тағайындауды",
+            "Өз еліндегі мемлекеттік қызметке тең қолжетімділікті",
+            "Мемлекеттік қызметтің тұқым қуалауын",
+            "Сайлау нәтижесіне қарамастан әр үміткерді депутат етуді"
+          ],
+          "correctIndex": 1,
+          "explanation": "21-бап тең қолжетімділікті көздейді. Ол әр үміткердің тағайындалуына кепілдік бермейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · ағылшын мәтіні, Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Өз еліндегі мемлекеттік қызметке тең қолжетімділікті. 21-бап тең қолжетімділікті көздейді. Ол әр үміткердің тағайындалуына кепілдік бермейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Мемлекеттік қызметке тең қолжетімділік",
+          "learningObjective": "«Мемлекеттік қызметке тең қолжетімділік» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v4-14",
+          "subjectId": "law",
+          "topicId": "variant-four-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "26-бап бастауыш білім мен жоғары білім туралы талаптарды қалай ажыратады?",
+          "answers": [
+            "Бастауыш білім міндетті, жоғары білім қабілетіне қарай тең қолжетімді болуы тиіс.",
+            "Екеуі де міндетті түрде толық тегін және емтихансыз.",
+            "Жоғары білім міндетті, бастауыш білім ерікті.",
+            "Бастауыш білім тек ақылы, жоғары білім тек бір топқа арналған."
+          ],
+          "correctIndex": 0,
+          "explanation": "26-бап бастауыш білімді міндетті санайды. Жоғары білімге қолжетімділік қабілетіне қарай тең болуға тиіс.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · ағылшын мәтіні, Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бастауыш білім міндетті, жоғары білім қабілетіне қарай тең қолжетімді болуы тиіс.. 26-бап бастауыш білімді міндетті санайды. Жоғары білімге қолжетімділік қабілетіне қарай тең болуға тиіс."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Бастауыш және жоғары білім",
+          "learningObjective": "«Бастауыш және жоғары білім» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v4-15",
+          "subjectId": "law",
+          "topicId": "variant-four-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Шағын көрмеде суретшінің туындысын көрсету кезінде 27-бап қандай мүддені ескеруді көздейді?",
+          "answers": [
+            "Тек көрменің бөлмесі жалға алынғанын",
+            "Тек келушілердің киім үлгісін",
+            "Суретті көрсеткен адамның автор деп жариялануын",
+            "Автордың туындысынан туындайтын моральдық және материалдық мүддесін"
+          ],
+          "correctIndex": 3,
+          "explanation": "27-бап мәдени өмірге қатысумен қатар автордың моральдық және материалдық мүддесін қорғайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · ағылшын мәтіні, Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Автордың туындысынан туындайтын моральдық және материалдық мүддесін. 27-бап мәдени өмірге қатысумен қатар автордың моральдық және материалдық мүддесін қорғайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Мәдени авторлық мүдде",
+          "learningObjective": "«Мәдени авторлық мүдде» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v4-16",
+          "subjectId": "law",
+          "topicId": "variant-four-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "14-бап баспана туралы ережеге қандай жағдайда сүйенуге болмайтынын атайды?",
+          "answers": [
+            "Адам өтінішін жазбаша бергенде",
+            "Өтініш жасаған мемлекет шекаралас болғанда",
+            "Қудалау саяси емес қылмыстан шын мәнінде туындағанда",
+            "Адамның отбасы өз елінде қалған жағдайда"
+          ],
+          "correctIndex": 2,
+          "explanation": "14-бап шын мәнінде саяси емес қылмыстардан туатын қудалауды және БҰҰ мақсаттары мен қағидаларына қарсы әрекеттерді ерекшелік ретінде атайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · ағылшын мәтіні, Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қудалау саяси емес қылмыстан шын мәнінде туындағанда. 14-бап шын мәнінде саяси емес қылмыстардан туатын қудалауды және БҰҰ мақсаттары мен қағидаларына қарсы әрекеттерді ерекшелік ретінде атайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Баспана туралы ереженің шегі",
+          "learningObjective": "«Баспана туралы ереженің шегі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v4-17",
+          "subjectId": "law",
+          "topicId": "variant-four-section-5",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ұйым ережесін өзгертіп, адамдардың бір еркіндігін тек басшының қалауына байланысты шектеді. 29-бап бұл шешімді бағалауға қандай өлшем береді?",
+          "answers": [
+            "Басшының қалауы кез келген шектеуге жеткілікті.",
+            "Шектеу заңмен белгіленіп, баптағы заңды мақсатқа қызмет етуі керек.",
+            "Шектеу жасырын болса, оның негізін көрсету қажет емес.",
+            "Қоғамда бір адам қарсы болса, кез келген құқық жойылады."
+          ],
+          "correctIndex": 1,
+          "explanation": "29-бап шектеу заңмен белгіленіп, өзгелердің құқықтарын құрметтеу немесе демократиялық қоғамдағы тиісті қоғамдық мақсаттар үшін қолданылатынын айтады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · ағылшын мәтіні, Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Шектеу заңмен белгіленіп, баптағы заңды мақсатқа қызмет етуі керек.. 29-бап шектеу заңмен белгіленіп, өзгелердің құқықтарын құрметтеу немесе демократиялық қоғамдағы тиісті қоғамдық мақсаттар үшін қолданылатынын айтады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Құқықтарды шектеу шарты",
+          "learningObjective": "«Құқықтарды шектеу шарты» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v4-18",
+          "subjectId": "law",
+          "topicId": "variant-four-section-5",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Топ бір құқықты өзіне негіз етіп, өзгелерді Декларациядағы құқықтардан түгел айыруға болады деді. Қай ереже дәл осы түсіндіруге шек қояды?",
+          "answers": [
+            "30-бап құқықтарды жоюға бағытталған әрекетке рұқсат беретін түсінікке жол бермейді.",
+            "13-бап өз еліне оралуға тыйым салады.",
+            "24-бап барлық қоғамдық бірлестікті таратады.",
+            "26-бап кез келген шектеуді басшының қалауына қалдырады."
+          ],
+          "correctIndex": 0,
+          "explanation": "30-бап Декларацияны ондағы құқықтар мен бостандықтарды жоюды ақтайтын құжат ретінде түсіндіруге жол бермейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · ағылшын мәтіні, Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "30-бап құқықтарды жоюға бағытталған әрекетке рұқсат беретін түсінікке жол бермейді.. 30-бап Декларацияны ондағы құқықтар мен бостандықтарды жоюды ақтайтын құжат ретінде түсіндіруге жол бермейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Құқықты жоюға жол бермеу",
+          "learningObjective": "«Құқықты жоюға жол бермеу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v4-19",
+          "subjectId": "law",
+          "topicId": "variant-four-section-5",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Адам ақпаратты шекарадан тыс дереккөзден алып, пікірін бейбіт жиналыста білдірді. Осы екі әрекетке қай баптар тікелей сәйкес келеді?",
+          "answers": [
+            "13 және 15-баптар",
+            "16 және 24-баптар",
+            "25 және 26-баптар",
+            "19 және 20-баптар"
+          ],
+          "correctIndex": 3,
+          "explanation": "19-бап шекараға қарамастан ақпарат іздеу, алу және тарату еркіндігін атайды. 20-бап бейбіт жиналыс еркіндігін қорғайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · ағылшын мәтіні, Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "19 және 20-баптар. 19-бап шекараға қарамастан ақпарат іздеу, алу және тарату еркіндігін атайды. 20-бап бейбіт жиналыс еркіндігін қорғайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Екі құқықты қатар тану",
+          "learningObjective": "«Екі құқықты қатар тану» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v4-20",
+          "subjectId": "law",
+          "topicId": "variant-four-section-5",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Адам ешқандай негіз көрсетілмей ұсталды және негізгі құқығын қорғау үшін құзыретті сотқа жүгінгісі келеді. Қай екі ереже осы жағдайдың әр қырын қамтиды?",
+          "answers": [
+            "6-бап демалыс береді, 24-бап азаматтықты белгілейді.",
+            "13-бап сотты тағайындайды, 15-бап ұстау мерзімін бекітеді.",
+            "9-бап негізсіз ұстауға тыйым салады, 8-бап сот арқылы тиімді қорғауды көздейді.",
+            "20-бап ұстауды реттейді, 27-бап азаматтықтан айыруды белгілейді."
+          ],
+          "correctIndex": 2,
+          "explanation": "9-бап негізсіз қамауға алу, ұстау және жер аударуға қатысты. 8-бап негізгі құқық бұзылса, сот арқылы қорғауға мүмкіндік береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · ағылшын мәтіні, Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "9-бап негізсіз ұстауға тыйым салады, 8-бап сот арқылы тиімді қорғауды көздейді.. 9-бап негізсіз қамауға алу, ұстау және жер аударуға қатысты. 8-бап негізгі құқық бұзылса, сот арқылы қорғауға мүмкіндік береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Іс жүргізу кепілдіктері",
+          "learningObjective": "«Іс жүргізу кепілдіктері» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        }
+      ]
     }
   ]
 }

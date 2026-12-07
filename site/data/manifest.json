@@ -973,7 +973,7 @@
       "name": "Құқық негіздері",
       "icon": "§",
       "mandatory": false,
-      "questionCount": 63,
+      "questionCount": 83,
       "approvedQuestionCount": 0,
       "file": "./questions/law.json",
       "topics": [
@@ -1056,6 +1056,11 @@
           "id": "variant-three-section-6",
           "title": "Құқық бойынша контекстік тапсырмалар",
           "questionCount": 9
+        },
+        {
+          "id": "variant-four-section-5",
+          "title": "Халықаралық құқық",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
