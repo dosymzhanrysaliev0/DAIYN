@@ -1298,7 +1298,7 @@
       "name": "Қазақ тілі",
       "icon": "Қ",
       "mandatory": false,
-      "questionCount": 83,
+      "questionCount": 103,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakh-language.json",
       "topics": [
@@ -1375,6 +1375,26 @@
         {
           "id": "text-v4-ferry",
           "title": "Өткелдегі дәптер",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-clay",
+          "title": "Саз құмыра",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-radio",
+          "title": "Әуе толқынындағы өтініш",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-frame",
+          "title": "Сурет астындағы сөйлем",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-snow",
+          "title": "Қысқы сабақ",
           "questionCount": 5
         }
       ],

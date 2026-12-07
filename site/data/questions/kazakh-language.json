@@ -3213,6 +3213,810 @@
           "officialSection": "Оқылым"
         }
       ]
+    },
+    {
+      "id": "text-v5-clay",
+      "title": "Саз құмыра",
+      "questions": [
+        {
+          "id": "kazakh-language-clay-01",
+          "subjectId": "kazakh-language",
+          "topicId": "text-v5-clay",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Айгүл көрмеге не апарды?",
+          "context": "Шебер Айгүл көрмеге екі құмыра апарды. Біріншісінің мойны жіңішке, екіншісінің аузы кең еді. Көмекшісі екеуіне де «Су құятын ыдыс» деген жазу әзірледі. Айгүл кең ауызды ыдыстың дән сақтауға арналғанын түсіндірді. Көмекші жазуды түзетіп, әр құмыраның пішіні мен қызметін жеке сипаттады.",
+          "contextId": "text-v5-clay",
+          "answers": [
+            "Кеселер",
+            "Бояулар",
+            "Құмыралар",
+            "Шыны бөтелкелер"
+          ],
+          "correctIndex": 2,
+          "explanation": "Алғашқы сөйлемде екі құмыра аталады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Саз құмыра — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/01_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D1%82%D1%96%D0%BB%D1%96_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Құмыралар. Мәтінге сүйенген негіздеме: Алғашқы сөйлемде екі құмыра аталады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Саз құмыра",
+          "learningObjective": "Мәтіннен ақпарат табу және қорытындыны мәтіндегі дәлелмен негіздеу.",
+          "officialSection": "Оқылым"
+        },
+        {
+          "id": "kazakh-language-clay-02",
+          "subjectId": "kazakh-language",
+          "topicId": "text-v5-clay",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Екінші құмыра қандай еді?",
+          "context": "Шебер Айгүл көрмеге екі құмыра апарды. Біріншісінің мойны жіңішке, екіншісінің аузы кең еді. Көмекшісі екеуіне де «Су құятын ыдыс» деген жазу әзірледі. Айгүл кең ауызды ыдыстың дән сақтауға арналғанын түсіндірді. Көмекші жазуды түзетіп, әр құмыраның пішіні мен қызметін жеке сипаттады.",
+          "contextId": "text-v5-clay",
+          "answers": [
+            "Мойны жіңішке",
+            "Түбі тесік",
+            "Қақпағы сынық",
+            "Аузы кең"
+          ],
+          "correctIndex": 3,
+          "explanation": "Екінші сөйлем екі ыдыстың пішінін ажыратады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Саз құмыра — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/01_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D1%82%D1%96%D0%BB%D1%96_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Аузы кең. Мәтінге сүйенген негіздеме: Екінші сөйлем екі ыдыстың пішінін ажыратады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Саз құмыра",
+          "learningObjective": "Мәтіннен ақпарат табу және қорытындыны мәтіндегі дәлелмен негіздеу.",
+          "officialSection": "Оқылым"
+        },
+        {
+          "id": "kazakh-language-clay-03",
+          "subjectId": "kazakh-language",
+          "topicId": "text-v5-clay",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "«Екеуіне де» тіркесінің орнына мағынаны сақтап не айтуға болады?",
+          "context": "Шебер Айгүл көрмеге екі құмыра апарды. Біріншісінің мойны жіңішке, екіншісінің аузы кең еді. Көмекшісі екеуіне де «Су құятын ыдыс» деген жазу әзірледі. Айгүл кең ауызды ыдыстың дән сақтауға арналғанын түсіндірді. Көмекші жазуды түзетіп, әр құмыраның пішіні мен қызметін жеке сипаттады.",
+          "contextId": "text-v5-clay",
+          "answers": [
+            "Екі құмыраға да",
+            "Екі көрмеге де",
+            "Екі көмекшіге де",
+            "Екі жазуға да"
+          ],
+          "correctIndex": 0,
+          "explanation": "Тіркес алдыңғы сөйлемде аталған екі құмыраны меңзейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Саз құмыра — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/01_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D1%82%D1%96%D0%BB%D1%96_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Екі құмыраға да. Мәтінге сүйенген негіздеме: Тіркес алдыңғы сөйлемде аталған екі құмыраны меңзейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Саз құмыра",
+          "learningObjective": "Мәтіннен ақпарат табу және қорытындыны мәтіндегі дәлелмен негіздеу.",
+          "officialSection": "Оқылым"
+        },
+        {
+          "id": "kazakh-language-clay-04",
+          "subjectId": "kazakh-language",
+          "topicId": "text-v5-clay",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "«Дән сақтауға арналған» тіркесінде құмыраның қай белгісі айтылған?",
+          "context": "Шебер Айгүл көрмеге екі құмыра апарды. Біріншісінің мойны жіңішке, екіншісінің аузы кең еді. Көмекшісі екеуіне де «Су құятын ыдыс» деген жазу әзірледі. Айгүл кең ауызды ыдыстың дән сақтауға арналғанын түсіндірді. Көмекші жазуды түзетіп, әр құмыраның пішіні мен қызметін жеке сипаттады.",
+          "contextId": "text-v5-clay",
+          "answers": [
+            "Жасалған күні",
+            "Қызметі",
+            "Көлемі",
+            "Түсі"
+          ],
+          "correctIndex": 1,
+          "explanation": "«Арналған» сөзі ыдыстың қандай мақсатта пайдаланылатынын көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Саз құмыра — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/01_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D1%82%D1%96%D0%BB%D1%96_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Қызметі. Мәтінге сүйенген негіздеме: «Арналған» сөзі ыдыстың қандай мақсатта пайдаланылатынын көрсетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Саз құмыра",
+          "learningObjective": "Мәтіннен ақпарат табу және қорытындыны мәтіндегі дәлелмен негіздеу.",
+          "officialSection": "Оқылым"
+        },
+        {
+          "id": "kazakh-language-clay-05",
+          "subjectId": "kazakh-language",
+          "topicId": "text-v5-clay",
+          "difficulty": "hard",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Алғашқы жазудың неге өзгергенін қай тұжырым дәл түсіндіреді?",
+          "context": "Шебер Айгүл көрмеге екі құмыра апарды. Біріншісінің мойны жіңішке, екіншісінің аузы кең еді. Көмекшісі екеуіне де «Су құятын ыдыс» деген жазу әзірледі. Айгүл кең ауызды ыдыстың дән сақтауға арналғанын түсіндірді. Көмекші жазуды түзетіп, әр құмыраның пішіні мен қызметін жеке сипаттады.",
+          "contextId": "text-v5-clay",
+          "answers": [
+            "Кең ауызды құмыраның пішіні өзгеріп кетті.",
+            "Көмекші көрмеге әкелінген бұйымдардың санын шатастырды.",
+            "Бірдей атау пішіні мен қызметі бөлек екі бұйымның айырмасын көрсетпеді.",
+            "Айгүл құмыраларды көрмеден алып кетті."
+          ],
+          "correctIndex": 2,
+          "explanation": "Бір жазу екі құмыраға бірдей қызмет теліген. Жаңа сипаттама оларды жеке таныстырады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Саз құмыра — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/01_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D1%82%D1%96%D0%BB%D1%96_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Бірдей атау пішіні мен қызметі бөлек екі бұйымның айырмасын көрсетпеді.. Мәтінге сүйенген негіздеме: Бір жазу екі құмыраға бірдей қызмет теліген. Жаңа сипаттама оларды жеке таныстырады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Саз құмыра",
+          "learningObjective": "Мәтіннен ақпарат табу және қорытындыны мәтіндегі дәлелмен негіздеу.",
+          "officialSection": "Оқылым"
+        }
+      ]
+    },
+    {
+      "id": "text-v5-radio",
+      "title": "Әуе толқынындағы өтініш",
+      "questions": [
+        {
+          "id": "kazakh-language-radio-01",
+          "subjectId": "kazakh-language",
+          "topicId": "text-v5-radio",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Оқушыларға нені жолдау ұсынылды?",
+          "context": "Мектеп радиосының жүргізушісі «Жазбаны ертеңге дейін жолдаңыз» деп хабарлады. Хабарды кешке тыңдаған оқушылар «ертеңге дейін» дегенді әртүрлі түсінді. Біреулері жазбаны сол түні жіберді, басқалары келесі күні түсте жібермек болды. Жүргізуші қайталаған хабарында «Жазбаны сәрсенбі күні сағат 12:00-ден кешіктірмей жіберіңіз» деді.",
+          "contextId": "text-v5-radio",
+          "answers": [
+            "Оқулықты",
+            "Билетті",
+            "Кестені",
+            "Жазбаны"
+          ],
+          "correctIndex": 3,
+          "explanation": "Алғашқы хабарда «жазбаны» сөзі қолданылған.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әуе толқынындағы өтініш — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/01_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D1%82%D1%96%D0%BB%D1%96_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Жазбаны. Мәтінге сүйенген негіздеме: Алғашқы хабарда «жазбаны» сөзі қолданылған."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Әуе толқынындағы өтініш",
+          "learningObjective": "Мәтіннен ақпарат табу және қорытындыны мәтіндегі дәлелмен негіздеу.",
+          "officialSection": "Оқылым"
+        },
+        {
+          "id": "kazakh-language-radio-02",
+          "subjectId": "kazakh-language",
+          "topicId": "text-v5-radio",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Хабарды оқушылар тәуліктің қай бөлігінде тыңдады?",
+          "context": "Мектеп радиосының жүргізушісі «Жазбаны ертеңге дейін жолдаңыз» деп хабарлады. Хабарды кешке тыңдаған оқушылар «ертеңге дейін» дегенді әртүрлі түсінді. Біреулері жазбаны сол түні жіберді, басқалары келесі күні түсте жібермек болды. Жүргізуші қайталаған хабарында «Жазбаны сәрсенбі күні сағат 12:00-ден кешіктірмей жіберіңіз» деді.",
+          "contextId": "text-v5-radio",
+          "answers": [
+            "Кешке",
+            "Таңертең",
+            "Түсте",
+            "Таң алдында"
+          ],
+          "correctIndex": 0,
+          "explanation": "Екінші сөйлем олардың хабарды кешке тыңдағанын көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әуе толқынындағы өтініш — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/01_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D1%82%D1%96%D0%BB%D1%96_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Кешке. Мәтінге сүйенген негіздеме: Екінші сөйлем олардың хабарды кешке тыңдағанын көрсетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Әуе толқынындағы өтініш",
+          "learningObjective": "Мәтіннен ақпарат табу және қорытындыны мәтіндегі дәлелмен негіздеу.",
+          "officialSection": "Оқылым"
+        },
+        {
+          "id": "kazakh-language-radio-03",
+          "subjectId": "kazakh-language",
+          "topicId": "text-v5-radio",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Қайталанған хабарда қай күн аталды?",
+          "context": "Мектеп радиосының жүргізушісі «Жазбаны ертеңге дейін жолдаңыз» деп хабарлады. Хабарды кешке тыңдаған оқушылар «ертеңге дейін» дегенді әртүрлі түсінді. Біреулері жазбаны сол түні жіберді, басқалары келесі күні түсте жібермек болды. Жүргізуші қайталаған хабарында «Жазбаны сәрсенбі күні сағат 12:00-ден кешіктірмей жіберіңіз» деді.",
+          "contextId": "text-v5-radio",
+          "answers": [
+            "Сейсенбі",
+            "Сәрсенбі",
+            "Бейсенбі",
+            "Жұма"
+          ],
+          "correctIndex": 1,
+          "explanation": "Түзетілген нұсқа сәрсенбі күнін нақты атайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әуе толқынындағы өтініш — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/01_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D1%82%D1%96%D0%BB%D1%96_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Сәрсенбі. Мәтінге сүйенген негіздеме: Түзетілген нұсқа сәрсенбі күнін нақты атайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Әуе толқынындағы өтініш",
+          "learningObjective": "Мәтіннен ақпарат табу және қорытындыны мәтіндегі дәлелмен негіздеу.",
+          "officialSection": "Оқылым"
+        },
+        {
+          "id": "kazakh-language-radio-04",
+          "subjectId": "kazakh-language",
+          "topicId": "text-v5-radio",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "«Ертең» сөзінің қай күнді білдіруі неге тәуелді?",
+          "context": "Мектеп радиосының жүргізушісі «Жазбаны ертеңге дейін жолдаңыз» деп хабарлады. Хабарды кешке тыңдаған оқушылар «ертеңге дейін» дегенді әртүрлі түсінді. Біреулері жазбаны сол түні жіберді, басқалары келесі күні түсте жібермек болды. Жүргізуші қайталаған хабарында «Жазбаны сәрсенбі күні сағат 12:00-ден кешіктірмей жіберіңіз» деді.",
+          "contextId": "text-v5-radio",
+          "answers": [
+            "Жүргізушінің дауыс ырғағына",
+            "Радионың жиілігіне",
+            "Сөздің қай күні айтылғанына",
+            "Жазбаның ұзақтығына"
+          ],
+          "correctIndex": 2,
+          "explanation": "«Ертең» сөйлеу сәтінен кейінгі күнді білдіретін мезгіл сөзі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әуе толқынындағы өтініш — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/01_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D1%82%D1%96%D0%BB%D1%96_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Сөздің қай күні айтылғанына. Мәтінге сүйенген негіздеме: «Ертең» сөйлеу сәтінен кейінгі күнді білдіретін мезгіл сөзі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Әуе толқынындағы өтініш",
+          "learningObjective": "Мәтіннен ақпарат табу және қорытындыны мәтіндегі дәлелмен негіздеу.",
+          "officialSection": "Оқылым"
+        },
+        {
+          "id": "kazakh-language-radio-05",
+          "subjectId": "kazakh-language",
+          "topicId": "text-v5-radio",
+          "difficulty": "hard",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Түзетілген хабар қандай екі деректі нақтылады?",
+          "context": "Мектеп радиосының жүргізушісі «Жазбаны ертеңге дейін жолдаңыз» деп хабарлады. Хабарды кешке тыңдаған оқушылар «ертеңге дейін» дегенді әртүрлі түсінді. Біреулері жазбаны сол түні жіберді, басқалары келесі күні түсте жібермек болды. Жүргізуші қайталаған хабарында «Жазбаны сәрсенбі күні сағат 12:00-ден кешіктірмей жіберіңіз» деді.",
+          "contextId": "text-v5-radio",
+          "answers": [
+            "Радиохабардың тақырыбы мен жүргізушісін",
+            "Жазбаның ұзақтығы мен тілін",
+            "Оқушылардың есімі мен сыныбын",
+            "Тапсыру күнін және соңғы сағатын"
+          ],
+          "correctIndex": 3,
+          "explanation": "Екінші хабарда апта күні де, 12:00 деген шек те көрсетілген.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әуе толқынындағы өтініш — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/01_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D1%82%D1%96%D0%BB%D1%96_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Тапсыру күнін және соңғы сағатын. Мәтінге сүйенген негіздеме: Екінші хабарда апта күні де, 12:00 деген шек те көрсетілген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Әуе толқынындағы өтініш",
+          "learningObjective": "Мәтіннен ақпарат табу және қорытындыны мәтіндегі дәлелмен негіздеу.",
+          "officialSection": "Оқылым"
+        }
+      ]
+    },
+    {
+      "id": "text-v5-frame",
+      "title": "Сурет астындағы сөйлем",
+      "questions": [
+        {
+          "id": "kazakh-language-frame-01",
+          "subjectId": "kazakh-language",
+          "topicId": "text-v5-frame",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Фотода құс қайда отыр?",
+          "context": "Мектеп газетіне сурет дайындаған Нұрсұлтан «Оқушы бақта құсты дүрбімен бақылап тұр» деп жазды. Суретте дүрбі адамның қолында, ал құс ағаш бұтағында отыр. Редактор сөйлемдегі «дүрбімен» сөзі бақылау әрекетінің құралын білдіретінін айтты. Ол сурет астындағы жазудың орнын үнемдеу үшін «Оқушы дүрбімен құс бақылап тұр» деген ықшам нұсқаны ұсынды.",
+          "contextId": "text-v5-frame",
+          "answers": [
+            "Ағаш бұтағында",
+            "Оқушының қолында",
+            "Мектеп төбесінде",
+            "Терезе алдында"
+          ],
+          "correctIndex": 0,
+          "explanation": "Екінші сөйлем құстың ағаш бұтағында отырғанын айтады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Сурет астындағы сөйлем — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/01_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D1%82%D1%96%D0%BB%D1%96_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Ағаш бұтағында. Мәтінге сүйенген негіздеме: Екінші сөйлем құстың ағаш бұтағында отырғанын айтады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Сурет астындағы сөйлем",
+          "learningObjective": "Мәтіннен ақпарат табу және қорытындыны мәтіндегі дәлелмен негіздеу.",
+          "officialSection": "Оқылым"
+        },
+        {
+          "id": "kazakh-language-frame-02",
+          "subjectId": "kazakh-language",
+          "topicId": "text-v5-frame",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Мәтінді ықшамдауды кім ұсынды?",
+          "context": "Мектеп газетіне сурет дайындаған Нұрсұлтан «Оқушы бақта құсты дүрбімен бақылап тұр» деп жазды. Суретте дүрбі адамның қолында, ал құс ағаш бұтағында отыр. Редактор сөйлемдегі «дүрбімен» сөзі бақылау әрекетінің құралын білдіретінін айтты. Ол сурет астындағы жазудың орнын үнемдеу үшін «Оқушы дүрбімен құс бақылап тұр» деген ықшам нұсқаны ұсынды.",
+          "contextId": "text-v5-frame",
+          "answers": [
+            "Бақ күзетшісі",
+            "Редактор",
+            "Жолаушы",
+            "Құс бақылаушысының ата-анасы"
+          ],
+          "correctIndex": 1,
+          "explanation": "Соңғы сөйлем редактордың ұсынысын береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Сурет астындағы сөйлем — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/01_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D1%82%D1%96%D0%BB%D1%96_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Редактор. Мәтінге сүйенген негіздеме: Соңғы сөйлем редактордың ұсынысын береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Сурет астындағы сөйлем",
+          "learningObjective": "Мәтіннен ақпарат табу және қорытындыны мәтіндегі дәлелмен негіздеу.",
+          "officialSection": "Оқылым"
+        },
+        {
+          "id": "kazakh-language-frame-03",
+          "subjectId": "kazakh-language",
+          "topicId": "text-v5-frame",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "«Дүрбімен» сөзі қандай сұраққа жауап береді?",
+          "context": "Мектеп газетіне сурет дайындаған Нұрсұлтан «Оқушы бақта құсты дүрбімен бақылап тұр» деп жазды. Суретте дүрбі адамның қолында, ал құс ағаш бұтағында отыр. Редактор сөйлемдегі «дүрбімен» сөзі бақылау әрекетінің құралын білдіретінін айтты. Ол сурет астындағы жазудың орнын үнемдеу үшін «Оқушы дүрбімен құс бақылап тұр» деген ықшам нұсқаны ұсынды.",
+          "contextId": "text-v5-frame",
+          "answers": [
+            "Қайда?",
+            "Қашан?",
+            "Немен?",
+            "Кімге?"
+          ],
+          "correctIndex": 2,
+          "explanation": "Көмектес септіктегі сөз әрекет құралына қатысты «немен?» деген сұраққа жауап береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Сурет астындағы сөйлем — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/01_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D1%82%D1%96%D0%BB%D1%96_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Немен?. Мәтінге сүйенген негіздеме: Көмектес септіктегі сөз әрекет құралына қатысты «немен?» деген сұраққа жауап береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Сурет астындағы сөйлем",
+          "learningObjective": "Мәтіннен ақпарат табу және қорытындыны мәтіндегі дәлелмен негіздеу.",
+          "officialSection": "Оқылым"
+        },
+        {
+          "id": "kazakh-language-frame-04",
+          "subjectId": "kazakh-language",
+          "topicId": "text-v5-frame",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Ықшам нұсқада бастапқы сөйлемнің қай дерегі түсіп қалды?",
+          "context": "Мектеп газетіне сурет дайындаған Нұрсұлтан «Оқушы бақта құсты дүрбімен бақылап тұр» деп жазды. Суретте дүрбі адамның қолында, ал құс ағаш бұтағында отыр. Редактор сөйлемдегі «дүрбімен» сөзі бақылау әрекетінің құралын білдіретінін айтты. Ол сурет астындағы жазудың орнын үнемдеу үшін «Оқушы дүрбімен құс бақылап тұр» деген ықшам нұсқаны ұсынды.",
+          "contextId": "text-v5-frame",
+          "answers": [
+            "Бақылаушының оқушы екені",
+            "Құстың бақыланып тұрғаны",
+            "Бақылауға дүрбі қолданылғаны",
+            "Оқиғаның бақта болғаны"
+          ],
+          "correctIndex": 3,
+          "explanation": "Қысқа сөйлемде «бақта» сөзі жоқ, қалған үш дерек сақталған.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Сурет астындағы сөйлем — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/01_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D1%82%D1%96%D0%BB%D1%96_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Оқиғаның бақта болғаны. Мәтінге сүйенген негіздеме: Қысқа сөйлемде «бақта» сөзі жоқ, қалған үш дерек сақталған."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Сурет астындағы сөйлем",
+          "learningObjective": "Мәтіннен ақпарат табу және қорытындыны мәтіндегі дәлелмен негіздеу.",
+          "officialSection": "Оқылым"
+        },
+        {
+          "id": "kazakh-language-frame-05",
+          "subjectId": "kazakh-language",
+          "topicId": "text-v5-frame",
+          "difficulty": "hard",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Оқиға орнын алғашқы сөзге шығарып, құрал туралы мағынаны өзгертпейтін сөйлемді таңда.",
+          "context": "Мектеп газетіне сурет дайындаған Нұрсұлтан «Оқушы бақта құсты дүрбімен бақылап тұр» деп жазды. Суретте дүрбі адамның қолында, ал құс ағаш бұтағында отыр. Редактор сөйлемдегі «дүрбімен» сөзі бақылау әрекетінің құралын білдіретінін айтты. Ол сурет астындағы жазудың орнын үнемдеу үшін «Оқушы дүрбімен құс бақылап тұр» деген ықшам нұсқаны ұсынды.",
+          "contextId": "text-v5-frame",
+          "answers": [
+            "Бақта оқушы құсты дүрбімен бақылап тұр.",
+            "Дүрбі бақта құсты бақылап тұр.",
+            "Бақтағы дүрбіні құс бақылап тұр.",
+            "Оқушы бақты құстың көмегімен бақылап тұр."
+          ],
+          "correctIndex": 0,
+          "explanation": "Дұрыс нұсқада «бақта» мекенді, «дүрбімен» құралды, ал «оқушы» әрекет иесін білдіреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Сурет астындағы сөйлем — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/01_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D1%82%D1%96%D0%BB%D1%96_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Бақта оқушы құсты дүрбімен бақылап тұр.. Мәтінге сүйенген негіздеме: Дұрыс нұсқада «бақта» мекенді, «дүрбімен» құралды, ал «оқушы» әрекет иесін білдіреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Сурет астындағы сөйлем",
+          "learningObjective": "Мәтіннен ақпарат табу және қорытындыны мәтіндегі дәлелмен негіздеу.",
+          "officialSection": "Оқылым"
+        }
+      ]
+    },
+    {
+      "id": "text-v5-snow",
+      "title": "Қысқы сабақ",
+      "questions": [
+        {
+          "id": "kazakh-language-snow-01",
+          "subjectId": "kazakh-language",
+          "topicId": "text-v5-snow",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Жазба қайда енгізілді?",
+          "context": "Ұстаз табиғат күнделігіне «Қар ерігендіктен, бақ жолы суланды» деп жазды. Бір оқушы бұл ойды «Бақ жолы суланды, сондықтан қар еріді» деп өзгертті. Ұстаз екі сөйлемде бірдей оқиғалар аталғанымен, олардың байланысы өзгергенін көрсетті. Балалар күнделікке ауа температурасы туралы деректі бөлек қосып, алғашқы сөйлемді сақтады.",
+          "contextId": "text-v5-snow",
+          "answers": [
+            "Сынып журналына",
+            "Табиғат күнделігіне",
+            "Ертегі жинағына",
+            "Мектеп картасына"
+          ],
+          "correctIndex": 1,
+          "explanation": "Мәтін табиғат күнделігін атайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қысқы сабақ — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/01_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D1%82%D1%96%D0%BB%D1%96_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Табиғат күнделігіне. Мәтінге сүйенген негіздеме: Мәтін табиғат күнделігін атайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Қысқы сабақ",
+          "learningObjective": "Мәтіннен ақпарат табу және қорытындыны мәтіндегі дәлелмен негіздеу.",
+          "officialSection": "Оқылым"
+        },
+        {
+          "id": "kazakh-language-snow-02",
+          "subjectId": "kazakh-language",
+          "topicId": "text-v5-snow",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Балалар қандай қосымша дерек енгізді?",
+          "context": "Ұстаз табиғат күнделігіне «Қар ерігендіктен, бақ жолы суланды» деп жазды. Бір оқушы бұл ойды «Бақ жолы суланды, сондықтан қар еріді» деп өзгертті. Ұстаз екі сөйлемде бірдей оқиғалар аталғанымен, олардың байланысы өзгергенін көрсетті. Балалар күнделікке ауа температурасы туралы деректі бөлек қосып, алғашқы сөйлемді сақтады.",
+          "contextId": "text-v5-snow",
+          "answers": [
+            "Жолдың салынған жылы туралы",
+            "Оқушылардың бағасы туралы",
+            "Ауа температурасы туралы",
+            "Бақтағы құстар саны туралы"
+          ],
+          "correctIndex": 2,
+          "explanation": "Соңғы сөйлемде температура туралы дерек бөлек қосылғаны айтылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қысқы сабақ — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/01_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D1%82%D1%96%D0%BB%D1%96_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Ауа температурасы туралы. Мәтінге сүйенген негіздеме: Соңғы сөйлемде температура туралы дерек бөлек қосылғаны айтылады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Қысқы сабақ",
+          "learningObjective": "Мәтіннен ақпарат табу және қорытындыны мәтіндегі дәлелмен негіздеу.",
+          "officialSection": "Оқылым"
+        },
+        {
+          "id": "kazakh-language-snow-03",
+          "subjectId": "kazakh-language",
+          "topicId": "text-v5-snow",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "«Ерігендіктен» тұлғасы екі әрекетті қалай байланыстырады?",
+          "context": "Ұстаз табиғат күнделігіне «Қар ерігендіктен, бақ жолы суланды» деп жазды. Бір оқушы бұл ойды «Бақ жолы суланды, сондықтан қар еріді» деп өзгертті. Ұстаз екі сөйлемде бірдей оқиғалар аталғанымен, олардың байланысы өзгергенін көрсетті. Балалар күнделікке ауа температурасы туралы деректі бөлек қосып, алғашқы сөйлемді сақтады.",
+          "contextId": "text-v5-snow",
+          "answers": [
+            "Жолдың сулануын қардың еру себебі етеді.",
+            "Екі әрекеттің де мүмкін болмағанын көрсетеді.",
+            "Жолдың сулануын шарт ретінде ұсынады.",
+            "Қардың еруін жолдың сулану себебі етіп көрсетеді."
+          ],
+          "correctIndex": 3,
+          "explanation": "«Ерігендіктен» сөзі нәтижеге алып келген себепті атайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қысқы сабақ — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/01_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D1%82%D1%96%D0%BB%D1%96_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Қардың еруін жолдың сулану себебі етіп көрсетеді.. Мәтінге сүйенген негіздеме: «Ерігендіктен» сөзі нәтижеге алып келген себепті атайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Қысқы сабақ",
+          "learningObjective": "Мәтіннен ақпарат табу және қорытындыны мәтіндегі дәлелмен негіздеу.",
+          "officialSection": "Оқылым"
+        },
+        {
+          "id": "kazakh-language-snow-04",
+          "subjectId": "kazakh-language",
+          "topicId": "text-v5-snow",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Оқушы нұсқасында «сондықтан» сөзінен кейін қай әрекет нәтиже ретінде берілген?",
+          "context": "Ұстаз табиғат күнделігіне «Қар ерігендіктен, бақ жолы суланды» деп жазды. Бір оқушы бұл ойды «Бақ жолы суланды, сондықтан қар еріді» деп өзгертті. Ұстаз екі сөйлемде бірдей оқиғалар аталғанымен, олардың байланысы өзгергенін көрсетті. Балалар күнделікке ауа температурасы туралы деректі бөлек қосып, алғашқы сөйлемді сақтады.",
+          "contextId": "text-v5-snow",
+          "answers": [
+            "Қардың еруі",
+            "Жолдың сулануы",
+            "Температураның өлшенуі",
+            "Деректің қосылуы"
+          ],
+          "correctIndex": 0,
+          "explanation": "«Сондықтан» сөзінен кейін «қар еріді» тұр. Оқушы себеп пен салдардың орнын ауыстырған.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қысқы сабақ — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/01_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D1%82%D1%96%D0%BB%D1%96_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Қардың еруі. Мәтінге сүйенген негіздеме: «Сондықтан» сөзінен кейін «қар еріді» тұр. Оқушы себеп пен салдардың орнын ауыстырған."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Қысқы сабақ",
+          "learningObjective": "Мәтіннен ақпарат табу және қорытындыны мәтіндегі дәлелмен негіздеу.",
+          "officialSection": "Оқылым"
+        },
+        {
+          "id": "kazakh-language-snow-05",
+          "subjectId": "kazakh-language",
+          "topicId": "text-v5-snow",
+          "difficulty": "hard",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Бастапқы себеп-салдар бағытын сақтайтын жаңа нұсқаны тап.",
+          "context": "Ұстаз табиғат күнделігіне «Қар ерігендіктен, бақ жолы суланды» деп жазды. Бір оқушы бұл ойды «Бақ жолы суланды, сондықтан қар еріді» деп өзгертті. Ұстаз екі сөйлемде бірдей оқиғалар аталғанымен, олардың байланысы өзгергенін көрсетті. Балалар күнделікке ауа температурасы туралы деректі бөлек қосып, алғашқы сөйлемді сақтады.",
+          "contextId": "text-v5-snow",
+          "answers": [
+            "Жол суланған соң қар ери бастады.",
+            "Қар еріді, сол себепті бақ жолы суланды.",
+            "Қар ерімесе де, жол міндетті түрде суланды.",
+            "Жолдың сулануы қарды ерітті."
+          ],
+          "correctIndex": 1,
+          "explanation": "Алғашқы мәтіндегі себеп — қардың еруі, салдар — бақ жолының сулануы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қысқы сабақ — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/01_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D1%82%D1%96%D0%BB%D1%96_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Қар еріді, сол себепті бақ жолы суланды.. Мәтінге сүйенген негіздеме: Алғашқы мәтіндегі себеп — қардың еруі, салдар — бақ жолының сулануы."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Қысқы сабақ",
+          "learningObjective": "Мәтіннен ақпарат табу және қорытындыны мәтіндегі дәлелмен негіздеу.",
+          "officialSection": "Оқылым"
+        }
+      ]
     }
   ]
 }
