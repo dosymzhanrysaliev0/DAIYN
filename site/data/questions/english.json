@@ -1617,6 +1617,810 @@
           "officialSection": "Synthesis and analysis"
         }
       ]
+    },
+    {
+      "id": "text-v3-tools",
+      "title": "The tool library",
+      "questions": [
+        {
+          "id": "english-tools-01",
+          "subjectId": "english",
+          "topicId": "text-v3-tools",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "What did the centre originally use the money from tool sales to pay for?",
+          "context": "At the end of each month, the community centre used to sell donated tools to pay for its gardening classes. When attendance fell, a volunteer suggested lending the tools instead. Many residents only needed a drill or a spade for one afternoon. The centre tested the idea for eight Saturdays, recording what people borrowed and when they returned it. The spades went out almost every weekend, but the drills sat untouched until the centre began offering short demonstrations. At the end of the trial, the centre kept the loan service and added a second demonstration on Saturdays. It still sold duplicate tools that it had no space to store.",
+          "contextId": "text-v3-tools",
+          "answers": [
+            "New storage rooms",
+            "Saturday demonstrations",
+            "Gardening classes",
+            "Drill repairs"
+          ],
+          "correctIndex": 2,
+          "explanation": "The opening sentence says the sales paid for gardening classes.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "The tool library — original passage supplied with the question; URL identifies the NTC specification for the Reading section.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: Gardening classes. Evidence from the passage: The opening sentence says the sales paid for gardening classes."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "The tool library",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-tools-02",
+          "subjectId": "english",
+          "topicId": "text-v3-tools",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "How long did the centre test the loan service?",
+          "context": "At the end of each month, the community centre used to sell donated tools to pay for its gardening classes. When attendance fell, a volunteer suggested lending the tools instead. Many residents only needed a drill or a spade for one afternoon. The centre tested the idea for eight Saturdays, recording what people borrowed and when they returned it. The spades went out almost every weekend, but the drills sat untouched until the centre began offering short demonstrations. At the end of the trial, the centre kept the loan service and added a second demonstration on Saturdays. It still sold duplicate tools that it had no space to store.",
+          "contextId": "text-v3-tools",
+          "answers": [
+            "Two Saturdays",
+            "One afternoon",
+            "A whole year",
+            "Eight Saturdays"
+          ],
+          "correctIndex": 3,
+          "explanation": "The text specifies a trial on eight Saturdays.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "The tool library — original passage supplied with the question; URL identifies the NTC specification for the Reading section.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: Eight Saturdays. Evidence from the passage: The text specifies a trial on eight Saturdays."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "The tool library",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-tools-03",
+          "subjectId": "english",
+          "topicId": "text-v3-tools",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "How did borrowing patterns differ before the demonstrations began?",
+          "context": "At the end of each month, the community centre used to sell donated tools to pay for its gardening classes. When attendance fell, a volunteer suggested lending the tools instead. Many residents only needed a drill or a spade for one afternoon. The centre tested the idea for eight Saturdays, recording what people borrowed and when they returned it. The spades went out almost every weekend, but the drills sat untouched until the centre began offering short demonstrations. At the end of the trial, the centre kept the loan service and added a second demonstration on Saturdays. It still sold duplicate tools that it had no space to store.",
+          "contextId": "text-v3-tools",
+          "answers": [
+            "Spades were borrowed regularly, while drills were untouched.",
+            "Drills were borrowed regularly, while spades were untouched.",
+            "Both types were borrowed almost every weekend.",
+            "Neither type had been borrowed."
+          ],
+          "correctIndex": 0,
+          "explanation": "The text contrasts the regular use of spades with the lack of drill loans before demonstrations.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "The tool library — original passage supplied with the question; URL identifies the NTC specification for the Reading section.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The passage states that spades went out almost every weekend while drills sat untouched until demonstrations began."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "The tool library",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-tools-04",
+          "subjectId": "english",
+          "topicId": "text-v3-tools",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "Why did the centre continue to sell some tools?",
+          "context": "At the end of each month, the community centre used to sell donated tools to pay for its gardening classes. When attendance fell, a volunteer suggested lending the tools instead. Many residents only needed a drill or a spade for one afternoon. The centre tested the idea for eight Saturdays, recording what people borrowed and when they returned it. The spades went out almost every weekend, but the drills sat untouched until the centre began offering short demonstrations. At the end of the trial, the centre kept the loan service and added a second demonstration on Saturdays. It still sold duplicate tools that it had no space to store.",
+          "contextId": "text-v3-tools",
+          "answers": [
+            "Residents stopped borrowing tools.",
+            "It did not have space for some duplicates.",
+            "The demonstrations required an entry fee.",
+            "It could lend only damaged tools."
+          ],
+          "correctIndex": 1,
+          "explanation": "The last sentence says the centre still sold duplicates it had no room to store.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "The tool library — original passage supplied with the question; URL identifies the NTC specification for the Reading section.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: It did not have space for some duplicates.. Evidence from the passage: The last sentence says the centre still sold duplicates it had no room to store."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "The tool library",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-tools-05",
+          "subjectId": "english",
+          "topicId": "text-v3-tools",
+          "difficulty": "hard",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "What evidence would best test whether the demonstrations increased drill borrowing independently of other changes?",
+          "context": "At the end of each month, the community centre used to sell donated tools to pay for its gardening classes. When attendance fell, a volunteer suggested lending the tools instead. Many residents only needed a drill or a spade for one afternoon. The centre tested the idea for eight Saturdays, recording what people borrowed and when they returned it. The spades went out almost every weekend, but the drills sat untouched until the centre began offering short demonstrations. At the end of the trial, the centre kept the loan service and added a second demonstration on Saturdays. It still sold duplicate tools that it had no space to store.",
+          "contextId": "text-v3-tools",
+          "answers": [
+            "The total number of tools donated before the trial",
+            "The distance from the centre to the nearest garden",
+            "Drill loans on comparable Saturdays with and without demonstrations",
+            "The number of spades sold at the end of each month"
+          ],
+          "correctIndex": 2,
+          "explanation": "Comparing similar Saturdays isolates the presence of a demonstration more directly than the other data would.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "The tool library — original passage supplied with the question; URL identifies the NTC specification for the Reading section.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: Drill loans on comparable Saturdays with and without demonstrations. Evidence from the passage: Comparing similar Saturdays isolates the presence of a demonstration more directly than the other data would."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "The tool library",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        }
+      ]
+    },
+    {
+      "id": "text-v3-bus",
+      "title": "A quieter route",
+      "questions": [
+        {
+          "id": "english-bus-01",
+          "subjectId": "english",
+          "topicId": "text-v3-bus",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "What obstacle did most pupils mention?",
+          "context": "A school asked pupils why they rarely walked to the sports hall. Most said it was hard to cross the main road. The head teacher showed them a longer route through a park, which avoided the busiest crossing. She expected the added distance to discourage younger pupils. In the first week, more younger pupils chose the park route than older ones. A teacher noticed that many younger pupils walked with friends, whereas older pupils often arrived alone after other activities. The school decided to ask them about their schedules before concluding that one age group preferred longer walks.",
+          "contextId": "text-v3-bus",
+          "answers": [
+            "Paying to enter the park",
+            "Carrying sports equipment",
+            "Finding the hall entrance",
+            "Crossing the main road"
+          ],
+          "correctIndex": 3,
+          "explanation": "Pupils identified the busy road crossing as the obstacle.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "A quieter route — original passage supplied with the question; URL identifies the NTC specification for the Reading section.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: Crossing the main road. Evidence from the passage: Pupils identified the busy road crossing as the obstacle."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "A quieter route",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-bus-02",
+          "subjectId": "english",
+          "topicId": "text-v3-bus",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "Where did the longer route go?",
+          "context": "A school asked pupils why they rarely walked to the sports hall. Most said it was hard to cross the main road. The head teacher showed them a longer route through a park, which avoided the busiest crossing. She expected the added distance to discourage younger pupils. In the first week, more younger pupils chose the park route than older ones. A teacher noticed that many younger pupils walked with friends, whereas older pupils often arrived alone after other activities. The school decided to ask them about their schedules before concluding that one age group preferred longer walks.",
+          "contextId": "text-v3-bus",
+          "answers": [
+            "Through a park",
+            "Past a market",
+            "Across a bridge",
+            "Along a railway"
+          ],
+          "correctIndex": 0,
+          "explanation": "The head teacher showed them a route through a park.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "A quieter route — original passage supplied with the question; URL identifies the NTC specification for the Reading section.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: Through a park. Evidence from the passage: The head teacher showed them a route through a park."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "A quieter route",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-bus-03",
+          "subjectId": "english",
+          "topicId": "text-v3-bus",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "What result surprised the head teacher’s expectation?",
+          "context": "A school asked pupils why they rarely walked to the sports hall. Most said it was hard to cross the main road. The head teacher showed them a longer route through a park, which avoided the busiest crossing. She expected the added distance to discourage younger pupils. In the first week, more younger pupils chose the park route than older ones. A teacher noticed that many younger pupils walked with friends, whereas older pupils often arrived alone after other activities. The school decided to ask them about their schedules before concluding that one age group preferred longer walks.",
+          "contextId": "text-v3-bus",
+          "answers": [
+            "Most pupils still chose the busiest crossing.",
+            "More younger pupils chose the longer route than older pupils.",
+            "The park route turned out to be shorter.",
+            "Older pupils always arrived in groups."
+          ],
+          "correctIndex": 1,
+          "explanation": "She expected the extra distance to discourage younger pupils, yet more of them chose the park route.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "A quieter route — original passage supplied with the question; URL identifies the NTC specification for the Reading section.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: More younger pupils chose the longer route than older pupils.. Evidence from the passage: She expected the extra distance to discourage younger pupils, yet more of them chose the park route."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "A quieter route",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-bus-04",
+          "subjectId": "english",
+          "topicId": "text-v3-bus",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "What does “whereas” connect in this passage?",
+          "context": "A school asked pupils why they rarely walked to the sports hall. Most said it was hard to cross the main road. The head teacher showed them a longer route through a park, which avoided the busiest crossing. She expected the added distance to discourage younger pupils. In the first week, more younger pupils chose the park route than older ones. A teacher noticed that many younger pupils walked with friends, whereas older pupils often arrived alone after other activities. The school decided to ask them about their schedules before concluding that one age group preferred longer walks.",
+          "contextId": "text-v3-bus",
+          "answers": [
+            "A reason that the park was closed",
+            "Two events that happened in the same order",
+            "A contrast between how the age groups arrived",
+            "A description of two identical schedules"
+          ],
+          "correctIndex": 2,
+          "explanation": "The word contrasts younger pupils walking with friends and older pupils often arriving alone.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "A quieter route — original passage supplied with the question; URL identifies the NTC specification for the Reading section.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: A contrast between how the age groups arrived. Evidence from the passage: The word contrasts younger pupils walking with friends and older pupils often arriving alone."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "A quieter route",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-bus-05",
+          "subjectId": "english",
+          "topicId": "text-v3-bus",
+          "difficulty": "hard",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "Why would the school collect information about schedules?",
+          "context": "A school asked pupils why they rarely walked to the sports hall. Most said it was hard to cross the main road. The head teacher showed them a longer route through a park, which avoided the busiest crossing. She expected the added distance to discourage younger pupils. In the first week, more younger pupils chose the park route than older ones. A teacher noticed that many younger pupils walked with friends, whereas older pupils often arrived alone after other activities. The school decided to ask them about their schedules before concluding that one age group preferred longer walks.",
+          "contextId": "text-v3-bus",
+          "answers": [
+            "Pupils’ schedules show exactly how long the park route is.",
+            "Schedules reveal how often the busiest crossing closes.",
+            "The main road is open only between scheduled lessons.",
+            "Other commitments might influence route choice separately from age."
+          ],
+          "correctIndex": 3,
+          "explanation": "The older pupils often arrived after other activities. Their schedules could affect route choice, so age alone may not explain the difference.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "A quieter route — original passage supplied with the question; URL identifies the NTC specification for the Reading section.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: Other commitments might influence route choice separately from age.. Evidence from the passage: The older pupils often arrived after other activities. Their schedules could affect route choice, so age alone may not explain the difference."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "A quieter route",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        }
+      ]
+    },
+    {
+      "id": "text-v3-seeds",
+      "title": "The travelling seed box",
+      "questions": [
+        {
+          "id": "english-seeds-01",
+          "subjectId": "english",
+          "topicId": "text-v3-seeds",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "When could residents take seeds?",
+          "context": "A village library placed a box of labelled seed envelopes by its door. Residents could take seeds in spring and bring back seeds from their own gardens after the harvest. The librarian kept a notebook beside the box so that residents could record growing advice. In the first year, fewer envelopes came back than went out. Some gardeners said their plants had not produced usable seed. The librarian therefore removed a notice asking each borrower to replace every envelope. She replaced it with an invitation to bring seed if possible or leave advice in the notebook. The next spring there were still fewer returned envelopes than the library had lent, but the notebook contained advice about planting times for most of the seeds.",
+          "contextId": "text-v3-seeds",
+          "answers": [
+            "In spring",
+            "Only after harvest",
+            "At the start of winter",
+            "Only when the notebook was full"
+          ],
+          "correctIndex": 0,
+          "explanation": "The second sentence states that residents could take seeds in spring.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "The travelling seed box — original passage supplied with the question; URL identifies the NTC specification for the Reading section.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: In spring. Evidence from the passage: The second sentence states that residents could take seeds in spring."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "The travelling seed box",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-seeds-02",
+          "subjectId": "english",
+          "topicId": "text-v3-seeds",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "Where could gardeners record advice?",
+          "context": "A village library placed a box of labelled seed envelopes by its door. Residents could take seeds in spring and bring back seeds from their own gardens after the harvest. The librarian kept a notebook beside the box so that residents could record growing advice. In the first year, fewer envelopes came back than went out. Some gardeners said their plants had not produced usable seed. The librarian therefore removed a notice asking each borrower to replace every envelope. She replaced it with an invitation to bring seed if possible or leave advice in the notebook. The next spring there were still fewer returned envelopes than the library had lent, but the notebook contained advice about planting times for most of the seeds.",
+          "contextId": "text-v3-seeds",
+          "answers": [
+            "On the library’s front door",
+            "In the notebook beside the box",
+            "On a school noticeboard",
+            "In a separate seed envelope"
+          ],
+          "correctIndex": 1,
+          "explanation": "The librarian placed a notebook beside the seed box for that purpose.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "The travelling seed box — original passage supplied with the question; URL identifies the NTC specification for the Reading section.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: In the notebook beside the box. Evidence from the passage: The librarian placed a notebook beside the seed box for that purpose."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "The travelling seed box",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-seeds-03",
+          "subjectId": "english",
+          "topicId": "text-v3-seeds",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "What prevented some gardeners from returning seeds?",
+          "context": "A village library placed a box of labelled seed envelopes by its door. Residents could take seeds in spring and bring back seeds from their own gardens after the harvest. The librarian kept a notebook beside the box so that residents could record growing advice. In the first year, fewer envelopes came back than went out. Some gardeners said their plants had not produced usable seed. The librarian therefore removed a notice asking each borrower to replace every envelope. She replaced it with an invitation to bring seed if possible or leave advice in the notebook. The next spring there were still fewer returned envelopes than the library had lent, but the notebook contained advice about planting times for most of the seeds.",
+          "contextId": "text-v3-seeds",
+          "answers": [
+            "They could not find any envelopes.",
+            "The library stopped accepting seeds.",
+            "Their plants had not produced usable seed.",
+            "They missed the last spring meeting."
+          ],
+          "correctIndex": 2,
+          "explanation": "Some plants did not produce seeds suitable for returning.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "The travelling seed box — original passage supplied with the question; URL identifies the NTC specification for the Reading section.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: Their plants had not produced usable seed.. Evidence from the passage: Some plants did not produce seeds suitable for returning."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "The travelling seed box",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-seeds-04",
+          "subjectId": "english",
+          "topicId": "text-v3-seeds",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "What new way to contribute did the replacement notice emphasise?",
+          "context": "A village library placed a box of labelled seed envelopes by its door. Residents could take seeds in spring and bring back seeds from their own gardens after the harvest. The librarian kept a notebook beside the box so that residents could record growing advice. In the first year, fewer envelopes came back than went out. Some gardeners said their plants had not produced usable seed. The librarian therefore removed a notice asking each borrower to replace every envelope. She replaced it with an invitation to bring seed if possible or leave advice in the notebook. The next spring there were still fewer returned envelopes than the library had lent, but the notebook contained advice about planting times for most of the seeds.",
+          "contextId": "text-v3-seeds",
+          "answers": [
+            "Paying for seeds after harvesting",
+            "Bringing two envelopes for every one borrowed",
+            "Replacing each label with the gardener’s name",
+            "Leaving growing advice when seed could not be returned"
+          ],
+          "correctIndex": 3,
+          "explanation": "The new invitation allowed residents to contribute advice as well as returning seeds when possible.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "The travelling seed box — original passage supplied with the question; URL identifies the NTC specification for the Reading section.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: Leaving growing advice when seed could not be returned. Evidence from the passage: The new invitation allowed residents to contribute advice as well as returning seeds when possible."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "The travelling seed box",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-seeds-05",
+          "subjectId": "english",
+          "topicId": "text-v3-seeds",
+          "difficulty": "hard",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "What conclusion does the second spring’s evidence support?",
+          "context": "A village library placed a box of labelled seed envelopes by its door. Residents could take seeds in spring and bring back seeds from their own gardens after the harvest. The librarian kept a notebook beside the box so that residents could record growing advice. In the first year, fewer envelopes came back than went out. Some gardeners said their plants had not produced usable seed. The librarian therefore removed a notice asking each borrower to replace every envelope. She replaced it with an invitation to bring seed if possible or leave advice in the notebook. The next spring there were still fewer returned envelopes than the library had lent, but the notebook contained advice about planting times for most of the seeds.",
+          "contextId": "text-v3-seeds",
+          "answers": [
+            "The project collected growing knowledge even though seed returns remained low.",
+            "The project had enough returned seeds to replace every loan.",
+            "Most gardeners grew more plants than in the first year.",
+            "Removing the notice made each plant produce more seed."
+          ],
+          "correctIndex": 0,
+          "explanation": "The notebook covered most seeds, while returns still did not match the number lent.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "The travelling seed box — original passage supplied with the question; URL identifies the NTC specification for the Reading section.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: The project collected growing knowledge even though seed returns remained low.. Evidence from the passage: The notebook covered most seeds, while returns still did not match the number lent."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "The travelling seed box",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        }
+      ]
+    },
+    {
+      "id": "text-v3-exhibit",
+      "title": "An exhibit with two labels",
+      "questions": [
+        {
+          "id": "english-exhibit-01",
+          "subjectId": "english",
+          "topicId": "text-v3-exhibit",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "What was difficult to see in the photograph?",
+          "context": "A museum received a jacket that a family believed had belonged to a railway worker. A photograph showed a relative in a similar jacket, but the buttons were hard to see. Inside the donated jacket, staff found a tailor’s label from a town that had a railway workshop. They planned a temporary display with two labels. The first described the family’s account, and the second listed what the photograph and tailor’s label could establish. They invited visitors to suggest records that might connect the owner to the workshop. One visitor remembered a staff register kept by the local archive. The curator asked the archive for a copy before changing the display.",
+          "contextId": "text-v3-exhibit",
+          "answers": [
+            "The jacket sleeves",
+            "The buttons",
+            "The station name",
+            "The relative’s shoes"
+          ],
+          "correctIndex": 1,
+          "explanation": "The text says the buttons were hard to see.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "An exhibit with two labels — original passage supplied with the question; URL identifies the NTC specification for the Reading section.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: The buttons. Evidence from the passage: The text says the buttons were hard to see."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "An exhibit with two labels",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-exhibit-02",
+          "subjectId": "english",
+          "topicId": "text-v3-exhibit",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "What did staff find inside the jacket?",
+          "context": "A museum received a jacket that a family believed had belonged to a railway worker. A photograph showed a relative in a similar jacket, but the buttons were hard to see. Inside the donated jacket, staff found a tailor’s label from a town that had a railway workshop. They planned a temporary display with two labels. The first described the family’s account, and the second listed what the photograph and tailor’s label could establish. They invited visitors to suggest records that might connect the owner to the workshop. One visitor remembered a staff register kept by the local archive. The curator asked the archive for a copy before changing the display.",
+          "contextId": "text-v3-exhibit",
+          "answers": [
+            "A staff register",
+            "A railway ticket",
+            "A tailor’s label",
+            "A signed photograph"
+          ],
+          "correctIndex": 2,
+          "explanation": "Staff found the label of a tailor from a town with a railway workshop.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "An exhibit with two labels — original passage supplied with the question; URL identifies the NTC specification for the Reading section.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: A tailor’s label. Evidence from the passage: Staff found the label of a tailor from a town with a railway workshop."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "An exhibit with two labels",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-exhibit-03",
+          "subjectId": "english",
+          "topicId": "text-v3-exhibit",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "What record did the visitor mention?",
+          "context": "A museum received a jacket that a family believed had belonged to a railway worker. A photograph showed a relative in a similar jacket, but the buttons were hard to see. Inside the donated jacket, staff found a tailor’s label from a town that had a railway workshop. They planned a temporary display with two labels. The first described the family’s account, and the second listed what the photograph and tailor’s label could establish. They invited visitors to suggest records that might connect the owner to the workshop. One visitor remembered a staff register kept by the local archive. The curator asked the archive for a copy before changing the display.",
+          "contextId": "text-v3-exhibit",
+          "answers": [
+            "A tailor’s order book",
+            "A passenger timetable",
+            "A family diary",
+            "A staff register"
+          ],
+          "correctIndex": 3,
+          "explanation": "The visitor suggested a staff register kept by the local archive.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "An exhibit with two labels — original passage supplied with the question; URL identifies the NTC specification for the Reading section.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: A staff register. Evidence from the passage: The visitor suggested a staff register kept by the local archive."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "An exhibit with two labels",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-exhibit-04",
+          "subjectId": "english",
+          "topicId": "text-v3-exhibit",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "What was the purpose of using two labels?",
+          "context": "A museum received a jacket that a family believed had belonged to a railway worker. A photograph showed a relative in a similar jacket, but the buttons were hard to see. Inside the donated jacket, staff found a tailor’s label from a town that had a railway workshop. They planned a temporary display with two labels. The first described the family’s account, and the second listed what the photograph and tailor’s label could establish. They invited visitors to suggest records that might connect the owner to the workshop. One visitor remembered a staff register kept by the local archive. The curator asked the archive for a copy before changing the display.",
+          "contextId": "text-v3-exhibit",
+          "answers": [
+            "To distinguish the family’s account from what the other evidence showed",
+            "To translate each sentence into another language",
+            "To list the jacket’s measurements in two units",
+            "To show that two different jackets were on display"
+          ],
+          "correctIndex": 0,
+          "explanation": "One label presented the family’s account. The other listed what the photograph and tailor’s label could establish.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "An exhibit with two labels — original passage supplied with the question; URL identifies the NTC specification for the Reading section.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: To distinguish the family’s account from what the other evidence showed. Evidence from the passage: One label presented the family’s account. The other listed what the photograph and tailor’s label could establish."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "An exhibit with two labels",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-exhibit-05",
+          "subjectId": "english",
+          "topicId": "text-v3-exhibit",
+          "difficulty": "hard",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "Which conclusion can the curator draw from the tailor’s label alone?",
+          "context": "A museum received a jacket that a family believed had belonged to a railway worker. A photograph showed a relative in a similar jacket, but the buttons were hard to see. Inside the donated jacket, staff found a tailor’s label from a town that had a railway workshop. They planned a temporary display with two labels. The first described the family’s account, and the second listed what the photograph and tailor’s label could establish. They invited visitors to suggest records that might connect the owner to the workshop. One visitor remembered a staff register kept by the local archive. The curator asked the archive for a copy before changing the display.",
+          "contextId": "text-v3-exhibit",
+          "answers": [
+            "It proves the relative in the photograph owned the donated jacket.",
+            "It links the jacket to a tailor in the town, while the owner’s job still needs evidence.",
+            "It proves the relative worked in the railway workshop.",
+            "It dates the photograph to the workshop’s opening day."
+          ],
+          "correctIndex": 1,
+          "explanation": "The label identifies a tailor’s location. It gives no name or occupation for the person who wore the jacket.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "An exhibit with two labels — original passage supplied with the question; URL identifies the NTC specification for the Reading section.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: It links the jacket to a tailor in the town, while the owner’s job still needs evidence.. Evidence from the passage: The label identifies a tailor’s location. It gives no name or occupation for the person who wore the jacket."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "An exhibit with two labels",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        }
+      ]
     }
   ]
 }

@@ -993,7 +993,7 @@
       "name": "Ағылшын тілі",
       "icon": "A",
       "mandatory": false,
-      "questionCount": 43,
+      "questionCount": 63,
       "approvedQuestionCount": 0,
       "file": "./questions/english.json",
       "topics": [
@@ -1041,6 +1041,26 @@
           "id": "variant-two-section-4",
           "title": "Synthesis and analysis",
           "questionCount": 4
+        },
+        {
+          "id": "text-v3-tools",
+          "title": "The tool library",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-bus",
+          "title": "A quieter route",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-seeds",
+          "title": "The travelling seed box",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-exhibit",
+          "title": "An exhibit with two labels",
+          "questionCount": 5
         }
       ],
       "approvedBreakdown": {
