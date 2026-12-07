@@ -2375,6 +2375,764 @@
           "officialSection": "Есептер"
         }
       ]
+    },
+    {
+      "id": "variant-four-section-6",
+      "title": "Есептер",
+      "questions": [
+        {
+          "id": "chemistry-v4-01",
+          "subjectId": "chemistry",
+          "topicId": "variant-four-section-6",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "SI жүйесінде газ қысымы қай бірлікпен өлшенеді?",
+          "answers": [
+            "Джоуль",
+            "Паскаль",
+            "Ватт",
+            "Моль"
+          ],
+          "correctIndex": 1,
+          "explanation": "Бір паскаль бір шаршы метрге түсетін бір ньютон күшке тең.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Gas Pressure",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68750/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Паскаль. Бір паскаль бір шаршы метрге түсетін бір ньютон күшке тең."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Қысым бірлігі",
+          "learningObjective": "«Қысым бірлігі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Есептер"
+        },
+        {
+          "id": "chemistry-v4-02",
+          "subjectId": "chemistry",
+          "topicId": "variant-four-section-6",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Газ заңдарында 27 °C орнына шамамен қандай абсолют температура қолданылады?",
+          "answers": [
+            "300 К",
+            "246 К",
+            "27 К",
+            "327 К"
+          ],
+          "correctIndex": 0,
+          "explanation": "Кельвин шкаласына ауыстыру үшін 273,15 қосамыз.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Relating Pressure, Volume, Amount, and Temperature: The Ideal Gas Law",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68751/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "300 К. Кельвин шкаласына ауыстыру үшін 273,15 қосамыз."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Абсолют температура",
+          "learningObjective": "«Абсолют температура» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Есептер"
+        },
+        {
+          "id": "chemistry-v4-11",
+          "subjectId": "chemistry",
+          "topicId": "variant-four-section-6",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жабық қатты ыдыста 300 К температурада қысым 120 кПа. Газ 450 К-ге дейін қызса, қысым қандай?",
+          "answers": [
+            "80 кПа",
+            "150 кПа",
+            "240 кПа",
+            "180 кПа"
+          ],
+          "correctIndex": 3,
+          "explanation": "Газ мөлшері мен көлемі тұрақты. P₂ = 120 × 450/300 = 180 кПа.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Relating Pressure, Volume, Amount, and Temperature: The Ideal Gas Law",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68751/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "180 кПа. Газ мөлшері мен көлемі тұрақты. P₂ = 120 × 450/300 = 180 кПа."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Бекітілген көлемдегі қысым",
+          "learningObjective": "«Бекітілген көлемдегі қысым» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Есептер"
+        },
+        {
+          "id": "chemistry-v4-12",
+          "subjectId": "chemistry",
+          "topicId": "variant-four-section-6",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Идеал газ 300 К-де, 100 кПа қысымда 24,94 л алады. R = 8,314 кПа·л/(моль·К). Зат мөлшері шамамен қанша?",
+          "answers": [
+            "0,50 моль",
+            "2,00 моль",
+            "1,00 моль",
+            "10,0 моль"
+          ],
+          "correctIndex": 2,
+          "explanation": "n = PV/(RT) = 100 × 24,94/(8,314 × 300) ≈ 1,00 моль.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Relating Pressure, Volume, Amount, and Temperature: The Ideal Gas Law",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68751/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "1,00 моль. n = PV/(RT) = 100 × 24,94/(8,314 × 300) ≈ 1,00 моль."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Идеал газдың зат мөлшері",
+          "learningObjective": "«Идеал газдың зат мөлшері» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Есептер"
+        },
+        {
+          "id": "chemistry-v4-13",
+          "subjectId": "chemistry",
+          "topicId": "variant-four-section-6",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қоспада 2 моль неон және 3 моль аргон бар. Жалпы қысым 250 кПа. Неонның парциалдық қысымы қанша?",
+          "answers": [
+            "150 кПа",
+            "100 кПа",
+            "125 кПа",
+            "50 кПа"
+          ],
+          "correctIndex": 1,
+          "explanation": "Неонның мольдік үлесі 2/5. Парциалдық қысым 250 × 2/5 = 100 кПа.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Stoichiometry of Gaseous Substances, Mixtures, and Reactions",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68752/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "100 кПа. Неонның мольдік үлесі 2/5. Парциалдық қысым 250 × 2/5 = 100 кПа."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Мольдік үлес пен парциалдық қысым",
+          "learningObjective": "«Мольдік үлес пен парциалдық қысым» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Есептер"
+        },
+        {
+          "id": "chemistry-v4-14",
+          "subjectId": "chemistry",
+          "topicId": "variant-four-section-6",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бірдей жағдайларда He (4 г/моль) және Ne (20 г/моль) газдарының эффузия жылдамдықтарының r(He)/r(Ne) қатынасы қандай?",
+          "answers": [
+            "√5",
+            "5",
+            "1/√5",
+            "1/5"
+          ],
+          "correctIndex": 0,
+          "explanation": "Грэм заңы бойынша жылдамдық молярлық массаның квадрат түбіріне кері пропорционал. Қатынас √(20/4).",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Effusion and Diffusion of Gases",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68754/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "√5. Грэм заңы бойынша жылдамдық молярлық массаның квадрат түбіріне кері пропорционал. Қатынас √(20/4)."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Эффузия жылдамдығын салыстыру",
+          "learningObjective": "«Эффузия жылдамдығын салыстыру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Есептер"
+        },
+        {
+          "id": "chemistry-v4-15",
+          "subjectId": "chemistry",
+          "topicId": "variant-four-section-6",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Идеал газдың тығыздығы 300 К және 100 кПа кезінде 1,12 г/л. R = 8,314 кПа·л/(моль·К). Молярлық массасы шамамен қандай?",
+          "answers": [
+            "14 г/моль",
+            "44 г/моль",
+            "56 г/моль",
+            "28 г/моль"
+          ],
+          "correctIndex": 3,
+          "explanation": "ρ = PM/(RT), сондықтан M = 1,12 × 8,314 × 300/100 ≈ 28 г/моль.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Stoichiometry of Gaseous Substances, Mixtures, and Reactions",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68752/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "28 г/моль. ρ = PM/(RT), сондықтан M = 1,12 × 8,314 × 300/100 ≈ 28 г/моль."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Газ тығыздығы мен молярлық масса",
+          "learningObjective": "«Газ тығыздығы мен молярлық масса» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Есептер"
+        },
+        {
+          "id": "chemistry-v4-16",
+          "subjectId": "chemistry",
+          "topicId": "variant-four-section-6",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2 CO(g) + O₂(g) → 2 CO₂(g). Көміртек(II) оксидінің 6 л көлемі толық реакцияға түссе, бірдей температура мен қысымда CO₂ көлемі қандай?",
+          "answers": [
+            "3 л",
+            "9 л",
+            "6 л",
+            "12 л"
+          ],
+          "correctIndex": 2,
+          "explanation": "Бірдей қысым мен температурада көлемдер коэффициенттерге пропорционал. CO мен CO₂ қатынасы 2:2.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Stoichiometry of Gaseous Substances, Mixtures, and Reactions",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68752/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "6 л. Бірдей қысым мен температурада көлемдер коэффициенттерге пропорционал. CO мен CO₂ қатынасы 2:2."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Реакциядағы газ көлемдері",
+          "learningObjective": "«Реакциядағы газ көлемдері» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Есептер"
+        },
+        {
+          "id": "chemistry-v4-17",
+          "subjectId": "chemistry",
+          "topicId": "variant-four-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Газ 300 К-де 3,0 л көлем алып, 200 кПа қысым жасайды. Зат мөлшері тұрақты. 450 К-де 150 кПа қысымда көлемі қандай болады?",
+          "answers": [
+            "3,4 л",
+            "6,0 л",
+            "4,5 л",
+            "2,0 л"
+          ],
+          "correctIndex": 1,
+          "explanation": "P₁V₁/T₁ = P₂V₂/T₂. Осыдан V₂ = 200 × 3,0 × 450/(300 × 150) = 6,0 л.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Relating Pressure, Volume, Amount, and Temperature: The Ideal Gas Law",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68751/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "6,0 л. P₁V₁/T₁ = P₂V₂/T₂. Осыдан V₂ = 200 × 3,0 × 450/(300 × 150) = 6,0 л."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Қысым мен температураның қатар өзгеруі",
+          "learningObjective": "«Қысым мен температураның қатар өзгеруі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Есептер"
+        },
+        {
+          "id": "chemistry-v4-18",
+          "subjectId": "chemistry",
+          "topicId": "variant-four-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Су үстінде жиналған газдың жалпы қысымы 105 кПа, су буының парциалдық қысымы 5 кПа. Көлемі 2,494 л және температурасы 300 К. R = 8,314 кПа·л/(моль·К). Құрғақ газдың мөлшері шамамен қанша?",
+          "answers": [
+            "0,100 моль",
+            "0,105 моль",
+            "0,005 моль",
+            "1,00 моль"
+          ],
+          "correctIndex": 0,
+          "explanation": "Құрғақ газдың қысымы 105 − 5 = 100 кПа. n = 100 × 2,494/(8,314 × 300) ≈ 0,100 моль.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Stoichiometry of Gaseous Substances, Mixtures, and Reactions",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68752/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "0,100 моль. Құрғақ газдың қысымы 105 − 5 = 100 кПа. n = 100 × 2,494/(8,314 × 300) ≈ 0,100 моль."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Су буымен бірге жиналған газ",
+          "learningObjective": "«Су буымен бірге жиналған газ» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Есептер"
+        },
+        {
+          "id": "chemistry-v4-19",
+          "subjectId": "chemistry",
+          "topicId": "variant-four-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір қатты ыдыста реакцияға дейін бір температурада CO парциалдық қысымы 60 кПа, O₂ қысымы 40 кПа. 2 CO(g) + O₂(g) → 2 CO₂(g) толық жүрді. Бастапқы температураға қайта келгенде жалпы қысым қандай?",
+          "answers": [
+            "60 кПа",
+            "100 кПа",
+            "10 кПа",
+            "70 кПа"
+          ],
+          "correctIndex": 3,
+          "explanation": "Тұрақты T және V кезінде қысым зат мөлшеріне пропорционал. CO толық жұмсалғанда O₂ қысымы 30 кПа-ға азаяды, CO₂ қысымы 60 кПа болады. Жалпы қысым 10 + 60 = 70 кПа.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Stoichiometry of Gaseous Substances, Mixtures, and Reactions",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68752/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "70 кПа. Тұрақты T және V кезінде қысым зат мөлшеріне пропорционал. CO толық жұмсалғанда O₂ қысымы 30 кПа-ға азаяды, CO₂ қысымы 60 кПа болады. Жалпы қысым 10 + 60 = 70 кПа."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Газдардың реакциядан кейінгі қысымы",
+          "learningObjective": "«Газдардың реакциядан кейінгі қысымы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Есептер"
+        },
+        {
+          "id": "chemistry-v4-20",
+          "subjectId": "chemistry",
+          "topicId": "variant-four-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Температурасы бірдей екі қатты ыдыс қосылды. 2,0 л ыдыста неон 300 кПа, 3,0 л ыдыста аргон 100 кПа. Температура тұрақты. Тепе-теңдік орнағанда жалпы қысым қандай?",
+          "answers": [
+            "200 кПа",
+            "400 кПа",
+            "180 кПа",
+            "150 кПа"
+          ],
+          "correctIndex": 2,
+          "explanation": "Әр газ 5,0 л көлемді алады. Неон қысымы 300 × 2/5 = 120 кПа, аргон қысымы 100 × 3/5 = 60 кПа. Қосындысы 180 кПа.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Stoichiometry of Gaseous Substances, Mixtures, and Reactions",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68752/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "180 кПа. Әр газ 5,0 л көлемді алады. Неон қысымы 300 × 2/5 = 120 кПа, аргон қысымы 100 × 3/5 = 60 кПа. Қосындысы 180 кПа."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Әртүрлі көлемдегі газдарды біріктіру",
+          "learningObjective": "«Әртүрлі көлемдегі газдарды біріктіру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Есептер"
+        }
+      ]
+    },
+    {
+      "id": "variant-four-section-2",
+      "title": "Химиялық реакциялардың жүру заңдылықтары",
+      "questions": [
+        {
+          "id": "chemistry-v4-03",
+          "subjectId": "chemistry",
+          "topicId": "variant-four-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тұрақты температурада бірдей газ мөлшерінің көлемі екі есе азайды. Қысымы қалай өзгереді?",
+          "answers": [
+            "Екі есе кемиді.",
+            "Төрт есе артады.",
+            "Өзгермейді.",
+            "Екі есе артады."
+          ],
+          "correctIndex": 3,
+          "explanation": "Температура мен зат мөлшері тұрақты болса, PV көбейтіндісі тұрақты.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Relating Pressure, Volume, Amount, and Temperature: The Ideal Gas Law",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68751/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Екі есе артады.. Температура мен зат мөлшері тұрақты болса, PV көбейтіндісі тұрақты."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Бойль заңы",
+          "learningObjective": "«Бойль заңы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v4-04",
+          "subjectId": "chemistry",
+          "topicId": "variant-four-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тұрақты қысымда бірдей мөлшердегі идеал газдың абсолют температурасы екі есе өсті. Көлемі қалай өзгереді?",
+          "answers": [
+            "Екі есе кемиді.",
+            "Төрт есе артады.",
+            "Екі есе артады.",
+            "Өзгермейді."
+          ],
+          "correctIndex": 2,
+          "explanation": "Тұрақты қысымда V/T тұрақты. Абсолют температура екі еселенсе, көлем де екі еселенеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Relating Pressure, Volume, Amount, and Temperature: The Ideal Gas Law",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68751/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Екі есе артады.. Тұрақты қысымда V/T тұрақты. Абсолют температура екі еселенсе, көлем де екі еселенеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Шарль заңы",
+          "learningObjective": "«Шарль заңы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v4-05",
+          "subjectId": "chemistry",
+          "topicId": "variant-four-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір қысым мен температурада көлемдері тең екі идеал газ үлгісінде қандай шама тең?",
+          "answers": [
+            "Молярлық масса",
+            "Зат мөлшері",
+            "Газ тығыздығы",
+            "Үлгілердің массасы"
+          ],
+          "correctIndex": 1,
+          "explanation": "PV = nRT теңдеуінде P, V және T бірдей болғанда, n бірдей шығады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Relating Pressure, Volume, Amount, and Temperature: The Ideal Gas Law",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68751/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Зат мөлшері. PV = nRT теңдеуінде P, V және T бірдей болғанда, n бірдей шығады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Авогадро заңы",
+          "learningObjective": "«Авогадро заңы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v4-06",
+          "subjectId": "chemistry",
+          "topicId": "variant-four-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір ыдыстағы идеал газ қоспасының жалпы қысымы қалай табылады?",
+          "answers": [
+            "Құрамдастардың парциалдық қысымдарын қосу арқылы",
+            "Ең үлкен парциалдық қысымды алу арқылы",
+            "Қысымдарды өзара көбейту арқылы",
+            "Парциалдық қысымдардың орташа мәнін алу арқылы"
+          ],
+          "correctIndex": 0,
+          "explanation": "Дальтон заңы бойынша әр газдың үлесі жалпы қысымға қосылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Stoichiometry of Gaseous Substances, Mixtures, and Reactions",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68752/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Құрамдастардың парциалдық қысымдарын қосу арқылы. Дальтон заңы бойынша әр газдың үлесі жалпы қысымға қосылады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Парциалдық қысым",
+          "learningObjective": "«Парциалдық қысым» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v4-09",
+          "subjectId": "chemistry",
+          "topicId": "variant-four-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай жағдайда нақты газдың идеал газдан ауытқуы айқын болады?",
+          "answers": [
+            "Төмен қысым және жоғары температурада",
+            "Жоғары қысым және төмен температурада",
+            "Төмен қысым және өзгермейтін жоғары температурада",
+            "Өте сиретілген күйде"
+          ],
+          "correctIndex": 1,
+          "explanation": "Жоғары қысым бөлшектерді жақындатады, ал төмен температурада молекулааралық тартылыстың әсері күшейеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Non-Ideal Gas Behavior",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68759/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жоғары қысым және төмен температурада. Жоғары қысым бөлшектерді жақындатады, ал төмен температурада молекулааралық тартылыстың әсері күшейеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Идеалдықтан ауытқу",
+          "learningObjective": "«Идеалдықтан ауытқу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        }
+      ]
+    },
+    {
+      "id": "variant-four-section-1",
+      "title": "Заттардың бөлшектері",
+      "questions": [
+        {
+          "id": "chemistry-v4-07",
+          "subjectId": "chemistry",
+          "topicId": "variant-four-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Идеал газдың абсолют температурасы қандай молекулалық шамамен тікелей байланысты?",
+          "answers": [
+            "Бір молекуланың массасымен",
+            "Молекулалар санының квадрат түбірімен",
+            "Молекуланың химиялық формуласымен",
+            "Орташа ілгерілемелі кинетикалық энергиямен"
+          ],
+          "correctIndex": 3,
+          "explanation": "Кинетикалық теория бойынша орташа ілгерілемелі кинетикалық энергия абсолют температураға пропорционал.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · The Kinetic-Molecular Theory",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68758/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Орташа ілгерілемелі кинетикалық энергиямен. Кинетикалық теория бойынша орташа ілгерілемелі кинетикалық энергия абсолют температураға пропорционал."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Газ температурасының мағынасы",
+          "learningObjective": "«Газ температурасының мағынасы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Заттардың бөлшектері"
+        },
+        {
+          "id": "chemistry-v4-08",
+          "subjectId": "chemistry",
+          "topicId": "variant-four-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Газдың өте кішкентай саңылаудан қысымы төмен жаққа өтуі қалай аталады?",
+          "answers": [
+            "Конденсация",
+            "Кристалдану",
+            "Эффузия",
+            "Седиментация"
+          ],
+          "correctIndex": 2,
+          "explanation": "Эффузия кезінде жеке газ бөлшектері өте кішкентай тесіктен өтеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Effusion and Diffusion of Gases",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68754/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Эффузия. Эффузия кезінде жеке газ бөлшектері өте кішкентай тесіктен өтеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Эффузия",
+          "learningObjective": "«Эффузия» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Заттардың бөлшектері"
+        },
+        {
+          "id": "chemistry-v4-10",
+          "subjectId": "chemistry",
+          "topicId": "variant-four-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Идеал газ моделінде бөлшектердің серпімді соқтығысуында қандай шама сақталады?",
+          "answers": [
+            "Соқтығысқан бөлшектердің жиынтық кинетикалық энергиясы",
+            "Әр бөлшектің жеке жылдамдығының бағыты",
+            "Әр бөлшектің жеке кинетикалық энергиясы",
+            "Ыдыстағы бөлшектер арасындағы қашықтық"
+          ],
+          "correctIndex": 0,
+          "explanation": "Серпімді соқтығысуда жеке бөлшектер энергия алмасуы мүмкін, бірақ олардың жиынтық кинетикалық энергиясы сақталады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · The Kinetic-Molecular Theory",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68758/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Соқтығысқан бөлшектердің жиынтық кинетикалық энергиясы. Серпімді соқтығысуда жеке бөлшектер энергия алмасуы мүмкін, бірақ олардың жиынтық кинетикалық энергиясы сақталады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Серпімді соқтығысу",
+          "learningObjective": "«Серпімді соқтығысу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Заттардың бөлшектері"
+        }
+      ]
     }
   ]
 }

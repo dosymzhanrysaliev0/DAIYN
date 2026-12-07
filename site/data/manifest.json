@@ -748,7 +748,7 @@
       "name": "Химия",
       "icon": "⚗",
       "mandatory": false,
-      "questionCount": 63,
+      "questionCount": 83,
       "approvedQuestionCount": 0,
       "file": "./questions/chemistry.json",
       "topics": [
@@ -811,6 +811,21 @@
           "id": "variant-three-section-6",
           "title": "Есептер",
           "questionCount": 8
+        },
+        {
+          "id": "variant-four-section-6",
+          "title": "Есептер",
+          "questionCount": 12
+        },
+        {
+          "id": "variant-four-section-2",
+          "title": "Химиялық реакциялардың жүру заңдылықтары",
+          "questionCount": 5
+        },
+        {
+          "id": "variant-four-section-1",
+          "title": "Заттардың бөлшектері",
+          "questionCount": 3
         }
       ],
       "approvedBreakdown": {
