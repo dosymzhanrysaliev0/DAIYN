@@ -1088,7 +1088,7 @@
       "name": "Ағылшын тілі",
       "icon": "A",
       "mandatory": false,
-      "questionCount": 63,
+      "questionCount": 83,
       "approvedQuestionCount": 0,
       "file": "./questions/english.json",
       "topics": [
@@ -1155,6 +1155,26 @@
         {
           "id": "text-v3-exhibit",
           "title": "An exhibit with two labels",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-tide",
+          "title": "Before the tide returns",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-chalk",
+          "title": "An artist’s open workshop",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-print",
+          "title": "A different print run",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-bench",
+          "title": "The bench on the lane",
           "questionCount": 5
         }
       ],

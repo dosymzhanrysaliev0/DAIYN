@@ -2421,6 +2421,810 @@
           "officialSection": "Reading"
         }
       ]
+    },
+    {
+      "id": "text-v4-tide",
+      "title": "Before the tide returns",
+      "questions": [
+        {
+          "id": "english-tide-01",
+          "subjectId": "english",
+          "topicId": "text-v4-tide",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "Which route is open throughout the day?",
+          "context": "Visitors to the salt marsh can use the boardwalk throughout the day, but the path across the sand is accessible only at low tide. A sign near the shelter shows the expected time of the next high tide. The time is an estimate: a strong wind can push water into the marsh earlier than expected. If water reaches the painted posts beside the sand path, turn back immediately. The shelter has a map of the boardwalk, which makes a longer loop and returns to the car park without crossing the sand.",
+          "contextId": "text-v4-tide",
+          "answers": [
+            "The sand path",
+            "A ferry route",
+            "The boardwalk",
+            "A path through the shelter"
+          ],
+          "correctIndex": 2,
+          "explanation": "The opening sentence distinguishes the boardwalk from the sand path.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Before the tide returns — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: The boardwalk. Evidence from the passage: The opening sentence distinguishes the boardwalk from the sand path."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Before the tide returns",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-tide-02",
+          "subjectId": "english",
+          "topicId": "text-v4-tide",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "Where can visitors find a boardwalk map?",
+          "context": "Visitors to the salt marsh can use the boardwalk throughout the day, but the path across the sand is accessible only at low tide. A sign near the shelter shows the expected time of the next high tide. The time is an estimate: a strong wind can push water into the marsh earlier than expected. If water reaches the painted posts beside the sand path, turn back immediately. The shelter has a map of the boardwalk, which makes a longer loop and returns to the car park without crossing the sand.",
+          "contextId": "text-v4-tide",
+          "answers": [
+            "At the painted posts",
+            "In the middle of the sand path",
+            "On the far side of the car park",
+            "In the shelter"
+          ],
+          "correctIndex": 3,
+          "explanation": "The final sentence identifies the shelter as the place with the map.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Before the tide returns — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: In the shelter. Evidence from the passage: The final sentence identifies the shelter as the place with the map."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Before the tide returns",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-tide-03",
+          "subjectId": "english",
+          "topicId": "text-v4-tide",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "What does “accessible” mean in the first sentence?",
+          "context": "Visitors to the salt marsh can use the boardwalk throughout the day, but the path across the sand is accessible only at low tide. A sign near the shelter shows the expected time of the next high tide. The time is an estimate: a strong wind can push water into the marsh earlier than expected. If water reaches the painted posts beside the sand path, turn back immediately. The shelter has a map of the boardwalk, which makes a longer loop and returns to the car park without crossing the sand.",
+          "contextId": "text-v4-tide",
+          "answers": [
+            "Possible to reach or use",
+            "Easy to photograph",
+            "Expensive to maintain",
+            "Hidden from view"
+          ],
+          "correctIndex": 0,
+          "explanation": "The passage explains when visitors can use the sand path.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Before the tide returns — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: Possible to reach or use. Evidence from the passage: The passage explains when visitors can use the sand path."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Before the tide returns",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-tide-04",
+          "subjectId": "english",
+          "topicId": "text-v4-tide",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "What is the purpose of mentioning wind?",
+          "context": "Visitors to the salt marsh can use the boardwalk throughout the day, but the path across the sand is accessible only at low tide. A sign near the shelter shows the expected time of the next high tide. The time is an estimate: a strong wind can push water into the marsh earlier than expected. If water reaches the painted posts beside the sand path, turn back immediately. The shelter has a map of the boardwalk, which makes a longer loop and returns to the car park without crossing the sand.",
+          "contextId": "text-v4-tide",
+          "answers": [
+            "To tell visitors which way the boardwalk turns",
+            "To explain why the expected tide time should not be treated as exact",
+            "To explain how the painted posts were installed",
+            "To describe when the car park opens"
+          ],
+          "correctIndex": 1,
+          "explanation": "Strong wind can change when the water reaches the marsh.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Before the tide returns — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: To explain why the expected tide time should not be treated as exact. Evidence from the passage: Strong wind can change when the water reaches the marsh."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Before the tide returns",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-tide-05",
+          "subjectId": "english",
+          "topicId": "text-v4-tide",
+          "difficulty": "hard",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "A visitor sees water at the painted posts before the predicted time. Which action follows the instructions and still allows a walk?",
+          "context": "Visitors to the salt marsh can use the boardwalk throughout the day, but the path across the sand is accessible only at low tide. A sign near the shelter shows the expected time of the next high tide. The time is an estimate: a strong wind can push water into the marsh earlier than expected. If water reaches the painted posts beside the sand path, turn back immediately. The shelter has a map of the boardwalk, which makes a longer loop and returns to the car park without crossing the sand.",
+          "contextId": "text-v4-tide",
+          "answers": [
+            "Continue across the sand until the predicted time.",
+            "Wait at the posts for the water to rise further.",
+            "Turn back and use the boardwalk loop.",
+            "Follow the water beyond the posts and return by sand."
+          ],
+          "correctIndex": 2,
+          "explanation": "The painted posts trigger the instruction to turn back, regardless of the estimate. The boardwalk offers an alternative.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Before the tide returns — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: Turn back and use the boardwalk loop.. Evidence from the passage: The painted posts trigger the instruction to turn back, regardless of the estimate. The boardwalk offers an alternative."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Before the tide returns",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        }
+      ]
+    },
+    {
+      "id": "text-v4-chalk",
+      "title": "An artist’s open workshop",
+      "questions": [
+        {
+          "id": "english-chalk-01",
+          "subjectId": "english",
+          "topicId": "text-v4-chalk",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "Where did Chen display the unfinished picture?",
+          "context": "For three weeks, artist Mira Chen left an unfinished picture on an easel in the town hall. Beside it she placed small sketches showing how she had moved the figures before beginning the large picture. Some visitors assumed that the sketches were separate finished works. Chen changed the labels so that each sketch had a date and a short note about the decision it recorded. At the final workshop, a visitor asked why a figure had disappeared. Chen pointed to the earliest drawing and explained that the figure had pulled the viewer’s attention away from the doorway.",
+          "contextId": "text-v4-chalk",
+          "answers": [
+            "In a railway station",
+            "In a private studio",
+            "In a school canteen",
+            "In the town hall"
+          ],
+          "correctIndex": 3,
+          "explanation": "The first sentence gives the location.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "An artist’s open workshop — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: In the town hall. Evidence from the passage: The first sentence gives the location."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "An artist’s open workshop",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-chalk-02",
+          "subjectId": "english",
+          "topicId": "text-v4-chalk",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "What did Chen add to each sketch’s label?",
+          "context": "For three weeks, artist Mira Chen left an unfinished picture on an easel in the town hall. Beside it she placed small sketches showing how she had moved the figures before beginning the large picture. Some visitors assumed that the sketches were separate finished works. Chen changed the labels so that each sketch had a date and a short note about the decision it recorded. At the final workshop, a visitor asked why a figure had disappeared. Chen pointed to the earliest drawing and explained that the figure had pulled the viewer’s attention away from the doorway.",
+          "contextId": "text-v4-chalk",
+          "answers": [
+            "A date and a note about a decision",
+            "A price and the buyer’s address",
+            "A list of paints and brushes",
+            "A quotation from a visitor"
+          ],
+          "correctIndex": 0,
+          "explanation": "The revised labels contain dates and explanations of decisions.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "An artist’s open workshop — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: A date and a note about a decision. Evidence from the passage: The revised labels contain dates and explanations of decisions."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "An artist’s open workshop",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-chalk-03",
+          "subjectId": "english",
+          "topicId": "text-v4-chalk",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "What had drawn attention away from the doorway?",
+          "context": "For three weeks, artist Mira Chen left an unfinished picture on an easel in the town hall. Beside it she placed small sketches showing how she had moved the figures before beginning the large picture. Some visitors assumed that the sketches were separate finished works. Chen changed the labels so that each sketch had a date and a short note about the decision it recorded. At the final workshop, a visitor asked why a figure had disappeared. Chen pointed to the earliest drawing and explained that the figure had pulled the viewer’s attention away from the doorway.",
+          "contextId": "text-v4-chalk",
+          "answers": [
+            "The notes on the wall",
+            "A figure in an early sketch",
+            "A bright light above the easel",
+            "The town hall entrance"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chen says a removed figure had competed with the doorway for attention.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "An artist’s open workshop — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: A figure in an early sketch. Evidence from the passage: Chen says a removed figure had competed with the doorway for attention."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "An artist’s open workshop",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-chalk-04",
+          "subjectId": "english",
+          "topicId": "text-v4-chalk",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "Why does the opening paragraph describe the sketches before discussing the labels?",
+          "context": "For three weeks, artist Mira Chen left an unfinished picture on an easel in the town hall. Beside it she placed small sketches showing how she had moved the figures before beginning the large picture. Some visitors assumed that the sketches were separate finished works. Chen changed the labels so that each sketch had a date and a short note about the decision it recorded. At the final workshop, a visitor asked why a figure had disappeared. Chen pointed to the earliest drawing and explained that the figure had pulled the viewer’s attention away from the doorway.",
+          "contextId": "text-v4-chalk",
+          "answers": [
+            "To suggest that the sketches were painted after the exhibition closed",
+            "To identify the oldest visitor before quoting their question",
+            "To establish what the sketches were meant to show before explaining the misunderstanding",
+            "To argue that every picture needs a frame"
+          ],
+          "correctIndex": 2,
+          "explanation": "The reader first learns that the sketches show revisions, then learns that some visitors mistook them for finished works.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "An artist’s open workshop — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: To establish what the sketches were meant to show before explaining the misunderstanding. Evidence from the passage: The reader first learns that the sketches show revisions, then learns that some visitors mistook them for finished works."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "An artist’s open workshop",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-chalk-05",
+          "subjectId": "english",
+          "topicId": "text-v4-chalk",
+          "difficulty": "hard",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "Which caption best reflects what the finished workshop revealed?",
+          "context": "For three weeks, artist Mira Chen left an unfinished picture on an easel in the town hall. Beside it she placed small sketches showing how she had moved the figures before beginning the large picture. Some visitors assumed that the sketches were separate finished works. Chen changed the labels so that each sketch had a date and a short note about the decision it recorded. At the final workshop, a visitor asked why a figure had disappeared. Chen pointed to the earliest drawing and explained that the figure had pulled the viewer’s attention away from the doorway.",
+          "contextId": "text-v4-chalk",
+          "answers": [
+            "The first drawing always reveals which version visitors will prefer.",
+            "Changing a label turns a preparatory drawing into a finished picture.",
+            "A finished picture contains every figure drawn during preparation.",
+            "Early drawings record choices that may be invisible in the final picture."
+          ],
+          "correctIndex": 3,
+          "explanation": "The removed figure illustrates a decision that can be seen in the sketches but not in the finished image.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "An artist’s open workshop — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: Early drawings record choices that may be invisible in the final picture.. Evidence from the passage: The removed figure illustrates a decision that can be seen in the sketches but not in the finished image."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "An artist’s open workshop",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        }
+      ]
+    },
+    {
+      "id": "text-v4-print",
+      "title": "A different print run",
+      "questions": [
+        {
+          "id": "english-print-01",
+          "subjectId": "english",
+          "topicId": "text-v4-print",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "How many copies did the newspaper print each Friday before the changes?",
+          "context": "A student newspaper used to print four hundred copies each Friday. By Monday, about a hundred copies usually remained on the racks. The editors cut the next print run to three hundred and moved one rack from a corridor to the main entrance. That week all the copies were taken before Friday afternoon. One editor said reducing the number had made the newspaper more popular. Another noted that the new rack location might have attracted people who had never noticed the paper. The team agreed to record how many copies were picked up from each location over the next month.",
+          "contextId": "text-v4-print",
+          "answers": [
+            "Four hundred",
+            "Three hundred",
+            "One hundred",
+            "Five hundred"
+          ],
+          "correctIndex": 0,
+          "explanation": "The first sentence gives the original print run.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "A different print run — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: Four hundred. Evidence from the passage: The first sentence gives the original print run."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "A different print run",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-print-02",
+          "subjectId": "english",
+          "topicId": "text-v4-print",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "Where did the editors move one rack?",
+          "context": "A student newspaper used to print four hundred copies each Friday. By Monday, about a hundred copies usually remained on the racks. The editors cut the next print run to three hundred and moved one rack from a corridor to the main entrance. That week all the copies were taken before Friday afternoon. One editor said reducing the number had made the newspaper more popular. Another noted that the new rack location might have attracted people who had never noticed the paper. The team agreed to record how many copies were picked up from each location over the next month.",
+          "contextId": "text-v4-print",
+          "answers": [
+            "To a corridor",
+            "To the main entrance",
+            "To the library desk",
+            "To the dining hall"
+          ],
+          "correctIndex": 1,
+          "explanation": "The rack was moved from a corridor to the main entrance.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "A different print run — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: To the main entrance. Evidence from the passage: The rack was moved from a corridor to the main entrance."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "A different print run",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-print-03",
+          "subjectId": "english",
+          "topicId": "text-v4-print",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "What did the team agree to track the following month?",
+          "context": "A student newspaper used to print four hundred copies each Friday. By Monday, about a hundred copies usually remained on the racks. The editors cut the next print run to three hundred and moved one rack from a corridor to the main entrance. That week all the copies were taken before Friday afternoon. One editor said reducing the number had made the newspaper more popular. Another noted that the new rack location might have attracted people who had never noticed the paper. The team agreed to record how many copies were picked up from each location over the next month.",
+          "contextId": "text-v4-print",
+          "answers": [
+            "The length of every article",
+            "The number of editors present",
+            "Copies taken from each location",
+            "The cost of replacing each rack"
+          ],
+          "correctIndex": 2,
+          "explanation": "The last sentence describes a record of copies picked up by location.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "A different print run — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: Copies taken from each location. Evidence from the passage: The last sentence describes a record of copies picked up by location."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "A different print run",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-print-04",
+          "subjectId": "english",
+          "topicId": "text-v4-print",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "Which word could replace “remained” without changing the meaning?",
+          "context": "A student newspaper used to print four hundred copies each Friday. By Monday, about a hundred copies usually remained on the racks. The editors cut the next print run to three hundred and moved one rack from a corridor to the main entrance. That week all the copies were taken before Friday afternoon. One editor said reducing the number had made the newspaper more popular. Another noted that the new rack location might have attracted people who had never noticed the paper. The team agreed to record how many copies were picked up from each location over the next month.",
+          "contextId": "text-v4-print",
+          "answers": [
+            "Were requested",
+            "Were printed",
+            "Were delivered",
+            "Were left"
+          ],
+          "correctIndex": 3,
+          "explanation": "The sentence describes unsold or unclaimed copies still on the racks on Monday.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "A different print run — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: Were left. Evidence from the passage: The sentence describes unsold or unclaimed copies still on the racks on Monday."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "A different print run",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-print-05",
+          "subjectId": "english",
+          "topicId": "text-v4-print",
+          "difficulty": "hard",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "Why does the smaller print run selling out prove little about increased popularity?",
+          "context": "A student newspaper used to print four hundred copies each Friday. By Monday, about a hundred copies usually remained on the racks. The editors cut the next print run to three hundred and moved one rack from a corridor to the main entrance. That week all the copies were taken before Friday afternoon. One editor said reducing the number had made the newspaper more popular. Another noted that the new rack location might have attracted people who had never noticed the paper. The team agreed to record how many copies were picked up from each location over the next month.",
+          "contextId": "text-v4-print",
+          "answers": [
+            "Fewer copies were available, and the rack location changed at the same time.",
+            "The team printed more copies than ever and changed no locations.",
+            "The newspaper was sold only to people who had already paid.",
+            "The editors recorded the number of readers before both changes."
+          ],
+          "correctIndex": 0,
+          "explanation": "A sold-out smaller print run does not establish that more copies were taken, and a second change makes the cause harder to identify.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "A different print run — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: Fewer copies were available, and the rack location changed at the same time.. Evidence from the passage: A sold-out smaller print run does not establish that more copies were taken, and a second change makes the cause harder to identify."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "A different print run",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        }
+      ]
+    },
+    {
+      "id": "text-v4-bench",
+      "title": "The bench on the lane",
+      "questions": [
+        {
+          "id": "english-bench-01",
+          "subjectId": "english",
+          "topicId": "text-v4-bench",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "What had closed before Nuri proposed putting out a bench?",
+          "context": "After the village shop closed, Nuri suggested putting a bench outside the empty building. Some neighbours imagined a place where people could talk, while others worried that the narrow lane would become crowded. Nuri borrowed a bench for a two-day trial and marked an area where the bench could stand without blocking the pavement. On the first day, several people sat down to chat. On the second day, a delivery worker asked for extra space to move boxes. Nuri moved the bench a little farther from the doorway and noted the new position on a plan.",
+          "contextId": "text-v4-bench",
+          "answers": [
+            "The health centre",
+            "The village shop",
+            "The bus station",
+            "The village hall"
+          ],
+          "correctIndex": 1,
+          "explanation": "The opening sentence says the proposal followed the shop’s closure.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "The bench on the lane — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: The village shop. Evidence from the passage: The opening sentence says the proposal followed the shop’s closure."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "The bench on the lane",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-bench-02",
+          "subjectId": "english",
+          "topicId": "text-v4-bench",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "How long was the trial?",
+          "context": "After the village shop closed, Nuri suggested putting a bench outside the empty building. Some neighbours imagined a place where people could talk, while others worried that the narrow lane would become crowded. Nuri borrowed a bench for a two-day trial and marked an area where the bench could stand without blocking the pavement. On the first day, several people sat down to chat. On the second day, a delivery worker asked for extra space to move boxes. Nuri moved the bench a little farther from the doorway and noted the new position on a plan.",
+          "contextId": "text-v4-bench",
+          "answers": [
+            "One evening",
+            "A week",
+            "Two days",
+            "A month"
+          ],
+          "correctIndex": 2,
+          "explanation": "Nuri borrowed the bench for a two-day trial.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "The bench on the lane — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: Two days. Evidence from the passage: Nuri borrowed the bench for a two-day trial."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "The bench on the lane",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-bench-03",
+          "subjectId": "english",
+          "topicId": "text-v4-bench",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "What does “while” link in the second sentence?",
+          "context": "After the village shop closed, Nuri suggested putting a bench outside the empty building. Some neighbours imagined a place where people could talk, while others worried that the narrow lane would become crowded. Nuri borrowed a bench for a two-day trial and marked an area where the bench could stand without blocking the pavement. On the first day, several people sat down to chat. On the second day, a delivery worker asked for extra space to move boxes. Nuri moved the bench a little farther from the doorway and noted the new position on a plan.",
+          "contextId": "text-v4-bench",
+          "answers": [
+            "Two events separated by several years",
+            "A proposed plan and its cost",
+            "A rule and the punishment for breaking it",
+            "Two contrasting views of the proposal"
+          ],
+          "correctIndex": 3,
+          "explanation": "The sentence sets hopes for conversation against concerns about crowding.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "The bench on the lane — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: Two contrasting views of the proposal. Evidence from the passage: The sentence sets hopes for conversation against concerns about crowding."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "The bench on the lane",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-bench-04",
+          "subjectId": "english",
+          "topicId": "text-v4-bench",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "What prompted Nuri to revise the plan?",
+          "context": "After the village shop closed, Nuri suggested putting a bench outside the empty building. Some neighbours imagined a place where people could talk, while others worried that the narrow lane would become crowded. Nuri borrowed a bench for a two-day trial and marked an area where the bench could stand without blocking the pavement. On the first day, several people sat down to chat. On the second day, a delivery worker asked for extra space to move boxes. Nuri moved the bench a little farther from the doorway and noted the new position on a plan.",
+          "contextId": "text-v4-bench",
+          "answers": [
+            "The delivery worker needed extra room near the doorway.",
+            "Neighbours asked to remove the bench after they sat on it.",
+            "The shop reopened and wanted to sell the bench.",
+            "The pavement markings proved impossible to see."
+          ],
+          "correctIndex": 0,
+          "explanation": "Nuri moves the bench after the worker asks for room to move boxes.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "The bench on the lane — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: The delivery worker needed extra room near the doorway.. Evidence from the passage: Nuri moves the bench after the worker asks for room to move boxes."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "The bench on the lane",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-bench-05",
+          "subjectId": "english",
+          "topicId": "text-v4-bench",
+          "difficulty": "hard",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "Which summary captures the role of the trial in the passage?",
+          "context": "After the village shop closed, Nuri suggested putting a bench outside the empty building. Some neighbours imagined a place where people could talk, while others worried that the narrow lane would become crowded. Nuri borrowed a bench for a two-day trial and marked an area where the bench could stand without blocking the pavement. On the first day, several people sat down to chat. On the second day, a delivery worker asked for extra space to move boxes. Nuri moved the bench a little farther from the doorway and noted the new position on a plan.",
+          "contextId": "text-v4-bench",
+          "answers": [
+            "It proved that every neighbour shared the same opinion before the bench arrived.",
+            "It showed a social benefit and revealed a practical adjustment the plan needed.",
+            "It settled the debate by banning deliveries from the lane.",
+            "It showed that the bench should stay exactly where it was first placed."
+          ],
+          "correctIndex": 1,
+          "explanation": "The two days showed both conversation and a real access concern, leading to a change of position.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "The bench on the lane — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: It showed a social benefit and revealed a practical adjustment the plan needed.. Evidence from the passage: The two days showed both conversation and a real access concern, leading to a change of position."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "The bench on the lane",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        }
+      ]
     }
   ]
 }
