@@ -1806,7 +1806,7 @@
       "name": "Орыс әдебиеті",
       "icon": "Л",
       "mandatory": false,
-      "questionCount": 103,
+      "questionCount": 123,
       "approvedQuestionCount": 0,
       "file": "./questions/russian-literature.json",
       "topics": [
@@ -1934,6 +1934,16 @@
           "id": "text-v5-compass",
           "title": "Тяжёлая стрелка",
           "questionCount": 5
+        },
+        {
+          "id": "variant-six-section-6",
+          "title": "Н. В. Гоголь: «Шинель»",
+          "questionCount": 10
+        },
+        {
+          "id": "variant-six-section-2",
+          "title": "А. П. Чехов: «Хамелеон»",
+          "questionCount": 10
         }
       ],
       "approvedBreakdown": {
@@ -1954,7 +1964,8 @@
           "multiple-select": {},
           "matching": {}
         }
-      }
+      },
+      "availableQuestionCount": 123
     }
   ],
   "combos": [
