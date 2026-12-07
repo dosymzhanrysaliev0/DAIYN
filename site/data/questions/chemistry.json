@@ -3133,6 +3133,764 @@
           "officialSection": "Заттардың бөлшектері"
         }
       ]
+    },
+    {
+      "id": "variant-five-section-2",
+      "title": "Химиялық реакциялардың жүру заңдылықтары",
+      "questions": [
+        {
+          "id": "chemistry-v5-01",
+          "subjectId": "chemistry",
+          "topicId": "variant-five-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қаныққан ерітінді қатты тұзбен тепе-теңдікте тұр. Қай екі үдерістің жылдамдығы тең?",
+          "answers": [
+            "Булану мен қайнаудың",
+            "Еру мен кристалданудың",
+            "Тотығу мен буланудың",
+            "Балқу мен сүзудің"
+          ],
+          "correctIndex": 1,
+          "explanation": "Динамикалық тепе-теңдікте қатты фазадан ерітіндіге өтетін бөлшектер саны кері бағытта өтетін бөлшектер санына тең.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Precipitation and Dissolution",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68811/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Еру мен кристалданудың. Динамикалық тепе-теңдікте қатты фазадан ерітіндіге өтетін бөлшектер саны кері бағытта өтетін бөлшектер санына тең."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Еру тепе-теңдігі",
+          "learningObjective": "«Еру тепе-теңдігі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v5-02",
+          "subjectId": "chemistry",
+          "topicId": "variant-five-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ерігіштік көбейтіндісінің өрнегіне таза қатты тұз неге жазылмайды?",
+          "answers": [
+            "Оның активтілігі тұрақты және бірге тең.",
+            "Ол жүйеде мүлде болмайды.",
+            "Оның массасы нөлге тең.",
+            "Ол түгел газға айналады."
+          ],
+          "correctIndex": 0,
+          "explanation": "Таза қатты фазаның активтілігі бірге тең, сондықтан ол өрнекті өзгертпейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Precipitation and Dissolution",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68811/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Оның активтілігі тұрақты және бірге тең.. Таза қатты фазаның активтілігі бірге тең, сондықтан ол өрнекті өзгертпейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Қатты фазаның активтілігі",
+          "learningObjective": "«Қатты фазаның активтілігі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v5-04",
+          "subjectId": "chemistry",
+          "topicId": "variant-five-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "AgCl үшін сұйылтылған ерітіндідегі Kₛₚ өрнегін таңда.",
+          "answers": [
+            "[Ag⁺] + [Cl⁻]",
+            "[Ag⁺]²[Cl⁻]",
+            "[Ag⁺][Cl⁻]",
+            "[Ag⁺]/[Cl⁻]"
+          ],
+          "correctIndex": 2,
+          "explanation": "Еру теңдеуіндегі екі ионның коэффициенті де бір.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Precipitation and Dissolution",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68811/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "[Ag⁺][Cl⁻]. Еру теңдеуіндегі екі ионның коэффициенті де бір."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Күміс хлоридінің өрнегі",
+          "learningObjective": "«Күміс хлоридінің өрнегі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v5-05",
+          "subjectId": "chemistry",
+          "topicId": "variant-five-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Иондық көбейтінді Q мәні Kₛₚ-дан аз болса, ерітінді тұзға қатысты қандай күйде?",
+          "answers": [
+            "Аса қаныққан",
+            "Қанықпаған",
+            "Қаныққан",
+            "Міндетті түрде бейтарап"
+          ],
+          "correctIndex": 1,
+          "explanation": "Q < Kₛₚ болса, ерітіндіде осы тұздың тағы бір бөлігі ери алады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Precipitation and Dissolution",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68811/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қанықпаған. Q < Kₛₚ болса, ерітіндіде осы тұздың тағы бір бөлігі ери алады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Қанықпаған ерітінді",
+          "learningObjective": "«Қанықпаған ерітінді» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v5-06",
+          "subjectId": "chemistry",
+          "topicId": "variant-five-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Иондардың бастапқы көбейтіндісі Q мәні Kₛₚ-дан жоғары болса, тепе-теңдікке жетуде не күтіледі?",
+          "answers": [
+            "Тұнба түзілуі",
+            "Тұздың ерігіштік тұрақтысының бірден үлкеюі",
+            "Ерітіндінің міндетті түрде қайнауы",
+            "Барлық ионның толық жоғалуы"
+          ],
+          "correctIndex": 0,
+          "explanation": "Тұнба түзілуі ерітіндідегі еркін иондар санын азайтып, Q мәнін тепе-теңдікке жақындатады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Precipitation and Dissolution",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68811/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тұнба түзілуі. Тұнба түзілуі ерітіндідегі еркін иондар санын азайтып, Q мәнін тепе-теңдікке жақындатады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Тұнба түзілу шарты",
+          "learningObjective": "«Тұнба түзілу шарты» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v5-07",
+          "subjectId": "chemistry",
+          "topicId": "variant-five-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "NaCl қосылған суда AgCl тұзының ортақ ионы қайсы?",
+          "answers": [
+            "Na⁺",
+            "Ag⁺",
+            "OH⁻",
+            "Cl⁻"
+          ],
+          "correctIndex": 3,
+          "explanation": "NaCl да, AgCl да ерітіндіге хлорид ионын береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Precipitation and Dissolution",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68811/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Cl⁻. NaCl да, AgCl да ерітіндіге хлорид ионын береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Ортақ ион",
+          "learningObjective": "«Ортақ ион» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v5-10",
+          "subjectId": "chemistry",
+          "topicId": "variant-five-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Берілген температурада су қосып сұйылтқанда тұздың Kₛₚ мәні қалай өзгереді?",
+          "answers": [
+            "Өзгермейді.",
+            "Екі есе кемиді.",
+            "Концентрациямен бірге әрдайым өседі.",
+            "Нөлге айналады."
+          ],
+          "correctIndex": 0,
+          "explanation": "Сұйылту иондық көбейтіндіні өзгертеді. Тепе-теңдік тұрақтысы температура өзгермегенде тұрақты.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Precipitation and Dissolution",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68811/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Өзгермейді.. Сұйылту иондық көбейтіндіні өзгертеді. Тепе-теңдік тұрақтысы температура өзгермегенде тұрақты."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Температура және тұрақты",
+          "learningObjective": "«Температура және тұрақты» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v5-12",
+          "subjectId": "chemistry",
+          "topicId": "variant-five-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Mg(OH)₂ үшін Kₛₚ өрнегін таңда.",
+          "answers": [
+            "[Mg²⁺]²[OH⁻]",
+            "[Mg²⁺][OH⁻]",
+            "[Mg²⁺][OH⁻]²",
+            "[Mg²⁺] + 2[OH⁻]"
+          ],
+          "correctIndex": 2,
+          "explanation": "Бір магний ионына екі гидроксид ионы сәйкес келеді, сондықтан гидроксид концентрациясы квадратталады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Precipitation and Dissolution",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68811/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "[Mg²⁺][OH⁻]². Бір магний ионына екі гидроксид ионы сәйкес келеді, сондықтан гидроксид концентрациясы квадратталады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Стехиометриялық дәреже",
+          "learningObjective": "«Стехиометриялық дәреже» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v5-15",
+          "subjectId": "chemistry",
+          "topicId": "variant-five-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі 1:1 тұз бірдей температурада таза суда ериді. P тұзының Kₛₚ мәні Q тұзының мәнінен үлкен болса, қайсысы көбірек ериді?",
+          "answers": [
+            "Q тұзы",
+            "Екеуі бірдей",
+            "Берілген шартпен анықталмайды",
+            "P тұзы"
+          ],
+          "correctIndex": 3,
+          "explanation": "Екі тұз үшін де s = √Kₛₚ. Үлкен тұрақты үлкен ерігіштік береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Precipitation and Dissolution",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68811/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "P тұзы. Екі тұз үшін де s = √Kₛₚ. Үлкен тұрақты үлкен ерігіштік береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Ерігіштікті тікелей салыстыру",
+          "learningObjective": "«Ерігіштікті тікелей салыстыру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v5-16",
+          "subjectId": "chemistry",
+          "topicId": "variant-five-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Артық қатты AgCl бар қаныққан ерітіндіге хлорид қосылса, тепе-теңдіктегі еркін Ag⁺ концентрациясы қалай өзгереді? Кешен түзілуін елеме.",
+          "answers": [
+            "Артады.",
+            "Өзгермейді.",
+            "Кемиді.",
+            "Хлорид концентрациясына теңеседі."
+          ],
+          "correctIndex": 2,
+          "explanation": "[Ag⁺][Cl⁻] тұрақты болғандықтан хлоридтің артуы еркін күміс концентрациясын төмендетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Precipitation and Dissolution",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68811/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Кемиді.. [Ag⁺][Cl⁻] тұрақты болғандықтан хлоридтің артуы еркін күміс концентрациясын төмендетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Ортақ ион әсерінің бағыты",
+          "learningObjective": "«Ортақ ион әсерінің бағыты» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        }
+      ]
+    },
+    {
+      "id": "variant-five-section-1",
+      "title": "Заттардың бөлшектері",
+      "questions": [
+        {
+          "id": "chemistry-v5-03",
+          "subjectId": "chemistry",
+          "topicId": "variant-five-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "CaF₂ ерігенде бір формулалық бірліктен қандай иондар пайда болады?",
+          "answers": [
+            "Екі Ca²⁺ және бір F⁻",
+            "Бір Ca⁺ және бір F₂⁻",
+            "Екі Ca⁺ және екі F⁻",
+            "Бір Ca²⁺ және екі F⁻"
+          ],
+          "correctIndex": 3,
+          "explanation": "CaF₂ формуласында бір кальций мен екі фтор бар. Ион зарядтарының қосындысы нөл.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Precipitation and Dissolution",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68811/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бір Ca²⁺ және екі F⁻. CaF₂ формуласында бір кальций мен екі фтор бар. Ион зарядтарының қосындысы нөл."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Фторидтің еруі",
+          "learningObjective": "«Фторидтің еруі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Заттардың бөлшектері"
+        },
+        {
+          "id": "chemistry-v5-09",
+          "subjectId": "chemistry",
+          "topicId": "variant-five-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Кальций карбонатының тұнба түзілуін қай теңдеу көрсетеді?",
+          "answers": [
+            "CaCO₃(қ) → Ca²⁺ + CO₃²⁻",
+            "Ca²⁺ + CO₃²⁻ → CaCO₃(қ)",
+            "Ca²⁺ + CO₃²⁻ → CaO(қ) + O₂",
+            "Ca⁺ + CO₃⁻ → CaCO₃(қ)"
+          ],
+          "correctIndex": 1,
+          "explanation": "Кальций мен карбонат иондары 1:1 қатынасында қосылып, қатты кальций карбонатын түзеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Precipitation and Dissolution",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68811/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ca²⁺ + CO₃²⁻ → CaCO₃(қ). Кальций мен карбонат иондары 1:1 қатынасында қосылып, қатты кальций карбонатын түзеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Тұнбаның иондық теңдеуі",
+          "learningObjective": "«Тұнбаның иондық теңдеуі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Заттардың бөлшектері"
+        }
+      ]
+    },
+    {
+      "id": "variant-five-section-6",
+      "title": "Есептер",
+      "questions": [
+        {
+          "id": "chemistry-v5-08",
+          "subjectId": "chemistry",
+          "topicId": "variant-five-section-6",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Молярлық ерігіштік қандай бірлікпен өрнектеледі?",
+          "answers": [
+            "л/моль",
+            "г/моль",
+            "моль/л",
+            "моль·л"
+          ],
+          "correctIndex": 2,
+          "explanation": "Бұл бір литр қаныққан ерітіндідегі еріген заттың моль мөлшері.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Precipitation and Dissolution",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68811/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "моль/л. Бұл бір литр қаныққан ерітіндідегі еріген заттың моль мөлшері."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Молярлық ерігіштік бірлігі",
+          "learningObjective": "«Молярлық ерігіштік бірлігі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Есептер"
+        },
+        {
+          "id": "chemistry-v5-11",
+          "subjectId": "chemistry",
+          "topicId": "variant-five-section-6",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "MX тұзы үшін Kₛₚ = 9,0 × 10⁻¹⁰. Таза судағы молярлық ерігіштік қандай?",
+          "answers": [
+            "9,0 × 10⁻⁵ моль/л",
+            "4,5 × 10⁻¹⁰ моль/л",
+            "8,1 × 10⁻¹⁹ моль/л",
+            "3,0 × 10⁻⁵ моль/л"
+          ],
+          "correctIndex": 3,
+          "explanation": "Екі ионның концентрациясы s болғандықтан, s² = 9,0 × 10⁻¹⁰.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Precipitation and Dissolution",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68811/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "3,0 × 10⁻⁵ моль/л. Екі ионның концентрациясы s болғандықтан, s² = 9,0 × 10⁻¹⁰."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Бірге бір қатынасы",
+          "learningObjective": "«Бірге бір қатынасы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Есептер"
+        },
+        {
+          "id": "chemistry-v5-13",
+          "subjectId": "chemistry",
+          "topicId": "variant-five-section-6",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "CaF₂-нің молярлық ерігіштігі 0,002 моль/л болса, таза судағы [F⁻] қандай?",
+          "answers": [
+            "0,002 моль/л",
+            "0,004 моль/л",
+            "0,001 моль/л",
+            "0,008 моль/л"
+          ],
+          "correctIndex": 1,
+          "explanation": "Әр еріген CaF₂ бірлігі екі фторид береді. Сондықтан [F⁻] = 2s.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Precipitation and Dissolution",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68811/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "0,004 моль/л. Әр еріген CaF₂ бірлігі екі фторид береді. Сондықтан [F⁻] = 2s."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Ион мөлшерін ерігіштіктен табу",
+          "learningObjective": "«Ион мөлшерін ерігіштіктен табу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Есептер"
+        },
+        {
+          "id": "chemistry-v5-14",
+          "subjectId": "chemistry",
+          "topicId": "variant-five-section-6",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Араластырудан кейін [M⁺] = 0,002, [X⁻] = 0,003 моль/л. MX үшін иондық көбейтінді қандай?",
+          "answers": [
+            "6 × 10⁻⁶",
+            "5 × 10⁻³",
+            "6 × 10⁻³",
+            "1,5 × 10⁻⁶"
+          ],
+          "correctIndex": 0,
+          "explanation": "Q = [M⁺][X⁻] = 0,002 × 0,003 = 6 × 10⁻⁶.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Precipitation and Dissolution",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68811/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "6 × 10⁻⁶. Q = [M⁺][X⁻] = 0,002 × 0,003 = 6 × 10⁻⁶."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Иондық көбейтіндіні есептеу",
+          "learningObjective": "«Иондық көбейтіндіні есептеу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Есептер"
+        },
+        {
+          "id": "chemistry-v5-17",
+          "subjectId": "chemistry",
+          "topicId": "variant-five-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "MX₂ тұзы үшін Kₛₚ = 3,2 × 10⁻⁸. Таза судағы молярлық ерігіштік қандай?",
+          "answers": [
+            "0,004 моль/л",
+            "0,002 моль/л",
+            "0,008 моль/л",
+            "0,0002 моль/л"
+          ],
+          "correctIndex": 1,
+          "explanation": "[M²⁺] = s және [X⁻] = 2s. 4s³ = 3,2 × 10⁻⁸, демек s³ = 8 × 10⁻⁹.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Precipitation and Dissolution",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68811/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "0,002 моль/л. [M²⁺] = s және [X⁻] = 2s. 4s³ = 3,2 × 10⁻⁸, демек s³ = 8 × 10⁻⁹."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Куб теңдеуінен ерігіштік",
+          "learningObjective": "«Куб теңдеуінен ерігіштік» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Есептер"
+        },
+        {
+          "id": "chemistry-v5-18",
+          "subjectId": "chemistry",
+          "topicId": "variant-five-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бірдей көлемдегі 0,002 моль/л M⁺ және 0,004 моль/л X⁻ ерітінділері араласты. MX үшін Kₛₚ = 3 × 10⁻⁶. Қандай нәтиже күтіледі?",
+          "answers": [
+            "Q = 2 × 10⁻⁶, тұнба түзілмейді.",
+            "Q = 8 × 10⁻⁶, тұнба түзіледі.",
+            "Q = 2 × 10⁻⁶, тұнба түзіледі.",
+            "Q = 3 × 10⁻⁶, жүйе тепе-теңдікте."
+          ],
+          "correctIndex": 0,
+          "explanation": "Көлем екі еселенгенде концентрациялар екі есе кемиді. 0,001 × 0,002 = 2 × 10⁻⁶, бұл Kₛₚ-дан төмен.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Precipitation and Dissolution",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68811/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Q = 2 × 10⁻⁶, тұнба түзілмейді.. Көлем екі еселенгенде концентрациялар екі есе кемиді. 0,001 × 0,002 = 2 × 10⁻⁶, бұл Kₛₚ-дан төмен."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Араластырудан кейінгі тұнба",
+          "learningObjective": "«Араластырудан кейінгі тұнба» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Есептер"
+        },
+        {
+          "id": "chemistry-v5-19",
+          "subjectId": "chemistry",
+          "topicId": "variant-five-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі бір зарядты катионның еркін концентрациялары 0,010 моль/л. Олардың X⁻-пен түзетін 1:1 тұздарының Kₛₚ мәндері 10⁻⁸ және 10⁻⁶. X⁻ біртіндеп қосылса, бірінші тұнба қай тұз және қандай шекті [X⁻] кезінде басталады?",
+          "answers": [
+            "Kₛₚ = 10⁻⁶ тұз, [X⁻] = 10⁻⁶ моль/л шегінде",
+            "Kₛₚ = 10⁻⁸ тұз, [X⁻] = 10⁻⁸ моль/л шегінде",
+            "Екі тұз бірдей шекте түсе бастайды.",
+            "Kₛₚ = 10⁻⁸ тұз, [X⁻] = 10⁻⁶ моль/л шегінде"
+          ],
+          "correctIndex": 3,
+          "explanation": "Қанығу шегі [X⁻] = Kₛₚ/[M⁺]. Екі шек 10⁻⁶ және 10⁻⁴ моль/л, сондықтан кіші мәнге бірінші жетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Precipitation and Dissolution",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68811/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Kₛₚ = 10⁻⁸ тұз, [X⁻] = 10⁻⁶ моль/л шегінде. Қанығу шегі [X⁻] = Kₛₚ/[M⁺]. Екі шек 10⁻⁶ және 10⁻⁴ моль/л, сондықтан кіші мәнге бірінші жетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Таңдамалы тұнба",
+          "learningObjective": "«Таңдамалы тұнба» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Есептер"
+        },
+        {
+          "id": "chemistry-v5-20",
+          "subjectId": "chemistry",
+          "topicId": "variant-five-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "MX үшін Kₛₚ = 2 × 10⁻¹⁰. Бастапқы [X⁻] = 0,020 моль/л және тұздың еруі оны елеулі өзгертпейді. MX ерігіштігі шамамен қандай?",
+          "answers": [
+            "4 × 10⁻¹² моль/л",
+            "2 × 10⁻¹⁰ моль/л",
+            "1 × 10⁻⁸ моль/л",
+            "1 × 10⁻⁴ моль/л"
+          ],
+          "correctIndex": 2,
+          "explanation": "Kₛₚ ≈ s × 0,020. Осыдан s ≈ (2 × 10⁻¹⁰)/0,020 = 1 × 10⁻⁸ моль/л.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · Precipitation and Dissolution",
+            "url": "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68811/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "1 × 10⁻⁸ моль/л. Kₛₚ ≈ s × 0,020. Осыдан s ≈ (2 × 10⁻¹⁰)/0,020 = 1 × 10⁻⁸ моль/л."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Ортақ ионмен жуық есеп",
+          "learningObjective": "«Ортақ ионмен жуық есеп» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Есептер"
+        }
+      ]
     }
   ]
 }
