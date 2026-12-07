@@ -3097,6 +3097,752 @@
           "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
         }
       ]
+    },
+    {
+      "id": "variant-five-section-1",
+      "title": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+      "questions": [
+        {
+          "id": "biology-v5-01",
+          "subjectId": "biology",
+          "topicId": "variant-five-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Көлде күн сәулесін органикалық зат энергиясына айналдыратын ағзалар қайсы?",
+          "answers": [
+            "Балық шабақтары",
+            "Фитопланктон",
+            "Су жәндіктері",
+            "Бақалар"
+          ],
+          "correctIndex": 1,
+          "explanation": "Фитопланктон фотосинтез арқылы алғашқы органикалық өнім түзеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Energy Flow through Ecosystems",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66702/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Фитопланктон. Фитопланктон фотосинтез арқылы алғашқы органикалық өнім түзеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Бастапқы өнім",
+          "learningObjective": "«Бастапқы өнім» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v5-02",
+          "subjectId": "biology",
+          "topicId": "variant-five-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Шөп → шегіртке → кесіртке тізбегінде бірінші реттік тұтынушы қайсы?",
+          "answers": [
+            "Шегіртке",
+            "Шөп",
+            "Кесіртке",
+            "Үшеуі де"
+          ],
+          "correctIndex": 0,
+          "explanation": "Шегіртке продуцентті тікелей жейді, сондықтан бірінші реттік тұтынушы болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Energy Flow through Ecosystems",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66702/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Шегіртке. Шегіртке продуцентті тікелей жейді, сондықтан бірінші реттік тұтынушы болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Қоректік деңгей",
+          "learningObjective": "«Қоректік деңгей» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v5-03",
+          "subjectId": "biology",
+          "topicId": "variant-five-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Энергия пирамидасында ең үлкен энергия ағыны қай деңгейде?",
+          "answers": [
+            "Ең жоғарғы жыртқыштарда",
+            "Екінші реттік тұтынушыларда",
+            "Барлық деңгейде бірдей",
+            "Продуценттер деңгейінде"
+          ],
+          "correctIndex": 3,
+          "explanation": "Әр тасымалда энергияның бір бөлігі жылуға кетеді. Негізде ең көп энергия қолжетімді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Energy Flow through Ecosystems",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66702/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Продуценттер деңгейінде. Әр тасымалда энергияның бір бөлігі жылуға кетеді. Негізде ең көп энергия қолжетімді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Энергияның таралуы",
+          "learningObjective": "«Энергияның таралуы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v5-04",
+          "subjectId": "biology",
+          "topicId": "variant-five-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ара гүлден шірне алады, гүлдің тозаңын басқа гүлге жеткізеді. Бұл қандай байланыс?",
+          "answers": [
+            "Бәсекелестік",
+            "Комменсализм",
+            "Мутуализм",
+            "Жыртқыштық"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ара қорек алады, өсімдік тозаңданады. Екі жақ та пайда көреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Community Ecology",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66698/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Мутуализм. Ара қорек алады, өсімдік тозаңданады. Екі жақ та пайда көреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Мутуализм",
+          "learningObjective": "«Мутуализм» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v5-05",
+          "subjectId": "biology",
+          "topicId": "variant-five-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір құс ағаш бұтағына ұя салады, ағашқа өлшенетін әсері жоқ. Берілген жағдайға қай байланыс сай?",
+          "answers": [
+            "Паразитизм",
+            "Комменсализм",
+            "Мутуализм",
+            "Бәсекелестік"
+          ],
+          "correctIndex": 1,
+          "explanation": "Құс баспана табады, ағашқа пайда да, зиян да байқалмайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Community Ecology",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66698/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Комменсализм. Құс баспана табады, ағашқа пайда да, зиян да байқалмайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Комменсализм",
+          "learningObjective": "«Комменсализм» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v5-06",
+          "subjectId": "biology",
+          "topicId": "variant-five-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі өсімдік түрі жетіспейтін жарықты пайдаланады. Қандай байланыс күтіледі?",
+          "answers": [
+            "Түраралық бәсекелестік",
+            "Мутуализм",
+            "Паразитизм",
+            "Жыртқыштық"
+          ],
+          "correctIndex": 0,
+          "explanation": "Екі түрлі ағзаға бірдей шектеулі ресурс қажет.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Community Ecology",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66698/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Түраралық бәсекелестік. Екі түрлі ағзаға бірдей шектеулі ресурс қажет."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Ресурсқа талас",
+          "learningObjective": "«Ресурсқа талас» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v5-07",
+          "subjectId": "biology",
+          "topicId": "variant-five-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Топырақсыз жаңа жалаңаш жыныста тіршілік қауымдастығы қалыптаса бастады. Бұл қандай үдеріс?",
+          "answers": [
+            "Екінші реттік сукцессия",
+            "Маусымдық көші-қон",
+            "Жеке ағзаның дамуы",
+            "Бірінші реттік сукцессия"
+          ],
+          "correctIndex": 3,
+          "explanation": "Алғашқы сукцессия қалыптасқан топырағы жоқ бетте жүреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Community Ecology",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66698/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бірінші реттік сукцессия. Алғашқы сукцессия қалыптасқан топырағы жоқ бетте жүреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Бірінші реттік сукцессия",
+          "learningObjective": "«Бірінші реттік сукцессия» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v5-08",
+          "subjectId": "biology",
+          "topicId": "variant-five-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Өрттен кейін топырақ сақталған орманда өсімдіктер қайта өсе бастады. Бұл қандай үдеріс?",
+          "answers": [
+            "Бірінші реттік сукцессия",
+            "Биомассаның толық жойылуы",
+            "Екінші реттік сукцессия",
+            "Дараның бейімделуі"
+          ],
+          "correctIndex": 2,
+          "explanation": "Өрттен кейін сақталған топырақ қауымның қайта қалыптасуына мүмкіндік береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Community Ecology",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66698/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Екінші реттік сукцессия. Өрттен кейін сақталған топырақ қауымның қайта қалыптасуына мүмкіндік береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Екінші реттік сукцессия",
+          "learningObjective": "«Екінші реттік сукцессия» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v5-09",
+          "subjectId": "biology",
+          "topicId": "variant-five-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Биомасса пирамидасы деңгейлердегі қандай шаманы салыстырады?",
+          "answers": [
+            "Түр атауларының ұзындығын",
+            "Тірі органикалық заттың массасын",
+            "Ағзалардың жас мөлшерін",
+            "Тәуліктегі ауа температурасын"
+          ],
+          "correctIndex": 1,
+          "explanation": "Биомасса — берілген уақытта тірі ағзаларда жиналған органикалық заттың массасы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Energy Flow through Ecosystems",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66702/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тірі органикалық заттың массасын. Биомасса — берілген уақытта тірі ағзаларда жиналған органикалық заттың массасы."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Биомасса пирамидасы",
+          "learningObjective": "«Биомасса пирамидасы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v5-10",
+          "subjectId": "biology",
+          "topicId": "variant-five-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Учаскеде үш құс түрі бар және әр түрдің бес дарасы есептелді. Түр байлығы қандай?",
+          "answers": [
+            "3",
+            "5",
+            "15",
+            "8"
+          ],
+          "correctIndex": 0,
+          "explanation": "Түр байлығы дараларды емес, тіркелген түрлерді санайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Community Ecology",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66698/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "3. Түр байлығы дараларды емес, тіркелген түрлерді санайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Түр байлығы",
+          "learningObjective": "«Түр байлығы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v5-11",
+          "subjectId": "biology",
+          "topicId": "variant-five-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Өсімдіктер 900 кДж/м² энергия бекітті, 350 кДж/м² тыныс алуға жұмсалды. Таза алғашқы өнім қанша?",
+          "answers": [
+            "1250 кДж/м²",
+            "900 кДж/м²",
+            "350 кДж/м²",
+            "550 кДж/м²"
+          ],
+          "correctIndex": 3,
+          "explanation": "Таза алғашқы өнім жалпы алғашқы өнімнен продуценттің тыныс алу шығынын шегеру арқылы табылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Energy Flow through Ecosystems",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66702/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "550 кДж/м². Таза алғашқы өнім жалпы алғашқы өнімнен продуценттің тыныс алу шығынын шегеру арқылы табылады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Таза алғашқы өнім",
+          "learningObjective": "«Таза алғашқы өнім» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v5-12",
+          "subjectId": "biology",
+          "topicId": "variant-five-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір деңгейдегі жылдық өнім 800, келесі деңгейдегі өнім 96 кДж/м². Тасымал тиімділігі қанша?",
+          "answers": [
+            "8%",
+            "20%",
+            "12%",
+            "96%"
+          ],
+          "correctIndex": 2,
+          "explanation": "Келесі деңгейдің өнімін алдыңғысына бөліп, пайызға айналдырамыз: 96/800 × 100 = 12.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Energy Flow through Ecosystems",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66702/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "12%. Келесі деңгейдің өнімін алдыңғысына бөліп, пайызға айналдырамыз: 96/800 × 100 = 12."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Энергия беру тиімділігі",
+          "learningObjective": "«Энергия беру тиімділігі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v5-13",
+          "subjectId": "biology",
+          "topicId": "variant-five-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір түрді алып тастағанда қауымдағы көптеген түрдің саны күрт өзгерді. Оның өзінің бастапқы саны шағын еді. Бұл қандай рөлге сәйкес?",
+          "answers": [
+            "Қауымға әсері жоқ сирек түр",
+            "Қауым құрылымына елеулі ықпал ететін негізгі түр",
+            "Кез келген сан жағынан басым түр",
+            "Маусымдық қонақ түр"
+          ],
+          "correctIndex": 1,
+          "explanation": "Негізгі түрдің қауымға ықпалы оның санына шаққанда өте үлкен болуы мүмкін.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Community Ecology",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66698/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қауым құрылымына елеулі ықпал ететін негізгі түр. Негізгі түрдің қауымға ықпалы оның санына шаққанда өте үлкен болуы мүмкін."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Негізгі түрді анықтау",
+          "learningObjective": "«Негізгі түрді анықтау» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v5-14",
+          "subjectId": "biology",
+          "topicId": "variant-five-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Көлдегі фитопланктонның бір мезеттегі биомассасы зоопланктоннан аз, бірақ фитопланктон жылдам көбейеді. Бұл нені түсіндіреді?",
+          "answers": [
+            "Биомасса пирамидасының төңкерілуі энергия ағынының бағытын өзгертпейді.",
+            "Зоопланктон күн сәулесін тікелей органикалық затқа айналдырады.",
+            "Төңкерілген биомасса энергияның жыртқыштан продуцентке өтетінін дәлелдейді.",
+            "Фитопланктон қоректік тізбекке қатыспайды."
+          ],
+          "correctIndex": 0,
+          "explanation": "Аз тұрған қор тез жаңарса, уақыт ішінде көбірек өнім береді. Биомасса қоры мен энергия ағыны бөлек өлшемдер.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Energy Flow through Ecosystems",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66702/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Биомасса пирамидасының төңкерілуі энергия ағынының бағытын өзгертпейді.. Аз тұрған қор тез жаңарса, уақыт ішінде көбірек өнім береді. Биомасса қоры мен энергия ағыны бөлек өлшемдер."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Биомасса мен өнімділік",
+          "learningObjective": "«Биомасса мен өнімділік» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v5-15",
+          "subjectId": "biology",
+          "topicId": "variant-five-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі құс түрі бір ағаштан қоректенеді. Бірі бұтақ ұшынан, екіншісі діңге жақын тұстан жәндік тереді. Бұл қалайша қатар өмір сүруге көмектеседі?",
+          "answers": [
+            "Екеуі де қоректенуден мүлде бас тартады.",
+            "Әр құс түрі бірдей кеңістікті бір уақытта пайдаланады.",
+            "Ағашта жәндік қалмайды.",
+            "Ресурс әртүрлі жерде пайдаланылып, тікелей бәсеке әлсірейді."
+          ],
+          "correctIndex": 3,
+          "explanation": "Кеңістікті бөлісу бірдей қорекке тікелей таласты азайтады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Community Ecology",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66698/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ресурс әртүрлі жерде пайдаланылып, тікелей бәсеке әлсірейді.. Кеңістікті бөлісу бірдей қорекке тікелей таласты азайтады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Қоректі бөлу",
+          "learningObjective": "«Қоректі бөлу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v5-16",
+          "subjectId": "biology",
+          "topicId": "variant-five-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тұтынушы қоректен 250 кДж сіңірді, тыныс алуға 180 кДж жұмсады. Жаңа биомассаға қанша энергия қалды?",
+          "answers": [
+            "180 кДж",
+            "250 кДж",
+            "70 кДж",
+            "430 кДж"
+          ],
+          "correctIndex": 2,
+          "explanation": "Сіңірілген энергиядан тыныс алу шығынын шегереміз: 250 − 180 = 70.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Energy Flow through Ecosystems",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66702/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "70 кДж. Сіңірілген энергиядан тыныс алу шығынын шегереміз: 250 − 180 = 70."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Тұтынушы өнімі",
+          "learningObjective": "«Тұтынушы өнімі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v5-17",
+          "subjectId": "biology",
+          "topicId": "variant-five-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Продуценттердің таза өнімі 2000 кДж/м². Бірінші және екінші тұтынушы деңгейлеріне тиісінше 15% және 20% өтеді. Екінші тұтынушы деңгейіндегі өнім қандай?",
+          "answers": [
+            "300 кДж/м²",
+            "60 кДж/м²",
+            "400 кДж/м²",
+            "700 кДж/м²"
+          ],
+          "correctIndex": 1,
+          "explanation": "Әр пайыз алдыңғы деңгейге қатысты. 2000 × 0,15 × 0,20 = 60.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Energy Flow through Ecosystems",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66702/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "60 кДж/м². Әр пайыз алдыңғы деңгейге қатысты. 2000 × 0,15 × 0,20 = 60."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Екі сатылы энергия тасымалы",
+          "learningObjective": "«Екі сатылы энергия тасымалы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v5-18",
+          "subjectId": "biology",
+          "topicId": "variant-five-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "А және Ә учаскелерінде төрт түрден бар. А-дағы дара сандары 25, 25, 25, 25, Ә-дегі сандары 70, 10, 10, 10. Қай қорытынды дұрыс?",
+          "answers": [
+            "Түр байлығы тең, А-да таралу біркелкілеу.",
+            "Ә-де түр байлығы жоғары, А-да таралу біркелкілеу.",
+            "А-да түр байлығы жоғары, таралуы тең.",
+            "Екі учаскенің түрлік құрамы мен дара үлестері міндетті түрде бірдей."
+          ],
+          "correctIndex": 0,
+          "explanation": "Екеуінде де төрт түр бар. А учаскесінде әр түрдің дара саны тең.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Community Ecology",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66698/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Түр байлығы тең, А-да таралу біркелкілеу.. Екеуінде де төрт түр бар. А учаскесінде әр түрдің дара саны тең."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Түр байлығы мен біркелкілік",
+          "learningObjective": "«Түр байлығы мен біркелкілік» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v5-19",
+          "subjectId": "biology",
+          "topicId": "variant-five-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "А учаскеде өрттен кейін топырақ пен тұқымдар сақталған. Ә учаскеде жаңа жыныс ашылып, топырақ жоқ. Басқа жағдайлар ұқсас болса, А-да өсімдіктер неге тезірек орнығуы мүмкін?",
+          "answers": [
+            "А учаскесіне алдымен топырақтың жыныстан түзілуі қажет.",
+            "Ә учаскесінде сақталған тұқым көбірек болады.",
+            "Екі учаскеде қалпына келу міндетті түрде бір уақытта аяқталады.",
+            "Тұқым мен топырақ қайта қоныстанудың бастапқы ресурсын береді."
+          ],
+          "correctIndex": 3,
+          "explanation": "А учаскесіндегі сақталған топырақ пен тіршілік көздері екінші реттік сукцессияның тезірек басталуына көмектеседі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Community Ecology",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66698/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тұқым мен топырақ қайта қоныстанудың бастапқы ресурсын береді.. А учаскесіндегі сақталған топырақ пен тіршілік көздері екінші реттік сукцессияның тезірек басталуына көмектеседі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Сукцессия қарқынын түсіндіру",
+          "learningObjective": "«Сукцессия қарқынын түсіндіру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v5-20",
+          "subjectId": "biology",
+          "topicId": "variant-five-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "А экожүйесінде таза алғашқы өнім 1200 кДж/м², шөпқоректілерге 10% өтеді. Ә экожүйесінде тиісінше 800 кДж/м² және 18%. Шөпқоректілер өнімі қайсында көп және қаншаға?",
+          "answers": [
+            "А-да 400 кДж/м²-ге көп.",
+            "А-да 24 кДж/м²-ге көп.",
+            "Ә-де 24 кДж/м²-ге көп.",
+            "Екі жүйеде тең."
+          ],
+          "correctIndex": 2,
+          "explanation": "А-да 1200 × 0,10 = 120, Ә-де 800 × 0,18 = 144. Айырмасы 24 кДж/м².",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Energy Flow through Ecosystems",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66702/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ә-де 24 кДж/м²-ге көп.. А-да 1200 × 0,10 = 120, Ә-де 800 × 0,18 = 144. Айырмасы 24 кДж/м²."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Өнім мен тиімділікті бірге салыстыру",
+          "learningObjective": "«Өнім мен тиімділікті бірге салыстыру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        }
+      ]
     }
   ]
 }
