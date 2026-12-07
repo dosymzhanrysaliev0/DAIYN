@@ -1247,7 +1247,7 @@
       "name": "Ағылшын тілі",
       "icon": "A",
       "mandatory": false,
-      "questionCount": 103,
+      "questionCount": 123,
       "approvedQuestionCount": 0,
       "file": "./questions/english.json",
       "topics": [
@@ -1355,6 +1355,26 @@
           "id": "text-v5-sensor",
           "title": "One more reading",
           "questionCount": 5
+        },
+        {
+          "id": "variant-six-section-1",
+          "title": "Vocabulary and orthography",
+          "questionCount": 5
+        },
+        {
+          "id": "variant-six-section-2",
+          "title": "Morphology",
+          "questionCount": 3
+        },
+        {
+          "id": "variant-six-section-3",
+          "title": "Syntax",
+          "questionCount": 9
+        },
+        {
+          "id": "variant-six-section-4",
+          "title": "Synthesis and analysis",
+          "questionCount": 3
         }
       ],
       "approvedBreakdown": {
@@ -1375,7 +1395,8 @@
           "multiple-select": {},
           "matching": {}
         }
-      }
+      },
+      "availableQuestionCount": 123
     },
     {
       "id": "kazakh-language",

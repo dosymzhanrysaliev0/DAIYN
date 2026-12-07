@@ -4029,6 +4029,770 @@
           "officialSection": "Reading"
         }
       ]
+    },
+    {
+      "id": "variant-six-section-1",
+      "title": "Vocabulary and orthography",
+      "questions": [
+        {
+          "id": "english-v6-01",
+          "subjectId": "english",
+          "topicId": "variant-six-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "The printer jammed, so Alina had to reprint the ticket. What did she have to do?",
+          "answers": [
+            "Print fewer tickets",
+            "Print the ticket again",
+            "Print it in a larger size",
+            "Print it before the others"
+          ],
+          "correctIndex": 1,
+          "explanation": "The prefix re- in reprint means that the action of printing happens again.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge Dictionary, reprint",
+            "url": "https://dictionary.cambridge.org/dictionary/english/reprint"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The prefix re- in reprint means that the action of printing happens again."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Prefix re-",
+          "learningObjective": "Infer how a prefix changes the meaning of an action.",
+          "officialSection": "Vocabulary and orthography"
+        },
+        {
+          "id": "english-v6-03",
+          "subjectId": "english",
+          "topicId": "variant-six-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Choose the standard spelling: ‘They are ___ a class trip.’",
+          "answers": [
+            "planning",
+            "planing",
+            "planinng",
+            "plannning"
+          ],
+          "correctIndex": 0,
+          "explanation": "In planning, the final n of plan doubles before -ing. Planing is a different word.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge English Grammar Today, Spelling",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/spelling_2"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "In planning, the final n of plan doubles before -ing. Planing is a different word."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Double final consonant",
+          "learningObjective": "Apply the spelling rule for a short stressed base before -ing.",
+          "officialSection": "Vocabulary and orthography"
+        },
+        {
+          "id": "english-v6-04",
+          "subjectId": "english",
+          "topicId": "variant-six-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Choose the standard negative form of legal.",
+          "answers": [
+            "inlegal",
+            "imlegal",
+            "illegal",
+            "irlegal"
+          ],
+          "correctIndex": 2,
+          "explanation": "The negative in- prefix takes the form il- in illegal, before the initial l of legal.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge English Grammar Today, Spelling",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/consonants"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The negative in- prefix takes the form il- in illegal, before the initial l of legal."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Negative prefix il-",
+          "learningObjective": "Recognise the established negative form before l.",
+          "officialSection": "Vocabulary and orthography"
+        },
+        {
+          "id": "english-v6-05",
+          "subjectId": "english",
+          "topicId": "variant-six-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "The team practises every day and is starting to ___ progress.",
+          "answers": [
+            "do",
+            "make",
+            "give",
+            "put"
+          ],
+          "correctIndex": 1,
+          "explanation": "The usual collocation is make progress.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge English Grammar Today, Do or make?",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/do-or"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The usual collocation is make progress."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Progress collocation",
+          "learningObjective": "Choose the verb that conventionally combines with progress.",
+          "officialSection": "Vocabulary and orthography"
+        },
+        {
+          "id": "english-v6-07",
+          "subjectId": "english",
+          "topicId": "variant-six-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Choose the correct form: ‘The museum changed ___ opening hours.’",
+          "answers": [
+            "its’",
+            "it’s",
+            "it",
+            "its"
+          ],
+          "correctIndex": 3,
+          "explanation": "Possessive its has no apostrophe. It’s is a contraction of it is or it has.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge English Grammar Today, Apostrophe",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/apostrophe"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Possessive its has no apostrophe. It’s is a contraction of it is or it has."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Possessive its",
+          "learningObjective": "Distinguish a possessive determiner from the contraction it’s.",
+          "officialSection": "Vocabulary and orthography"
+        }
+      ]
+    },
+    {
+      "id": "variant-six-section-2",
+      "title": "Morphology",
+      "questions": [
+        {
+          "id": "english-v6-02",
+          "subjectId": "english",
+          "topicId": "variant-six-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Which adjective describes a bottle that can be used again, without saying whether it has already been used again?",
+          "answers": [
+            "reuse",
+            "reusedly",
+            "reused",
+            "reusable"
+          ],
+          "correctIndex": 3,
+          "explanation": "Reusable describes the possibility of using the bottle again. Reused says that someone has already used it again.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge Dictionary, reuse and reusable",
+            "url": "https://dictionary.cambridge.org/dictionary/english/reuse"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Reusable describes the possibility of using the bottle again. Reused says that someone has already used it again."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Suffix -able",
+          "learningObjective": "Choose the adjective formed from a verb.",
+          "officialSection": "Morphology"
+        },
+        {
+          "id": "english-v6-08",
+          "subjectId": "english",
+          "topicId": "variant-six-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Which sign names a reading room for children?",
+          "answers": [
+            "Childrens’ reading room",
+            "Childrens reading room",
+            "Children’s reading room",
+            "Children’ reading room"
+          ],
+          "correctIndex": 2,
+          "explanation": "Children is already plural and does not end in -s. Add ’s to show the relationship.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge English Grammar Today, Possession",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/possessives"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Children is already plural and does not end in -s. Add ’s to show the relationship."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Irregular plural possession",
+          "learningObjective": "Add the possessive ending to an irregular plural.",
+          "officialSection": "Morphology"
+        },
+        {
+          "id": "english-v6-14",
+          "subjectId": "english",
+          "topicId": "variant-six-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "In ‘Please label each box before stacking it,’ how is label used?",
+          "answers": [
+            "As a verb formed from the noun without changing its form",
+            "As an adjective formed with a suffix",
+            "As a noun meaning a physical tag",
+            "As an adverb modifying stacking"
+          ],
+          "correctIndex": 0,
+          "explanation": "Label normally names a tag when it is a noun. In this imperative it means to attach or write a label, so it functions as a verb without a change in form.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge English Grammar Today, Word formation",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/word-formation_2"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Label normally names a tag when it is a noun. In this imperative it means to attach or write a label, so it functions as a verb without a change in form."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Conversion from noun to verb",
+          "learningObjective": "Identify a converted word by its role in the sentence.",
+          "officialSection": "Morphology"
+        }
+      ]
+    },
+    {
+      "id": "variant-six-section-3",
+      "title": "Syntax",
+      "questions": [
+        {
+          "id": "english-v6-06",
+          "subjectId": "english",
+          "topicId": "variant-six-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "At the station, I’m responsible ___ checking the ticket machines.",
+          "answers": [
+            "for",
+            "of",
+            "in",
+            "to"
+          ],
+          "correctIndex": 0,
+          "explanation": "Responsible for introduces the task or duty someone is responsible for.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge English Grammar Today, Prepositions and adjectives",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/prepositions-position"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Responsible for introduces the task or duty someone is responsible for."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Responsible for",
+          "learningObjective": "Choose the preposition that links an adjective to a duty.",
+          "officialSection": "Syntax"
+        },
+        {
+          "id": "english-v6-09",
+          "subjectId": "english",
+          "topicId": "variant-six-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Choose the usual confirmation tag: ‘The library isn’t open on Mondays, ___?’",
+          "answers": [
+            "is it",
+            "isn’t it",
+            "does it",
+            "was it"
+          ],
+          "correctIndex": 0,
+          "explanation": "The main clause uses negative isn’t with the library. The usual confirmation tag uses positive is and the pronoun it.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge English Grammar Today, Tags",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/tags"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The main clause uses negative isn’t with the library. The usual confirmation tag uses positive is and the pronoun it."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Negative clause and positive tag",
+          "learningObjective": "Choose a confirmation tag after a negative clause with be.",
+          "officialSection": "Syntax"
+        },
+        {
+          "id": "english-v6-10",
+          "subjectId": "english",
+          "topicId": "variant-six-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Complete this as one sentence without adding punctuation: ‘The path was steep, ___ we kept walking.’",
+          "answers": [
+            "however",
+            "despite",
+            "but",
+            "during"
+          ],
+          "correctIndex": 2,
+          "explanation": "But is a coordinating conjunction that can connect these opposing main clauses. However would need a different punctuation pattern.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge English Grammar Today, Contrasting conjunctions",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/conjunctions-contrasting"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "But is a coordinating conjunction that can connect these opposing main clauses. However would need a different punctuation pattern."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Contrast within one sentence",
+          "learningObjective": "Choose a coordinating conjunction between two independent clauses.",
+          "officialSection": "Syntax"
+        },
+        {
+          "id": "english-v6-11",
+          "subjectId": "english",
+          "topicId": "variant-six-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Mira was painting a sign. She put down her brush, checked the spelling, then carried on painting. Which sentence describes why she paused?",
+          "answers": [
+            "Mira stopped checking the spelling.",
+            "Mira stopped painting for good.",
+            "Mira stopped to start painting.",
+            "Mira stopped to check the spelling."
+          ],
+          "correctIndex": 3,
+          "explanation": "Stopped to check gives the purpose of the pause. Stopped checking would mean she ended the checking itself.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "British Council LearnEnglish, Verb patterns and change of meaning",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/verbs-followed-ing-or-infinitive-change-meaning"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Stopped to check gives the purpose of the pause. Stopped checking would mean she ended the checking itself."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Stop and purpose",
+          "learningObjective": "Distinguish pausing to do something from ending an activity.",
+          "officialSection": "Syntax"
+        },
+        {
+          "id": "english-v6-12",
+          "subjectId": "english",
+          "topicId": "variant-six-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Complete the opening to a formal reply: ‘We look forward to ___ your proposal next week.’",
+          "answers": [
+            "discuss",
+            "discussing",
+            "have discussed",
+            "be discussed"
+          ],
+          "correctIndex": 1,
+          "explanation": "The to in look forward to is a preposition. A following verb therefore takes the -ing form.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge English Grammar Today, Look forward to",
+            "url": "https://dictionary.cambridge.org/us/grammar/british-grammar/look-forward-to"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The to in look forward to is a preposition. A following verb therefore takes the -ing form."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "To as a preposition",
+          "learningObjective": "Choose the -ing form after the preposition in look forward to.",
+          "officialSection": "Syntax"
+        },
+        {
+          "id": "english-v6-13",
+          "subjectId": "english",
+          "topicId": "variant-six-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Which sentence keeps the meaning of ‘Although there was heavy fog, the ferry ran’ and uses despite correctly?",
+          "answers": [
+            "Despite there was heavy fog, the ferry ran.",
+            "Despite of the heavy fog, the ferry ran.",
+            "Despite the heavy fog, the ferry ran.",
+            "Despite the ferry ran, there was heavy fog."
+          ],
+          "correctIndex": 2,
+          "explanation": "Despite can be followed directly by the noun phrase the heavy fog. A finite clause after despite needs a construction such as despite the fact that.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge English Grammar Today, Despite",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/despite"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Despite can be followed directly by the noun phrase the heavy fog. A finite clause after despite needs a construction such as despite the fact that."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Despite with a noun phrase",
+          "learningObjective": "Rewrite a concession with the correct complement after despite.",
+          "officialSection": "Syntax"
+        },
+        {
+          "id": "english-v6-15",
+          "subjectId": "english",
+          "topicId": "variant-six-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Which sentence says that Tomas can picture the past event of leaving the key on the desk?",
+          "answers": [
+            "Tomas remembered to leave the key on the desk.",
+            "Tomas remembers leaving the key on the desk.",
+            "Tomas forgot to leave the key on the desk.",
+            "Tomas stopped to leave the key on the desk."
+          ],
+          "correctIndex": 1,
+          "explanation": "Remember followed by an -ing form can refer to a memory of a past action. Remember to leave instead means that the person did not forget a task.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "British Council LearnEnglish, Verb patterns and change of meaning",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/verbs-followed-ing-or-infinitive-change-meaning"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Remember followed by an -ing form can refer to a memory of a past action. Remember to leave instead means that the person did not forget a task."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Remember a past action",
+          "learningObjective": "Distinguish a memory of doing something from remembering a task.",
+          "officialSection": "Syntax"
+        },
+        {
+          "id": "english-v6-17",
+          "subjectId": "english",
+          "topicId": "variant-six-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Rewrite ‘Maya understood the map only after the guide turned it around.’ Begin with ‘Not until the guide turned it around’ and keep the meaning.",
+          "answers": [
+            "Not until the guide turned it around Maya understood the map.",
+            "Not until did the guide turn it around Maya understood the map.",
+            "Not until the guide turned it around did Maya understand the map.",
+            "Not until the guide turned it around did Maya understood the map."
+          ],
+          "correctIndex": 2,
+          "explanation": "The main clause takes the order did Maya understand after a fronted not-until clause. Did carries the past tense, so understand stays in its base form.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge English Grammar Today, Inversion",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/inversion"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The main clause takes the order did Maya understand after a fronted not-until clause. Did carries the past tense, so understand stays in its base form."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Not until and inversion",
+          "learningObjective": "Apply inversion to the main clause while preserving event order.",
+          "officialSection": "Syntax"
+        },
+        {
+          "id": "english-v6-18",
+          "subjectId": "english",
+          "topicId": "variant-six-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Nora had checked every measurement. Then she approved the drawing. Which revision keeps Nora as the checker and preserves the order?",
+          "answers": [
+            "Having checked every measurement, Nora approved the drawing.",
+            "Having checked every measurement, the drawing was approved by Nora.",
+            "Having approved the drawing, Nora checked every measurement.",
+            "Checking every measurement, Nora would have approved the drawing."
+          ],
+          "correctIndex": 0,
+          "explanation": "The subject of the opening clause is Nora, the subject of the main clause. Having checked marks the checking as complete before approval.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "British Council LearnEnglish, Participle clauses",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/participle-clauses?page=1"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The subject of the opening clause is Nora, the subject of the main clause. Having checked marks the checking as complete before approval."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Perfect participle clause",
+          "learningObjective": "Preserve the subject and earlier completed action when compressing two sentences.",
+          "officialSection": "Syntax"
+        }
+      ]
+    },
+    {
+      "id": "variant-six-section-4",
+      "title": "Synthesis and analysis",
+      "questions": [
+        {
+          "id": "english-v6-16",
+          "subjectId": "english",
+          "topicId": "variant-six-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Someone says the volunteers moved the blue cabinet. They actually moved the green desk. Which reply corrects only what was moved?",
+          "answers": [
+            "It was yesterday that the volunteers moved the green desk.",
+            "It was the volunteers who moved the green desk.",
+            "It was the blue cabinet that the volunteers moved.",
+            "It was the green desk that the volunteers moved."
+          ],
+          "correctIndex": 3,
+          "explanation": "The noun phrase after it was receives the focus. The last reply stresses the object that replaces the mistaken one.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge English Grammar Today, Cleft sentences",
+            "url": "https://dictionary.cambridge.org/uk/grammar/british-grammar/cleft"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The noun phrase after it was receives the focus. The last reply stresses the object that replaces the mistaken one."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Contrastive focus in a cleft",
+          "learningObjective": "Use a cleft to correct which item was moved.",
+          "officialSection": "Synthesis and analysis"
+        },
+        {
+          "id": "english-v6-19",
+          "subjectId": "english",
+          "topicId": "variant-six-section-4",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Two guides share the rota. Choose the version that correctly shows the owners of the rota and the expansion ‘it is easier’.",
+          "answers": [
+            "The guide’s new rota is on it’s usual board, so its easier to find.",
+            "The guides new rota is on its usual board, so its easier to find.",
+            "The guides’s new rota is on it’s usual board, so it’s easier to find.",
+            "The guides’ new rota is on its usual board, so it’s easier to find."
+          ],
+          "correctIndex": 3,
+          "explanation": "Guides’ shows possession by regular plural guides. Its is possessive, whereas it’s expands to it is in the final clause.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge English Grammar Today, Apostrophe",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/apostrophe"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Guides’ shows possession by regular plural guides. Its is possessive, whereas it’s expands to it is in the final clause."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Possession and contraction in an edit",
+          "learningObjective": "Edit plural possession, possessive its and an is contraction without changing the meaning.",
+          "officialSection": "Synthesis and analysis"
+        },
+        {
+          "id": "english-v6-20",
+          "subjectId": "english",
+          "topicId": "variant-six-section-4",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "The wheels squeaked. Omar tested whether cleaning them would help, and he completed the cleaning. Which revision presents cleaning as a test rather than as a difficult action he attempted?",
+          "answers": [
+            "Omar tried to clean the wheels but couldn’t.",
+            "Omar tried cleaning the wheels to see whether the noise would stop.",
+            "Omar remembered to clean the wheels when his shift ended.",
+            "Omar stopped cleaning the wheels when the noise began."
+          ],
+          "correctIndex": 1,
+          "explanation": "Try plus an -ing form presents a method to see whether it works. Here Omar completed the cleaning to test its effect on the noise.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "British Council LearnEnglish, Verb patterns and change of meaning",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/verbs-followed-ing-or-infinitive-change-meaning"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Try plus an -ing form presents a method to see whether it works. Here Omar completed the cleaning to test its effect on the noise."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Try as experiment or effort",
+          "learningObjective": "Use surrounding facts to distinguish two senses of try in an edited sentence.",
+          "officialSection": "Synthesis and analysis"
+        }
+      ]
     }
   ]
 }
