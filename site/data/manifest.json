@@ -513,7 +513,7 @@
       "name": "Физика",
       "icon": "ƒ",
       "mandatory": false,
-      "questionCount": 103,
+      "questionCount": 123,
       "approvedQuestionCount": 0,
       "file": "./questions/physics.json",
       "topics": [
@@ -565,6 +565,11 @@
         {
           "id": "variant-five-section-8",
           "title": "Кванттық физика",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-six-section-3",
+          "title": "Электр және магнетизм",
           "questionCount": 20
         }
       ],

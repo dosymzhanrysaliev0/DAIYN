@@ -3843,6 +3843,752 @@
           "officialSection": "Кванттық физика"
         }
       ]
+    },
+    {
+      "id": "variant-six-section-3",
+      "title": "Электр және магнетизм",
+      "questions": [
+        {
+          "id": "physics-v6-01",
+          "subjectId": "physics",
+          "topicId": "variant-six-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жолақ магниттің сыртында өріс сызықтары қай бағытта жүреді?",
+          "answers": [
+            "Оңтүстік полюстен солтүстік полюске",
+            "Солтүстік полюстен оңтүстік полюске",
+            "Магнит осіне әрдайым перпендикуляр",
+            "Магниттің ортасынан екі полюске қарай"
+          ],
+          "correctIndex": 1,
+          "explanation": "Магниттің сыртындағы өріс бағыты солтүстік полюстен оңтүстік полюске қарай бағытталған.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Magnetic Fields, Field Lines, and Force",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54465/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Солтүстік полюстен оңтүстік полюске. Магниттің сыртындағы өріс бағыты солтүстік полюстен оңтүстік полюске қарай бағытталған."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Магнит өрісінің бағыты",
+          "learningObjective": "«Магнит өрісінің бағыты» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Электр және магнетизм"
+        },
+        {
+          "id": "physics-v6-02",
+          "subjectId": "physics",
+          "topicId": "variant-six-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ұзын түзу сым арқылы тұрақты ток өтеді. Сым маңындағы магнит өрісінің сызықтары қандай пішінге ие?",
+          "answers": [
+            "Сымның маңындағы концентрлік шеңберлер",
+            "Сымға параллель түзулер",
+            "Сымнан радиус бойымен тарайтын сәулелер",
+            "Сымға жанасатын параболалар"
+          ],
+          "correctIndex": 0,
+          "explanation": "Оң қол ережесі бойынша өріс сымды айнала шеңбер бойымен бағытталады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Magnetic Fields, Field Lines, and Force",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54465/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Сымның маңындағы концентрлік шеңберлер. Оң қол ережесі бойынша өріс сымды айнала шеңбер бойымен бағытталады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Тогы бар түзу өткізгіш",
+          "learningObjective": "«Тогы бар түзу өткізгіш» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Электр және магнетизм"
+        },
+        {
+          "id": "physics-v6-03",
+          "subjectId": "physics",
+          "topicId": "variant-six-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бөлшек біртекті магнит өрісіне дәл параллель қозғалады. Оған әсер ететін магниттік күштің модулі қандай?",
+          "answers": [
+            "Максимал",
+            "Параллель бағыттағы электр күшіне тең",
+            "Заряд таңбасына қарай нөлден өзгеше",
+            "Нөл"
+          ],
+          "correctIndex": 3,
+          "explanation": "F=abs(q)·vB sin α формуласында α=0 болғандықтан күш нөлге тең.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Magnetic Fields, Field Lines, and Force",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54465/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Нөл. F=abs(q)·vB sin α формуласында α=0 болғандықтан күш нөлге тең."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Магниттік күштің бұрышқа тәуелділігі",
+          "learningObjective": "«Магниттік күштің бұрышқа тәуелділігі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Электр және магнетизм"
+        },
+        {
+          "id": "physics-v6-04",
+          "subjectId": "physics",
+          "topicId": "variant-six-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Электрон мен протон бірдей жылдамдықпен бір бағытта магнит өрісіне перпендикуляр кіреді. Магниттік күштердің бағыттары қандай?",
+          "answers": [
+            "Екеуі де бөлшектердің жылдамдығымен бағыттас",
+            "Екеуі де өріс бағытымен бағыттас",
+            "Қарама-қарсы",
+            "Бірдей"
+          ],
+          "correctIndex": 2,
+          "explanation": "Заряд таңбасы өзгергенде q(v×B) күшінің бағыты кері айналады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Magnetic Fields, Field Lines, and Force",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54465/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қарама-қарсы. Заряд таңбасы өзгергенде q(v×B) күшінің бағыты кері айналады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Заряд таңбасы және күш",
+          "learningObjective": "«Заряд таңбасы және күш» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Электр және магнетизм"
+        },
+        {
+          "id": "physics-v6-05",
+          "subjectId": "physics",
+          "topicId": "variant-six-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Электрқозғалтқышта энергияның негізгі түрленуі қандай?",
+          "answers": [
+            "Механикалық энергиядан электр энергиясына",
+            "Электр энергиясынан механикалық энергияға",
+            "Жылу энергиясынан химиялық энергияға",
+            "Сәуле энергиясынан жылу энергиясына"
+          ],
+          "correctIndex": 1,
+          "explanation": "Тогы бар орамға өріс күш моментін түсіріп, білікті айналдырады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Motors, Generators, and Transformers",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54467/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Электр энергиясынан механикалық энергияға. Тогы бар орамға өріс күш моментін түсіріп, білікті айналдырады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Электрқозғалтқыш",
+          "learningObjective": "«Электрқозғалтқыш» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Электр және магнетизм"
+        },
+        {
+          "id": "physics-v6-06",
+          "subjectId": "physics",
+          "topicId": "variant-six-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Механикалық генераторға берілетін энергия қандай түрде пайдалы шығысқа айналады?",
+          "answers": [
+            "Электр энергиясы",
+            "Химиялық энергия",
+            "Жарық энергиясы",
+            "Серпімділік энергиясы"
+          ],
+          "correctIndex": 0,
+          "explanation": "Айналатын бөліктің механикалық энергиясы электромагниттік индукция арқылы электр энергиясына айналады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Motors, Generators, and Transformers",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54467/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Электр энергиясы. Айналатын бөліктің механикалық энергиясы электромагниттік индукция арқылы электр энергиясына айналады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Генератор",
+          "learningObjective": "«Генератор» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Электр және магнетизм"
+        },
+        {
+          "id": "physics-v6-07",
+          "subjectId": "physics",
+          "topicId": "variant-six-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Магниттік ағынның SI жүйесіндегі өлшем бірлігі қайсы?",
+          "answers": [
+            "Тесла",
+            "Генри",
+            "Вольт",
+            "Вебер"
+          ],
+          "correctIndex": 3,
+          "explanation": "Ағын бірлігі — вебер. Бір вебер бір тесла·шаршы метрге тең.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Electromagnetic Induction",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54456/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Вебер. Ағын бірлігі — вебер. Бір вебер бір тесла·шаршы метрге тең."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Магниттік ағын бірлігі",
+          "learningObjective": "«Магниттік ағын бірлігі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Электр және магнетизм"
+        },
+        {
+          "id": "physics-v6-08",
+          "subjectId": "physics",
+          "topicId": "variant-six-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Біртекті магнит өрісі жазық контурдың жазықтығына параллель. Сол контур арқылы өтетін магниттік ағын қандай?",
+          "answers": [
+            "BA",
+            "BA/2",
+            "Нөл",
+            "−BA"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ағын үшін бұрыш өріс пен нормаль арасында өлшенеді. Бұл жерде бұрыш 90°, сондықтан ағын нөл.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Electromagnetic Induction",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54456/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Нөл. Ағын үшін бұрыш өріс пен нормаль арасында өлшенеді. Бұл жерде бұрыш 90°, сондықтан ағын нөл."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Өріс пен контурдың орналасуы",
+          "learningObjective": "«Өріс пен контурдың орналасуы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Электр және магнетизм"
+        },
+        {
+          "id": "physics-v6-09",
+          "subjectId": "physics",
+          "topicId": "variant-six-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тұйық орам біртекті тұрақты магнит өрісінде қозғалмай тұр. Индукциялық ЭҚК қандай болады?",
+          "answers": [
+            "Орамның ауданына тура пропорционал, нөлден үлкен",
+            "Нөл",
+            "Өрістің шамасына тең",
+            "Ағынның шамасына тең"
+          ],
+          "correctIndex": 1,
+          "explanation": "Өріс, аудан және орамның бағдары тұрақты болса, магниттік ағын өзгермейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Electromagnetic Induction",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54456/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Нөл. Өріс, аудан және орамның бағдары тұрақты болса, магниттік ағын өзгермейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Ағынның тұрақтылығы",
+          "learningObjective": "«Ағынның тұрақтылығы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Электр және магнетизм"
+        },
+        {
+          "id": "physics-v6-10",
+          "subjectId": "physics",
+          "topicId": "variant-six-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Идеал төмендеткіш трансформатордың екінші орамындағы орам саны алғашқы ораммен салыстырғанда қандай?",
+          "answers": [
+            "Аз",
+            "Көп",
+            "Тең",
+            "Тек жүктемеге тәуелді"
+          ],
+          "correctIndex": 0,
+          "explanation": "U₂/U₁=N₂/N₁. U₂<U₁ болуы үшін N₂<N₁.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Motors, Generators, and Transformers",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54467/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Аз. U₂/U₁=N₂/N₁. U₂<U₁ болуы үшін N₂<N₁."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Төмендеткіш трансформатор",
+          "learningObjective": "«Төмендеткіш трансформатор» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Электр және магнетизм"
+        },
+        {
+          "id": "physics-v6-11",
+          "subjectId": "physics",
+          "topicId": "variant-six-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ұзындығы 0,5 м сымнан 4 А ток өтеді. Сым 0,3 Тл біртекті өріске перпендикуляр. Сымға әсер ететін күш қандай?",
+          "answers": [
+            "2,4 Н",
+            "0,15 Н",
+            "0,8 Н",
+            "0,6 Н"
+          ],
+          "correctIndex": 3,
+          "explanation": "F=BIL sin 90°=0,3·4·0,5=0,6 Н.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Magnetic Fields, Field Lines, and Force",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54465/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "0,6 Н. F=BIL sin 90°=0,3·4·0,5=0,6 Н."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Ток өткізгішке әсер ететін күш",
+          "learningObjective": "«Ток өткізгішке әсер ететін күш» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Электр және магнетизм"
+        },
+        {
+          "id": "physics-v6-12",
+          "subjectId": "physics",
+          "topicId": "variant-six-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тұйық орам арқылы қағаздың ішіне бағытталған сыртқы магниттік ағын артып келеді. Индукциялық токтың өрісі қай жаққа бағытталады?",
+          "answers": [
+            "Қағаздың ішіне",
+            "Қағаз жазықтығының бойымен",
+            "Қағаздан сыртқа",
+            "Өріс пайда болмайды"
+          ],
+          "correctIndex": 2,
+          "explanation": "Индукциялық өріс сыртқы ағынның артуына қарсы әсер етеді, сондықтан қағаздан сыртқа бағытталады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Electromagnetic Induction",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54456/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қағаздан сыртқа. Индукциялық өріс сыртқы ағынның артуына қарсы әсер етеді, сондықтан қағаздан сыртқа бағытталады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Ленц ережесі",
+          "learningObjective": "«Ленц ережесі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Электр және магнетизм"
+        },
+        {
+          "id": "physics-v6-13",
+          "subjectId": "physics",
+          "topicId": "variant-six-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Идеал трансформаторда N₁=600, N₂=150. Алғашқы орам кернеуі 220 В. Екінші орам кернеуі қандай?",
+          "answers": [
+            "880 В",
+            "55 В",
+            "110 В",
+            "165 В"
+          ],
+          "correctIndex": 1,
+          "explanation": "Екінші кернеу 220·150/600=55 В.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Motors, Generators, and Transformers",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54467/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "55 В. Екінші кернеу 220·150/600=55 В."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Кернеу қатынасы",
+          "learningObjective": "«Кернеу қатынасы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Электр және магнетизм"
+        },
+        {
+          "id": "physics-v6-14",
+          "subjectId": "physics",
+          "topicId": "variant-six-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "40 орамның әрқайсысы арқылы өтетін ағын 0,2 с ішінде 0,015 Вб-ден 0,005 Вб-ге кеміді. Орташа ЭҚК модулі қандай?",
+          "answers": [
+            "2 В",
+            "0,05 В",
+            "0,4 В",
+            "4 В"
+          ],
+          "correctIndex": 0,
+          "explanation": "Фарадей заңы бойынша 40·0,010/0,2=2 В.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Electromagnetic Induction",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54456/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "2 В. Фарадей заңы бойынша 40·0,010/0,2=2 В."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Ағын өзгерісінен ЭҚК",
+          "learningObjective": "«Ағын өзгерісінен ЭҚК» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Электр және магнетизм"
+        },
+        {
+          "id": "physics-v6-15",
+          "subjectId": "physics",
+          "topicId": "variant-six-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тек магниттік күш әсер ететін зарядталған бөлшектің кинетикалық энергиясы қалай өзгереді?",
+          "answers": [
+            "Өріс біртекті болса ғана артады",
+            "Бөлшек теріс зарядты болса кемиді",
+            "Жылдамдық бағыты өзгергенде міндетті түрде артады",
+            "Тұрақты қалады"
+          ],
+          "correctIndex": 3,
+          "explanation": "Магниттік күш жылдамдыққа перпендикуляр, сондықтан күш жұмыс атқармайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Magnetic Fields, Field Lines, and Force",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54465/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тұрақты қалады. Магниттік күш жылдамдыққа перпендикуляр, сондықтан күш жұмыс атқармайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Магнит өрісінің жұмысы",
+          "learningObjective": "«Магнит өрісінің жұмысы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Электр және магнетизм"
+        },
+        {
+          "id": "physics-v6-16",
+          "subjectId": "physics",
+          "topicId": "variant-six-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ауданы 0,04 м² жазық орамның нормалі шамасы 0,5 Тл өріспен 60° бұрыш жасайды. Оң нормальға сәйкес ағын қандай?",
+          "answers": [
+            "0,02 Вб",
+            "0,04 Вб",
+            "0,01 Вб",
+            "0,01 Тл"
+          ],
+          "correctIndex": 2,
+          "explanation": "Φ=BA cos 60°=0,5·0,04·0,5=0,01 Вб.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Electromagnetic Induction",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54456/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "0,01 Вб. Φ=BA cos 60°=0,5·0,04·0,5=0,01 Вб."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Орамның нормалі мен ағыны",
+          "learningObjective": "«Орамның нормалі мен ағыны» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Электр және магнетизм"
+        },
+        {
+          "id": "physics-v6-17",
+          "subjectId": "physics",
+          "topicId": "variant-six-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Идеал трансформатор 240 В кернеуді 12 В-қа төмендетеді. Екінші орамға 6 Ом резистор жалғанған. Алғашқы орамдағы ток қандай?",
+          "answers": [
+            "2 А",
+            "0,1 А",
+            "0,05 А",
+            "20 А"
+          ],
+          "correctIndex": 1,
+          "explanation": "Екінші ток 12/6=2 А. Қуат 12·2=24 Вт. Идеал трансформаторда алғашқы ток 24/240=0,1 А.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Motors, Generators, and Transformers",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54467/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "0,1 А. Екінші ток 12/6=2 А. Қуат 12·2=24 Вт. Идеал трансформаторда алғашқы ток 24/240=0,1 А."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Трансформатор және жүктеме",
+          "learningObjective": "«Трансформатор және жүктеме» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Электр және магнетизм"
+        },
+        {
+          "id": "physics-v6-18",
+          "subjectId": "physics",
+          "topicId": "variant-six-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "80 орамның әрқайсысының ауданы 0,01 м². Орам нормалі 0,5 Тл өріс бағытымен бастапқыда бағыттас. 0,2 с ішінде нормаль өріске перпендикуляр бұрылды. Кедергі 4 Ом, өздік индукция ескерілмейді. Орташа токтың модулі қандай?",
+          "answers": [
+            "0,5 А",
+            "2 А",
+            "0,025 А",
+            "0,125 А"
+          ],
+          "correctIndex": 0,
+          "explanation": "Бір орамдағы ағын 0,005 Вб-ден нөлге түсті. Орташа ЭҚК 80·0,005/0,2=2 В, орташа ток 2/4=0,5 А.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Electromagnetic Induction",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54456/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "0,5 А. Бір орамдағы ағын 0,005 Вб-ден нөлге түсті. Орташа ЭҚК 80·0,005/0,2=2 В, орташа ток 2/4=0,5 А."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Бағдар өзгерісі және ток",
+          "learningObjective": "«Бағдар өзгерісі және ток» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Электр және магнетизм"
+        },
+        {
+          "id": "physics-v6-19",
+          "subjectId": "physics",
+          "topicId": "variant-six-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Біртекті өрісте тік төртбұрышты ілмектің екі қарама-қарсы жағына шамалары тең, бағыттары қарама-қарсы күштер әсер етеді. Қалған екі жағына күш түспейді. Ілмекке әсерін қалай сипаттауға болады?",
+          "answers": [
+            "Қорытқы күш нөлден өзгеше, момент әрдайым нөл",
+            "Қорытқы күш нөл болғанда момент те әрдайым нөл",
+            "Екі күш те ілмектің бір жағына түседі",
+            "Қорытқы күш нөл, айналдыру моменті болуы мүмкін"
+          ],
+          "correctIndex": 3,
+          "explanation": "Тең әрі қарсы күштер қосындыда жойылады. Әсер ету сызықтары бөлек болса, күштер жұбы ілмекті бұра алады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Magnetic Fields, Field Lines, and Force",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54465/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қорытқы күш нөл, айналдыру моменті болуы мүмкін. Тең әрі қарсы күштер қосындыда жойылады. Әсер ету сызықтары бөлек болса, күштер жұбы ілмекті бұра алады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Ток ілмегінің қорытқы күші",
+          "learningObjective": "«Ток ілмегінің қорытқы күші» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Электр және магнетизм"
+        },
+        {
+          "id": "physics-v6-20",
+          "subjectId": "physics",
+          "topicId": "variant-six-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір орамдағы ағын 0-ден 0,06 Вб-ге 2 с-та бірқалыпты өседі. Келесі 1 с-та 0,02 Вб-ге бірқалыпты кемиді. Екі аралықтағы ЭҚК туралы қай пікір дұрыс?",
+          "answers": [
+            "Таңбалары бірдей, екінші аралықта модулі үлкен",
+            "Таңбалары қарама-қарсы, бірінші аралықта модулі үлкен",
+            "Таңбалары қарама-қарсы, екінші аралықта модулі үлкен",
+            "Таңбалары бірдей, модульдері тең"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ағынның өзгеру жылдамдықтары +0,03 және −0,04 Вб/с. Фарадей заңы бойынша ЭҚК-тердің таңбасы қарама-қарсы, екінші модуль үлкен.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Electromagnetic Induction",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54456/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Таңбалары қарама-қарсы, екінші аралықта модулі үлкен. Ағынның өзгеру жылдамдықтары +0,03 және −0,04 Вб/с. Фарадей заңы бойынша ЭҚК-тердің таңбасы қарама-қарсы, екінші модуль үлкен."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Ағынның аралықтар бойынша өзгеруі",
+          "learningObjective": "«Ағынның аралықтар бойынша өзгеруі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Электр және магнетизм"
+        }
+      ]
     }
   ]
 }
