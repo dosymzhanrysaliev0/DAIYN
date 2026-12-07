@@ -3891,6 +3891,758 @@
           "officialSection": "Есептер"
         }
       ]
+    },
+    {
+      "id": "variant-six-section-2",
+      "title": "Химиялық реакциялардың жүру заңдылықтары",
+      "questions": [
+        {
+          "id": "chemistry-v6-01",
+          "subjectId": "chemistry",
+          "topicId": "variant-six-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Графит кристалындағы көміртектің тотығу дәрежесі қандай?",
+          "answers": [
+            "−4",
+            "−2",
+            "0",
+            "+4"
+          ],
+          "correctIndex": 2,
+          "explanation": "Графит — көміртектің жай заты. Жай заттағы элементтің тотығу дәрежесі нөл.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, §17.1, Элементтің жай заты",
+            "url": "https://openstax.org/books/chemistry-2e/pages/17-1-review-of-redox-chemistry"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Графит — көміртектің жай заты. Жай заттағы элементтің тотығу дәрежесі нөл."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Элементтің жай заты",
+          "learningObjective": "Жай заттағы тотығу дәрежесін анықтау.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v6-02",
+          "subjectId": "chemistry",
+          "topicId": "variant-six-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "CO₃²⁻ ионында оттектің тотығу дәрежесі −2 болса, көміртектікі қандай?",
+          "answers": [
+            "+4",
+            "+2",
+            "0",
+            "−4"
+          ],
+          "correctIndex": 0,
+          "explanation": "Тотығу дәрежелерінің қосындысы ионның зарядына тең. x + 3 × (−2) = −2, сондықтан x = +4.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, §17.1, Карбонат ионы",
+            "url": "https://openstax.org/books/chemistry-2e/pages/17-1-review-of-redox-chemistry"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тотығу дәрежелерінің қосындысы ионның зарядына тең. x + 3 × (−2) = −2, сондықтан x = +4."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Карбонат ионы",
+          "learningObjective": "Ион заряды бойынша белгісіз тотығу дәрежесін есептеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v6-03",
+          "subjectId": "chemistry",
+          "topicId": "variant-six-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Sn²⁺ → Sn⁴⁺ + 2e⁻ жартылай теңдеуінде қалайыға не болады?",
+          "answers": [
+            "Екі электрон қабылдап, тотықсызданады",
+            "Тотығу дәрежесі өзгермейді",
+            "Екі электрон беріп, тотықсызданады",
+            "Екі электрон беріп, тотығады"
+          ],
+          "correctIndex": 3,
+          "explanation": "Sn²⁺ екі электрон береді. Тотығу дәрежесі +2-ден +4-ке өседі, бұл тотығуға жатады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, §17.1, Электрон беру",
+            "url": "https://openstax.org/books/chemistry-2e/pages/17-1-review-of-redox-chemistry"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Sn²⁺ екі электрон береді. Тотығу дәрежесі +2-ден +4-ке өседі, бұл тотығуға жатады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Электрон беру",
+          "learningObjective": "Тотығуды жартылай теңдеуден тану.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v6-04",
+          "subjectId": "chemistry",
+          "topicId": "variant-six-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Zn + Cu²⁺ → Zn²⁺ + Cu реакциясында тотықтырғыш қай бөлшек?",
+          "answers": [
+            "Zn",
+            "Cu²⁺",
+            "Zn²⁺",
+            "Cu"
+          ],
+          "correctIndex": 1,
+          "explanation": "Cu²⁺ екі электрон қабылдап, Cu-ға дейін тотықсызданады. Электрон қабылдайтын бөлшек — тотықтырғыш.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, §17.1, Тотықтырғышты табу",
+            "url": "https://openstax.org/books/chemistry-2e/pages/17-1-review-of-redox-chemistry"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Cu²⁺ екі электрон қабылдап, Cu-ға дейін тотықсызданады. Электрон қабылдайтын бөлшек — тотықтырғыш."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Тотықтырғышты табу",
+          "learningObjective": "Реакцияда электрон қабылдайтын бөлшекті анықтау.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v6-05",
+          "subjectId": "chemistry",
+          "topicId": "variant-six-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Гальваникалық элементтің анодында қандай процесс жүреді?",
+          "answers": [
+            "Катиондардың электрон қабылдауы",
+            "Ерітіндінің қышқылмен бейтараптануы",
+            "Бөлшектердің электрон беруі",
+            "Тұздың тек физикалық еруі"
+          ],
+          "correctIndex": 2,
+          "explanation": "Анодта тотығу жүреді. Тотығатын бөлшектер электрон береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, §17.2, Гальваникалық элементтің аноды",
+            "url": "https://openstax.org/books/chemistry-2e/pages/17-2-galvanic-cells"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Анодта тотығу жүреді. Тотығатын бөлшектер электрон береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Гальваникалық элементтің аноды",
+          "learningObjective": "Анодтағы реакция түрін тану.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v6-06",
+          "subjectId": "chemistry",
+          "topicId": "variant-six-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Гальваникалық элемент жұмыс істеп тұрғанда электрондар сыртқы сымда қай бағытта қозғалады?",
+          "answers": [
+            "Анодтан катодқа",
+            "Катодтан анодқа",
+            "Тұз көпірінен катодқа",
+            "Екі электродтан тұз көпіріне"
+          ],
+          "correctIndex": 0,
+          "explanation": "Анодтағы тотығу электрон бөледі. Электрондар сым арқылы катодқа барып, тотықсыздану реакциясына қатысады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, §17.2, Сыртқы тізбектегі электрондар",
+            "url": "https://openstax.org/books/chemistry-2e/pages/17-2-galvanic-cells"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Анодтағы тотығу электрон бөледі. Электрондар сым арқылы катодқа барып, тотықсыздану реакциясына қатысады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Сыртқы тізбектегі электрондар",
+          "learningObjective": "Электрондардың бағытын электродтармен байланыстыру.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v6-07",
+          "subjectId": "chemistry",
+          "topicId": "variant-six-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Zn | Zn²⁺ || Cu²⁺ | Cu сызбасындағы || белгісі нені көрсетеді?",
+          "answers": [
+            "Мырыш пен мыс жанасатын металл бетін",
+            "Электродтар арасындағы сыртқы сымды",
+            "Электрондардың екі бағытта жүретінін",
+            "Екі ерітіндіні жалғайтын тұз көпірін"
+          ],
+          "correctIndex": 3,
+          "explanation": "Қос тік сызық жартылай ұяшықтардың тұз көпірі арқылы жалғанғанын көрсетеді. Бір тік сызық фазалардың шекарасын білдіреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, §17.2, Ұяшық сызбасын оқу",
+            "url": "https://openstax.org/books/chemistry-2e/pages/17-2-galvanic-cells"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қос тік сызық жартылай ұяшықтардың тұз көпірі арқылы жалғанғанын көрсетеді. Бір тік сызық фазалардың шекарасын білдіреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Ұяшық сызбасын оқу",
+          "learningObjective": "Электрохимиялық сызбадағы екі сызықтың мағынасын тану.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v6-08",
+          "subjectId": "chemistry",
+          "topicId": "variant-six-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Электрод потенциалдарының стандартты шкаласында стандартты сутек электродының потенциалы неге тең деп алынады?",
+          "answers": [
+            "−1,00 В",
+            "0,00 В",
+            "+0,34 В",
+            "+1,00 В"
+          ],
+          "correctIndex": 1,
+          "explanation": "Стандартты сутек электродының потенциалы келісім бойынша 0 В деп алынады. Қалған электродтардың потенциалдары осы шкалада салыстырылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, §17.3, Сутек электродының шкаласы",
+            "url": "https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Стандартты сутек электродының потенциалы келісім бойынша 0 В деп алынады. Қалған электродтардың потенциалдары осы шкалада салыстырылады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Сутек электродының шкаласы",
+          "learningObjective": "Электрод потенциалдарының ортақ бастапқы нүктесін тану.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v6-09",
+          "subjectId": "chemistry",
+          "topicId": "variant-six-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Өздігінен жүрмейтін тотығу-тотықсыздану реакциясын электролизде не жүргізеді?",
+          "answers": [
+            "Сырттан берілетін электр энергиясы",
+            "Тек тұз көпіріндегі иондардың диффузиясы",
+            "Екі электродтың массасының тең болуы",
+            "Бөлме температурасындағы еріткіштің булануы"
+          ],
+          "correctIndex": 0,
+          "explanation": "Электролиз кезінде сыртқы электр көзі реакцияны жүргізуге энергия береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, §17.7, Электролиздегі энергия",
+            "url": "https://openstax.org/books/chemistry-2e/pages/17-7-electrolysis"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Электролиз кезінде сыртқы электр көзі реакцияны жүргізуге энергия береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Электролиздегі энергия",
+          "learningObjective": "Электролиз кезінде энергияның берілу бағытын тану.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v6-11",
+          "subjectId": "chemistry",
+          "topicId": "variant-six-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Al → Al³⁺ + 3e⁻ және Ni²⁺ + 2e⁻ → Ni теңдеулерін қосу үшін Al мен Ni²⁺ алдындағы ең кіші бүтін коэффициенттер қандай?",
+          "answers": [
+            "3 және 2",
+            "1 және 1",
+            "3 және 3",
+            "2 және 3"
+          ],
+          "correctIndex": 3,
+          "explanation": "Екі жартылай реакциядағы электрон санын 6-ға теңестіреміз. Алюминий жартылай теңдеуін 2-ге, никельдікін 3-ке көбейтеміз.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, §17.1, Электрондық баланс",
+            "url": "https://openstax.org/books/chemistry-2e/pages/17-1-review-of-redox-chemistry"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Екі жартылай реакциядағы электрон санын 6-ға теңестіреміз. Алюминий жартылай теңдеуін 2-ге, никельдікін 3-ке көбейтеміз."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Электрондық баланс",
+          "learningObjective": "Екі жартылай реакцияны ортақ электрон саны арқылы біріктіру.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v6-12",
+          "subjectId": "chemistry",
+          "topicId": "variant-six-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Анодта Zn²⁺ иондары жиналып жатыр. KNO₃ тұз көпірінен осы анод ерітіндісіне негізінен қай ион өтеді?",
+          "answers": [
+            "K⁺",
+            "NO₃⁻",
+            "Zn²⁺",
+            "Cu²⁺"
+          ],
+          "correctIndex": 1,
+          "explanation": "Тотығу анод ерітіндісіндегі оң зарядтың артуына әкеледі. Тұз көпірінен NO₃⁻ аниондары келіп, заряд теңгерімін сақтауға көмектеседі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, §17.2, Тұз көпіріндегі аниондар",
+            "url": "https://openstax.org/books/chemistry-2e/pages/17-2-galvanic-cells"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тотығу анод ерітіндісіндегі оң зарядтың артуына әкеледі. Тұз көпірінен NO₃⁻ аниондары келіп, заряд теңгерімін сақтауға көмектеседі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Тұз көпіріндегі аниондар",
+          "learningObjective": "Ерітіндідегі заряд теңгерімі бойынша ион қозғалысын болжау.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v6-13",
+          "subjectId": "chemistry",
+          "topicId": "variant-six-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Модельде A²⁺/A үшін E° = −0,38 В, B²⁺/B үшін E° = +0,22 В. Өздігінен жұмыс істейтін ұяшықтың E° мәні қандай?",
+          "answers": [
+            "−0,60 В",
+            "−0,16 В",
+            "+0,60 В",
+            "+0,16 В"
+          ],
+          "correctIndex": 2,
+          "explanation": "Оңырақ потенциалы бар B жұбы катод болады. E° = E°катод − E°анод = 0,22 − (−0,38) = +0,60 В.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, §17.3, Стандартты кернеуді есептеу",
+            "url": "https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Оңырақ потенциалы бар B жұбы катод болады. E° = E°катод − E°анод = 0,22 − (−0,38) = +0,60 В."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Стандартты кернеуді есептеу",
+          "learningObjective": "Екі стандартты тотықсыздану потенциалынан ұяшықтың кернеуін табу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v6-14",
+          "subjectId": "chemistry",
+          "topicId": "variant-six-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Электрлік қаптау моделінде сақина бетінде Ag⁺ иондары металл күміске айналады. Сақина қандай электрод қызметін атқарады?",
+          "answers": [
+            "Катод",
+            "Анод",
+            "Салыстырмалы электрод",
+            "Ерітіндіге кірмейтін ток көзі"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ag⁺ + e⁻ → Ag теңдеуінде күміс ионы электрон қабылдайды. Тотықсыздану жүретін сақина — катод.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, §17.7, Электрлік қаптаудағы катод",
+            "url": "https://openstax.org/books/chemistry-2e/pages/17-7-electrolysis"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ag⁺ + e⁻ → Ag теңдеуінде күміс ионы электрон қабылдайды. Тотықсыздану жүретін сақина — катод."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Электрлік қаптаудағы катод",
+          "learningObjective": "Металл ионының тотықсыздануын қапталатын бұйыммен байланыстыру.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v6-16",
+          "subjectId": "chemistry",
+          "topicId": "variant-six-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Pt | Fe²⁺, Fe³⁺ || B²⁺ | B сызбасында сол жақта Fe²⁺ тотығады. Сол жақтағы платинаның қызметі қандай?",
+          "answers": [
+            "Ерітіндіге Pt²⁺ беретін негізгі тотықсыздандырғыш",
+            "Fe²⁺-ті металдық темірге айналдыратын реагент",
+            "Ерітінділер арасындағы зарядты таситын тұз көпірі",
+            "Fe²⁺ иондарынан сыртқы тізбекке электрон өткізетін электрод"
+          ],
+          "correctIndex": 3,
+          "explanation": "Fe²⁺ → Fe³⁺ + e⁻ реакциясының екі темір бөлшегі де ерітіндіде. Платина инертті электрод ретінде электрондарды сыртқы тізбекке өткізеді және реакцияда жұмсалмайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, §17.2, Cell Notation, Pt | Fe²⁺, Fe³⁺",
+            "url": "https://openstax.org/books/chemistry-2e/pages/17-2-galvanic-cells"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Fe²⁺ → Fe³⁺ + e⁻ реакциясының екі темір бөлшегі де ерітіндіде. Платина инертті электрод ретінде электрондарды сыртқы тізбекке өткізеді және реакцияда жұмсалмайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Инертті электрод",
+          "learningObjective": "Ерітіндідегі тотығу кезінде инертті электродтың рөлін анықтау.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v6-17",
+          "subjectId": "chemistry",
+          "topicId": "variant-six-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қышқыл ортада MnO₄⁻ + Fe²⁺ → Mn²⁺ + Fe³⁺ сызбасы теңестіріледі. Бір MnO₄⁻ үшін Fe²⁺ пен H⁺ коэффициенттері қандай?",
+          "answers": [
+            "3 және 4",
+            "5 және 4",
+            "5 және 8",
+            "8 және 5"
+          ],
+          "correctIndex": 2,
+          "explanation": "Mn(VII) бес электрон қабылдайды, ал әр Fe²⁺ бір электрон береді. Төрт су молекуласына қажетті сегіз сутек атомын 8H⁺ береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, §17.1, Қышқыл ортадағы теңестіру",
+            "url": "https://openstax.org/books/chemistry-2e/pages/17-1-review-of-redox-chemistry"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Mn(VII) бес электрон қабылдайды, ал әр Fe²⁺ бір электрон береді. Төрт су молекуласына қажетті сегіз сутек атомын 8H⁺ береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Қышқыл ортадағы теңестіру",
+          "learningObjective": "Атомдар мен зарядты қатар сақтап, перманганаттың реакциясын теңестіру.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v6-18",
+          "subjectId": "chemistry",
+          "topicId": "variant-six-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Мыс қаптау моделінде катод арқылы 9650 Кл өтті. Зарядтың 80%-ы Cu²⁺ + 2e⁻ → Cu реакциясына жұмсалды. F = 96500 Кл/моль, M(Cu) = 63,5 г/моль. Қанша мыс бөлінді?",
+          "answers": [
+            "2,54 г",
+            "3,18 г",
+            "5,08 г",
+            "6,35 г"
+          ],
+          "correctIndex": 0,
+          "explanation": "Мысқа жұмсалған электрон мөлшері 9650 × 0,80 / 96500 = 0,08 моль. Бір моль мысқа екі моль электрон қажет, сондықтан масса 0,04 × 63,5 = 2,54 г.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, §17.7, Ток шығымынан металл массасын табу",
+            "url": "https://openstax.org/books/chemistry-2e/pages/17-7-electrolysis"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Мысқа жұмсалған электрон мөлшері 9650 × 0,80 / 96500 = 0,08 моль. Бір моль мысқа екі моль электрон қажет, сондықтан масса 0,04 × 63,5 = 2,54 г."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Ток шығымынан металл массасын табу",
+          "learningObjective": "Зарядты электрон мөлшеріне айналдырып, ток шығымын есепке алу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v6-19",
+          "subjectId": "chemistry",
+          "topicId": "variant-six-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "A³⁺ + 3e⁻ → A үшін E° = +0,48 В, B²⁺ + 2e⁻ → B үшін E° = −0,30 В. A катод, B анод болғанда n және E° қандай?",
+          "answers": [
+            "n = 5, E° = +0,78 В",
+            "n = 6, E° = +1,86 В",
+            "n = 5, E° = +0,18 В",
+            "n = 6, E° = +0,78 В"
+          ],
+          "correctIndex": 3,
+          "explanation": "Электрон санының ең кіші ортақ еселігі — 6. Потенциалды коэффициентке көбейтпейміз. E° = 0,48 − (−0,30) = +0,78 В.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, §17.3, Коэффициент пен кернеудің айырмасы",
+            "url": "https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Электрон санының ең кіші ортақ еселігі — 6. Потенциалды коэффициентке көбейтпейміз. E° = 0,48 − (−0,30) = +0,78 В."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Коэффициент пен кернеудің айырмасы",
+          "learningObjective": "Жалпы реакцияны теңестіріп, потенциалды интенсивті шама ретінде есептеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v6-20",
+          "subjectId": "chemistry",
+          "topicId": "variant-six-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Модельде A(s) + B²⁺(aq) → A²⁺(aq) + B(s), E° = 0,50 В. Берілгені: [A²⁺] = 0,010 моль/л, [B²⁺] = 1,00 моль/л. E = E° − (0,0592 В/n) log₁₀ Q теңдеуі бойынша кернеу нешеге жуық?",
+          "answers": [
+            "0,44 В",
+            "0,56 В",
+            "0,62 В",
+            "0,50 В"
+          ],
+          "correctIndex": 1,
+          "explanation": "Қатты заттар Q өрнегіне кірмейді, сондықтан Q = 0,010. n = 2 және log₁₀ Q = −2 болғанда E = 0,5592 В, яғни шамамен 0,56 В.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, §17.4, Концентрацияның кернеуге әсері",
+            "url": "https://openstax.org/books/chemistry-2e/pages/17-4-potential-free-energy-and-equilibrium"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қатты заттар Q өрнегіне кірмейді, сондықтан Q = 0,010. n = 2 және log₁₀ Q = −2 болғанда E = 0,5592 В, яғни шамамен 0,56 В."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Концентрацияның кернеуге әсері",
+          "learningObjective": "Реакция бөліндісін құрып, Нернст теңдеуін қолдану.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        }
+      ]
+    },
+    {
+      "id": "variant-six-section-4",
+      "title": "Химия және өмір",
+      "questions": [
+        {
+          "id": "chemistry-v6-10",
+          "subjectId": "chemistry",
+          "topicId": "variant-six-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сыртта тұрған болат қоршауды бүтін бояу қабаты қалай қорғайды?",
+          "answers": [
+            "Темірді тотықтырғышқа айналдырады",
+            "Болатқа жанасқан судың температурасын түсіреді",
+            "Темірдің су мен оттекке жанасуын шектейді",
+            "Пайда болған тоттың қалыңдығын арттырады"
+          ],
+          "correctIndex": 2,
+          "explanation": "Бүтін бояу қабаты болат бетіне су мен оттектің жетуін тежейді. Бұл коррозияны баяулатады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, §17.6, Коррозияға қарсы жабын",
+            "url": "https://openstax.org/books/chemistry-2e/pages/17-6-corrosion"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бүтін бояу қабаты болат бетіне су мен оттектің жетуін тежейді. Бұл коррозияны баяулатады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Коррозияға қарсы жабын",
+          "learningObjective": "Бүтін бояу қабатының қорғаныс әсерін түсіндіру.",
+          "officialSection": "Химия және өмір"
+        },
+        {
+          "id": "chemistry-v6-15",
+          "subjectId": "chemistry",
+          "topicId": "variant-six-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ылғалды ортадағы болат құбырға электрлік байланысы бар магний бөлшегі жалғанған. Қорғау жұмыс істеп тұрғанда магнийдің массасы неге кемиді?",
+          "answers": [
+            "Магний иондары құбыр бетінде металл қалпына келеді",
+            "Магний электрон беріп, Mg²⁺ түрінде ортаға өтеді",
+            "Магний тек судың буға айналуын тездетеді",
+            "Темір электрон бергендіктен металл магний бөлінеді"
+          ],
+          "correctIndex": 1,
+          "explanation": "Магний құрбандық аноды ретінде тотығады: Mg → Mg²⁺ + 2e⁻. Магний жұмсалғанда болат катодтық қорғаныста қалады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, §17.6, Құрбандық аноды",
+            "url": "https://openstax.org/books/chemistry-2e/pages/17-6-corrosion"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Магний құрбандық аноды ретінде тотығады: Mg → Mg²⁺ + 2e⁻. Магний жұмсалғанда болат катодтық қорғаныста қалады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Құрбандық аноды",
+          "learningObjective": "Белсендірек металдың болатты қорғайтын рөлін түсіндіру.",
+          "officialSection": "Химия және өмір"
+        }
+      ]
     }
   ]
 }
