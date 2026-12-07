@@ -853,7 +853,7 @@
       "name": "Дүниежүзі тарихы",
       "icon": "⌛",
       "mandatory": false,
-      "questionCount": 63,
+      "questionCount": 83,
       "approvedQuestionCount": 0,
       "file": "./questions/world-history.json",
       "topics": [
@@ -931,6 +931,11 @@
           "id": "variant-three-section-4",
           "title": "Жаңа заман",
           "questionCount": 8
+        },
+        {
+          "id": "variant-four-section-4",
+          "title": "Жаңа заман",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
