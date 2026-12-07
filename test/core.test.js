@@ -253,7 +253,7 @@ test("all manifest question banks validate and preserve their real review status
     assert.equal(subject.questionCount, questions.length);
     assert.equal(subject.approvedQuestionCount, 0);
     const checkedVariants = getPracticeVariantCounts(bank, { includeDevelopmentContent: true });
-    const expectedVariants = { "math-literacy": 5, mathematics: 3, physics: 3, informatics: 3, "reading-literacy": 3, "kazakhstan-history": 3, geography: 3, biology: 3, chemistry: 3, "world-history": 3, law: 3, english: 3, "kazakh-language": 3 }[subject.id] ?? 2;
+    const expectedVariants = { "math-literacy": 5, mathematics: 3, physics: 3, informatics: 3, "reading-literacy": 3, "kazakhstan-history": 3, geography: 3, biology: 3, chemistry: 3, "world-history": 3, law: 3, english: 3, "kazakh-language": 3, "kazakh-literature": 3 }[subject.id] ?? 2;
     assert.equal(checkedVariants.filter((variant) => variant.ready).length, expectedVariants, subject.id);
     for (const question of questions) {
       assert.deepEqual(validateQuestion(question, subject.id, new Set(subject.topics.map((topic) => topic.id))), []);
@@ -265,9 +265,9 @@ test("all manifest question banks validate and preserve their real review status
       }
     }
   }
-  assert.equal(count, 990);
+  assert.equal(count, 1010);
   assert.equal(drafts, 50);
-  assert.equal(sourceVerified, 940);
+  assert.equal(sourceVerified, 960);
   const mathQuestions = mathBank.topics.flatMap((topic) => topic.questions);
   const bySubtopic = (name) => mathQuestions.filter((question) => question.subtopic === name && question.reviewStatus === "source-verified");
   assert.ok(bySubtopic("Деректер ауқымы").every((question) => question.topicId === "data-analysis"));

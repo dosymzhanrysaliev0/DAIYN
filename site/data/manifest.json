@@ -1173,7 +1173,7 @@
       "name": "Қазақ әдебиеті",
       "icon": "Ә",
       "mandatory": false,
-      "questionCount": 43,
+      "questionCount": 63,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakh-literature.json",
       "topics": [
@@ -1221,6 +1221,26 @@
           "id": "variant-two-section-8",
           "title": "Көркем шығарма үзіндісімен жұмыс",
           "questionCount": 6
+        },
+        {
+          "id": "text-v3-bridge",
+          "title": "Көпірдегі шам",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-shadow",
+          "title": "Кешкі көлеңке",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-bell",
+          "title": "Қоңырау",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-coat",
+          "title": "Түйме",
+          "questionCount": 5
         }
       ],
       "approvedBreakdown": {
