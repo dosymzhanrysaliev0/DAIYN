@@ -4017,6 +4017,752 @@
           "officialSection": "Чтение"
         }
       ]
+    },
+    {
+      "id": "variant-six-section-2",
+      "title": "Морфология",
+      "questions": [
+        {
+          "id": "russian-language-v6-01",
+          "subjectId": "russian-language",
+          "topicId": "variant-six-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "В предложении «Куратор вручил участнице диплом» в каком падеже стоит слово «участнице»?",
+          "answers": [
+            "В дательном",
+            "В именительном",
+            "В родительном",
+            "В предложном"
+          ],
+          "correctIndex": 0,
+          "explanation": "Глагол «вручил» связывает действие с адресатом. Вопрос «вручил кому?» указывает на дательный падеж.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Е. И. Литневская, «Русский язык: краткий теоретический курс для школьников», морфологический разбор существительного",
+            "url": "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/morfologicheskiy-razbor-sushchestvitelnogo"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Глагол «вручил» связывает действие с адресатом. Вопрос «вручил кому?» указывает на дательный падеж."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Дательный падеж",
+          "learningObjective": "Определять падеж существительного по связи с глаголом.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v6-02",
+          "subjectId": "russian-language",
+          "topicId": "variant-six-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "У какого существительного из предложения «На полке рядом с ножницами лежали линейки, кисти и карандаши» нет формы единственного числа?",
+          "answers": [
+            "Линейки",
+            "Ножницы",
+            "Кисти",
+            "Карандаши"
+          ],
+          "correctIndex": 1,
+          "explanation": "У слова «ножницы» употребляются только формы множественного числа. Остальные слова имеют формы «линейка», «кисть» и «карандаш».",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Т. Г. Рамзаева и М. Р. Львов, «Методика обучения русскому языку», существительные только множественного числа, PDF 125",
+            "url": "https://prepod.nspu.ru/pluginfile.php/377243/mod_resource/content/2/%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D0%B8%D0%BA%D0%B0%20%D1%80%D0%B0%D0%BC%D0%B7%D0%B0%D0%B5%D0%B2%D0%B0.pdf#page=125"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "У слова «ножницы» употребляются только формы множественного числа. Остальные слова имеют формы «линейка», «кисть» и «карандаш»."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Существительное только множественного числа",
+          "learningObjective": "Распознавать существительное без формы единственного числа.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v6-03",
+          "subjectId": "russian-language",
+          "topicId": "variant-six-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "К какому разряду относится прилагательное «льняной» в сочетании «льняной мешок»?",
+          "answers": [
+            "К качественным",
+            "К притяжательным",
+            "К относительным",
+            "К указательным"
+          ],
+          "correctIndex": 2,
+          "explanation": "«Льняной» здесь означает «из льна». Признак выражен через отношение к материалу, поэтому прилагательное относительное.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Е. В. Щитова, «Теория языка. Грамматика», табл. 7, разряды прилагательных, PDF 51–52",
+            "url": "https://portal.tpu.ru/SHARED/s/SHCHITOVA/student/Tab1/Shchitova_Teorija_jazyka_Gramm..pdf#page=51"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Льняной» здесь означает «из льна». Признак выражен через отношение к материалу, поэтому прилагательное относительное."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Относительное прилагательное",
+          "learningObjective": "Определять разряд прилагательного по отношению к материалу.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v6-04",
+          "subjectId": "russian-language",
+          "topicId": "variant-six-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Какое прилагательное обозначает принадлежность конкретному человеку?",
+          "answers": [
+            "«Сосновая» в сочетании «сосновая скамейка»",
+            "«Удобная» в сочетании «удобная сумка»",
+            "«Утренняя» в сочетании «утренняя встреча»",
+            "«Сестрина» в сочетании «сестрина тетрадь»"
+          ],
+          "correctIndex": 3,
+          "explanation": "«Сестрина тетрадь» значит «тетрадь сестры». Прилагательное отвечает на вопрос «чья?» и обозначает принадлежность.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Е. В. Щитова, «Теория языка. Грамматика», табл. 7, разряды прилагательных, PDF 51–52",
+            "url": "https://portal.tpu.ru/SHARED/s/SHCHITOVA/student/Tab1/Shchitova_Teorija_jazyka_Gramm..pdf#page=51"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Сестрина тетрадь» значит «тетрадь сестры». Прилагательное отвечает на вопрос «чья?» и обозначает принадлежность."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Притяжательное прилагательное",
+          "learningObjective": "Отличать принадлежность от материала и свойства.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v6-05",
+          "subjectId": "russian-language",
+          "topicId": "variant-six-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Какое слово является кратким прилагательным в предложении «Ночная тропа узка и плохо освещена»?",
+          "answers": [
+            "Узка",
+            "Ночная",
+            "Плохо",
+            "Освещена"
+          ],
+          "correctIndex": 0,
+          "explanation": "«Узка» — краткая форма качественного прилагательного «узкая». «Освещена» — краткое страдательное причастие от глагола «осветить».",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, «Узкий», краткие формы прилагательного",
+            "url": "https://gramota.ru/meta/uzkiy"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Узка» — краткая форма качественного прилагательного «узкая». «Освещена» — краткое страдательное причастие от глагола «осветить»."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Краткое прилагательное",
+          "learningObjective": "Находить краткую форму прилагательного в сказуемом.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v6-06",
+          "subjectId": "russian-language",
+          "topicId": "variant-six-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "«Данияр оставил себе последний экземпляр программы». На кого указывает «себе»?",
+          "answers": [
+            "На составителя программы",
+            "На Данияра",
+            "На следующего участника",
+            "На владельца программы, чьё имя неизвестно"
+          ],
+          "correctIndex": 1,
+          "explanation": "«Себе» — форма дательного падежа возвратного местоимения «себя». Она отсылает к подлежащему «Данияр».",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Е. И. Литневская, «Русский язык: краткий теоретический курс для школьников», разряды местоимений",
+            "url": "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/razryady-mestoimeniy-po-grammaticheskim-priznakam"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Себе» — форма дательного падежа возвратного местоимения «себя». Она отсылает к подлежащему «Данияр»."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Возвратное местоимение",
+          "learningObjective": "Устанавливать, к кому отсылает возвратное местоимение.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v6-07",
+          "subjectId": "russian-language",
+          "topicId": "variant-six-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "В каком предложении употреблено отрицательное местоимение?",
+          "answers": [
+            "Кто-нибудь принесёт карту.",
+            "Каждый проверил номер своего места.",
+            "Никто ещё не вышел из зала.",
+            "Этот выход откроют через минуту."
+          ],
+          "correctIndex": 2,
+          "explanation": "«Никто» — отрицательное местоимение. Вместе с «не вышел» оно сообщает, что из зала не вышел ни один человек.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Е. И. Литневская, «Русский язык: краткий теоретический курс для школьников», разряды местоимений",
+            "url": "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/razryady-mestoimeniy-po-grammaticheskim-priznakam"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Никто» — отрицательное местоимение. Вместе с «не вышел» оно сообщает, что из зала не вышел ни один человек."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Отрицательное местоимение",
+          "learningObjective": "Отличать отрицательное местоимение от неопределённого.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v6-08",
+          "subjectId": "russian-language",
+          "topicId": "variant-six-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Какое наречие указывает на время в предложении «Завтра группа соберётся внизу и быстро отправится в путь»?",
+          "answers": [
+            "Внизу",
+            "Быстро",
+            "В путь",
+            "Завтра"
+          ],
+          "correctIndex": 3,
+          "explanation": "«Завтра» отвечает на вопрос «когда соберётся?». «Внизу» указывает на место, «быстро» — на образ действия.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Е. И. Литневская, «Русский язык: краткий теоретический курс для школьников», классификация и признаки наречий",
+            "url": "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/klassifikatsiya-i-priznaki-narechiy"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Завтра» отвечает на вопрос «когда соберётся?». «Внизу» указывает на место, «быстро» — на образ действия."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Наречие времени",
+          "learningObjective": "Различать временной и пространственный признаки действия.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v6-09",
+          "subjectId": "russian-language",
+          "topicId": "variant-six-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Какую связь выражает предлог «из-за» в предложении «Из-за тумана экскурсию перенесли»?",
+          "answers": [
+            "Причину переноса",
+            "Цель экскурсии",
+            "Направление движения",
+            "Время переноса"
+          ],
+          "correctIndex": 0,
+          "explanation": "Сочетание «из-за тумана» называет обстоятельство, вызвавшее перенос. Можно задать вопрос «по какой причине перенесли?».",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, ответ № 266814, причинное значение предлога «из-за»",
+            "url": "https://gramota.ru/spravka/vopros/266814"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Сочетание «из-за тумана» называет обстоятельство, вызвавшее перенос. Можно задать вопрос «по какой причине перенесли?»."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Предлог со значением причины",
+          "learningObjective": "Распознавать причинное отношение в предложной группе.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v6-10",
+          "subjectId": "russian-language",
+          "topicId": "variant-six-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "«Даже младшая группа справилась с заданием». Какую роль выполняет слово «даже»?",
+          "answers": [
+            "Связывает две части сложного предложения",
+            "Подчёркивает неожиданность результата",
+            "Обозначает время действия",
+            "Выражает просьбу выполнить действие"
+          ],
+          "correctIndex": 1,
+          "explanation": "Частица «даже» выделяет младшую группу. Из предложения следует, что успешный результат для неё был менее ожидаемым.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Е. И. Литневская, «Русский язык: краткий теоретический курс для школьников», служебные части речи",
+            "url": "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/sluzhebnye-chasti-rechi"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Частица «даже» выделяет младшую группу. Из предложения следует, что успешный результат для неё был менее ожидаемым."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Усилительная частица",
+          "learningObjective": "Понимать, как частица выделяет неожиданную деталь.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v6-11",
+          "subjectId": "russian-language",
+          "topicId": "variant-six-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Сравните «идти по площади» и «говорить о площади». В каких падежах стоит слово «площади»?",
+          "answers": [
+            "В обоих случаях в родительном",
+            "В обоих случаях в предложном",
+            "В первом случае в дательном, во втором в предложном",
+            "В первом случае в предложном, во втором в родительном"
+          ],
+          "correctIndex": 2,
+          "explanation": "В сочетании «идти по площади» предлог «по» в значении движения по поверхности требует дательного падежа. «Говорить о площади» отвечает на вопрос «о чём?» и требует предложного.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Е. И. Литневская, «Русский язык: краткий теоретический курс для школьников», морфологический разбор существительного",
+            "url": "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/morfologicheskiy-razbor-sushchestvitelnogo"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "В сочетании «идти по площади» предлог «по» в значении движения по поверхности требует дательного падежа. «Говорить о площади» отвечает на вопрос «о чём?» и требует предложного."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Одинаковая форма разных падежей",
+          "learningObjective": "Определять падеж по управляющему слову, когда окончания совпадают.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v6-12",
+          "subjectId": "russian-language",
+          "topicId": "variant-six-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Как меняется значение слова «золотой» в сочетаниях «золотой слиток» и «золотой характер»?",
+          "answers": [
+            "В обоих случаях оно обозначает материал",
+            "В обоих случаях оно обозначает принадлежность",
+            "Сначала оно оценивает качество, затем обозначает материал",
+            "Сначала оно обозначает материал, затем передаёт высокую оценку"
+          ],
+          "correctIndex": 3,
+          "explanation": "В первом сочетании «золотой» значит «из золота», это относительное значение. Во втором оно передаёт положительную оценку характера и употреблено в качественном значении.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "В. В. Виноградов, «Русский язык. Грамматическое учение о слове», относительные и качественные значения «золотой», PDF 176",
+            "url": "https://imwerden.de/pdf/vinogradov_russky_yazyk_1986__ocr.pdf#page=176"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "В первом сочетании «золотой» значит «из золота», это относительное значение. Во втором оно передаёт положительную оценку характера и употреблено в качественном значении."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Контекст и разряд прилагательного",
+          "learningObjective": "Различать разряд прилагательного в прямом и переносном употреблении.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v6-13",
+          "subjectId": "russian-language",
+          "topicId": "variant-six-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "«Алия положила карту рядом с фонарём. Перед выходом она сложила её вчетверо». На какой предмет указывает «её»?",
+          "answers": [
+            "На карту",
+            "На фонарь",
+            "На место выхода",
+            "На Алию"
+          ],
+          "correctIndex": 0,
+          "explanation": "Местоимение «её» в этом предложении указывает на карту. На это указывают женский род названного предмета и действие «сложила вчетверо».",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Е. И. Литневская, «Русский язык: краткий теоретический курс для школьников», разряды местоимений",
+            "url": "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/razryady-mestoimeniy-po-grammaticheskim-priznakam"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Местоимение «её» в этом предложении указывает на карту. На это указывают женский род названного предмета и действие «сложила вчетверо»."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Местоименная отсылка",
+          "learningObjective": "Устанавливать, какой предмет замещает местоимение в следующем предложении.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v6-14",
+          "subjectId": "russian-language",
+          "topicId": "variant-six-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "«Схему напечатали слишком мелко». Какое слово показывает степень признака?",
+          "answers": [
+            "Мелко",
+            "Слишком",
+            "Схему",
+            "Напечатали"
+          ],
+          "correctIndex": 1,
+          "explanation": "«Мелко» характеризует то, как напечатали схему. «Слишком» относится к слову «мелко» и показывает чрезмерную степень этого признака.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Е. И. Литневская, «Русский язык: краткий теоретический курс для школьников», классификация и признаки наречий",
+            "url": "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/klassifikatsiya-i-priznaki-narechiy"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Мелко» характеризует то, как напечатали схему. «Слишком» относится к слову «мелко» и показывает чрезмерную степень этого признака."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Наречие меры и степени",
+          "learningObjective": "Различать наречие степени и наречие образа действия в одной группе.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v6-15",
+          "subjectId": "russian-language",
+          "topicId": "variant-six-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Какой союз подойдёт, если важно показать, что поездка состоялась вопреки сильному ветру? «... дул сильный ветер, группа добралась до станции».",
+          "answers": [
+            "Потому что",
+            "Как только",
+            "Хотя",
+            "Если"
+          ],
+          "correctIndex": 2,
+          "explanation": "«Хотя» вводит придаточную часть со значением уступки. Сильный ветер мог помешать поездке, но группа добралась до станции.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Е. И. Литневская, «Русский язык: краткий теоретический курс для школьников», подчинительные союзы, значение уступки",
+            "url": "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/soyuz"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Хотя» вводит придаточную часть со значением уступки. Сильный ветер мог помешать поездке, но группа добралась до станции."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Отношение уступки",
+          "learningObjective": "Подбирать союз для действия вопреки ожидаемому препятствию.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v6-16",
+          "subjectId": "russian-language",
+          "topicId": "variant-six-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Выберите нормативную форму для сообщения «Согласно ... встреча начнётся в девять».",
+          "answers": [
+            "Расписание",
+            "Расписания",
+            "Расписанием",
+            "Расписанию"
+          ],
+          "correctIndex": 3,
+          "explanation": "Предлог «согласно» управляет дательным падежом. Дательный падеж единственного числа слова «расписание» — «расписанию».",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, «Справочник по пунктуации», предлог «согласно (чему)»",
+            "url": "https://gramota.ru/biblioteka/spravochniki/spravochnik-po-punktuatsii/soglasno-chemu"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Предлог «согласно» управляет дательным падежом. Дательный падеж единственного числа слова «расписание» — «расписанию»."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Подчинение существительного предлогу",
+          "learningObjective": "Выбирать нормативную падежную форму после производного предлога.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v6-17",
+          "subjectId": "russian-language",
+          "topicId": "variant-six-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Сравните «Саша говорил тише» и «Тот голос был тише». Какими частями речи является «тише»?",
+          "answers": [
+            "Сначала наречием, затем прилагательным",
+            "Сначала прилагательным, затем наречием",
+            "В обоих случаях наречием",
+            "В обоих случаях прилагательным"
+          ],
+          "correctIndex": 0,
+          "explanation": "В первом предложении «тише» относится к глаголу «говорил» и является обстоятельством. Во втором оно характеризует голос и входит в сказуемое двусоставного предложения.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Е. И. Литневская, «Русский язык: краткий теоретический курс для школьников», степени сравнения прилагательных и наречий",
+            "url": "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/stepeni-sravneniya-prilagatelnykh"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "В первом предложении «тише» относится к глаголу «говорил» и является обстоятельством. Во втором оно характеризует голос и входит в сказуемое двусоставного предложения."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Сравнительная степень в разных частях речи",
+          "learningObjective": "Определять часть речи формы сравнительной степени по её роли.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v6-18",
+          "subjectId": "russian-language",
+          "topicId": "variant-six-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Как правильно заполнить пропуски? «Матч отменили ... ливня. Адвокат участвовал ... по этому делу».",
+          "answers": [
+            "В следствие; вследствии",
+            "Вследствие; в следствии",
+            "Вследствии; в следствие",
+            "В следствии; вследствие"
+          ],
+          "correctIndex": 1,
+          "explanation": "Предлог «вследствие» объясняет причину отмены матча и пишется слитно. Во втором предложении «в следствии» — предлог «в» с существительным «следствие» в предложном падеже.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, ответ № 252379, «вследствие» и «в следствии»",
+            "url": "https://gramota.ru/spravka/vopros/252379"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Предлог «вследствие» объясняет причину отмены матча и пишется слитно. Во втором предложении «в следствии» — предлог «в» с существительным «следствие» в предложном падеже."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Производный предлог и форма существительного",
+          "learningObjective": "Различать слитное написание предлога и раздельное написание сочетания с существительным.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v6-19",
+          "subjectId": "russian-language",
+          "topicId": "variant-six-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Сравните «Экскурсовод заметил её у входа» и «Экскурсовод нашёл её билет». Какова роль слова «её»?",
+          "answers": [
+            "В обоих случаях оно отвечает на вопрос «чей?»",
+            "В обоих случаях оно служит прямым дополнением",
+            "В первом случае оно указывает на человека, во втором — на принадлежность билета",
+            "В первом случае оно указывает на принадлежность билета, во втором — на человека"
+          ],
+          "correctIndex": 2,
+          "explanation": "В первом предложении «заметил кого?» — прямое дополнение, выраженное личным местоимением. Во втором «чей билет?» — притяжательное употребление формы «её».",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Е. И. Литневская, «Русский язык: краткий теоретический курс для школьников», притяжательные формы его, её, их",
+            "url": "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/razryady-mestoimeniy-po-grammaticheskim-priznakam"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "В первом предложении «заметил кого?» — прямое дополнение, выраженное личным местоимением. Во втором «чей билет?» — притяжательное употребление формы «её»."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Личное и притяжательное местоимение",
+          "learningObjective": "Различать прямое дополнение и обозначение принадлежности при одинаковой форме.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v6-20",
+          "subjectId": "russian-language",
+          "topicId": "variant-six-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "В предложении «Мастер нарисовал щенков и самокаты» оба слова после глагола стоят в винительном падеже. С какими формами совпадают «щенков» и «самокаты»?",
+          "answers": [
+            "«Щенков» — с именительным, «самокаты» — с родительным",
+            "Оба слова — с именительным",
+            "Оба слова — с родительным",
+            "«Щенков» — с родительным, «самокаты» — с именительным"
+          ],
+          "correctIndex": 3,
+          "explanation": "У одушевлённого существительного «щенок» форма винительного падежа множественного числа совпадает с родительным («нет щенков»). У неодушевлённого «самокат» она совпадает с именительным («самокаты стоят у стены»).",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Е. И. Литневская, «Русский язык: краткий теоретический курс для школьников», морфологический разбор существительного",
+            "url": "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/morfologicheskiy-razbor-sushchestvitelnogo"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "У одушевлённого существительного «щенок» форма винительного падежа множественного числа совпадает с родительным («нет щенков»). У неодушевлённого «самокат» она совпадает с именительным («самокаты стоят у стены»)."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Грамматическая одушевлённость",
+          "learningObjective": "Определять одушевлённость по совпадению падежных форм во множественном числе.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        }
+      ]
     }
   ]
 }

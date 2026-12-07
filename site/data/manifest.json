@@ -1675,7 +1675,7 @@
       "name": "Орыс тілі",
       "icon": "Я",
       "mandatory": false,
-      "questionCount": 103,
+      "questionCount": 123,
       "approvedQuestionCount": 0,
       "file": "./questions/russian-language.json",
       "topics": [
@@ -1773,6 +1773,11 @@
           "id": "text-v5-notice",
           "title": "Дверь читального зала",
           "questionCount": 5
+        },
+        {
+          "id": "variant-six-section-2",
+          "title": "Морфология",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -1793,7 +1798,8 @@
           "multiple-select": {},
           "matching": {}
         }
-      }
+      },
+      "availableQuestionCount": 123
     },
     {
       "id": "russian-literature",
