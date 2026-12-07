@@ -3843,6 +3843,752 @@
           "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
         }
       ]
+    },
+    {
+      "id": "variant-six-section-1",
+      "title": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+      "questions": [
+        {
+          "id": "biology-v6-01",
+          "subjectId": "biology",
+          "topicId": "variant-six-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Кәдімгі көп өсінділі нейронда көрші жасушалардан келетін сигналды негізінен қай өсінді қабылдайды?",
+          "answers": [
+            "Аксон",
+            "Дендрит",
+            "Аксон ұшы",
+            "Миелин қабығы"
+          ],
+          "correctIndex": 1,
+          "explanation": "Дендриттер басқа жасушалардың сигналдарын қабылдайтын синапстық байланыстар түзеді. Аксон сигналды нейрон денесінен нысанаға қарай өткізеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, §35.1, Нейрон дендриті",
+            "url": "https://openstax.org/books/biology-2e/pages/35-1-neurons-and-glial-cells"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Дендриттер басқа жасушалардың сигналдарын қабылдайтын синапстық байланыстар түзеді. Аксон сигналды нейрон денесінен нысанаға қарай өткізеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Нейрон дендриті",
+          "learningObjective": "Нейронға кіретін сигналды жиі қабылдайтын құрылымды тану.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v6-02",
+          "subjectId": "biology",
+          "topicId": "variant-six-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Адамның шеткі жүйке жүйесінде аксонды миелинмен қай жасуша қаптайды?",
+          "answers": [
+            "Астроцит",
+            "Микроглия жасушасы",
+            "Олигодендроцит",
+            "Шванн жасушасы"
+          ],
+          "correctIndex": 3,
+          "explanation": "Шванн жасушалары шеткі жүйкелердегі миелин қабығын түзеді. Орталық жүйке жүйесінде бұл қызметті олигодендроциттер атқарады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, §35.1, Шванн жасушасы",
+            "url": "https://openstax.org/books/biology-2e/pages/35-1-neurons-and-glial-cells"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Шванн жасушалары шеткі жүйкелердегі миелин қабығын түзеді. Орталық жүйке жүйесінде бұл қызметті олигодендроциттер атқарады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Шванн жасушасы",
+          "learningObjective": "Шеткі жүйке жүйесінде миелин түзетін жасушаны анықтау.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v6-03",
+          "subjectId": "biology",
+          "topicId": "variant-six-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жаңа би қадамын үйренген кезде қимылдардың дәл үйлесуіне қай ми бөлімі көмектеседі?",
+          "answers": [
+            "Мишық",
+            "Гиппокамп",
+            "Таламус",
+            "Ми сыңарларын жалғайтын сүйелді дене"
+          ],
+          "correctIndex": 0,
+          "explanation": "Мишық қозғалыстарды үйлестіруге, тепе-теңдікті сақтауға және жаңа қимыл дағдыларын меңгеруге қатысады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, §35.3, Мишық қызметі",
+            "url": "https://openstax.org/books/biology-2e/pages/35-3-the-central-nervous-system"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Мишық қозғалыстарды үйлестіруге, тепе-теңдікті сақтауға және жаңа қимыл дағдыларын меңгеруге қатысады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Мишық қызметі",
+          "learningObjective": "Қимыл үйлесімін реттейтін ми бөлімін тану.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v6-04",
+          "subjectId": "biology",
+          "topicId": "variant-six-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Көзден келген ақпаратты өңдейтін алғашқы көру аймағы үлкен ми сыңарларының қай бөлігінде орналасқан?",
+          "answers": [
+            "Маңдай бөлігінде",
+            "Самай бөлігінде",
+            "Шүйде бөлігінде",
+            "Төбе бөлігінде"
+          ],
+          "correctIndex": 2,
+          "explanation": "Алғашқы көру қыртысы үлкен ми сыңарларының шүйде бөлігінде орналасады. Басқа бөліктердің де өзіндік сезімдік немесе қимылдық қызметтері бар.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, §35.3, Ми қыртысының көру аймағы",
+            "url": "https://openstax.org/books/biology-2e/pages/35-3-the-central-nervous-system"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Алғашқы көру қыртысы үлкен ми сыңарларының шүйде бөлігінде орналасады. Басқа бөліктердің де өзіндік сезімдік немесе қимылдық қызметтері бар."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Ми қыртысының көру аймағы",
+          "learningObjective": "Ми сыңарының бөлігін көру қызметімен сәйкестендіру.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v6-05",
+          "subjectId": "biology",
+          "topicId": "variant-six-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Теріге жанасу туралы ақпаратты сезгіш нейрон қай бағытта өткізеді?",
+          "answers": [
+            "Жұлыннан қаңқа бұлшықетіне қарай",
+            "Тері рецепторынан орталық жүйке жүйесіне қарай",
+            "Бұлшықеттен сіңірге қарай, жүйке жүйесіне кірмей",
+            "Ми қыртысынан терінің рецепторына қарай"
+          ],
+          "correctIndex": 1,
+          "explanation": "Сезгіш нейрон рецептордан сигналды ми мен жұлынға, яғни орталық жүйке жүйесіне жеткізеді. Қозғалтқыш нейрон сигналды орталықтан бұлшықетке қарай өткізеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, §35.4, Сезгіш жолдың бағыты",
+            "url": "https://openstax.org/books/biology-2e/pages/35-4-the-peripheral-nervous-system"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Сезгіш нейрон рецептордан сигналды ми мен жұлынға, яғни орталық жүйке жүйесіне жеткізеді. Қозғалтқыш нейрон сигналды орталықтан бұлшықетке қарай өткізеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Сезгіш жолдың бағыты",
+          "learningObjective": "Сезгіш нейрондағы сигналдың жүру бағытын анықтау.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v6-06",
+          "subjectId": "biology",
+          "topicId": "variant-six-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Парасимпатикалық жүйке жүйесі белсенгенде тыныш күйдегі жүрек соғуы қалай өзгереді?",
+          "answers": [
+            "Баяулайды",
+            "Жиілейді",
+            "Тыныс жиілігімен теңеседі",
+            "Әдетте толық тоқтайды"
+          ],
+          "correctIndex": 0,
+          "explanation": "Жүрекке парасимпатикалық әсер соғу жиілігін баяулатады. Симпатикалық әсер жиілікті арттырады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, §35.4, Парасимпатикалық әсер",
+            "url": "https://openstax.org/books/biology-2e/pages/35-4-the-peripheral-nervous-system"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жүрекке парасимпатикалық әсер соғу жиілігін баяулатады. Симпатикалық әсер жиілікті арттырады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Парасимпатикалық әсер",
+          "learningObjective": "Тынығу кезіндегі вегетативтік әсерді тану.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v6-07",
+          "subjectId": "biology",
+          "topicId": "variant-six-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Күңгірт жарықта заттың сұлбасын байқауға тор қабықтағы қандай жасушалар көбірек көмектеседі?",
+          "answers": [
+            "Сауытшалар",
+            "Биполярлы жасушалар",
+            "Ганглиозды жасушалар",
+            "Таяқшалар"
+          ],
+          "correctIndex": 3,
+          "explanation": "Таяқшалар әлсіз жарыққа сезімтал. Сауытшалар жарық мол кезде түсті және ұсақ бөлшектерді ажыратуға көбірек қатысады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, §36.5, Тор қабық таяқшалары",
+            "url": "https://openstax.org/books/biology-2e/pages/36-5-vision"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Таяқшалар әлсіз жарыққа сезімтал. Сауытшалар жарық мол кезде түсті және ұсақ бөлшектерді ажыратуға көбірек қатысады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Тор қабық таяқшалары",
+          "learningObjective": "Күңгірт жарыққа сезімтал фоторецепторды тану.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v6-08",
+          "subjectId": "biology",
+          "topicId": "variant-six-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ішкі құлақ ұлуында қандай жасушалар дыбыс тербелісіне тікелей жауап береді?",
+          "answers": [
+            "Есту жүйкесінің миелин түзетін жасушалары",
+            "Аралық мидағы нейрондар",
+            "Кортиев мүшесінің түкті жасушалары",
+            "Дабыл жарғағындағы дәнекер тін жасушалары"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ұлуда тербеліс түкті жасушалардың стереоцилияларын иеді. Жасушада электрлік жауап пайда болып, сигнал есту жүйкесінің сезгіш нейрондарына беріледі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, §36.4, Кортиев мүшесі",
+            "url": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ұлуда тербеліс түкті жасушалардың стереоцилияларын иеді. Жасушада электрлік жауап пайда болып, сигнал есту жүйкесінің сезгіш нейрондарына беріледі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Кортиев мүшесі",
+          "learningObjective": "Дыбыс тербелісін электрлік сигналға айналдыратын рецепторларды тану.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v6-09",
+          "subjectId": "biology",
+          "topicId": "variant-six-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Теріге зиян келтірмейтін салқын ауаны негізінен қай рецепторлар сезеді?",
+          "answers": [
+            "Терморецепторлар",
+            "Фоторецепторлар",
+            "Хеморецепторлар",
+            "Проприорецепторлар"
+          ],
+          "correctIndex": 0,
+          "explanation": "Терморецепторлар температураның өзгерісіне жауап береді. Қауіп туғызатын қатты суық ауырсыну сезімін де тудыруы мүмкін.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, §36.2, Температура рецепторлары",
+            "url": "https://openstax.org/books/biology-2e/pages/36-2-somatosensation"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Терморецепторлар температураның өзгерісіне жауап береді. Қауіп туғызатын қатты суық ауырсыну сезімін де тудыруы мүмкін."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Температура рецепторлары",
+          "learningObjective": "Тері рецепторының түрін тітіркендіргішке сәйкестендіру.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v6-10",
+          "subjectId": "biology",
+          "topicId": "variant-six-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Миелинді аксонның қабықпен қапталған екі бөлігінің арасындағы ашық жер қалай аталады?",
+          "answers": [
+            "Аксон төмпешігі",
+            "Синапс саңылауы",
+            "Дендрит тікені",
+            "Ранвье түйіні"
+          ],
+          "correctIndex": 3,
+          "explanation": "Ранвье түйіндері — аксонның миелин қабығы үзіліп қалатын шағын аймақтары. Әрекет потенциалы осы түйіндерде қайта түзіледі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, §35.2, Ранвье түйіні",
+            "url": "https://openstax.org/books/biology-2e/pages/35-2-how-neurons-communicate"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ранвье түйіндері — аксонның миелин қабығы үзіліп қалатын шағын аймақтары. Әрекет потенциалы осы түйіндерде қайта түзіледі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Ранвье түйіні",
+          "learningObjective": "Миелин қабығындағы үзілісті дұрыс атау.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v6-11",
+          "subjectId": "biology",
+          "topicId": "variant-six-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Химиялық синапстың моделінде жүйке импульсі аксон ұшына жетеді, бірақ сол ұшқа кальций иондары кірмейді. Қай қадам алдымен бұзылады?",
+          "answers": [
+            "Постсинапстық жасушаның медиаторды рецепторда тануы",
+            "Көпіршіктердің мембранамен қосылып, медиатор бөлуі",
+            "Саңылаудағы медиатордың ферментпен ыдырауы",
+            "Медиатордың саңылауда таралуы"
+          ],
+          "correctIndex": 1,
+          "explanation": "Кальцийдің енуі синапстық көпіршіктердің мембранамен қосылуын бастайды. Бұл қадам бұзылса, медиатор алдымен саңылауға бөлінбей қалады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, §35.2, Химиялық синапстағы кальций",
+            "url": "https://openstax.org/books/biology-2e/pages/35-2-how-neurons-communicate"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Кальцийдің енуі синапстық көпіршіктердің мембранамен қосылуын бастайды. Бұл қадам бұзылса, медиатор алдымен саңылауға бөлінбей қалады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Химиялық синапстағы кальций",
+          "learningObjective": "Кальцийдің енуі мен медиатордың бөлінуін байланыстыру.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v6-12",
+          "subjectId": "biology",
+          "topicId": "variant-six-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Аксонға екі күшті стимул берілді. Аралығы өте қысқа кезде бір ғана әрекет потенциалы, ал аралығы ұзағырақ кезде екеуі тіркелді. Бірінші нәтиженің себебі қандай?",
+          "answers": [
+            "Бірінші стимул барлық медиаторды жасуша сыртында ыдыратты",
+            "Әр импульс аксонның диаметрін уақытша үлкейтті",
+            "Натрий арналарының бір бөлігі әлі белсенбейтін күйде болды",
+            "Екінші стимул тыныштық потенциалын бірден қалпына келтірді"
+          ],
+          "correctIndex": 2,
+          "explanation": "Әрекет потенциалынан кейін натрий арналары қысқа уақыт белсенбейтін күйде болады. Арналар қайта ашыла алатын күйге келгенде, күшті тітіркендіргіш келесі импульсті тудырады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, §35.2, Рефрактерлік кезең",
+            "url": "https://openstax.org/books/biology-2e/pages/35-2-how-neurons-communicate"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Әрекет потенциалынан кейін натрий арналары қысқа уақыт белсенбейтін күйде болады. Арналар қайта ашыла алатын күйге келгенде, күшті тітіркендіргіш келесі импульсті тудырады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Рефрактерлік кезең",
+          "learningObjective": "Қос импульстің нәтижесін натрий арналарының күйімен түсіндіру.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v6-13",
+          "subjectId": "biology",
+          "topicId": "variant-six-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Орындықта отырған адам басын бұрмайды. Орындық енді ғана тік ось бойымен айнала бастады. Осы бұрыштық үдеуді қай құрылым сезеді?",
+          "answers": [
+            "Ұлудың негізгі жарғағы",
+            "Есту сүйекшелері",
+            "Ішкі құлақтың қапшығы мен жатыршасы",
+            "Жартылай шеңберлі өзектер"
+          ],
+          "correctIndex": 3,
+          "explanation": "Айналу басталғанда жартылай шеңберлі өзектердегі сұйықтықтың ығысуы түкті жасушаларды қоздырады. Қапшық пен жатырша негізінен түзу сызықтағы үдеу мен ауырлық күшіне жауап береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, §36.4, Айналмалы үдеуді сезу",
+            "url": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Айналу басталғанда жартылай шеңберлі өзектердегі сұйықтықтың ығысуы түкті жасушаларды қоздырады. Қапшық пен жатырша негізінен түзу сызықтағы үдеу мен ауырлық күшіне жауап береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Айналмалы үдеуді сезу",
+          "learningObjective": "Айналу мен түзу сызықтағы үдеуді сезетін құрылымдарды ажырату.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v6-14",
+          "subjectId": "biology",
+          "topicId": "variant-six-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір сезгіш жүйке талшығынан 1 секундта А сынағында 12, B сынағында 30 импульс тіркелді. Рецептордың қалыпты жұмыс ауқымында стимулдың қай қасиеті өзгергенін осы дерек тікелей қолдайды?",
+          "answers": [
+            "B сынағында стимул қарқыны жоғары болған",
+            "B сынағында әр әрекет потенциалының амплитудасы 2,5 есе артқан",
+            "B сынағында стимулдың түрі міндетті түрде өзгерген",
+            "B сынағында бір импульс А-ға қарағанда 2,5 есе ұзақ болған"
+          ],
+          "correctIndex": 0,
+          "explanation": "Бірдей уақытта импульс санының өсуі жиіліктің артқанын көрсетеді. Сезгіш жүйке күшті стимулды көбіне жоғары импульс жиілігімен кодтайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, §36.1, Стимул қарқынын кодтау",
+            "url": "https://openstax.org/books/biology-2e/pages/36-1-sensory-processes"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бірдей уақытта импульс санының өсуі жиіліктің артқанын көрсетеді. Сезгіш жүйке күшті стимулды көбіне жоғары импульс жиілігімен кодтайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Стимул қарқынын кодтау",
+          "learningObjective": "Импульс жиілігін салыстырып, стимул қарқынын бағалау.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v6-15",
+          "subjectId": "biology",
+          "topicId": "variant-six-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Оқушы терезе сыртындағы алыстағы нысаннан алдындағы кітапқа көзін ауыстырды. Мәтінді анық көру үшін көз бұршағы қалай өзгереді?",
+          "answers": [
+            "Жалпайып, жарықты азырақ сындырады",
+            "Пішінін сақтап, қасаң қабықтың орнына жылжиды",
+            "Дөңестеніп, жарықты күштірек сындырады",
+            "Тор қабыққа қарай жылжып, оптикалық күші азаяды"
+          ],
+          "correctIndex": 2,
+          "explanation": "Жақын заттан келетін сәулелер көбірек шашырайды. Бұршақ дөңестеніп, сындыру күшін арттырғанда кескін тор қабыққа түседі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, §36.5, Көз бұршағы және фокус",
+            "url": "https://openstax.org/books/biology-2e/pages/36-5-vision"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жақын заттан келетін сәулелер көбірек шашырайды. Бұршақ дөңестеніп, сындыру күшін арттырғанда кескін тор қабыққа түседі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Көз бұршағы және фокус",
+          "learningObjective": "Жақынға қарау кезінде көз бұршағы қалай өзгеретінін түсіндіру.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v6-16",
+          "subjectId": "biology",
+          "topicId": "variant-six-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір адам саусақ ұшында арасы кемінде 4 мм болған екі жанасуды бөлек сезді. Білегінде бөлек сезу үшін кемінде 20 мм керек болды. Тікелей қандай қорытынды жасауға болады?",
+          "answers": [
+            "Білекте импульс таралуы бес есе жылдам",
+            "Саусақ ұшы жанасу орындарын дәлірек ажыратады",
+            "Білектің жанасу рецепторлары қозбайды",
+            "Саусақ ұшының ауырсыну шегі бес есе жоғары"
+          ],
+          "correctIndex": 1,
+          "explanation": "Екі нүктені бөлек сезу үшін қажет аралық аз болған сайын кеңістіктік ажырату жақсы. Бұл сынақ ауырсыну шегін немесе жүйке импульсінің жылдамдығын өлшемейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, §36.2, Екі нүктені ажырату",
+            "url": "https://openstax.org/books/biology-2e/pages/36-2-somatosensation"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Екі нүктені бөлек сезу үшін қажет аралық аз болған сайын кеңістіктік ажырату жақсы. Бұл сынақ ауырсыну шегін немесе жүйке импульсінің жылдамдығын өлшемейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Екі нүктені ажырату",
+          "learningObjective": "Екі нүкте сынағының дерегінен кеңістіктік сезімталдықты салыстыру.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v6-17",
+          "subjectId": "biology",
+          "topicId": "variant-six-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Модельде аксон төмпешігінің бастапқы потенциалы −70 мВ, табалдырығы −55 мВ. Қоздырушы екі сигнал потенциалды +11 және +8 мВ өзгертеді. Тежегіш сигнал −6 мВ қосады. Өзгерістер бір мезетте қосылса, нәтиже қандай?",
+          "answers": [
+            "−51 мВ болады, импульс туады",
+            "−45 мВ болады, импульс туады",
+            "−57 мВ болады, импульс туады",
+            "−57 мВ болады, импульс тумайды"
+          ],
+          "correctIndex": 3,
+          "explanation": "Модель бойынша −70 + 11 + 8 − 6 = −57 мВ. Бұл −55 мВ табалдырығынан төмен, сондықтан әрекет потенциалы тумайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, §35.2, Қоздыру мен тежелудің қосындысы",
+            "url": "https://openstax.org/books/biology-2e/pages/35-2-how-neurons-communicate"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Модель бойынша −70 + 11 + 8 − 6 = −57 мВ. Бұл −55 мВ табалдырығынан төмен, сондықтан әрекет потенциалы тумайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Қоздыру мен тежелудің қосындысы",
+          "learningObjective": "Қарапайым модельде бір мезеттегі синапстық әсерлерді қосып, табалдырықпен салыстыру.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v6-18",
+          "subjectId": "biology",
+          "topicId": "variant-six-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі жүйке жолының ұзындығы тең. Модельде импульс аксон бойымен А жолында 3 мс, B жолында 5 мс жүреді. Сигнал келесі жасушада тиісінше 8 және 10 мс-та тіркелген. B жолындағы жалпы кідіріс неден шықты?",
+          "answers": [
+            "Синапстан кейінгі жауаптың кідірісі тең, айырма аксон бойындағы өткізуге тиесілі",
+            "Аксон бойындағы жылдамдық тең, айырма синапстық кезеңге тиесілі",
+            "Аксон мен синапстық кезең әрқайсысы B жолында 2 мс ұзақ",
+            "B жолындағы синапстық кезең А жолынан 2 мс қысқа"
+          ],
+          "correctIndex": 0,
+          "explanation": "Аксоннан кейінгі кідіріс А жолында 8 − 3 = 5 мс, B жолында 10 − 5 = 5 мс. Жалпы уақыттың 2 мс айырмасы аксон бойындағы өткізу уақытына тиесілі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, §35.2, Өткізу уақыты мен синапстық кідіріс",
+            "url": "https://openstax.org/books/biology-2e/pages/35-2-how-neurons-communicate"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Аксоннан кейінгі кідіріс А жолында 8 − 3 = 5 мс, B жолында 10 − 5 = 5 мс. Жалпы уақыттың 2 мс айырмасы аксон бойындағы өткізу уақытына тиесілі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Өткізу уақыты мен синапстық кідіріс",
+          "learningObjective": "Уақыт өлшемдерін бөліп, жолдың қай кезеңі өзгергенін анықтау.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v6-19",
+          "subjectId": "biology",
+          "topicId": "variant-six-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жеңіл жүктерді салыстыру тәжірибесінде 240 г бастапқы массаға 12 г қосқанда ғана адам айырманы сезеді. Егер осы ауқымда Вебердің қатынасы тұрақты болса, 360 г жүктің өзгерісін сезу үшін оған кемінде қанша масса қосылуы керек?",
+          "answers": [
+            "12 г",
+            "15 г",
+            "18 г",
+            "24 г"
+          ],
+          "correctIndex": 2,
+          "explanation": "Байқалатын ең аз үлес 12/240 = 0,05. Қатынас тұрақты деп алсақ, 360 × 0,05 = 18 г қосу керек.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, §36.1, Вебер қатынасы",
+            "url": "https://openstax.org/books/biology-2e/pages/36-1-sensory-processes"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Байқалатын ең аз үлес 12/240 = 0,05. Қатынас тұрақты деп алсақ, 360 × 0,05 = 18 г қосу керек."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Вебер қатынасы",
+          "learningObjective": "Айырманы сезу табалдырығы үшін салыстырмалы өзгерісті есептеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v6-20",
+          "subjectId": "biology",
+          "topicId": "variant-six-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі дыбыс бірдей амплитудада берілді. А дыбысына жауап ұлудың сопақ терезесіне жақын жерде, B дыбысына жауап ұлу ұшына қарай ең күшті болды. Модельде ұлу ұшына жақын жарғақ дірілдей алмай қалса, қандай өзгеріс күтіледі?",
+          "answers": [
+            "А әлсірейді, себебі А жиілігі төмен",
+            "B әлсірейді, себебі B жиілігі төмен",
+            "А әлсірейді, себебі А амплитудасы үлкен",
+            "Екеуіне жауап сақталады, себебі екі дыбыс амплитудасы тең"
+          ],
+          "correctIndex": 1,
+          "explanation": "Жоғары жиілік ұлу түбіне, сопақ терезеге жақын бөлікте, ал төмен жиілік ұлу ұшына жақын бөлікте күштірек тербеліс тудырады. Сондықтан модельдегі өзгеріс төменірек жиілікті B дыбысына көбірек әсер етеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, §36.4, Дыбыс жиілігінің ұлуда бөлінуі",
+            "url": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жоғары жиілік ұлу түбіне, сопақ терезеге жақын бөлікте, ал төмен жиілік ұлу ұшына жақын бөлікте күштірек тербеліс тудырады. Сондықтан модельдегі өзгеріс төменірек жиілікті B дыбысына көбірек әсер етеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Дыбыс жиілігінің ұлуда бөлінуі",
+          "learningObjective": "Ұлу жарғағының әр бөлігіндегі дірілді жиілікпен байланыстырып, модель нәтижесін болжау.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        }
+      ]
     }
   ]
 }
