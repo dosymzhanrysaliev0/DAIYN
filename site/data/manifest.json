@@ -1203,7 +1203,7 @@
       "name": "Қазақ тілі",
       "icon": "Қ",
       "mandatory": false,
-      "questionCount": 63,
+      "questionCount": 83,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakh-language.json",
       "topics": [
@@ -1260,6 +1260,26 @@
         {
           "id": "text-v3-talk",
           "title": "Жобаны таныстыру",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-labels",
+          "title": "Қала бағындағы тақтайшалар",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-market",
+          "title": "Ашық базардағы ескерту",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-rain",
+          "title": "Жауын жайлы екі хабар",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-ferry",
+          "title": "Өткелдегі дәптер",
           "questionCount": 5
         }
       ],
