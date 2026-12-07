@@ -1403,7 +1403,7 @@
       "name": "Қазақ тілі",
       "icon": "Қ",
       "mandatory": false,
-      "questionCount": 103,
+      "questionCount": 123,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakh-language.json",
       "topics": [
@@ -1501,6 +1501,11 @@
           "id": "text-v5-snow",
           "title": "Қысқы сабақ",
           "questionCount": 5
+        },
+        {
+          "id": "variant-six-section-3",
+          "title": "Грамматикалық норма: морфология және сөзжасам",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -1521,7 +1526,8 @@
           "multiple-select": {},
           "matching": {}
         }
-      }
+      },
+      "availableQuestionCount": 123
     },
     {
       "id": "kazakh-literature",
