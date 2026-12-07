@@ -3837,6 +3837,752 @@
           "officialSection": "Компьютерлік ойлау"
         }
       ]
+    },
+    {
+      "id": "variant-six-section-6",
+      "title": "Ақпараттық объектілерді құру және түрлендіру",
+      "questions": [
+        {
+          "id": "informatics-v6-01",
+          "subjectId": "informatics",
+          "topicId": "variant-six-section-6",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Calc формуласында B2:B5 ауқымына қанша ұяшық кіреді?",
+          "answers": [
+            "3",
+            "4",
+            "5",
+            "8"
+          ],
+          "correctIndex": 1,
+          "explanation": "Қос нүкте шектегі екі ұяшықты да қамтиды: B2, B3, B4 және B5.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "LibreOffice Calc 25.2 Help · Relative and Absolute References",
+            "url": "https://github.com/LibreOffice/help/blob/libreoffice-25-2/source/text/scalc/guide/relativ_absolut_ref.xhp"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "4. Қос нүкте шектегі екі ұяшықты да қамтиды: B2, B3, B4 және B5."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Ауқымды жазу",
+          "learningObjective": "«Ауқымды жазу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық объектілерді құру және түрлендіру"
+        },
+        {
+          "id": "informatics-v6-02",
+          "subjectId": "informatics",
+          "topicId": "variant-six-section-6",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай сілтемеде жол да, баған да бекітілген?",
+          "answers": [
+            "$C$4",
+            "C4",
+            "$C4",
+            "C$4"
+          ],
+          "correctIndex": 0,
+          "explanation": "Әр бөліктің алдындағы доллар белгісі оны формула көшірілгенде бекітеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "LibreOffice Calc 25.2 Help · Relative and Absolute References",
+            "url": "https://github.com/LibreOffice/help/blob/libreoffice-25-2/source/text/scalc/guide/relativ_absolut_ref.xhp"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "$C$4. Әр бөліктің алдындағы доллар белгісі оны формула көшірілгенде бекітеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Абсолют сілтеме",
+          "learningObjective": "«Абсолют сілтеме» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық объектілерді құру және түрлендіру"
+        },
+        {
+          "id": "informatics-v6-03",
+          "subjectId": "informatics",
+          "topicId": "variant-six-section-6",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "A1=8, A2-де мәтін, A3 бос. Calc-та =COUNT(A1:A3) не қайтарады?",
+          "answers": [
+            "2",
+            "3",
+            "8",
+            "1"
+          ],
+          "correctIndex": 3,
+          "explanation": "COUNT ұяшық сілтемесі арқылы берілген ауқымда тек сан бар ұяшықтарды санайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "LibreOffice Calc 25.2 Help · Statistical Functions Part One",
+            "url": "https://github.com/LibreOffice/help/blob/libreoffice-25-2/source/text/scalc/01/04060181.xhp"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "1. COUNT ұяшық сілтемесі арқылы берілген ауқымда тек сан бар ұяшықтарды санайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Сандарды санау",
+          "learningObjective": "«Сандарды санау» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық объектілерді құру және түрлендіру"
+        },
+        {
+          "id": "informatics-v6-04",
+          "subjectId": "informatics",
+          "topicId": "variant-six-section-6",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "B1:B4 ұяшықтарында 12, −3, 7, 0 тұр. =MIN(B1:B4) мәні қандай?",
+          "answers": [
+            "0",
+            "7",
+            "−3",
+            "12"
+          ],
+          "correctIndex": 2,
+          "explanation": "MIN ауқымдағы ең кіші санды қайтарады. Теріс сан нөлден де кіші.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "LibreOffice Calc 25.2 Help · Statistical Functions Part Four",
+            "url": "https://github.com/LibreOffice/help/blob/libreoffice-25-2/source/text/scalc/01/04060184.xhp"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "−3. MIN ауқымдағы ең кіші санды қайтарады. Теріс сан нөлден де кіші."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Ең кіші мән",
+          "learningObjective": "«Ең кіші мән» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық объектілерді құру және түрлендіру"
+        },
+        {
+          "id": "informatics-v6-05",
+          "subjectId": "informatics",
+          "topicId": "variant-six-section-6",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Calc-та =MOD(23;5) мәні қандай?",
+          "answers": [
+            "4",
+            "3",
+            "5",
+            "18"
+          ],
+          "correctIndex": 1,
+          "explanation": "23=5·4+3. Бөлуден 3 қалдық қалады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "LibreOffice Calc 25.2 Help · Mathematical Functions",
+            "url": "https://github.com/LibreOffice/help/blob/libreoffice-25-2/source/text/scalc/01/04060106.xhp"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "3. 23=5·4+3. Бөлуден 3 қалдық қалады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Қалдық табу",
+          "learningObjective": "«Қалдық табу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық объектілерді құру және түрлендіру"
+        },
+        {
+          "id": "informatics-v6-06",
+          "subjectId": "informatics",
+          "topicId": "variant-six-section-6",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "A2=18 болса, =IF(A2>=20;\"Иә\";\"Жоқ\") формуласы не қайтарады?",
+          "answers": [
+            "Жоқ",
+            "Иә",
+            "18",
+            "20"
+          ],
+          "correctIndex": 0,
+          "explanation": "18 саны 20-дан кем, сондықтан IF жалған шартқа арналған үшінші аргументті қайтарады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "LibreOffice Calc 25.2 Help · Logical Functions",
+            "url": "https://github.com/LibreOffice/help/blob/libreoffice-25-2/source/text/scalc/01/04060105.xhp"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жоқ. 18 саны 20-дан кем, сондықтан IF жалған шартқа арналған үшінші аргументті қайтарады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Тармақты таңдау",
+          "learningObjective": "«Тармақты таңдау» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық объектілерді құру және түрлендіру"
+        },
+        {
+          "id": "informatics-v6-07",
+          "subjectId": "informatics",
+          "topicId": "variant-six-section-6",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Calc-та =2+3*4 формуласы қандай сан береді?",
+          "answers": [
+            "20",
+            "24",
+            "9",
+            "14"
+          ],
+          "correctIndex": 3,
+          "explanation": "Көбейту қосу алдында орындалады: 3·4+2=14.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "LibreOffice Calc 25.2 Help · Operators",
+            "url": "https://github.com/LibreOffice/help/blob/libreoffice-25-2/source/text/scalc/01/04060199.xhp"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "14. Көбейту қосу алдында орындалады: 3·4+2=14."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Амалдар басымдығы",
+          "learningObjective": "«Амалдар басымдығы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық объектілерді құру және түрлендіру"
+        },
+        {
+          "id": "informatics-v6-08",
+          "subjectId": "informatics",
+          "topicId": "variant-six-section-6",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "A1=6, A2=12, A3 бос. =AVERAGE(A1:A3) нәтижесі қандай?",
+          "answers": [
+            "6",
+            "12",
+            "9",
+            "18"
+          ],
+          "correctIndex": 2,
+          "explanation": "AVERAGE ұяшықтар ауқымындағы бос орынды есепке алмайды. (6+12)/2=9.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "LibreOffice Calc 25.2 Help · Statistical Functions Part Four",
+            "url": "https://github.com/LibreOffice/help/blob/libreoffice-25-2/source/text/scalc/01/04060184.xhp"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "9. AVERAGE ұяшықтар ауқымындағы бос орынды есепке алмайды. (6+12)/2=9."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Бос ұяшық және орташа",
+          "learningObjective": "«Бос ұяшық және орташа» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық объектілерді құру және түрлендіру"
+        },
+        {
+          "id": "informatics-v6-09",
+          "subjectId": "informatics",
+          "topicId": "variant-six-section-6",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "A1=0, A2-де «жоқ» мәтіні, A3 бос. =COUNTA(A1:A3) мәні қандай?",
+          "answers": [
+            "1",
+            "2",
+            "0",
+            "3"
+          ],
+          "correctIndex": 1,
+          "explanation": "COUNTA бос емес ұяшықтарды санайды. Сандық нөл мен мәтіннің әрқайсысы есепке алынады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "LibreOffice Calc 25.2 Help · Statistical Functions Part One",
+            "url": "https://github.com/LibreOffice/help/blob/libreoffice-25-2/source/text/scalc/01/04060181.xhp"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "2. COUNTA бос емес ұяшықтарды санайды. Сандық нөл мен мәтіннің әрқайсысы есепке алынады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Мәтінді қоса санау",
+          "learningObjective": "«Мәтінді қоса санау» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық объектілерді құру және түрлендіру"
+        },
+        {
+          "id": "informatics-v6-10",
+          "subjectId": "informatics",
+          "topicId": "variant-six-section-6",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "A1=347. =ROUND(A1;-1) формуласы нені береді?",
+          "answers": [
+            "350",
+            "340",
+            "347",
+            "300"
+          ],
+          "correctIndex": 0,
+          "explanation": "Дәлдік −1 болса, сан ең жақын ондыққа дөңгелектенеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "LibreOffice Calc 25.2 Help · Mathematical Functions",
+            "url": "https://github.com/LibreOffice/help/blob/libreoffice-25-2/source/text/scalc/01/04060106.xhp"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "350. Дәлдік −1 болса, сан ең жақын ондыққа дөңгелектенеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Көрсету және дөңгелектеу",
+          "learningObjective": "«Көрсету және дөңгелектеу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық объектілерді құру және түрлендіру"
+        },
+        {
+          "id": "informatics-v6-11",
+          "subjectId": "informatics",
+          "topicId": "variant-six-section-6",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "D4 ұяшығындағы =$B4+C$2 формуласын F7 ұяшығына көшірді. Жаңа формула қандай?",
+          "answers": [
+            "=$D7+E$5",
+            "=$B4+E$2",
+            "=$B7+C$2",
+            "=$B7+E$2"
+          ],
+          "correctIndex": 3,
+          "explanation": "Көшіру ығысуы екі баған және үш жол. Бірінші сілтемеде B бағаны, екіншіде 2-жол бекітілген.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "LibreOffice Calc 25.2 Help · Relative and Absolute References",
+            "url": "https://github.com/LibreOffice/help/blob/libreoffice-25-2/source/text/scalc/guide/relativ_absolut_ref.xhp"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "=$B7+E$2. Көшіру ығысуы екі баған және үш жол. Бірінші сілтемеде B бағаны, екіншіде 2-жол бекітілген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Аралас сілтемені көшіру",
+          "learningObjective": "«Аралас сілтемені көшіру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық объектілерді құру және түрлендіру"
+        },
+        {
+          "id": "informatics-v6-12",
+          "subjectId": "informatics",
+          "topicId": "variant-six-section-6",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "A1:A5 мәндері 2, 5, 5, 8, 11. =COUNTIF(A1:A5;\">5\") қандай нәтиже береді?",
+          "answers": [
+            "4",
+            "3",
+            "2",
+            "5"
+          ],
+          "correctIndex": 2,
+          "explanation": "Қатаң түрде 5-тен үлкен мәндер 8 және 11. 5-тің екі данасы саналмайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "LibreOffice Calc 25.2 Help · Statistical Functions Part One",
+            "url": "https://github.com/LibreOffice/help/blob/libreoffice-25-2/source/text/scalc/01/04060181.xhp"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "2. Қатаң түрде 5-тен үлкен мәндер 8 және 11. 5-тің екі данасы саналмайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Шартқа сай санау",
+          "learningObjective": "«Шартқа сай санау» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық объектілерді құру және түрлендіру"
+        },
+        {
+          "id": "informatics-v6-13",
+          "subjectId": "informatics",
+          "topicId": "variant-six-section-6",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "D1:D4 ұяшықтарында 14, 2, 7, 9 тұр. =MEDIAN(D1:D4) неге тең?",
+          "answers": [
+            "7",
+            "8",
+            "9",
+            "10,5"
+          ],
+          "correctIndex": 1,
+          "explanation": "Реттелген қатар 2, 7, 9, 14. Ортадағы екі санның орташа мәні (7+9)/2=8.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "LibreOffice Calc 25.2 Help · Statistical Functions Part Four",
+            "url": "https://github.com/LibreOffice/help/blob/libreoffice-25-2/source/text/scalc/01/04060184.xhp"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "8. Реттелген қатар 2, 7, 9, 14. Ортадағы екі санның орташа мәні (7+9)/2=8."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Медиана",
+          "learningObjective": "«Медиана» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық объектілерді құру және түрлендіру"
+        },
+        {
+          "id": "informatics-v6-14",
+          "subjectId": "informatics",
+          "topicId": "variant-six-section-6",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Оқушының ұпайы A2=74, қатысу саны B2=3. =IF(AND(A2>=70;B2>=4);\"Өтті\";\"Қайталау\") нәтижесі қандай?",
+          "answers": [
+            "Қайталау",
+            "Өтті",
+            "74",
+            "3"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ұпай шарты орындалады, бірақ қатысу саны 4-ке жетпейді. AND үшін екі шарт та ақиқат болуы керек.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "LibreOffice Calc 25.2 Help · Logical Functions",
+            "url": "https://github.com/LibreOffice/help/blob/libreoffice-25-2/source/text/scalc/01/04060105.xhp"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қайталау. Ұпай шарты орындалады, бірақ қатысу саны 4-ке жетпейді. AND үшін екі шарт та ақиқат болуы керек."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Екі шартты бірге тексеру",
+          "learningObjective": "«Екі шартты бірге тексеру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық объектілерді құру және түрлендіру"
+        },
+        {
+          "id": "informatics-v6-15",
+          "subjectId": "informatics",
+          "topicId": "variant-six-section-6",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "A1:A3 мәндері 2, 4, 1, ал B1:B3 мәндері 7, 3, 5. =SUMPRODUCT(A1:A3;B1:B3) қандай нәтиже береді?",
+          "answers": [
+            "84",
+            "16",
+            "28",
+            "31"
+          ],
+          "correctIndex": 3,
+          "explanation": "Сәйкес ұяшықтар жұптары көбейтіліп қосылады: 2·7+4·3+1·5=31.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "LibreOffice Calc 25.2 Help · Array Functions",
+            "url": "https://github.com/LibreOffice/help/blob/libreoffice-25-2/source/text/scalc/01/04060107.xhp"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "31. Сәйкес ұяшықтар жұптары көбейтіліп қосылады: 2·7+4·3+1·5=31."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Позиция бойынша көбейтіп қосу",
+          "learningObjective": "«Позиция бойынша көбейтіп қосу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық объектілерді құру және түрлендіру"
+        },
+        {
+          "id": "informatics-v6-16",
+          "subjectId": "informatics",
+          "topicId": "variant-six-section-6",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "A1-де KZ-204 деген мәтін бар. =RIGHT(A1;3) формуласы қандай мәтін береді?",
+          "answers": [
+            "KZ-",
+            "KZ",
+            "204",
+            "04"
+          ],
+          "correctIndex": 2,
+          "explanation": "RIGHT жолдың оң жақ шетінен берілген таңба санын алады. Соңғы үш таңба — 204.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "LibreOffice Calc 25.2 Help · Text Functions",
+            "url": "https://github.com/LibreOffice/help/blob/libreoffice-25-2/source/text/scalc/01/04060110.xhp"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "204. RIGHT жолдың оң жақ шетінен берілген таңба санын алады. Соңғы үш таңба — 204."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Мәтін бөлігін алу",
+          "learningObjective": "«Мәтін бөлігін алу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық объектілерді құру және түрлендіру"
+        },
+        {
+          "id": "informatics-v6-17",
+          "subjectId": "informatics",
+          "topicId": "variant-six-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "A1=14/10, A2=14/10. =ROUND(A1;0)+ROUND(A2;0) және =ROUND(A1+A2;0) нәтижелері тиісінше қандай?",
+          "answers": [
+            "3 және 2",
+            "2 және 3",
+            "2 және 2",
+            "3 және 3"
+          ],
+          "correctIndex": 1,
+          "explanation": "Жеке 1,4 мәндерінің әрқайсысы 1-ге жуықтайды. Ал қосынды 2,8 бір рет дөңгелектеліп, 3 болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "LibreOffice Calc 25.2 Help · Mathematical Functions",
+            "url": "https://github.com/LibreOffice/help/blob/libreoffice-25-2/source/text/scalc/01/04060106.xhp"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "2 және 3. Жеке 1,4 мәндерінің әрқайсысы 1-ге жуықтайды. Ал қосынды 2,8 бір рет дөңгелектеліп, 3 болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Дөңгелектеу сәті",
+          "learningObjective": "«Дөңгелектеу сәті» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық объектілерді құру және түрлендіру"
+        },
+        {
+          "id": "informatics-v6-18",
+          "subjectId": "informatics",
+          "topicId": "variant-six-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "B1 және оң жағында баған көбейткіштері, A2 және төменде жол көбейткіштері тұр. B2 формуласы оңға да, төмен де көшіріледі. Қай формула дұрыс?",
+          "answers": [
+            "=$A2*B$1",
+            "=A2*B1",
+            "=$A$2*$B$1",
+            "=A$2*$B1"
+          ],
+          "correctIndex": 0,
+          "explanation": "Әр жолдағы көбейткіш A бағанынан, әр бағандағы көбейткіш 1-жолдан келуі керек. Сондықтан осы екеуі ғана бекітіледі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "LibreOffice Calc 25.2 Help · Relative and Absolute References",
+            "url": "https://github.com/LibreOffice/help/blob/libreoffice-25-2/source/text/scalc/guide/relativ_absolut_ref.xhp"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "=$A2*B$1. Әр жолдағы көбейткіш A бағанынан, әр бағандағы көбейткіш 1-жолдан келуі керек. Сондықтан осы екеуі ғана бекітіледі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Көбейту кестесінің сілтемелері",
+          "learningObjective": "«Көбейту кестесінің сілтемелері» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық объектілерді құру және түрлендіру"
+        },
+        {
+          "id": "informatics-v6-19",
+          "subjectId": "informatics",
+          "topicId": "variant-six-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "A2:A5 өңірлері А, А, Б, А. B2:B5 ұпайлары 50, 60, 70, 80. C2:C5 сандары 4, 7, 9, 2. =SUMIFS(C2:C5;A2:A5;\"А\";B2:B5;\">=60\") мәні қандай?",
+          "answers": [
+            "13",
+            "18",
+            "22",
+            "9"
+          ],
+          "correctIndex": 3,
+          "explanation": "Екі шартты 3-жол мен 5-жол қана қанағаттандырады. Олардың C бағанындағы мәндері 7+2=9.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "LibreOffice Calc 25.2 Help · Mathematical Functions",
+            "url": "https://github.com/LibreOffice/help/blob/libreoffice-25-2/source/text/scalc/01/04060106.xhp"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "9. Екі шартты 3-жол мен 5-жол қана қанағаттандырады. Олардың C бағанындағы мәндері 7+2=9."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Екі шартпен қосындылау",
+          "learningObjective": "«Екі шартпен қосындылау» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық объектілерді құру және түрлендіру"
+        },
+        {
+          "id": "informatics-v6-20",
+          "subjectId": "informatics",
+          "topicId": "variant-six-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "B2 санындағы орындалған тапсырманы C2 санындағы барлық тапсырмаға бөлу керек. C2 нөл болса, 0 шығару қажет. Қай формула осы екі талапты орындайды?",
+          "answers": [
+            "=IF(B2=0;0;B2/C2)",
+            "=IF(C2=0;B2/C2;0)",
+            "=IF(C2=0;0;B2/C2)",
+            "=IF(C2=0;0;C2/B2)"
+          ],
+          "correctIndex": 2,
+          "explanation": "Шарт бөлімді тексереді. Бөлім нөл болса нөл, қалған жағдайда B2/C2 есептеледі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "LibreOffice Calc 25.2 Help · Logical Functions",
+            "url": "https://github.com/LibreOffice/help/blob/libreoffice-25-2/source/text/scalc/01/04060105.xhp"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "=IF(C2=0;0;B2/C2). Шарт бөлімді тексереді. Бөлім нөл болса нөл, қалған жағдайда B2/C2 есептеледі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Нөлдік бөлімнен қорғану",
+          "learningObjective": "«Нөлдік бөлімнен қорғану» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық объектілерді құру және түрлендіру"
+        }
+      ]
     }
   ]
 }

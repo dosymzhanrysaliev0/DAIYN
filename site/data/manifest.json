@@ -598,7 +598,7 @@
       "name": "Информатика",
       "icon": "01",
       "mandatory": false,
-      "questionCount": 103,
+      "questionCount": 123,
       "approvedQuestionCount": 0,
       "file": "./questions/informatics.json",
       "topics": [
@@ -645,6 +645,11 @@
         {
           "id": "variant-five-section-3",
           "title": "Компьютерлік ойлау",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-six-section-6",
+          "title": "Ақпараттық объектілерді құру және түрлендіру",
           "questionCount": 20
         }
       ],
