@@ -673,7 +673,7 @@
       "name": "Биология",
       "icon": "◉",
       "mandatory": false,
-      "questionCount": 63,
+      "questionCount": 83,
       "approvedQuestionCount": 0,
       "file": "./questions/biology.json",
       "topics": [
@@ -714,6 +714,11 @@
         },
         {
           "id": "variant-three-section-1",
+          "title": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-four-section-1",
           "title": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
           "questionCount": 20
         }

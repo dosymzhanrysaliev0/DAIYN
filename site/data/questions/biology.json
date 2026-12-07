@@ -2351,6 +2351,752 @@
           "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
         }
       ]
+    },
+    {
+      "id": "variant-four-section-1",
+      "title": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+      "questions": [
+        {
+          "id": "biology-v4-01",
+          "subjectId": "biology",
+          "topicId": "variant-four-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тамырдан жапыраққа су мен еріген минералдар негізінен қай ұлпамен тасымалданады?",
+          "answers": [
+            "Флоэмамен",
+            "Ксилемамен",
+            "Жабын ұлпамен",
+            "Түзуші ұлпамен"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ксилема бойымен су мен минерал иондары тамырдан жерүсті мүшелеріне өтеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · The Plant Body",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66596/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ксилемамен. Ксилема бойымен су мен минерал иондары тамырдан жерүсті мүшелеріне өтеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Ксилема қызметі",
+          "learningObjective": "«Ксилема қызметі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v4-02",
+          "subjectId": "biology",
+          "topicId": "variant-four-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Фотосинтез өнімдері жетілген жапырақтан өсіп жатқан мүшелерге қай ұлпамен таралады?",
+          "answers": [
+            "Флоэмамен",
+            "Ксилемамен",
+            "Эпидермиспен",
+            "Кутикуламен"
+          ],
+          "correctIndex": 0,
+          "explanation": "Флоэма қанттарды түзілген немесе босап шыққан жерінен пайдаланатын мүшелерге тасымалдайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Transport of Water and Solutes in Plants",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66600/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Флоэмамен. Флоэма қанттарды түзілген немесе босап шыққан жерінен пайдаланатын мүшелерге тасымалдайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Флоэма қызметі",
+          "learningObjective": "«Флоэма қызметі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v4-03",
+          "subjectId": "biology",
+          "topicId": "variant-four-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тамыр түктері судың сіңуіне қандай қасиетімен көмектеседі?",
+          "answers": [
+            "Суды жапырақтан кері итереді.",
+            "Тамырды су өткізбейтін қабатпен жабады.",
+            "Флоэма жасушаларын ыдыратады.",
+            "Топырақпен жанасу бетін ұлғайтады."
+          ],
+          "correctIndex": 3,
+          "explanation": "Түктер — тамыр эпидермисі жасушаларының өсінділері. Олар жанасу ауданын көбейтеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Roots",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66598/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Топырақпен жанасу бетін ұлғайтады.. Түктер — тамыр эпидермисі жасушаларының өсінділері. Олар жанасу ауданын көбейтеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Тамыр түктері",
+          "learningObjective": "«Тамыр түктері» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v4-04",
+          "subjectId": "biology",
+          "topicId": "variant-four-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Лептесіктің ашылып-жабылуын қай жасушалар реттейді?",
+          "answers": [
+            "Тамыр түгінің жасушалары",
+            "Ксилема түтігінің элементтері",
+            "Жанаспалы жасушалар",
+            "Сүзгілі түтіктің жасушалары"
+          ],
+          "correctIndex": 2,
+          "explanation": "Лептесік саңылауын қоршаған жұп жасушаның тургоры саңылаудың енін өзгертеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Leaves",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66599/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жанаспалы жасушалар. Лептесік саңылауын қоршаған жұп жасушаның тургоры саңылаудың енін өзгертеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Жапырақ саңылауын реттеу",
+          "learningObjective": "«Жапырақ саңылауын реттеу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v4-05",
+          "subjectId": "biology",
+          "topicId": "variant-four-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жапырақтың бетінде судың тікелей булануын тежейтін балауызды қабатты ата.",
+          "answers": [
+            "Камбий",
+            "Кутикула",
+            "Эндодерма",
+            "Өзек"
+          ],
+          "correctIndex": 1,
+          "explanation": "Кутикула өсімдіктің сыртқы бетін жабады және су жоғалтуды азайтады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Leaves",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66599/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Кутикула. Кутикула өсімдіктің сыртқы бетін жабады және су жоғалтуды азайтады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Кутикула",
+          "learningObjective": "«Кутикула» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v4-06",
+          "subjectId": "biology",
+          "topicId": "variant-four-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тамырдың ұзарып өсуін қамтамасыз ететін бөлінгіш жасушалар қай жерде орналасады?",
+          "answers": [
+            "Тамыр ұшындағы апикалдық меристемада",
+            "Тамырдың сүректенген ескі бөлігінде",
+            "Жапырақтың кутикуласында",
+            "Сабақтың ортасындағы өзекте"
+          ],
+          "correctIndex": 0,
+          "explanation": "Апикалдық меристема жаңа жасушалар береді. Олар кейін ұзарып, тамырдың бойлай өсуін қамтамасыз етеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Roots",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66598/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тамыр ұшындағы апикалдық меристемада. Апикалдық меристема жаңа жасушалар береді. Олар кейін ұзарып, тамырдың бойлай өсуін қамтамасыз етеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Өсу нүктесі",
+          "learningObjective": "«Өсу нүктесі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v4-07",
+          "subjectId": "biology",
+          "topicId": "variant-four-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тамыр оймақшасының негізгі қызметі қандай?",
+          "answers": [
+            "Жапыраққа жарық жеткізу",
+            "Сабақтағы қантты қорға жинау",
+            "Жапырақтан суды буландыру",
+            "Тамыр топыраққа енгенде өсу ұшын қорғау"
+          ],
+          "correctIndex": 3,
+          "explanation": "Оймақша тамыр ұшындағы нәзік меристеманы үйкелістен қорғайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Roots",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66598/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тамыр топыраққа енгенде өсу ұшын қорғау. Оймақша тамыр ұшындағы нәзік меристеманы үйкелістен қорғайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Тамыр оймақшасы",
+          "learningObjective": "«Тамыр оймақшасы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v4-08",
+          "subjectId": "biology",
+          "topicId": "variant-four-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Өсімдіктің жерүсті мүшелерінен су буының бөлінуі қалай аталады?",
+          "answers": [
+            "Транслокация",
+            "Ұрықтану",
+            "Транспирация",
+            "Минералдану"
+          ],
+          "correctIndex": 2,
+          "explanation": "Транспирация — жапырақ сияқты мүшелерден, көбіне лептесік арқылы, судың бу түрінде шығуы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Transport of Water and Solutes in Plants",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66600/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Транспирация. Транспирация — жапырақ сияқты мүшелерден, көбіне лептесік арқылы, судың бу түрінде шығуы."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Транспирация",
+          "learningObjective": "«Транспирация» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v4-09",
+          "subjectId": "biology",
+          "topicId": "variant-four-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Өткізгіш камбийдің бөлінуі сүректі сабақтың қай өзгерісіне тікелей ықпал етеді?",
+          "answers": [
+            "Сабақтағы барлық лептесік жабылады.",
+            "Сабақ жуандайды.",
+            "Тамыр ұшының оймақшасы түсіп қалады.",
+            "Жапырақ сағағы бірден ұзарады."
+          ],
+          "correctIndex": 1,
+          "explanation": "Өткізгіш камбий жаңа ксилема мен флоэма түзіп, мүшенің жуандауына қатысады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Stems",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66597/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Сабақ жуандайды.. Өткізгіш камбий жаңа ксилема мен флоэма түзіп, мүшенің жуандауына қатысады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Өткізгіш камбий",
+          "learningObjective": "«Өткізгіш камбий» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v4-10",
+          "subjectId": "biology",
+          "topicId": "variant-four-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жапырақтағы хлоропластқа бай, ұзынша жасушалары тығыз орналасқан қабат қайсы?",
+          "answers": [
+            "Бағаналы мезофилл",
+            "Кутикула",
+            "Төменгі эпидермис",
+            "Ксилема түтігі"
+          ],
+          "correctIndex": 0,
+          "explanation": "Бағаналы мезофиллдің жасушаларында жарықты сіңіретін хлоропласттар көп болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Leaves",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66599/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бағаналы мезофилл. Бағаналы мезофиллдің жасушаларында жарықты сіңіретін хлоропласттар көп болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Фотосинтездейтін қабат",
+          "learningObjective": "«Фотосинтездейтін қабат» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v4-11",
+          "subjectId": "biology",
+          "topicId": "variant-four-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тамыр эндодермасындағы Каспари белдеуі қандай жолды шектейді?",
+          "answers": [
+            "Қанттың жапырақта түзілуін",
+            "Судың лептесік арқылы буға айналуын",
+            "Флоэманың жапырақтан қант қабылдауын",
+            "Судың жасуша қабырғалары арқылы бақылаусыз өтуін"
+          ],
+          "correctIndex": 3,
+          "explanation": "Белдеу жасуша қабырғалары арқылы өтетін жолды бөгеп, ерітіндінің эндодерма жасушаларының мембранасынан өтуін қажет етеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Roots",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66598/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Судың жасуша қабырғалары арқылы бақылаусыз өтуін. Белдеу жасуша қабырғалары арқылы өтетін жолды бөгеп, ерітіндінің эндодерма жасушаларының мембранасынан өтуін қажет етеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Тамырдағы Каспари белдеуі",
+          "learningObjective": "«Тамырдағы Каспари белдеуі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v4-12",
+          "subjectId": "biology",
+          "topicId": "variant-four-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жарық, температура және лептесіктің ашықтығы бірдей. Ауа ылғалдылығы төмендесе, су булануы қалай өзгереді?",
+          "answers": [
+            "Баяулайды.",
+            "Әрдайым толық тоқтайды.",
+            "Күшейеді.",
+            "Булану бағыты кері ауысады."
+          ],
+          "correctIndex": 2,
+          "explanation": "Ауа құрғағанда жапырақ пен сыртқы ауа арасындағы су буы айырмасы ұлғаяды және булану күшейеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Transport of Water and Solutes in Plants",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66600/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Күшейеді.. Ауа құрғағанда жапырақ пен сыртқы ауа арасындағы су буы айырмасы ұлғаяды және булану күшейеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Құрғақ ауа және су шығыны",
+          "learningObjective": "«Құрғақ ауа және су шығыны» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v4-13",
+          "subjectId": "biology",
+          "topicId": "variant-four-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ксилемадағы судың үздіксіз бағанын ұстап тұруға су молекулаларының қандай қасиеті көмектеседі?",
+          "answers": [
+            "Жасуша мембранасын синтездеуі",
+            "Бір-біріне тартылуы",
+            "Минералдарға айналуы",
+            "Жарықты жұтып қант түзуі"
+          ],
+          "correctIndex": 1,
+          "explanation": "Су молекулалары арасындағы тартылыс, яғни когезия, транспирация туғызған керілудің су бағанына берілуіне көмектеседі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Transport of Water and Solutes in Plants",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66600/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бір-біріне тартылуы. Су молекулалары арасындағы тартылыс, яғни когезия, транспирация туғызған керілудің су бағанына берілуіне көмектеседі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Когезия",
+          "learningObjective": "«Когезия» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v4-14",
+          "subjectId": "biology",
+          "topicId": "variant-four-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Белсенді өсіп жатқан, әлі аз фотосинтездейтін жапырақ флоэма тасымалында қандай рөл атқарады?",
+          "answers": [
+            "Қантты қабылдаушы мүше",
+            "Қантты басты өндіруші мүше",
+            "Су буын өткізбейтін тосқауыл",
+            "Минералдарды топырақтан сіңіретін мүше"
+          ],
+          "correctIndex": 0,
+          "explanation": "Өсуге қажетті қанттың бір бөлігі басқа жапырақтардан келеді. Мұндай жас жапырақ қантты қабылдаушы болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Transport of Water and Solutes in Plants",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66600/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қантты қабылдаушы мүше. Өсуге қажетті қанттың бір бөлігі басқа жапырақтардан келеді. Мұндай жас жапырақ қантты қабылдаушы болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Ассимиляттарды қабылдаушы мүше",
+          "learningObjective": "«Ассимиляттарды қабылдаушы мүше» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v4-15",
+          "subjectId": "biology",
+          "topicId": "variant-four-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Лептесіктер жабылған кезде қандай екі өзгеріс қатар күтіледі?",
+          "answers": [
+            "Су шығыны артады және CO₂ кіруі баяулайды.",
+            "Су шығыны азаяды және CO₂ кіруі жылдамдайды.",
+            "Су шығыны артады және CO₂ кіруі жылдамдайды.",
+            "Су шығыны азаяды және CO₂ кіруі баяулайды."
+          ],
+          "correctIndex": 3,
+          "explanation": "Лептесік су буына да, CO₂-ге де ортақ жол. Оның жабылуы екі газдың алмасуын шектейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Transport of Water and Solutes in Plants",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66600/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Су шығыны азаяды және CO₂ кіруі баяулайды.. Лептесік су буына да, CO₂-ге де ортақ жол. Оның жабылуы екі газдың алмасуын шектейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Жабылудың екі әсері",
+          "learningObjective": "«Жабылудың екі әсері» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v4-16",
+          "subjectId": "biology",
+          "topicId": "variant-four-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сабақтың орта тұсындағы жетілген жапырақ бір уақытта жоғарыдағы жас өркенді және төмендегі тамырды қантпен қамтамасыз етеді. Бұл қандай қорытындыны қолдайды?",
+          "answers": [
+            "Сабақта қант тек жоғары қарай өтеді.",
+            "Бір сүзгілі түтікте сол қант бір мезетте екі жаққа ағады.",
+            "Әртүрлі флоэма түтіктерінде тасымал қарама-қарсы бағытта жүре алады.",
+            "Қант әрдайым тек ксилемамен төмен түседі."
+          ],
+          "correctIndex": 2,
+          "explanation": "Қант көзі мен қабылдаушы мүшенің орны бағытты анықтайды. Әртүрлі өткізгіш жолдар жоғары және төмен бағытта қызмет ете алады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Transport of Water and Solutes in Plants",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66600/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Әртүрлі флоэма түтіктерінде тасымал қарама-қарсы бағытта жүре алады.. Қант көзі мен қабылдаушы мүшенің орны бағытты анықтайды. Әртүрлі өткізгіш жолдар жоғары және төмен бағытта қызмет ете алады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Екі бағыттағы тасымал",
+          "learningObjective": "«Екі бағыттағы тасымал» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v4-17",
+          "subjectId": "biology",
+          "topicId": "variant-four-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Топырақта су потенциалы −0,2 МПа, тамырда −0,4 МПа, жапырақта −0,9 МПа. Пассив судың күтілетін жалпы бағыты қандай?",
+          "answers": [
+            "Жапырақ → тамыр → топырақ",
+            "Топырақ → тамыр → жапырақ",
+            "Тамыр → топырақ және жапырақ → тамыр",
+            "Жапырақ → топырақ және топырақ → тамыр"
+          ],
+          "correctIndex": 1,
+          "explanation": "Су жоғары потенциалдан төмен потенциалға қарай өтеді. −0,2 мәні −0,4-тен, ал −0,4 мәні −0,9-дан жоғары.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Transport of Water and Solutes in Plants",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66600/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Топырақ → тамыр → жапырақ. Су жоғары потенциалдан төмен потенциалға қарай өтеді. −0,2 мәні −0,4-тен, ал −0,4 мәні −0,9-дан жоғары."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Су потенциалының градиенті",
+          "learningObjective": "«Су потенциалының градиенті» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v4-18",
+          "subjectId": "biology",
+          "topicId": "variant-four-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қант флоэмаға жүктелгеннен кейін ксилемадан су кірді. Алушы мүшелердегі қысым өзгермеді. Бұл флоэмадағы ағысқа қалай әсер етеді?",
+          "answers": [
+            "Бастапқы бөліктегі қысымды көтеріп, алушы бөлікке қарай ағысты қолдайды.",
+            "Бастапқы бөліктегі қысымды азайтып, ағысты кері қайтарады.",
+            "Су кірсе де, флоэмадағы қысым өзгермейді.",
+            "Қантты тек ксилеманың бойымен тасуға мәжбүр етеді."
+          ],
+          "correctIndex": 0,
+          "explanation": "Қант ерітіндісінің су потенциалы төмендейді. Су кіргенде гидростатикалық қысым артып, ерітінді қысымы төмен жаққа қозғалады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Transport of Water and Solutes in Plants",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66600/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бастапқы бөліктегі қысымды көтеріп, алушы бөлікке қарай ағысты қолдайды.. Қант ерітіндісінің су потенциалы төмендейді. Су кіргенде гидростатикалық қысым артып, ерітінді қысымы төмен жаққа қозғалады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Қысымдық ағыс",
+          "learningObjective": "«Қысымдық ағыс» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v4-19",
+          "subjectId": "biology",
+          "topicId": "variant-four-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі бірдей өсімдіктің құмыра беті жабылған. Бір сағатта А өсімдігі бар құмыра 8 г, ал жапырақ ауданы екі есе кіші Ә өсімдігі бар құмыра 6 г жеңілдеді. Бірдей жапырақ ауданына шаққанда қайсында су шығыны жоғары?",
+          "answers": [
+            "А өсімдігінде 4/3 есе жоғары.",
+            "Ә өсімдігінде 2 есе төмен.",
+            "Екеуінде де тең.",
+            "Ә өсімдігінде 1,5 есе жоғары."
+          ],
+          "correctIndex": 3,
+          "explanation": "А-ның ауданы S болса, шығын 8/S. Ә үшін 6/(S/2) = 12/S. Қатынас 12/8 = 1,5.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Transport of Water and Solutes in Plants",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66600/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ә өсімдігінде 1,5 есе жоғары.. А-ның ауданы S болса, шығын 8/S. Ә үшін 6/(S/2) = 12/S. Қатынас 12/8 = 1,5."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Су шығынын өлшеу",
+          "learningObjective": "«Су шығынын өлшеу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v4-20",
+          "subjectId": "biology",
+          "topicId": "variant-four-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сүректі сабақтағы флоэма үзілді, ал ксилема бүтін қалды. Жапырақ фотосинтездеп тұр. Алғашқы уақытта қай нәтиже күтіледі?",
+          "answers": [
+            "Қант төменге жетеді, бірақ су жоғары қарай бірден тоқтайды.",
+            "Су мен қант флоэмамен бірдей деңгейде өтеді.",
+            "Су жоғары көтеріле алады, бірақ жапырақтан төменгі мүшелерге қант жеткізу қиындайды.",
+            "Ксилема қант жеткізуді бірден толық алмастырады."
+          ],
+          "correctIndex": 2,
+          "explanation": "Ксилема бүтін болса, судың жоғары тасымалы жалғаса алады. Флоэманың үзілуі сол тұстан ассимиляттардың өтуін шектейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e · Transport of Water and Solutes in Plants",
+            "url": "https://github.com/openstax/osbooks-biology-bundle/blob/a73b8c673ef69733298df7f903eef15d945519e8/modules/m66600/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Су жоғары көтеріле алады, бірақ жапырақтан төменгі мүшелерге қант жеткізу қиындайды.. Ксилема бүтін болса, судың жоғары тасымалы жалғаса алады. Флоэманың үзілуі сол тұстан ассимиляттардың өтуін шектейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Тасымал жолын ажырату",
+          "learningObjective": "«Тасымал жолын ажырату» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        }
+      ]
     }
   ]
 }
