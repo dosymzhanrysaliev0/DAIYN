@@ -11,7 +11,7 @@
       "name": "Математикалық сауаттылық",
       "icon": "%",
       "mandatory": true,
-      "questionCount": 104,
+      "questionCount": 124,
       "approvedQuestionCount": 0,
       "file": "./questions/math-literacy.json",
       "topics": [
@@ -54,6 +54,26 @@
           "id": "unit-rates",
           "title": "Қатынас және бірлік баға",
           "questionCount": 3
+        },
+        {
+          "id": "variant-six-section-1",
+          "title": "Сандық талқылау",
+          "questionCount": 5
+        },
+        {
+          "id": "variant-six-section-2",
+          "title": "Анықсыздық",
+          "questionCount": 6
+        },
+        {
+          "id": "variant-six-section-3",
+          "title": "Өзгерістер мен тәуелділіктер",
+          "questionCount": 5
+        },
+        {
+          "id": "variant-six-section-4",
+          "title": "Кеңістік пен форма",
+          "questionCount": 4
         }
       ],
       "approvedBreakdown": {
@@ -75,7 +95,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 104,
+      "availableQuestionCount": 124,
       "sourceVerifiedQuestionCount": 100
     },
     {

@@ -3858,6 +3858,770 @@
           "maxPoints": 1
         }
       ]
+    },
+    {
+      "id": "variant-six-section-1",
+      "title": "Сандық талқылау",
+      "questions": [
+        {
+          "id": "math-literacy-v6-01",
+          "subjectId": "math-literacy",
+          "topicId": "variant-six-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Мұражайға 58 оқушы келді. Бір экскурсиялық топқа ең көбі 12 оқушы кіре алады. Оқушылардың бәрін кіргізу үшін кемінде неше топ керек?",
+          "answers": [
+            "5 топ",
+            "4 топ",
+            "6 топ",
+            "10 топ"
+          ],
+          "correctIndex": 0,
+          "explanation": "Төрт топқа 48 оқушы сыяды. Қалған 10 оқушыға тағы бір топ қажет.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, 1.5 Divide Whole Numbers",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/1-5-divide-whole-numbers"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Төрт топқа 48 оқушы сыяды. Қалған 10 оқушыға тағы бір топ қажет."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Топ саны және қалдық",
+          "learningObjective": "Қалдық болғанда қажетті топ санын анықтау.",
+          "officialSection": "Сандық талқылау"
+        },
+        {
+          "id": "math-literacy-v6-02",
+          "subjectId": "math-literacy",
+          "topicId": "variant-six-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сынып көрмесіне 2,35 м ұзын жолақ алынды. Оның ұзындығы неше сантиметр?",
+          "answers": [
+            "23,5 см",
+            "235 см",
+            "2 350 см",
+            "253 см"
+          ],
+          "correctIndex": 1,
+          "explanation": "1 м = 100 см. Сондықтан 2,35 × 100 = 235 см.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, 7.5 Systems of Measurement",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/7-5-systems-of-measurement"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "1 м = 100 см. Сондықтан 2,35 × 100 = 235 см."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Жолақ ұзындығы",
+          "learningObjective": "Метр мен сантиметрді бір өлшемге келтіру.",
+          "officialSection": "Сандық талқылау"
+        },
+        {
+          "id": "math-literacy-v6-03",
+          "subjectId": "math-literacy",
+          "topicId": "variant-six-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Аулада екі шам бірге жанды. Бірі әр 6 минут сайын, екіншісі әр 14 минут сайын жанады. Олар неше минуттан кейін алғаш рет қайта бірге жанады?",
+          "answers": [
+            "20 минут",
+            "28 минут",
+            "42 минут",
+            "84 минут"
+          ],
+          "correctIndex": 2,
+          "explanation": "6-ның еселіктері 6, 12, 18 және әрі қарай жалғасады. 14-тің еселіктері 14, 28, 42. Екі тізімдегі ең кіші ортақ оң сан — 42.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Ch. 2 Key Concepts (common factors and multiples)",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/2-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "6-ның еселіктері 6, 12, 18 және әрі қарай жалғасады. 14-тің еселіктері 14, 28, 42. Екі тізімдегі ең кіші ортақ оң сан — 42."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Кестелердің қабаттасуы",
+          "learningObjective": "Екі қайталану аралығының ең кіші ортақ еселігін табу.",
+          "officialSection": "Сандық талқылау"
+        },
+        {
+          "id": "math-literacy-v6-11",
+          "subjectId": "math-literacy",
+          "topicId": "variant-six-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Дүкен 48 ақ және 60 көк борды бірдей бумаларға салмақ. Әр бумадағы ақ бор саны бірдей, көк бор саны да бірдей. Бор артылмайтындай ең көп неше бума жасауға болады?",
+          "answers": [
+            "6 бума",
+            "15 бума",
+            "12 бума",
+            "24 бума"
+          ],
+          "correctIndex": 2,
+          "explanation": "Бума саны 48-ді де, 60-ты да қалдықсыз бөлуі тиіс. Олардың ең үлкен ортақ бөлгіші — 12; сонда әр бумада 4 ақ және 5 көк бор болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Ch. 2 Key Concepts (common factors and multiples)",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/2-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бума саны 48-ді де, 60-ты да қалдықсыз бөлуі тиіс. Олардың ең үлкен ортақ бөлгіші — 12; сонда әр бумада 4 ақ және 5 көк бор болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Қалдықсыз бумалар",
+          "learningObjective": "1 бумадағы мөлшерді бүтін бөлгішпен және шектеумен анықтау.",
+          "officialSection": "Сандық талқылау"
+        },
+        {
+          "id": "math-literacy-v6-20",
+          "subjectId": "math-literacy",
+          "topicId": "variant-six-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Көрменің бір күндік жоспары бастапқыда белгілі бір адам санына жасалды. Тіркелу сол саннан 25% артық болды. Тіркелген 18 адам келмей, нақты келгендер саны 132 болды. Бастапқы жоспар неше адамға жасалған?",
+          "answers": [
+            "105 адам",
+            "110 адам",
+            "150 адам",
+            "120 адам"
+          ],
+          "correctIndex": 3,
+          "explanation": "Тіркелгендер 132 + 18 = 150 адам. Бұл бастапқы жоспардың 125%-ы, сондықтан бастапқы жоспар 150 ÷ 1,25 = 120 адам.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, 6.2 Solve General Applications of Percent",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тіркелгендер 132 + 18 = 150 адам. Бұл бастапқы жоспардың 125%-ы, сондықтан бастапқы жоспар 150 ÷ 1,25 = 120 адам."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Пайыздық өсімді кері есептеу",
+          "learningObjective": "Өзгеріс пайызы мен кейінгі түзетуден бастапқы шаманы табу.",
+          "officialSection": "Сандық талқылау"
+        }
+      ]
+    },
+    {
+      "id": "variant-six-section-2",
+      "title": "Анықсыздық",
+      "questions": [
+        {
+          "id": "math-literacy-v6-04",
+          "subjectId": "math-literacy",
+          "topicId": "variant-six-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сейсенбіде кітапхананың 4 оқушысы кітап алмаған, 7 оқушы бір кітаптан, 5 оқушы екі кітаптан, 3 оқушы үш кітаптан алған. Кемінде екі кітап алған оқушы қанша?",
+          "answers": [
+            "5 оқушы",
+            "13 оқушы",
+            "19 оқушы",
+            "8 оқушы"
+          ],
+          "correctIndex": 3,
+          "explanation": "«Кемінде екі» дегенге екі және үш кітап алғандар жатады. 5 + 3 = 8.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, 1.3 Frequency Tables",
+            "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-3-frequency-frequency-tables-and-levels-of-measurement"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "«Кемінде екі» дегенге екі және үш кітап алғандар жатады. 5 + 3 = 8."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Жинақталған жиілік",
+          "learningObjective": "Бірнеше санаттың жиіліктерін біріктіру.",
+          "officialSection": "Анықсыздық"
+        },
+        {
+          "id": "math-literacy-v6-05",
+          "subjectId": "math-literacy",
+          "topicId": "variant-six-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Киім сөресінен бір күнде мына өлшемдер таңдалды: 38, 42, 40, 38, 42, 38, 44. Өлшемдер қатарының модасы қайсы?",
+          "answers": [
+            "38",
+            "40",
+            "42",
+            "44"
+          ],
+          "correctIndex": 0,
+          "explanation": "38 өлшемі 3 рет, 42 өлшемі 2 рет, қалғандары бір реттен кездеседі. Ең жиі кездесетін мән — 38.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, 2.5 Measures of the Center of the Data",
+            "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "38 өлшемі 3 рет, 42 өлшемі 2 рет, қалғандары бір реттен кездеседі. Ең жиі кездесетін мән — 38."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Деректер модасы",
+          "learningObjective": "Қай мән жиі кездесетінін анықтау.",
+          "officialSection": "Анықсыздық"
+        },
+        {
+          "id": "math-literacy-v6-06",
+          "subjectId": "math-literacy",
+          "topicId": "variant-six-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Шеберханаға жеткізілген бөлшектің өлшемі талапқа сай болу ықтималдығы 92%. Кездейсоқ алынған бөлшектің талапқа сай болмау ықтималдығы қандай?",
+          "answers": [
+            "0,8%",
+            "8%",
+            "12%",
+            "92%"
+          ],
+          "correctIndex": 1,
+          "explanation": "Талапқа сай және сай емес жағдайлар барлық нәтижені қамтиды. Екінші ықтималдық 100% − 92% = 8%.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, 3.1 Probability Terminology",
+            "url": "https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Талапқа сай және сай емес жағдайлар барлық нәтижені қамтиды. Екінші ықтималдық 100% − 92% = 8%."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Қарама-қарсы оқиға",
+          "learningObjective": "Белгілі ықтималдық арқылы қарама-қарсы оқиғаның ықтималдығын табу.",
+          "officialSection": "Анықсыздық"
+        },
+        {
+          "id": "math-literacy-v6-12",
+          "subjectId": "math-literacy",
+          "topicId": "variant-six-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қоймадағы үш шағын жәшіктің әрқайсысында 5 кітап, екі үлкен жәшіктің әрқайсысында 10 кітап бар. Бір жәшікке орташа неше кітаптан келеді?",
+          "answers": [
+            "7,5 кітап",
+            "6 кітап",
+            "8 кітап",
+            "7 кітап"
+          ],
+          "correctIndex": 3,
+          "explanation": "Барлығы 3 × 5 + 2 × 10 = 35 кітап және 5 жәшік бар. Орташа мән 35 ÷ 5 = 7 кітап.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, 2.5 Measures of the Center of the Data",
+            "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Барлығы 3 × 5 + 2 × 10 = 35 кітап және 5 жәшік бар. Орташа мән 35 ÷ 5 = 7 кітап."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Жиілікпен өлшенген орташа",
+          "learningObjective": "Әр мәнді өз жиілігімен көбейтіп, орташа табу.",
+          "officialSection": "Анықсыздық"
+        },
+        {
+          "id": "math-literacy-v6-15",
+          "subjectId": "math-literacy",
+          "topicId": "variant-six-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Үйірмеде 16 оқушы шахмат ойнайды, оның 6-уы дойбы да ойнайды. Шахмат ойнайтын 16 оқушының арасынан біреуі кездейсоқ таңдалды. Оның дойбы да ойнау ықтималдығы қандай?",
+          "answers": [
+            "3/5",
+            "5/8",
+            "3/8",
+            "1/6"
+          ],
+          "correctIndex": 2,
+          "explanation": "Таңдау тек шахмат ойнайтын 16 оқушының арасынан жасалады. Олардың 6-уы дойбы ойнайды, сондықтан ықтималдық 6/16 = 3/8.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, 3.1 Probability Terminology",
+            "url": "https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Таңдау тек шахмат ойнайтын 16 оқушының арасынан жасалады. Олардың 6-уы дойбы ойнайды, сондықтан ықтималдық 6/16 = 3/8."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Іріктеуді шартпен шектеу",
+          "learningObjective": "Таңдау аясы тарылғанда ықтималдықтың бөлімін дұрыс анықтау.",
+          "officialSection": "Анықсыздық"
+        },
+        {
+          "id": "math-literacy-v6-17",
+          "subjectId": "math-literacy",
+          "topicId": "variant-six-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қорапта 4 жасыл және 6 қара қарындаш жатыр. Артқа салмай, кезекпен екі қарындаш кездейсоқ алынды. Екеуінің кемінде біреуі жасыл болу ықтималдығы қандай?",
+          "answers": [
+            "2/3",
+            "1/3",
+            "3/5",
+            "4/5"
+          ],
+          "correctIndex": 0,
+          "explanation": "Қарама-қарсы жағдай — екеуі де қара. Оның ықтималдығы (6/10) × (5/9) = 1/3. Сондықтан кемінде бір жасыл қарындаштың ықтималдығы 1 − 1/3 = 2/3.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, 3.3 Two Basic Rules of Probability",
+            "url": "https://openstax.org/books/introductory-statistics-2e/pages/3-3-two-basic-rules-of-probability"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қарама-қарсы жағдай — екеуі де қара. Оның ықтималдығы (6/10) × (5/9) = 1/3. Сондықтан кемінде бір жасыл қарындаштың ықтималдығы 1 − 1/3 = 2/3."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Қайтарусыз екі таңдау",
+          "learningObjective": "Қарама-қарсы оқиға мен тәуелді таңдауды біріктіру.",
+          "officialSection": "Анықсыздық"
+        }
+      ]
+    },
+    {
+      "id": "variant-six-section-3",
+      "title": "Өзгерістер мен тәуелділіктер",
+      "questions": [
+        {
+          "id": "math-literacy-v6-07",
+          "subjectId": "math-literacy",
+          "topicId": "variant-six-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Асүйдегі ыдыс бірқалыпты толып жатыр. Төртінші минутта онда 18 л, жетінші минутта 30 л су болды. Ыдысқа минутына қанша су құйылады?",
+          "answers": [
+            "3 л",
+            "12 л",
+            "4 л",
+            "6 л"
+          ],
+          "correctIndex": 2,
+          "explanation": "Үш минутта су 30 − 18 = 12 л-ге артты. Бір минутта 12 ÷ 3 = 4 л құйылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, 4.4 Understand Slope of a Line",
+            "url": "https://openstax.org/books/elementary-algebra-2e/pages/4-4-understand-slope-of-a-line"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Үш минутта су 30 − 18 = 12 л-ге артты. Бір минутта 12 ÷ 3 = 4 л құйылады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Кестеден тұрақты өсімді анықтау",
+          "learningObjective": "Уақыт бойынша тұрақты өзгеріс жылдамдығын есептеу.",
+          "officialSection": "Өзгерістер мен тәуелділіктер"
+        },
+        {
+          "id": "math-literacy-v6-08",
+          "subjectId": "math-literacy",
+          "topicId": "variant-six-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сахна залында көрермен орындарының саны әр қатар сайын бірдей санға артады. Алғашқы үш қатарда 16, 19 және 22 орын бар. Төртінші қатарда неше орын бар?",
+          "answers": [
+            "23 орын",
+            "24 орын",
+            "28 орын",
+            "25 орын"
+          ],
+          "correctIndex": 3,
+          "explanation": "Екі көршілес қатардың айырмасы 3 орын. Төртінші қатарда 22 + 3 = 25 орын бар.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, 11.2 Arithmetic Sequences",
+            "url": "https://openstax.org/books/precalculus-2e/pages/11-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Екі көршілес қатардың айырмасы 3 орын. Төртінші қатарда 22 + 3 = 25 орын бар."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Ретпен өсу",
+          "learningObjective": "Айырымы тұрақты тізбектің келесі мүшесін табу.",
+          "officialSection": "Өзгерістер мен тәуелділіктер"
+        },
+        {
+          "id": "math-literacy-v6-13",
+          "subjectId": "math-literacy",
+          "topicId": "variant-six-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Үйірмеге 8 000 ₸ бөлінді. Тапсырысты жеткізу 1 500 ₸, әр материал жинағы 420 ₸. Бюджеттен аспай, ең көбі қанша жинақ алуға болады?",
+          "answers": [
+            "15 жинақ",
+            "14 жинақ",
+            "16 жинақ",
+            "19 жинақ"
+          ],
+          "correctIndex": 0,
+          "explanation": "Жинақтарға 6 500 ₸ қалады. 15 жинақ 6 300 ₸, ал 16 жинақ 6 720 ₸ тұрады. Демек, ең көбі 15 жинақ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, 2.7 Solve Linear Inequalities",
+            "url": "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жинақтарға 6 500 ₸ қалады. 15 жинақ 6 300 ₸, ал 16 жинақ 6 720 ₸ тұрады. Демек, ең көбі 15 жинақ."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Бюджет шегі",
+          "learningObjective": "Тұрақты шығын мен бірлік баға берілгенде жоғарғы бүтін шекті табу.",
+          "officialSection": "Өзгерістер мен тәуелділіктер"
+        },
+        {
+          "id": "math-literacy-v6-16",
+          "subjectId": "math-literacy",
+          "topicId": "variant-six-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Көрме панелінің бірінші қатарына 3 жарық белгісі қойылды. Кейінгі әр қатарда алдыңғы қатардағыдан екі есе көп белгі бар. Алғашқы бес қатарда барлығы неше белгі болады?",
+          "answers": [
+            "48 белгі",
+            "90 белгі",
+            "96 белгі",
+            "93 белгі"
+          ],
+          "correctIndex": 3,
+          "explanation": "Бес қатардағы белгі саны: 3, 6, 12, 24 және 48. Оларды қосқанда 93 белгі шығады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, 11.4 Series and Their Notations",
+            "url": "https://openstax.org/books/precalculus-2e/pages/11-4-series-and-their-notations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бес қатардағы белгі саны: 3, 6, 12, 24 және 48. Оларды қосқанда 93 белгі шығады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Еселенетін тізбектің қосындысы",
+          "learningObjective": "Бірнеше рет еселенетін шамалардың жалпы санын табу.",
+          "officialSection": "Өзгерістер мен тәуелділіктер"
+        },
+        {
+          "id": "math-literacy-v6-18",
+          "subjectId": "math-literacy",
+          "topicId": "variant-six-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "А шеберханасы тапсырысқа 1 800 ₸ бастапқы ақы және әр қаптамаға 140 ₸ алады. B шеберханасының бастапқы ақысы 600 ₸, ал әр қаптамасы 200 ₸. Тапсырыс ең аз неше қаптамадан тұрса, А шеберханасында арзанырақ болады?",
+          "answers": [
+            "19 қаптамадан",
+            "21 қаптамадан",
+            "20 қаптамадан",
+            "22 қаптамадан"
+          ],
+          "correctIndex": 1,
+          "explanation": "Теңдік 1 800 + 140n = 600 + 200n теңдеуінен шығады: n = 20. А нұсқасына әр қосымша қаптама 60 ₸ арзан түседі. Сондықтан А алғаш рет 21 қаптамада арзан.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, 2.7 Solve Linear Inequalities",
+            "url": "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Теңдік 1 800 + 140n = 600 + 200n теңдеуінен шығады: n = 20. А нұсқасына әр қосымша қаптама 60 ₸ арзан түседі. Сондықтан А алғаш рет 21 қаптамада арзан."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Екі тарифті салыстыру",
+          "learningObjective": "Екі сызықтық тарифтің бағасы тең болатын нүктені және одан кейінгі айырманы табу.",
+          "officialSection": "Өзгерістер мен тәуелділіктер"
+        }
+      ]
+    },
+    {
+      "id": "variant-six-section-4",
+      "title": "Кеңістік пен форма",
+      "questions": [
+        {
+          "id": "math-literacy-v6-09",
+          "subjectId": "math-literacy",
+          "topicId": "variant-six-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Дөңгелек көрме тұғырының диаметрі 4 м. Оның жиегін айналдыра жабуға қанша таспа қажет? Жапсарға қор қоспа, π = 3,14 деп ал.",
+          "answers": [
+            "12,56 м",
+            "6,28 м",
+            "25,12 м",
+            "50,24 м"
+          ],
+          "correctIndex": 0,
+          "explanation": "Таспа шеңбер бойымен өтеді. Ұзындығы πd = 3,14 × 4 = 12,56 м.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Appendix C, Geometric Formulas",
+            "url": "https://openstax.org/books/prealgebra/pages/c-geometric-formulas"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Таспа шеңбер бойымен өтеді. Ұзындығы πd = 3,14 × 4 = 12,56 м."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Шеңбер ұзындығы",
+          "learningObjective": "Диаметрі бойынша шеңбердің ұзындығын есептеу.",
+          "officialSection": "Кеңістік пен форма"
+        },
+        {
+          "id": "math-literacy-v6-10",
+          "subjectId": "math-literacy",
+          "topicId": "variant-six-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Макет жасаушы платформаны толық айналымның төрттен үш бөлігіне бұрды. Платформа неше градусқа бұрылды?",
+          "answers": [
+            "90°",
+            "270°",
+            "180°",
+            "315°"
+          ],
+          "correctIndex": 1,
+          "explanation": "Толық айналым 360°. Оның төрттен үш бөлігі 360 ÷ 4 × 3 = 270°.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, 5.1 Angles",
+            "url": "https://openstax.org/books/precalculus-2e/pages/5-1-angles"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Толық айналым 360°. Оның төрттен үш бөлігі 360 ÷ 4 × 3 = 270°."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Тік бұрышты бұру",
+          "learningObjective": "Төрттен үш толық айналымның бұрышын анықтау.",
+          "officialSection": "Кеңістік пен форма"
+        },
+        {
+          "id": "math-literacy-v6-14",
+          "subjectId": "math-literacy",
+          "topicId": "variant-six-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жобада трапеция пішінді гүлзардың ауданы 60 м². Оның параллель екі қабырғасының ұзындығы 8 м және 12 м. Осы екі қабырғаның арасы неше метр?",
+          "answers": [
+            "3 м",
+            "6 м",
+            "5 м",
+            "10 м"
+          ],
+          "correctIndex": 1,
+          "explanation": "Трапеция ауданы параллель қабырғалардың орташа ұзындығын биіктікке көбейткенге тең. (8 + 12) ÷ 2 = 10 м, сондықтан биіктік 60 ÷ 10 = 6 м.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, 9.4 Properties of Rectangles, Triangles, and Trapezoids",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Трапеция ауданы параллель қабырғалардың орташа ұзындығын биіктікке көбейткенге тең. (8 + 12) ÷ 2 = 10 м, сондықтан биіктік 60 ÷ 10 = 6 м."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Трапецияның биіктігі",
+          "learningObjective": "Аудан мен параллель қабырғалар арқылы биіктікті табу.",
+          "officialSection": "Кеңістік пен форма"
+        },
+        {
+          "id": "math-literacy-v6-19",
+          "subjectId": "math-literacy",
+          "topicId": "variant-six-section-4",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Табаны 30 см × 20 см, биіктігі 20 см тікбұрышты ыдыстың ішінде радиусы 5 см, биіктігі 20 см тұтас цилиндр тұр. Цилиндр ыдыстың түбінде тік тұр. Бос кеңістіктің көлемі қанша? π = 3,14 деп ал.",
+          "answers": [
+            "1 570 см³",
+            "8 860 см³",
+            "10 430 см³",
+            "12 000 см³"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ыдыс көлемі 30 × 20 × 20 = 12 000 см³. Цилиндр көлемі 3,14 × 5² × 20 = 1 570 см³. Бос көлем 12 000 − 1 570 = 10 430 см³.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Appendix C, Geometric Formulas",
+            "url": "https://openstax.org/books/prealgebra/pages/c-geometric-formulas"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ыдыс көлемі 30 × 20 × 20 = 12 000 см³. Цилиндр көлемі 3,14 × 5² × 20 = 1 570 см³. Бос көлем 12 000 − 1 570 = 10 430 см³."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Екі дененің бос көлемі",
+          "learningObjective": "Сыртқы көлемнен ішкі орын алған көлемді шегеру.",
+          "officialSection": "Кеңістік пен форма"
+        }
+      ]
     }
   ]
 }
