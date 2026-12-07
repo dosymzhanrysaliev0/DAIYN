@@ -3091,6 +3091,752 @@
           "officialSection": "Ақпараттық процестер мен жүйелер"
         }
       ]
+    },
+    {
+      "id": "variant-five-section-3",
+      "title": "Компьютерлік ойлау",
+      "questions": [
+        {
+          "id": "informatics-v5-01",
+          "subjectId": "informatics",
+          "topicId": "variant-five-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "bisect_left(a, x) тізімге орын табуы үшін a қандай күйде болуы керек?",
+          "answers": [
+            "Кему ретімен сұрыпталған",
+            "Өсу ретімен сұрыпталған",
+            "Кездейсоқ ретпен араластырылған",
+            "Мәндері түгел бірдей"
+          ],
+          "correctIndex": 1,
+          "explanation": "bisect_left өсу реті сақталған тізімді екіге бөліп, енгізу орнын анықтайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "CPython 3.13 Documentation · bisect",
+            "url": "https://github.com/python/cpython/blob/v3.13.0/Doc/library/bisect.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Өсу ретімен сұрыпталған. bisect_left өсу реті сақталған тізімді екіге бөліп, енгізу орнын анықтайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Екілік іздеудің алғышарты",
+          "learningObjective": "«Екілік іздеудің алғышарты» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v5-02",
+          "subjectId": "informatics",
+          "topicId": "variant-five-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "bisect_left([2, 6, 9], 7) не қайтарады? Индекс 0-ден басталады.",
+          "answers": [
+            "2",
+            "1",
+            "3",
+            "0"
+          ],
+          "correctIndex": 0,
+          "explanation": "7 саны 6 мен 9 арасына, яғни 2 индексіне орналасады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "CPython 3.13 Documentation · bisect",
+            "url": "https://github.com/python/cpython/blob/v3.13.0/Doc/library/bisect.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "2. 7 саны 6 мен 9 арасына, яғни 2 индексіне орналасады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Енгізу орны",
+          "learningObjective": "«Енгізу орны» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v5-03",
+          "subjectId": "informatics",
+          "topicId": "variant-five-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "deque(['A', 'B', 'C']) кезегіне popleft() қолданылса, не қайтарылады?",
+          "answers": [
+            "'B'",
+            "'C'",
+            "['A', 'B']",
+            "'A'"
+          ],
+          "correctIndex": 3,
+          "explanation": "popleft сол жақтағы алғашқы элементті алып, соны қайтарады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "CPython 3.13 Documentation · collections",
+            "url": "https://github.com/python/cpython/blob/v3.13.0/Doc/library/collections.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "'A'. popleft сол жақтағы алғашқы элементті алып, соны қайтарады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Кезектен бірінші алу",
+          "learningObjective": "«Кезектен бірінші алу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v5-04",
+          "subjectId": "informatics",
+          "topicId": "variant-five-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "d = deque([2, 3]). d.appendleft(1) орындалған соң тізім түрінде d қандай?",
+          "answers": [
+            "[2, 3, 1]",
+            "[1, 3, 2]",
+            "[1, 2, 3]",
+            "[2, 1, 3]"
+          ],
+          "correctIndex": 2,
+          "explanation": "appendleft элементті deque құрылымының сол жағына қосады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "CPython 3.13 Documentation · collections",
+            "url": "https://github.com/python/cpython/blob/v3.13.0/Doc/library/collections.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "[1, 2, 3]. appendleft элементті deque құрылымының сол жағына қосады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Сол жаққа қосу",
+          "learningObjective": "«Сол жаққа қосу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v5-05",
+          "subjectId": "informatics",
+          "topicId": "variant-five-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Counter('daiyn') ішінде 'a' кілтінің мәні қандай?",
+          "answers": [
+            "0",
+            "1",
+            "2",
+            "5"
+          ],
+          "correctIndex": 1,
+          "explanation": "Counter әр таңбаның неше рет кездесетінін сақтайды. 'a' бір рет тұр.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "CPython 3.13 Documentation · collections",
+            "url": "https://github.com/python/cpython/blob/v3.13.0/Doc/library/collections.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "1. Counter әр таңбаның неше рет кездесетінін сақтайды. 'a' бір рет тұр."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Санауыштың мәні",
+          "learningObjective": "«Санауыштың мәні» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v5-06",
+          "subjectId": "informatics",
+          "topicId": "variant-five-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "c = Counter('school'). c['z'] қай мәнді қайтарады?",
+          "answers": [
+            "0",
+            "None",
+            "1",
+            "KeyError"
+          ],
+          "correctIndex": 0,
+          "explanation": "Counter ішінде көрсетілмеген элементтің саны нөл деп алынады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "CPython 3.13 Documentation · collections",
+            "url": "https://github.com/python/cpython/blob/v3.13.0/Doc/library/collections.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "0. Counter ішінде көрсетілмеген элементтің саны нөл деп алынады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Жоқ кілтті санау",
+          "learningObjective": "«Жоқ кілтті санау» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v5-07",
+          "subjectId": "informatics",
+          "topicId": "variant-five-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Python heapq көмегімен жасалған бос емес минималды үйіндінің ең кіші элементі қайда сақталады?",
+          "answers": [
+            "Соңғы индексте",
+            "Ортаңғы индексте",
+            "Тек бөлек айнымалыда",
+            "0 индексінде"
+          ],
+          "correctIndex": 3,
+          "explanation": "Минималды үйінді шарты бойынша оның түбірі, яғни heap[0], ең кіші мәнді сақтайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "CPython 3.13 Documentation · heapq",
+            "url": "https://github.com/python/cpython/blob/v3.13.0/Doc/library/heapq.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "0 индексінде. Минималды үйінді шарты бойынша оның түбірі, яғни heap[0], ең кіші мәнді сақтайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Минималды үйінді",
+          "learningObjective": "«Минималды үйінді» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v5-08",
+          "subjectId": "informatics",
+          "topicId": "variant-five-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "h = [3, 7, 5] жарамды минималды үйінді. heappop(h) не қайтарады?",
+          "answers": [
+            "7",
+            "5",
+            "3",
+            "[5, 7]"
+          ],
+          "correctIndex": 2,
+          "explanation": "heappop ең кіші 3-ті алып, үйінді шартын қайта қалпына келтіреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "CPython 3.13 Documentation · heapq",
+            "url": "https://github.com/python/cpython/blob/v3.13.0/Doc/library/heapq.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "3. heappop ең кіші 3-ті алып, үйінді шартын қайта қалпына келтіреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Үйіндіден алу",
+          "learningObjective": "«Үйіндіден алу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v5-09",
+          "subjectId": "informatics",
+          "topicId": "variant-five-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай функция бар тізімді орнында минималды үйіндіге айналдырады?",
+          "answers": [
+            "heappop",
+            "heapify",
+            "nsmallest",
+            "heapreplace"
+          ],
+          "correctIndex": 1,
+          "explanation": "heapify тізім элементтерін үйінді шартын қанағаттандыратындай қайта орналастырады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "CPython 3.13 Documentation · heapq",
+            "url": "https://github.com/python/cpython/blob/v3.13.0/Doc/library/heapq.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "heapify. heapify тізім элементтерін үйінді шартын қанағаттандыратындай қайта орналастырады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Үйінді құру",
+          "learningObjective": "«Үйінді құру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v5-10",
+          "subjectId": "informatics",
+          "topicId": "variant-five-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "d = deque([1, 2, 3]). d.rotate(1) орындалды. Нәтиже қандай?",
+          "answers": [
+            "[3, 1, 2]",
+            "[2, 3, 1]",
+            "[1, 3, 2]",
+            "[1, 2, 3]"
+          ],
+          "correctIndex": 0,
+          "explanation": "Оңға бір рет айналдыру соңғы элементті басына жылжытады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "CPython 3.13 Documentation · collections",
+            "url": "https://github.com/python/cpython/blob/v3.13.0/Doc/library/collections.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "[3, 1, 2]. Оңға бір рет айналдыру соңғы элементті басына жылжытады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Оңға айналдыру",
+          "learningObjective": "«Оңға айналдыру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v5-11",
+          "subjectId": "informatics",
+          "topicId": "variant-five-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "bisect_right([1, 4, 4, 4, 9], 4) индексі неге тең?",
+          "answers": [
+            "1",
+            "3",
+            "5",
+            "4"
+          ],
+          "correctIndex": 3,
+          "explanation": "bisect_right бірдей мәндердің соңғысынан кейінгі орынды береді. 9 тұрған индекс 4.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "CPython 3.13 Documentation · bisect",
+            "url": "https://github.com/python/cpython/blob/v3.13.0/Doc/library/bisect.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "4. bisect_right бірдей мәндердің соңғысынан кейінгі орынды береді. 9 тұрған индекс 4."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Қайталанған мәннің оң жақ шеті",
+          "learningObjective": "«Қайталанған мәннің оң жақ шеті» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v5-12",
+          "subjectId": "informatics",
+          "topicId": "variant-five-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "d = deque([7, 8, 9], maxlen=3). d.append(10) орындалғанда d қандай болады?",
+          "answers": [
+            "[7, 8, 9, 10]",
+            "[7, 8, 10]",
+            "[8, 9, 10]",
+            "[10, 7, 8]"
+          ],
+          "correctIndex": 2,
+          "explanation": "Толық deque-ке оңнан элемент қосылса, шекті ұзындықты сақтау үшін сол жақтағы ең ескі элемент түседі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "CPython 3.13 Documentation · collections",
+            "url": "https://github.com/python/cpython/blob/v3.13.0/Doc/library/collections.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "[8, 9, 10]. Толық deque-ке оңнан элемент қосылса, шекті ұзындықты сақтау үшін сол жақтағы ең ескі элемент түседі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Шектеулі кезек",
+          "learningObjective": "«Шектеулі кезек» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v5-13",
+          "subjectId": "informatics",
+          "topicId": "variant-five-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Counter('babaac').most_common(2) нәтижесі қандай?",
+          "answers": [
+            "[('b', 3), ('a', 2)]",
+            "[('a', 3), ('b', 2)]",
+            "[('a', 2), ('c', 1)]",
+            "[('a', 3), ('c', 2)]"
+          ],
+          "correctIndex": 1,
+          "explanation": "Таңбалар саны a = 3, b = 2, c = 1. Екі ең үлкен жиілік алынады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "CPython 3.13 Documentation · collections",
+            "url": "https://github.com/python/cpython/blob/v3.13.0/Doc/library/collections.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "[('a', 3), ('b', 2)]. Таңбалар саны a = 3, b = 2, c = 1. Екі ең үлкен жиілік алынады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Жиіліктерді реттеу",
+          "learningObjective": "«Жиіліктерді реттеу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v5-14",
+          "subjectId": "informatics",
+          "topicId": "variant-five-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "heapq.nlargest(3, [4, 7, 1, 7, 5]) нәтижесі қандай?",
+          "answers": [
+            "[7, 7, 5]",
+            "[7, 5, 4]",
+            "[1, 4, 5]",
+            "[5, 7, 7]"
+          ],
+          "correctIndex": 0,
+          "explanation": "nlargest ең үлкен үш элементті кему ретімен береді және қайталанған 7-ні сақтайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "CPython 3.13 Documentation · heapq",
+            "url": "https://github.com/python/cpython/blob/v3.13.0/Doc/library/heapq.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "[7, 7, 5]. nlargest ең үлкен үш элементті кему ретімен береді және қайталанған 7-ні сақтайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Ең үлкен элементтер",
+          "learningObjective": "«Ең үлкен элементтер» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v5-15",
+          "subjectId": "informatics",
+          "topicId": "variant-five-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "a = [10, 20, 30, 40, 50]. bisect_left(a, 5, lo=2, hi=4) не қайтарады?",
+          "answers": [
+            "0",
+            "1",
+            "4",
+            "2"
+          ],
+          "correctIndex": 3,
+          "explanation": "Тек 2 және 3 индекстері қаралады. 5 осы бөліктің барлық мәнінен кіші, сондықтан енгізу орны lo = 2.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "CPython 3.13 Documentation · bisect",
+            "url": "https://github.com/python/cpython/blob/v3.13.0/Doc/library/bisect.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "2. Тек 2 және 3 индекстері қаралады. 5 осы бөліктің барлық мәнінен кіші, сондықтан енгізу орны lo = 2."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Екілік іздеу шекаралары",
+          "learningObjective": "«Екілік іздеу шекаралары» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v5-16",
+          "subjectId": "informatics",
+          "topicId": "variant-five-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "c = Counter({'a': 2, 'b': 1}). c.update('abbc') орындалғанда (c['a'], c['b'], c['c']) қандай болады?",
+          "answers": [
+            "(1, 2, 1)",
+            "(3, 2, 1)",
+            "(3, 3, 1)",
+            "(2, 1, 0)"
+          ],
+          "correctIndex": 2,
+          "explanation": "update жиіліктерді алмастырмай, қосады. a-ға 1, b-ға 2, c-ға 1 қосылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "CPython 3.13 Documentation · collections",
+            "url": "https://github.com/python/cpython/blob/v3.13.0/Doc/library/collections.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "(3, 3, 1). update жиіліктерді алмастырмай, қосады. a-ға 1, b-ға 2, c-ға 1 қосылады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Санауышты жаңарту",
+          "learningObjective": "«Санауышты жаңарту» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v5-17",
+          "subjectId": "informatics",
+          "topicId": "variant-five-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "a = [1, 3, 3, 5, 7, 7, 8]. [3; 7] аралығындағы элементтер санын екілік іздеумен қалай табуға болады?",
+          "answers": [
+            "bisect_left(a, 7) − bisect_right(a, 3) = 1",
+            "bisect_right(a, 7) − bisect_left(a, 3) = 5",
+            "bisect_left(a, 7) − bisect_left(a, 3) = 3",
+            "bisect_right(a, 7) − bisect_right(a, 3) = 3"
+          ],
+          "correctIndex": 1,
+          "explanation": "Төменгі шекара бірінші 3-тің индексі 1, жоғарғы шекара соңғы 7-ден кейінгі индекс 6. Айырмасы 5.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "CPython 3.13 Documentation · bisect",
+            "url": "https://github.com/python/cpython/blob/v3.13.0/Doc/library/bisect.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "bisect_right(a, 7) − bisect_left(a, 3) = 5. Төменгі шекара бірінші 3-тің индексі 1, жоғарғы шекара соңғы 7-ден кейінгі индекс 6. Айырмасы 5."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Аралықтағы элементтерді санау",
+          "learningObjective": "«Аралықтағы элементтерді санау» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v5-18",
+          "subjectId": "informatics",
+          "topicId": "variant-five-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "h = [4, 7, 9]. x = heappushpop(h, 2) орындалды. (x, h[0]) мәндері қандай?",
+          "answers": [
+            "(2, 4)",
+            "(4, 2)",
+            "(2, 7)",
+            "(4, 7)"
+          ],
+          "correctIndex": 0,
+          "explanation": "Әуелі 2 қарастырылады, содан соң ең кіші элемент 2 бірден алынады. Үйіндінің түбірі 4 болып қалады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "CPython 3.13 Documentation · heapq",
+            "url": "https://github.com/python/cpython/blob/v3.13.0/Doc/library/heapq.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "(2, 4). Әуелі 2 қарастырылады, содан соң ең кіші элемент 2 бірден алынады. Үйіндінің түбірі 4 болып қалады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Қосу мен алудың реті",
+          "learningObjective": "«Қосу мен алудың реті» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v5-19",
+          "subjectId": "informatics",
+          "topicId": "variant-five-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "d = deque([1, 2, 3], maxlen=3). Алдымен d.appendleft(8), кейін d.rotate(-1) орындалады. d қандай?",
+          "answers": [
+            "[2, 3, 8]",
+            "[8, 1, 2]",
+            "[2, 8, 1]",
+            "[1, 2, 8]"
+          ],
+          "correctIndex": 3,
+          "explanation": "Солдан 8 кіргенде оң жақтағы 3 түседі. Солға айналдыру 8-ді соңына жылжытады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "CPython 3.13 Documentation · collections",
+            "url": "https://github.com/python/cpython/blob/v3.13.0/Doc/library/collections.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "[1, 2, 8]. Солдан 8 кіргенде оң жақтағы 3 түседі. Солға айналдыру 8-ді соңына жылжытады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Бекітілген кезектегі екі өзгеріс",
+          "learningObjective": "«Бекітілген кезектегі екі өзгеріс» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v5-20",
+          "subjectId": "informatics",
+          "topicId": "variant-five-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "h = [2, 6, 8]. a = heapreplace(h, 1), одан кейін b = heappop(h) орындалды. (a, b, h[0]) қандай?",
+          "answers": [
+            "(1, 2, 6)",
+            "(2, 6, 8)",
+            "(2, 1, 6)",
+            "(6, 1, 2)"
+          ],
+          "correctIndex": 2,
+          "explanation": "heapreplace алдымен 2-ні алып, содан кейін 1-ді қосады. Келесі heappop 1-ді алып, 6-ны түбірде қалдырады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "CPython 3.13 Documentation · heapq",
+            "url": "https://github.com/python/cpython/blob/v3.13.0/Doc/library/heapq.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "(2, 1, 6). heapreplace алдымен 2-ні алып, содан кейін 1-ді қосады. Келесі heappop 1-ді алып, 6-ны түбірде қалдырады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Үйінді өлшемін сақтап ауыстыру",
+          "learningObjective": "«Үйінді өлшемін сақтап ауыстыру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        }
+      ]
     }
   ]
 }
