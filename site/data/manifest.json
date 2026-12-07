@@ -83,7 +83,7 @@
       "name": "Оқу сауаттылығы",
       "icon": "¶",
       "mandatory": true,
-      "questionCount": 103,
+      "questionCount": 123,
       "approvedQuestionCount": 0,
       "file": "./questions/reading-literacy.json",
       "topics": [
@@ -200,6 +200,26 @@
         {
           "id": "text-v5-square",
           "title": "Алаңдағы сағаттар",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v6-bees",
+          "title": "Ұяға апарар жол",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v6-press",
+          "title": "Таңбасы қалған қалып",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v6-lift",
+          "title": "Жөндеу кезіндегі тәртіп",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v6-sand",
+          "title": "Өзеннен алынған екі үлгі",
           "questionCount": 5
         }
       ],
