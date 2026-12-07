@@ -3213,6 +3213,810 @@
           "officialSection": "Чтение"
         }
       ]
+    },
+    {
+      "id": "text-v5-fountain",
+      "title": "Фонтан",
+      "questions": [
+        {
+          "id": "russian-language-fountain-01",
+          "subjectId": "russian-language",
+          "topicId": "text-v5-fountain",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "Какую деталь фонтана заменили?",
+          "context": "В городском саду заменили насос фонтана. На щите у входа появилась надпись «Фонтан готов к запуску». Посетители решили, что увидят струи в тот же день. Садовник пояснил, что оборудование собрано, но воду ещё не подали. Подачу воды назначили на пятницу, а пробный запуск — на субботу. После этого на щите разместили расписание двух работ.",
+          "contextId": "text-v5-fountain",
+          "answers": [
+            "Чашу",
+            "Трубу подачи воды",
+            "Насос",
+            "Декоративную решётку"
+          ],
+          "correctIndex": 2,
+          "explanation": "В первом предложении назван насос.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Фонтан — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/06_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7%D1%8B%D0%BA%D0%BE%D0%BC-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: Насос. Обоснование по тексту: В первом предложении назван насос."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Фонтан",
+          "learningObjective": "Определять смысл языковых средств и обосновывать выводы по тексту.",
+          "officialSection": "Чтение"
+        },
+        {
+          "id": "russian-language-fountain-02",
+          "subjectId": "russian-language",
+          "topicId": "text-v5-fountain",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "На какой день назначили подачу воды?",
+          "context": "В городском саду заменили насос фонтана. На щите у входа появилась надпись «Фонтан готов к запуску». Посетители решили, что увидят струи в тот же день. Садовник пояснил, что оборудование собрано, но воду ещё не подали. Подачу воды назначили на пятницу, а пробный запуск — на субботу. После этого на щите разместили расписание двух работ.",
+          "contextId": "text-v5-fountain",
+          "answers": [
+            "На субботу",
+            "На четверг",
+            "На воскресенье",
+            "На пятницу"
+          ],
+          "correctIndex": 3,
+          "explanation": "Подачу воды назначили на пятницу.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Фонтан — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/06_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7%D1%8B%D0%BA%D0%BE%D0%BC-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: На пятницу. Обоснование по тексту: Подачу воды назначили на пятницу."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Фонтан",
+          "learningObjective": "Определять смысл языковых средств и обосновывать выводы по тексту.",
+          "officialSection": "Чтение"
+        },
+        {
+          "id": "russian-language-fountain-03",
+          "subjectId": "russian-language",
+          "topicId": "text-v5-fountain",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "Что значит «готов к запуску» по объяснению садовника?",
+          "context": "В городском саду заменили насос фонтана. На щите у входа появилась надпись «Фонтан готов к запуску». Посетители решили, что увидят струи в тот же день. Садовник пояснил, что оборудование собрано, но воду ещё не подали. Подачу воды назначили на пятницу, а пробный запуск — на субботу. После этого на щите разместили расписание двух работ.",
+          "contextId": "text-v5-fountain",
+          "answers": [
+            "Оборудование собрано, но для запуска ещё нужна вода.",
+            "Фонтан уже работает без воды.",
+            "Фонтан окончательно закрыли.",
+            "Оборудование ещё не начали собирать."
+          ],
+          "correctIndex": 0,
+          "explanation": "Садовник разделяет готовность оборудования и фактический запуск.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Фонтан — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/06_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7%D1%8B%D0%BA%D0%BE%D0%BC-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: Оборудование собрано, но для запуска ещё нужна вода.. Обоснование по тексту: Садовник разделяет готовность оборудования и фактический запуск."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Фонтан",
+          "learningObjective": "Определять смысл языковых средств и обосновывать выводы по тексту.",
+          "officialSection": "Чтение"
+        },
+        {
+          "id": "russian-language-fountain-04",
+          "subjectId": "russian-language",
+          "topicId": "text-v5-fountain",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "Что обозначает «после этого» в последнем предложении?",
+          "context": "В городском саду заменили насос фонтана. На щите у входа появилась надпись «Фонтан готов к запуску». Посетители решили, что увидят струи в тот же день. Садовник пояснил, что оборудование собрано, но воду ещё не подали. Подачу воды назначили на пятницу, а пробный запуск — на субботу. После этого на щите разместили расписание двух работ.",
+          "contextId": "text-v5-fountain",
+          "answers": [
+            "После завершения субботнего запуска",
+            "После того, как назначили даты двух работ",
+            "После того, как убрали насос",
+            "После закрытия сада"
+          ],
+          "correctIndex": 1,
+          "explanation": "Перед этой фразой указаны две назначенные даты.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Фонтан — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/06_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7%D1%8B%D0%BA%D0%BE%D0%BC-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: После того, как назначили даты двух работ. Обоснование по тексту: Перед этой фразой указаны две назначенные даты."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Фонтан",
+          "learningObjective": "Определять смысл языковых средств и обосновывать выводы по тексту.",
+          "officialSection": "Чтение"
+        },
+        {
+          "id": "russian-language-fountain-05",
+          "subjectId": "russian-language",
+          "topicId": "text-v5-fountain",
+          "difficulty": "hard",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "Какая надпись устраняет ошибочное ожидание посетителей?",
+          "context": "В городском саду заменили насос фонтана. На щите у входа появилась надпись «Фонтан готов к запуску». Посетители решили, что увидят струи в тот же день. Садовник пояснил, что оборудование собрано, но воду ещё не подали. Подачу воды назначили на пятницу, а пробный запуск — на субботу. После этого на щите разместили расписание двух работ.",
+          "contextId": "text-v5-fountain",
+          "answers": [
+            "В пятницу фонтан уже работает, в субботу снимут насос.",
+            "Фонтан работает ежедневно до пятницы.",
+            "В пятницу подадут воду, в субботу проведут пробный запуск.",
+            "Субботний запуск перенесён на сегодня."
+          ],
+          "correctIndex": 2,
+          "explanation": "Вариант отделяет подготовительную работу от момента включения фонтана.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Фонтан — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/06_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7%D1%8B%D0%BA%D0%BE%D0%BC-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: В пятницу подадут воду, в субботу проведут пробный запуск.. Обоснование по тексту: Вариант отделяет подготовительную работу от момента включения фонтана."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Фонтан",
+          "learningObjective": "Определять смысл языковых средств и обосновывать выводы по тексту.",
+          "officialSection": "Чтение"
+        }
+      ]
+    },
+    {
+      "id": "text-v5-train",
+      "title": "Схема пригородных поездов",
+      "questions": [
+        {
+          "id": "russian-language-train-01",
+          "subjectId": "russian-language",
+          "topicId": "text-v5-train",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "Какого цвета линия экспресса?",
+          "context": "На вокзальной схеме зелёной линией обозначили путь обычного поезда, синей — маршрут экспресса. Обе линии проходят через станцию «Речная», но рядом с ней на синей линии нет кружка. В легенде схемы сказано, что кружок означает остановку. Один пассажир решил, что линии разного цвета обозначают дни недели. Кассир предложил ему сначала прочитать легенду, а затем проверить время отправления в расписании.",
+          "contextId": "text-v5-train",
+          "answers": [
+            "Зелёного",
+            "Красного",
+            "Жёлтого",
+            "Синего"
+          ],
+          "correctIndex": 3,
+          "explanation": "Маршрут экспресса обозначен синей линией.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Схема пригородных поездов — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/06_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7%D1%8B%D0%BA%D0%BE%D0%BC-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: Синего. Обоснование по тексту: Маршрут экспресса обозначен синей линией."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Схема пригородных поездов",
+          "learningObjective": "Определять смысл языковых средств и обосновывать выводы по тексту.",
+          "officialSection": "Чтение"
+        },
+        {
+          "id": "russian-language-train-02",
+          "subjectId": "russian-language",
+          "topicId": "text-v5-train",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "Что на схеме означает остановку?",
+          "context": "На вокзальной схеме зелёной линией обозначили путь обычного поезда, синей — маршрут экспресса. Обе линии проходят через станцию «Речная», но рядом с ней на синей линии нет кружка. В легенде схемы сказано, что кружок означает остановку. Один пассажир решил, что линии разного цвета обозначают дни недели. Кассир предложил ему сначала прочитать легенду, а затем проверить время отправления в расписании.",
+          "contextId": "text-v5-train",
+          "answers": [
+            "Кружок",
+            "Цвет фона",
+            "Толщина линии",
+            "Стрелка"
+          ],
+          "correctIndex": 0,
+          "explanation": "Значение кружка указано в легенде.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Схема пригородных поездов — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/06_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7%D1%8B%D0%BA%D0%BE%D0%BC-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: Кружок. Обоснование по тексту: Значение кружка указано в легенде."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Схема пригородных поездов",
+          "learningObjective": "Определять смысл языковых средств и обосновывать выводы по тексту.",
+          "officialSection": "Чтение"
+        },
+        {
+          "id": "russian-language-train-03",
+          "subjectId": "russian-language",
+          "topicId": "text-v5-train",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "Где кассир советует проверить время?",
+          "context": "На вокзальной схеме зелёной линией обозначили путь обычного поезда, синей — маршрут экспресса. Обе линии проходят через станцию «Речная», но рядом с ней на синей линии нет кружка. В легенде схемы сказано, что кружок означает остановку. Один пассажир решил, что линии разного цвета обозначают дни недели. Кассир предложил ему сначала прочитать легенду, а затем проверить время отправления в расписании.",
+          "contextId": "text-v5-train",
+          "answers": [
+            "На билете другого пассажира",
+            "В расписании",
+            "В легенде схемы",
+            "На табличке станции «Речная»"
+          ],
+          "correctIndex": 1,
+          "explanation": "Кассир направил пассажира к расписанию.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Схема пригородных поездов — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/06_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7%D1%8B%D0%BA%D0%BE%D0%BC-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: В расписании. Обоснование по тексту: Кассир направил пассажира к расписанию."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Схема пригородных поездов",
+          "learningObjective": "Определять смысл языковых средств и обосновывать выводы по тексту.",
+          "officialSection": "Чтение"
+        },
+        {
+          "id": "russian-language-train-04",
+          "subjectId": "russian-language",
+          "topicId": "text-v5-train",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "Что означает тире в сочетании «синей — маршрут экспресса»?",
+          "context": "На вокзальной схеме зелёной линией обозначили путь обычного поезда, синей — маршрут экспресса. Обе линии проходят через станцию «Речная», но рядом с ней на синей линии нет кружка. В легенде схемы сказано, что кружок означает остановку. Один пассажир решил, что линии разного цвета обозначают дни недели. Кассир предложил ему сначала прочитать легенду, а затем проверить время отправления в расписании.",
+          "contextId": "text-v5-train",
+          "answers": [
+            "Оно отделяет обращение к кассиру.",
+            "Оно вводит прямую речь пассажира.",
+            "Оно стоит на месте пропущенного слова «обозначили».",
+            "Оно заменяет вопросительный знак."
+          ],
+          "correctIndex": 2,
+          "explanation": "Во второй части сохраняется структура первой, а сказуемое не повторяется.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Схема пригородных поездов — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/06_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7%D1%8B%D0%BA%D0%BE%D0%BC-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: Оно стоит на месте пропущенного слова «обозначили».. Обоснование по тексту: Во второй части сохраняется структура первой, а сказуемое не повторяется."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Схема пригородных поездов",
+          "learningObjective": "Определять смысл языковых средств и обосновывать выводы по тексту.",
+          "officialSection": "Чтение"
+        },
+        {
+          "id": "russian-language-train-05",
+          "subjectId": "russian-language",
+          "topicId": "text-v5-train",
+          "difficulty": "hard",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "Какой вывод о станции «Речная» следует из синей линии без кружка?",
+          "context": "На вокзальной схеме зелёной линией обозначили путь обычного поезда, синей — маршрут экспресса. Обе линии проходят через станцию «Речная», но рядом с ней на синей линии нет кружка. В легенде схемы сказано, что кружок означает остановку. Один пассажир решил, что линии разного цвета обозначают дни недели. Кассир предложил ему сначала прочитать легенду, а затем проверить время отправления в расписании.",
+          "contextId": "text-v5-train",
+          "answers": [
+            "Экспресс останавливается там только по выходным.",
+            "Экспресс заканчивает на станции свой маршрут.",
+            "Станция закрыта для обоих поездов.",
+            "Экспресс проходит через станцию без остановки."
+          ],
+          "correctIndex": 3,
+          "explanation": "Линия показывает путь экспресса, а отсутствие кружка означает отсутствие остановки.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Схема пригородных поездов — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/06_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7%D1%8B%D0%BA%D0%BE%D0%BC-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: Экспресс проходит через станцию без остановки.. Обоснование по тексту: Линия показывает путь экспресса, а отсутствие кружка означает отсутствие остановки."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Схема пригородных поездов",
+          "learningObjective": "Определять смысл языковых средств и обосновывать выводы по тексту.",
+          "officialSection": "Чтение"
+        }
+      ]
+    },
+    {
+      "id": "text-v5-sample",
+      "title": "Два образца",
+      "questions": [
+        {
+          "id": "russian-language-sample-01",
+          "subjectId": "russian-language",
+          "topicId": "text-v5-sample",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "Что выставляла мастерская?",
+          "context": "Мастерская готовила карточки для выставки бумаги. На первом образце было написано «из вторичного сырья», на втором — «пригодна для переработки». Посетитель заметил, что надписи похожи. Мастер объяснил: первая сообщает, из чего лист изготовили, вторая — что можно сделать с ним после использования. В итоге на каждой карточке добавили пояснение из одного предложения.",
+          "contextId": "text-v5-sample",
+          "answers": [
+            "Образцы бумаги",
+            "Изделия из стекла",
+            "Глиняную посуду",
+            "Ткани"
+          ],
+          "correctIndex": 0,
+          "explanation": "Первые две фразы называют выставку бумаги и образцы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Два образца — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/06_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7%D1%8B%D0%BA%D0%BE%D0%BC-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: Образцы бумаги. Обоснование по тексту: Первые две фразы называют выставку бумаги и образцы."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Два образца",
+          "learningObjective": "Определять смысл языковых средств и обосновывать выводы по тексту.",
+          "officialSection": "Чтение"
+        },
+        {
+          "id": "russian-language-sample-02",
+          "subjectId": "russian-language",
+          "topicId": "text-v5-sample",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "Какая надпись стояла на первом образце?",
+          "context": "Мастерская готовила карточки для выставки бумаги. На первом образце было написано «из вторичного сырья», на втором — «пригодна для переработки». Посетитель заметил, что надписи похожи. Мастер объяснил: первая сообщает, из чего лист изготовили, вторая — что можно сделать с ним после использования. В итоге на каждой карточке добавили пояснение из одного предложения.",
+          "contextId": "text-v5-sample",
+          "answers": [
+            "«Пригодна для переработки»",
+            "«Из вторичного сырья»",
+            "«Только для упаковки»",
+            "«Ручная работа»"
+          ],
+          "correctIndex": 1,
+          "explanation": "Надписи перечислены в порядке образцов.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Два образца — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/06_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7%D1%8B%D0%BA%D0%BE%D0%BC-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: «Из вторичного сырья». Обоснование по тексту: Надписи перечислены в порядке образцов."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Два образца",
+          "learningObjective": "Определять смысл языковых средств и обосновывать выводы по тексту.",
+          "officialSection": "Чтение"
+        },
+        {
+          "id": "russian-language-sample-03",
+          "subjectId": "russian-language",
+          "topicId": "text-v5-sample",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "Кто объяснил разницу между надписями?",
+          "context": "Мастерская готовила карточки для выставки бумаги. На первом образце было написано «из вторичного сырья», на втором — «пригодна для переработки». Посетитель заметил, что надписи похожи. Мастер объяснил: первая сообщает, из чего лист изготовили, вторая — что можно сделать с ним после использования. В итоге на каждой карточке добавили пояснение из одного предложения.",
+          "contextId": "text-v5-sample",
+          "answers": [
+            "Посетитель",
+            "Экскурсовод",
+            "Мастер",
+            "Редактор газеты"
+          ],
+          "correctIndex": 2,
+          "explanation": "Посетитель отметил сходство, а мастер объяснил разницу.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Два образца — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/06_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7%D1%8B%D0%BA%D0%BE%D0%BC-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: Мастер. Обоснование по тексту: Посетитель отметил сходство, а мастер объяснил разницу."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Два образца",
+          "learningObjective": "Определять смысл языковых средств и обосновывать выводы по тексту.",
+          "officialSection": "Чтение"
+        },
+        {
+          "id": "russian-language-sample-04",
+          "subjectId": "russian-language",
+          "topicId": "text-v5-sample",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "К чему относится слово «ним» в обороте «что можно сделать с ним»?",
+          "context": "Мастерская готовила карточки для выставки бумаги. На первом образце было написано «из вторичного сырья», на втором — «пригодна для переработки». Посетитель заметил, что надписи похожи. Мастер объяснил: первая сообщает, из чего лист изготовили, вторая — что можно сделать с ним после использования. В итоге на каждой карточке добавили пояснение из одного предложения.",
+          "contextId": "text-v5-sample",
+          "answers": [
+            "К посетителю",
+            "К предложению",
+            "К пояснению",
+            "К листу бумаги"
+          ],
+          "correctIndex": 3,
+          "explanation": "Мастер говорит об изготовленном листе и его дальнейшем использовании.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Два образца — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/06_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7%D1%8B%D0%BA%D0%BE%D0%BC-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: К листу бумаги. Обоснование по тексту: Мастер говорит об изготовленном листе и его дальнейшем использовании."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Два образца",
+          "learningObjective": "Определять смысл языковых средств и обосновывать выводы по тексту.",
+          "officialSection": "Чтение"
+        },
+        {
+          "id": "russian-language-sample-05",
+          "subjectId": "russian-language",
+          "topicId": "text-v5-sample",
+          "difficulty": "hard",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "Какая пара формулировок сохраняет смысл обеих карточек?",
+          "context": "Мастерская готовила карточки для выставки бумаги. На первом образце было написано «из вторичного сырья», на втором — «пригодна для переработки». Посетитель заметил, что надписи похожи. Мастер объяснил: первая сообщает, из чего лист изготовили, вторая — что можно сделать с ним после использования. В итоге на каждой карточке добавили пояснение из одного предложения.",
+          "contextId": "text-v5-sample",
+          "answers": [
+            "«Лист сделан из переработанного материала». «Лист можно переработать после использования».",
+            "«Лист можно переработать». «Лист уже изготовлен из вторичного сырья».",
+            "«Лист сделан вручную». «Лист подходит для рисунка».",
+            "«Лист нельзя переработать». «Лист сделан из нового сырья»."
+          ],
+          "correctIndex": 0,
+          "explanation": "Первая карточка описывает происхождение материала, вторая — возможность его дальнейшей переработки.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Два образца — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/06_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7%D1%8B%D0%BA%D0%BE%D0%BC-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: «Лист сделан из переработанного материала». «Лист можно переработать после использования».. Обоснование по тексту: Первая карточка описывает происхождение материала, вторая — возможность его дальнейшей переработки."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Два образца",
+          "learningObjective": "Определять смысл языковых средств и обосновывать выводы по тексту.",
+          "officialSection": "Чтение"
+        }
+      ]
+    },
+    {
+      "id": "text-v5-notice",
+      "title": "Дверь читального зала",
+      "questions": [
+        {
+          "id": "russian-language-notice-01",
+          "subjectId": "russian-language",
+          "topicId": "text-v5-notice",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "Какое помещение закрыли на время проверки?",
+          "context": "В библиотеке повесили объявление: «Читальный зал закрыт до конца проверки пожарной сигнализации». Сотрудница добавила, что книги можно вернуть у входа. Увидев слово «закрыт», один читатель решил, что библиотека совсем не работает. Тогда заведующая разделила объявление на два пункта. В первом она уточнила, куда временно нельзя войти, а во втором объяснила, какая услуга остаётся доступной. Время окончания проверки она не указала, потому что его ещё не согласовали.",
+          "contextId": "text-v5-notice",
+          "answers": [
+            "Всю библиотеку",
+            "Читальный зал",
+            "Книгохранилище",
+            "Кабинет заведующей"
+          ],
+          "correctIndex": 1,
+          "explanation": "В объявлении назван именно читальный зал.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Дверь читального зала — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/06_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7%D1%8B%D0%BA%D0%BE%D0%BC-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: Читальный зал. Обоснование по тексту: В объявлении назван именно читальный зал."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Дверь читального зала",
+          "learningObjective": "Определять смысл языковых средств и обосновывать выводы по тексту.",
+          "officialSection": "Чтение"
+        },
+        {
+          "id": "russian-language-notice-02",
+          "subjectId": "russian-language",
+          "topicId": "text-v5-notice",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "Где можно вернуть книги?",
+          "context": "В библиотеке повесили объявление: «Читальный зал закрыт до конца проверки пожарной сигнализации». Сотрудница добавила, что книги можно вернуть у входа. Увидев слово «закрыт», один читатель решил, что библиотека совсем не работает. Тогда заведующая разделила объявление на два пункта. В первом она уточнила, куда временно нельзя войти, а во втором объяснила, какая услуга остаётся доступной. Время окончания проверки она не указала, потому что его ещё не согласовали.",
+          "contextId": "text-v5-notice",
+          "answers": [
+            "В читальном зале",
+            "В соседней школе",
+            "У входа",
+            "У пожарного выхода"
+          ],
+          "correctIndex": 2,
+          "explanation": "Сотрудница сказала, что возврат книг возможен у входа.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Дверь читального зала — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/06_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7%D1%8B%D0%BA%D0%BE%D0%BC-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: У входа. Обоснование по тексту: Сотрудница сказала, что возврат книг возможен у входа."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Дверь читального зала",
+          "learningObjective": "Определять смысл языковых средств и обосновывать выводы по тексту.",
+          "officialSection": "Чтение"
+        },
+        {
+          "id": "russian-language-notice-03",
+          "subjectId": "russian-language",
+          "topicId": "text-v5-notice",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "Что передаёт слово «временно» в новом объявлении?",
+          "context": "В библиотеке повесили объявление: «Читальный зал закрыт до конца проверки пожарной сигнализации». Сотрудница добавила, что книги можно вернуть у входа. Увидев слово «закрыт», один читатель решил, что библиотека совсем не работает. Тогда заведующая разделила объявление на два пункта. В первом она уточнила, куда временно нельзя войти, а во втором объяснила, какая услуга остаётся доступной. Время окончания проверки она не указала, потому что его ещё не согласовали.",
+          "contextId": "text-v5-notice",
+          "answers": [
+            "Книги принимают только один раз в год.",
+            "Библиотека навсегда прекратила работу.",
+            "Проверка уже завершилась.",
+            "Ограничение действует до окончания проверки."
+          ],
+          "correctIndex": 3,
+          "explanation": "Ограничение связано с периодом проверки, а не с постоянным закрытием.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Дверь читального зала — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/06_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7%D1%8B%D0%BA%D0%BE%D0%BC-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: Ограничение действует до окончания проверки.. Обоснование по тексту: Ограничение связано с периодом проверки, а не с постоянным закрытием."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Дверь читального зала",
+          "learningObjective": "Определять смысл языковых средств и обосновывать выводы по тексту.",
+          "officialSection": "Чтение"
+        },
+        {
+          "id": "russian-language-notice-04",
+          "subjectId": "russian-language",
+          "topicId": "text-v5-notice",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "Почему заведующая не назвала точное время открытия зала?",
+          "context": "В библиотеке повесили объявление: «Читальный зал закрыт до конца проверки пожарной сигнализации». Сотрудница добавила, что книги можно вернуть у входа. Увидев слово «закрыт», один читатель решил, что библиотека совсем не работает. Тогда заведующая разделила объявление на два пункта. В первом она уточнила, куда временно нельзя войти, а во втором объяснила, какая услуга остаётся доступной. Время окончания проверки она не указала, потому что его ещё не согласовали.",
+          "contextId": "text-v5-notice",
+          "answers": [
+            "Время окончания проверки ещё не согласовали.",
+            "Она хотела отменить возврат книг.",
+            "Сотрудники уже открыли зал.",
+            "Проверку перенесли в другую библиотеку."
+          ],
+          "correctIndex": 0,
+          "explanation": "Причина прямо названа в последнем предложении.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Дверь читального зала — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/06_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7%D1%8B%D0%BA%D0%BE%D0%BC-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: Время окончания проверки ещё не согласовали.. Обоснование по тексту: Причина прямо названа в последнем предложении."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Дверь читального зала",
+          "learningObjective": "Определять смысл языковых средств и обосновывать выводы по тексту.",
+          "officialSection": "Чтение"
+        },
+        {
+          "id": "russian-language-notice-05",
+          "subjectId": "russian-language",
+          "topicId": "text-v5-notice",
+          "difficulty": "hard",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "Какой заголовок и подзаголовок вместе точнее всего передают сообщение?",
+          "context": "В библиотеке повесили объявление: «Читальный зал закрыт до конца проверки пожарной сигнализации». Сотрудница добавила, что книги можно вернуть у входа. Увидев слово «закрыт», один читатель решил, что библиотека совсем не работает. Тогда заведующая разделила объявление на два пункта. В первом она уточнила, куда временно нельзя войти, а во втором объяснила, какая услуга остаётся доступной. Время окончания проверки она не указала, потому что его ещё не согласовали.",
+          "contextId": "text-v5-notice",
+          "answers": [
+            "«Библиотека закрыта». «Все услуги приостановлены».",
+            "«Читальный зал временно закрыт». «Возврат книг у входа продолжается».",
+            "«Читальный зал открыт». «Возврат книг отменён до конца проверки».",
+            "«Проверка закончена». «Зал откроется ровно в полдень»."
+          ],
+          "correctIndex": 1,
+          "explanation": "Первая строка называет закрытое помещение, вторая указывает доступную услугу без неподтверждённого времени открытия.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Дверь читального зала — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/06_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7%D1%8B%D0%BA%D0%BE%D0%BC-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: «Читальный зал временно закрыт». «Возврат книг у входа продолжается».. Обоснование по тексту: Первая строка называет закрытое помещение, вторая указывает доступную услугу без неподтверждённого времени открытия."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Дверь читального зала",
+          "learningObjective": "Определять смысл языковых средств и обосновывать выводы по тексту.",
+          "officialSection": "Чтение"
+        }
+      ]
     }
   ]
 }

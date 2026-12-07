@@ -1558,7 +1558,7 @@
       "name": "Орыс тілі",
       "icon": "Я",
       "mandatory": false,
-      "questionCount": 83,
+      "questionCount": 103,
       "approvedQuestionCount": 0,
       "file": "./questions/russian-language.json",
       "topics": [
@@ -1635,6 +1635,26 @@
         {
           "id": "text-v4-makers",
           "title": "Точно о сроке",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-fountain",
+          "title": "Фонтан",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-train",
+          "title": "Схема пригородных поездов",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-sample",
+          "title": "Два образца",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-notice",
+          "title": "Дверь читального зала",
           "questionCount": 5
         }
       ],
