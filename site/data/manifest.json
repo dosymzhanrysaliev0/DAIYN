@@ -248,7 +248,7 @@
       "name": "Қазақстан тарихы",
       "icon": "⌁",
       "mandatory": true,
-      "questionCount": 104,
+      "questionCount": 124,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakhstan-history.json",
       "topics": [
@@ -336,6 +336,11 @@
           "id": "variant-five-section-3",
           "title": "Жаңа заман",
           "questionCount": 6
+        },
+        {
+          "id": "variant-six-section-5",
+          "title": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {

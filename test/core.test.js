@@ -265,8 +265,8 @@ test("all manifest question banks validate and preserve their real review status
       }
     }
   }
-  assert.equal(count, 1670);
-  assert.equal(drafts, 50);
+  assert.equal(count, 1690);
+  assert.equal(drafts, 70);
   assert.equal(sourceVerified, 1620);
   const mathQuestions = mathBank.topics.flatMap((topic) => topic.questions);
   const bySubtopic = (name) => mathQuestions.filter((question) => question.subtopic === name && question.reviewStatus === "source-verified");
