@@ -678,7 +678,7 @@
       "name": "География",
       "icon": "◎",
       "mandatory": false,
-      "questionCount": 103,
+      "questionCount": 123,
       "approvedQuestionCount": 0,
       "file": "./questions/geography.json",
       "topics": [
@@ -751,6 +751,11 @@
           "id": "variant-five-section-1",
           "title": "Географиялық зерттеу әдістері",
           "questionCount": 2
+        },
+        {
+          "id": "variant-six-section-6",
+          "title": "Елтану және саяси география негіздері. Геосаясат",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {

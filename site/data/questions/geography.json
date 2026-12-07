@@ -3867,6 +3867,752 @@
           "officialSection": "Географиялық зерттеу әдістері"
         }
       ]
+    },
+    {
+      "id": "variant-six-section-6",
+      "title": "Елтану және саяси география негіздері. Геосаясат",
+      "questions": [
+        {
+          "id": "geography-v6-01",
+          "subjectId": "geography",
+          "topicId": "variant-six-section-6",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай елдің Тынық мұхитына тікелей шығатын жағалауы бар?",
+          "answers": [
+            "Боливия",
+            "Чили",
+            "Парагвай",
+            "Моңғолия"
+          ],
+          "correctIndex": 1,
+          "explanation": "Картада Чили Оңтүстік Американың батыс жағалауын алып жатыр. Қалған үш елдің мұхитқа тікелей шығатын жағалауы жоқ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Natural Earth 1:110m · Admin 0 Countries, v5.1.2",
+            "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Чили. Картада Чили Оңтүстік Американың батыс жағалауын алып жатыр. Қалған үш елдің мұхитқа тікелей шығатын жағалауы жоқ."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Теңіз жағалауына шығу",
+          "learningObjective": "«Теңіз жағалауына шығу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Елтану және саяси география негіздері. Геосаясат"
+        },
+        {
+          "id": "geography-v6-02",
+          "subjectId": "geography",
+          "topicId": "variant-six-section-6",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай мемлекет Үнді мұхитында, Африканың оңтүстік-шығыс жағалауынан бөлек орналасқан?",
+          "answers": [
+            "Мадагаскар",
+            "Исландия",
+            "Жаңа Зеландия",
+            "Куба"
+          ],
+          "correctIndex": 0,
+          "explanation": "Мадагаскар Африканың оңтүстік-шығысында, Мозамбиктің қарсысында орналасқан.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Natural Earth 1:110m · Admin 0 Countries, v5.1.2",
+            "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Мадагаскар. Мадагаскар Африканың оңтүстік-шығысында, Мозамбиктің қарсысында орналасқан."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Арал мемлекет",
+          "learningObjective": "«Арал мемлекет» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Елтану және саяси география негіздері. Геосаясат"
+        },
+        {
+          "id": "geography-v6-03",
+          "subjectId": "geography",
+          "topicId": "variant-six-section-6",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстанның Қытаймен ортақ құрлық шекарасы елдің қай бөлігінде орналасқан?",
+          "answers": [
+            "Батысында және солтүстік-батысында",
+            "Солтүстігінде және солтүстік-батысында",
+            "Тек оңтүстік-батысында",
+            "Шығысында және оңтүстік-шығысында"
+          ],
+          "correctIndex": 3,
+          "explanation": "Қытай Қазақстанның шығысы мен оңтүстік-шығысына жанасады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Natural Earth 1:110m · Admin 0 Countries, v5.1.2",
+            "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Шығысында және оңтүстік-шығысында. Қытай Қазақстанның шығысы мен оңтүстік-шығысына жанасады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Елдің шығыс шекарасы",
+          "learningObjective": "«Елдің шығыс шекарасы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Елтану және саяси география негіздері. Геосаясат"
+        },
+        {
+          "id": "geography-v6-04",
+          "subjectId": "geography",
+          "topicId": "variant-six-section-6",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Лесотоның бүкіл құрлық шекарасы қай елмен шектеседі?",
+          "answers": [
+            "Намибиямен",
+            "Мозамбикпен",
+            "Оңтүстік Африка Республикасымен",
+            "Ботсванамен"
+          ],
+          "correctIndex": 2,
+          "explanation": "Лесото түгелдей Оңтүстік Африка Республикасының аумағымен қоршалған.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Natural Earth 1:110m · Admin 0 Countries, v5.1.2",
+            "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Оңтүстік Африка Республикасымен. Лесото түгелдей Оңтүстік Африка Республикасының аумағымен қоршалған."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Елді толық қоршау",
+          "learningObjective": "«Елді толық қоршау» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Елтану және саяси география негіздері. Геосаясат"
+        },
+        {
+          "id": "geography-v6-05",
+          "subjectId": "geography",
+          "topicId": "variant-six-section-6",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Папуа — Жаңа Гвинеяның Жаңа Гвинея аралындағы құрлықтағы көршісі қай ел?",
+          "answers": [
+            "Аустралия",
+            "Индонезия",
+            "Филиппин",
+            "Жаңа Зеландия"
+          ],
+          "correctIndex": 1,
+          "explanation": "Аралдың батыс бөлігі Индонезияға, шығыс бөлігі Папуа — Жаңа Гвинеяға қарайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Natural Earth 1:110m · Admin 0 Countries, v5.1.2",
+            "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Индонезия. Аралдың батыс бөлігі Индонезияға, шығыс бөлігі Папуа — Жаңа Гвинеяға қарайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Жаңа Гвинеяның бөлінуі",
+          "learningObjective": "«Жаңа Гвинеяның бөлінуі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Елтану және саяси география негіздері. Геосаясат"
+        },
+        {
+          "id": "geography-v6-06",
+          "subjectId": "geography",
+          "topicId": "variant-six-section-6",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Португалияның Еуропа материгіндегі негізгі батыс жағалауы қай мұхитқа қарайды?",
+          "answers": [
+            "Атлант мұхитына",
+            "Тынық мұхитына",
+            "Үнді мұхитына",
+            "Солтүстік Мұзды мұхитқа"
+          ],
+          "correctIndex": 0,
+          "explanation": "Иберия түбегінің батыс жағалауы Атлант мұхитымен шектеседі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Natural Earth 1:110m · Admin 0 Countries, v5.1.2",
+            "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Атлант мұхитына. Иберия түбегінің батыс жағалауы Атлант мұхитымен шектеседі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Мұхиттық бағыт",
+          "learningObjective": "«Мұхиттық бағыт» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Елтану және саяси география негіздері. Геосаясат"
+        },
+        {
+          "id": "geography-v6-07",
+          "subjectId": "geography",
+          "topicId": "variant-six-section-6",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Моңғолияның екі құрлықтағы көршісі қайсы?",
+          "answers": [
+            "Қазақстан мен Қытай",
+            "Ресей мен Қазақстан",
+            "Қытай мен Үндістан",
+            "Ресей мен Қытай"
+          ],
+          "correctIndex": 3,
+          "explanation": "Моңғолия солтүстігінде Ресеймен, оңтүстігінде Қытаймен шектеседі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Natural Earth 1:110m · Admin 0 Countries, v5.1.2",
+            "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ресей мен Қытай. Моңғолия солтүстігінде Ресеймен, оңтүстігінде Қытаймен шектеседі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Екі ел арасындағы мемлекет",
+          "learningObjective": "«Екі ел арасындағы мемлекет» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Елтану және саяси география негіздері. Геосаясат"
+        },
+        {
+          "id": "geography-v6-08",
+          "subjectId": "geography",
+          "topicId": "variant-six-section-6",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Еуропадағы Португалия мен Испанияның негізгі аумағы қай түбекте орналасқан?",
+          "answers": [
+            "Апеннин түбегінде",
+            "Скандинавия түбегінде",
+            "Пиреней түбегінде",
+            "Балқан түбегінде"
+          ],
+          "correctIndex": 2,
+          "explanation": "Екі мемлекеттің негізгі аумағы Еуропаның оңтүстік-батысындағы Пиреней түбегінде.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Natural Earth 1:110m · Admin 0 Countries, v5.1.2",
+            "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Пиреней түбегінде. Екі мемлекеттің негізгі аумағы Еуропаның оңтүстік-батысындағы Пиреней түбегінде."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Еуропалық түбек",
+          "learningObjective": "«Еуропалық түбек» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Елтану және саяси география негіздері. Геосаясат"
+        },
+        {
+          "id": "geography-v6-09",
+          "subjectId": "geography",
+          "topicId": "variant-six-section-6",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Төмендегі елдердің қайсысы Бразилиямен де, Аргентинамен де құрлықта шектеседі?",
+          "answers": [
+            "Чили",
+            "Уругвай",
+            "Перу",
+            "Колумбия"
+          ],
+          "correctIndex": 1,
+          "explanation": "Уругвай солтүстігі мен шығысында Бразилияға, батысында Аргентинаға жанасады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Natural Earth 1:110m · Admin 0 Countries, v5.1.2",
+            "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Уругвай. Уругвай солтүстігі мен шығысында Бразилияға, батысында Аргентинаға жанасады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Қос құрлық шекарасы",
+          "learningObjective": "«Қос құрлық шекарасы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Елтану және саяси география негіздері. Геосаясат"
+        },
+        {
+          "id": "geography-v6-10",
+          "subjectId": "geography",
+          "topicId": "variant-six-section-6",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Natural Earth дерегінде Қырғызстан мен Тәжікстан қай субөңірге жатқызылған?",
+          "answers": [
+            "Орталық Азия",
+            "Оңтүстік Азия",
+            "Батыс Азия",
+            "Шығыс Азия"
+          ],
+          "correctIndex": 0,
+          "explanation": "Екі елдің SUBREGION өрісінде Central Asia көрсетілген.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Natural Earth 1:110m · Admin 0 Countries, v5.1.2",
+            "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Орталық Азия. Екі елдің SUBREGION өрісінде Central Asia көрсетілген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Өңірлік жіктеу",
+          "learningObjective": "«Өңірлік жіктеу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Елтану және саяси география негіздері. Геосаясат"
+        },
+        {
+          "id": "geography-v6-11",
+          "subjectId": "geography",
+          "topicId": "variant-six-section-6",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстанның қай елмен құрлықта ортақ шекарасы жоқ?",
+          "answers": [
+            "Өзбекстанмен",
+            "Түрікменстанмен",
+            "Қырғызстанмен",
+            "Тәжікстанмен"
+          ],
+          "correctIndex": 3,
+          "explanation": "Картада Қазақстан Тәжікстанға жанаспайды. Қалған үш елмен ортақ шекарасы бар.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Natural Earth 1:110m · Admin 0 Countries, v5.1.2",
+            "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тәжікстанмен. Картада Қазақстан Тәжікстанға жанаспайды. Қалған үш елмен ортақ шекарасы бар."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Тікелей шекараны тексеру",
+          "learningObjective": "«Тікелей шекараны тексеру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Елтану және саяси география негіздері. Геосаясат"
+        },
+        {
+          "id": "geography-v6-12",
+          "subjectId": "geography",
+          "topicId": "variant-six-section-6",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Непал мен Бутанның екеуімен де құрлықта шектесетін елдер жұбы қайсы?",
+          "answers": [
+            "Қытай мен Пәкістан",
+            "Үндістан мен Бангладеш",
+            "Үндістан мен Қытай",
+            "Бангладеш пен Мьянма"
+          ],
+          "correctIndex": 2,
+          "explanation": "Екі ел де солтүстігінде Қытаймен және оңтүстігінде Үндістанмен шектеседі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Natural Earth 1:110m · Admin 0 Countries, v5.1.2",
+            "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Үндістан мен Қытай. Екі ел де солтүстігінде Қытаймен және оңтүстігінде Үндістанмен шектеседі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Ортақ көршілер жиыны",
+          "learningObjective": "«Ортақ көршілер жиыны» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Елтану және саяси география негіздері. Геосаясат"
+        },
+        {
+          "id": "geography-v6-13",
+          "subjectId": "geography",
+          "topicId": "variant-six-section-6",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Natural Earth қабатында Моңғолия Polygon, ал Жапония MultiPolygon деп берілген. Осы айырмашылық нені сипаттайды?",
+          "answers": [
+            "Әр елдің ішкі әкімшілік бірліктерінің нақты санын",
+            "Геометрия бір полигоннан не бірнеше полигоннан тұратынын",
+            "Аумақтардың теңіз деңгейінен орташа биіктігін",
+            "Дерек қабатының екі елге бірдей масштаб қолданбағанын"
+          ],
+          "correctIndex": 1,
+          "explanation": "Геометрия типі осы қабаттағы аумақтың полигондар санатын көрсетеді. Ол әкімшілік бөлініс туралы ақпарат бермейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Natural Earth 1:110m · Admin 0 Countries, v5.1.2",
+            "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Геометрия бір полигоннан не бірнеше полигоннан тұратынын. Геометрия типі осы қабаттағы аумақтың полигондар санатын көрсетеді. Ол әкімшілік бөлініс туралы ақпарат бермейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Қабаттағы аумақтар",
+          "learningObjective": "«Қабаттағы аумақтар» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Елтану және саяси география негіздері. Геосаясат"
+        },
+        {
+          "id": "geography-v6-14",
+          "subjectId": "geography",
+          "topicId": "variant-six-section-6",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Моңғолия мен Қазақстан арасында бір ғана аралық ел арқылы құрлықпен өтетін тізбек қайсы?",
+          "answers": [
+            "Моңғолия → Қытай → Қазақстан",
+            "Моңғолия → Үндістан → Қазақстан",
+            "Моңғолия → Өзбекстан → Қазақстан",
+            "Моңғолия → Пәкістан → Қазақстан"
+          ],
+          "correctIndex": 0,
+          "explanation": "Моңғолия Қытаймен, ал Қытай Қазақстанмен шектеседі. Басқа ұсынылған аралық елдер Моңғолияға жанаспайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Natural Earth 1:110m · Admin 0 Countries, v5.1.2",
+            "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Моңғолия → Қытай → Қазақстан. Моңғолия Қытаймен, ал Қытай Қазақстанмен шектеседі. Басқа ұсынылған аралық елдер Моңғолияға жанаспайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Құрлық дәлізін таңдау",
+          "learningObjective": "«Құрлық дәлізін таңдау» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Елтану және саяси география негіздері. Геосаясат"
+        },
+        {
+          "id": "geography-v6-15",
+          "subjectId": "geography",
+          "topicId": "variant-six-section-6",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Мадагаскар мен Оңтүстік Африка Республикасының мемлекет шекараларын картадан қарағанда қандай қорытынды жасауға болады?",
+          "answers": [
+            "Екеуі ортақ құрлық шекарасымен жалғасады",
+            "Екеуі де Африка құрлығындағы теңізге шықпайтын мемлекет",
+            "Мадагаскар басқа елдің құрлықтық аумағымен түгел қоршалған",
+            "Екеуінің де мұхит жағалауы бар, өзара құрлық шекарасы жоқ"
+          ],
+          "correctIndex": 3,
+          "explanation": "Мадагаскар жеке аралда, Оңтүстік Африка Республикасы материкте орналасқан. Екеуінің де жағалауы бар.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Natural Earth 1:110m · Admin 0 Countries, v5.1.2",
+            "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Екеуінің де мұхит жағалауы бар, өзара құрлық шекарасы жоқ. Мадагаскар жеке аралда, Оңтүстік Африка Республикасы материкте орналасқан. Екеуінің де жағалауы бар."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Африкадағы аралдар",
+          "learningObjective": "«Африкадағы аралдар» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Елтану және саяси география негіздері. Геосаясат"
+        },
+        {
+          "id": "geography-v6-16",
+          "subjectId": "geography",
+          "topicId": "variant-six-section-6",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Картада екі мемлекеттің ортақ құрлық шекарасы көрсетілген. Жол жүруді жоспарлағанда қай қосымша дерек қажет?",
+          "answers": [
+            "Елдердің орташа халық тығыздығы",
+            "Картаның түсіндірмесіндегі елдердің бояуы",
+            "Ресми шекара өткізу бекеттері мен олардың ашық күйі",
+            "Жақын теңіздердің атауы"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ортақ шекараның болуы нақты жерде немесе нақты күні өтуге болатынын көрсетпейді. Ол үшін бекет туралы дерек керек.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Natural Earth 1:110m · Admin 0 Countries, v5.1.2",
+            "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ресми шекара өткізу бекеттері мен олардың ашық күйі. Ортақ шекараның болуы нақты жерде немесе нақты күні өтуге болатынын көрсетпейді. Ол үшін бекет туралы дерек керек."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Шекара және нақты өту",
+          "learningObjective": "«Шекара және нақты өту» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Елтану және саяси география негіздері. Геосаясат"
+        },
+        {
+          "id": "geography-v6-17",
+          "subjectId": "geography",
+          "topicId": "variant-six-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Боливиядан Парагвай арқылы үшінші елге өтетін бағыттың әр қадамы құрлық шекарасын кесіп өтеді. Үшінші ел Чилимен де шектесуі керек. Қай ел жарайды?",
+          "answers": [
+            "Бразилия",
+            "Аргентина",
+            "Перу",
+            "Уругвай"
+          ],
+          "correctIndex": 1,
+          "explanation": "Парагвай Аргентина және Бразилиямен шектеседі. Осы екеуінің ішінде Чилимен шекарасы бары — Аргентина.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Natural Earth 1:110m · Admin 0 Countries, v5.1.2",
+            "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Аргентина. Парагвай Аргентина және Бразилиямен шектеседі. Осы екеуінің ішінде Чилимен шекарасы бары — Аргентина."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Бір өтпелі елді табу",
+          "learningObjective": "«Бір өтпелі елді табу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Елтану және саяси география негіздері. Геосаясат"
+        },
+        {
+          "id": "geography-v6-18",
+          "subjectId": "geography",
+          "topicId": "variant-six-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тәжікстаннан Қазақстанға Қытайға кірмей жету керек. Картада қай тізбектің әр қадамында ортақ құрлық шекарасы бар?",
+          "answers": [
+            "Тәжікстан → Қырғызстан → Қазақстан",
+            "Тәжікстан → Ресей → Қазақстан",
+            "Тәжікстан → Ауғанстан → Қазақстан",
+            "Тәжікстан → Түрікменстан → Қазақстан"
+          ],
+          "correctIndex": 0,
+          "explanation": "Қырғызстан екі елмен де шектеседі. Ауғанстан Қазақстанмен, ал Ресей мен Түрікменстан Тәжікстанмен шектеспейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Natural Earth 1:110m · Admin 0 Countries, v5.1.2",
+            "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тәжікстан → Қырғызстан → Қазақстан. Қырғызстан екі елмен де шектеседі. Ауғанстан Қазақстанмен, ал Ресей мен Түрікменстан Тәжікстанмен шектеспейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Көп шекаралы бағытты бағалау",
+          "learningObjective": "«Көп шекаралы бағытты бағалау» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Елтану және саяси география негіздері. Геосаясат"
+        },
+        {
+          "id": "geography-v6-19",
+          "subjectId": "geography",
+          "topicId": "variant-six-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Natural Earth Қазақстанды Орталық Азияға, ал Қытайды Шығыс Азияға жатқызады. Қай тұжырым осы жіктеу мен шекара картасына сай?",
+          "answers": [
+            "Елдер бір субөңірде және ортақ шекарасы бар",
+            "Елдер әртүрлі субөңірде болғандықтан шектеспейді",
+            "Елдер бір субөңірде, бірақ теңіз бөліп тұр",
+            "Елдер әртүрлі субөңірде және ортақ құрлық шекарасы бар"
+          ],
+          "correctIndex": 3,
+          "explanation": "Субөңір деректегі жіктеу санаты. Ол құрлық шекарасының бар-жоғын анықтамайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Natural Earth 1:110m · Admin 0 Countries, v5.1.2",
+            "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Елдер әртүрлі субөңірде және ортақ құрлық шекарасы бар. Субөңір деректегі жіктеу санаты. Ол құрлық шекарасының бар-жоғын анықтамайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Аймақ пен шекараны салыстыру",
+          "learningObjective": "«Аймақ пен шекараны салыстыру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Елтану және саяси география негіздері. Геосаясат"
+        },
+        {
+          "id": "geography-v6-20",
+          "subjectId": "geography",
+          "topicId": "variant-six-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1:110 млн елдер қабатында ұсақ шекара бөлігі көрінбеді. «Ортақ шекара жоқ» деген қорытындыны тексерудің сенімді жолы қайсы?",
+          "answers": [
+            "Сол қабатты экранда ғана үлкейту",
+            "Полигондарды қанық түске бояу",
+            "Толығырақ масштабтағы ресми шекара дерегін салыстыру",
+            "Екі ел атауын алфавит бойынша реттеу"
+          ],
+          "correctIndex": 2,
+          "explanation": "Шағын масштабтағы қабатта ұсақ бөлшектер жалпыланады. Экрандық үлкейту жоғалған геометрияны қайтармайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Natural Earth 1:110m · Admin 0 Countries, v5.1.2",
+            "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Толығырақ масштабтағы ресми шекара дерегін салыстыру. Шағын масштабтағы қабатта ұсақ бөлшектер жалпыланады. Экрандық үлкейту жоғалған геометрияны қайтармайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Масштабтан туған бос орын",
+          "learningObjective": "«Масштабтан туған бос орын» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Елтану және саяси география негіздері. Геосаясат"
+        }
+      ]
     }
   ]
 }
