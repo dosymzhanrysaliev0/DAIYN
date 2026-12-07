@@ -83,7 +83,7 @@
       "name": "Оқу сауаттылығы",
       "icon": "¶",
       "mandatory": true,
-      "questionCount": 63,
+      "questionCount": 83,
       "approvedQuestionCount": 0,
       "file": "./questions/reading-literacy.json",
       "topics": [
@@ -160,6 +160,26 @@
         {
           "id": "text-v3-voices",
           "title": "Ауызша естеліктер",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-clock",
+          "title": "Мұнара сағаты",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-bins",
+          "title": "Ауладағы сұрыптау",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-ice",
+          "title": "Мұздағы белгі",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-music",
+          "title": "Домбырадағы үш әуен",
           "questionCount": 5
         }
       ],
