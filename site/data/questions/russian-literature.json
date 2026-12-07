@@ -3249,6 +3249,810 @@
           "officialSection": "08 · Чтение"
         }
       ]
+    },
+    {
+      "id": "text-v5-gloves",
+      "title": "Варежки на крючке",
+      "questions": [
+        {
+          "id": "russian-literature-gloves-01",
+          "subjectId": "russian-literature",
+          "topicId": "text-v5-gloves",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "Где началось действие?",
+          "context": "В раздевалке бассейна Лида увидела на свободном крючке пару выцветших варежек. Такие же вязала бабушка, но на этих большой палец был прошит зелёной ниткой. Лида уже потянулась за ними, когда уборщица сказала, что вещи на этом крючке оставляют те, кто нашёл их в зале. Лида прикрепила рядом записку с датой находки. На следующем занятии крючок был пуст, зато записка осталась: под датой кто-то приписал «Спасибо».",
+          "contextId": "text-v5-gloves",
+          "answers": [
+            "В бабушкиной комнате",
+            "На остановке",
+            "В раздевалке бассейна",
+            "В школьной столовой"
+          ],
+          "correctIndex": 2,
+          "explanation": "В первой фразе названа раздевалка.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Варежки на крючке — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/03_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F-%D0%BB%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7.-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: В раздевалке бассейна. Обоснование по тексту: В первой фразе названа раздевалка."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Варежки на крючке",
+          "learningObjective": "Анализировать композицию, детали и образы художественного фрагмента.",
+          "officialSection": "08 · Чтение"
+        },
+        {
+          "id": "russian-literature-gloves-02",
+          "subjectId": "russian-literature",
+          "topicId": "text-v5-gloves",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "Какого цвета была нитка на большом пальце варежки?",
+          "context": "В раздевалке бассейна Лида увидела на свободном крючке пару выцветших варежек. Такие же вязала бабушка, но на этих большой палец был прошит зелёной ниткой. Лида уже потянулась за ними, когда уборщица сказала, что вещи на этом крючке оставляют те, кто нашёл их в зале. Лида прикрепила рядом записку с датой находки. На следующем занятии крючок был пуст, зато записка осталась: под датой кто-то приписал «Спасибо».",
+          "contextId": "text-v5-gloves",
+          "answers": [
+            "Красного",
+            "Синего",
+            "Белого",
+            "Зелёного"
+          ],
+          "correctIndex": 3,
+          "explanation": "Зелёная нитка отличает найденные варежки.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Варежки на крючке — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/03_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F-%D0%BB%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7.-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: Зелёного. Обоснование по тексту: Зелёная нитка отличает найденные варежки."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Варежки на крючке",
+          "learningObjective": "Анализировать композицию, детали и образы художественного фрагмента.",
+          "officialSection": "08 · Чтение"
+        },
+        {
+          "id": "russian-literature-gloves-03",
+          "subjectId": "russian-literature",
+          "topicId": "text-v5-gloves",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "Зачем в начале упоминаются варежки, которые вязала бабушка?",
+          "context": "В раздевалке бассейна Лида увидела на свободном крючке пару выцветших варежек. Такие же вязала бабушка, но на этих большой палец был прошит зелёной ниткой. Лида уже потянулась за ними, когда уборщица сказала, что вещи на этом крючке оставляют те, кто нашёл их в зале. Лида прикрепила рядом записку с датой находки. На следующем занятии крючок был пуст, зато записка осталась: под датой кто-то приписал «Спасибо».",
+          "contextId": "text-v5-gloves",
+          "answers": [
+            "Чтобы объяснить, почему находка сразу привлекла внимание Лиды.",
+            "Чтобы сообщить, кто оставил записку.",
+            "Чтобы доказать, что найденная пара принадлежала Лиде.",
+            "Чтобы описать место следующего занятия."
+          ],
+          "correctIndex": 0,
+          "explanation": "Знакомый вид варежек вызывает у Лиды личное воспоминание.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Варежки на крючке — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/03_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F-%D0%BB%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7.-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: Чтобы объяснить, почему находка сразу привлекла внимание Лиды.. Обоснование по тексту: Знакомый вид варежек вызывает у Лиды личное воспоминание."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Варежки на крючке",
+          "learningObjective": "Анализировать композицию, детали и образы художественного фрагмента.",
+          "officialSection": "08 · Чтение"
+        },
+        {
+          "id": "russian-literature-gloves-04",
+          "subjectId": "russian-literature",
+          "topicId": "text-v5-gloves",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "Что сообщила уборщица о крючке?",
+          "context": "В раздевалке бассейна Лида увидела на свободном крючке пару выцветших варежек. Такие же вязала бабушка, но на этих большой палец был прошит зелёной ниткой. Лида уже потянулась за ними, когда уборщица сказала, что вещи на этом крючке оставляют те, кто нашёл их в зале. Лида прикрепила рядом записку с датой находки. На следующем занятии крючок был пуст, зато записка осталась: под датой кто-то приписал «Спасибо».",
+          "contextId": "text-v5-gloves",
+          "answers": [
+            "Им пользуется только Лида.",
+            "Туда вешают найденные вещи.",
+            "Его собираются снять на следующий день.",
+            "На нём сушит варежки бабушка."
+          ],
+          "correctIndex": 1,
+          "explanation": "Эта реплика объясняет назначение крючка и меняет действие Лиды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Варежки на крючке — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/03_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F-%D0%BB%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7.-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: Туда вешают найденные вещи.. Обоснование по тексту: Эта реплика объясняет назначение крючка и меняет действие Лиды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Варежки на крючке",
+          "learningObjective": "Анализировать композицию, детали и образы художественного фрагмента.",
+          "officialSection": "08 · Чтение"
+        },
+        {
+          "id": "russian-literature-gloves-05",
+          "subjectId": "russian-literature",
+          "topicId": "text-v5-gloves",
+          "difficulty": "hard",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "Какую роль играет слово «Спасибо» в финале?",
+          "context": "В раздевалке бассейна Лида увидела на свободном крючке пару выцветших варежек. Такие же вязала бабушка, но на этих большой палец был прошит зелёной ниткой. Лида уже потянулась за ними, когда уборщица сказала, что вещи на этом крючке оставляют те, кто нашёл их в зале. Лида прикрепила рядом записку с датой находки. На следующем занятии крючок был пуст, зато записка осталась: под датой кто-то приписал «Спасибо».",
+          "contextId": "text-v5-gloves",
+          "answers": [
+            "Называет владельца варежек по имени.",
+            "Подтверждает, что Лида унесла варежки домой.",
+            "Показывает отклик на поступок Лиды без прямой встречи с тем, кто забрал варежки.",
+            "Поясняет, почему уборщица перенесла крючок."
+          ],
+          "correctIndex": 2,
+          "explanation": "Крючок пуст, а приписка показывает, что записку прочитали. Автор приписки остаётся неизвестным.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Варежки на крючке — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/03_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F-%D0%BB%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7.-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: Показывает отклик на поступок Лиды без прямой встречи с тем, кто забрал варежки.. Обоснование по тексту: Крючок пуст, а приписка показывает, что записку прочитали. Автор приписки остаётся неизвестным."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Варежки на крючке",
+          "learningObjective": "Анализировать композицию, детали и образы художественного фрагмента.",
+          "officialSection": "08 · Чтение"
+        }
+      ]
+    },
+    {
+      "id": "text-v5-chalkline",
+      "title": "Белая черта",
+      "questions": [
+        {
+          "id": "russian-literature-chalkline-01",
+          "subjectId": "russian-literature",
+          "topicId": "text-v5-chalkline",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "Чем была проведена черта?",
+          "context": "Мелом черту провели у ворот,\nЗа нею начинался наш город во дворе.\nК вечеру дождь подошёл к воротам,\nВ городе стали видны мостовые воды.\nУтром черты не осталось нигде,\nТолько ворота остались воротами.",
+          "contextId": "text-v5-chalkline",
+          "answers": [
+            "Углём",
+            "Краской",
+            "Карандашом",
+            "Мелом"
+          ],
+          "correctIndex": 3,
+          "explanation": "В первом стихе назван мел.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Белая черта — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/03_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F-%D0%BB%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7.-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: Мелом. Обоснование по тексту: В первом стихе назван мел."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Белая черта",
+          "learningObjective": "Анализировать композицию, детали и образы художественного фрагмента.",
+          "officialSection": "08 · Чтение"
+        },
+        {
+          "id": "russian-literature-chalkline-02",
+          "subjectId": "russian-literature",
+          "topicId": "text-v5-chalkline",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "Что подошло к воротам к вечеру?",
+          "context": "Мелом черту провели у ворот,\nЗа нею начинался наш город во дворе.\nК вечеру дождь подошёл к воротам,\nВ городе стали видны мостовые воды.\nУтром черты не осталось нигде,\nТолько ворота остались воротами.",
+          "contextId": "text-v5-chalkline",
+          "answers": [
+            "Дождь",
+            "Туман",
+            "Снег",
+            "Поезд"
+          ],
+          "correctIndex": 0,
+          "explanation": "К воротам, по выражению автора, «подошёл» дождь.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Белая черта — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/03_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F-%D0%BB%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7.-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: Дождь. Обоснование по тексту: К воротам, по выражению автора, «подошёл» дождь."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Белая черта",
+          "learningObjective": "Анализировать композицию, детали и образы художественного фрагмента.",
+          "officialSection": "08 · Чтение"
+        },
+        {
+          "id": "russian-literature-chalkline-03",
+          "subjectId": "russian-literature",
+          "topicId": "text-v5-chalkline",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "Что сохранилось утром?",
+          "context": "Мелом черту провели у ворот,\nЗа нею начинался наш город во дворе.\nК вечеру дождь подошёл к воротам,\nВ городе стали видны мостовые воды.\nУтром черты не осталось нигде,\nТолько ворота остались воротами.",
+          "contextId": "text-v5-chalkline",
+          "answers": [
+            "Меловая черта",
+            "Ворота",
+            "Мостовые",
+            "Вывеска"
+          ],
+          "correctIndex": 1,
+          "explanation": "Последняя строка прямо называет то, что осталось.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Белая черта — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/03_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F-%D0%BB%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7.-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: Ворота. Обоснование по тексту: Последняя строка прямо называет то, что осталось."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Белая черта",
+          "learningObjective": "Анализировать композицию, детали и образы художественного фрагмента.",
+          "officialSection": "08 · Чтение"
+        },
+        {
+          "id": "russian-literature-chalkline-04",
+          "subjectId": "russian-literature",
+          "topicId": "text-v5-chalkline",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "Почему двор назван «нашим городом»?",
+          "context": "Мелом черту провели у ворот,\nЗа нею начинался наш город во дворе.\nК вечеру дождь подошёл к воротам,\nВ городе стали видны мостовые воды.\nУтром черты не осталось нигде,\nТолько ворота остались воротами.",
+          "contextId": "text-v5-chalkline",
+          "answers": [
+            "За воротами построили настоящий новый город.",
+            "Герои переехали в другой населённый пункт.",
+            "Воображение превращает часть двора в место игры.",
+            "Названием объясняется, почему пошёл дождь."
+          ],
+          "correctIndex": 2,
+          "explanation": "Город возникает за нарисованной границей во дворе.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Белая черта — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/03_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F-%D0%BB%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7.-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: Воображение превращает часть двора в место игры.. Обоснование по тексту: Город возникает за нарисованной границей во дворе."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Белая черта",
+          "learningObjective": "Анализировать композицию, детали и образы художественного фрагмента.",
+          "officialSection": "08 · Чтение"
+        },
+        {
+          "id": "russian-literature-chalkline-05",
+          "subjectId": "russian-literature",
+          "topicId": "text-v5-chalkline",
+          "difficulty": "hard",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "Какую функцию выполняет повтор слова «ворота» в последней строке?",
+          "context": "Мелом черту провели у ворот,\nЗа нею начинался наш город во дворе.\nК вечеру дождь подошёл к воротам,\nВ городе стали видны мостовые воды.\nУтром черты не осталось нигде,\nТолько ворота остались воротами.",
+          "contextId": "text-v5-chalkline",
+          "answers": [
+            "Указывает на появление вторых ворот за чертой.",
+            "Сообщает о переименовании двора.",
+            "Подчёркивает, что ворота полностью исчезли вместе с мелом.",
+            "Возвращает предмету обычное значение после исчезновения воображаемого города."
+          ],
+          "correctIndex": 3,
+          "explanation": "После дождя граница исчезает, а ворота остаются обычной частью двора.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Белая черта — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/03_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F-%D0%BB%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7.-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: Возвращает предмету обычное значение после исчезновения воображаемого города.. Обоснование по тексту: После дождя граница исчезает, а ворота остаются обычной частью двора."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Белая черта",
+          "learningObjective": "Анализировать композицию, детали и образы художественного фрагмента.",
+          "officialSection": "08 · Чтение"
+        }
+      ]
+    },
+    {
+      "id": "text-v5-brush",
+      "title": "Кисть для двоих",
+      "questions": [
+        {
+          "id": "russian-literature-brush-01",
+          "subjectId": "russian-literature",
+          "topicId": "text-v5-brush",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "Что красили герои?",
+          "context": "На субботнике Саша и Илья красили разные концы одной скамейки. Саша торопился и сердился, что Илья каждый раз вытирает кисть о край банки. Когда полосы встретились, на половине Саши уже собирались капли. Илья молча провёл сухой кистью по потёкам. Саша подвинул банку на середину скамейки и придержал её, пока Илья набирал краску.",
+          "contextId": "text-v5-brush",
+          "answers": [
+            "Скамейку",
+            "Калитку",
+            "Стол",
+            "Стену"
+          ],
+          "correctIndex": 0,
+          "explanation": "Предмет назван в первой фразе.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Кисть для двоих — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/03_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F-%D0%BB%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7.-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: Скамейку. Обоснование по тексту: Предмет назван в первой фразе."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Кисть для двоих",
+          "learningObjective": "Анализировать композицию, детали и образы художественного фрагмента.",
+          "officialSection": "08 · Чтение"
+        },
+        {
+          "id": "russian-literature-brush-02",
+          "subjectId": "russian-literature",
+          "topicId": "text-v5-brush",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "О какой предмет Илья вытирал кисть?",
+          "context": "На субботнике Саша и Илья красили разные концы одной скамейки. Саша торопился и сердился, что Илья каждый раз вытирает кисть о край банки. Когда полосы встретились, на половине Саши уже собирались капли. Илья молча провёл сухой кистью по потёкам. Саша подвинул банку на середину скамейки и придержал её, пока Илья набирал краску.",
+          "contextId": "text-v5-brush",
+          "answers": [
+            "О доску скамейки",
+            "О край банки",
+            "О рукав",
+            "О перила"
+          ],
+          "correctIndex": 1,
+          "explanation": "Второе предложение указывает на край банки.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Кисть для двоих — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/03_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F-%D0%BB%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7.-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: О край банки. Обоснование по тексту: Второе предложение указывает на край банки."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Кисть для двоих",
+          "learningObjective": "Анализировать композицию, детали и образы художественного фрагмента.",
+          "officialSection": "08 · Чтение"
+        },
+        {
+          "id": "russian-literature-brush-03",
+          "subjectId": "russian-literature",
+          "topicId": "text-v5-brush",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "На чьей половине собрались капли?",
+          "context": "На субботнике Саша и Илья красили разные концы одной скамейки. Саша торопился и сердился, что Илья каждый раз вытирает кисть о край банки. Когда полосы встретились, на половине Саши уже собирались капли. Илья молча провёл сухой кистью по потёкам. Саша подвинул банку на середину скамейки и придержал её, пока Илья набирал краску.",
+          "contextId": "text-v5-brush",
+          "answers": [
+            "На половине Ильи",
+            "На обеих половинах",
+            "На половине Саши",
+            "На скамейке не было капель"
+          ],
+          "correctIndex": 2,
+          "explanation": "Капли появились на половине Саши.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Кисть для двоих — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/03_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F-%D0%BB%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7.-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: На половине Саши. Обоснование по тексту: Капли появились на половине Саши."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Кисть для двоих",
+          "learningObjective": "Анализировать композицию, детали и образы художественного фрагмента.",
+          "officialSection": "08 · Чтение"
+        },
+        {
+          "id": "russian-literature-brush-04",
+          "subjectId": "russian-literature",
+          "topicId": "text-v5-brush",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "Что показывает действие Ильи после встречи полос?",
+          "context": "На субботнике Саша и Илья красили разные концы одной скамейки. Саша торопился и сердился, что Илья каждый раз вытирает кисть о край банки. Когда полосы встретились, на половине Саши уже собирались капли. Илья молча провёл сухой кистью по потёкам. Саша подвинул банку на середину скамейки и придержал её, пока Илья набирал краску.",
+          "contextId": "text-v5-brush",
+          "answers": [
+            "Он отказывается заканчивать работу.",
+            "Он просит Сашу сменить краску.",
+            "Он перекладывает банку на землю.",
+            "Он помогает исправить потёки без упрёка."
+          ],
+          "correctIndex": 3,
+          "explanation": "Илья молча убирает потёки сухой кистью.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Кисть для двоих — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/03_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F-%D0%BB%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7.-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: Он помогает исправить потёки без упрёка.. Обоснование по тексту: Илья молча убирает потёки сухой кистью."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Кисть для двоих",
+          "learningObjective": "Анализировать композицию, детали и образы художественного фрагмента.",
+          "officialSection": "08 · Чтение"
+        },
+        {
+          "id": "russian-literature-brush-05",
+          "subjectId": "russian-literature",
+          "topicId": "text-v5-brush",
+          "difficulty": "hard",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "Как финальный жест Саши меняет отношения героев?",
+          "context": "На субботнике Саша и Илья красили разные концы одной скамейки. Саша торопился и сердился, что Илья каждый раз вытирает кисть о край банки. Когда полосы встретились, на половине Саши уже собирались капли. Илья молча провёл сухой кистью по потёкам. Саша подвинул банку на середину скамейки и придержал её, пока Илья набирал краску.",
+          "contextId": "text-v5-brush",
+          "answers": [
+            "Саша переходит от раздражения к сотрудничеству.",
+            "Саша требует, чтобы Илья ушёл.",
+            "Саша признаёт, что скамейку нельзя покрасить.",
+            "Саша решает закончить работу в одиночку."
+          ],
+          "correctIndex": 0,
+          "explanation": "Вначале Саша сердится, а в финале помогает Илье, придерживая общую банку.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Кисть для двоих — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/03_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F-%D0%BB%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7.-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: Саша переходит от раздражения к сотрудничеству.. Обоснование по тексту: Вначале Саша сердится, а в финале помогает Илье, придерживая общую банку."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Кисть для двоих",
+          "learningObjective": "Анализировать композицию, детали и образы художественного фрагмента.",
+          "officialSection": "08 · Чтение"
+        }
+      ]
+    },
+    {
+      "id": "text-v5-compass",
+      "title": "Тяжёлая стрелка",
+      "questions": [
+        {
+          "id": "russian-literature-compass-01",
+          "subjectId": "russian-literature",
+          "topicId": "text-v5-compass",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "Что лежало на полке у отца?",
+          "context": "На полке у отца лежал компас с треснувшим стеклом. Когда мне исполнилось двенадцать, отец предложил взять его на прогулку. Стрелка дрожала возле железной калитки, и я решил, что компас сломан. Отец не стал объяснять сразу. Он предложил отойти от калитки и сравнить показания. На открытой тропе стрелка успокоилась. С тех пор, прежде чем обвинить в ошибке вещь, я стараюсь посмотреть, что находится рядом.",
+          "contextId": "text-v5-compass",
+          "answers": [
+            "Карманные часы",
+            "Компас",
+            "Фонарик",
+            "Складная карта"
+          ],
+          "correctIndex": 1,
+          "explanation": "В первом предложении назван компас с треснувшим стеклом.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Тяжёлая стрелка — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/03_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F-%D0%BB%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7.-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: Компас. Обоснование по тексту: В первом предложении назван компас с треснувшим стеклом."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Тяжёлая стрелка",
+          "learningObjective": "Анализировать композицию, детали и образы художественного фрагмента.",
+          "officialSection": "08 · Чтение"
+        },
+        {
+          "id": "russian-literature-compass-02",
+          "subjectId": "russian-literature",
+          "topicId": "text-v5-compass",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "Возле чего дрожала стрелка?",
+          "context": "На полке у отца лежал компас с треснувшим стеклом. Когда мне исполнилось двенадцать, отец предложил взять его на прогулку. Стрелка дрожала возле железной калитки, и я решил, что компас сломан. Отец не стал объяснять сразу. Он предложил отойти от калитки и сравнить показания. На открытой тропе стрелка успокоилась. С тех пор, прежде чем обвинить в ошибке вещь, я стараюсь посмотреть, что находится рядом.",
+          "contextId": "text-v5-compass",
+          "answers": [
+            "Деревянного мостика",
+            "Каменной стены",
+            "Железной калитки",
+            "Открытой тропы"
+          ],
+          "correctIndex": 2,
+          "explanation": "Стрелка дрожала именно у железной калитки.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Тяжёлая стрелка — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/03_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F-%D0%BB%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7.-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: Железной калитки. Обоснование по тексту: Стрелка дрожала именно у железной калитки."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Тяжёлая стрелка",
+          "learningObjective": "Анализировать композицию, детали и образы художественного фрагмента.",
+          "officialSection": "08 · Чтение"
+        },
+        {
+          "id": "russian-literature-compass-03",
+          "subjectId": "russian-literature",
+          "topicId": "text-v5-compass",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "Как отец помогает рассказчику разобраться?",
+          "context": "На полке у отца лежал компас с треснувшим стеклом. Когда мне исполнилось двенадцать, отец предложил взять его на прогулку. Стрелка дрожала возле железной калитки, и я решил, что компас сломан. Отец не стал объяснять сразу. Он предложил отойти от калитки и сравнить показания. На открытой тропе стрелка успокоилась. С тех пор, прежде чем обвинить в ошибке вещь, я стараюсь посмотреть, что находится рядом.",
+          "contextId": "text-v5-compass",
+          "answers": [
+            "Сразу говорит, что прибор нужно выбросить.",
+            "Чинит стекло, пока рассказчик не видит.",
+            "Просит не трогать стрелку до конца прогулки.",
+            "Предлагает сменить место и сравнить наблюдения."
+          ],
+          "correctIndex": 3,
+          "explanation": "Отец предлагает проверить предположение через наблюдение в другом месте.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Тяжёлая стрелка — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/03_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F-%D0%BB%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7.-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: Предлагает сменить место и сравнить наблюдения.. Обоснование по тексту: Отец предлагает проверить предположение через наблюдение в другом месте."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Тяжёлая стрелка",
+          "learningObjective": "Анализировать композицию, детали и образы художественного фрагмента.",
+          "officialSection": "08 · Чтение"
+        },
+        {
+          "id": "russian-literature-compass-04",
+          "subjectId": "russian-literature",
+          "topicId": "text-v5-compass",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "Как первое лицо влияет на повествование?",
+          "context": "На полке у отца лежал компас с треснувшим стеклом. Когда мне исполнилось двенадцать, отец предложил взять его на прогулку. Стрелка дрожала возле железной калитки, и я решил, что компас сломан. Отец не стал объяснять сразу. Он предложил отойти от калитки и сравнить показания. На открытой тропе стрелка успокоилась. С тех пор, прежде чем обвинить в ошибке вещь, я стараюсь посмотреть, что находится рядом.",
+          "contextId": "text-v5-compass",
+          "answers": [
+            "Позволяет проследить, как рассказчик меняет своё мнение.",
+            "Сообщает обо всех мыслях отца.",
+            "Превращает рассказ в инструкцию к компасу.",
+            "Оставляет читателю только внешний вид предметов."
+          ],
+          "correctIndex": 0,
+          "explanation": "Читатель узнаёт сначала предположение героя, а затем его вывод от первого лица.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Тяжёлая стрелка — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/03_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F-%D0%BB%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7.-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: Позволяет проследить, как рассказчик меняет своё мнение.. Обоснование по тексту: Читатель узнаёт сначала предположение героя, а затем его вывод от первого лица."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Тяжёлая стрелка",
+          "learningObjective": "Анализировать композицию, детали и образы художественного фрагмента.",
+          "officialSection": "08 · Чтение"
+        },
+        {
+          "id": "russian-literature-compass-05",
+          "subjectId": "russian-literature",
+          "topicId": "text-v5-compass",
+          "difficulty": "hard",
+          "questionType": "context-single-choice",
+          "language": "ru",
+          "prompt": "Как последнее предложение расширяет смысл эпизода с компасом?",
+          "context": "На полке у отца лежал компас с треснувшим стеклом. Когда мне исполнилось двенадцать, отец предложил взять его на прогулку. Стрелка дрожала возле железной калитки, и я решил, что компас сломан. Отец не стал объяснять сразу. Он предложил отойти от калитки и сравнить показания. На открытой тропе стрелка успокоилась. С тех пор, прежде чем обвинить в ошибке вещь, я стараюсь посмотреть, что находится рядом.",
+          "contextId": "text-v5-compass",
+          "answers": [
+            "Рассказчик делает вывод, что все старые приборы одинаково точны.",
+            "Частный случай становится правилом: прежде чем судить об ошибке, стоит проверить обстоятельства.",
+            "Неисправность стекла начинает объяснять все поступки отца.",
+            "Рассказчик утверждает, что в походах нельзя пользоваться компасом."
+          ],
+          "correctIndex": 1,
+          "explanation": "Финал переносит урок прогулки на другие ситуации, в которых причина ошибки может быть внешней.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Тяжёлая стрелка — авторский текст к заданию. Ссылка ведёт на спецификацию НЦТ для раздела «Чтение».",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/03_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F-%D0%BB%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0-%D1%81-%D0%BD%D0%B5%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%BC-%D1%8F%D0%B7.-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ответ: Частный случай становится правилом: прежде чем судить об ошибке, стоит проверить обстоятельства.. Обоснование по тексту: Финал переносит урок прогулки на другие ситуации, в которых причина ошибки может быть внешней."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Тяжёлая стрелка",
+          "learningObjective": "Анализировать композицию, детали и образы художественного фрагмента.",
+          "officialSection": "08 · Чтение"
+        }
+      ]
     }
   ]
 }

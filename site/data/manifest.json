@@ -1683,7 +1683,7 @@
       "name": "Орыс әдебиеті",
       "icon": "Л",
       "mandatory": false,
-      "questionCount": 83,
+      "questionCount": 103,
       "approvedQuestionCount": 0,
       "file": "./questions/russian-literature.json",
       "topics": [
@@ -1790,6 +1790,26 @@
         {
           "id": "text-v4-parcel",
           "title": "Обратный адрес",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-gloves",
+          "title": "Варежки на крючке",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-chalkline",
+          "title": "Белая черта",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-brush",
+          "title": "Кисть для двоих",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-compass",
+          "title": "Тяжёлая стрелка",
           "questionCount": 5
         }
       ],
