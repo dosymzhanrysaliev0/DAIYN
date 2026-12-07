@@ -265,7 +265,7 @@ test("all manifest question banks validate and preserve their real review status
       }
     }
   }
-  assert.equal(count, 1110);
+  assert.equal(count, 1130);
   assert.equal(drafts, 50);
   assert.equal(sourceVerified, 1060);
   const mathQuestions = mathBank.topics.flatMap((topic) => topic.questions);
