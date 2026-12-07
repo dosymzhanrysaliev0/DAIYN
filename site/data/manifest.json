@@ -1423,7 +1423,7 @@
       "name": "Қазақ әдебиеті",
       "icon": "Ә",
       "mandatory": false,
-      "questionCount": 83,
+      "questionCount": 103,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakh-literature.json",
       "topics": [
@@ -1510,6 +1510,26 @@
         {
           "id": "text-v4-stage",
           "title": "Екінші орындық",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-apricot",
+          "title": "Өрік ағашы",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-cup",
+          "title": "Сынық кесе",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-snowbird",
+          "title": "Қардағы із",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-name",
+          "title": "Есімі жазылмаған сурет",
           "questionCount": 5
         }
       ],

@@ -3225,6 +3225,810 @@
           "officialSection": "Көркем шығарма үзіндісімен жұмыс"
         }
       ]
+    },
+    {
+      "id": "text-v5-apricot",
+      "title": "Өрік ағашы",
+      "questions": [
+        {
+          "id": "kazakh-literature-apricot-01",
+          "subjectId": "kazakh-literature",
+          "topicId": "text-v5-apricot",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Биыл өріктің неше бұтағы гүлдеді?",
+          "context": "Әжем ауладағы өрікті кесуге асықпады. Биыл оның бір бұтағы ғана гүлдеген еді. Мен жеміс аз болатынын айтып, орнына көшет егуді ұсындым. Әжем сол бұтақтың түбіне орындық әкелді. Кешке көрші балалар орындыққа отырып, араның гүл арасында жүргенін тамашалады. Келесі күні мен көшетті өріктің орнына емес, ауланың бос бұрышына отырғыздым.",
+          "contextId": "text-v5-apricot",
+          "answers": [
+            "Екі бұтағы",
+            "Үш бұтағы",
+            "Бір бұтағы",
+            "Бірде-бір бұтағы"
+          ],
+          "correctIndex": 2,
+          "explanation": "Үзіндіде тек бір бұтақтың гүлдегені айтылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Өрік ағашы — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Бір бұтағы. Мәтінге сүйенген негіздеме: Үзіндіде тек бір бұтақтың гүлдегені айтылады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Өрік ағашы",
+          "learningObjective": "Көркем үзіндінің тілін, кейіпкерін және композициясын мәтінге сүйеніп талдау.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-apricot-02",
+          "subjectId": "kazakh-literature",
+          "topicId": "text-v5-apricot",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Әжесі бұтақ түбіне не әкелді?",
+          "context": "Әжем ауладағы өрікті кесуге асықпады. Биыл оның бір бұтағы ғана гүлдеген еді. Мен жеміс аз болатынын айтып, орнына көшет егуді ұсындым. Әжем сол бұтақтың түбіне орындық әкелді. Кешке көрші балалар орындыққа отырып, араның гүл арасында жүргенін тамашалады. Келесі күні мен көшетті өріктің орнына емес, ауланың бос бұрышына отырғыздым.",
+          "contextId": "text-v5-apricot",
+          "answers": [
+            "Көшет",
+            "Саты",
+            "Су құйғыш",
+            "Орындық"
+          ],
+          "correctIndex": 3,
+          "explanation": "Әжесі гүлдеген бұтақтың түбіне орындық қойды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Өрік ағашы — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Орындық. Мәтінге сүйенген негіздеме: Әжесі гүлдеген бұтақтың түбіне орындық қойды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Өрік ағашы",
+          "learningObjective": "Көркем үзіндінің тілін, кейіпкерін және композициясын мәтінге сүйеніп талдау.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-apricot-03",
+          "subjectId": "kazakh-literature",
+          "topicId": "text-v5-apricot",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Балалардың көрінісі ағаштың қандай пайдасын аңғартады?",
+          "context": "Әжем ауладағы өрікті кесуге асықпады. Биыл оның бір бұтағы ғана гүлдеген еді. Мен жеміс аз болатынын айтып, орнына көшет егуді ұсындым. Әжем сол бұтақтың түбіне орындық әкелді. Кешке көрші балалар орындыққа отырып, араның гүл арасында жүргенін тамашалады. Келесі күні мен көшетті өріктің орнына емес, ауланың бос бұрышына отырғыздым.",
+          "contextId": "text-v5-apricot",
+          "answers": [
+            "Ағаш жемістен бөлек, тіршілікті бақылауға мүмкіндік береді.",
+            "Ағаш сол күні мол жеміс бергенін көрсетеді.",
+            "Ағаштың барлық бұтағы қурағанын дәлелдейді.",
+            "Ағашқа орындық қоюға болмайтынын көрсетеді."
+          ],
+          "correctIndex": 0,
+          "explanation": "Балалар гүлге келген араны тамашалады. Ағаштың мәні жеміс санымен шектелмейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Өрік ағашы — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Ағаш жемістен бөлек, тіршілікті бақылауға мүмкіндік береді.. Мәтінге сүйенген негіздеме: Балалар гүлге келген араны тамашалады. Ағаштың мәні жеміс санымен шектелмейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Өрік ағашы",
+          "learningObjective": "Көркем үзіндінің тілін, кейіпкерін және композициясын мәтінге сүйеніп талдау.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-apricot-04",
+          "subjectId": "kazakh-literature",
+          "topicId": "text-v5-apricot",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Оқиға кімнің атынан баяндалады?",
+          "context": "Әжем ауладағы өрікті кесуге асықпады. Биыл оның бір бұтағы ғана гүлдеген еді. Мен жеміс аз болатынын айтып, орнына көшет егуді ұсындым. Әжем сол бұтақтың түбіне орындық әкелді. Кешке көрші балалар орындыққа отырып, араның гүл арасында жүргенін тамашалады. Келесі күні мен көшетті өріктің орнына емес, ауланың бос бұрышына отырғыздым.",
+          "contextId": "text-v5-apricot",
+          "answers": [
+            "Көрші балалардың атынан",
+            "Әжесіне ұсыныс айтқан баланың атынан",
+            "Әжесінің атынан",
+            "Аулаға келген бағбанның атынан"
+          ],
+          "correctIndex": 1,
+          "explanation": "Баяндаушы әжесіне айтқан ұсынысын және өзінің кейінгі әрекетін бірінші жақта береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Өрік ағашы — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Әжесіне ұсыныс айтқан баланың атынан. Мәтінге сүйенген негіздеме: Баяндаушы әжесіне айтқан ұсынысын және өзінің кейінгі әрекетін бірінші жақта береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Өрік ағашы",
+          "learningObjective": "Көркем үзіндінің тілін, кейіпкерін және композициясын мәтінге сүйеніп талдау.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-apricot-05",
+          "subjectId": "kazakh-literature",
+          "topicId": "text-v5-apricot",
+          "difficulty": "hard",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Көшеттің бос бұрышқа отырғызылуы қандай шешімді бейнелейді?",
+          "context": "Әжем ауладағы өрікті кесуге асықпады. Биыл оның бір бұтағы ғана гүлдеген еді. Мен жеміс аз болатынын айтып, орнына көшет егуді ұсындым. Әжем сол бұтақтың түбіне орындық әкелді. Кешке көрші балалар орындыққа отырып, араның гүл арасында жүргенін тамашалады. Келесі күні мен көшетті өріктің орнына емес, ауланың бос бұрышына отырғыздым.",
+          "contextId": "text-v5-apricot",
+          "answers": [
+            "Әжесінің орындық қоюына қарсылық білдіруді",
+            "Ескі ағашты кесу туралы шешімнің орындалуын",
+            "Ескі ағашты сақтай отырып, жаңасына орын табуды",
+            "Ауланы ағашсыз қалдыруды"
+          ],
+          "correctIndex": 2,
+          "explanation": "Бастапқы ұсыныс өрікті алмастыру еді. Соңғы әрекет екеуіне де орын қалдырады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Өрік ағашы — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Ескі ағашты сақтай отырып, жаңасына орын табуды. Мәтінге сүйенген негіздеме: Бастапқы ұсыныс өрікті алмастыру еді. Соңғы әрекет екеуіне де орын қалдырады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Өрік ағашы",
+          "learningObjective": "Көркем үзіндінің тілін, кейіпкерін және композициясын мәтінге сүйеніп талдау.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        }
+      ]
+    },
+    {
+      "id": "text-v5-cup",
+      "title": "Сынық кесе",
+      "questions": [
+        {
+          "id": "kazakh-literature-cup-01",
+          "subjectId": "kazakh-literature",
+          "topicId": "text-v5-cup",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Жандос қандай бұйым жасады?",
+          "context": "Жандос көрмеге өзі жасаған саз кесені әкелді. Жиегі кетілгенін көріп, оны көрпенің астына жасырып қойды. Шебер үстелге өзінің алғашқы бұйымын қойды: бір жағы қисық кішкене құмыра. Ол қателескен жерін саусағымен көрсетіп, келесі құмырада сазды қалай түзегенін түсіндірді. Жандос кесесін қайта шығарып, қасына «Жиегін қалыптан ерте алдым» деп жазды.",
+          "contextId": "text-v5-cup",
+          "answers": [
+            "Ағаш табақ",
+            "Шағын құмыра",
+            "Шыны бөтелке",
+            "Саз кесе"
+          ],
+          "correctIndex": 3,
+          "explanation": "Алғашқы сөйлем Жандостың саз кесе әкелгенін айтады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Сынық кесе — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Саз кесе. Мәтінге сүйенген негіздеме: Алғашқы сөйлем Жандостың саз кесе әкелгенін айтады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Сынық кесе",
+          "learningObjective": "Көркем үзіндінің тілін, кейіпкерін және композициясын мәтінге сүйеніп талдау.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-cup-02",
+          "subjectId": "kazakh-literature",
+          "topicId": "text-v5-cup",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Кесе бастапқыда қайда жасырылды?",
+          "context": "Жандос көрмеге өзі жасаған саз кесені әкелді. Жиегі кетілгенін көріп, оны көрпенің астына жасырып қойды. Шебер үстелге өзінің алғашқы бұйымын қойды: бір жағы қисық кішкене құмыра. Ол қателескен жерін саусағымен көрсетіп, келесі құмырада сазды қалай түзегенін түсіндірді. Жандос кесесін қайта шығарып, қасына «Жиегін қалыптан ерте алдым» деп жазды.",
+          "contextId": "text-v5-cup",
+          "answers": [
+            "Көрпенің астына",
+            "Үстелдің үстіне",
+            "Сөренің ішіне",
+            "Терезе алдына"
+          ],
+          "correctIndex": 0,
+          "explanation": "Жандос кесені көрпенің астына қойды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Сынық кесе — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Көрпенің астына. Мәтінге сүйенген негіздеме: Жандос кесені көрпенің астына қойды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Сынық кесе",
+          "learningObjective": "Көркем үзіндінің тілін, кейіпкерін және композициясын мәтінге сүйеніп талдау.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-cup-03",
+          "subjectId": "kazakh-literature",
+          "topicId": "text-v5-cup",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Шебер үстелге қандай бұйым қойды?",
+          "context": "Жандос көрмеге өзі жасаған саз кесені әкелді. Жиегі кетілгенін көріп, оны көрпенің астына жасырып қойды. Шебер үстелге өзінің алғашқы бұйымын қойды: бір жағы қисық кішкене құмыра. Ол қателескен жерін саусағымен көрсетіп, келесі құмырада сазды қалай түзегенін түсіндірді. Жандос кесесін қайта шығарып, қасына «Жиегін қалыптан ерте алдым» деп жазды.",
+          "contextId": "text-v5-cup",
+          "answers": [
+            "Жандостың кесесін",
+            "Өзінің алғашқы құмырасын",
+            "Жаңа қалыпты",
+            "Саз салынған шелекті"
+          ],
+          "correctIndex": 1,
+          "explanation": "Шебер өзінің қисықтау алғашқы құмырасын көрсетті.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Сынық кесе — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Өзінің алғашқы құмырасын. Мәтінге сүйенген негіздеме: Шебер өзінің қисықтау алғашқы құмырасын көрсетті."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Сынық кесе",
+          "learningObjective": "Көркем үзіндінің тілін, кейіпкерін және композициясын мәтінге сүйеніп талдау.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-cup-04",
+          "subjectId": "kazakh-literature",
+          "topicId": "text-v5-cup",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Шебердің өз қатесін көрсетуі Жандостың әрекетіне қалай әсер етті?",
+          "context": "Жандос көрмеге өзі жасаған саз кесені әкелді. Жиегі кетілгенін көріп, оны көрпенің астына жасырып қойды. Шебер үстелге өзінің алғашқы бұйымын қойды: бір жағы қисық кішкене құмыра. Ол қателескен жерін саусағымен көрсетіп, келесі құмырада сазды қалай түзегенін түсіндірді. Жандос кесесін қайта шығарып, қасына «Жиегін қалыптан ерте алдым» деп жазды.",
+          "contextId": "text-v5-cup",
+          "answers": [
+            "Ол кесесін жасырып, көрмеден кетті.",
+            "Ол кесесін шебердің бұйымына ауыстырды.",
+            "Ол кесесін көрсетіп, кемшіліктің себебін жазды.",
+            "Ол кесесін мінсіз деп таныстырды."
+          ],
+          "correctIndex": 2,
+          "explanation": "Шебердің үлгісінен кейін Жандос бұрын жасырып қойған бұйымын шығарып, жұмыс барысын түсіндірді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Сынық кесе — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Ол кесесін көрсетіп, кемшіліктің себебін жазды.. Мәтінге сүйенген негіздеме: Шебердің үлгісінен кейін Жандос бұрын жасырып қойған бұйымын шығарып, жұмыс барысын түсіндірді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Сынық кесе",
+          "learningObjective": "Көркем үзіндінің тілін, кейіпкерін және композициясын мәтінге сүйеніп талдау.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-cup-05",
+          "subjectId": "kazakh-literature",
+          "topicId": "text-v5-cup",
+          "difficulty": "hard",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Үзіндідегі екі бұйым қандай ортақ ойды ашады?",
+          "context": "Жандос көрмеге өзі жасаған саз кесені әкелді. Жиегі кетілгенін көріп, оны көрпенің астына жасырып қойды. Шебер үстелге өзінің алғашқы бұйымын қойды: бір жағы қисық кішкене құмыра. Ол қателескен жерін саусағымен көрсетіп, келесі құмырада сазды қалай түзегенін түсіндірді. Жандос кесесін қайта шығарып, қасына «Жиегін қалыптан ерте алдым» деп жазды.",
+          "contextId": "text-v5-cup",
+          "answers": [
+            "Көрмеге тек мінсіз бұйым қойылуы керек.",
+            "Бұйымның бағасын тек оның жасы анықтайды.",
+            "Алғашқы бұйымды сақтауға еш себеп жоқ.",
+            "Кемшілікті ашық талдау шеберлікке үйренуге көмектеседі."
+          ],
+          "correctIndex": 3,
+          "explanation": "Шебер мен оқушы кемшіліктерін жасырудың орнына олардың пайда болуын түсіндіреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Сынық кесе — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Кемшілікті ашық талдау шеберлікке үйренуге көмектеседі.. Мәтінге сүйенген негіздеме: Шебер мен оқушы кемшіліктерін жасырудың орнына олардың пайда болуын түсіндіреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Сынық кесе",
+          "learningObjective": "Көркем үзіндінің тілін, кейіпкерін және композициясын мәтінге сүйеніп талдау.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        }
+      ]
+    },
+    {
+      "id": "text-v5-snowbird",
+      "title": "Қардағы із",
+      "questions": [
+        {
+          "id": "kazakh-literature-snowbird-01",
+          "subjectId": "kazakh-literature",
+          "topicId": "text-v5-snowbird",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Ауланы ақ түске бөлеген не?",
+          "context": "Түнгі қар ауланы ақ қағаз қылды,\nТаңғы құс үстіне таңба қалдырды.\nМен күрек ұстап шықтым да тоқтадым:\nІздер қақпаға емес, жемге бұрылды.\nСоқпақты ашып, бір бұрышын қалдырдым,\nКүн шыққанша құстың жазуы оқылды.",
+          "contextId": "text-v5-snowbird",
+          "answers": [
+            "Түнгі қар",
+            "Таңғы жаңбыр",
+            "Ауладағы ақ гүл",
+            "Қақпадағы қағаз"
+          ],
+          "correctIndex": 0,
+          "explanation": "Бірінші жол ауланы түнде қар басқанын білдіреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қардағы із — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Түнгі қар. Мәтінге сүйенген негіздеме: Бірінші жол ауланы түнде қар басқанын білдіреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Қардағы із",
+          "learningObjective": "Көркем үзіндінің тілін, кейіпкерін және композициясын мәтінге сүйеніп талдау.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-snowbird-02",
+          "subjectId": "kazakh-literature",
+          "topicId": "text-v5-snowbird",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Іздер қай жаққа бұрылды?",
+          "context": "Түнгі қар ауланы ақ қағаз қылды,\nТаңғы құс үстіне таңба қалдырды.\nМен күрек ұстап шықтым да тоқтадым:\nІздер қақпаға емес, жемге бұрылды.\nСоқпақты ашып, бір бұрышын қалдырдым,\nКүн шыққанша құстың жазуы оқылды.",
+          "contextId": "text-v5-snowbird",
+          "answers": [
+            "Қақпаға қарай",
+            "Жемге қарай",
+            "Үйге қарай",
+            "Жолға қарай"
+          ],
+          "correctIndex": 1,
+          "explanation": "Төртінші жол іздердің жемге бұрылғанын көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қардағы із — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Жемге қарай. Мәтінге сүйенген негіздеме: Төртінші жол іздердің жемге бұрылғанын көрсетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Қардағы із",
+          "learningObjective": "Көркем үзіндінің тілін, кейіпкерін және композициясын мәтінге сүйеніп талдау.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-snowbird-03",
+          "subjectId": "kazakh-literature",
+          "topicId": "text-v5-snowbird",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Кейіпкер қолына не ұстап шықты?",
+          "context": "Түнгі қар ауланы ақ қағаз қылды,\nТаңғы құс үстіне таңба қалдырды.\nМен күрек ұстап шықтым да тоқтадым:\nІздер қақпаға емес, жемге бұрылды.\nСоқпақты ашып, бір бұрышын қалдырдым,\nКүн шыққанша құстың жазуы оқылды.",
+          "contextId": "text-v5-snowbird",
+          "answers": [
+            "Сыпырғыш",
+            "Дәптер",
+            "Күрек",
+            "Шелек"
+          ],
+          "correctIndex": 2,
+          "explanation": "Үшінші жолда оның қолындағы күрек аталады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қардағы із — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Күрек. Мәтінге сүйенген негіздеме: Үшінші жолда оның қолындағы күрек аталады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Қардағы із",
+          "learningObjective": "Көркем үзіндінің тілін, кейіпкерін және композициясын мәтінге сүйеніп талдау.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-snowbird-04",
+          "subjectId": "kazakh-literature",
+          "topicId": "text-v5-snowbird",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "«Құстың жазуы» қандай детальды бейнелейді?",
+          "context": "Түнгі қар ауланы ақ қағаз қылды,\nТаңғы құс үстіне таңба қалдырды.\nМен күрек ұстап шықтым да тоқтадым:\nІздер қақпаға емес, жемге бұрылды.\nСоқпақты ашып, бір бұрышын қалдырдым,\nКүн шыққанша құстың жазуы оқылды.",
+          "contextId": "text-v5-snowbird",
+          "answers": [
+            "Құстың әнін",
+            "Қағаздағы суретті",
+            "Қақпадағы жазуды",
+            "Қардағы құс іздерін"
+          ],
+          "correctIndex": 3,
+          "explanation": "Құстың жүріп өткен жолы қарда белгі қалдырған. Өлең оны жазуға балайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қардағы із — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Қардағы құс іздерін. Мәтінге сүйенген негіздеме: Құстың жүріп өткен жолы қарда белгі қалдырған. Өлең оны жазуға балайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Қардағы із",
+          "learningObjective": "Көркем үзіндінің тілін, кейіпкерін және композициясын мәтінге сүйеніп талдау.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-snowbird-05",
+          "subjectId": "kazakh-literature",
+          "topicId": "text-v5-snowbird",
+          "difficulty": "hard",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Күрекпен соқпақ ашып, бір бұрышты қалдырудың бейнелік мәні қандай?",
+          "context": "Түнгі қар ауланы ақ қағаз қылды,\nТаңғы құс үстіне таңба қалдырды.\nМен күрек ұстап шықтым да тоқтадым:\nІздер қақпаға емес, жемге бұрылды.\nСоқпақты ашып, бір бұрышын қалдырдым,\nКүн шыққанша құстың жазуы оқылды.",
+          "contextId": "text-v5-snowbird",
+          "answers": [
+            "Кейіпкер күнделікті жұмысты атқарып, табиғат қалдырған белгіні де сақтайды.",
+            "Кейіпкер құстың жемге жетуіне кедергі жасайды.",
+            "Кейіпкер барлық ізді өшіріп, ауланы тазаламай кетеді.",
+            "Кейіпкер қағазға құстың суретін тікелей түсіреді."
+          ],
+          "correctIndex": 0,
+          "explanation": "Соқпақ ашылды, ал тазаланбаған бөлік іздерді біраз уақыт көрінетін күйде қалдырды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қардағы із — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Кейіпкер күнделікті жұмысты атқарып, табиғат қалдырған белгіні де сақтайды.. Мәтінге сүйенген негіздеме: Соқпақ ашылды, ал тазаланбаған бөлік іздерді біраз уақыт көрінетін күйде қалдырды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Қардағы із",
+          "learningObjective": "Көркем үзіндінің тілін, кейіпкерін және композициясын мәтінге сүйеніп талдау.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        }
+      ]
+    },
+    {
+      "id": "text-v5-name",
+      "title": "Есімі жазылмаған сурет",
+      "questions": [
+        {
+          "id": "kazakh-literature-name-01",
+          "subjectId": "kazakh-literature",
+          "topicId": "text-v5-name",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Суреттің артында қандай дерек жазылған?",
+          "context": "Ауыл клубындағы ескі суреттерді қарап отырған Ермек шетте тұрған адамды танымады. Артқы бетінде «1928 жыл» деген жазу ғана бар. Ауылдасы суреттегі адамды өзінің атасына ұқсатты. Ермек суретті көрмеге ілгенде атының орнына «Әзірге анықталмаған» деп жазды. Ашылу күні бір әйел сол адамның қолындағы аспапты танып, оның ұстазынан сондай аспап қалғанын айтты. Ермек әйелден ұстазы туралы естелігін жазып беруін сұрады.",
+          "contextId": "text-v5-name",
+          "answers": [
+            "Адамның толық аты",
+            "Жылы",
+            "Клубтың мекенжайы",
+            "Аспаптың атауы"
+          ],
+          "correctIndex": 1,
+          "explanation": "Артқы бетте 1928 жыл ғана көрсетілген.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Есімі жазылмаған сурет — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Жылы. Мәтінге сүйенген негіздеме: Артқы бетте 1928 жыл ғана көрсетілген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Есімі жазылмаған сурет",
+          "learningObjective": "Көркем үзіндінің тілін, кейіпкерін және композициясын мәтінге сүйеніп талдау.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-name-02",
+          "subjectId": "kazakh-literature",
+          "topicId": "text-v5-name",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Әйел суреттегі қай детальды таныды?",
+          "context": "Ауыл клубындағы ескі суреттерді қарап отырған Ермек шетте тұрған адамды танымады. Артқы бетінде «1928 жыл» деген жазу ғана бар. Ауылдасы суреттегі адамды өзінің атасына ұқсатты. Ермек суретті көрмеге ілгенде атының орнына «Әзірге анықталмаған» деп жазды. Ашылу күні бір әйел сол адамның қолындағы аспапты танып, оның ұстазынан сондай аспап қалғанын айтты. Ермек әйелден ұстазы туралы естелігін жазып беруін сұрады.",
+          "contextId": "text-v5-name",
+          "answers": [
+            "Есіктің маңдайшасын",
+            "Адамның аяқ киімін",
+            "Адамның қолындағы аспапты",
+            "Клубтағы орындықты"
+          ],
+          "correctIndex": 2,
+          "explanation": "Әйел адамның қолындағы аспапты байқады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Есімі жазылмаған сурет — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Адамның қолындағы аспапты. Мәтінге сүйенген негіздеме: Әйел адамның қолындағы аспапты байқады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Есімі жазылмаған сурет",
+          "learningObjective": "Көркем үзіндінің тілін, кейіпкерін және композициясын мәтінге сүйеніп талдау.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-name-03",
+          "subjectId": "kazakh-literature",
+          "topicId": "text-v5-name",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Неге Ермек адамның есімін бірден жазбады?",
+          "context": "Ауыл клубындағы ескі суреттерді қарап отырған Ермек шетте тұрған адамды танымады. Артқы бетінде «1928 жыл» деген жазу ғана бар. Ауылдасы суреттегі адамды өзінің атасына ұқсатты. Ермек суретті көрмеге ілгенде атының орнына «Әзірге анықталмаған» деп жазды. Ашылу күні бір әйел сол адамның қолындағы аспапты танып, оның ұстазынан сондай аспап қалғанын айтты. Ермек әйелден ұстазы туралы естелігін жазып беруін сұрады.",
+          "contextId": "text-v5-name",
+          "answers": [
+            "Сурет көрмеге ілінген жоқ.",
+            "Суреттегі адамның есімі артқы бетте анық жазылған еді.",
+            "Ол суретке ешбір жазу қосуды қаламады.",
+            "Ұқсастық адамның кім екенін дәлелдеуге жеткіліксіз еді."
+          ],
+          "correctIndex": 3,
+          "explanation": "Ауылдасы тек ұқсастық айтты. Ермек оны анықталған есім ретінде ұсынбады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Есімі жазылмаған сурет — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Ұқсастық адамның кім екенін дәлелдеуге жеткіліксіз еді.. Мәтінге сүйенген негіздеме: Ауылдасы тек ұқсастық айтты. Ермек оны анықталған есім ретінде ұсынбады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Есімі жазылмаған сурет",
+          "learningObjective": "Көркем үзіндінің тілін, кейіпкерін және композициясын мәтінге сүйеніп талдау.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-name-04",
+          "subjectId": "kazakh-literature",
+          "topicId": "text-v5-name",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "«Әзірге анықталмаған» деген жазу оқиғаға қандай мүмкіндік береді?",
+          "context": "Ауыл клубындағы ескі суреттерді қарап отырған Ермек шетте тұрған адамды танымады. Артқы бетінде «1928 жыл» деген жазу ғана бар. Ауылдасы суреттегі адамды өзінің атасына ұқсатты. Ермек суретті көрмеге ілгенде атының орнына «Әзірге анықталмаған» деп жазды. Ашылу күні бір әйел сол адамның қолындағы аспапты танып, оның ұстазынан сондай аспап қалғанын айтты. Ермек әйелден ұстазы туралы естелігін жазып беруін сұрады.",
+          "contextId": "text-v5-name",
+          "answers": [
+            "Жаңа естеліктер арқылы ізденістің жалғасуына",
+            "Суреттегі адамның аты түпкілікті бекітілуіне",
+            "Көрменің толық жабылуына",
+            "Суреттің жылы өшірілуіне"
+          ],
+          "correctIndex": 0,
+          "explanation": "«Әзірге» қазіргі белгісіздікті білдіреді және кейін жаңа мәліметті қабылдауға мүмкіндік қалдырады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Есімі жазылмаған сурет — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Жаңа естеліктер арқылы ізденістің жалғасуына. Мәтінге сүйенген негіздеме: «Әзірге» қазіргі белгісіздікті білдіреді және кейін жаңа мәліметті қабылдауға мүмкіндік қалдырады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Есімі жазылмаған сурет",
+          "learningObjective": "Көркем үзіндінің тілін, кейіпкерін және композициясын мәтінге сүйеніп талдау.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-name-05",
+          "subjectId": "kazakh-literature",
+          "topicId": "text-v5-name",
+          "difficulty": "hard",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Соңғы әрекет шығармадағы ізденісті қалай өзгертеді?",
+          "context": "Ауыл клубындағы ескі суреттерді қарап отырған Ермек шетте тұрған адамды танымады. Артқы бетінде «1928 жыл» деген жазу ғана бар. Ауылдасы суреттегі адамды өзінің атасына ұқсатты. Ермек суретті көрмеге ілгенде атының орнына «Әзірге анықталмаған» деп жазды. Ашылу күні бір әйел сол адамның қолындағы аспапты танып, оның ұстазынан сондай аспап қалғанын айтты. Ермек әйелден ұстазы туралы естелігін жазып беруін сұрады.",
+          "contextId": "text-v5-name",
+          "answers": [
+            "Ермек әйелдің сөзінен адамды бірден танып, есімін жазып қояды.",
+            "Ермек болжамды дайын жауапқа айналдырмай, ықтимал жаңа деректі тіркейді.",
+            "Ермек суреттің жылын әйелдің айтқанымен ауыстырады.",
+            "Ермек аспапты таныған соң ізденісті тоқтатады."
+          ],
+          "correctIndex": 1,
+          "explanation": "Әйел аспапты ғана таныды. Ермек естелікті жинап, суреттегі адамның кім екенін зерттеуді жалғастырады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Есімі жазылмаған сурет — берілген авторлық мәтін. ҰТО сілтемесі тапсырма түрі мен тақырыптық сәйкестікке арналған.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жауап: Ермек болжамды дайын жауапқа айналдырмай, ықтимал жаңа деректі тіркейді.. Мәтінге сүйенген негіздеме: Әйел аспапты ғана таныды. Ермек естелікті жинап, суреттегі адамның кім екенін зерттеуді жалғастырады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Есімі жазылмаған сурет",
+          "learningObjective": "Көркем үзіндінің тілін, кейіпкерін және композициясын мәтінге сүйеніп талдау.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        }
+      ]
     }
   ]
 }
