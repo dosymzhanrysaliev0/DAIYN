@@ -2363,6 +2363,758 @@
           "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
         }
       ]
+    },
+    {
+      "id": "variant-four-section-5",
+      "title": "Экономикалық география. Геоэкономика",
+      "questions": [
+        {
+          "id": "geography-v4-01",
+          "subjectId": "geography",
+          "topicId": "variant-four-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Кестедегі электр энергиясын өндіру көлемінің бірлігі қандай?",
+          "answers": [
+            "ТВт",
+            "ТВт·сағ",
+            "Пайыз",
+            "Тонна"
+          ],
+          "correctIndex": 1,
+          "explanation": "ТВт·сағ энергияны өлшейді. ТВт қуатты өлшейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · Energy codebook, indicator definitions",
+            "url": "https://github.com/owid/energy-data/blob/f8de88a4f6f9cab44f1cf606047cbd6c4414042c/owid-energy-codebook.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "ТВт·сағ. ТВт·сағ энергияны өлшейді. ТВт қуатты өлшейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Өндіріс көлемінің бірлігі",
+          "learningObjective": "«Өндіріс көлемінің бірлігі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v4-02",
+          "subjectId": "geography",
+          "topicId": "variant-four-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Желден өндірілген электр үлесі» деген көрсеткіштің бөлімінде не тұрады?",
+          "answers": [
+            "Елдегі жалпы электр өндірісі",
+            "Елдегі барлық тұтынылған отын",
+            "Тек жаңартылатын электр өндірісі",
+            "Дүниежүзілік электр өндірісі"
+          ],
+          "correctIndex": 0,
+          "explanation": "Үлес — елде желден өндірілген электрдің сол елдегі бүкіл электр өндірісіне қатынасы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · Energy codebook, indicator definitions",
+            "url": "https://github.com/owid/energy-data/blob/f8de88a4f6f9cab44f1cf606047cbd6c4414042c/owid-energy-codebook.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Елдегі жалпы электр өндірісі. Үлес — елде желден өндірілген электрдің сол елдегі бүкіл электр өндірісіне қатынасы."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Үлес көрсеткішінің бөлімі",
+          "learningObjective": "«Үлес көрсеткішінің бөлімі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v4-03",
+          "subjectId": "geography",
+          "topicId": "variant-four-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2024 жылғы өндіріс: Қазақстан — 118,51, Норвегия — 157,11, Польша — 172,12 ТВт·сағ. Өндірісі ең жоғары елді таңда.",
+          "answers": [
+            "Қазақстан",
+            "Норвегия",
+            "Үшеуінде де бірдей",
+            "Польша"
+          ],
+          "correctIndex": 3,
+          "explanation": "Үш мәннің ең үлкені 172,12 ТВт·сағ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · Energy dataset, electricity indicators",
+            "url": "https://github.com/owid/energy-data/blob/f8de88a4f6f9cab44f1cf606047cbd6c4414042c/owid-energy-data.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Польша. Үш мәннің ең үлкені 172,12 ТВт·сағ."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Өндіріс көлемін реттеу",
+          "learningObjective": "«Өндіріс көлемін реттеу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v4-04",
+          "subjectId": "geography",
+          "topicId": "variant-four-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2024 жылы қазба отынынан өндірілген электр үлесі Қазақстанда 84,79%, Францияда 5,10%, Норвегияда 1,39% болды. Қай елде үлес ең аз?",
+          "answers": [
+            "Франция",
+            "Қазақстан",
+            "Норвегия",
+            "Үш елде бірдей"
+          ],
+          "correctIndex": 2,
+          "explanation": "1,39% берілген үшеуінің ішіндегі ең төмен мән.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · Energy dataset, electricity indicators",
+            "url": "https://github.com/owid/energy-data/blob/f8de88a4f6f9cab44f1cf606047cbd6c4414042c/owid-energy-data.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Норвегия. 1,39% берілген үшеуінің ішіндегі ең төмен мән."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Қазба отынының рөлі",
+          "learningObjective": "«Қазба отынының рөлі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v4-05",
+          "subjectId": "geography",
+          "topicId": "variant-four-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2024 жылы ядролық электрдің үлесі Францияда 67,72%, Германияда және Польшада 0% болды. Қай елде электрдің жартысынан көбі АЭС-те өндірілген?",
+          "answers": [
+            "Германия",
+            "Франция",
+            "Польша",
+            "Үшеуінде де"
+          ],
+          "correctIndex": 1,
+          "explanation": "67,72% — 50%-дан жоғары жалғыз мән.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · Energy dataset, electricity indicators",
+            "url": "https://github.com/owid/energy-data/blob/f8de88a4f6f9cab44f1cf606047cbd6c4414042c/owid-energy-data.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Франция. 67,72% — 50%-дан жоғары жалғыз мән."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Ядролық үлесті оқу",
+          "learningObjective": "«Ядролық үлесті оқу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v4-06",
+          "subjectId": "geography",
+          "topicId": "variant-four-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстанда электр өндірісі 2015 жылы 91,65, 2024 жылы 118,51 ТВт·сағ болды. Көлем қалай өзгерді?",
+          "answers": [
+            "26,86 ТВт·сағ өсті",
+            "26,86 ТВт·сағ кеміді",
+            "8,65 ТВт·сағ өсті",
+            "118,51 ТВт·сағ өсті"
+          ],
+          "correctIndex": 0,
+          "explanation": "Кейінгі көрсеткіштен бұрынғыны шегерсек, 118,51 − 91,65 = 26,86 ТВт·сағ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · Energy dataset, electricity indicators",
+            "url": "https://github.com/owid/energy-data/blob/f8de88a4f6f9cab44f1cf606047cbd6c4414042c/owid-energy-data.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "26,86 ТВт·сағ өсті. Кейінгі көрсеткіштен бұрынғыны шегерсек, 118,51 − 91,65 = 26,86 ТВт·сағ."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Екі жылдағы көлем",
+          "learningObjective": "«Екі жылдағы көлем» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v4-07",
+          "subjectId": "geography",
+          "topicId": "variant-four-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2024 жылы Германияда жел электрінің үлесі 28,55%, күн электрінің үлесі 14,95%. Қай тұжырым дұрыс?",
+          "answers": [
+            "Күн энергиясының үлесі жоғары.",
+            "Екеуінің үлесі тең.",
+            "Жел мен күннің жиынтық үлесі 14,95%.",
+            "Жел энергиясының үлесі жоғары."
+          ],
+          "correctIndex": 3,
+          "explanation": "28,55% шамасы 14,95%-дан үлкен.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · Energy dataset, electricity indicators",
+            "url": "https://github.com/owid/energy-data/blob/f8de88a4f6f9cab44f1cf606047cbd6c4414042c/owid-energy-data.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жел энергиясының үлесі жоғары.. 28,55% шамасы 14,95%-дан үлкен."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Жел мен күнді салыстыру",
+          "learningObjective": "«Жел мен күнді салыстыру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v4-08",
+          "subjectId": "geography",
+          "topicId": "variant-four-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2024 жылы Норвегияда су электрінің үлесі 88,82%, барлық жаңартылатын электр үлесі 98,61%. Қай түсінік дұрыс?",
+          "answers": [
+            "Бұл үлестер міндетті түрде 100%-ға қосылады.",
+            "Жаңартылатын электрдің бәрі желден алынған.",
+            "Су электрі жаңартылатын электрдің бір бөлігі.",
+            "Су электрі қазба отынына жатады."
+          ],
+          "correctIndex": 2,
+          "explanation": "Жаңартылатын электрге су электрімен қатар жел, күн және басқа көздер де кіреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · Energy dataset, electricity indicators",
+            "url": "https://github.com/owid/energy-data/blob/f8de88a4f6f9cab44f1cf606047cbd6c4414042c/owid-energy-data.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Су электрі жаңартылатын электрдің бір бөлігі.. Жаңартылатын электрге су электрімен қатар жел, күн және басқа көздер де кіреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Ортақ санаттың ішкі бөлігі",
+          "learningObjective": "«Ортақ санаттың ішкі бөлігі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v4-10",
+          "subjectId": "geography",
+          "topicId": "variant-four-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Польшада 2024 жылы электрдің 68,85%-ы қазба отынынан, 31,15%-ы жаңартылатын көздерден алынды. Қай топтың үлесі басым?",
+          "answers": [
+            "Қазба отыны",
+            "Жаңартылатын көздер",
+            "Екеуі тең",
+            "Берілген сандардан анықталмайды"
+          ],
+          "correctIndex": 0,
+          "explanation": "68,85% мәні 31,15%-дан жоғары.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · Energy dataset, electricity indicators",
+            "url": "https://github.com/owid/energy-data/blob/f8de88a4f6f9cab44f1cf606047cbd6c4414042c/owid-energy-data.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қазба отыны. 68,85% мәні 31,15%-дан жоғары."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Өндірістегі басым көз",
+          "learningObjective": "«Өндірістегі басым көз» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v4-11",
+          "subjectId": "geography",
+          "topicId": "variant-four-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Польшада жаңартылатын электр үлесі 2015 жылы 13,81%, 2024 жылы 31,15%. Айырмасы қандай?",
+          "answers": [
+            "17,34 ТВт·сағ",
+            "44,96 пайыздық тармақ",
+            "31,15 пайыздық тармақ",
+            "17,34 пайыздық тармақ"
+          ],
+          "correctIndex": 3,
+          "explanation": "Екі үлестің айырмасы 31,15 − 13,81 = 17,34 пайыздық тармақ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · Energy dataset, electricity indicators",
+            "url": "https://github.com/owid/energy-data/blob/f8de88a4f6f9cab44f1cf606047cbd6c4414042c/owid-energy-data.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "17,34 пайыздық тармақ. Екі үлестің айырмасы 31,15 − 13,81 = 17,34 пайыздық тармақ."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Пайыздық тармақ",
+          "learningObjective": "«Пайыздық тармақ» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v4-12",
+          "subjectId": "geography",
+          "topicId": "variant-four-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстанда 2024 жылы желдің үлесі 4,14%, күннің үлесі 1,58%. Екеуінің жиынтық үлесі шамамен қандай?",
+          "answers": [
+            "2,56%",
+            "7,30%",
+            "5,72%",
+            "4,14%"
+          ],
+          "correctIndex": 2,
+          "explanation": "Жел мен күн жеке санаттар. 4,14 + 1,58 = 5,72.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · Energy dataset, electricity indicators",
+            "url": "https://github.com/owid/energy-data/blob/f8de88a4f6f9cab44f1cf606047cbd6c4414042c/owid-energy-data.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "5,72%. Жел мен күн жеке санаттар. 4,14 + 1,58 = 5,72."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Екі көздің жиынтық үлесі",
+          "learningObjective": "«Екі көздің жиынтық үлесі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v4-13",
+          "subjectId": "geography",
+          "topicId": "variant-four-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Францияда 2024 жылы 561,78 ТВт·сағ электр өндірілді. Ядролық үлес 67,72% болса, АЭС-терде шамамен қанша электр өндірілген?",
+          "answers": [
+            "56 ТВт·сағ",
+            "380 ТВт·сағ",
+            "181 ТВт·сағ",
+            "562 ТВт·сағ"
+          ],
+          "correctIndex": 1,
+          "explanation": "561,78 × 0,6772 ≈ 380,44 ТВт·сағ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · Energy dataset, electricity indicators",
+            "url": "https://github.com/owid/energy-data/blob/f8de88a4f6f9cab44f1cf606047cbd6c4414042c/owid-energy-data.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "380 ТВт·сағ. 561,78 × 0,6772 ≈ 380,44 ТВт·сағ."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Үлестен көлемді табу",
+          "learningObjective": "«Үлестен көлемді табу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v4-14",
+          "subjectId": "geography",
+          "topicId": "variant-four-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Германияда 2015–2024 жж. жалпы өндіріс 639,17-ден 495,99 ТВт·сағ-қа өзгерді, жаңартылатын үлес 29,44%-дан 58,64%-ға өзгерді. Қай тұжырым дерекке сай?",
+          "answers": [
+            "Жалпы өндіріс азайды, жаңартылатын үлес өсті.",
+            "Екі көрсеткіш те өсті.",
+            "Екі көрсеткіш те азайды.",
+            "Жалпы өндіріс өсті, жаңартылатын үлес азайды."
+          ],
+          "correctIndex": 0,
+          "explanation": "Өндіріс көлемінің кейінгі мәні төмен, ал жаңартылатын үлестің кейінгі мәні жоғары.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · Energy dataset, electricity indicators",
+            "url": "https://github.com/owid/energy-data/blob/f8de88a4f6f9cab44f1cf606047cbd6c4414042c/owid-energy-data.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жалпы өндіріс азайды, жаңартылатын үлес өсті.. Өндіріс көлемінің кейінгі мәні төмен, ал жаңартылатын үлестің кейінгі мәні жоғары."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Көлем азайғанда үлестің өзгеруі",
+          "learningObjective": "«Көлем азайғанда үлестің өзгеруі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v4-16",
+          "subjectId": "geography",
+          "topicId": "variant-four-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстанда электр өндірісі 91,65-тен 118,51 ТВт·сағ-қа өсті. 2015 жылмен салыстырғандағы 2024 жылғы өсім шамамен қанша?",
+          "answers": [
+            "22,7%",
+            "26,86%",
+            "29,3%",
+            "129,3%"
+          ],
+          "correctIndex": 2,
+          "explanation": "Өсімді бастапқы мәнге бөліп, пайызға айналдырамыз: 26,86/91,65 × 100 ≈ 29,3%.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · Energy dataset, electricity indicators",
+            "url": "https://github.com/owid/energy-data/blob/f8de88a4f6f9cab44f1cf606047cbd6c4414042c/owid-energy-data.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "29,3%. Өсімді бастапқы мәнге бөліп, пайызға айналдырамыз: 26,86/91,65 × 100 ≈ 29,3%."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Өсу қарқыны",
+          "learningObjective": "«Өсу қарқыны» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v4-17",
+          "subjectId": "geography",
+          "topicId": "variant-four-section-5",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2024 жылы Франция 561,78 ТВт·сағ өндірді, жаңартылатын үлесі 27,18%. Норвегия 157,11 ТВт·сағ өндірді, жаңартылатын үлесі 98,61%. Қай елдің жаңартылатын электр өндірісі көбірек және айырма шамамен қанша?",
+          "answers": [
+            "Францияныкі 2,2 ТВт·сағ артық",
+            "Норвегияныкі 2,2 ТВт·сағ артық",
+            "Норвегияныкі 71,4 ТВт·сағ артық",
+            "Екі елдікі шамамен 100 ТВт·сағ"
+          ],
+          "correctIndex": 1,
+          "explanation": "Францияда 561,78 × 0,2718 ≈ 152,69, Норвегияда 157,11 × 0,9861 ≈ 154,93 ТВт·сағ. Айырма шамамен 2,24 ТВт·сағ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · Energy dataset, electricity indicators",
+            "url": "https://github.com/owid/energy-data/blob/f8de88a4f6f9cab44f1cf606047cbd6c4414042c/owid-energy-data.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Норвегияныкі 2,2 ТВт·сағ артық. Францияда 561,78 × 0,2718 ≈ 152,69, Норвегияда 157,11 × 0,9861 ≈ 154,93 ТВт·сағ. Айырма шамамен 2,24 ТВт·сағ."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Үлес пен абсолют көлем",
+          "learningObjective": "«Үлес пен абсолют көлем» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v4-18",
+          "subjectId": "geography",
+          "topicId": "variant-four-section-5",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2024 жылы Қазақстан 118,51 ТВт·сағ өндіреді, қазба отыны үлесі 84,79%. Польшада тиісті мәндер 172,12 ТВт·сағ және 68,85%. Екі елдің өндірісін қосқанда қазба отынының үлесі шамамен қандай?",
+          "answers": [
+            "75,3%",
+            "76,8%",
+            "68,9%",
+            "84,8%"
+          ],
+          "correctIndex": 0,
+          "explanation": "Жиынтық қазба өндірісі ≈ 118,51 × 0,8479 + 172,12 × 0,6885. Оны 290,63 ТВт·сағ жиынтығына бөлеміз.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · Energy dataset, electricity indicators",
+            "url": "https://github.com/owid/energy-data/blob/f8de88a4f6f9cab44f1cf606047cbd6c4414042c/owid-energy-data.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "75,3%. Жиынтық қазба өндірісі ≈ 118,51 × 0,8479 + 172,12 × 0,6885. Оны 290,63 ТВт·сағ жиынтығына бөлеміз."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Өлшенген орташа үлес",
+          "learningObjective": "«Өлшенген орташа үлес» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v4-19",
+          "subjectId": "geography",
+          "topicId": "variant-four-section-5",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстанда су электрінің үлесі 10,12%-дан 9,49%-ға кеміді, жалпы өндіріс 91,65-тен 118,51 ТВт·сағ-қа өсті. Су электрінің өндірілген көлемі қалай өзгерді?",
+          "answers": [
+            "Шамамен 11,2-ден 9,3 ТВт·сағ-қа кеміді.",
+            "10,12 ТВт·сағ деңгейінде қалды.",
+            "Шамамен 0,63 ТВт·сағ кеміді.",
+            "Шамамен 9,3-тен 11,2 ТВт·сағ-қа өсті."
+          ],
+          "correctIndex": 3,
+          "explanation": "Әр жылдың үлесін сол жылдың көлеміне көбейтеміз. 91,65 × 0,1012 ≈ 9,3, ал 118,51 × 0,0949 ≈ 11,2 ТВт·сағ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · Energy dataset, electricity indicators",
+            "url": "https://github.com/owid/energy-data/blob/f8de88a4f6f9cab44f1cf606047cbd6c4414042c/owid-energy-data.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Шамамен 9,3-тен 11,2 ТВт·сағ-қа өсті.. Әр жылдың үлесін сол жылдың көлеміне көбейтеміз. 91,65 × 0,1012 ≈ 9,3, ал 118,51 × 0,0949 ≈ 11,2 ТВт·сағ."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Үлес кемігенде көлемді бағалау",
+          "learningObjective": "«Үлес кемігенде көлемді бағалау» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        }
+      ]
+    },
+    {
+      "id": "variant-four-section-1",
+      "title": "Географиялық зерттеу әдістері",
+      "questions": [
+        {
+          "id": "geography-v4-09",
+          "subjectId": "geography",
+          "topicId": "variant-four-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Электр өндірісі көлемі әртүрлі елдердің энергия көздерінің құрылымын қай көрсеткішпен салыстырған ыңғайлы?",
+          "answers": [
+            "Елдің жалпы жер ауданымен",
+            "Әр көздің жалпы өндірістегі пайыздық үлесімен",
+            "Электр станцияларының атауларымен",
+            "Ел атауындағы әріп санымен"
+          ],
+          "correctIndex": 1,
+          "explanation": "Пайыз әр елдің өз өндіріс көлеміне қатысты үлесті береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · Energy codebook, indicator definitions",
+            "url": "https://github.com/owid/energy-data/blob/f8de88a4f6f9cab44f1cf606047cbd6c4414042c/owid-energy-codebook.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Әр көздің жалпы өндірістегі пайыздық үлесімен. Пайыз әр елдің өз өндіріс көлеміне қатысты үлесті береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Салыстырмалы үлесті пайдалану",
+          "learningObjective": "«Салыстырмалы үлесті пайдалану» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Географиялық зерттеу әдістері"
+        },
+        {
+          "id": "geography-v4-15",
+          "subjectId": "geography",
+          "topicId": "variant-four-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Электр өндірісі туралы кесте елдің электрді қанша тұтынғанын неге тікелей көрсетпейді?",
+          "answers": [
+            "ТВт·сағ тек станцияның қуатын көрсетеді.",
+            "Елдегі электрдің барлық түрі өндіріле сала экспортталады.",
+            "Тұтыну көлемі әрқашан жаңартылатын үлеске тең.",
+            "Өндіріс пен тұтыну бөлек көрсеткіштер, оған қоса ел электр импорттап не экспорттай алады."
+          ],
+          "correctIndex": 3,
+          "explanation": "Кесте ел ішінде өндірілген энергияны көрсетеді. Сыртқы ағындар тұтынудың өндірістен айырмашылық жасауына мүмкіндік береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · Energy codebook, indicator definitions",
+            "url": "https://github.com/owid/energy-data/blob/f8de88a4f6f9cab44f1cf606047cbd6c4414042c/owid-energy-codebook.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Өндіріс пен тұтыну бөлек көрсеткіштер, оған қоса ел электр импорттап не экспорттай алады.. Кесте ел ішінде өндірілген энергияны көрсетеді. Сыртқы ағындар тұтынудың өндірістен айырмашылық жасауына мүмкіндік береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Өндіріс және тұтыну",
+          "learningObjective": "«Өндіріс және тұтыну» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Географиялық зерттеу әдістері"
+        },
+        {
+          "id": "geography-v4-20",
+          "subjectId": "geography",
+          "topicId": "variant-four-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Елде қазба отынының электр өндірісіндегі үлесі азайды. Абсолют CO₂ шығарындыларының азайғанын бағалау үшін тағы қандай дерек ең пайдалы?",
+          "answers": [
+            "Картадағы түстер және елтаңбаның сипаттамасы",
+            "Жаңартылатын энергия көздерінің атауы ғана",
+            "Әр отыннан өндірілген электр көлемі және сол отынның шығарындылар коэффициенті",
+            "Елдің теңіз деңгейінен биіктігі"
+          ],
+          "correctIndex": 2,
+          "explanation": "Үлес өндіріс көлемін білдірмейді. Шығарындыларды бағалау үшін электр көлемін әр отынға тән шығарындылар коэффициентімен байланыстыру керек.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · Energy codebook, indicator definitions",
+            "url": "https://github.com/owid/energy-data/blob/f8de88a4f6f9cab44f1cf606047cbd6c4414042c/owid-energy-codebook.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Әр отыннан өндірілген электр көлемі және сол отынның шығарындылар коэффициенті. Үлес өндіріс көлемін білдірмейді. Шығарындыларды бағалау үшін электр көлемін әр отынға тән шығарындылар коэффициентімен байланыстыру керек."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Шығарындылар туралы дерек шегі",
+          "learningObjective": "«Шығарындылар туралы дерек шегі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Географиялық зерттеу әдістері"
+        }
+      ]
     }
   ]
 }
