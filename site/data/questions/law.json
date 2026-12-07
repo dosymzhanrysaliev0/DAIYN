@@ -3891,6 +3891,752 @@
           "officialSection": "Халықаралық құқық"
         }
       ]
+    },
+    {
+      "id": "variant-six-section-3",
+      "title": "Жеке құқық",
+      "questions": [
+        {
+          "id": "law-v6-01",
+          "subjectId": "law",
+          "topicId": "variant-six-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Азаматтық кодекске сай азаматтың құқық қабілеттілігі қай сәттен басталады?",
+          "answers": [
+            "Алғашқы шартын жасағанда",
+            "Туған кезде",
+            "Мектепке барғанда",
+            "18 жасқа толғанда"
+          ],
+          "correctIndex": 1,
+          "explanation": "Азаматтық құқық қабілеттілігі туған сәттен басталып, адам қайтыс болғанда тоқтатылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әділет, ҚР Азаматтық кодексі (Жалпы бөлім), 13-бап, 2-тармақ",
+            "url": "https://old.adilet.zan.kz/kaz/docs/K940001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Азаматтық құқық қабілеттілігі туған сәттен басталып, адам қайтыс болғанда тоқтатылады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Құқық қабілеттілігінің басталуы",
+          "learningObjective": "Құқық қабілеттілігінің пайда болатын сәтін тану.",
+          "officialSection": "Жеке құқық"
+        },
+        {
+          "id": "law-v6-02",
+          "subjectId": "law",
+          "topicId": "variant-six-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ерекше жағдайларды есептемегенде, адамның толық азаматтық әрекет қабілеттілігі қай жаста пайда болады?",
+          "answers": [
+            "14 жаста",
+            "16 жаста",
+            "17 жаста",
+            "18 жаста"
+          ],
+          "correctIndex": 3,
+          "explanation": "17-бап бойынша жалпы ереже — толық азаматтық әрекет қабілеттілігі 18 жасқа толған кезде пайда болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әділет, ҚР Азаматтық кодексі (Жалпы бөлім), 17-бап, 1-тармақ",
+            "url": "https://old.adilet.zan.kz/kaz/docs/K940001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "17-бап бойынша жалпы ереже — толық азаматтық әрекет қабілеттілігі 18 жасқа толған кезде пайда болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Толық әрекет қабілеттілігі",
+          "learningObjective": "Кәмелетке толуға байланысты жалпы жас шегін ажырату.",
+          "officialSection": "Жеке құқық"
+        },
+        {
+          "id": "law-v6-03",
+          "subjectId": "law",
+          "topicId": "variant-six-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Оқшау мүлкі бар, міндеттемелері үшін сол мүлікпен жауап беретін және сотта өз атынан талапкер бола алатын ұйым қалай аталады?",
+          "answers": [
+            "Заңды тұлға",
+            "Жеке тұлға",
+            "Сенім білдіруші",
+            "Мүліктің керек-жарағы"
+          ],
+          "correctIndex": 0,
+          "explanation": "33-бапта осы сипаттар ұйымды заңды тұлға ретінде танудың белгілері ретінде көрсетілген.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әділет, ҚР Азаматтық кодексі (Жалпы бөлім), 33-бап, 1-тармақ",
+            "url": "https://old.adilet.zan.kz/kaz/docs/K940001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "33-бапта осы сипаттар ұйымды заңды тұлға ретінде танудың белгілері ретінде көрсетілген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Заңды тұлғаның белгілері",
+          "learningObjective": "Оқшау мүлік пен өз атынан жауап беруді заңды тұлғаға тән белгілер ретінде тану.",
+          "officialSection": "Жеке құқық"
+        },
+        {
+          "id": "law-v6-04",
+          "subjectId": "law",
+          "topicId": "variant-six-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Төмендегі заттардың қайсысы Азаматтық кодекс бойынша жылжымайтын мүлікке жатады?",
+          "answers": [
+            "Кітап сөресі",
+            "Қол сағаты",
+            "Жер учаскесі",
+            "Жүк велосипеді"
+          ],
+          "correctIndex": 2,
+          "explanation": "117-бап жер учаскесін жылжымайтын мүлікке жатқызады. Қалған заттар жермен тығыз байланыспаған.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әділет, ҚР Азаматтық кодексі (Жалпы бөлім), 117-бап, 1-тармақ",
+            "url": "https://old.adilet.zan.kz/kaz/docs/K940001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "117-бап жер учаскесін жылжымайтын мүлікке жатқызады. Қалған заттар жермен тығыз байланыспаған."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Жылжымайтын мүлік",
+          "learningObjective": "Мүлік түрін объектінің табиғатына қарай анықтау.",
+          "officialSection": "Жеке құқық"
+        },
+        {
+          "id": "law-v6-05",
+          "subjectId": "law",
+          "topicId": "variant-six-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Мәміле азаматтық құқықтар мен міндеттерге қандай әсер етуге бағытталады?",
+          "answers": [
+            "Тек олардың барын хабарлауға",
+            "Оларды белгілеуге, өзгертуге немесе тоқтатуға",
+            "Тек қылмыстық жаза тағайындауға",
+            "Тек мемлекеттік орган құруға"
+          ],
+          "correctIndex": 1,
+          "explanation": "Мәміле азаматтық құқықтар мен міндеттерді туындатуға, өзгертуге немесе тоқтатуға бағытталған әрекет болып саналады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әділет, ҚР Азаматтық кодексі (Жалпы бөлім), 147-бап",
+            "url": "https://old.adilet.zan.kz/kaz/docs/K940001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Мәміле азаматтық құқықтар мен міндеттерді туындатуға, өзгертуге немесе тоқтатуға бағытталған әрекет болып саналады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Мәміленің мақсаты",
+          "learningObjective": "Азаматтық құқықтар мен міндеттерді өзгертуге бағытталған әрекетті тану.",
+          "officialSection": "Жеке құқық"
+        },
+        {
+          "id": "law-v6-06",
+          "subjectId": "law",
+          "topicId": "variant-six-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Заң бойынша бір тараптың ерік білдіруі қажет әрі жеткілікті мәміле қалай аталады?",
+          "answers": [
+            "Екіжақты мәміле",
+            "Көпжақты мәміле",
+            "Алдын ала шарт",
+            "Біржақты мәміле"
+          ],
+          "correctIndex": 3,
+          "explanation": "Біржақты мәміледе оны жасау үшін бір тараптың ерік білдіруі жеткілікті.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әділет, ҚР Азаматтық кодексі (Жалпы бөлім), 148-бап, 2-тармақ",
+            "url": "https://old.adilet.zan.kz/kaz/docs/K940001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Біржақты мәміледе оны жасау үшін бір тараптың ерік білдіруі жеткілікті."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Біржақты мәміле",
+          "learningObjective": "Мәмілені қажетті ерік білдіру саны бойынша жіктеу.",
+          "officialSection": "Жеке құқық"
+        },
+        {
+          "id": "law-v6-07",
+          "subjectId": "law",
+          "topicId": "variant-six-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір адамның өз атынан өкілдік ету үшін екінші адамға берген жазбаша уәкілеті қалай аталады?",
+          "answers": [
+            "Сенімхат",
+            "Шот-фактура",
+            "Қабылдау актісі",
+            "Түбіртек"
+          ],
+          "correctIndex": 0,
+          "explanation": "Сенімхатта сенім білдіруші басқа адамға өз атынан өкілдік ету өкілетін береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әділет, ҚР Азаматтық кодексі (Жалпы бөлім), 167-бап, 1-тармақ",
+            "url": "https://old.adilet.zan.kz/kaz/docs/K940001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Сенімхатта сенім білдіруші басқа адамға өз атынан өкілдік ету өкілетін береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Сенімхат ұғымы",
+          "learningObjective": "Жазбаша өкілдік уәкілетін басқа құжаттардан ажырату.",
+          "officialSection": "Жеке құқық"
+        },
+        {
+          "id": "law-v6-08",
+          "subjectId": "law",
+          "topicId": "variant-six-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Меншік иесі өз велосипедін күн сайын жол жүру үшін қолданады. Ол қандай өкілетін жүзеге асырып жүр?",
+          "answers": [
+            "Мүліктің заңдық тағдырын белгілеу",
+            "Мүлікке қатысты шартты бұзу",
+            "Мүлікті пайдалану",
+            "Мүлікке құқықты тіркеу"
+          ],
+          "correctIndex": 2,
+          "explanation": "Велосипедті жол жүруге қолдану — мүліктің пайдалы қасиетін алу, яғни пайдалану өкілетін жүзеге асыру.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әділет, ҚР Азаматтық кодексі (Жалпы бөлім), 188-бап, 2-тармақ",
+            "url": "https://old.adilet.zan.kz/kaz/docs/K940001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Велосипедті жол жүруге қолдану — мүліктің пайдалы қасиетін алу, яғни пайдалану өкілетін жүзеге асыру."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Мүлікті пайдалану құқығы",
+          "learningObjective": "Меншік құқығының үш құрамдас өкілетінің бірін анықтау.",
+          "officialSection": "Жеке құқық"
+        },
+        {
+          "id": "law-v6-09",
+          "subjectId": "law",
+          "topicId": "variant-six-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ортақ мүліктегі әр меншік иесінің үлесі алдын ала белгіленген. Бұл ортақ меншіктің қай түрі?",
+          "answers": [
+            "Үлестік меншік",
+            "Үлесі белгіленбеген бірлескен меншік",
+            "Жеке адамның дара меншігі",
+            "Ешкімге тиесілі емес мүлік"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ортақ меншікке қатысушылардың әрқайсысының үлесі белгіленсе, ол үлестік меншік деп аталады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әділет, ҚР Азаматтық кодексі (Жалпы бөлім), 209-бап, 2-тармақ",
+            "url": "https://old.adilet.zan.kz/kaz/docs/K940001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ортақ меншікке қатысушылардың әрқайсысының үлесі белгіленсе, ол үлестік меншік деп аталады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Үлестік меншік",
+          "learningObjective": "Үлесі белгіленген ортақ меншіктің түрін анықтау.",
+          "officialSection": "Жеке құқық"
+        },
+        {
+          "id": "law-v6-10",
+          "subjectId": "law",
+          "topicId": "variant-six-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Азаматтық кодекс бойынша талап қоюдың жалпы мерзімі қанша?",
+          "answers": [
+            "Бір жыл",
+            "Екі жыл",
+            "Үш жыл",
+            "Бес жыл"
+          ],
+          "correctIndex": 2,
+          "explanation": "Жалпы мерзім үш жыл. Жекелеген талаптар үшін заң басқа арнайы мерзім белгілей алады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әділет, ҚР Азаматтық кодексі (Жалпы бөлім), 178-бап, 1–2-тармақтар",
+            "url": "https://old.adilet.zan.kz/kaz/docs/K940001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жалпы мерзім үш жыл. Жекелеген талаптар үшін заң басқа арнайы мерзім белгілей алады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Жалпы талап қою мерзімі",
+          "learningObjective": "Жалпы мерзімді арнайы мерзімнен ажырату.",
+          "officialSection": "Жеке құқық"
+        },
+        {
+          "id": "law-v6-11",
+          "subjectId": "law",
+          "topicId": "variant-six-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Мақсаты біртұтас құрастырмалы жабдық күрделі зат деп танылды. Оны сату шартында бір де бір бөлік бөлек көрсетілмеді. Мәміле жабдықтың құрамдас бөліктеріне қалай таралады?",
+          "answers": [
+            "Тек құны ең жоғары құрамдасқа таралады",
+            "Барлық құрамдас бөлікке таралады",
+            "Тек оларды жалғайтын бөлшектерге таралады",
+            "Бөліктердің әрқайсысына жаңа шарт жасалмайынша таралмайды"
+          ],
+          "correctIndex": 1,
+          "explanation": "Күрделі зат бойынша мәміле, шартта басқаша белгіленбесе, оның барлық құрамдас бөлігіне қолданылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әділет, ҚР Азаматтық кодексі (Жалпы бөлім), 121-бап, 1–2-тармақтар",
+            "url": "https://old.adilet.zan.kz/kaz/docs/K940001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Күрделі зат бойынша мәміле, шартта басқаша белгіленбесе, оның барлық құрамдас бөлігіне қолданылады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Күрделі заттың құрамдастары",
+          "learningObjective": "Шартта бөлек ереже жоқ кезде мәміленің құрамдастарға таралуын анықтау.",
+          "officialSection": "Жеке құқық"
+        },
+        {
+          "id": "law-v6-12",
+          "subjectId": "law",
+          "topicId": "variant-six-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сенімхат бойынша өкіл иесінің атынан және өкілеттік шегінде жабдық сатып алды. Осы шарттан сатып алушының құқықтары мен міндеттері тікелей кімге пайда болады?",
+          "answers": [
+            "Тек шартқа қол қойған өкілге",
+            "Сенімхатты куәландырған нотариусқа",
+            "Өкіл мен сатушыға ортақ пайда болады",
+            "Өкілдік берген адамға"
+          ],
+          "correctIndex": 3,
+          "explanation": "Өкіл өкілеттік шегінде өзге адам атынан мәміле жасаса, сол мәміленің құқықтары мен міндеттері тікелей өкілдік берген адамға қатысты болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әділет, ҚР Азаматтық кодексі (Жалпы бөлім), 163-бап, 1–2-тармақтар",
+            "url": "https://old.adilet.zan.kz/kaz/docs/K940001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Өкіл өкілеттік шегінде өзге адам атынан мәміле жасаса, сол мәміленің құқықтары мен міндеттері тікелей өкілдік берген адамға қатысты болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Өкілдік нәтижесі",
+          "learningObjective": "Өкілеттік шегінде жасалған мәміле салдарының кімге қатысты екенін анықтау.",
+          "officialSection": "Жеке құқық"
+        },
+        {
+          "id": "law-v6-13",
+          "subjectId": "law",
+          "topicId": "variant-six-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Шартта үш күндік мерзім жабдық тапсырылған соң басталатыны жазылған. Жабдық 5 мамырда тапсырылса, мерзімнің бірінші күні қайсы?",
+          "answers": [
+            "4 мамыр",
+            "5 мамыр",
+            "6 мамыр",
+            "8 мамыр"
+          ],
+          "correctIndex": 2,
+          "explanation": "Күндермен есептелетін мерзім оны бастайтын оқиғадан кейінгі келесі күні өтеді. Бұл жағдайда бірінші күн — 6 мамыр.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әділет, ҚР Азаматтық кодексі (Жалпы бөлім), 173-бап",
+            "url": "https://old.adilet.zan.kz/kaz/docs/K940001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Күндермен есептелетін мерзім оны бастайтын оқиғадан кейінгі келесі күні өтеді. Бұл жағдайда бірінші күн — 6 мамыр."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Мерзімнің басталу күні",
+          "learningObjective": "Оқиғадан кейін уақытпен белгіленген мерзімнің алғашқы күнін есептеу.",
+          "officialSection": "Жеке құқық"
+        },
+        {
+          "id": "law-v6-14",
+          "subjectId": "law",
+          "topicId": "variant-six-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тараптар қойманы жалға алу құқығы конкурс жеңімпазы атанған жағдайда ғана туындайтынына келісті. Конкурс нәтижесі белгісіз. Бұл қандай шарт?",
+          "answers": [
+            "Кейінге қалдырылатын шарт",
+            "Кейін күші жойылатын шарт",
+            "Күнтізбелік күнмен белгіленген мерзім",
+            "Міндеттемені бөлшектеп орындау"
+          ],
+          "correctIndex": 0,
+          "explanation": "Құқықтың пайда болуы болуы да, болмауы да мүмкін оқиғаға тәуелді болғандықтан, шарт кейінге қалдырылатын сипатта.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әділет, ҚР Азаматтық кодексі (Жалпы бөлім), 150-бап, 1–2-тармақтар",
+            "url": "https://old.adilet.zan.kz/kaz/docs/K940001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Құқықтың пайда болуы болуы да, болмауы да мүмкін оқиғаға тәуелді болғандықтан, шарт кейінге қалдырылатын сипатта."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Кейінге қалдырылатын шарт",
+          "learningObjective": "Белгісіз оқиғаның құқықтарды туындату рөлін анықтау.",
+          "officialSection": "Жеке құқық"
+        },
+        {
+          "id": "law-v6-15",
+          "subjectId": "law",
+          "topicId": "variant-six-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Шарт бойынша тапсырыс бір ретте тұтас тапсырылуға тиіс. Өзгеше заң немесе әдет қолданылмайды. Жеткізуші жартысын ғана ұсынса, тапсырыс беруші не істей алады?",
+          "answers": [
+            "Ұсынылған жартысын міндетті түрде қабылдайды",
+            "Міндеттеменің бөлшектеп орындалуын қабылдамауға құқылы",
+            "Жартысын қабылдаған болып автоматты түрде есептеледі",
+            "Қалған бөлігін талап ету құқығынан айырылады"
+          ],
+          "correctIndex": 1,
+          "explanation": "274-бапта өзгеше ереже болмаған кезде кредитор міндеттеменің бөлшектеп орындалуын қабылдамауға құқылы екені көрсетілген.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әділет, ҚР Азаматтық кодексі (Жалпы бөлім), 274-бап",
+            "url": "https://old.adilet.zan.kz/kaz/docs/K940001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "274-бапта өзгеше ереже болмаған кезде кредитор міндеттеменің бөлшектеп орындалуын қабылдамауға құқылы екені көрсетілген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Ішінара орындау",
+          "learningObjective": "Бөлшектеп орындауды қабылдаудың жалпы ережесін қолдану.",
+          "officialSection": "Жеке құқық"
+        },
+        {
+          "id": "law-v6-16",
+          "subjectId": "law",
+          "topicId": "variant-six-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тараптар арасында үнсіздікті келісім деп санау жөнінде келісім жоқ, заңда да ондай ереже жоқ. Адам ұсынысқа жауап бермеді және оны қабылдайтын ешбір әрекет жасамады. Үнсіздіктің өзі нені білдіреді?",
+          "answers": [
+            "Ол барлық талапты қабылдады",
+            "Ол шарт бойынша міндетті түрде төлеуі керек",
+            "Ол ауызша шарт жасасты",
+            "Үнсіздіктің өзі мәмілеге келісімді білдірмейді"
+          ],
+          "correctIndex": 3,
+          "explanation": "Үнсіздік заң немесе тараптар келісімі көздегенде ғана мәміле жасауға ерік білдіру деп танылады. Жағдайда ондай негіз де, қабылдауды білдіретін әрекет те жоқ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әділет, ҚР Азаматтық кодексі (Жалпы бөлім), 151-бап, 2 және 4-тармақтар",
+            "url": "https://old.adilet.zan.kz/kaz/docs/K940001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Үнсіздік заң немесе тараптар келісімі көздегенде ғана мәміле жасауға ерік білдіру деп танылады. Жағдайда ондай негіз де, қабылдауды білдіретін әрекет те жоқ."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Үндемей қалудың мәні",
+          "learningObjective": "Шарт жасасуға ерік білдіру мен жай үнсіздікті ажырату.",
+          "officialSection": "Жеке құқық"
+        },
+        {
+          "id": "law-v6-17",
+          "subjectId": "law",
+          "topicId": "variant-six-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Оқиға бейсенбіде болды. Одан кейін үш күндік мерзім жүреді. Сенбі мен жексенбі жұмыс істемейтін күндер, дүйсенбі жұмыс күні. Мерзім қай күні аяқталады?",
+          "answers": [
+            "Жұмада",
+            "Сенбіде",
+            "Дүйсенбіде",
+            "Жексенбіде"
+          ],
+          "correctIndex": 2,
+          "explanation": "Мерзім жұмада басталады. Үшінші күн жексенбіге түседі, сондықтан ең жақын келесі жұмыс күні, дүйсенбі, аяқталу күні болып саналады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әділет, ҚР Азаматтық кодексі (Жалпы бөлім), 173 және 175-баптар",
+            "url": "https://old.adilet.zan.kz/kaz/docs/K940001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Мерзім жұмада басталады. Үшінші күн жексенбіге түседі, сондықтан ең жақын келесі жұмыс күні, дүйсенбі, аяқталу күні болып саналады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Демалысқа түскен соңғы күн",
+          "learningObjective": "Күндермен есептелетін мерзімді бастап, жұмыс істемейтін соңғы күнге ережені қолдану.",
+          "officialSection": "Жеке құқық"
+        },
+        {
+          "id": "law-v6-18",
+          "subjectId": "law",
+          "topicId": "variant-six-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Өкіл 2 сәуірде өкілеттік шегінен асып мәміле жасады. Өкілдік беруші мәмілені 9 сәуірде мақұлдады. Баптағы ереже бойынша мақұлдаудан кейін мәміле қай сәттен жарамды саналады?",
+          "answers": [
+            "2 сәуірдегі мәміле жасалған сәттен",
+            "9 сәуірдегі мақұлдау сәтінен ғана",
+            "10 сәуірден бастап",
+            "Сот шешімі шыққан күннен бастап қана"
+          ],
+          "correctIndex": 0,
+          "explanation": "165-бап бойынша өкілдік берушінің кейінгі мақұлдауы мәмілені алғаш жасалған кезінен бастап жарамды етеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әділет, ҚР Азаматтық кодексі (Жалпы бөлім), 165-бап",
+            "url": "https://old.adilet.zan.kz/kaz/docs/K940001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "165-бап бойынша өкілдік берушінің кейінгі мақұлдауы мәмілені алғаш жасалған кезінен бастап жарамды етеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Өкілеттікті асыру және мақұлдау",
+          "learningObjective": "Кейінгі мақұлдаудың күшін мәміле жасалған уақытпен байланыстыру.",
+          "officialSection": "Жеке құқық"
+        },
+        {
+          "id": "law-v6-19",
+          "subjectId": "law",
+          "topicId": "variant-six-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Талап қою мерзімі өткен. Даудағы тараптардың ешқайсысы сот шешімі шыққанға дейін ол туралы мәлімдеген жоқ. Талап қою мерзіміне қатысты сот не істейді?",
+          "answers": [
+            "Мерзімнің өткенін көргенде талапты қабылдамайды",
+            "Талапты қабылдайды, бірақ мерзімді міндетті түрде өз бастамасымен қолданады",
+            "Талапты тек екі тараптың мерзімді ұзарту келісімі болса қабылдайды",
+            "Талапты қарайды және тарап мәлімдемейінше мерзімді өздігінен қолданбайды"
+          ],
+          "correctIndex": 3,
+          "explanation": "Мерзімнің өтуі талапты қарауға алуға кедергі емес. Сот мерзімді шешім шығарғанға дейін даудағы тарап мәлімдегенде ғана қолданады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әділет, ҚР Азаматтық кодексі (Жалпы бөлім), 179-бап, 1–2-тармақтар",
+            "url": "https://old.adilet.zan.kz/kaz/docs/K940001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Мерзімнің өтуі талапты қарауға алуға кедергі емес. Сот мерзімді шешім шығарғанға дейін даудағы тарап мәлімдегенде ғана қолданады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Талап қою мерзімін соттың қолдануы",
+          "learningObjective": "Істі қарауға алу мен мерзімді қолдану шартын ажырату.",
+          "officialSection": "Жеке құқық"
+        },
+        {
+          "id": "law-v6-20",
+          "subjectId": "law",
+          "topicId": "variant-six-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тараптар шарттың нысанын және негізгі мазмұнын келісті. Бірақ бір тарап жеткізу орнын міндетті түрде бөлек келісуді талап еткен, ал орын әлі келісілмеді. Шарт жасалды деп есептеле ме?",
+          "answers": [
+            "Иә, өйткені шарттың нысаны сақталса жеткілікті",
+            "Жоқ, бір тарап келісуді талап еткен елеулі ереже бойынша ортақ шешім жоқ",
+            "Иә, жеткізу орны кез келген жағдайда елеулі ереже бола алмайды",
+            "Иә, жазбаша талқылау келісімнің орнына жүреді"
+          ],
+          "correctIndex": 1,
+          "explanation": "Тараптың бірі келісуге тиіс деп мәлімдеген ереже де елеулі болып саналады. Барлық елеулі ереже келісілмей шарт жасалды деп есептелмейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әділет, ҚР Азаматтық кодексі (Жалпы бөлім), 393-бап, 1-тармақ",
+            "url": "https://old.adilet.zan.kz/kaz/docs/K940001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тараптың бірі келісуге тиіс деп мәлімдеген ереже де елеулі болып саналады. Барлық елеулі ереже келісілмей шарт жасалды деп есептелмейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Шарттың елеулі ережесі",
+          "learningObjective": "Тарап келісуді талап еткен тармақтың шарт жасасуға әсерін бағалау.",
+          "officialSection": "Жеке құқық"
+        }
+      ]
     }
   ]
 }

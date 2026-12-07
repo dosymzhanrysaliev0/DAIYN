@@ -1121,7 +1121,7 @@
       "name": "Құқық негіздері",
       "icon": "§",
       "mandatory": false,
-      "questionCount": 103,
+      "questionCount": 123,
       "approvedQuestionCount": 0,
       "file": "./questions/law.json",
       "topics": [
@@ -1214,6 +1214,11 @@
           "id": "variant-five-section-5",
           "title": "Халықаралық құқық",
           "questionCount": 20
+        },
+        {
+          "id": "variant-six-section-3",
+          "title": "Жеке құқық",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -1234,7 +1239,8 @@
           "multiple-select": {},
           "matching": {}
         }
-      }
+      },
+      "availableQuestionCount": 123
     },
     {
       "id": "english",
