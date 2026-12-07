@@ -3915,6 +3915,752 @@
           "officialSection": "Математикалық модельдеу мен талдау"
         }
       ]
+    },
+    {
+      "id": "variant-six-section-7",
+      "title": "Математикалық модельдеу мен талдау",
+      "questions": [
+        {
+          "id": "mathematics-v6-01",
+          "subjectId": "mathematics",
+          "topicId": "variant-six-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай функция f(x)=6x² үшін алғашқы функция болады?",
+          "answers": [
+            "6x³",
+            "2x³",
+            "3x²",
+            "12x"
+          ],
+          "correctIndex": 1,
+          "explanation": "2x³ функциясының туындысы 6x².",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · The Fundamental Theorem of Calculus",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53632/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "2x³. 2x³ функциясының туындысы 6x²."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Алғашқы функция",
+          "learningObjective": "«Алғашқы функция» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v6-02",
+          "subjectId": "mathematics",
+          "topicId": "variant-six-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Егер F′(x)=f(x) болса, f функциясының барлық алғашқы функциялары қалай жазылады?",
+          "answers": [
+            "F(x)+C",
+            "C·F(x)",
+            "F(x+C)",
+            "F′(x)+C"
+          ],
+          "correctIndex": 0,
+          "explanation": "Тұрақтының туындысы нөл. Бір аралықта бірдей туындысы бар функциялардың айырмасы тұрақты.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · The Fundamental Theorem of Calculus",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53632/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "F(x)+C. Тұрақтының туындысы нөл. Бір аралықта бірдей туындысы бар функциялардың айырмасы тұрақты."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Интегралдау тұрақтысы",
+          "learningObjective": "«Интегралдау тұрақтысы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v6-03",
+          "subjectId": "mathematics",
+          "topicId": "variant-six-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "∫₂⁵ f(x)dx=7 болса, ∫₅² f(x)dx неге тең?",
+          "answers": [
+            "7",
+            "0",
+            "14",
+            "−7"
+          ],
+          "correctIndex": 3,
+          "explanation": "Интегралдау шектерін кері ретке ауыстырғанда интегралдың таңбасы өзгереді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · The Definite Integral",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53631/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "−7. Интегралдау шектерін кері ретке ауыстырғанда интегралдың таңбасы өзгереді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Шектердің реті",
+          "learningObjective": "«Шектердің реті» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v6-04",
+          "subjectId": "mathematics",
+          "topicId": "variant-six-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "∫₀³ f(x)dx=4 және ∫₃⁷ f(x)dx=9 болса, ∫₀⁷ f(x)dx мәні қандай?",
+          "answers": [
+            "5",
+            "36",
+            "13",
+            "9"
+          ],
+          "correctIndex": 2,
+          "explanation": "Көршілес аралықтар бойынша интегралдар қосылады: 4+9=13.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · The Definite Integral",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53631/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "13. Көршілес аралықтар бойынша интегралдар қосылады: 4+9=13."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Аралықты бөлу",
+          "learningObjective": "«Аралықты бөлу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v6-05",
+          "subjectId": "mathematics",
+          "topicId": "variant-six-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "∫₋₁³ 4 dx мәнін тап.",
+          "answers": [
+            "12",
+            "16",
+            "8",
+            "4"
+          ],
+          "correctIndex": 1,
+          "explanation": "Тұрақты 4-ті аралық ұзындығына көбейтеміз: 4·(3−(−1))=16.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · The Definite Integral",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53631/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "16. Тұрақты 4-ті аралық ұзындығына көбейтеміз: 4·(3−(−1))=16."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Тұрақты функцияның интегралы",
+          "learningObjective": "«Тұрақты функцияның интегралы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v6-06",
+          "subjectId": "mathematics",
+          "topicId": "variant-six-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "F — f функциясының алғашқы функциясы. F(2)=3 және F(6)=−8. ∫₂⁶ f(x)dx нешеге тең?",
+          "answers": [
+            "−11",
+            "−5",
+            "11",
+            "5"
+          ],
+          "correctIndex": 0,
+          "explanation": "Жоғарғы шектегі мәннен төменгі шектегі мәнді азайтамыз: −8−3=−11.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · The Fundamental Theorem of Calculus",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53632/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "−11. Жоғарғы шектегі мәннен төменгі шектегі мәнді азайтамыз: −8−3=−11."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Ньютон–Лейбниц формуласы",
+          "learningObjective": "«Ньютон–Лейбниц формуласы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v6-07",
+          "subjectId": "mathematics",
+          "topicId": "variant-six-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "∫eˣ dx интегралын тап.",
+          "answers": [
+            "xeˣ+C",
+            "eˣ/x+C",
+            "ln x+C",
+            "eˣ+C"
+          ],
+          "correctIndex": 3,
+          "explanation": "eˣ функциясының туындысы eˣ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · Integrals Involving Exponential and Logarithmic Functions",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53635/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "eˣ+C. eˣ функциясының туындысы eˣ."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Көрсеткіштік функция",
+          "learningObjective": "«Көрсеткіштік функция» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v6-08",
+          "subjectId": "mathematics",
+          "topicId": "variant-six-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "x<0 аралығында 1/x функциясының алғашқы функциясы қайсы?",
+          "answers": [
+            "ln x+C",
+            "−ln(−x)+C",
+            "ln(−x)+C",
+            "1/x²+C"
+          ],
+          "correctIndex": 2,
+          "explanation": "x<0 кезінде −x>0. ln(−x) туындысы (−1)/(−x)=1/x.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · Integrals Involving Exponential and Logarithmic Functions",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53635/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "ln(−x)+C. x<0 кезінде −x>0. ln(−x) туындысы (−1)/(−x)=1/x."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Логарифмдік алғашқы функция",
+          "learningObjective": "«Логарифмдік алғашқы функция» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v6-09",
+          "subjectId": "mathematics",
+          "topicId": "variant-six-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ыдыста бастапқыда 15 л су бар. Кіретін және шығатын судың айырма жылдамдығының интегралы −4 л болды. Соңғы көлем қандай?",
+          "answers": [
+            "19 л",
+            "11 л",
+            "4 л",
+            "15 л"
+          ],
+          "correctIndex": 1,
+          "explanation": "Интеграл көлемнің таңбалы өзгерісін береді: 15+(−4)=11.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · Integration Formulas and the Net Change Theorem",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53633/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "11 л. Интеграл көлемнің таңбалы өзгерісін береді: 15+(−4)=11."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Таза өзгеріс",
+          "learningObjective": "«Таза өзгеріс» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v6-10",
+          "subjectId": "mathematics",
+          "topicId": "variant-six-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "[2;6] аралығында ∫₂⁶ f(x)dx=18. f функциясының осы аралықтағы орташа мәні қандай?",
+          "answers": [
+            "4,5",
+            "3",
+            "6",
+            "9"
+          ],
+          "correctIndex": 0,
+          "explanation": "Орташа мән — интегралдың аралық ұзындығына қатынасы: 18/(6−2)=4,5.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · The Definite Integral",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53631/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "4,5. Орташа мән — интегралдың аралық ұзындығына қатынасы: 18/(6−2)=4,5."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Орташа мән",
+          "learningObjective": "«Орташа мән» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v6-11",
+          "subjectId": "mathematics",
+          "topicId": "variant-six-section-7",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "График x осінен жоғары ауданы 8 болатын, ал төмен ауданы 3 болатын аймақты шектейді. Осы аралықтағы интеграл неге тең?",
+          "answers": [
+            "11",
+            "−5",
+            "−11",
+            "5"
+          ],
+          "correctIndex": 3,
+          "explanation": "Жоғарғы аудан оң, төменгі аудан теріс үлес береді: 8−3=5.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · The Definite Integral",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53631/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "5. Жоғарғы аудан оң, төменгі аудан теріс үлес береді: 8−3=5."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Таңбалы аудан",
+          "learningObjective": "«Таңбалы аудан» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v6-12",
+          "subjectId": "mathematics",
+          "topicId": "variant-six-section-7",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "F′(x)=4x−3 және F(2)=1. F(x) функциясын тап.",
+          "answers": [
+            "2x²−3x+1",
+            "4x²−3x−9",
+            "2x²−3x−1",
+            "2x²−3x"
+          ],
+          "correctIndex": 2,
+          "explanation": "F(x)=2x²−3x+C. x=2 қойсақ, 2+C=1, сондықтан C=−1.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · The Fundamental Theorem of Calculus",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53632/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "2x²−3x−1. F(x)=2x²−3x+C. x=2 қойсақ, 2+C=1, сондықтан C=−1."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Бастапқы шарт",
+          "learningObjective": "«Бастапқы шарт» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v6-13",
+          "subjectId": "mathematics",
+          "topicId": "variant-six-section-7",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "∫2x(x²+5)³ dx интегралын тап.",
+          "answers": [
+            "(x²+5)⁴+C",
+            "(x²+5)⁴/4+C",
+            "x²(x²+5)³+C",
+            "(x²+5)³/3+C"
+          ],
+          "correctIndex": 1,
+          "explanation": "u=x²+5 десек, du=2x dx. ∫u³ du=u⁴/4+C.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · Substitution",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53634/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "(x²+5)⁴/4+C. u=x²+5 десек, du=2x dx. ∫u³ du=u⁴/4+C."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Айнымалыны алмастыру",
+          "learningObjective": "«Айнымалыны алмастыру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v6-14",
+          "subjectId": "mathematics",
+          "topicId": "variant-six-section-7",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "[0;2] аралығында y=2x+1 және y=x² графиктерінің арасындағы аудан қандай?",
+          "answers": [
+            "10/3",
+            "8/3",
+            "6",
+            "26/3"
+          ],
+          "correctIndex": 0,
+          "explanation": "Айырма 2x+1−x² осы аралықта оң. Интегралы [x²+x−x³/3]₀²=6−8/3=10/3.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · Areas between Curves",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53640/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "10/3. Айырма 2x+1−x² осы аралықта оң. Интегралы [x²+x−x³/3]₀²=6−8/3=10/3."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Екі график арасындағы аудан",
+          "learningObjective": "«Екі график арасындағы аудан» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v6-15",
+          "subjectId": "mathematics",
+          "topicId": "variant-six-section-7",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "f тақ әрі [−4;4] аралығында үздіксіз. ∫₋₄⁴ f(x)dx туралы қандай тұжырым дұрыс?",
+          "answers": [
+            "Мәні әрқашан оң",
+            "Мәні әрқашан теріс",
+            "Мәні әрқашан 2∫₀⁴ f(x)dx",
+            "Мәні әрқашан 0"
+          ],
+          "correctIndex": 3,
+          "explanation": "Тақ функцияда сол және оң жартыдағы интегралдар модулі бойынша тең, таңбалары қарама-қарсы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · The Definite Integral",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53631/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Мәні әрқашан 0. Тақ функцияда сол және оң жартыдағы интегралдар модулі бойынша тең, таңбалары қарама-қарсы."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Симметрия",
+          "learningObjective": "«Симметрия» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v6-16",
+          "subjectId": "mathematics",
+          "topicId": "variant-six-section-7",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бөлшектің жылдамдығы v(t)=3t²−2t м/с. t=1-ден t=3-ке дейінгі орын ауыстыруы қандай?",
+          "answers": [
+            "26 м",
+            "12 м",
+            "18 м",
+            "20 м"
+          ],
+          "correctIndex": 2,
+          "explanation": "Орын ауыстыру интегралы [t³−t²]₁³=(27−9)−(1−1)=18 м.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · Integration Formulas and the Net Change Theorem",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53633/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "18 м. Орын ауыстыру интегралы [t³−t²]₁³=(27−9)−(1−1)=18 м."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Жылдамдық пен орын ауыстыру",
+          "learningObjective": "«Жылдамдық пен орын ауыстыру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v6-17",
+          "subjectId": "mathematics",
+          "topicId": "variant-six-section-7",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "[−1;2] аралығында y=x және y=x² графиктерінің арасындағы толық аудан қандай?",
+          "answers": [
+            "2",
+            "11/6",
+            "7/3",
+            "5/6"
+          ],
+          "correctIndex": 1,
+          "explanation": "Қиылысулар x=0,1. [−1;0] ауданы 5/6, [0;1] ауданы 1/6, [1;2] ауданы 5/6. Қосындысы 11/6.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · Areas between Curves",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53640/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "11/6. Қиылысулар x=0,1. [−1;0] ауданы 5/6, [0;1] ауданы 1/6, [1;2] ауданы 5/6. Қосындысы 11/6."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Жоғарғы графиктің ауысуы",
+          "learningObjective": "«Жоғарғы графиктің ауысуы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v6-18",
+          "subjectId": "mathematics",
+          "topicId": "variant-six-section-7",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "∫₀¹ 2x/(1+x²)² dx мәнін тап.",
+          "answers": [
+            "1/2",
+            "1",
+            "ln 2",
+            "3/4"
+          ],
+          "correctIndex": 0,
+          "explanation": "u=1+x² алсақ, du=2x dx, шектер 1 және 2. [−1/u]₁²=1/2.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · Substitution",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53634/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "1/2. u=1+x² алсақ, du=2x dx, шектер 1 және 2. [−1/u]₁²=1/2."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Алмастыру және шектер",
+          "learningObjective": "«Алмастыру және шектер» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v6-19",
+          "subjectId": "mathematics",
+          "topicId": "variant-six-section-7",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "v(t)=t−2 м/с, 0≤t≤5. Жүрілген жол мен орын ауыстырудың айырмасы қанша?",
+          "answers": [
+            "2 м",
+            "6,5 м",
+            "2,5 м",
+            "4 м"
+          ],
+          "correctIndex": 3,
+          "explanation": "Алғашқы 2 секундтағы орын ауыстыру −2 м, кейінгісі 4,5 м. Жол 6,5 м, ал таза орын ауыстыру 2,5 м. Айырма 4 м.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · Integration Formulas and the Net Change Theorem",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53633/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "4 м. Алғашқы 2 секундтағы орын ауыстыру −2 м, кейінгісі 4,5 м. Жол 6,5 м, ал таза орын ауыстыру 2,5 м. Айырма 4 м."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Арақашықтық пен орын ауыстыру",
+          "learningObjective": "«Арақашықтық пен орын ауыстыру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v6-20",
+          "subjectId": "mathematics",
+          "topicId": "variant-six-section-7",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "G(x)=∫₁^(x²) (t²+1)dt болса, G′(2) неге тең?",
+          "answers": [
+            "34",
+            "17",
+            "68",
+            "20"
+          ],
+          "correctIndex": 2,
+          "explanation": "Интегралдың жоғарғы шегіне t=x² қойып, шектің туындысына көбейтеміз: G′(x)=(x⁴+1)·2x, G′(2)=17·4=68.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · The Fundamental Theorem of Calculus",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53632/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "68. Интегралдың жоғарғы шегіне t=x² қойып, шектің туындысына көбейтеміз: G′(x)=(x⁴+1)·2x, G′(2)=17·4=68."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 6,
+          "subtopic": "Айнымалы жоғарғы шек",
+          "learningObjective": "«Айнымалы жоғарғы шек» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        }
+      ]
     }
   ]
 }
