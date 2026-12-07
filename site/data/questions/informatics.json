@@ -2345,6 +2345,752 @@
           "officialSection": "Компьютерлік ойлау"
         }
       ]
+    },
+    {
+      "id": "variant-four-section-5",
+      "title": "Ақпараттық процестер мен жүйелер",
+      "questions": [
+        {
+          "id": "informatics-v4-01",
+          "subjectId": "informatics",
+          "topicId": "variant-four-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "books кестесінде title, year және pages бағандары бар. Тек кітап аттары мен жылдарын қандай сұрау шығарады?",
+          "answers": [
+            "SELECT pages FROM books",
+            "SELECT title, year FROM books",
+            "SELECT * FROM books",
+            "SELECT year, pages FROM books"
+          ],
+          "correctIndex": 1,
+          "explanation": "SELECT-тен кейін тек нәтижеге кіретін екі баған көрсетіледі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "SQLite · SELECT, SQLite қозғалтқышында орындалып тексерілді",
+            "url": "https://sqlite.org/lang_select.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "SELECT title, year FROM books. SELECT-тен кейін тек нәтижеге кіретін екі баған көрсетіледі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Бағандарды іріктеу",
+          "learningObjective": "«Бағандарды іріктеу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық процестер мен жүйелер"
+        },
+        {
+          "id": "informatics-v4-02",
+          "subjectId": "informatics",
+          "topicId": "variant-four-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "scores кестесіндегі ұпайларды ең үлкенінен ең кішісіне қарай көрсету үшін қай бөлік қолданылады?",
+          "answers": [
+            "ORDER BY points DESC",
+            "ORDER BY points ASC",
+            "GROUP BY points",
+            "WHERE points DESC"
+          ],
+          "correctIndex": 0,
+          "explanation": "ORDER BY сұрыптайды, DESC кему ретін таңдайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "SQLite · SELECT, SQLite қозғалтқышында орындалып тексерілді",
+            "url": "https://sqlite.org/lang_select.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "ORDER BY points DESC. ORDER BY сұрыптайды, DESC кему ретін таңдайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Кему реті",
+          "learningObjective": "«Кему реті» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық процестер мен жүйелер"
+        },
+        {
+          "id": "informatics-v4-03",
+          "subjectId": "informatics",
+          "topicId": "variant-four-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Кестедегі city бағанының мәндері A, A, B, B, C. SELECT DISTINCT city неше жол береді?",
+          "answers": [
+            "5",
+            "2",
+            "1",
+            "3"
+          ],
+          "correctIndex": 3,
+          "explanation": "DISTINCT қайталанатын нәтиже жолдарын алып тастайды. A, B және C қалады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "SQLite · SELECT, SQLite қозғалтқышында орындалып тексерілді",
+            "url": "https://sqlite.org/lang_select.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "3. DISTINCT қайталанатын нәтиже жолдарын алып тастайды. A, B және C қалады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Қайталанатын мәндерді алып тастау",
+          "learningObjective": "«Қайталанатын мәндерді алып тастау» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық процестер мен жүйелер"
+        },
+        {
+          "id": "informatics-v4-04",
+          "subjectId": "informatics",
+          "topicId": "variant-four-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "returned бағанында мәні жоқ жолдарды қандай шарт таңдайды?",
+          "answers": [
+            "returned = NULL",
+            "returned IS NOT NULL",
+            "returned IS NULL",
+            "returned = 0"
+          ],
+          "correctIndex": 2,
+          "explanation": "NULL кәдімгі мән ретінде теңдікпен тексерілмейді. IS NULL дәл осындай жолдарды таңдайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "SQLite · SQL Expressions, SQLite қозғалтқышында орындалып тексерілді",
+            "url": "https://sqlite.org/lang_expr.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "returned IS NULL. NULL кәдімгі мән ретінде теңдікпен тексерілмейді. IS NULL дәл осындай жолдарды таңдайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "NULL мәнін іздеу",
+          "learningObjective": "«NULL мәнін іздеу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық процестер мен жүйелер"
+        },
+        {
+          "id": "informatics-v4-05",
+          "subjectId": "informatics",
+          "topicId": "variant-four-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Кестеде 5 жол бар, оның екеуінің points мәні NULL. SELECT COUNT(*) не қайтарады?",
+          "answers": [
+            "3",
+            "5",
+            "2",
+            "0"
+          ],
+          "correctIndex": 1,
+          "explanation": "COUNT(*) бағандардың NULL мәндеріне қарамастан барлық жолды санайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "SQLite · Aggregate Functions, SQLite қозғалтқышында орындалып тексерілді",
+            "url": "https://sqlite.org/lang_aggfunc.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "5. COUNT(*) бағандардың NULL мәндеріне қарамастан барлық жолды санайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Жол санын есептеу",
+          "learningObjective": "«Жол санын есептеу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық процестер мен жүйелер"
+        },
+        {
+          "id": "informatics-v4-06",
+          "subjectId": "informatics",
+          "topicId": "variant-four-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "3, 4, 6, 7 сандарының қайсысы x BETWEEN 4 AND 6 шартына сай?",
+          "answers": [
+            "4 және 6",
+            "Тек 4",
+            "Тек 6",
+            "3 және 7"
+          ],
+          "correctIndex": 0,
+          "explanation": "BETWEEN екі шекараны да аралыққа қосады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "SQLite · SQL Expressions, SQLite қозғалтқышында орындалып тексерілді",
+            "url": "https://sqlite.org/lang_expr.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "4 және 6. BETWEEN екі шекараны да аралыққа қосады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Аралықтың шекаралары",
+          "learningObjective": "«Аралықтың шекаралары» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық процестер мен жүйелер"
+        },
+        {
+          "id": "informatics-v4-07",
+          "subjectId": "informatics",
+          "topicId": "variant-four-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "name мәні A әрпінен басталатын жолдарды қандай LIKE үлгісі таңдайды?",
+          "answers": [
+            "LIKE '%A'",
+            "LIKE '%A%'",
+            "LIKE 'A_'",
+            "LIKE 'A%'"
+          ],
+          "correctIndex": 3,
+          "explanation": "Пайыз белгісі нөл немесе одан көп таңбаны білдіреді. Мұнда ол A-дан кейін тұр.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "SQLite · SQL Expressions, SQLite қозғалтқышында орындалып тексерілді",
+            "url": "https://sqlite.org/lang_expr.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "LIKE 'A%'. Пайыз белгісі нөл немесе одан көп таңбаны білдіреді. Мұнда ол A-дан кейін тұр."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Мәтіннің басталуын іздеу",
+          "learningObjective": "«Мәтіннің басталуын іздеу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық процестер мен жүйелер"
+        },
+        {
+          "id": "informatics-v4-08",
+          "subjectId": "informatics",
+          "topicId": "variant-four-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сұрыпталған нәтижеден алғашқы төрт жолды ғана алу үшін қай бөлік қолданылады?",
+          "answers": [
+            "OFFSET 4",
+            "GROUP BY 4",
+            "LIMIT 4",
+            "DISTINCT 4"
+          ],
+          "correctIndex": 2,
+          "explanation": "LIMIT 4 ең көбі төрт нәтиже жолын қайтарады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "SQLite · SELECT, SQLite қозғалтқышында орындалып тексерілді",
+            "url": "https://sqlite.org/lang_select.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "LIMIT 4. LIMIT 4 ең көбі төрт нәтиже жолын қайтарады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Нәтиже жолдарының шегі",
+          "learningObjective": "«Нәтиже жолдарының шегі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық процестер мен жүйелер"
+        },
+        {
+          "id": "informatics-v4-09",
+          "subjectId": "informatics",
+          "topicId": "variant-four-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "12, 5 және 9 мәндері үшін MAX(points) қандай нәтиже береді?",
+          "answers": [
+            "26",
+            "12",
+            "9",
+            "5"
+          ],
+          "correctIndex": 1,
+          "explanation": "MAX берілген мәндердің ең үлкенін қайтарады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "SQLite · Aggregate Functions, SQLite қозғалтқышында орындалып тексерілді",
+            "url": "https://sqlite.org/lang_aggfunc.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "12. MAX берілген мәндердің ең үлкенін қайтарады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Ең үлкен мән",
+          "learningObjective": "«Ең үлкен мән» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық процестер мен жүйелер"
+        },
+        {
+          "id": "informatics-v4-10",
+          "subjectId": "informatics",
+          "topicId": "variant-four-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Нәтижедегі price бағанын cost деп атау үшін қай өрнек жарайды?",
+          "answers": [
+            "price AS cost",
+            "price FROM cost",
+            "price BY cost",
+            "price WHERE cost"
+          ],
+          "correctIndex": 0,
+          "explanation": "AS бастапқы кестені өзгертпей, нәтиже бағанына атау береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "SQLite · SELECT, SQLite қозғалтқышында орындалып тексерілді",
+            "url": "https://sqlite.org/lang_select.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "price AS cost. AS бастапқы кестені өзгертпей, нәтиже бағанына атау береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Бағанға бүркеншік атау",
+          "learningObjective": "«Бағанға бүркеншік атау» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық процестер мен жүйелер"
+        },
+        {
+          "id": "informatics-v4-11",
+          "subjectId": "informatics",
+          "topicId": "variant-four-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "points бағанында 2, NULL, 8 жазылған. AVG(points) не береді?",
+          "answers": [
+            "10/3",
+            "8",
+            "2",
+            "5"
+          ],
+          "correctIndex": 3,
+          "explanation": "AVG NULL мәнін елемейді, сондықтан (2 + 8)/2 = 5.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "SQLite · Aggregate Functions, SQLite қозғалтқышында орындалып тексерілді",
+            "url": "https://sqlite.org/lang_aggfunc.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "5. AVG NULL мәнін елемейді, сондықтан (2 + 8)/2 = 5."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "NULL және орташа мән",
+          "learningObjective": "«NULL және орташа мән» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық процестер мен жүйелер"
+        },
+        {
+          "id": "informatics-v4-12",
+          "subjectId": "informatics",
+          "topicId": "variant-four-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "A мен B 10 ұпайдан, C 12 ұпай жинады. ORDER BY points DESC, name ASC нәтижесінде есімдер қалай орналасады?",
+          "answers": [
+            "C, B, A",
+            "A, B, C",
+            "C, A, B",
+            "B, A, C"
+          ],
+          "correctIndex": 2,
+          "explanation": "Алдымен жоғары ұпайлы C шығады. Тең ұпайлы A мен B атауы бойынша өсу ретімен тұрады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "SQLite · SELECT, SQLite қозғалтқышында орындалып тексерілді",
+            "url": "https://sqlite.org/lang_select.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "C, A, B. Алдымен жоғары ұпайлы C шығады. Тең ұпайлы A мен B атауы бойынша өсу ретімен тұрады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Сұрыптаудың екінші кілті",
+          "learningObjective": "«Сұрыптаудың екінші кілті» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық процестер мен жүйелер"
+        },
+        {
+          "id": "informatics-v4-13",
+          "subjectId": "informatics",
+          "topicId": "variant-four-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Әр қалаға бір топ құрылған. Үштен аз жолы бар топтарды нәтижеден алып тастау үшін қай шарт керек?",
+          "answers": [
+            "WHERE COUNT(*) >= 3",
+            "HAVING COUNT(*) >= 3",
+            "HAVING COUNT(*) < 3",
+            "LIMIT 3"
+          ],
+          "correctIndex": 1,
+          "explanation": "HAVING топталған нәтижелерді сүзеді. Кемінде үш жолы бар топтар ғана қалады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "SQLite · SELECT, SQLite қозғалтқышында орындалып тексерілді",
+            "url": "https://sqlite.org/lang_select.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "HAVING COUNT(*) >= 3. HAVING топталған нәтижелерді сүзеді. Кемінде үш жолы бар топтар ғана қалады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Топты сүзгілеу",
+          "learningObjective": "«Топты сүзгілеу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық процестер мен жүйелер"
+        },
+        {
+          "id": "informatics-v4-14",
+          "subjectId": "informatics",
+          "topicId": "variant-four-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "teams кестесінің id мәндері 1, 2, 3. members кестесінің team_id мәндері 1, 1, 3. INNER JOIN арқылы id теңдігімен біріктіргенде неше жол шығады?",
+          "answers": [
+            "3",
+            "2",
+            "4",
+            "6"
+          ],
+          "correctIndex": 0,
+          "explanation": "1 нөмірлі топ екі мүшемен, 3 нөмірлі топ бір мүшемен сәйкеседі. 2 нөмірлі топтың сәйкестігі жоқ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "SQLite · SELECT, SQLite қозғалтқышында орындалып тексерілді",
+            "url": "https://sqlite.org/lang_select.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "3. 1 нөмірлі топ екі мүшемен, 3 нөмірлі топ бір мүшемен сәйкеседі. 2 нөмірлі топтың сәйкестігі жоқ."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Ішкі біріктіру",
+          "learningObjective": "«Ішкі біріктіру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық процестер мен жүйелер"
+        },
+        {
+          "id": "informatics-v4-15",
+          "subjectId": "informatics",
+          "topicId": "variant-four-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "x мәндері 1, 3, 5, 7. WHERE x IN (1, 5, 6) шарты қандай мәндерді қалдырады?",
+          "answers": [
+            "1, 5 және 6",
+            "3 және 7",
+            "Тек 6",
+            "1 және 5"
+          ],
+          "correctIndex": 3,
+          "explanation": "IN шарттағы тізіммен салыстырады, ал 6 бастапқы деректе жоқ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "SQLite · SQL Expressions, SQLite қозғалтқышында орындалып тексерілді",
+            "url": "https://sqlite.org/lang_expr.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "1 және 5. IN шарттағы тізіммен салыстырады, ал 6 бастапқы деректе жоқ."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Таңдаулар тізімі",
+          "learningObjective": "«Таңдаулар тізімі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық процестер мен жүйелер"
+        },
+        {
+          "id": "informatics-v4-16",
+          "subjectId": "informatics",
+          "topicId": "variant-four-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "SELECT 2 UNION ALL SELECT 2 UNION ALL SELECT 3 неше жол қайтарады?",
+          "answers": [
+            "2",
+            "1",
+            "3",
+            "4"
+          ],
+          "correctIndex": 2,
+          "explanation": "UNION ALL қайталанған 2 мәнін алып тастамайды. Екі жолда 2, бір жолда 3 тұрады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "SQLite · SELECT, SQLite қозғалтқышында орындалып тексерілді",
+            "url": "https://sqlite.org/lang_select.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "3. UNION ALL қайталанған 2 мәнін алып тастамайды. Екі жолда 2, бір жолда 3 тұрады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Қайталанатын жолдарды біріктіру",
+          "learningObjective": "«Қайталанатын жолдарды біріктіру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық процестер мен жүйелер"
+        },
+        {
+          "id": "informatics-v4-17",
+          "subjectId": "informatics",
+          "topicId": "variant-four-section-5",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "A тобында үш, B тобында нөл мүше бар. LEFT JOIN нәтижесі бойынша әр топқа COUNT(members.id) есептеледі, сәйкес мүшелердің id мәндері NULL емес. A мен B нәтижелері қандай?",
+          "answers": [
+            "3 және 1",
+            "3 және 0",
+            "4 және 0",
+            "3 және 3"
+          ],
+          "correctIndex": 1,
+          "explanation": "Сәйкестіксіз B жолында members.id NULL. COUNT(members.id) ол мәнді санамайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "SQLite · Aggregate Functions, SQLite қозғалтқышында орындалып тексерілді",
+            "url": "https://sqlite.org/lang_aggfunc.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "3 және 0. Сәйкестіксіз B жолында members.id NULL. COUNT(members.id) ол мәнді санамайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Сол жақ біріктірудегі санау",
+          "learningObjective": "«Сол жақ біріктірудегі санау» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық процестер мен жүйелер"
+        },
+        {
+          "id": "informatics-v4-18",
+          "subjectId": "informatics",
+          "topicId": "variant-four-section-5",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "A тобындағы ұпайлар 2, 7, 9, B тобында 4, 8. WHERE points >= 5 арқылы сүзген соң GROUP BY team HAVING SUM(points) >= 10 орындалады. Қай топ қалады?",
+          "answers": [
+            "Тек A",
+            "Тек B",
+            "A және B",
+            "Ешқайсысы"
+          ],
+          "correctIndex": 0,
+          "explanation": "Сүзгіден кейін A сомасы 7 + 9 = 16, B сомасы 8. Шектен A ғана өтеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "SQLite · SELECT, SQLite қозғалтқышында орындалып тексерілді",
+            "url": "https://sqlite.org/lang_select.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тек A. Сүзгіден кейін A сомасы 7 + 9 = 16, B сомасы 8. Шектен A ғана өтеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "WHERE және HAVING реті",
+          "learningObjective": "«WHERE және HAVING реті» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық процестер мен жүйелер"
+        },
+        {
+          "id": "informatics-v4-19",
+          "subjectId": "informatics",
+          "topicId": "variant-four-section-5",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "books кестесінде 1, 2 және 3 нөмірлі кітап бар. loans кестесінде кітап нөмірлері 1 және 3. Әр кітапқа WHERE NOT EXISTS (SELECT 1 FROM loans WHERE loans.book_id = books.id) қолданылса, қай кітап қалады?",
+          "answers": [
+            "1 және 3",
+            "1, 2 және 3",
+            "Ешқайсысы",
+            "Тек 2"
+          ],
+          "correctIndex": 3,
+          "explanation": "Ішкі сұрау сол кітапқа сәйкес қарыз жазбасын іздейді. Тек 2 нөмірі үшін сәйкестік жоқ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "SQLite · SQL Expressions, SQLite қозғалтқышында орындалып тексерілді",
+            "url": "https://sqlite.org/lang_expr.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тек 2. Ішкі сұрау сол кітапқа сәйкес қарыз жазбасын іздейді. Тек 2 нөмірі үшін сәйкестік жоқ."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Корреляциялық ішкі сұрау",
+          "learningObjective": "«Корреляциялық ішкі сұрау» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық процестер мен жүйелер"
+        },
+        {
+          "id": "informatics-v4-20",
+          "subjectId": "informatics",
+          "topicId": "variant-four-section-5",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "t кестесіндегі x мәндері 2, 4, NULL. WHERE x NOT IN (2, NULL) шарты неше жол қалдырады?",
+          "answers": [
+            "1",
+            "2",
+            "0",
+            "3"
+          ],
+          "correctIndex": 2,
+          "explanation": "2 үшін шарт жалған. 4 және NULL үшін нәтиже белгісіз, ал WHERE тек ақиқат шарттарды қабылдайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "SQLite · SQL Expressions, SQLite қозғалтқышында орындалып тексерілді",
+            "url": "https://sqlite.org/lang_expr.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "0. 2 үшін шарт жалған. 4 және NULL үшін нәтиже белгісіз, ал WHERE тек ақиқат шарттарды қабылдайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Үш мәнді логика",
+          "learningObjective": "«Үш мәнді логика» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Ақпараттық процестер мен жүйелер"
+        }
+      ]
     }
   ]
 }

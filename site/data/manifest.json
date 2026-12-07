@@ -508,7 +508,7 @@
       "name": "Информатика",
       "icon": "01",
       "mandatory": false,
-      "questionCount": 63,
+      "questionCount": 83,
       "approvedQuestionCount": 0,
       "file": "./questions/informatics.json",
       "topics": [
@@ -546,6 +546,11 @@
           "id": "variant-three-section-3",
           "title": "Компьютерлік ойлау",
           "questionCount": 13
+        },
+        {
+          "id": "variant-four-section-5",
+          "title": "Ақпараттық процестер мен жүйелер",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
