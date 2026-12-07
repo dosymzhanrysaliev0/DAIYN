@@ -333,7 +333,7 @@
       "name": "Математика",
       "icon": "∑",
       "mandatory": false,
-      "questionCount": 83,
+      "questionCount": 103,
       "approvedQuestionCount": 0,
       "file": "./questions/mathematics.json",
       "topics": [
@@ -441,6 +441,11 @@
           "id": "variant-four-section-4",
           "title": "Теңсіздіктер",
           "questionCount": 2
+        },
+        {
+          "id": "variant-five-section-7",
+          "title": "Математикалық модельдеу мен талдау",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {

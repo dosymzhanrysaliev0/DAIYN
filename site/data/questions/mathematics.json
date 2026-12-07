@@ -3169,6 +3169,752 @@
           "officialSection": "Теңсіздіктер"
         }
       ]
+    },
+    {
+      "id": "variant-five-section-7",
+      "title": "Математикалық модельдеу мен талдау",
+      "questions": [
+        {
+          "id": "mathematics-v5-01",
+          "subjectId": "mathematics",
+          "topicId": "variant-five-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "f(x) = x⁵ функциясының туындысы қандай?",
+          "answers": [
+            "x⁴",
+            "5x⁴",
+            "5x⁵",
+            "4x⁵"
+          ],
+          "correctIndex": 1,
+          "explanation": "Дәреже ережесі бойынша көрсеткіш коэффициентке айналады, ал дәреже көрсеткіші бірге кемиді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · Differentiation Rules",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53575/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "5x⁴. Дәреже ережесі бойынша көрсеткіш коэффициентке айналады, ал дәреже көрсеткіші бірге кемиді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Дәреженің туындысы",
+          "learningObjective": "«Дәреженің туындысы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v5-02",
+          "subjectId": "mathematics",
+          "topicId": "variant-five-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "f(x) = 7x − 3 функциясының туындысын тап.",
+          "answers": [
+            "7",
+            "−3",
+            "7x",
+            "4"
+          ],
+          "correctIndex": 0,
+          "explanation": "7x-тің туындысы 7, ал тұрақты −3-тің туындысы нөл.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · Differentiation Rules",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53575/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "7. 7x-тің туындысы 7, ал тұрақты −3-тің туындысы нөл."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Тұрақты қосылғыш",
+          "learningObjective": "«Тұрақты қосылғыш» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v5-03",
+          "subjectId": "mathematics",
+          "topicId": "variant-five-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "x ≠ 0 болғанда f(x) = 4/x функциясының туындысы қандай?",
+          "answers": [
+            "4/x²",
+            "−4/x",
+            "4",
+            "−4/x²"
+          ],
+          "correctIndex": 3,
+          "explanation": "4/x = 4x⁻¹, оның туындысы −4x⁻².",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · Differentiation Rules",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53575/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "−4/x². 4/x = 4x⁻¹, оның туындысы −4x⁻²."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Теріс дәреженің туындысы",
+          "learningObjective": "«Теріс дәреженің туындысы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v5-04",
+          "subjectId": "mathematics",
+          "topicId": "variant-five-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "f′(3) = −2 болса, графиктің x = 3-тегі жанамасы туралы не айтуға болады?",
+          "answers": [
+            "y осімен қиылысу нүктесі −2.",
+            "Графиктің осы нүктедегі ординатасы −2.",
+            "Бұрыштық коэффициенті −2.",
+            "Жанаманың теңдеуі x = −2."
+          ],
+          "correctIndex": 2,
+          "explanation": "Туынды жанаманың көлбеулігін білдіреді. f(3) мәні берілмеген.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · The Derivative as a Function",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53573/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бұрыштық коэффициенті −2.. Туынды жанаманың көлбеулігін білдіреді. f(3) мәні берілмеген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Туындының геометриялық мағынасы",
+          "learningObjective": "«Туындының геометриялық мағынасы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v5-05",
+          "subjectId": "mathematics",
+          "topicId": "variant-five-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жол s(t) = 5t² метрмен берілген. t = 2 с кезіндегі лездік жылдамдық қандай?",
+          "answers": [
+            "10 м/с",
+            "20 м/с",
+            "5 м/с",
+            "40 м/с"
+          ],
+          "correctIndex": 1,
+          "explanation": "Жылдамдық — жолдың уақыт бойынша туындысы. v(t) = 10t, демек v(2) = 20.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · The Derivative as a Function",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53573/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "20 м/с. Жылдамдық — жолдың уақыт бойынша туындысы. v(t) = 10t, демек v(2) = 20."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Лездік жылдамдық",
+          "learningObjective": "«Лездік жылдамдық» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v5-06",
+          "subjectId": "mathematics",
+          "topicId": "variant-five-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "f(x) = √(x²) графигі x = 0-де неге дифференциалданбайды?",
+          "answers": [
+            "Сол жақ көлбеулік −1, оң жақ көлбеулік 1.",
+            "Функция x = 0-де анықталмаған.",
+            "Екі жақтағы көлбеулік те 0.",
+            "x = 0-де функцияның мәні шексіз."
+          ],
+          "correctIndex": 0,
+          "explanation": "√(x²) = x-тің абсолют мәні. Екі жақтан есептелген көлбеуліктер әртүрлі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · The Derivative as a Function",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53573/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Сол жақ көлбеулік −1, оң жақ көлбеулік 1.. √(x²) = x-тің абсолют мәні. Екі жақтан есептелген көлбеуліктер әртүрлі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Бұрыштық нүкте",
+          "learningObjective": "«Бұрыштық нүкте» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v5-07",
+          "subjectId": "mathematics",
+          "topicId": "variant-five-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір аралықта f′(x) барлық нүктеде теріс. Сол аралықта f қалай өзгереді?",
+          "answers": [
+            "Өседі.",
+            "Тұрақты болады.",
+            "Қасиетін анықтау мүмкін емес.",
+            "Кемиді."
+          ],
+          "correctIndex": 3,
+          "explanation": "Туындының теріс таңбасы функцияның сол аралықта кемитінін білдіреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · Derivatives and the Shape of a Graph",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53613/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Кемиді.. Туындының теріс таңбасы функцияның сол аралықта кемитінін білдіреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Өсу шарты",
+          "learningObjective": "«Өсу шарты» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v5-08",
+          "subjectId": "mathematics",
+          "topicId": "variant-five-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Туынды x = 1 нүктесінің сол жағында теріс, оң жағында оң. Функция осы нүктеде қандай жергілікті экстремумға ие?",
+          "answers": [
+            "Максимум",
+            "Экстремум жоқ",
+            "Минимум",
+            "Екі экстремум қатар бар"
+          ],
+          "correctIndex": 2,
+          "explanation": "Функция алдымен кемиді, кейін өседі, сондықтан ауысу нүктесінде жергілікті минимум бар.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · Derivatives and the Shape of a Graph",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53613/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Минимум. Функция алдымен кемиді, кейін өседі, сондықтан ауысу нүктесінде жергілікті минимум бар."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Туынды таңбасының ауысуы",
+          "learningObjective": "«Туынды таңбасының ауысуы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v5-09",
+          "subjectId": "mathematics",
+          "topicId": "variant-five-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "x = 1 кезінде f′(1) = 2 және g′(1) = −3. (2f + g)′(1) неге тең?",
+          "answers": [
+            "−1",
+            "1",
+            "4",
+            "7"
+          ],
+          "correctIndex": 1,
+          "explanation": "Туынды сызықтық: 2f′(1) + g′(1) = 4 − 3 = 1.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · Differentiation Rules",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53575/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "1. Туынды сызықтық: 2f′(1) + g′(1) = 4 − 3 = 1."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Туындылар қосындысы",
+          "learningObjective": "«Туындылар қосындысы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v5-10",
+          "subjectId": "mathematics",
+          "topicId": "variant-five-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "f(2) = 3 және f(6) = 15. Осы нүктелер арқылы өтетін қиюшының бұрыштық коэффициенті қандай?",
+          "answers": [
+            "3",
+            "4",
+            "6",
+            "12"
+          ],
+          "correctIndex": 0,
+          "explanation": "Қиюшының көлбеулігі (15 − 3)/(6 − 2) = 3.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · The Derivative as a Function",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53573/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "3. Қиюшының көлбеулігі (15 − 3)/(6 − 2) = 3."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Орташа өзгеріс жылдамдығы",
+          "learningObjective": "«Орташа өзгеріс жылдамдығы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v5-11",
+          "subjectId": "mathematics",
+          "topicId": "variant-five-section-7",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "f(x) = x²(x³ + 1). f′(1) мәнін тап.",
+          "answers": [
+            "5",
+            "4",
+            "2",
+            "7"
+          ],
+          "correctIndex": 3,
+          "explanation": "Көбейтінді ережесі бойынша f′(1) = 2·(1 + 1) + 1·3 = 7.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · Differentiation Rules",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53575/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "7. Көбейтінді ережесі бойынша f′(1) = 2·(1 + 1) + 1·3 = 7."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Көбейтіндінің туындысы",
+          "learningObjective": "«Көбейтіндінің туындысы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v5-12",
+          "subjectId": "mathematics",
+          "topicId": "variant-five-section-7",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "f(x) = (x + 2)/(x − 1). f′(4) неге тең?",
+          "answers": [
+            "1/3",
+            "−2/3",
+            "−1/3",
+            "−3"
+          ],
+          "correctIndex": 2,
+          "explanation": "Алымның туындысы мен бөлімнің туындысы 1. f′(4) = (3 − 6)/9 = −1/3.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · Differentiation Rules",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53575/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "−1/3. Алымның туындысы мен бөлімнің туындысы 1. f′(4) = (3 − 6)/9 = −1/3."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Бөліндінің туындысы",
+          "learningObjective": "«Бөліндінің туындысы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v5-13",
+          "subjectId": "mathematics",
+          "topicId": "variant-five-section-7",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "f(x) = (3x² − 1)⁴. f′(1) мәнін есепте.",
+          "answers": [
+            "32",
+            "192",
+            "48",
+            "96"
+          ],
+          "correctIndex": 1,
+          "explanation": "Сыртқы туынды 4(3x² − 1)³, ішкі туынды 6x. x = 1-де көбейтінді 4·8·6 = 192.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · The Chain Rule",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53581/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "192. Сыртқы туынды 4(3x² − 1)³, ішкі туынды 6x. x = 1-де көбейтінді 4·8·6 = 192."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Қабаттасқан дәреже",
+          "learningObjective": "«Қабаттасқан дәреже» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v5-14",
+          "subjectId": "mathematics",
+          "topicId": "variant-five-section-7",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "y = x³ графигіне x = 2 нүктесінде жүргізілген жанаманы тап.",
+          "answers": [
+            "y = 12x − 16",
+            "y = 8x − 8",
+            "y = 12x + 8",
+            "y = 6x − 4"
+          ],
+          "correctIndex": 0,
+          "explanation": "Жанама (2; 8) нүктесінен өтеді, көлбеулігі 3·2² = 12. Демек y − 8 = 12(x − 2).",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · The Derivative as a Function",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53573/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "y = 12x − 16. Жанама (2; 8) нүктесінен өтеді, көлбеулігі 3·2² = 12. Демек y − 8 = 12(x − 2)."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Жанаманың теңдеуі",
+          "learningObjective": "«Жанаманың теңдеуі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v5-15",
+          "subjectId": "mathematics",
+          "topicId": "variant-five-section-7",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "f(x) = (x − 2)³ функциясының x = 2-дегі нүктесі қандай?",
+          "answers": [
+            "Жергілікті максимум.",
+            "Жергілікті минимум.",
+            "Туындысы анықталмайды.",
+            "Туындысы нөл, бірақ жергілікті экстремум жоқ."
+          ],
+          "correctIndex": 3,
+          "explanation": "f′(x) = 3(x − 2)². Ол x = 2-де нөл, бірақ екі жағында да оң, сондықтан функция өсуін жалғастырады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · Derivatives and the Shape of a Graph",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53613/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Туындысы нөл, бірақ жергілікті экстремум жоқ.. f′(x) = 3(x − 2)². Ол x = 2-де нөл, бірақ екі жағында да оң, сондықтан функция өсуін жалғастырады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Экстремумсыз стационар нүкте",
+          "learningObjective": "«Экстремумсыз стационар нүкте» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v5-16",
+          "subjectId": "mathematics",
+          "topicId": "variant-five-section-7",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "f′(x) = (x + 1)(x − 4). Туынды қай жерде оң?",
+          "answers": [
+            "(−1; 4)",
+            "(−∞; 4)",
+            "(−∞; −1) және (4; +∞)",
+            "(−1; +∞)"
+          ],
+          "correctIndex": 2,
+          "explanation": "Көбейткіштер −1-ден сол жақта екеуі де теріс, 4-тен оң жақта екеуі де оң. Ортасында таңбалары қарама-қарсы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · Derivatives and the Shape of a Graph",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53613/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "(−∞; −1) және (4; +∞). Көбейткіштер −1-ден сол жақта екеуі де теріс, 4-тен оң жақта екеуі де оң. Ортасында таңбалары қарама-қарсы."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Өсу аралығын анықтау",
+          "learningObjective": "«Өсу аралығын анықтау» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v5-17",
+          "subjectId": "mathematics",
+          "topicId": "variant-five-section-7",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қабырғасы 18 см шаршы қағаздың төрт бұрышынан қабырғасы x см шаршы қиылып, үсті ашық қорап жасалады. Көлем ең үлкен болу үшін x қанша болуы керек?",
+          "answers": [
+            "6 см",
+            "3 см",
+            "4,5 см",
+            "2 см"
+          ],
+          "correctIndex": 1,
+          "explanation": "V = x(18 − 2x)², 0 < x < 9. V′ = (18 − 2x)(18 − 6x) таңбасын x = 3-те оңнан теріске өзгертеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · Applied Optimization Problems",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53614/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "3 см. V = x(18 − 2x)², 0 < x < 9. V′ = (18 − 2x)(18 − 6x) таңбасын x = 3-те оңнан теріске өзгертеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Ашық қорапты оңтайландыру",
+          "learningObjective": "«Ашық қорапты оңтайландыру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v5-18",
+          "subjectId": "mathematics",
+          "topicId": "variant-five-section-7",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "f(x) = x³ − 3x функциясының [−2; 3] кесіндісіндегі ең үлкен мәні қандай?",
+          "answers": [
+            "18",
+            "2",
+            "−2",
+            "6"
+          ],
+          "correctIndex": 0,
+          "explanation": "Сындық нүктелер −1 және 1. Шеттер мен сындық нүктелердегі мәндер: f(−2)=−2, f(−1)=2, f(1)=−2, f(3)=18. Ең үлкені 18.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · Derivatives and the Shape of a Graph",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53613/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "18. Сындық нүктелер −1 және 1. Шеттер мен сындық нүктелердегі мәндер: f(−2)=−2, f(−1)=2, f(1)=−2, f(3)=18. Ең үлкені 18."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Кесіндідегі абсолют максимум",
+          "learningObjective": "«Кесіндідегі абсолют максимум» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v5-19",
+          "subjectId": "mathematics",
+          "topicId": "variant-five-section-7",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Шеңбер ауданы S = πr², ал радиусы r(t) = 2t + 1 см. t = 2 с кезіндегі ауданның өзгеру жылдамдығы қандай?",
+          "answers": [
+            "10π см²/с",
+            "25π см²/с",
+            "4π см²/с",
+            "20π см²/с"
+          ],
+          "correctIndex": 3,
+          "explanation": "dS/dt = 2πr·dr/dt. t = 2-де r = 5 және dr/dt = 2, сондықтан жылдамдық 20π.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · The Chain Rule",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53581/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "20π см²/с. dS/dt = 2πr·dr/dt. t = 2-де r = 5 және dr/dt = 2, сондықтан жылдамдық 20π."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Күрделі тәуелділіктің жылдамдығы",
+          "learningObjective": "«Күрделі тәуелділіктің жылдамдығы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v5-20",
+          "subjectId": "mathematics",
+          "topicId": "variant-five-section-7",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "y = 2x + 5 түзуіндегі қай нүкте координаталар басына ең жақын?",
+          "answers": [
+            "(−2,5; 0)",
+            "(0; 5)",
+            "(−2; 1)",
+            "(−1; 3)"
+          ],
+          "correctIndex": 2,
+          "explanation": "Қашықтық квадраты x² + (2x + 5)². Оның туындысы 10x + 20, сондықтан минимум x = −2-де, ал y = 1.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus 1 · Applied Optimization Problems",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53614/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "(−2; 1). Қашықтық квадраты x² + (2x + 5)². Оның туындысы 10x + 20, сондықтан минимум x = −2-де, ал y = 1."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Нүктеден түзуге ең аз қашықтық",
+          "learningObjective": "«Нүктеден түзуге ең аз қашықтық» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        }
+      ]
     }
   ]
 }
