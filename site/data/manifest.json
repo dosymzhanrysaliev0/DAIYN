@@ -1043,7 +1043,7 @@
       "name": "Құқық негіздері",
       "icon": "§",
       "mandatory": false,
-      "questionCount": 83,
+      "questionCount": 103,
       "approvedQuestionCount": 0,
       "file": "./questions/law.json",
       "topics": [
@@ -1129,6 +1129,11 @@
         },
         {
           "id": "variant-four-section-5",
+          "title": "Халықаралық құқық",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-five-section-5",
           "title": "Халықаралық құқық",
           "questionCount": 20
         }

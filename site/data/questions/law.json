@@ -3145,6 +3145,752 @@
           "officialSection": "Халықаралық құқық"
         }
       ]
+    },
+    {
+      "id": "variant-five-section-5",
+      "title": "Халықаралық құқық",
+      "questions": [
+        {
+          "id": "law-v5-01",
+          "subjectId": "law",
+          "topicId": "variant-five-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Декларацияның 1-бабына сай адамдар қандай болып дүниеге келеді?",
+          "answers": [
+            "Құқықтары қызметіне қарай бөлінген",
+            "Еркін әрі қадір-қасиеті мен құқықтары тең",
+            "Заң алдындағы орны тегіне тәуелді",
+            "Қадір-қасиеті мүлкімен өлшенетін"
+          ],
+          "correctIndex": 1,
+          "explanation": "1-бап барлық адам еркін әрі қадір-қасиеті мен құқықтары тең болып туатынын айтады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Еркін әрі қадір-қасиеті мен құқықтары тең. 1-бап барлық адам еркін әрі қадір-қасиеті мен құқықтары тең болып туатынын айтады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Қадір-қасиет",
+          "learningObjective": "«Қадір-қасиет» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v5-02",
+          "subjectId": "law",
+          "topicId": "variant-five-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "3-бап өмір сүру және бостандық құқықтарымен бірге нені атайды?",
+          "answers": [
+            "Жеке бас қауіпсіздігін",
+            "Мемлекеттік қызметке тең қолжетімділікті",
+            "Мәдени өмірге қатысуды",
+            "Кәсіподақ құруды"
+          ],
+          "correctIndex": 0,
+          "explanation": "3-бап осы үш құқықты бірге атайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жеке бас қауіпсіздігін. 3-бап осы үш құқықты бірге атайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Жеке бас қауіпсіздігі",
+          "learningObjective": "«Жеке бас қауіпсіздігі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v5-03",
+          "subjectId": "law",
+          "topicId": "variant-five-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "4-бап құлдықпен қатар нені барлық түрінде тыйым салады?",
+          "answers": [
+            "Азаматтықты өзгертуді",
+            "Сауда бірлестіктерін",
+            "Адамдардың көшуін",
+            "Құл саудасын"
+          ],
+          "correctIndex": 3,
+          "explanation": "4-бап құлдық пен құл саудасына барлық түрінде тыйым салады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Құл саудасын. 4-бап құлдық пен құл саудасына барлық түрінде тыйым салады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Құл саудасы",
+          "learningObjective": "«Құл саудасы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v5-04",
+          "subjectId": "law",
+          "topicId": "variant-five-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "5-бап қандай жазаға тыйым салады?",
+          "answers": [
+            "Шарттағы айыпақының барлық түріне",
+            "Жол ережесін бұзғаны үшін айыппұлға",
+            "Адамның қадірін қорлайтын жазаға",
+            "Сот белгілеген кез келген азаматтық міндетке"
+          ],
+          "correctIndex": 2,
+          "explanation": "5-бап азаптауға, қатыгез, адамгершілікке жатпайтын немесе қадірді қорлайтын жазаға тыйым салады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Адамның қадірін қорлайтын жазаға. 5-бап азаптауға, қатыгез, адамгершілікке жатпайтын немесе қадірді қорлайтын жазаға тыйым салады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Қадірді қорлайтын жаза",
+          "learningObjective": "«Қадірді қорлайтын жаза» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v5-05",
+          "subjectId": "law",
+          "topicId": "variant-five-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "17-бап мүлік иеленудің қандай нысандарын атайды?",
+          "answers": [
+            "Тек мемлекетпен бірге иеленуді",
+            "Жеке және басқалармен бірлесіп иеленуді",
+            "Тек жеке иеленуді",
+            "Тек мұрагерлік арқылы иеленуді"
+          ],
+          "correctIndex": 1,
+          "explanation": "17-бап адамның мүлікті жеке өзі де, басқалармен бірлесіп те иелену құқығын атайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жеке және басқалармен бірлесіп иеленуді. 17-бап адамның мүлікті жеке өзі де, басқалармен бірлесіп те иелену құқығын атайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Мүлікке ортақ иелік",
+          "learningObjective": "«Мүлікке ортақ иелік» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v5-06",
+          "subjectId": "law",
+          "topicId": "variant-five-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "23-бап бойынша жұмыскерлер өз мүдделерін қорғау үшін қандай ұйым құра алады?",
+          "answers": [
+            "Кәсіподақ",
+            "Сот алқасы",
+            "Сайлау комиссиясы",
+            "Дипломатиялық өкілдік"
+          ],
+          "correctIndex": 0,
+          "explanation": "23-бап кәсіподақ құру және оған кіру құқығын атайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Кәсіподақ. 23-бап кәсіподақ құру және оған кіру құқығын атайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Кәсіподақ",
+          "learningObjective": "«Кәсіподақ» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v5-07",
+          "subjectId": "law",
+          "topicId": "variant-five-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "23-бапта тең еңбекке ақы төлеудің қандай қағидасы берілген?",
+          "answers": [
+            "Ақыны азаматтыққа қарап белгілеу",
+            "Жалақыны тек жасына қарап бөлу",
+            "Тең еңбекке міндетті түрде әртүрлі ақы төлеу",
+            "Кемсітусіз тең ақы алу"
+          ],
+          "correctIndex": 3,
+          "explanation": "23-бап тең еңбекке кемсітусіз тең ақы алу құқығын бекітеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Кемсітусіз тең ақы алу. 23-бап тең еңбекке кемсітусіз тең ақы алу құқығын бекітеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Тең еңбекке ақы",
+          "learningObjective": "«Тең еңбекке ақы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v5-08",
+          "subjectId": "law",
+          "topicId": "variant-five-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "25-бап жеткілікті тұрмыс деңгейінің құрамына нені қосады?",
+          "answers": [
+            "Міндетті шетелдік демалысты",
+            "Мемлекеттік лауазым мен дипломатиялық мәртебені",
+            "Тамақ, киім, баспана және медициналық көмекті",
+            "Жеке кәсіпорынды тегін алуды"
+          ],
+          "correctIndex": 2,
+          "explanation": "25-бап денсаулық пен әл-ауқатқа сай тұрмыс деңгейінің құрамдастарын атайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тамақ, киім, баспана және медициналық көмекті. 25-бап денсаулық пен әл-ауқатқа сай тұрмыс деңгейінің құрамдастарын атайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Тұрмыс деңгейінің құрамдасы",
+          "learningObjective": "«Тұрмыс деңгейінің құрамдасы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v5-09",
+          "subjectId": "law",
+          "topicId": "variant-five-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "25-бап кімнің ерекше қамқорлық пен көмекке құқығын атайды?",
+          "answers": [
+            "Тек мемлекеттік қызметшінің",
+            "Ана мен баланың",
+            "Тек кәсіпорын иесінің",
+            "Тек сайлау комиссиясының"
+          ],
+          "correctIndex": 1,
+          "explanation": "25-баптың 2-тармағы ана мен балаға ерекше қамқорлық пен көмек қарастырады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ана мен баланың. 25-баптың 2-тармағы ана мен балаға ерекше қамқорлық пен көмек қарастырады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Ана мен балаға қамқорлық",
+          "learningObjective": "«Ана мен балаға қамқорлық» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v5-10",
+          "subjectId": "law",
+          "topicId": "variant-five-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "26-бап білімнің мақсаттарының бірі ретінде нені атайды?",
+          "answers": [
+            "Адам тұлғасын жан-жақты дамытуды",
+            "Бір кәсіпті бәріне міндеттеуді",
+            "Оқушылардың ортақ мәдениеттен оқшаулануын",
+            "Жоғары білімді тек бір топқа беруді"
+          ],
+          "correctIndex": 0,
+          "explanation": "26-бап білім тұлғаны дамытуға және құқықтар мен бостандықтарды құрметтеуге бағытталатынын көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Адам тұлғасын жан-жақты дамытуды. 26-бап білім тұлғаны дамытуға және құқықтар мен бостандықтарды құрметтеуге бағытталатынын көрсетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Білімнің мақсаты",
+          "learningObjective": "«Білімнің мақсаты» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v5-11",
+          "subjectId": "law",
+          "topicId": "variant-five-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Заң бір топты кемсітуге шақырудан қорғайды, бірақ екінші топты қорғаудан бас тартады. 7-баптың қай талабы ескерілуі керек?",
+          "answers": [
+            "Барлық сайлауды ашық өткізу",
+            "Кез келген шетелге еркін көшу",
+            "Еңбек уақытын есепке алу",
+            "Кемсітуге арандатудан тең қорғау"
+          ],
+          "correctIndex": 3,
+          "explanation": "7-бап кемсітуден және оған арандатудан тең қорғалу құқығын атайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Кемсітуге арандатудан тең қорғау. 7-бап кемсітуден және оған арандатудан тең қорғалу құқығын атайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Заңның тең қорғауы",
+          "learningObjective": "«Заңның тең қорғауы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v5-12",
+          "subjectId": "law",
+          "topicId": "variant-five-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Адам бір мемлекеттің шегіндегі басқа қалаға тұрақты көшкісі келеді. 13-баптың қай бөлігі тікелей қатысты?",
+          "answers": [
+            "Азаматтықтан негізсіз айырмау",
+            "Басқа елден баспана іздеу",
+            "Мемлекет ішінде жүріп-тұру және тұратын жерін таңдау",
+            "Мәдени өмірге қатысу"
+          ],
+          "correctIndex": 2,
+          "explanation": "13-баптың 1-тармағы мемлекет ішіндегі қозғалыс пен тұрғылықты жерді таңдау туралы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Мемлекет ішінде жүріп-тұру және тұратын жерін таңдау. 13-баптың 1-тармағы мемлекет ішіндегі қозғалыс пен тұрғылықты жерді таңдау туралы."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Тұрғылықты жер таңдау",
+          "learningObjective": "«Тұрғылықты жер таңдау» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v5-13",
+          "subjectId": "law",
+          "topicId": "variant-five-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "16-бап бойынша ерлі-зайыптылардың тең құқықтары қашан қолданылады?",
+          "answers": [
+            "Тек неке қиылған күні",
+            "Неке қиюда, неке кезінде және оны бұзуда",
+            "Тек неке бұзылғаннан кейін",
+            "Тек ортақ мүлік сатып алынғанда"
+          ],
+          "correctIndex": 1,
+          "explanation": "16-бап теңдікті некенің аталған үш кезеңіне де қолданады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Неке қиюда, неке кезінде және оны бұзуда. 16-бап теңдікті некенің аталған үш кезеңіне де қолданады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Некедегі теңдік кезеңдері",
+          "learningObjective": "«Некедегі теңдік кезеңдері» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v5-14",
+          "subjectId": "law",
+          "topicId": "variant-five-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Адам өз пікірін әлі жарияламаған, тек әртүрлі ақпарат көзін зерттеп жүр. 19-баптың қай бөлігі қатысты?",
+          "answers": [
+            "Ақпарат пен идеяны іздеу және алу еркіндігі",
+            "Тек дайын пікірді тарату еркіндігі",
+            "Азаматтықты өзгерту еркіндігі",
+            "Тұрғылықты жер таңдау құқығы"
+          ],
+          "correctIndex": 0,
+          "explanation": "19-бап пікір білдірумен бірге ақпаратты іздеу және алу мүмкіндігін қамтиды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ақпарат пен идеяны іздеу және алу еркіндігі. 19-бап пікір білдірумен бірге ақпаратты іздеу және алу мүмкіндігін қамтиды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Ақпаратты алу",
+          "learningObjective": "«Ақпаратты алу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v5-15",
+          "subjectId": "law",
+          "topicId": "variant-five-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Азамат мемлекетті басқаруға күнделікті өзі араласпайды, бірақ өзі еркін таңдаған өкіл арқылы қатысады. 21-бап мұны қалай сипаттайды?",
+          "answers": [
+            "Тек мемлекеттік қызметке тағайындалудың бір түрі",
+            "Қатысуға тыйым салынған жағдай",
+            "Бірлестікке мәжбүрлі мүшелік",
+            "Басқаруға қатысудың көзделген тәсілдерінің бірі"
+          ],
+          "correctIndex": 3,
+          "explanation": "21-бап тікелей және еркін таңдалған өкіл арқылы қатысуды қатар атайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Басқаруға қатысудың көзделген тәсілдерінің бірі. 21-бап тікелей және еркін таңдалған өкіл арқылы қатысуды қатар атайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Өкілдер арқылы қатысу",
+          "learningObjective": "«Өкілдер арқылы қатысу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v5-16",
+          "subjectId": "law",
+          "topicId": "variant-five-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі балаға ата-анасының некелік мәртебесіне қарай әртүрлі әлеуметтік қорғау ұсынылды. 25-баптың қай қағидасы қолданылады?",
+          "answers": [
+            "Қорғаудың түрін тек ата-ананың жұмыс орны белгілейді.",
+            "Бірдей қорғау тек кәмелетке толғаннан кейін беріледі.",
+            "Некеде немесе некесіз туған барлық бала бірдей әлеуметтік қорғауға құқылы.",
+            "Қорғау тек белгілі бір азаматтық алған соң тең болады."
+          ],
+          "correctIndex": 2,
+          "explanation": "25-бап балалардың некеде не некесіз туғанына қарамастан тең әлеуметтік қорғалуын көздейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Некеде немесе некесіз туған барлық бала бірдей әлеуметтік қорғауға құқылы.. 25-бап балалардың некеде не некесіз туғанына қарамастан тең әлеуметтік қорғалуын көздейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Баланың әлеуметтік қорғалуы",
+          "learningObjective": "«Баланың әлеуметтік қорғалуы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v5-17",
+          "subjectId": "law",
+          "topicId": "variant-five-section-5",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Әрекет жасалғанда ол қылмыс еді. Бір жылдан кейін заңдағы жаза ауырлатылды. 11-бап бұл жағдайға қандай шек қояды?",
+          "answers": [
+            "Жаңа жаза кез келген бұрынғы әрекетке міндетті түрде қолданылады.",
+            "Әрекет жасалған кезде қолданылған жазадан ауыр жаза тағайындалмауы тиіс.",
+            "Әрекет жасалғанда қылмыс болғаны тек кейінгі заңмен анықталады.",
+            "Заң өзгерсе, бастапқы жаза қандай болғаны маңызды емес."
+          ],
+          "correctIndex": 1,
+          "explanation": "11-бап әрекет жасалған кездегі қолданылатын жазадан ауыр жаза тағайындауға жол бермейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Әрекет жасалған кезде қолданылған жазадан ауыр жаза тағайындалмауы тиіс.. 11-бап әрекет жасалған кездегі қолданылатын жазадан ауыр жаза тағайындауға жол бермейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Кері күші бар ауыр жаза",
+          "learningObjective": "«Кері күші бар ауыр жаза» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v5-18",
+          "subjectId": "law",
+          "topicId": "variant-five-section-5",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "22-бап әлеуметтік, экономикалық және мәдени құқықтарды іске асырудың қандай тәсілін сипаттайды?",
+          "answers": [
+            "Ұлттық күш-жігер мен халықаралық ынтымақтастықты, мемлекеттің құрылымы мен ресурстарын ескере отырып қолдануды",
+            "Барлық мемлекетте бірдей соманы және бірдей рәсімді міндеттеуді",
+            "Тек жеке қайырымдылыққа сүйенуді",
+            "Құқықтарды іске асыруды тек шетелдік ұйымдарға тапсыруды"
+          ],
+          "correctIndex": 0,
+          "explanation": "22-бап ұлттық күш-жігерді де, халықаралық ынтымақтастықты да атайды және елдің құрылымы мен ресурстарын ескереді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ұлттық күш-жігер мен халықаралық ынтымақтастықты, мемлекеттің құрылымы мен ресурстарын ескере отырып қолдануды. 22-бап ұлттық күш-жігерді де, халықаралық ынтымақтастықты да атайды және елдің құрылымы мен ресурстарын ескереді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Мемлекеттік міндет пен ресурстар",
+          "learningObjective": "«Мемлекеттік міндет пен ресурстар» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v5-19",
+          "subjectId": "law",
+          "topicId": "variant-five-section-5",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қала тұрғындары өнер көрмесіне қатысқысы келеді, ал автор өз туындысынан туындайтын мүддесін қорғағысы келеді. 27-бап екі сұранысты қалай қамтиды?",
+          "answers": [
+            "Мәдени қатысуға рұқсат беру үшін автор мүддесін жоюды талап етеді.",
+            "Автор мүддесін қорғау үшін көрмеге қатысу құқығын алып тастайды.",
+            "Екі сұранысты да тек еңбек құқықтарына жатқызады.",
+            "Мәдени өмірге қатысу құқығын да, автордың моральдық және материалдық мүддесін қорғауды да атайды."
+          ],
+          "correctIndex": 3,
+          "explanation": "27-баптың бірінші тармағы мәдени қатысуға, екіншісі автор мүддесіне қатысты.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Мәдени өмірге қатысу құқығын да, автордың моральдық және материалдық мүддесін қорғауды да атайды.. 27-баптың бірінші тармағы мәдени қатысуға, екіншісі автор мүддесіне қатысты."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Мәдени қатысу және автор мүддесі",
+          "learningObjective": "«Мәдени қатысу және автор мүддесі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v5-20",
+          "subjectId": "law",
+          "topicId": "variant-five-section-5",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ата-ана баласына білім түрін таңдауды қалайды, мектеп бағдарламада құқықтарды құрметтеуге үйретеді. Декларацияның 26-бабы бұл екі жағдайды қалай қамтиды?",
+          "answers": [
+            "Білімнің мақсаты тек емтихан өткізу деп белгілеп, ата-ананың таңдауына тыйым салады.",
+            "Ата-ананың таңдауын мектеп бағдарламасындағы барлық құқықтық тақырыпты жоюмен теңестіреді.",
+            "Ата-ананың білім түрін таңдаудағы басым құқығын және білімнің құқықтарды құрметтеуге бағытталуын бөлек атайды.",
+            "Екі мәселені де тек 24-баптағы демалыс құқығымен байланыстырады."
+          ],
+          "correctIndex": 2,
+          "explanation": "26-баптың 2-тармағы білімнің мақсаттарын, 3-тармағы ата-ананың таңдау құқығын белгілейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Адам құқықтарының жалпыға бірдей декларациясы · Unicode UDHR мұрағаты",
+            "url": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_eng.xml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ата-ананың білім түрін таңдаудағы басым құқығын және білімнің құқықтарды құрметтеуге бағытталуын бөлек атайды.. 26-баптың 2-тармағы білімнің мақсаттарын, 3-тармағы ата-ананың таңдау құқығын белгілейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Білімді таңдау және білімнің мақсаты",
+          "learningObjective": "«Білімді таңдау және білімнің мақсаты» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Халықаралық құқық"
+        }
+      ]
     }
   ]
 }
