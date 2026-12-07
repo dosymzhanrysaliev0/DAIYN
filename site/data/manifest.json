@@ -1353,7 +1353,7 @@
       "name": "Орыс әдебиеті",
       "icon": "Л",
       "mandatory": false,
-      "questionCount": 43,
+      "questionCount": 63,
       "approvedQuestionCount": 0,
       "file": "./questions/russian-literature.json",
       "topics": [
@@ -1421,6 +1421,26 @@
           "id": "variant-two-section-5",
           "title": "05 · Культура народов мира; Природные ресурсы планеты Земля; История и личность; Реальность и фантазия; Отцы и дети: диалог и конфликт поколений; Молодёжь и средства массовой информации; Мир един: глобализация; Знаменитые люди",
           "questionCount": 3
+        },
+        {
+          "id": "text-v3-piano",
+          "title": "Пауза",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-tile",
+          "title": "Белая плитка",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-river",
+          "title": "После дождя",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-map",
+          "title": "Карта пути",
+          "questionCount": 5
         }
       ],
       "approvedBreakdown": {
