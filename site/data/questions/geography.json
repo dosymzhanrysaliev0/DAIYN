@@ -3115,6 +3115,758 @@
           "officialSection": "Географиялық зерттеу әдістері"
         }
       ]
+    },
+    {
+      "id": "variant-five-section-7",
+      "title": "Адамзаттың ғаламдық проблемалары",
+      "questions": [
+        {
+          "id": "geography-v5-01",
+          "subjectId": "geography",
+          "topicId": "variant-five-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Деректер жиынындағы «жылдық CO₂ шығарындылары» көрсеткіші қандай бірлікпен өлшенеді?",
+          "answers": [
+            "Тоннаға шаққандағы адам санымен",
+            "Миллион тоннамен",
+            "Киловатт-сағатпен",
+            "Цельсий градусымен"
+          ],
+          "correctIndex": 1,
+          "explanation": "Көрсеткіш бір жылда шыққан CO₂ массасын миллион тоннамен береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · CO₂ көрсеткіштерінің анықтамалары",
+            "url": "https://github.com/owid/co2-data/blob/22d9a01321ddec951b36f2bfc66e05dc6ad50ad8/owid-co2-codebook.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Миллион тоннамен. Көрсеткіш бір жылда шыққан CO₂ массасын миллион тоннамен береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Жылдық көмірқышқыл газы",
+          "learningObjective": "«Жылдық көмірқышқыл газы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Адамзаттың ғаламдық проблемалары"
+        },
+        {
+          "id": "geography-v5-02",
+          "subjectId": "geography",
+          "topicId": "variant-five-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Аумақтық есепте шетелде өндіріліп, Қазақстанға әкелінген болаттың өндіріс шығарындылары әдетте қайда тіркеледі?",
+          "answers": [
+            "Болат өндірілген елде",
+            "Тек сатып алған елде",
+            "Теңізге шығатын елдердің бәрінде",
+            "Әлемдік есептен алынып тасталады"
+          ],
+          "correctIndex": 0,
+          "explanation": "Аумақтық әдіс шығарындыларды тауар өндірілген және CO₂ бөлінген жерде тіркейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · CO₂ көрсеткіштерінің анықтамалары",
+            "url": "https://github.com/owid/co2-data/blob/22d9a01321ddec951b36f2bfc66e05dc6ad50ad8/owid-co2-codebook.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Болат өндірілген елде. Аумақтық әдіс шығарындыларды тауар өндірілген және CO₂ бөлінген жерде тіркейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Аумақтық есеп",
+          "learningObjective": "«Аумақтық есеп» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Адамзаттың ғаламдық проблемалары"
+        },
+        {
+          "id": "geography-v5-04",
+          "subjectId": "geography",
+          "topicId": "variant-five-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2023 жылғы аумақтық CO₂ көлемі Германияда 591,37, Польшада 283,69, Норвегияда 38,88 млн т болды. Қайсысында көлем ең жоғары?",
+          "answers": [
+            "Польшада",
+            "Норвегияда",
+            "Германияда",
+            "Үшеуінде де тең"
+          ],
+          "correctIndex": 2,
+          "explanation": "591,37 млн т — берілген үш санның ең үлкені.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · Global Carbon Budget, CO₂ деректері",
+            "url": "https://github.com/owid/co2-data/blob/22d9a01321ddec951b36f2bfc66e05dc6ad50ad8/owid-co2-data.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Германияда. 591,37 млн т — берілген үш санның ең үлкені."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Елдердің жылдық көлемі",
+          "learningObjective": "«Елдердің жылдық көлемі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Адамзаттың ғаламдық проблемалары"
+        },
+        {
+          "id": "geography-v5-05",
+          "subjectId": "geography",
+          "topicId": "variant-five-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2023 жылы әлемдік жылдық CO₂-нің Қазақстандағы үлесі 0,750%, Франциядағы үлесі 0,708% болды. Үлесі көбірек ел қайсы?",
+          "answers": [
+            "Франция",
+            "Қазақстан",
+            "Екі елде бірдей",
+            "Берілген мәлімет бойынша анықталмайды"
+          ],
+          "correctIndex": 1,
+          "explanation": "0,750% 0,708%-дан жоғары.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · Global Carbon Budget, CO₂ деректері",
+            "url": "https://github.com/owid/co2-data/blob/22d9a01321ddec951b36f2bfc66e05dc6ad50ad8/owid-co2-data.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қазақстан. 0,750% 0,708%-дан жоғары."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Әлемдік үлесті оқу",
+          "learningObjective": "«Әлемдік үлесті оқу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Адамзаттың ғаламдық проблемалары"
+        },
+        {
+          "id": "geography-v5-06",
+          "subjectId": "geography",
+          "topicId": "variant-five-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жинақталған CO₂ көрсеткіші нені қамтиды?",
+          "answers": [
+            "Қолжетімді жылдардағы жылдық шығарындылардың қосындысын",
+            "Соңғы жылдың тек қысқы айларын",
+            "Кейінгі жылдарға арналған жоспарды",
+            "Бір жылдағы атмосфера температурасын"
+          ],
+          "correctIndex": 0,
+          "explanation": "Бұл көрсеткіш алғашқы қолжетімді жылдан таңдалған жылға дейінгі аумақтық шығарындыларды жинақтайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · CO₂ көрсеткіштерінің анықтамалары",
+            "url": "https://github.com/owid/co2-data/blob/22d9a01321ddec951b36f2bfc66e05dc6ad50ad8/owid-co2-codebook.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қолжетімді жылдардағы жылдық шығарындылардың қосындысын. Бұл көрсеткіш алғашқы қолжетімді жылдан таңдалған жылға дейінгі аумақтық шығарындыларды жинақтайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Жинақталған шығарындылар ұғымы",
+          "learningObjective": "«Жинақталған шығарындылар ұғымы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Адамзаттың ғаламдық проблемалары"
+        },
+        {
+          "id": "geography-v5-07",
+          "subjectId": "geography",
+          "topicId": "variant-five-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстанда 2023 жылы көмірден 163,22, мұнайдан 66,97, газдан 36,38 млн т CO₂ шықты. Осы үшеуінің ішінде басым санат қайсы?",
+          "answers": [
+            "Мұнай",
+            "Газ",
+            "Үшеуі тең",
+            "Көмір"
+          ],
+          "correctIndex": 3,
+          "explanation": "163,22 млн т қалған екі саннан жоғары.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · Global Carbon Budget, CO₂ деректері",
+            "url": "https://github.com/owid/co2-data/blob/22d9a01321ddec951b36f2bfc66e05dc6ad50ad8/owid-co2-data.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Көмір. 163,22 млн т қалған екі саннан жоғары."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Отын санаттарын салыстыру",
+          "learningObjective": "«Отын санаттарын салыстыру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Адамзаттың ғаламдық проблемалары"
+        },
+        {
+          "id": "geography-v5-08",
+          "subjectId": "geography",
+          "topicId": "variant-five-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Осы деректер жиынындағы негізгі жылдық CO₂ көрсеткішіне қай санат кірмейді?",
+          "answers": [
+            "Көлік отынын жағудан шығатын CO₂",
+            "Цемент өндірісінен шығатын CO₂",
+            "Жер пайдаланудың өзгеруінен болатын шығарындылар",
+            "Электр өндіруге отын жағудан шығатын CO₂"
+          ],
+          "correctIndex": 2,
+          "explanation": "Код кітабы негізгі жылдық CO₂ қатары жер пайдаланудың өзгеруін қамтымайтынын көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · CO₂ көрсеткіштерінің анықтамалары",
+            "url": "https://github.com/owid/co2-data/blob/22d9a01321ddec951b36f2bfc66e05dc6ad50ad8/owid-co2-codebook.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жер пайдаланудың өзгеруінен болатын шығарындылар. Код кітабы негізгі жылдық CO₂ қатары жер пайдаланудың өзгеруін қамтымайтынын көрсетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Қамтылмайтын санат",
+          "learningObjective": "«Қамтылмайтын санат» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Адамзаттың ғаламдық проблемалары"
+        },
+        {
+          "id": "geography-v5-09",
+          "subjectId": "geography",
+          "topicId": "variant-five-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2023 жылы Францияның тұтынуға негізделген шығарындылары 404,53 млн т, аумақтық шығарындылары 269,88 млн т болды. Қай мән жоғары?",
+          "answers": [
+            "Аумақтық мән",
+            "Тұтынуға негізделген мән",
+            "Екеуі тең",
+            "Сандар бірлік жағынан салыстырылмайды"
+          ],
+          "correctIndex": 1,
+          "explanation": "Екі мән де млн тоннамен берілген. 404,53 саны 269,88-ден жоғары.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · Global Carbon Budget, CO₂ деректері",
+            "url": "https://github.com/owid/co2-data/blob/22d9a01321ddec951b36f2bfc66e05dc6ad50ad8/owid-co2-data.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тұтынуға негізделген мән. Екі мән де млн тоннамен берілген. 404,53 саны 269,88-ден жоғары."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Тұтынуға негізделген көрсеткіш",
+          "learningObjective": "«Тұтынуға негізделген көрсеткіш» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Адамзаттың ғаламдық проблемалары"
+        },
+        {
+          "id": "geography-v5-10",
+          "subjectId": "geography",
+          "topicId": "variant-five-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Германияда аумақтық CO₂ 1990 жылы 1054,80, 2023 жылы 591,37 млн т болды. Осы екі жыл арасында көрсеткіштің бағыты қандай?",
+          "answers": [
+            "Кеміген",
+            "Өскен",
+            "Өзгермеген",
+            "Екі жылдың мәні салыстырылмайды"
+          ],
+          "correctIndex": 0,
+          "explanation": "2023 жылғы мән 1990 жылғыдан төмен. Бұл екі нүкте аралық жылдардың бәрі бір бағытта өзгергенін білдірмейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · Global Carbon Budget, CO₂ деректері",
+            "url": "https://github.com/owid/co2-data/blob/22d9a01321ddec951b36f2bfc66e05dc6ad50ad8/owid-co2-data.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Кеміген. 2023 жылғы мән 1990 жылғыдан төмен. Бұл екі нүкте аралық жылдардың бәрі бір бағытта өзгергенін білдірмейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Уақыт бойынша бағыт",
+          "learningObjective": "«Уақыт бойынша бағыт» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Адамзаттың ғаламдық проблемалары"
+        },
+        {
+          "id": "geography-v5-11",
+          "subjectId": "geography",
+          "topicId": "variant-five-section-7",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстанда аумақтық CO₂ 1990 жылы 267,41, 2023 жылы 286,00 млн т болды. Айырма қанша?",
+          "answers": [
+            "18,59 млн т кему",
+            "53,41 млн т өсім",
+            "7,0 млн т кему",
+            "18,59 млн т өсім"
+          ],
+          "correctIndex": 3,
+          "explanation": "286,00 − 267,41 = 18,59 млн т.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · Global Carbon Budget, CO₂ деректері",
+            "url": "https://github.com/owid/co2-data/blob/22d9a01321ddec951b36f2bfc66e05dc6ad50ad8/owid-co2-data.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "18,59 млн т өсім. 286,00 − 267,41 = 18,59 млн т."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Абсолют өзгеріс",
+          "learningObjective": "«Абсолют өзгеріс» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Адамзаттың ғаламдық проблемалары"
+        },
+        {
+          "id": "geography-v5-13",
+          "subjectId": "geography",
+          "topicId": "variant-five-section-7",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Францияда 2023 жылғы жылдық аумақтық CO₂ 269,88 млн т, ал сол жылға дейін жинақталғаны 39 859,65 млн т. Неліктен мәндер әртүрлі?",
+          "answers": [
+            "Екеуі бір жылға қатысты, бірақ жинақталған мән жан басына бөлінген.",
+            "Бірі бір жылды, екіншісі қолжетімді жылдардың қосындысын көрсетеді.",
+            "Жылдық мән орташа температураны көрсетеді.",
+            "Жинақталған мән тек 2023 жылғы импортты қамтиды."
+          ],
+          "correctIndex": 1,
+          "explanation": "Көрсеткіштердің уақыт ауқымы әртүрлі: бір жыл және тарихи қатардың қосындысы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · Global Carbon Budget, CO₂ деректері",
+            "url": "https://github.com/owid/co2-data/blob/22d9a01321ddec951b36f2bfc66e05dc6ad50ad8/owid-co2-data.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бірі бір жылды, екіншісі қолжетімді жылдардың қосындысын көрсетеді.. Көрсеткіштердің уақыт ауқымы әртүрлі: бір жыл және тарихи қатардың қосындысы."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Жылдық және жинақталған көрсеткіш",
+          "learningObjective": "«Жылдық және жинақталған көрсеткіш» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Адамзаттың ғаламдық проблемалары"
+        },
+        {
+          "id": "geography-v5-14",
+          "subjectId": "geography",
+          "topicId": "variant-five-section-7",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2023 жылы Қазақстанда 14,07, Польшада 7,32 т/адам CO₂ тіркелді. Айырма қандай?",
+          "answers": [
+            "6,75 т/адам",
+            "21,39 т/адам",
+            "1,92 т/адам",
+            "7,32 т/адам"
+          ],
+          "correctIndex": 0,
+          "explanation": "14,07 − 7,32 = 6,75 т/адам.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · Global Carbon Budget, CO₂ деректері",
+            "url": "https://github.com/owid/co2-data/blob/22d9a01321ddec951b36f2bfc66e05dc6ad50ad8/owid-co2-data.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "6,75 т/адам. 14,07 − 7,32 = 6,75 т/адам."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Жан басына шаққандағы айырма",
+          "learningObjective": "«Жан басына шаққандағы айырма» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Адамзаттың ғаламдық проблемалары"
+        },
+        {
+          "id": "geography-v5-15",
+          "subjectId": "geography",
+          "topicId": "variant-five-section-7",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2023 жылы Германияда жалпы 591,37 млн т және 7,00 т/адам, Қазақстанда 286,00 млн т және 14,07 т/адам CO₂ тіркелді. Қай қорытынды дұрыс?",
+          "answers": [
+            "Екі көрсеткіш те Германияда жоғары.",
+            "Екі көрсеткіш те Қазақстанда жоғары.",
+            "Жалпы көлем Қазақстанда жоғары, жан басындағы көлем Германияда жоғары.",
+            "Жалпы көлем Германияда жоғары, жан басына шаққандағы көлем Қазақстанда жоғары."
+          ],
+          "correctIndex": 3,
+          "explanation": "Жалпы және жан басына шаққандағы көлем бір сұраққа жауап бермейді. Берілген сандар елдерді екі түрлі ретке қояды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · Global Carbon Budget, CO₂ деректері",
+            "url": "https://github.com/owid/co2-data/blob/22d9a01321ddec951b36f2bfc66e05dc6ad50ad8/owid-co2-data.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жалпы көлем Германияда жоғары, жан басына шаққандағы көлем Қазақстанда жоғары.. Жалпы және жан басына шаққандағы көлем бір сұраққа жауап бермейді. Берілген сандар елдерді екі түрлі ретке қояды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Жалпы көлем мен жан басындағы орын",
+          "learningObjective": "«Жалпы көлем мен жан басындағы орын» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Адамзаттың ғаламдық проблемалары"
+        },
+        {
+          "id": "geography-v5-16",
+          "subjectId": "geography",
+          "topicId": "variant-five-section-7",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2023 жылы Қазақстанда көмірден 163,22 млн т, барлық қамтылған көзден 286,00 млн т CO₂ шықты. Көмірдің үлесі шамамен қанша?",
+          "answers": [
+            "36,2%",
+            "66,0%",
+            "57,1%",
+            "17,5%"
+          ],
+          "correctIndex": 2,
+          "explanation": "163,22/286,00 × 100 ≈ 57,1%.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · Global Carbon Budget, CO₂ деректері",
+            "url": "https://github.com/owid/co2-data/blob/22d9a01321ddec951b36f2bfc66e05dc6ad50ad8/owid-co2-data.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "57,1%. 163,22/286,00 × 100 ≈ 57,1%."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Көмірдің жалпы көлемдегі үлесі",
+          "learningObjective": "«Көмірдің жалпы көлемдегі үлесі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Адамзаттың ғаламдық проблемалары"
+        },
+        {
+          "id": "geography-v5-17",
+          "subjectId": "geography",
+          "topicId": "variant-five-section-7",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстанда 1990–2023 жылдары аумақтық көлем 267,41-ден 286,00 млн т-ға, халық саны 17,15-тен 20,33 млн-ға өзгерді. Жан басына шаққандағы көлем неге азайды?",
+          "answers": [
+            "CO₂ көлемі халық санынан жылдамырақ өсті.",
+            "Халық санының салыстырмалы өсімі CO₂ көлемінің салыстырмалы өсімінен жоғары болды.",
+            "Халық саны кемігендіктен қатынас төмендеді.",
+            "Екі шама да бірдей пайызға өсті."
+          ],
+          "correctIndex": 1,
+          "explanation": "CO₂ көлемі шамамен 7,0%, халық саны 18,5% өсті. Бөлім алымнан жылдамырақ өскенде қатынас төмендейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · Global Carbon Budget, CO₂ деректері",
+            "url": "https://github.com/owid/co2-data/blob/22d9a01321ddec951b36f2bfc66e05dc6ad50ad8/owid-co2-data.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Халық санының салыстырмалы өсімі CO₂ көлемінің салыстырмалы өсімінен жоғары болды.. CO₂ көлемі шамамен 7,0%, халық саны 18,5% өсті. Бөлім алымнан жылдамырақ өскенде қатынас төмендейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Жан басына шаққандағы өзгерісті түсіндіру",
+          "learningObjective": "«Жан басына шаққандағы өзгерісті түсіндіру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Адамзаттың ғаламдық проблемалары"
+        },
+        {
+          "id": "geography-v5-18",
+          "subjectId": "geography",
+          "topicId": "variant-five-section-7",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстанның аумақтық CO₂ көлемі 1990–2023 жылдары 267,41-ден 286,00 млн т-ға өсті, ал әлемдік үлесі 1,174%-дан 0,750%-ға түсті. Осы екі өзгеріс қалай қатар болуы мүмкін?",
+          "answers": [
+            "Әлемдік CO₂ көлемі Қазақстан көрсеткішінен салыстырмалы түрде жылдамырақ өсті.",
+            "Әлемдік көлем тұрақты болғанда ғана үлес төмендейді.",
+            "Қазақстанның көлемі нөлге түскенде ғана үлес азаяды.",
+            "Әлемдік үлес елдің өз көлеміне тәуелсіз көрсеткіш."
+          ],
+          "correctIndex": 0,
+          "explanation": "Салыстырмалы үлес елдің көлемін әлемдік көлемге бөлу арқылы табылады. Бөлімнің тезірек өсуі үлесті төмендетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · Global Carbon Budget, CO₂ деректері",
+            "url": "https://github.com/owid/co2-data/blob/22d9a01321ddec951b36f2bfc66e05dc6ad50ad8/owid-co2-data.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Әлемдік CO₂ көлемі Қазақстан көрсеткішінен салыстырмалы түрде жылдамырақ өсті.. Салыстырмалы үлес елдің көлемін әлемдік көлемге бөлу арқылы табылады. Бөлімнің тезірек өсуі үлесті төмендетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Абсолют көлем мен әлемдік үлестің өзгеруі",
+          "learningObjective": "«Абсолют көлем мен әлемдік үлестің өзгеруі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Адамзаттың ғаламдық проблемалары"
+        },
+        {
+          "id": "geography-v5-19",
+          "subjectId": "geography",
+          "topicId": "variant-five-section-7",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2023 жылы Қазақстанның аумақтық шығарындылары 286,00, тұтынуға негізделгені 209,91 млн т болды. Екі есептің айырмасы нені білдіреді?",
+          "answers": [
+            "Қазақстан ешбір тауар импорттамағанын",
+            "Қазақстанның барлық шығарындылары экспорттан болғанын",
+            "Мұнайдың үлесі дәл 76,09% болғанын",
+            "Саудаға байланысты түзету тұтыну есебін шамамен 76,09 млн т азайтқанын"
+          ],
+          "correctIndex": 3,
+          "explanation": "Тұтыну есебі аумақтық көлемге импортпен байланысты шығарындыларды қосып, экспортпен байланыстысын шегереді. Айырма −76,09 млн т.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · CO₂ көрсеткіштерінің анықтамалары",
+            "url": "https://github.com/owid/co2-data/blob/22d9a01321ddec951b36f2bfc66e05dc6ad50ad8/owid-co2-codebook.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Саудаға байланысты түзету тұтыну есебін шамамен 76,09 млн т азайтқанын. Тұтыну есебі аумақтық көлемге импортпен байланысты шығарындыларды қосып, экспортпен байланыстысын шегереді. Айырма −76,09 млн т."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Сауда әсерінің бағыты",
+          "learningObjective": "«Сауда әсерінің бағыты» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Адамзаттың ғаламдық проблемалары"
+        },
+        {
+          "id": "geography-v5-20",
+          "subjectId": "geography",
+          "topicId": "variant-five-section-7",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2023 жылы Қазақстан 286,00 млн т CO₂, 20,33 млн адам, Франция 269,88 млн т CO₂, 66,44 млн адам болды. Екі елді бірге есептегенде жан басындағы көлем шамамен қандай?",
+          "answers": [
+            "9,07 т/адам",
+            "14,07 т/адам",
+            "6,41 т/адам",
+            "4,06 т/адам"
+          ],
+          "correctIndex": 2,
+          "explanation": "Екі елдің көлемін және халқын бөлек қосамыз. 555,88/86,77 ≈ 6,41 т/адам.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · Global Carbon Budget, CO₂ деректері",
+            "url": "https://github.com/owid/co2-data/blob/22d9a01321ddec951b36f2bfc66e05dc6ad50ad8/owid-co2-data.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "6,41 т/адам. Екі елдің көлемін және халқын бөлек қосамыз. 555,88/86,77 ≈ 6,41 т/адам."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Екі елдің жиынтық жан басындағы көлемі",
+          "learningObjective": "«Екі елдің жиынтық жан басындағы көлемі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Адамзаттың ғаламдық проблемалары"
+        }
+      ]
+    },
+    {
+      "id": "variant-five-section-1",
+      "title": "Географиялық зерттеу әдістері",
+      "questions": [
+        {
+          "id": "geography-v5-03",
+          "subjectId": "geography",
+          "topicId": "variant-five-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Елдің жан басына шаққандағы CO₂ шығарындыларын есептеу үшін жылдық көлем қандай шамаға бөлінеді?",
+          "answers": [
+            "Жер ауданына",
+            "Жылдағы күн санына",
+            "Экспорт құнына",
+            "Халық санына"
+          ],
+          "correctIndex": 3,
+          "explanation": "Жан басына шаққандағы көрсеткіш орташа адамға келетін көлемді береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · CO₂ көрсеткіштерінің анықтамалары",
+            "url": "https://github.com/owid/co2-data/blob/22d9a01321ddec951b36f2bfc66e05dc6ad50ad8/owid-co2-codebook.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Халық санына. Жан басына шаққандағы көрсеткіш орташа адамға келетін көлемді береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Жан басына шаққандағы мән",
+          "learningObjective": "«Жан басына шаққандағы мән» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Географиялық зерттеу әдістері"
+        },
+        {
+          "id": "geography-v5-12",
+          "subjectId": "geography",
+          "topicId": "variant-five-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстанның 2023 жылғы халқы шамамен 20,33 млн адам, аумақтық CO₂ көлемі 286,00 млн т. Жан басына шаққандағы мәні қандай?",
+          "answers": [
+            "5,81 т",
+            "20,33 т",
+            "14,07 т",
+            "0,071 т"
+          ],
+          "correctIndex": 2,
+          "explanation": "Миллион тонна мен миллион адам бірліктері қысқарады. 286,00/20,33 ≈ 14,07 тонна/адам.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Our World in Data · Global Carbon Budget, CO₂ деректері",
+            "url": "https://github.com/owid/co2-data/blob/22d9a01321ddec951b36f2bfc66e05dc6ad50ad8/owid-co2-data.csv"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "14,07 т. Миллион тонна мен миллион адам бірліктері қысқарады. 286,00/20,33 ≈ 14,07 тонна/адам."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Халық және шығарындылар",
+          "learningObjective": "«Халық және шығарындылар» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Географиялық зерттеу әдістері"
+        }
+      ]
     }
   ]
 }
