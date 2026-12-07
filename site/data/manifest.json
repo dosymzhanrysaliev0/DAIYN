@@ -1528,7 +1528,7 @@
       "name": "Орыс әдебиеті",
       "icon": "Л",
       "mandatory": false,
-      "questionCount": 63,
+      "questionCount": 83,
       "approvedQuestionCount": 0,
       "file": "./questions/russian-literature.json",
       "topics": [
@@ -1615,6 +1615,26 @@
         {
           "id": "text-v3-map",
           "title": "Карта пути",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-umbrella",
+          "title": "Угол зонта",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-fog",
+          "title": "Утренний берег",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-thread",
+          "title": "Запасная нитка",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-parcel",
+          "title": "Обратный адрес",
           "questionCount": 5
         }
       ],
