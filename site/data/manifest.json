@@ -1163,7 +1163,7 @@
       "name": "Ағылшын тілі",
       "icon": "A",
       "mandatory": false,
-      "questionCount": 83,
+      "questionCount": 103,
       "approvedQuestionCount": 0,
       "file": "./questions/english.json",
       "topics": [
@@ -1250,6 +1250,26 @@
         {
           "id": "text-v4-bench",
           "title": "The bench on the lane",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-bells",
+          "title": "A bell out of time",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-playground",
+          "title": "Drawing shade",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-thread",
+          "title": "A second spool",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-sensor",
+          "title": "One more reading",
           "questionCount": 5
         }
       ],

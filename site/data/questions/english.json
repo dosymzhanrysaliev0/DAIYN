@@ -3225,6 +3225,810 @@
           "officialSection": "Reading"
         }
       ]
+    },
+    {
+      "id": "text-v5-bells",
+      "title": "A bell out of time",
+      "questions": [
+        {
+          "id": "english-bells-01",
+          "subjectId": "english",
+          "topicId": "text-v5-bells",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "How many days did Sera check the clocks?",
+          "context": "The town clock chimed at noon, while the hall clock chimed six minutes later. People blamed the clock in the hall because its bell sounded weaker. Sera checked both clocks against a radio time signal for three days. The town clock agreed with the signal, and the hall clock lost two more minutes each day. The caretaker adjusted the hall clock, then rang its bell by hand. It remained quieter even when the clocks agreed.",
+          "contextId": "text-v5-bells",
+          "answers": [
+            "One day",
+            "Six days",
+            "Three days",
+            "Two days"
+          ],
+          "correctIndex": 2,
+          "explanation": "The passage specifies three days of checks.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "A bell out of time — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: Three days. Evidence from the passage: The passage specifies three days of checks."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "A bell out of time",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-bells-02",
+          "subjectId": "english",
+          "topicId": "text-v5-bells",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "What did Sera use as a time reference?",
+          "context": "The town clock chimed at noon, while the hall clock chimed six minutes later. People blamed the clock in the hall because its bell sounded weaker. Sera checked both clocks against a radio time signal for three days. The town clock agreed with the signal, and the hall clock lost two more minutes each day. The caretaker adjusted the hall clock, then rang its bell by hand. It remained quieter even when the clocks agreed.",
+          "contextId": "text-v5-bells",
+          "answers": [
+            "A train timetable",
+            "A phone reminder",
+            "A kitchen timer",
+            "A radio signal"
+          ],
+          "correctIndex": 3,
+          "explanation": "Sera compared both clocks with a radio time signal.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "A bell out of time — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: A radio signal. Evidence from the passage: Sera compared both clocks with a radio time signal."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "A bell out of time",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-bells-03",
+          "subjectId": "english",
+          "topicId": "text-v5-bells",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "What does “lost two more minutes each day” mean here?",
+          "context": "The town clock chimed at noon, while the hall clock chimed six minutes later. People blamed the clock in the hall because its bell sounded weaker. Sera checked both clocks against a radio time signal for three days. The town clock agreed with the signal, and the hall clock lost two more minutes each day. The caretaker adjusted the hall clock, then rang its bell by hand. It remained quieter even when the clocks agreed.",
+          "contextId": "text-v5-bells",
+          "answers": [
+            "The hall clock fell increasingly behind the correct time.",
+            "The hall clock rang two fewer times a day.",
+            "The hall clock ran ahead by two minutes.",
+            "The hall closed two minutes earlier."
+          ],
+          "correctIndex": 0,
+          "explanation": "Losing time means running slow. The delay increased daily.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "A bell out of time — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: The hall clock fell increasingly behind the correct time.. Evidence from the passage: Losing time means running slow. The delay increased daily."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "A bell out of time",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-bells-04",
+          "subjectId": "english",
+          "topicId": "text-v5-bells",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "What did the caretaker do after adjusting the clock?",
+          "context": "The town clock chimed at noon, while the hall clock chimed six minutes later. People blamed the clock in the hall because its bell sounded weaker. Sera checked both clocks against a radio time signal for three days. The town clock agreed with the signal, and the hall clock lost two more minutes each day. The caretaker adjusted the hall clock, then rang its bell by hand. It remained quieter even when the clocks agreed.",
+          "contextId": "text-v5-bells",
+          "answers": [
+            "Replaced the town clock",
+            "Rang the bell by hand",
+            "Recorded a new radio signal",
+            "Closed the hall"
+          ],
+          "correctIndex": 1,
+          "explanation": "The caretaker tested the bell manually after the adjustment.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "A bell out of time — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: Rang the bell by hand. Evidence from the passage: The caretaker tested the bell manually after the adjustment."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "A bell out of time",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-bells-05",
+          "subjectId": "english",
+          "topicId": "text-v5-bells",
+          "difficulty": "hard",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "Which observation separates the loudness of the bell from the clock’s accuracy?",
+          "context": "The town clock chimed at noon, while the hall clock chimed six minutes later. People blamed the clock in the hall because its bell sounded weaker. Sera checked both clocks against a radio time signal for three days. The town clock agreed with the signal, and the hall clock lost two more minutes each day. The caretaker adjusted the hall clock, then rang its bell by hand. It remained quieter even when the clocks agreed.",
+          "contextId": "text-v5-bells",
+          "answers": [
+            "The hall clock originally chimed six minutes later.",
+            "Sera checked the clocks for three days.",
+            "The bell remained quieter after both clocks agreed.",
+            "Many residents first blamed the weaker bell."
+          ],
+          "correctIndex": 2,
+          "explanation": "The clock’s timing was corrected while the bell’s relative loudness stayed the same.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "A bell out of time — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: The bell remained quieter after both clocks agreed.. Evidence from the passage: The clock’s timing was corrected while the bell’s relative loudness stayed the same."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "A bell out of time",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        }
+      ]
+    },
+    {
+      "id": "text-v5-playground",
+      "title": "Drawing shade",
+      "questions": [
+        {
+          "id": "english-playground-01",
+          "subjectId": "english",
+          "topicId": "text-v5-playground",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "What did the students use to draw the outlines?",
+          "context": "A group of students mapped shade in their playground. They drew the outline of each shadow in chalk at nine in the morning and again at two in the afternoon. A teacher suggested using only the afternoon outlines to choose a location for a lunchtime bench. The students disagreed. They wrote the time beside each outline and returned at lunchtime to draw a third set. One spot that was shaded in the morning lay in direct sun at lunchtime. They marked a different spot for the bench.",
+          "contextId": "text-v5-playground",
+          "answers": [
+            "Paint",
+            "Ribbon",
+            "String",
+            "Chalk"
+          ],
+          "correctIndex": 3,
+          "explanation": "They marked the shadows in chalk.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Drawing shade — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: Chalk. Evidence from the passage: They marked the shadows in chalk."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Drawing shade",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-playground-02",
+          "subjectId": "english",
+          "topicId": "text-v5-playground",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "At what time did they first draw the shadows?",
+          "context": "A group of students mapped shade in their playground. They drew the outline of each shadow in chalk at nine in the morning and again at two in the afternoon. A teacher suggested using only the afternoon outlines to choose a location for a lunchtime bench. The students disagreed. They wrote the time beside each outline and returned at lunchtime to draw a third set. One spot that was shaded in the morning lay in direct sun at lunchtime. They marked a different spot for the bench.",
+          "contextId": "text-v5-playground",
+          "answers": [
+            "Nine in the morning",
+            "Two in the afternoon",
+            "Noon",
+            "Six in the evening"
+          ],
+          "correctIndex": 0,
+          "explanation": "The first set of marks was made at nine.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Drawing shade — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: Nine in the morning. Evidence from the passage: The first set of marks was made at nine."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Drawing shade",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-playground-03",
+          "subjectId": "english",
+          "topicId": "text-v5-playground",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "Which additional time did the students choose to observe?",
+          "context": "A group of students mapped shade in their playground. They drew the outline of each shadow in chalk at nine in the morning and again at two in the afternoon. A teacher suggested using only the afternoon outlines to choose a location for a lunchtime bench. The students disagreed. They wrote the time beside each outline and returned at lunchtime to draw a third set. One spot that was shaded in the morning lay in direct sun at lunchtime. They marked a different spot for the bench.",
+          "contextId": "text-v5-playground",
+          "answers": [
+            "Sunset",
+            "Lunchtime",
+            "Midnight",
+            "The following morning"
+          ],
+          "correctIndex": 1,
+          "explanation": "The third set of observations was made at lunchtime.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Drawing shade — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: Lunchtime. Evidence from the passage: The third set of observations was made at lunchtime."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Drawing shade",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-playground-04",
+          "subjectId": "english",
+          "topicId": "text-v5-playground",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "What does “a third set” refer to?",
+          "context": "A group of students mapped shade in their playground. They drew the outline of each shadow in chalk at nine in the morning and again at two in the afternoon. A teacher suggested using only the afternoon outlines to choose a location for a lunchtime bench. The students disagreed. They wrote the time beside each outline and returned at lunchtime to draw a third set. One spot that was shaded in the morning lay in direct sun at lunchtime. They marked a different spot for the bench.",
+          "contextId": "text-v5-playground",
+          "answers": [
+            "Another team of students",
+            "A third proposed bench",
+            "Another group of shadow outlines",
+            "Three new colours of chalk"
+          ],
+          "correctIndex": 2,
+          "explanation": "The students already had two sets of outlines and added one at lunchtime.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Drawing shade — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: Another group of shadow outlines. Evidence from the passage: The students already had two sets of outlines and added one at lunchtime."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Drawing shade",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-playground-05",
+          "subjectId": "english",
+          "topicId": "text-v5-playground",
+          "difficulty": "hard",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "Why was a lunchtime observation more useful than the teacher’s suggestion?",
+          "context": "A group of students mapped shade in their playground. They drew the outline of each shadow in chalk at nine in the morning and again at two in the afternoon. A teacher suggested using only the afternoon outlines to choose a location for a lunchtime bench. The students disagreed. They wrote the time beside each outline and returned at lunchtime to draw a third set. One spot that was shaded in the morning lay in direct sun at lunchtime. They marked a different spot for the bench.",
+          "contextId": "text-v5-playground",
+          "answers": [
+            "It measured how long it took to install the bench.",
+            "It proved that shade always remained in the same spot.",
+            "It made the morning outlines easier to erase.",
+            "It showed where shade actually fell at the intended time of use."
+          ],
+          "correctIndex": 3,
+          "explanation": "The bench was meant for lunchtime, and the passage shows that shade varies over the day.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Drawing shade — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: It showed where shade actually fell at the intended time of use.. Evidence from the passage: The bench was meant for lunchtime, and the passage shows that shade varies over the day."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Drawing shade",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        }
+      ]
+    },
+    {
+      "id": "text-v5-thread",
+      "title": "A second spool",
+      "questions": [
+        {
+          "id": "english-thread-01",
+          "subjectId": "english",
+          "topicId": "text-v5-thread",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "Which colour did Jan think was missing?",
+          "context": "Before the weaving club’s exhibition, Jan noticed that a blue stripe was missing from one panel. She found a matching spool but did not immediately add the stripe. On the maker’s diagram, the stripes on that panel stopped exactly where the yarn changed colour. The maker confirmed that the blank strip was intentional. Jan put the spool back and revised the label, explaining that the gap marked the change from one dye batch to another.",
+          "contextId": "text-v5-thread",
+          "answers": [
+            "Blue",
+            "Green",
+            "Yellow",
+            "Red"
+          ],
+          "correctIndex": 0,
+          "explanation": "The opening sentence names a blue stripe.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "A second spool — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: Blue. Evidence from the passage: The opening sentence names a blue stripe."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "A second spool",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-thread-02",
+          "subjectId": "english",
+          "topicId": "text-v5-thread",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "With whom did Jan check whether the gap was intentional?",
+          "context": "Before the weaving club’s exhibition, Jan noticed that a blue stripe was missing from one panel. She found a matching spool but did not immediately add the stripe. On the maker’s diagram, the stripes on that panel stopped exactly where the yarn changed colour. The maker confirmed that the blank strip was intentional. Jan put the spool back and revised the label, explaining that the gap marked the change from one dye batch to another.",
+          "contextId": "text-v5-thread",
+          "answers": [
+            "A visitor",
+            "The maker",
+            "The school caretaker",
+            "A dye supplier"
+          ],
+          "correctIndex": 1,
+          "explanation": "The maker confirmed the purpose of the gap.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "A second spool — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: The maker. Evidence from the passage: The maker confirmed the purpose of the gap."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "A second spool",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-thread-03",
+          "subjectId": "english",
+          "topicId": "text-v5-thread",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "What did Jan do with the matching spool in the end?",
+          "context": "Before the weaving club’s exhibition, Jan noticed that a blue stripe was missing from one panel. She found a matching spool but did not immediately add the stripe. On the maker’s diagram, the stripes on that panel stopped exactly where the yarn changed colour. The maker confirmed that the blank strip was intentional. Jan put the spool back and revised the label, explaining that the gap marked the change from one dye batch to another.",
+          "contextId": "text-v5-thread",
+          "answers": [
+            "Used it to fill the gap",
+            "Sent it to a visitor",
+            "Put it back",
+            "Displayed it in place of the panel"
+          ],
+          "correctIndex": 2,
+          "explanation": "The last sentence says Jan put the spool back.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "A second spool — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: Put it back. Evidence from the passage: The last sentence says Jan put the spool back."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "A second spool",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-thread-04",
+          "subjectId": "english",
+          "topicId": "text-v5-thread",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "What does “intentional” mean in this context?",
+          "context": "Before the weaving club’s exhibition, Jan noticed that a blue stripe was missing from one panel. She found a matching spool but did not immediately add the stripe. On the maker’s diagram, the stripes on that panel stopped exactly where the yarn changed colour. The maker confirmed that the blank strip was intentional. Jan put the spool back and revised the label, explaining that the gap marked the change from one dye batch to another.",
+          "contextId": "text-v5-thread",
+          "answers": [
+            "Hard to repair",
+            "Difficult to see",
+            "Added by mistake",
+            "Done on purpose"
+          ],
+          "correctIndex": 3,
+          "explanation": "The maker deliberately left the strip blank as a marker.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "A second spool — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: Done on purpose. Evidence from the passage: The maker deliberately left the strip blank as a marker."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "A second spool",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-thread-05",
+          "subjectId": "english",
+          "topicId": "text-v5-thread",
+          "difficulty": "hard",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "How does the revised label change a visitor’s likely interpretation?",
+          "context": "Before the weaving club’s exhibition, Jan noticed that a blue stripe was missing from one panel. She found a matching spool but did not immediately add the stripe. On the maker’s diagram, the stripes on that panel stopped exactly where the yarn changed colour. The maker confirmed that the blank strip was intentional. Jan put the spool back and revised the label, explaining that the gap marked the change from one dye batch to another.",
+          "contextId": "text-v5-thread",
+          "answers": [
+            "It presents the gap as part of the design rather than an unfinished repair.",
+            "It suggests that the panel was made from a single dye batch.",
+            "It gives instructions for stitching a new blue stripe.",
+            "It tells the visitor that the original diagram has been lost."
+          ],
+          "correctIndex": 0,
+          "explanation": "By explaining what the gap marks, the label makes the deliberate design choice clear.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "A second spool — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: It presents the gap as part of the design rather than an unfinished repair.. Evidence from the passage: By explaining what the gap marks, the label makes the deliberate design choice clear."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "A second spool",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        }
+      ]
+    },
+    {
+      "id": "text-v5-sensor",
+      "title": "One more reading",
+      "questions": [
+        {
+          "id": "english-sensor-01",
+          "subjectId": "english",
+          "topicId": "text-v5-sensor",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "What did the sensor control?",
+          "context": "An indoor garden used a sensor to control a small fan. On Monday the fan ran even after the room felt cool. The caretaker discovered that the sensor was directly above a lamp. She moved it to a shaded shelf and logged readings from both positions before changing the fan settings. The shelf reading fell sooner than the reading near the lamp. She kept the original settings for another week and asked volunteers to record when the fan stopped.",
+          "contextId": "text-v5-sensor",
+          "answers": [
+            "A lamp",
+            "A fan",
+            "A water pump",
+            "A door"
+          ],
+          "correctIndex": 1,
+          "explanation": "The opening sentence says the sensor controlled a fan.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "One more reading — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: A fan. Evidence from the passage: The opening sentence says the sensor controlled a fan."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "One more reading",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-sensor-02",
+          "subjectId": "english",
+          "topicId": "text-v5-sensor",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "Where was the sensor at first?",
+          "context": "An indoor garden used a sensor to control a small fan. On Monday the fan ran even after the room felt cool. The caretaker discovered that the sensor was directly above a lamp. She moved it to a shaded shelf and logged readings from both positions before changing the fan settings. The shelf reading fell sooner than the reading near the lamp. She kept the original settings for another week and asked volunteers to record when the fan stopped.",
+          "contextId": "text-v5-sensor",
+          "answers": [
+            "On a shaded shelf",
+            "Outside the room",
+            "Above a lamp",
+            "Under a table"
+          ],
+          "correctIndex": 2,
+          "explanation": "The caretaker found it directly above a lamp.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "One more reading — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: Above a lamp. Evidence from the passage: The caretaker found it directly above a lamp."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "One more reading",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-sensor-03",
+          "subjectId": "english",
+          "topicId": "text-v5-sensor",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "What is the meaning of “logged” in the passage?",
+          "context": "An indoor garden used a sensor to control a small fan. On Monday the fan ran even after the room felt cool. The caretaker discovered that the sensor was directly above a lamp. She moved it to a shaded shelf and logged readings from both positions before changing the fan settings. The shelf reading fell sooner than the reading near the lamp. She kept the original settings for another week and asked volunteers to record when the fan stopped.",
+          "contextId": "text-v5-sensor",
+          "answers": [
+            "Removed from the room",
+            "Compared without writing down",
+            "Reset to zero",
+            "Recorded systematically"
+          ],
+          "correctIndex": 3,
+          "explanation": "The caretaker kept a record of readings from both positions.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "One more reading — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: Recorded systematically. Evidence from the passage: The caretaker kept a record of readings from both positions."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "One more reading",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-sensor-04",
+          "subjectId": "english",
+          "topicId": "text-v5-sensor",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "What changed sooner in the shaded position?",
+          "context": "An indoor garden used a sensor to control a small fan. On Monday the fan ran even after the room felt cool. The caretaker discovered that the sensor was directly above a lamp. She moved it to a shaded shelf and logged readings from both positions before changing the fan settings. The shelf reading fell sooner than the reading near the lamp. She kept the original settings for another week and asked volunteers to record when the fan stopped.",
+          "contextId": "text-v5-sensor",
+          "answers": [
+            "The reading fell.",
+            "The fan stopped permanently.",
+            "The lamp switched off.",
+            "The room became darker."
+          ],
+          "correctIndex": 0,
+          "explanation": "The passage directly compares how soon the two temperature readings fell.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "One more reading — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: The reading fell.. Evidence from the passage: The passage directly compares how soon the two temperature readings fell."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "One more reading",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        },
+        {
+          "id": "english-sensor-05",
+          "subjectId": "english",
+          "topicId": "text-v5-sensor",
+          "difficulty": "hard",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "Why did the caretaker keep the original settings while testing the shaded position?",
+          "context": "An indoor garden used a sensor to control a small fan. On Monday the fan ran even after the room felt cool. The caretaker discovered that the sensor was directly above a lamp. She moved it to a shaded shelf and logged readings from both positions before changing the fan settings. The shelf reading fell sooner than the reading near the lamp. She kept the original settings for another week and asked volunteers to record when the fan stopped.",
+          "contextId": "text-v5-sensor",
+          "answers": [
+            "It guaranteed that both sensor positions would always give the same reading.",
+            "It let her see how changing the sensor’s position affected the fan without changing the settings as well.",
+            "It let her test two fan settings on the same sensor at once.",
+            "It showed that the lamp was no longer giving off heat."
+          ],
+          "correctIndex": 1,
+          "explanation": "Holding the settings fixed makes it easier to assess the effect of the sensor’s new position.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "One more reading — original passage supplied with the question; URL identifies the NTC Reading specification",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Answer: It let her see how changing the sensor’s position affected the fan without changing the settings as well.. Evidence from the passage: Holding the settings fixed makes it easier to assess the effect of the sensor’s new position."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "One more reading",
+          "learningObjective": "Locate evidence in a passage and use it to justify a conclusion.",
+          "officialSection": "Reading"
+        }
+      ]
     }
   ]
 }
