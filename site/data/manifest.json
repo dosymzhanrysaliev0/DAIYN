@@ -1423,7 +1423,7 @@
       "name": "Орыс тілі",
       "icon": "Я",
       "mandatory": false,
-      "questionCount": 63,
+      "questionCount": 83,
       "approvedQuestionCount": 0,
       "file": "./questions/russian-language.json",
       "topics": [
@@ -1480,6 +1480,26 @@
         {
           "id": "text-v3-model",
           "title": "Макет и чертёж",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-tickets",
+          "title": "Билет и бронь",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-types",
+          "title": "Тираж и выпуск",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-sparrows",
+          "title": "Два способа наблюдения",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-makers",
+          "title": "Точно о сроке",
           "questionCount": 5
         }
       ],
