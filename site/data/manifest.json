@@ -1088,7 +1088,7 @@
       "name": "Қазақ тілі",
       "icon": "Қ",
       "mandatory": false,
-      "questionCount": 43,
+      "questionCount": 63,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakh-language.json",
       "topics": [
@@ -1125,6 +1125,26 @@
         {
           "id": "variant-two-section-1",
           "title": "Орфографиялық және орфоэпиялық норма",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-kilim",
+          "title": "Кілемнің ізі",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-route",
+          "title": "Жаңа бағыт туралы хабарлама",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-letter",
+          "title": "Қолжазбадағы екі белгі",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-talk",
+          "title": "Жобаны таныстыру",
           "questionCount": 5
         }
       ],
