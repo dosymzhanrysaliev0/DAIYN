@@ -1268,7 +1268,7 @@
       "name": "Орыс тілі",
       "icon": "Я",
       "mandatory": false,
-      "questionCount": 43,
+      "questionCount": 63,
       "approvedQuestionCount": 0,
       "file": "./questions/russian-language.json",
       "topics": [
@@ -1306,6 +1306,26 @@
           "id": "variant-two-section-2",
           "title": "Грамматические и пунктуационные нормы",
           "questionCount": 11
+        },
+        {
+          "id": "text-v3-roof",
+          "title": "Наблюдения на крыше",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-workshop",
+          "title": "Порядок записи",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-sound",
+          "title": "Голоса двора",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-model",
+          "title": "Макет и чертёж",
+          "questionCount": 5
         }
       ],
       "approvedBreakdown": {
