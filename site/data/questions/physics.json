@@ -3097,6 +3097,752 @@
           }
         }
       ]
+    },
+    {
+      "id": "variant-five-section-8",
+      "title": "Кванттық физика",
+      "questions": [
+        {
+          "id": "physics-v5-01",
+          "subjectId": "physics",
+          "topicId": "variant-five-section-8",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Монохроматты жарық жиілігі үш есе артса, бір фотонның энергиясы қалай өзгереді?",
+          "answers": [
+            "Үш есе кемиді.",
+            "Үш есе артады.",
+            "Тоғыз есе артады.",
+            "Өзгермейді."
+          ],
+          "correctIndex": 1,
+          "explanation": "E = hf, сондықтан фотон энергиясы жиілікке тура пропорционал.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Planck and Quantum Nature of Light",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54566/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Үш есе артады.. E = hf, сондықтан фотон энергиясы жиілікке тура пропорционал."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Фотон энергиясы",
+          "learningObjective": "«Фотон энергиясы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Кванттық физика"
+        },
+        {
+          "id": "physics-v5-02",
+          "subjectId": "physics",
+          "topicId": "variant-five-section-8",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Вакуумда қай фотонның энергиясы көбірек: толқын ұзындығы 400 нм фотондікі ме, әлде 600 нм фотондікі ме?",
+          "answers": [
+            "400 нм фотондікі",
+            "600 нм фотондікі",
+            "Екеуі тең",
+            "Тек қарқындылық белгілі болса анықталады"
+          ],
+          "correctIndex": 0,
+          "explanation": "E = hc/λ. Толқын ұзындығы қысқарған сайын бір фотонның энергиясы артады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Planck and Quantum Nature of Light",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54566/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "400 нм фотондікі. E = hc/λ. Толқын ұзындығы қысқарған сайын бір фотонның энергиясы артады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Қысқа толқынды фотон",
+          "learningObjective": "«Қысқа толқынды фотон» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Кванттық физика"
+        },
+        {
+          "id": "physics-v5-03",
+          "subjectId": "physics",
+          "topicId": "variant-five-section-8",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Түскен жарық жиілігі металдың шекті жиілігінен төмен. Қарқындылықты арттырғанда кәдімгі бірфотондық фотоэффектте не болады?",
+          "answers": [
+            "Электрондар бұрынғыдан шапшаң шығады.",
+            "Фотон жиілігі өздігінен артады.",
+            "Металдың шығу жұмысы нөлге айналады.",
+            "Фотоэлектрон шықпайды."
+          ],
+          "correctIndex": 3,
+          "explanation": "Әр фотонның энергиясы шығу жұмысынан төмен. Қарқындылықты арттыру бір фотонның энергиясын өзгертпейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Einstein and the Photoelectric Effect",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54559/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Фотоэлектрон шықпайды.. Әр фотонның энергиясы шығу жұмысынан төмен. Қарқындылықты арттыру бір фотонның энергиясын өзгертпейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Фотоэффекттің қызыл шекарасы",
+          "learningObjective": "«Фотоэффекттің қызыл шекарасы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Кванттық физика"
+        },
+        {
+          "id": "physics-v5-04",
+          "subjectId": "physics",
+          "topicId": "variant-five-section-8",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Фотоэффекттегі шығу жұмысы нені білдіреді?",
+          "answers": [
+            "Бір фотонның таралу жылдамдығын",
+            "Электронның шығуға дейінгі ең үлкен импульсін",
+            "Металл бетінен электронды босатуға қажет ең аз энергияны",
+            "Металдың балқуына қажет толық жылуды"
+          ],
+          "correctIndex": 2,
+          "explanation": "Шығу жұмысы — бір электронның бетті тастап шығуына керек ең аз энергия.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Einstein and the Photoelectric Effect",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54559/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Металл бетінен электронды босатуға қажет ең аз энергияны. Шығу жұмысы — бір электронның бетті тастап шығуына керек ең аз энергия."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Шығу жұмысы",
+          "learningObjective": "«Шығу жұмысы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Кванттық физика"
+        },
+        {
+          "id": "physics-v5-05",
+          "subjectId": "physics",
+          "topicId": "variant-five-section-8",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Вакуумда фотонның толқын ұзындығы екі есе артса, импульсінің модулі қалай өзгереді?",
+          "answers": [
+            "Екі есе артады.",
+            "Екі есе кемиді.",
+            "Төрт есе кемиді.",
+            "Өзгермейді."
+          ],
+          "correctIndex": 1,
+          "explanation": "p = h/λ, сондықтан толқын ұзындығы екі еселенгенде импульс екі есе кемиді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · The Dual Nature of Light",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54552/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Екі есе кемиді.. p = h/λ, сондықтан толқын ұзындығы екі еселенгенде импульс екі есе кемиді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Фотон импульсі",
+          "learningObjective": "«Фотон импульсі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Кванттық физика"
+        },
+        {
+          "id": "physics-v5-06",
+          "subjectId": "physics",
+          "topicId": "variant-five-section-8",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бөлшек импульсі үлкейгенде де Бройль толқын ұзындығы қалай өзгереді?",
+          "answers": [
+            "Кемиді.",
+            "Артады.",
+            "Өзгермейді.",
+            "Тек бөлшек зарядталғанда өзгереді."
+          ],
+          "correctIndex": 0,
+          "explanation": "Де Бройль формуласы λ = h/p, сондықтан мәндер кері пропорционал.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · The Dual Nature of Light",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54552/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Кемиді.. Де Бройль формуласы λ = h/p, сондықтан мәндер кері пропорционал."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Де Бройль толқыны",
+          "learningObjective": "«Де Бройль толқыны» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Кванттық физика"
+        },
+        {
+          "id": "physics-v5-07",
+          "subjectId": "physics",
+          "topicId": "variant-five-section-8",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай ауысуда атом фотон шығарады?",
+          "answers": [
+            "Электрон төменнен жоғары деңгейге өтсе",
+            "Электрон сол деңгейде қалса",
+            "Атомның орны өзгеріп, ішкі күйі сақталса",
+            "Электрон жоғары энергия деңгейінен төменгі деңгейге өтсе"
+          ],
+          "correctIndex": 3,
+          "explanation": "Атомның ішкі энергиясы кемігенде деңгейлер айырымы фотон энергиясы түрінде шығады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · The Structure of the Atom",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54582/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Электрон жоғары энергия деңгейінен төменгі деңгейге өтсе. Атомның ішкі энергиясы кемігенде деңгейлер айырымы фотон энергиясы түрінде шығады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Сәуле шығару",
+          "learningObjective": "«Сәуле шығару» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Кванттық физика"
+        },
+        {
+          "id": "physics-v5-08",
+          "subjectId": "physics",
+          "topicId": "variant-five-section-8",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бор моделінде сутек атомының негізгі күйі қай бас кванттық санға сәйкес?",
+          "answers": [
+            "n = 0",
+            "n = 2",
+            "n = 1",
+            "n = ∞"
+          ],
+          "correctIndex": 2,
+          "explanation": "Байланысқан күйлер үшін n = 1, 2, … . Ең төмен энергия n = 1-де.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · The Structure of the Atom",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54582/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "n = 1. Байланысқан күйлер үшін n = 1, 2, … . Ең төмен энергия n = 1-де."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Сутектің негізгі күйі",
+          "learningObjective": "«Сутектің негізгі күйі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Кванттық физика"
+        },
+        {
+          "id": "physics-v5-09",
+          "subjectId": "physics",
+          "topicId": "variant-five-section-8",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жеке атомның сәуле шығару спектрі неге жеке сызықтардан тұрады?",
+          "answers": [
+            "Кез келген энергия айырымын атом бірдей шығарады.",
+            "Электронның рұқсат етілген энергия деңгейлері дискретті.",
+            "Фотон жылдамдығы үнемі өзгеріп отырады.",
+            "Барлық ауысуда фотон жиілігі нөл."
+          ],
+          "correctIndex": 1,
+          "explanation": "Тек рұқсат етілген деңгейлердің айырымдарына сәйкес фотон энергиялары пайда болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · The Structure of the Atom",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54582/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Электронның рұқсат етілген энергия деңгейлері дискретті.. Тек рұқсат етілген деңгейлердің айырымдарына сәйкес фотон энергиялары пайда болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Дискретті спектр",
+          "learningObjective": "«Дискретті спектр» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Кванттық физика"
+        },
+        {
+          "id": "physics-v5-10",
+          "subjectId": "physics",
+          "topicId": "variant-five-section-8",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бірдей жиіліктегі 12 фотонның әрқайсының энергиясы ε. Олардың толық энергиясы қандай?",
+          "answers": [
+            "12ε",
+            "ε/12",
+            "ε",
+            "144ε"
+          ],
+          "correctIndex": 0,
+          "explanation": "Толық энергия жеке фотондардың энергияларын қосу арқылы табылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Planck and Quantum Nature of Light",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54566/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "12ε. Толық энергия жеке фотондардың энергияларын қосу арқылы табылады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Сәуле энергиясының кванттары",
+          "learningObjective": "«Сәуле энергиясының кванттары» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Кванттық физика"
+        },
+        {
+          "id": "physics-v5-11",
+          "subjectId": "physics",
+          "topicId": "variant-five-section-8",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Фотонның энергиясы 5,2 эВ, металдың шығу жұмысы 2,4 эВ. Фотоэлектронның ең үлкен кинетикалық энергиясы қанша?",
+          "answers": [
+            "7,6 эВ",
+            "2,4 эВ",
+            "5,2 эВ",
+            "2,8 эВ"
+          ],
+          "correctIndex": 3,
+          "explanation": "Фотоэффект теңдеуі бойынша Kₘₐₓ = 5,2 − 2,4 = 2,8 эВ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Einstein and the Photoelectric Effect",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54559/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "2,8 эВ. Фотоэффект теңдеуі бойынша Kₘₐₓ = 5,2 − 2,4 = 2,8 эВ."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Фотоэлектрон энергиясының балансы",
+          "learningObjective": "«Фотоэлектрон энергиясының балансы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Кванттық физика"
+        },
+        {
+          "id": "physics-v5-12",
+          "subjectId": "physics",
+          "topicId": "variant-five-section-8",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Фотоэффект жүріп жатыр. Жиілікті сақтап, жарық қарқындылығын арттырса, электрондардың ең үлкен кинетикалық энергиясы қалай өзгереді?",
+          "answers": [
+            "Екі есе артады.",
+            "Түскен фотондар санына пропорционал кемиді.",
+            "Өзгермейді.",
+            "Шығу жұмысына тең болады."
+          ],
+          "correctIndex": 2,
+          "explanation": "Kₘₐₓ = hf − A. Жиілік пен металл өзгермесе, электронның ең үлкен энергиясы да өзгермейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Einstein and the Photoelectric Effect",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54559/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Өзгермейді.. Kₘₐₓ = hf − A. Жиілік пен металл өзгермесе, электронның ең үлкен энергиясы да өзгермейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Қарқындылық әсерін бөлу",
+          "learningObjective": "«Қарқындылық әсерін бөлу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Кванттық физика"
+        },
+        {
+          "id": "physics-v5-13",
+          "subjectId": "physics",
+          "topicId": "variant-five-section-8",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "λ = 620 нм болғанда фотон энергиясы шамамен қанша? hc ≈ 1240 эВ·нм.",
+          "answers": [
+            "1,00 эВ",
+            "2,00 эВ",
+            "0,50 эВ",
+            "4,00 эВ"
+          ],
+          "correctIndex": 1,
+          "explanation": "E = hc/λ ≈ 1240/620 = 2,00 эВ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Planck and Quantum Nature of Light",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54566/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "2,00 эВ. E = hc/λ ≈ 1240/620 = 2,00 эВ."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Фотон энергиясын есептеу",
+          "learningObjective": "«Фотон энергиясын есептеу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Кванттық физика"
+        },
+        {
+          "id": "physics-v5-14",
+          "subjectId": "physics",
+          "topicId": "variant-five-section-8",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Атом −5 эВ деңгейінен −2 эВ деңгейіне өтті. Жұтылған фотон энергиясы қанша?",
+          "answers": [
+            "3 эВ",
+            "−3 эВ",
+            "7 эВ",
+            "2 эВ"
+          ],
+          "correctIndex": 0,
+          "explanation": "Атом энергиясының өсуі (−2) − (−5) = 3 эВ. Жұтылған фотон осы энергияны береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · The Structure of the Atom",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54582/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "3 эВ. Атом энергиясының өсуі (−2) − (−5) = 3 эВ. Жұтылған фотон осы энергияны береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Фотон жұтылуы",
+          "learningObjective": "«Фотон жұтылуы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Кванттық физика"
+        },
+        {
+          "id": "physics-v5-15",
+          "subjectId": "physics",
+          "topicId": "variant-five-section-8",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі бөлшектің де Бройль толқын ұзындықтары λ₁ = 0,20 нм және λ₂ = 0,50 нм. p₁/p₂ қатынасын тап.",
+          "answers": [
+            "0,4",
+            "1",
+            "6,25",
+            "2,5"
+          ],
+          "correctIndex": 3,
+          "explanation": "Импульс толқын ұзындығына кері пропорционал. p₁/p₂ = λ₂/λ₁ = 0,50/0,20 = 2,5.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · The Dual Nature of Light",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54552/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "2,5. Импульс толқын ұзындығына кері пропорционал. p₁/p₂ = λ₂/λ₁ = 0,50/0,20 = 2,5."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Импульстерді салыстыру",
+          "learningObjective": "«Импульстерді салыстыру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Кванттық физика"
+        },
+        {
+          "id": "physics-v5-16",
+          "subjectId": "physics",
+          "topicId": "variant-five-section-8",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір атомда 4 эВ және 2 эВ энергия айырымдары бар екі сәуле шығару ауысуы байқалады. Қай ауысу жиілігі жоғары фотон береді?",
+          "answers": [
+            "2 эВ айырымды ауысу",
+            "Жиіліктер тең",
+            "4 эВ айырымды ауысу",
+            "Екеуінен де фотон шықпайды"
+          ],
+          "correctIndex": 2,
+          "explanation": "f = ΔE/h, сондықтан энергия айырымы үлкен ауысудың жиілігі де үлкен.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · The Structure of the Atom",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54582/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "4 эВ айырымды ауысу. f = ΔE/h, сондықтан энергия айырымы үлкен ауысудың жиілігі де үлкен."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Спектр жиілігін салыстыру",
+          "learningObjective": "«Спектр жиілігін салыстыру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Кванттық физика"
+        },
+        {
+          "id": "physics-v5-17",
+          "subjectId": "physics",
+          "topicId": "variant-five-section-8",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Металл үшін λ = 400 нм жарықта Kₘₐₓ = 1,10 эВ. hc ≈ 1240 эВ·нм. Фотоэффекттің ең үлкен толқын ұзындығы шамамен қанша?",
+          "answers": [
+            "400 нм",
+            "620 нм",
+            "310 нм",
+            "1130 нм"
+          ],
+          "correctIndex": 1,
+          "explanation": "Фотон энергиясы 3,10 эВ, шығу жұмысы 3,10 − 1,10 = 2,00 эВ. Шекті ұзындық 1240/2,00 = 620 нм.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Einstein and the Photoelectric Effect",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54559/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "620 нм. Фотон энергиясы 3,10 эВ, шығу жұмысы 3,10 − 1,10 = 2,00 эВ. Шекті ұзындық 1240/2,00 = 620 нм."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Шекті толқын ұзындығын шығару",
+          "learningObjective": "«Шекті толқын ұзындығын шығару» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Кванттық физика"
+        },
+        {
+          "id": "physics-v5-18",
+          "subjectId": "physics",
+          "topicId": "variant-five-section-8",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Атом −1 эВ күйден −3 эВ арқылы −7 эВ күйге екі қадаммен өтеді. Екінші фотонның жиілігі бірінші фотондікінен неше есе үлкен?",
+          "answers": [
+            "2 есе",
+            "3 есе",
+            "4 есе",
+            "0,5 есе"
+          ],
+          "correctIndex": 0,
+          "explanation": "Алғашқы ауысуда 2 эВ, екінші ауысуда 4 эВ шығады. Жиіліктер қатынасы 4/2 = 2.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · The Structure of the Atom",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54582/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "2 есе. Алғашқы ауысуда 2 эВ, екінші ауысуда 4 эВ шығады. Жиіліктер қатынасы 4/2 = 2."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Кезеңдік сәуле шығару",
+          "learningObjective": "«Кезеңдік сәуле шығару» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Кванттық физика"
+        },
+        {
+          "id": "physics-v5-19",
+          "subjectId": "physics",
+          "topicId": "variant-five-section-8",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бейрелятивистік бір бөлшектің де Бройль толқын ұзындығы бастапқының 1/3 бөлігіне қысқарды. Кинетикалық энергиясы қалай өзгереді?",
+          "answers": [
+            "Үш есе артады.",
+            "Үш есе кемиді.",
+            "Тоғыз есе кемиді.",
+            "Тоғыз есе артады."
+          ],
+          "correctIndex": 3,
+          "explanation": "λ = h/p болғандықтан импульс үш еселенеді. Бірдей массада K = p²/(2m), сондықтан энергия тоғыз еселенеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · The Dual Nature of Light",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54552/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тоғыз есе артады.. λ = h/p болғандықтан импульс үш еселенеді. Бірдей массада K = p²/(2m), сондықтан энергия тоғыз еселенеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Де Бройль толқыны мен энергия",
+          "learningObjective": "«Де Бройль толқыны мен энергия» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Кванттық физика"
+        },
+        {
+          "id": "physics-v5-20",
+          "subjectId": "physics",
+          "topicId": "variant-five-section-8",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "А және Ә металдарының шығу жұмыстары 2,0 эВ және 3,0 эВ. Екеуіне де толқын ұзындығы 500 нм жарық түседі, hc ≈ 1240 эВ·нм. Қай нәтиже дұрыс?",
+          "answers": [
+            "Ә-де Kₘₐₓ ≈ 0,48 эВ, А-да фотоэффект болмайды.",
+            "Екі металда да Kₘₐₓ ≈ 2,48 эВ.",
+            "А-да Kₘₐₓ ≈ 0,48 эВ, Ә-де фотоэффект болмайды.",
+            "Екі металда да фотоэффект болмайды."
+          ],
+          "correctIndex": 2,
+          "explanation": "Фотонның энергиясы 1240/500 = 2,48 эВ. Ол А-ның шығу жұмысынан артық, Ә-нің шығу жұмысынан төмен.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics · Einstein and the Photoelectric Effect",
+            "url": "https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54559/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "А-да Kₘₐₓ ≈ 0,48 эВ, Ә-де фотоэффект болмайды.. Фотонның энергиясы 1240/500 = 2,48 эВ. Ол А-ның шығу жұмысынан артық, Ә-нің шығу жұмысынан төмен."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 5,
+          "subtopic": "Екі металдың жауабын салыстыру",
+          "learningObjective": "«Екі металдың жауабын салыстыру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Кванттық физика"
+        }
+      ]
     }
   ]
 }

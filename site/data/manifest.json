@@ -473,7 +473,7 @@
       "name": "Физика",
       "icon": "ƒ",
       "mandatory": false,
-      "questionCount": 83,
+      "questionCount": 103,
       "approvedQuestionCount": 0,
       "file": "./questions/physics.json",
       "topics": [
@@ -520,6 +520,11 @@
         {
           "id": "variant-four-section-1",
           "title": "Механика",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-five-section-8",
+          "title": "Кванттық физика",
           "questionCount": 20
         }
       ],
