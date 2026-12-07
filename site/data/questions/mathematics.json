@@ -2411,6 +2411,764 @@
           "officialSection": "Теңсіздіктер"
         }
       ]
+    },
+    {
+      "id": "variant-four-section-1",
+      "title": "Сандар",
+      "questions": [
+        {
+          "id": "mathematics-v4-01",
+          "subjectId": "mathematics",
+          "topicId": "variant-four-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "150° бұрышты радианмен өрнекте.",
+          "answers": [
+            "3π/5",
+            "5π/6",
+            "π/6",
+            "2π/3"
+          ],
+          "correctIndex": 1,
+          "explanation": "Градусты радианға ауыстыру үшін 150-ді π/180-ге көбейтеміз.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Trigonometric Functions",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/7-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "5π/6. Градусты радианға ауыстыру үшін 150-ді π/180-ге көбейтеміз."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Радиан өлшемі",
+          "learningObjective": "«Радиан өлшемі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Сандар"
+        },
+        {
+          "id": "mathematics-v4-02",
+          "subjectId": "mathematics",
+          "topicId": "variant-four-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Үшінші ширектегі бұрыштың синусы мен косинусының таңбалары қандай?",
+          "answers": [
+            "Екеуі де теріс",
+            "Екеуі де оң",
+            "Синус оң, косинус теріс",
+            "Синус теріс, косинус оң"
+          ],
+          "correctIndex": 0,
+          "explanation": "Үшінші ширекте бірлік шеңбердегі нүктенің x және y координаталары теріс.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Trigonometric Functions",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/7-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Екеуі де теріс. Үшінші ширекте бірлік шеңбердегі нүктенің x және y координаталары теріс."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Бірлік шеңбердегі таңба",
+          "learningObjective": "«Бірлік шеңбердегі таңба» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Сандар"
+        },
+        {
+          "id": "mathematics-v4-03",
+          "subjectId": "mathematics",
+          "topicId": "variant-four-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "cos(5π/6) мәнін тап.",
+          "answers": [
+            "√3/2",
+            "−1/2",
+            "1/2",
+            "−√3/2"
+          ],
+          "correctIndex": 3,
+          "explanation": "5π/6 бұрышының тірек бұрышы π/6. Екінші ширекте косинус теріс.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Trigonometric Functions",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/7-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "−√3/2. 5π/6 бұрышының тірек бұрышы π/6. Екінші ширекте косинус теріс."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Келтіру бұрышы",
+          "learningObjective": "«Келтіру бұрышы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Сандар"
+        },
+        {
+          "id": "mathematics-v4-04",
+          "subjectId": "mathematics",
+          "topicId": "variant-four-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Радиусы 9 см шеңберде π/3 радиандық орталық бұрышқа сәйкес доғаның ұзындығы қандай?",
+          "answers": [
+            "6π см",
+            "9π см",
+            "3π см",
+            "27π см"
+          ],
+          "correctIndex": 2,
+          "explanation": "Бұрыш радианмен берілсе, доға ұзындығы rθ = 9·π/3.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Trigonometric Functions",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/7-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "3π см. Бұрыш радианмен берілсе, доға ұзындығы rθ = 9·π/3."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Доға ұзындығы",
+          "learningObjective": "«Доға ұзындығы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Сандар"
+        },
+        {
+          "id": "mathematics-v4-08",
+          "subjectId": "mathematics",
+          "topicId": "variant-four-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "sin(−x) өрнегі барлық нақты x үшін неге тең?",
+          "answers": [
+            "sin x",
+            "cos x",
+            "−sin x",
+            "−cos x"
+          ],
+          "correctIndex": 2,
+          "explanation": "Синус — тақ функция. Аргумент таңбасы өзгерсе, мәннің таңбасы да өзгереді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Trigonometric Identities and Equations",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/9-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "−sin x. Синус — тақ функция. Аргумент таңбасы өзгерсе, мәннің таңбасы да өзгереді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Жұптық қасиет",
+          "learningObjective": "«Жұптық қасиет» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Сандар"
+        },
+        {
+          "id": "mathematics-v4-09",
+          "subjectId": "mathematics",
+          "topicId": "variant-four-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "sin x cos x көбейтіндісін бір синуспен өрнекте.",
+          "answers": [
+            "2sin(2x)",
+            "sin(2x)/2",
+            "cos(2x)/2",
+            "sin²x"
+          ],
+          "correctIndex": 1,
+          "explanation": "Қос бұрыш формуласы sin(2x) = 2sin x cos x береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Trigonometric Identities and Equations",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/9-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "sin(2x)/2. Қос бұрыш формуласы sin(2x) = 2sin x cos x береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Қос бұрыш формуласы",
+          "learningObjective": "«Қос бұрыш формуласы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Сандар"
+        },
+        {
+          "id": "mathematics-v4-11",
+          "subjectId": "mathematics",
+          "topicId": "variant-four-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "cos(π/4 − π/6) мәнін тап.",
+          "answers": [
+            "(√6 − √2)/4",
+            "√3/2",
+            "√2/2",
+            "(√6 + √2)/4"
+          ],
+          "correctIndex": 3,
+          "explanation": "cos(a − b) = cos a cos b + sin a sin b. Екі көбейтінді тиісінше √6/4 және √2/4.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Trigonometric Identities and Equations",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/9-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "(√6 + √2)/4. cos(a − b) = cos a cos b + sin a sin b. Екі көбейтінді тиісінше √6/4 және √2/4."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Аргументтер айырмасы",
+          "learningObjective": "«Аргументтер айырмасы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Сандар"
+        },
+        {
+          "id": "mathematics-v4-13",
+          "subjectId": "mathematics",
+          "topicId": "variant-four-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Радиусы 6 см, орталық бұрышы 5π/9 болатын сектордың ауданы қандай?",
+          "answers": [
+            "20π см²",
+            "10π см²",
+            "5π см²",
+            "30π см²"
+          ],
+          "correctIndex": 1,
+          "explanation": "Сектор ауданы r²θ/2 = 36·(5π/9)/2 = 10π.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Trigonometric Functions",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/7-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "10π см². Сектор ауданы r²θ/2 = 36·(5π/9)/2 = 10π."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Сектор ауданы",
+          "learningObjective": "«Сектор ауданы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Сандар"
+        },
+        {
+          "id": "mathematics-v4-15",
+          "subjectId": "mathematics",
+          "topicId": "variant-four-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "cos²x − sin²x = 7/25 болса, cos(2x) мәні қандай?",
+          "answers": [
+            "−7/25",
+            "24/25",
+            "49/625",
+            "7/25"
+          ],
+          "correctIndex": 3,
+          "explanation": "Косинустың қос бұрыш формуласы берілген айырмаға дәл тең.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Trigonometric Identities and Equations",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/9-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "7/25. Косинустың қос бұрыш формуласы берілген айырмаға дәл тең."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Косинус айырмасы",
+          "learningObjective": "«Косинус айырмасы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Сандар"
+        },
+        {
+          "id": "mathematics-v4-18",
+          "subjectId": "mathematics",
+          "topicId": "variant-four-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "sin x + cos x = √6/2 болса, sin(2x) мәні неге тең?",
+          "answers": [
+            "1/2",
+            "−1/2",
+            "3/2",
+            "√6/4"
+          ],
+          "correctIndex": 0,
+          "explanation": "Екі жақты квадраттаймыз: 1 + 2sin x cos x = 6/4. Демек sin(2x) = 1/2.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Trigonometric Identities and Equations",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/9-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "1/2. Екі жақты квадраттаймыз: 1 + 2sin x cos x = 6/4. Демек sin(2x) = 1/2."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Қосынды арқылы көбейтіндіні табу",
+          "learningObjective": "«Қосынды арқылы көбейтіндіні табу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Сандар"
+        }
+      ]
+    },
+    {
+      "id": "variant-four-section-7",
+      "title": "Математикалық модельдеу мен талдау",
+      "questions": [
+        {
+          "id": "mathematics-v4-05",
+          "subjectId": "mathematics",
+          "topicId": "variant-four-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "y = −4sin x + 3 функциясының амплитудасы қандай?",
+          "answers": [
+            "−4",
+            "4",
+            "3",
+            "7"
+          ],
+          "correctIndex": 1,
+          "explanation": "Амплитуда синустың алдындағы коэффициенттің модуліне тең.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Periodic Functions",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/8-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "4. Амплитуда синустың алдындағы коэффициенттің модуліне тең."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Синусоида амплитудасы",
+          "learningObjective": "«Синусоида амплитудасы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v4-06",
+          "subjectId": "mathematics",
+          "topicId": "variant-four-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "y = cos(3x) функциясының ең кіші оң периоды қандай?",
+          "answers": [
+            "2π/3",
+            "3π",
+            "2π",
+            "π/3"
+          ],
+          "correctIndex": 0,
+          "explanation": "Аргумент 2π-ге өзгеруі үшін x шамасы 2π/3-ке өзгеруі керек.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Periodic Functions",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/8-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "2π/3. Аргумент 2π-ге өзгеруі үшін x шамасы 2π/3-ке өзгеруі керек."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Тербеліс периоды",
+          "learningObjective": "«Тербеліс периоды» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v4-07",
+          "subjectId": "mathematics",
+          "topicId": "variant-four-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "y = 5 + 2sin x графигінің орта сызығын тап.",
+          "answers": [
+            "y = 2",
+            "y = 7",
+            "y = 3",
+            "y = 5"
+          ],
+          "correctIndex": 3,
+          "explanation": "Синус нөл төңірегінде тербеледі. 5 қосылғанда орта сызық y = 5 болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Periodic Functions",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/8-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "y = 5. Синус нөл төңірегінде тербеледі. 5 қосылғанда орта сызық y = 5 болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Орта сызық",
+          "learningObjective": "«Орта сызық» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v4-10",
+          "subjectId": "mathematics",
+          "topicId": "variant-four-section-7",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай бұрышта tan x анықталмаған?",
+          "answers": [
+            "π/2",
+            "π",
+            "π/4",
+            "0"
+          ],
+          "correctIndex": 0,
+          "explanation": "tan x = sin x / cos x. π/2 кезінде бөлім нөл болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Trigonometric Functions",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/7-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "π/2. tan x = sin x / cos x. π/2 кезінде бөлім нөл болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Тангенстің анықталмауы",
+          "learningObjective": "«Тангенстің анықталмауы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v4-12",
+          "subjectId": "mathematics",
+          "topicId": "variant-four-section-7",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "y = sin(2x − π) графигі y = sin(2x) графигінен қалай алынады?",
+          "answers": [
+            "Солға π/2-ге ығыстыру арқылы",
+            "Оңға π/4-ке ығыстыру арқылы",
+            "Оңға π/2-ге ығыстыру арқылы",
+            "Жоғары π-ге ығыстыру арқылы"
+          ],
+          "correctIndex": 2,
+          "explanation": "2x − π = 2(x − π/2). Аргументтен π/2 шегеру оңға ығыстырады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Periodic Functions",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/8-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Оңға π/2-ге ығыстыру арқылы. 2x − π = 2(x − π/2). Аргументтен π/2 шегеру оңға ығыстырады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Ығысу бағыты",
+          "learningObjective": "«Ығысу бағыты» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v4-14",
+          "subjectId": "mathematics",
+          "topicId": "variant-four-section-7",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "y = 2 − 3cos x ең кіші мәнін [0; 2π) аралығында қай x-те қабылдайды?",
+          "answers": [
+            "0",
+            "π/2",
+            "π",
+            "3π/2"
+          ],
+          "correctIndex": 0,
+          "explanation": "Алдындағы коэффициент теріс болғандықтан өрнек cos x = 1 кезінде минимумға жетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Periodic Functions",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/8-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "0. Алдындағы коэффициент теріс болғандықтан өрнек cos x = 1 кезінде минимумға жетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Графиктің ең кіші мәні",
+          "learningObjective": "«Графиктің ең кіші мәні» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v4-17",
+          "subjectId": "mathematics",
+          "topicId": "variant-four-section-7",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Биіктік h(t) = D − A cos(ωt), мұнда A, ω > 0. Ең төмені 2 м, ең жоғарысы 10 м. Алғашқы максимум 6 секундта болады. h(2) неге тең?",
+          "answers": [
+            "2 м",
+            "4 м",
+            "6 м",
+            "8 м"
+          ],
+          "correctIndex": 1,
+          "explanation": "D = 6, A = 4. Бірінші максимум жарты периодқа сәйкес, сондықтан период 12 с және ω = π/6. h(2) = 6 − 4cos(π/3) = 4.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Periodic Functions",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/8-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "4 м. D = 6, A = 4. Бірінші максимум жарты периодқа сәйкес, сондықтан период 12 с және ω = π/6. h(2) = 6 − 4cos(π/3) = 4."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Периодтық модельді қалпына келтіру",
+          "learningObjective": "«Периодтық модельді қалпына келтіру» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v4-20",
+          "subjectId": "mathematics",
+          "topicId": "variant-four-section-7",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Көрініс дөңгелегінің кабинасы h(t) = 8 + 6sin(πt/10) биіктігімен қозғалады. Алғашқы 10 секундта кабина 11 м биіктіктен қай екі сәтте өтеді?",
+          "answers": [
+            "5/3 және 35/3 с",
+            "10/3 және 20/3 с",
+            "5/3 және 25/3 с",
+            "5 және 10 с"
+          ],
+          "correctIndex": 2,
+          "explanation": "sin(πt/10) = 1/2. Аргумент [0; π] аралығында π/6 немесе 5π/6 болады. Сәйкес уақыттар 5/3 және 25/3 с.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Periodic Functions",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/8-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "5/3 және 25/3 с. sin(πt/10) = 1/2. Аргумент [0; π] аралығында π/6 немесе 5π/6 болады. Сәйкес уақыттар 5/3 және 25/3 с."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Тұрақты биіктікті кесіп өту",
+          "learningObjective": "«Тұрақты биіктікті кесіп өту» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        }
+      ]
+    },
+    {
+      "id": "variant-four-section-4",
+      "title": "Теңсіздіктер",
+      "questions": [
+        {
+          "id": "mathematics-v4-16",
+          "subjectId": "mathematics",
+          "topicId": "variant-four-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "[0; π] аралығында sin x ≥ √3/2 теңсіздігі қай аралықта орындалады?",
+          "answers": [
+            "[π/6; 5π/6]",
+            "[0; π/3]",
+            "[π/3; 2π/3]",
+            "[2π/3; π]"
+          ],
+          "correctIndex": 2,
+          "explanation": "Синус π/3 және 2π/3 нүктелерінде √3/2-ге тең. Осы екі нүктенің арасында синус үлкенірек.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Trigonometric Functions",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/7-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "[π/3; 2π/3]. Синус π/3 және 2π/3 нүктелерінде √3/2-ге тең. Осы екі нүктенің арасында синус үлкенірек."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Синус теңсіздігі",
+          "learningObjective": "«Синус теңсіздігі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Теңсіздіктер"
+        },
+        {
+          "id": "mathematics-v4-19",
+          "subjectId": "mathematics",
+          "topicId": "variant-four-section-4",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "[0; π] аралығында cos(2x) > 1/2 теңсіздігі орындалатын бөліктердің жиынтық ұзындығын тап.",
+          "answers": [
+            "π/6",
+            "2π/3",
+            "π/2",
+            "π/3"
+          ],
+          "correctIndex": 3,
+          "explanation": "2x параметрі [0; 2π] бойымен жүреді. cos(2x) > 1/2 болса, 2x үшін аралықтардың жиынтық ұзындығы 2π/3, ал x үшін оның жартысы π/3.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e · Trigonometric Functions",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/7-key-equations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-07",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "π/3. 2x параметрі [0; 2π] бойымен жүреді. cos(2x) > 1/2 болса, 2x үшін аралықтардың жиынтық ұзындығы 2π/3, ал x үшін оның жартысы π/3."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-07",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 4,
+          "subtopic": "Период ішінде теңсіздік орындалатын уақыт",
+          "learningObjective": "«Период ішінде теңсіздік орындалатын уақыт» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Теңсіздіктер"
+        }
+      ]
     }
   ]
 }

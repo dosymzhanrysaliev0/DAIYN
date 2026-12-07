@@ -303,7 +303,7 @@
       "name": "Математика",
       "icon": "∑",
       "mandatory": false,
-      "questionCount": 63,
+      "questionCount": 83,
       "approvedQuestionCount": 0,
       "file": "./questions/mathematics.json",
       "topics": [
@@ -396,6 +396,21 @@
           "id": "variant-three-section-4",
           "title": "Теңсіздіктер",
           "questionCount": 3
+        },
+        {
+          "id": "variant-four-section-1",
+          "title": "Сандар",
+          "questionCount": 10
+        },
+        {
+          "id": "variant-four-section-7",
+          "title": "Математикалық модельдеу мен талдау",
+          "questionCount": 8
+        },
+        {
+          "id": "variant-four-section-4",
+          "title": "Теңсіздіктер",
+          "questionCount": 2
         }
       ],
       "approvedBreakdown": {
