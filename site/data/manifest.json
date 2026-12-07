@@ -928,7 +928,7 @@
       "name": "Дүниежүзі тарихы",
       "icon": "⌛",
       "mandatory": false,
-      "questionCount": 83,
+      "questionCount": 103,
       "approvedQuestionCount": 0,
       "file": "./questions/world-history.json",
       "topics": [
@@ -1010,6 +1010,11 @@
         {
           "id": "variant-four-section-4",
           "title": "Жаңа заман",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-five-section-8",
+          "title": "ХХ ғасырдың екінші жартысындағы әлем",
           "questionCount": 20
         }
       ],
