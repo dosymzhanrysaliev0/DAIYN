@@ -1308,7 +1308,7 @@
       "name": "Қазақ әдебиеті",
       "icon": "Ә",
       "mandatory": false,
-      "questionCount": 63,
+      "questionCount": 83,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakh-literature.json",
       "topics": [
@@ -1375,6 +1375,26 @@
         {
           "id": "text-v3-coat",
           "title": "Түйме",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-window",
+          "title": "Терезедегі қырау",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-saddle",
+          "title": "Бос ершік",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-yard",
+          "title": "Күзгі аула",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-stage",
+          "title": "Екінші орындық",
           "questionCount": 5
         }
       ],
