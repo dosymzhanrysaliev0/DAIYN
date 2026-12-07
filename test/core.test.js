@@ -132,10 +132,10 @@ test("one-subject practice does not repeat drafts or duplicate prompts to reach 
   assert.throws(() => preparePracticeQuestions(subject, bank, 19, () => 0.42), /дәл 20 сұрақтан/);
 });
 
-test("five local practice variants each require 20 unique questions and the 10/6/4 split", () => {
+test("ten local practice variants each require 20 unique questions and the 10/6/4 split", () => {
   const subject = { id: "math-literacy", name: "Математикалық сауаттылық" };
   const questions = [];
-  for (let variant = 1; variant <= 5; variant += 1) {
+  for (let variant = 1; variant <= 10; variant += 1) {
     for (let index = 0; index < 20; index += 1) {
       questions.push({
         id: `variant-${variant}-question-${index + 1}`, practiceVariant: variant, topicId: "topic-one",
@@ -147,15 +147,15 @@ test("five local practice variants each require 20 unique questions and the 10/6
   }
   const bank = { subjectId: subject.id, topics: [{ id: "topic-one", title: "Үлгі тақырып", questions }] };
   const variants = getPracticeVariantCounts(bank, { includeDevelopmentContent: true });
-  assert.deepEqual(variants.map((item) => item.ready), [true, true, true, true, true]);
+  assert.deepEqual(variants.map((item) => item.ready), Array(10).fill(true));
   assert.equal(getPracticeVariantCounts(bank).filter((item) => item.ready).length, 0);
-  const selected = preparePracticeQuestions(subject, bank, 20, () => 0.42, { includeDevelopmentContent: true, variant: 4 });
+  const selected = preparePracticeQuestions(subject, bank, 20, () => 0.42, { includeDevelopmentContent: true, variant: 10 });
   assert.equal(selected.length, 20);
-  assert.equal(selected.every((item) => item.practiceVariant === 4), true);
-  assert.equal(isValidPracticeSelection(subject, bank, selected, { includeDevelopmentContent: true, variant: 4 }), true);
-  assert.throws(() => preparePracticeQuestions(subject, bank, 20, () => 0.42, { variant: 4 }), /20 бірегей/);
-  questions.find((item) => item.practiceVariant === 4).reviewStatus = "auto-validated";
-  assert.equal(getPracticeVariantCounts(bank, { includeDevelopmentContent: true })[3].ready, false);
+  assert.equal(selected.every((item) => item.practiceVariant === 10), true);
+  assert.equal(isValidPracticeSelection(subject, bank, selected, { includeDevelopmentContent: true, variant: 10 }), true);
+  assert.throws(() => preparePracticeQuestions(subject, bank, 20, () => 0.42, { variant: 10 }), /20 бірегей/);
+  questions.find((item) => item.practiceVariant === 10).reviewStatus = "auto-validated";
+  assert.equal(getPracticeVariantCounts(bank, { includeDevelopmentContent: true })[9].ready, false);
 });
 
 test("full exam builder assembles a 120 question, 140 point combo", async () => {
@@ -284,8 +284,8 @@ test("all manifest question banks validate and preserve their real review status
     }
   }
   const variants = getPracticeVariantCounts(mathBank, { includeDevelopmentContent: true });
-  assert.deepEqual(variants.map((variant) => variant.ready), [true, true, true, true, true]);
-  for (const variant of variants) {
+  assert.deepEqual(variants.map((variant) => variant.ready), Array(5).fill(true).concat(Array(5).fill(false)));
+  for (const variant of variants.filter((entry) => entry.ready)) {
     const prepared = preparePracticeQuestions({ id: "math-literacy", name: "Математикалық сауаттылық" }, mathBank, 20, () => 0.31, { includeDevelopmentContent: true, variant: variant.variant });
     assert.equal(prepared.length, 20);
     assert.ok(prepared.every((question) => question.practiceVariant === variant.variant && question.reviewStatus === "source-verified"));

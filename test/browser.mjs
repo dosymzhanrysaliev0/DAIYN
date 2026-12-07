@@ -107,7 +107,7 @@ try {
   for (const subject of manifest.subjects) {
     const card = selector("single-choice") + `[data-subject="${subject.id}"]`;
     await click(card);
-    assert.equal(await count(selector("practice-variant")), 5);
+    assert.equal(await count(selector("practice-variant")), 5 + subject.practice.checked.filter(({ variant }) => variant > 5).length);
     assert.equal(await count(selector("practice-variant") + ":enabled"), subject.practice.checked.length);
     assert.equal(await count(start + ":enabled"), Number(subject.practice.checked.length > 0));
     const bank = JSON.parse(await readFile(new URL(subject.file, new URL("../dist-preview/data/", import.meta.url)), "utf8"));

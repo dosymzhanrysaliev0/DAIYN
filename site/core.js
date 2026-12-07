@@ -295,6 +295,8 @@ export function prepareSubjectQuestions(subject, bank, plan, random = Math.rando
   return questions;
 }
 
+export const MAX_PRACTICE_VARIANT = 10;
+
 const APPROVED_PRACTICE_STATUSES = new Set(["approved"]);
 const LOCAL_PRACTICE_STATUSES = new Set(["approved", "source-verified"]);
 
@@ -305,7 +307,7 @@ function eligiblePracticeStatuses(includeDevelopmentContent = false) {
 export function getPracticeVariantCounts(bank, { includeDevelopmentContent = false } = {}) {
   const eligible = eligiblePracticeStatuses(includeDevelopmentContent);
   const all = (bank.topics || []).flatMap((topic) => topic.questions || []);
-  const variants = Array.from({ length: 5 }, (_, index) => index + 1).map((variant) => {
+  const variants = Array.from({ length: MAX_PRACTICE_VARIANT }, (_, index) => index + 1).map((variant) => {
     const questions = all.filter((question) => question.practiceVariant === variant && eligible.has(question.reviewStatus));
     const levels = { easy: 0, medium: 0, hard: 0 };
     for (const question of questions) if (Object.hasOwn(levels, question.difficulty)) levels[question.difficulty] += 1;
@@ -498,7 +500,7 @@ export function validateQuestion(question, subjectId, topicIds) {
   if (question.source?.url) { try { const sourceUrl = new URL(question.source.url); if (!["https:", "http:"].includes(sourceUrl.protocol) || sourceUrl.username || sourceUrl.password) errors.push(`${question.id}: source.url тек қауіпсіз веб URL болуы керек`); } catch { errors.push(`${question.id}: source.url толық URL болуы керек`); } }
   if (typeof question.license !== "string" || !question.license.trim() || question.license.length > 120) errors.push(`${question.id}: license жарамсыз`);
   if (!["draft", "auto-validated", "source-verified", "reviewed", "approved", "rejected"].includes(question.reviewStatus)) errors.push(`${question.id}: reviewStatus жарамсыз`);
-  if (question.practiceVariant !== undefined && (!Number.isInteger(question.practiceVariant) || question.practiceVariant < 1 || question.practiceVariant > 5)) errors.push(`${question.id}: practiceVariant 1–5 аралығында болуы керек`);
+  if (question.practiceVariant !== undefined && (!Number.isInteger(question.practiceVariant) || question.practiceVariant < 1 || question.practiceVariant > MAX_PRACTICE_VARIANT)) errors.push(`${question.id}: practiceVariant 1–${MAX_PRACTICE_VARIANT} аралығында болуы керек`);
   if (question.reviewStatus === "auto-validated" && (!/^\d{4}-\d{2}-\d{2}$/.test(question.autoValidatedAt || "") || question.autoValidationVersion !== 1)) errors.push(`${question.id}: auto-validated үшін autoValidatedAt және autoValidationVersion қажет`);
   if (question.reviewStatus === "source-verified") {
     const verification = question.sourceVerification;

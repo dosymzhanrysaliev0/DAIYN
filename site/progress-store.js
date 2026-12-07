@@ -1,4 +1,4 @@
-import { scoreTest } from "./core.js";
+import { MAX_PRACTICE_VARIANT, scoreTest } from "./core.js";
 
 const DATABASE = "daiyn-ubt-progress";
 const DATABASE_VERSION = 1;
@@ -88,7 +88,7 @@ function sanitizeTest(test, requireFinished) {
   const scoring = finished ? scoreTest(questions, answers) : null;
   if (requireFinished && !scoring) return null;
   const safe = { mode: test.mode, title: test.title, subjectIds: [...new Set(questions.map((question) => question.subjectId))], subjects: [...new Set(questions.map((question) => question.subject))], profileSubjectIds: Array.isArray(test.profileSubjectIds) ? test.profileSubjectIds.filter((id) => typeof id === "string").slice(0, 2) : [], questions, answers, lastBySubject: isRecord(test.lastBySubject) ? Object.fromEntries(Object.entries(test.lastBySubject).filter(([id, index]) => questions.some((question) => question.subjectId === id) && Number.isInteger(index) && index >= 0 && index < questions.length)) : {}, index: Number.isInteger(test.index) && test.index >= 0 && test.index < questions.length ? test.index : 0, startedAt: test.startedAt, endsAt: test.endsAt, finished };
-  if (test.mode === "subject-practice" && Number.isInteger(test.practiceVariant) && test.practiceVariant >= 1 && test.practiceVariant <= 5) {
+  if (test.mode === "subject-practice" && Number.isInteger(test.practiceVariant) && test.practiceVariant >= 1 && test.practiceVariant <= MAX_PRACTICE_VARIANT) {
     safe.practiceVariant = test.practiceVariant;
   }
   if (finished) Object.assign(safe, { scoring, correct: scoring.correct, partial: scoring.partial, points: scoring.points, maxPoints: scoring.maxPoints, percent: scoring.percent, total: questions.length, date: isDateKey(test.date) ? test.date : new Date(test.startedAt).toISOString().slice(0, 10), elapsedMinutes: Number.isInteger(test.elapsedMinutes) && test.elapsedMinutes >= 0 && test.elapsedMinutes < 100000 ? test.elapsedMinutes : 0, bySubject: scoring.bySubject, byTopic: scoring.byTopic });

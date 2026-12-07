@@ -1,7 +1,7 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { difficultyQuotas, validateQuestion, findDuplicatePrompts, findAnswerPositionImbalances } from "../site/core.js";
+import { MAX_PRACTICE_VARIANT, difficultyQuotas, validateQuestion, findDuplicatePrompts, findAnswerPositionImbalances } from "../site/core.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const readJson = async (name) => JSON.parse(await readFile(path.join(root, name), "utf8"));
@@ -109,7 +109,7 @@ for (const subject of manifest.subjects) {
     if (previous) warnings.push(`${subject.id}: мәтіні ұқсас тапсырмаларды салыстыр: ${previous} және ${question.id}.`);
     else templates.set(key, question.id);
   }
-  for (let variant = 1; variant <= 5; variant += 1) {
+  for (let variant = 1; variant <= MAX_PRACTICE_VARIANT; variant += 1) {
     const group = localCandidates.filter((question) => question.practiceVariant === variant);
     if (!group.length) continue;
     const levels = Object.fromEntries(["easy", "medium", "hard"].map((level) => [level, group.filter((question) => question.difficulty === level).length]));
