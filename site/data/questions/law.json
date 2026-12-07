@@ -1641,6 +1641,764 @@
           "officialSection": "Құқық бойынша контекстік тапсырмалар"
         }
       ]
+    },
+    {
+      "id": "variant-three-section-3",
+      "title": "Жеке құқық",
+      "questions": [
+        {
+          "id": "law-v3-01",
+          "subjectId": "law",
+          "topicId": "variant-three-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Еңбек кодексінің 31-бабындағы жалпы ереже бойынша еңбек шарты неше жасқа толған азаматпен жасала алады?",
+          "answers": [
+            "14 жас",
+            "16 жас",
+            "15 жас",
+            "18 жас"
+          ],
+          "correctIndex": 1,
+          "explanation": "31-баптың жалпы шарты — 16 жас. Сол бапта бұдан кіші жаста шарт жасауға мүмкіндік беретін ерекше жағдайлар да бар.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҚР Еңбек кодексі",
+            "url": "https://adilet.zan.kz/kaz/docs/K1500000414"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "16 жас. 31-баптың жалпы шарты — 16 жас. Сол бапта бұдан кіші жаста шарт жасауға мүмкіндік беретін ерекше жағдайлар да бар."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Еңбек шартының жалпы жас шегі",
+          "learningObjective": "«Еңбек шартының жалпы жас шегі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Жеке құқық"
+        },
+        {
+          "id": "law-v3-02",
+          "subjectId": "law",
+          "topicId": "variant-three-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "14 жастан 16 жасқа дейінгі жұмыскерге жұмыс аптасының ең ұзақ мөлшері қанша?",
+          "answers": [
+            "24 сағат",
+            "30 сағат",
+            "36 сағат",
+            "40 сағат"
+          ],
+          "correctIndex": 0,
+          "explanation": "Еңбек кодексінің 69-бабы жасы 14 пен 16 аралығындағы жұмыскерге аптасына 24 сағаттан аспайтын шек белгілейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҚР Еңбек инспекциясы · Кәмелетке толмағандардың еңбек құқықтары",
+            "url": "https://www.gov.kz/org/zhetysu-lab/press/news/details/1262355"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "24 сағат. Еңбек кодексінің 69-бабы жасы 14 пен 16 аралығындағы жұмыскерге аптасына 24 сағаттан аспайтын шек белгілейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Қысқартылған жұмыс уақыты",
+          "learningObjective": "«Қысқартылған жұмыс уақыты» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Жеке құқық"
+        },
+        {
+          "id": "law-v3-03",
+          "subjectId": "law",
+          "topicId": "variant-three-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Еңбек кодексінде қай аралық түнгі уақыт саналады?",
+          "answers": [
+            "21:00–07:00",
+            "23:00–05:00",
+            "00:00–08:00",
+            "22:00–06:00"
+          ],
+          "correctIndex": 3,
+          "explanation": "76-бап бойынша сағат 22:00-ден келесі күнгі 06:00-ге дейінгі уақыт түнгі уақыт.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҚР Еңбек инспекциясы · Кәмелетке толмағандардың еңбек құқықтары",
+            "url": "https://www.gov.kz/org/zhetysu-lab/press/news/details/1262355"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "22:00–06:00. 76-бап бойынша сағат 22:00-ден келесі күнгі 06:00-ге дейінгі уақыт түнгі уақыт."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Түнгі еңбектің уақыты",
+          "learningObjective": "«Түнгі еңбектің уақыты» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Жеке құқық"
+        },
+        {
+          "id": "law-v3-04",
+          "subjectId": "law",
+          "topicId": "variant-three-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Кәмелетке толмаған жұмыскерді үстеме жұмысқа тарту жөніндегі ереже қандай?",
+          "answers": [
+            "Аптасына екі сағатқа дейін жол беріледі",
+            "Жазбаша ескертсе, кез келген уақытта жол беріледі",
+            "Үстеме жұмысқа тартуға жол берілмейді",
+            "Жазғы демалыста шектеусіз жол беріледі"
+          ],
+          "correctIndex": 2,
+          "explanation": "Еңбек кодексінің 77-бабы 18 жасқа толмаған жұмыскерді үстеме жұмысқа тартуға тыйым салады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҚР Еңбек инспекциясы · Кәмелетке толмағандардың еңбек құқықтары",
+            "url": "https://www.gov.kz/org/zhetysu-lab/press/news/details/1262355"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Үстеме жұмысқа тартуға жол берілмейді. Еңбек кодексінің 77-бабы 18 жасқа толмаған жұмыскерді үстеме жұмысқа тартуға тыйым салады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Кәмелетке толмағандардың үстеме еңбегі",
+          "learningObjective": "«Кәмелетке толмағандардың үстеме еңбегі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Жеке құқық"
+        },
+        {
+          "id": "law-v3-05",
+          "subjectId": "law",
+          "topicId": "variant-three-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Еңбек шарты бойынша жұмыскер келісілген еңбек функциясын кім арқылы орындайды?",
+          "answers": [
+            "Өзі таңдаған кез келген туысы арқылы",
+            "Өзі жеке орындайды",
+            "Тұрақты түрде көршісіне тапсырады",
+            "Тек жұмыс берушінің атынан келген делдал арқылы"
+          ],
+          "correctIndex": 1,
+          "explanation": "24-бапта еңбек функциясын жұмыскердің жеке орындауы еңбек шартының міндетіне жататыны көрсетілген.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҚР Еңбек кодексі",
+            "url": "https://adilet.zan.kz/kaz/docs/K1500000414"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Өзі жеке орындайды. 24-бапта еңбек функциясын жұмыскердің жеке орындауы еңбек шартының міндетіне жататыны көрсетілген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Жеке еңбек функциясы",
+          "learningObjective": "«Жеке еңбек функциясы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Жеке құқық"
+        },
+        {
+          "id": "law-v3-06",
+          "subjectId": "law",
+          "topicId": "variant-three-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сапасы тиісті, ерекшелікке жатпайтын азық-түлік емес тауарды жалпы ереже бойынша қанша мерзімде айырбастауға немесе қайтаруға болады?",
+          "answers": [
+            "14 күнтізбелік күн",
+            "14 жұмыс күні",
+            "10 күнтізбелік күн",
+            "30 жұмыс күні"
+          ],
+          "correctIndex": 0,
+          "explanation": "30-баптың 1-тармағында белгіленген жалпы мерзім — 14 күнтізбелік күн. Шартта одан ұзағырақ мерзім көзделуі мүмкін.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҚР Тұтынушылардың құқықтарын қорғау комитеті · Тауарды қайтару",
+            "url": "https://www.gov.kz/org/mti-kzpp/activities/533"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "14 күнтізбелік күн. 30-баптың 1-тармағында белгіленген жалпы мерзім — 14 күнтізбелік күн. Шартта одан ұзағырақ мерзім көзделуі мүмкін."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Сапалы тауардың мерзімі",
+          "learningObjective": "«Сапалы тауардың мерзімі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Жеке құқық"
+        },
+        {
+          "id": "law-v3-07",
+          "subjectId": "law",
+          "topicId": "variant-three-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Түбіртек жоғалса, сатып алу фактісін тағы немен дәлелдеуге болады?",
+          "answers": [
+            "Дүкеннің жұмыс кестесімен",
+            "Тауар санатының атауымен",
+            "Қаптама түсінің сипаттамасымен",
+            "Куәнің айғағымен"
+          ],
+          "correctIndex": 3,
+          "explanation": "18-бап сатып алу фактісін куә айғағымен, құжатпен және басқа дәлелдермен растауға мүмкіндік береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҚР Тұтынушылардың құқықтарын қорғау комитеті · Тауарды қайтару",
+            "url": "https://www.gov.kz/org/mti-kzpp/activities/533"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Куәнің айғағымен. 18-бап сатып алу фактісін куә айғағымен, құжатпен және басқа дәлелдермен растауға мүмкіндік береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Түбіртектің баламасы",
+          "learningObjective": "«Түбіртектің баламасы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Жеке құқық"
+        },
+        {
+          "id": "law-v3-08",
+          "subjectId": "law",
+          "topicId": "variant-three-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Кемшілігі туралы алдын ала айтылмаған тауарға тұтынушы қандай талап қоя алады?",
+          "answers": [
+            "Тауардың өндірушісін міндетті түрде ауыстыруды",
+            "Дүкеннің барлық бағасын қайта белгілеуді",
+            "Кемшілікті өтеусіз жоюды",
+            "Тауардың жарамдылық мерзімін құжатсыз ұзартуды"
+          ],
+          "correctIndex": 2,
+          "explanation": "15-бап кемшілік алдын ала айтылмаса, тұтынушыға кемшілікті өтеусіз жоюды талап ету құқығын береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҚР Тұтынушылардың құқықтарын қорғау комитеті · Өтініштерді қарау",
+            "url": "https://www.gov.kz/org/mti-kzpp/activities/1259"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Кемшілікті өтеусіз жоюды. 15-бап кемшілік алдын ала айтылмаса, тұтынушыға кемшілікті өтеусіз жоюды талап ету құқығын береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Сапасыз тауарды жөндеу талабы",
+          "learningObjective": "«Сапасыз тауарды жөндеу талабы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Жеке құқық"
+        },
+        {
+          "id": "law-v3-10",
+          "subjectId": "law",
+          "topicId": "variant-three-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ауыстыруға жататын сапалы азық-түлік емес тауарды жалпы тәртіппен қайтару үшін тауар қандай күйде болуы керек?",
+          "answers": [
+            "Пайдаланылмаған, тауарлық түрі сақталған",
+            "Пайдаланылған, бірақ түсі өзгермеген",
+            "Пайдаланылған, бірақ сапасы төмендемеген",
+            "Кемінде бір рет жөнделген"
+          ],
+          "correctIndex": 0,
+          "explanation": "30-баптың 1-тармағында тауар пайдаланылмауы, тауарлық түрі мен тұтыну қасиеттері, пломбалары және заттаңбалары сақталуы көзделген.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҚР Тұтынушылардың құқықтарын қорғау комитеті · Тауарды қайтару",
+            "url": "https://www.gov.kz/org/mti-kzpp/activities/533"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Пайдаланылмаған, тауарлық түрі сақталған. 30-баптың 1-тармағында тауар пайдаланылмауы, тауарлық түрі мен тұтыну қасиеттері, пломбалары және заттаңбалары сақталуы көзделген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Тауардың күйін сақтау",
+          "learningObjective": "«Тауардың күйін сақтау» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Жеке құқық"
+        }
+      ]
+    },
+    {
+      "id": "variant-three-section-4",
+      "title": "Іс жүргізу құқығының негіздері",
+      "questions": [
+        {
+          "id": "law-v3-09",
+          "subjectId": "law",
+          "topicId": "variant-three-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сатушы тұтынушының наразылығымен келіспесе, оны алған күннен бастап жауап беру мерзімі қандай?",
+          "answers": [
+            "10 жұмыс күні",
+            "10 күнтізбелік күн",
+            "14 күнтізбелік күн",
+            "30 күнтізбелік күн"
+          ],
+          "correctIndex": 1,
+          "explanation": "42-4-баптағы тәртіп бойынша сатушы келіспегенде он күнтізбелік күн ішінде жазбаша дәлелді жауап береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Gov.kz · Сатушыға наразылық жолдау",
+            "url": "https://www.gov.kz/situations/464/1116"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "10 күнтізбелік күн. 42-4-баптағы тәртіп бойынша сатушы келіспегенде он күнтізбелік күн ішінде жазбаша дәлелді жауап береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Наразылыққа жауап мерзімі",
+          "learningObjective": "«Наразылыққа жауап мерзімі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Іс жүргізу құқығының негіздері"
+        },
+        {
+          "id": "law-v3-16",
+          "subjectId": "law",
+          "topicId": "variant-three-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сатушы наразылықпен келіспейді. Заңдағы жауап нысаны мен мазмұнына қайсысы сай?",
+          "answers": [
+            "Себепсіз ауызша бас тарту",
+            "Тауарды қайта жарнамалау",
+            "Келіспеу себептері көрсетілген жазбаша жауап",
+            "Күні қойылмаған бос түбіртек беру"
+          ],
+          "correctIndex": 2,
+          "explanation": "42-4-бап сатушы келіспегенде жазбаша әрі дәлелді жауапты көздейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Gov.kz · Сатушыға наразылық жолдау",
+            "url": "https://www.gov.kz/situations/464/1116"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Келіспеу себептері көрсетілген жазбаша жауап. 42-4-бап сатушы келіспегенде жазбаша әрі дәлелді жауапты көздейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Дәлелді жауап нысаны",
+          "learningObjective": "«Дәлелді жауап нысаны» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Іс жүргізу құқығының негіздері"
+        }
+      ]
+    },
+    {
+      "id": "variant-three-section-6",
+      "title": "Құқық бойынша контекстік тапсырмалар",
+      "questions": [
+        {
+          "id": "law-v3-11",
+          "subjectId": "law",
+          "topicId": "variant-three-section-6",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "14 жастағы білім алушыға денсаулығына зиянсыз жұмыс ұсынылды, бірақ ауысым міндетті сабақтармен қабаттасады. 31-баптағы қай шарт бұзылады?",
+          "answers": [
+            "Жұмыс берушінің заңды мекенжайын көрсету шарты",
+            "Тауарды 14 күнде қайтару шарты",
+            "Жұмысты міндетті түрде сенбіде істеу шарты",
+            "Жұмысты оқудан бос уақытта атқару шарты"
+          ],
+          "correctIndex": 3,
+          "explanation": "14 жастан бастап білім алушыға рұқсат етілетін жұмыс оқу процесін бұзбауы және бос уақытта атқарылуы керек.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҚР Еңбек инспекциясы · Кәмелетке толмағандардың еңбек құқықтары",
+            "url": "https://www.gov.kz/org/zhetysu-lab/press/news/details/1262355"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жұмысты оқудан бос уақытта атқару шарты. 14 жастан бастап білім алушыға рұқсат етілетін жұмыс оқу процесін бұзбауы және бос уақытта атқарылуы керек."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Оқу процесін сақтау",
+          "learningObjective": "«Оқу процесін сақтау» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Құқық бойынша контекстік тапсырмалар"
+        },
+        {
+          "id": "law-v3-12",
+          "subjectId": "law",
+          "topicId": "variant-three-section-6",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "31-баптағы 14 жастағы білім алушыны жұмысқа алу жағдайында еңбек шартына оқушымен бірге кім қол қояды?",
+          "answers": [
+            "Сынып жетекшісі",
+            "Кез келген кәмелетке толған әріптес",
+            "Оның заңды өкілдерінің біреуі",
+            "Мектептегі кезекші"
+          ],
+          "correctIndex": 2,
+          "explanation": "31-баптың 3-тармағы аталған ерекше жағдайларда кәмелетке толмағанмен бірге заңды өкілдерінің бірінің қол қоюын талап етеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҚР Еңбек инспекциясы · Кәмелетке толмағандардың еңбек құқықтары",
+            "url": "https://www.gov.kz/org/zhetysu-lab/press/news/details/1262355"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Оның заңды өкілдерінің біреуі. 31-баптың 3-тармағы аталған ерекше жағдайларда кәмелетке толмағанмен бірге заңды өкілдерінің бірінің қол қоюын талап етеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Заңды өкілдің қол қоюы",
+          "learningObjective": "«Заңды өкілдің қол қоюы» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Құқық бойынша контекстік тапсырмалар"
+        },
+        {
+          "id": "law-v3-13",
+          "subjectId": "law",
+          "topicId": "variant-three-section-6",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "17 жастағы жұмыскерге күндізгі ауысымдардан тұратын 38 сағаттық жұмыс аптасы бекітілді. Қай қорытынды дұрыс?",
+          "answers": [
+            "Кесте түнгі ауысымсыз болғандықтан рұқсат етіледі",
+            "Кесте 36 сағаттық ең жоғары шектен асады",
+            "Кесте 40 сағаттан аспағандықтан рұқсат етіледі",
+            "17 жастағы жұмыскерге 24 сағаттық шек қолданылады"
+          ],
+          "correctIndex": 1,
+          "explanation": "16 жастан 18 жасқа дейін апта сайынғы шек — 36 сағат. Түнгі ауысымның болмауы осы шекті өзгертпейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҚР Еңбек инспекциясы · Кәмелетке толмағандардың еңбек құқықтары",
+            "url": "https://www.gov.kz/org/zhetysu-lab/press/news/details/1262355"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Кесте 36 сағаттық ең жоғары шектен асады. 16 жастан 18 жасқа дейін апта сайынғы шек — 36 сағат. Түнгі ауысымның болмауы осы шекті өзгертпейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Он жеті жастағы жұмыскердің кестесі",
+          "learningObjective": "«Он жеті жастағы жұмыскердің кестесі» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Құқық бойынша контекстік тапсырмалар"
+        },
+        {
+          "id": "law-v3-14",
+          "subjectId": "law",
+          "topicId": "variant-three-section-6",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сатып алушының чегі жоқ, бірақ дүкен, сома мен төлем сәтін көрсететін төлем құжаты бар. Сатушы чек жоқ болғандықтан дәлелді қараудан бас тартты. Қай тұжырым дұрыс?",
+          "answers": [
+            "Төлем құжатын сатып алуды растайтын дәлел ретінде ұсынуға болады",
+            "Тек кассалық чек қана кез келген жағдайда жарамды",
+            "Төлем құжаты тек сатушы алдын ала келіскенде жарамды",
+            "Сатып алу дәлелінің енді ешбір түрі қабылданбайды"
+          ],
+          "correctIndex": 0,
+          "explanation": "18-бап чек жоқ кезде басқа құжаттарға да сүйенуге мүмкіндік береді. Құжаттың дәлелдік мәні нақты сатып алуды көрсете алуына байланысты.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҚР Тұтынушылардың құқықтарын қорғау комитеті · Тауарды қайтару",
+            "url": "https://www.gov.kz/org/mti-kzpp/activities/533"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Төлем құжатын сатып алуды растайтын дәлел ретінде ұсынуға болады. 18-бап чек жоқ кезде басқа құжаттарға да сүйенуге мүмкіндік береді. Құжаттың дәлелдік мәні нақты сатып алуды көрсете алуына байланысты."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Сатып алуды дәлелдеу",
+          "learningObjective": "«Сатып алуды дәлелдеу» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Құқық бойынша контекстік тапсырмалар"
+        },
+        {
+          "id": "law-v3-15",
+          "subjectId": "law",
+          "topicId": "variant-three-section-6",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Хабарланбаған кемшілігі бар тауарды тұтынушы өзінде қалдырғысы келеді. Кемшілікке сай баға түзету үшін қандай талап орынды?",
+          "answers": [
+            "Ауыстыруға берілетін тауардың бағасын көтеруді талап ету",
+            "Болашақ сатып алуларға міндетті тұрақты жеңілдік сұрау",
+            "Сатушыға тауардың жаңа бөлшектерін тегін қосуды міндеттеу",
+            "Сатып алу бағасын мөлшерлес кемітуді талап ету"
+          ],
+          "correctIndex": 3,
+          "explanation": "15-бап бойынша тұтынушы кемшілікке байланысты сатып алу бағасын мөлшерлес кемітуді таңдай алады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҚР Тұтынушылардың құқықтарын қорғау комитеті · Өтініштерді қарау",
+            "url": "https://www.gov.kz/org/mti-kzpp/activities/1259"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Сатып алу бағасын мөлшерлес кемітуді талап ету. 15-бап бойынша тұтынушы кемшілікке байланысты сатып алу бағасын мөлшерлес кемітуді таңдай алады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Сатып алу бағасын кеміту",
+          "learningObjective": "«Сатып алу бағасын кеміту» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Құқық бойынша контекстік тапсырмалар"
+        },
+        {
+          "id": "law-v3-17",
+          "subjectId": "law",
+          "topicId": "variant-three-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "15 жастағы жұмыскердің апталық кестесі 23 сағат. Алайда бір ауысымы 21:00-де басталып 23:00-де аяқталады. Қай бағалау дұрыс?",
+          "answers": [
+            "23 сағат 24 сағаттан аз болғандықтан екі талап та сақталған",
+            "Апталық шек сақталған, бірақ ауысымның бір бөлігі тыйым салынған түнгі уақытқа түседі",
+            "Түнгі уақыт тек түн ортасынан басталатындықтан кесте заңды",
+            "Бұл кесте тек 36 сағаттық шектен асқаны үшін жарамсыз"
+          ],
+          "correctIndex": 1,
+          "explanation": "Апталық шек — 24 сағат, ал түнгі уақыт 22:00-де басталады. 22:00–23:00 бөлігіне 18 жасқа толмаған жұмыскер тартылмайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҚР Еңбек инспекциясы · Кәмелетке толмағандардың еңбек құқықтары",
+            "url": "https://www.gov.kz/org/zhetysu-lab/press/news/details/1262355"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Апталық шек сақталған, бірақ ауысымның бір бөлігі тыйым салынған түнгі уақытқа түседі. Апталық шек — 24 сағат, ал түнгі уақыт 22:00-де басталады. 22:00–23:00 бөлігіне 18 жасқа толмаған жұмыскер тартылмайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Екі шектеуді қатар қолдану",
+          "learningObjective": "«Екі шектеуді қатар қолдану» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Құқық бойынша контекстік тапсырмалар"
+        },
+        {
+          "id": "law-v3-18",
+          "subjectId": "law",
+          "topicId": "variant-three-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "15 және 17 жастағы екі жұмыскерге әрқайсысына 30 сағаттық апталық күндізгі кесте ұсынылды. Апталық ұзақтық бойынша қайсысы талапқа сай?",
+          "answers": [
+            "Тек 17 жастағы жұмыскердің кестесі",
+            "Тек 15 жастағы жұмыскердің кестесі",
+            "Екеуінің де кестесі",
+            "Екеуінің де кестесі талапқа сай емес"
+          ],
+          "correctIndex": 0,
+          "explanation": "15 жаста шек 24 сағат, 17 жаста шек 36 сағат. Бірдей 30 сағаттық кесте тек екінші шектен аспайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҚР Еңбек инспекциясы · Кәмелетке толмағандардың еңбек құқықтары",
+            "url": "https://www.gov.kz/org/zhetysu-lab/press/news/details/1262355"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тек 17 жастағы жұмыскердің кестесі. 15 жаста шек 24 сағат, 17 жаста шек 36 сағат. Бірдей 30 сағаттық кесте тек екінші шектен аспайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Жас шектері және кесте",
+          "learningObjective": "«Жас шектері және кесте» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Құқық бойынша контекстік тапсырмалар"
+        },
+        {
+          "id": "law-v3-19",
+          "subjectId": "law",
+          "topicId": "variant-three-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тұтынушының сатушыға жолдаған жазбаша наразылығының алынғаны расталды. Он күнтізбелік күн өткен соң жауап әлі жоқ. Сотқа дейін қай органға жүгінуге болады?",
+          "answers": [
+            "Сатушының тауар жеткізушісіне міндетті түрде",
+            "Тауардың жарнамасын жасаған агенттікке",
+            "Тек тауарды тасымалдаған курьерге",
+            "Тұтынушылардың құқықтарын қорғау жөніндегі аумақтық департаментке"
+          ],
+          "correctIndex": 3,
+          "explanation": "Ресми нұсқаулықта жауап болмағанда тұтынушылардың құқықтарын қорғау органына, соның ішінде аумақтық департаментке жүгіну мүмкіндігі түсіндірілген.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Gov.kz · Сатушыға наразылық жолдау",
+            "url": "https://www.gov.kz/situations/464/1116"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тұтынушылардың құқықтарын қорғау жөніндегі аумақтық департаментке. Ресми нұсқаулықта жауап болмағанда тұтынушылардың құқықтарын қорғау органына, соның ішінде аумақтық департаментке жүгіну мүмкіндігі түсіндірілген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Сатушы жауап бермеген жағдай",
+          "learningObjective": "«Сатушы жауап бермеген жағдай» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Құқық бойынша контекстік тапсырмалар"
+        },
+        {
+          "id": "law-v3-20",
+          "subjectId": "law",
+          "topicId": "variant-three-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі сатып алушының тауары сапалы және заңдағы ерекшелікке жатпайды. А тауарын 8-күні әкелді, бірақ үйде пайдаланып үлгерген. Ә тауарын 12-күні пайдаланылмаған күйде, барлық жапсырмасы мен сатып алу дәлелімен әкелді. Кім жалпы қайтару талабына сай?",
+          "answers": [
+            "Тек А сатып алушысы",
+            "Екеуі де, өйткені 14 күн өтпеген",
+            "Тек Ә сатып алушысы",
+            "Екеуі де, өйткені тауарлары сапалы"
+          ],
+          "correctIndex": 2,
+          "explanation": "Жалпы ереже мерзіммен бірге тауардың пайдаланылмауын және күйінің сақталуын талап етеді. Берілген деректерде екі шартқа да Ә сай.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҚР Тұтынушылардың құқықтарын қорғау комитеті · Тауарды қайтару",
+            "url": "https://www.gov.kz/org/mti-kzpp/activities/533"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-06",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тек Ә сатып алушысы. Жалпы ереже мерзіммен бірге тауардың пайдаланылмауын және күйінің сақталуын талап етеді. Берілген деректерде екі шартқа да Ә сай."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-06",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 3,
+          "subtopic": "Сапалы тауардың екі шарты",
+          "learningObjective": "«Сапалы тауардың екі шарты» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
+          "officialSection": "Құқық бойынша контекстік тапсырмалар"
+        }
+      ]
     }
   ]
 }

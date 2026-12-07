@@ -883,7 +883,7 @@
       "name": "Құқық негіздері",
       "icon": "§",
       "mandatory": false,
-      "questionCount": 43,
+      "questionCount": 63,
       "approvedQuestionCount": 0,
       "file": "./questions/law.json",
       "topics": [
@@ -951,6 +951,21 @@
           "id": "variant-two-section-6",
           "title": "Құқық бойынша контекстік тапсырмалар",
           "questionCount": 4
+        },
+        {
+          "id": "variant-three-section-3",
+          "title": "Жеке құқық",
+          "questionCount": 9
+        },
+        {
+          "id": "variant-three-section-4",
+          "title": "Іс жүргізу құқығының негіздері",
+          "questionCount": 2
+        },
+        {
+          "id": "variant-three-section-6",
+          "title": "Құқық бойынша контекстік тапсырмалар",
+          "questionCount": 9
         }
       ],
       "approvedBreakdown": {
