@@ -143,7 +143,7 @@
       "name": "Оқу сауаттылығы",
       "icon": "¶",
       "mandatory": true,
-      "questionCount": 143,
+      "questionCount": 163,
       "approvedQuestionCount": 0,
       "file": "./questions/reading-literacy.json",
       "topics": [
@@ -301,6 +301,36 @@
           "id": "text-v7-school-paper",
           "title": "Газеттегі түзету",
           "questionCount": 5
+        },
+        {
+          "id": "text-v8-evening-detour",
+          "title": "Кешкі жөндеу",
+          "questionCount": 2
+        },
+        {
+          "id": "text-v8-old-ferry-map",
+          "title": "Ескі өткелдің атауы",
+          "questionCount": 3
+        },
+        {
+          "id": "text-v8-window-light",
+          "title": "Терезедегі шам",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v8-bird-count",
+          "title": "Құстарды таңғы санау",
+          "questionCount": 2
+        },
+        {
+          "id": "text-v8-sewing-room",
+          "title": "Тігін бөлмесіндегі кезек",
+          "questionCount": 3
+        },
+        {
+          "id": "text-v8-leaf-trail",
+          "title": "Жапырақтағы ирек із",
+          "questionCount": 5
         }
       ],
       "approvedBreakdown": {
@@ -322,7 +352,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 143
+      "availableQuestionCount": 163
     },
     {
       "id": "kazakhstan-history",
