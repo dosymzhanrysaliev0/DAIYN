@@ -123,7 +123,7 @@
       "name": "Оқу сауаттылығы",
       "icon": "¶",
       "mandatory": true,
-      "questionCount": 123,
+      "questionCount": 143,
       "approvedQuestionCount": 0,
       "file": "./questions/reading-literacy.json",
       "topics": [
@@ -261,6 +261,26 @@
           "id": "text-v6-sand",
           "title": "Өзеннен алынған екі үлгі",
           "questionCount": 5
+        },
+        {
+          "id": "text-v7-wind-flags",
+          "title": "Желбағар сынағы",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v7-ceramic-tags",
+          "title": "Саз таңбалары",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v7-quiet-square",
+          "title": "Алаңдағы ортақ уақыт",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v7-school-paper",
+          "title": "Газеттегі түзету",
+          "questionCount": 5
         }
       ],
       "approvedBreakdown": {
@@ -281,7 +301,8 @@
           "multiple-select": {},
           "matching": {}
         }
-      }
+      },
+      "availableQuestionCount": 143
     },
     {
       "id": "kazakhstan-history",
