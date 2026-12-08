@@ -1956,7 +1956,7 @@
       "name": "Орыс тілі",
       "icon": "Я",
       "mandatory": false,
-      "questionCount": 143,
+      "questionCount": 163,
       "approvedQuestionCount": 0,
       "file": "./questions/russian-language.json",
       "topics": [
@@ -2064,6 +2064,11 @@
           "id": "variant-seven-section-2",
           "title": "Грамматические и пунктуационные нормы",
           "questionCount": 20
+        },
+        {
+          "id": "variant-eight-section-1",
+          "title": "Правописание НЕ и НИ",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -2085,7 +2090,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 143
+      "availableQuestionCount": 163
     },
     {
       "id": "russian-literature",

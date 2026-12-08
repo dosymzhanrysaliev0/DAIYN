@@ -5509,6 +5509,752 @@
           "officialSection": "Грамматические и пунктуационные нормы"
         }
       ]
+    },
+    {
+      "id": "variant-eight-section-1",
+      "title": "Правописание НЕ и НИ",
+      "questions": [
+        {
+          "id": "russian-language-v8-01",
+          "subjectId": "russian-language",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "После проверки сотрудник записал состояние пропуска. Где он написал НЕ правильно?",
+          "answers": [
+            "Пропуск неоформлен.",
+            "Пропуск не-оформлен.",
+            "Пропуск не оформлен.",
+            "Пропуск ни оформлен."
+          ],
+          "correctIndex": 2,
+          "explanation": "«Оформлен» — краткое страдательное причастие. С краткими причастиями частица НЕ пишется отдельно.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "В. В. Лопатин (ред.), «Правила русской орфографии и пунктуации», раздел «Раздельное написание не» · Грамота.ру · § 146",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/razdelnoe-napisanie-ne"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Пропуск не оформлен. «Оформлен» — краткое страдательное причастие. С краткими причастиями частица НЕ пишется отдельно."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Краткое причастие",
+          "learningObjective": "Применять правила написания НЕ и НИ в задании по теме «Краткое причастие».",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v8-02",
+          "subjectId": "russian-language",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Перед отправкой секретарь пересчитал конверты, которых никто не вскрывал. Как написать определение без зависимых слов и противопоставления?",
+          "answers": [
+            "нераспечатанные конверты",
+            "не распечатанные конверты",
+            "не-распечатанные конверты",
+            "нираспечатанные конверты"
+          ],
+          "correctIndex": 0,
+          "explanation": "У полного причастия «распечатанные» нет зависимых слов. Без противопоставления здесь пишется слитно.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Фоксфорд, «Слитное и раздельное написание не с причастиями» · Полные причастия без зависимых слов",
+            "url": "https://foxford.ru/wiki/russkiy-yazyk/slitnoe-i-razdelnoe-napisanie-ne-s-prichastiyami"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "нераспечатанные конверты У полного причастия «распечатанные» нет зависимых слов. Без противопоставления здесь пишется слитно."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Полное причастие без зависимых слов",
+          "learningObjective": "Применять правила написания НЕ и НИ в задании по теме «Полное причастие без зависимых слов».",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v8-03",
+          "subjectId": "russian-language",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Как правильно написать определение к слову «ведомости», если указано, кто их ещё не подписал?",
+          "answers": [
+            "неподписанные заведующей ведомости",
+            "не-подписанные заведующей ведомости",
+            "ни подписанные заведующей ведомости",
+            "не подписанные заведующей ведомости"
+          ],
+          "correctIndex": 3,
+          "explanation": "Слово «заведующей» зависит от причастия «подписанные». В этом случае НЕ пишется отдельно.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "В. В. Лопатин (ред.), «Правила русской орфографии и пунктуации», раздел «Раздельное написание не» · Грамота.ру · § 150",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/razdelnoe-napisanie-ne"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "не подписанные заведующей ведомости Слово «заведующей» зависит от причастия «подписанные». В этом случае НЕ пишется отдельно."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Зависимое слово при причастии",
+          "learningObjective": "Применять правила написания НЕ и НИ в задании по теме «Зависимое слово при причастии».",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v8-04",
+          "subjectId": "russian-language",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "«Это (не)догадка, а результат повторного измерения». Как записать выделенное сочетание?",
+          "answers": [
+            "недогадка, а результат",
+            "не догадка, а результат",
+            "не-догадка, а результат",
+            "ни догадка, а результат"
+          ],
+          "correctIndex": 1,
+          "explanation": "Союз «а» вводит прямое противопоставление. Автор отрицает, что это догадка, поэтому НЕ пишется отдельно.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Учебник Грамоты, «НЕ с существительными» · Противопоставление",
+            "url": "https://gramota.ru/uchebnik/pravila/ne-s-sushchestvitelnymi"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "не догадка, а результат Союз «а» вводит прямое противопоставление. Автор отрицает, что это догадка, поэтому НЕ пишется отдельно."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Противопоставление существительных",
+          "learningObjective": "Применять правила написания НЕ и НИ в задании по теме «Противопоставление существительных».",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v8-05",
+          "subjectId": "russian-language",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Редактор подчёркивает, что чертёж отнюдь нельзя назвать точным. Как записать оценку?",
+          "answers": [
+            "отнюдь неточный чертёж",
+            "отнюдь не-точный чертёж",
+            "отнюдь не точный чертёж",
+            "отнюдь ни точный чертёж"
+          ],
+          "correctIndex": 2,
+          "explanation": "Сочетание «отнюдь не» усиливает отрицание признака. НЕ с прилагательным здесь пишется отдельно.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "В. В. Лопатин (ред.), «Правила русской орфографии и пунктуации», раздел «Раздельное написание не» · Грамота.ру · § 147",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/razdelnoe-napisanie-ne"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "отнюдь не точный чертёж Сочетание «отнюдь не» усиливает отрицание признака. НЕ с прилагательным здесь пишется отдельно."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Усиление отрицания",
+          "learningObjective": "Применять правила написания НЕ и НИ в задании по теме «Усиление отрицания».",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v8-06",
+          "subjectId": "russian-language",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Автор оценивает выбор как очень плохой. Как передать эту оценку сочетанием «весьма» и прилагательного с НЕ?",
+          "answers": [
+            "весьма не удачный выбор",
+            "весьма ниудачный выбор",
+            "весьма не-удачный выбор",
+            "весьма неудачный выбор"
+          ],
+          "correctIndex": 3,
+          "explanation": "«Весьма» показывает степень признака. В утвердительном значении «очень плохой» прилагательное «неудачный» пишется слитно.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "В. В. Лопатин (ред.), полный академический справочник, «Правописание не и ни» · § 148",
+            "url": "https://www.orthographia.ru/orfografia.php?sid=63"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "весьма неудачный выбор «Весьма» показывает степень признака. В утвердительном значении «очень плохой» прилагательное «неудачный» пишется слитно."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Степень признака",
+          "learningObjective": "Применять правила написания НЕ и НИ в задании по теме «Степень признака».",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v8-07",
+          "subjectId": "russian-language",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Мастер нашёл поломку, из-за которой не включался прибор. Как следует написать существительное со значением «поломка»?",
+          "answers": [
+            "неисправность",
+            "не исправность",
+            "не-исправность",
+            "ниисправность"
+          ],
+          "correctIndex": 0,
+          "explanation": "«Неисправность» называет самостоятельное понятие — поломку или дефект. Здесь это одно слово.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Учебник Грамоты, «НЕ с существительными» · Слитное написание",
+            "url": "https://gramota.ru/uchebnik/pravila/ne-s-sushchestvitelnymi"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "неисправность «Неисправность» называет самостоятельное понятие — поломку или дефект. Здесь это одно слово."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Самостоятельное значение существительного",
+          "learningObjective": "Применять правила написания НЕ и НИ в задании по теме «Самостоятельное значение существительного».",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v8-08",
+          "subjectId": "russian-language",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Посетитель подошёл не в подходящее время. Как записать наречное сочетание с НЕ?",
+          "answers": [
+            "невовремя",
+            "не вовремя",
+            "не-вовремя",
+            "ни вовремя"
+          ],
+          "correctIndex": 1,
+          "explanation": "Выражение «не вовремя» пишется раздельно. «Вовремя» не оканчивается на -о или -е.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "В. В. Лопатин (ред.), «Правила русской орфографии и пунктуации», раздел «Раздельное написание не» · Грамота.ру · § 146",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/razdelnoe-napisanie-ne"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "не вовремя Выражение «не вовремя» пишется раздельно. «Вовремя» не оканчивается на -о или -е."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Отрицание времени",
+          "learningObjective": "Применять правила написания НЕ и НИ в задании по теме «Отрицание времени».",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v8-09",
+          "subjectId": "russian-language",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "В мастерской никого не осталось, поэтому попросить ключ было невозможно. В каком предложении отрицательное местоимение с предлогом написано правильно?",
+          "answers": [
+            "Попросить ключ было неукого.",
+            "Попросить ключ было не укого.",
+            "Попросить ключ было неу кого.",
+            "Попросить ключ было не у кого."
+          ],
+          "correctIndex": 3,
+          "explanation": "Предлог «у» стоит между НЕ и местоимением. Все три элемента пишутся отдельно.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "КГТУ им. И. Раззакова, «Русский язык», с. 231, отрицательные местоимения · Отрицательные местоимения с предлогом",
+            "url": "https://kstu.kg/fileadmin/user_upload/russkii_jazyk.pdf#page=231"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Попросить ключ было не у кого. Предлог «у» стоит между НЕ и местоимением. Все три элемента пишутся отдельно."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Местоимение с предлогом",
+          "learningObjective": "Применять правила написания НЕ и НИ в задании по теме «Местоимение с предлогом».",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v8-10",
+          "subjectId": "russian-language",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Ученик сохранил черновик у себя и (н…)кому не сообщил о нём. Как заполнить пропуск?",
+          "answers": [
+            "некому",
+            "ни кому",
+            "никому",
+            "не кому"
+          ],
+          "correctIndex": 2,
+          "explanation": "При сказуемом «не сообщил» отрицательное местоимение с безударным НИ пишется слитно: «никому».",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "КГТУ им. И. Раззакова, «Русский язык», с. 231, отрицательные местоимения · НЕ под ударением и НИ без ударения",
+            "url": "https://kstu.kg/fileadmin/user_upload/russkii_jazyk.pdf#page=231"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "никому При сказуемом «не сообщил» отрицательное местоимение с безударным НИ пишется слитно: «никому»."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Безударное НИ",
+          "learningObjective": "Применять правила написания НЕ и НИ в задании по теме «Безударное НИ».",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v8-11",
+          "subjectId": "russian-language",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Комментатор отрицает громкость речи и прямо уточняет противоположный признак. Как его слова записать по правилу?",
+          "answers": [
+            "Он говорил негромко, а тихо.",
+            "Он говорил не громко, а тихо.",
+            "Он говорил не-громко, а тихо.",
+            "Он говорил ни громко, а тихо."
+          ],
+          "correctIndex": 1,
+          "explanation": "В сочетании «не громко, а тихо» утверждение второго признака прямо противопоставлено отрицанию первого; НЕ пишется отдельно.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "В. В. Лопатин (ред.), «Правила русской орфографии и пунктуации», раздел «Раздельное написание не» · Грамота.ру · § 147",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/razdelnoe-napisanie-ne"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Он говорил не громко, а тихо. В сочетании «не громко, а тихо» утверждение второго признака прямо противопоставлено отрицанию первого; НЕ пишется отдельно."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Противопоставление наречий",
+          "learningObjective": "Применять правила написания НЕ и НИ в задании по теме «Противопоставление наречий».",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v8-12",
+          "subjectId": "russian-language",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Заполни пропуски: «Экскурсия состоялась, … на ветер. Экскурсовод продолжил рассказ, … на экран».",
+          "answers": [
+            "несмотря / не смотря",
+            "не смотря / несмотря",
+            "несмотря / несмотря",
+            "не смотря / не смотря"
+          ],
+          "correctIndex": 0,
+          "explanation": "В первом предложении «несмотря на» означает «вопреки» и является предлогом. Во втором речь о действии «смотреть»; с деепричастием НЕ пишется отдельно.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Учебник Грамоты, «НЕ с глаголами и деепричастиями» · Предлог и деепричастие",
+            "url": "https://gramota.ru/uchebnik/pravila/ne-s-glagolami-i-deeprichastiyami"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "несмотря / не смотря В первом предложении «несмотря на» означает «вопреки» и является предлогом. Во втором речь о действии «смотреть»; с деепричастием НЕ пишется отдельно."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Предлог и деепричастие",
+          "learningObjective": "Применять правила написания НЕ и НИ в задании по теме «Предлог и деепричастие».",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v8-13",
+          "subjectId": "russian-language",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Где верно записаны оба определения: «… (не)проверенная вчера смета» и «… (не)знакомый нам адрес»?",
+          "answers": [
+            "непроверенная вчера / не знакомый нам",
+            "непроверенная вчера / незнакомый нам",
+            "не проверенная вчера / незнакомый нам",
+            "не проверенная вчера / не знакомый нам"
+          ],
+          "correctIndex": 2,
+          "explanation": "«Вчера» зависит от причастия «проверенная», поэтому НЕ отдельно. «Незнакомый» здесь прилагательное со значением «неизвестный»: дополнение «нам» слитному написанию не мешает.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "В. В. Лопатин (ред.), полный академический справочник, «Правописание не и ни» · § 148, примечание 2 и § 150",
+            "url": "https://www.orthographia.ru/orfografia.php?sid=63"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "не проверенная вчера / незнакомый нам «Вчера» зависит от причастия «проверенная», поэтому НЕ отдельно. «Незнакомый» здесь прилагательное со значением «неизвестный»: дополнение «нам» слитному написанию не мешает."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Причастие и прилагательное",
+          "learningObjective": "Применять правила написания НЕ и НИ в задании по теме «Причастие и прилагательное».",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v8-14",
+          "subjectId": "russian-language",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "В инструкции ограничивают высоту слоя. Где правильно оформлено прямое отрицание сравнительной степени?",
+          "answers": [
+            "Слой должен быть нетолще трёх миллиметров.",
+            "Слой должен быть не-толще трёх миллиметров.",
+            "Слой должен быть ни толще трёх миллиметров.",
+            "Слой должен быть не толще трёх миллиметров."
+          ],
+          "correctIndex": 3,
+          "explanation": "«Не толще трёх миллиметров» задаёт верхний предел. При прямом отрицании сравнительной формы «толще» НЕ здесь пишется отдельно.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "В. В. Лопатин (ред.), полный академический справочник, «Правописание не и ни» · Сравнительные формы с отрицанием",
+            "url": "https://www.orthographia.ru/orfografia.php?sid=63"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Слой должен быть не толще трёх миллиметров. «Не толще трёх миллиметров» задаёт верхний предел. При прямом отрицании сравнительной формы «толще» НЕ здесь пишется отдельно."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Сравнительная степень",
+          "learningObjective": "Применять правила написания НЕ и НИ в задании по теме «Сравнительная степень».",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v8-15",
+          "subjectId": "russian-language",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Составитель говорит, что никто ещё не описал находку. Как правильно записать этот признак перед существительным?",
+          "answers": [
+            "никем неописанная находка",
+            "никем не описанная находка",
+            "не кем не описанная находка",
+            "никем ни описанная находка"
+          ],
+          "correctIndex": 1,
+          "explanation": "Отрицательное местоимение «никем» зависит от причастия «описанная» и подчёркивает отрицание, поэтому НЕ при причастии пишется отдельно.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "В. В. Лопатин (ред.), «Правила русской орфографии и пунктуации», раздел «Раздельное написание не» · Грамота.ру · § 150",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/razdelnoe-napisanie-ne"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "никем не описанная находка Отрицательное местоимение «никем» зависит от причастия «описанная» и подчёркивает отрицание, поэтому НЕ при причастии пишется отдельно."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Отрицательное местоимение при причастии",
+          "learningObjective": "Применять правила написания НЕ и НИ в задании по теме «Отрицательное местоимение при причастии».",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v8-16",
+          "subjectId": "russian-language",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Заполни пропуски: «Записку было … передать: зал уже закрыли. Поэтому он … её не показал».",
+          "answers": [
+            "некому / никому",
+            "никому / некому",
+            "некому / некому",
+            "никому / никому"
+          ],
+          "correctIndex": 0,
+          "explanation": "При указании на отсутствие адресата говорят «не́кому передать». При отрицательном сказуемом «не показал» пишут «никому́» с безударным НИ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "КГТУ им. И. Раззакова, «Русский язык», с. 231, отрицательные местоимения · НЕ под ударением и НИ без ударения",
+            "url": "https://kstu.kg/fileadmin/user_upload/russkii_jazyk.pdf#page=231"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "некому / никому При указании на отсутствие адресата говорят «не́кому передать». При отрицательном сказуемом «не показал» пишут «никому́» с безударным НИ."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Влияние ударения",
+          "learningObjective": "Применять правила написания НЕ и НИ в задании по теме «Влияние ударения».",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v8-17",
+          "subjectId": "russian-language",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "В первом предложении рабочие регулярно получали меньше пищи, чем требовалось. Во втором человек оставил половину яблока. Как записать оба действия?",
+          "answers": [
+            "Рабочие не доедали. Он недоел яблоко.",
+            "Рабочие недоедали. Он недоел яблоко.",
+            "Рабочие не доедали. Он не доел яблоко.",
+            "Рабочие недоедали. Он не доел яблоко."
+          ],
+          "correctIndex": 3,
+          "explanation": "НЕДО- указывает на количество ниже нормы. В предложении про яблоко НЕ отрицает завершение конкретного действия «доел».",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Учебник Грамоты, «НЕ с глаголами и деепричастиями» · НЕДО- и НЕ ДО-",
+            "url": "https://gramota.ru/uchebnik/pravila/ne-s-glagolami-i-deeprichastiyami"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Рабочие недоедали. Он не доел яблоко. НЕДО- указывает на количество ниже нормы. В предложении про яблоко НЕ отрицает завершение конкретного действия «доел»."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Недостаток и незавершённость",
+          "learningObjective": "Применять правила написания НЕ и НИ в задании по теме «Недостаток и незавершённость».",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v8-18",
+          "subjectId": "russian-language",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Заполни пропуски: «Это был крайне (не)продуманный маршрут. (Не)продуманный заранее маршрут пришлось менять на ходу».",
+          "answers": [
+            "не продуманный / Непродуманный",
+            "непродуманный / Не продуманный",
+            "непродуманный / Непродуманный",
+            "не продуманный / Не продуманный"
+          ],
+          "correctIndex": 1,
+          "explanation": "«Крайне» обозначает степень признака и само по себе не требует разделять НЕ. «Заранее» здесь уточняет время действия «продумать»; с ним НЕ при причастии отдельно.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "В. В. Лопатин (ред.), «Правила русской орфографии и пунктуации», раздел «Раздельное написание не» · Грамота.ру · § 150",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/razdelnoe-napisanie-ne"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "непродуманный / Не продуманный «Крайне» обозначает степень признака и само по себе не требует разделять НЕ. «Заранее» здесь уточняет время действия «продумать»; с ним НЕ при причастии отдельно."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Мера признака или время действия",
+          "learningObjective": "Применять правила написания НЕ и НИ в задании по теме «Мера признака или время действия».",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v8-19",
+          "subjectId": "russian-language",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Выбери правильную пару подписей к фотографиям, где в первой уточняется материал арки, а во второй малую высоту хранилища компенсирует его вместительность.",
+          "answers": [
+            "не каменная, а кирпичная арка / невысокое, но вместительное хранилище",
+            "некаменная, а кирпичная арка / невысокое, но вместительное хранилище",
+            "не каменная, а кирпичная арка / не высокое, но вместительное хранилище",
+            "некаменная, а кирпичная арка / не высокое, но вместительное хранилище"
+          ],
+          "correctIndex": 0,
+          "explanation": "В первой подписи один признак отвергается в пользу другого. Во второй высота и вместительность совместимы, «но» сопоставляет разные признаки; «невысокое» означает «низкое».",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "В. В. Лопатин (ред.), полный академический справочник, «Правописание не и ни» · §§ 147–148",
+            "url": "https://www.orthographia.ru/orfografia.php?sid=63"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "не каменная, а кирпичная арка / невысокое, но вместительное хранилище В первой подписи один признак отвергается в пользу другого. Во второй высота и вместительность совместимы, «но» сопоставляет разные признаки; «невысокое» означает «низкое»."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Два вида сопоставления",
+          "learningObjective": "Применять правила написания НЕ и НИ в задании по теме «Два вида сопоставления».",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v8-20",
+          "subjectId": "russian-language",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "«Куда бы составитель схемы (…) обращался за уточнением, ему всюду показывали одну и ту же карту». Как заполнить пропуск и почему?",
+          "answers": [
+            "не: автор отрицает, что составитель куда-либо обращался",
+            "ни: в главной части уже есть отрицание «не»",
+            "ни: уступительная часть охватывает все места обращения",
+            "не: речь идёт о возможных местах обращения"
+          ],
+          "correctIndex": 2,
+          "explanation": "Оборот «куда бы ни обращался» имеет уступительное обобщающее значение: результат одинаков при любом месте обращения. Действие не отрицается.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Справочная служба Грамоты, ответ № 332928 · Уступительное значение с НИ",
+            "url": "https://gramota.ru/spravka/vopros/332928"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "ни: уступительная часть охватывает все места обращения Оборот «куда бы ни обращался» имеет уступительное обобщающее значение: результат одинаков при любом месте обращения. Действие не отрицается."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Ни в уступительном обороте",
+          "learningObjective": "Применять правила написания НЕ и НИ в задании по теме «Ни в уступительном обороте».",
+          "officialSection": "Орфографические нормы"
+        }
+      ]
     }
   ]
 }
