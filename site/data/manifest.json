@@ -1665,7 +1665,7 @@
       "name": "Қазақ әдебиеті",
       "icon": "Ә",
       "mandatory": false,
-      "questionCount": 123,
+      "questionCount": 143,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakh-literature.json",
       "topics": [
@@ -1778,6 +1778,11 @@
           "id": "variant-six-section-4",
           "title": "ХІХ ғасыр әдебиеті",
           "questionCount": 20
+        },
+        {
+          "id": "variant-seven-section-4",
+          "title": "ХІХ ғасыр әдебиеті",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -1799,7 +1804,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 123
+      "availableQuestionCount": 143
     },
     {
       "id": "russian-language",
