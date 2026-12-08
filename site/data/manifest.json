@@ -2097,7 +2097,7 @@
       "name": "Орыс әдебиеті",
       "icon": "Л",
       "mandatory": false,
-      "questionCount": 143,
+      "questionCount": 163,
       "approvedQuestionCount": 0,
       "file": "./questions/russian-literature.json",
       "topics": [
@@ -2245,6 +2245,11 @@
           "id": "variant-seven-section-4",
           "title": "А. С. Пушкин: «Моцарт и Сальери»",
           "questionCount": 10
+        },
+        {
+          "id": "variant-eight-section-3",
+          "title": "Н. В. Гоголь: «Ночь перед Рождеством»",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -2266,7 +2271,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 143
+      "availableQuestionCount": 163
     }
   ],
   "combos": [
