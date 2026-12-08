@@ -435,7 +435,7 @@
       "name": "Математика",
       "icon": "∑",
       "mandatory": false,
-      "questionCount": 123,
+      "questionCount": 143,
       "approvedQuestionCount": 0,
       "file": "./questions/mathematics.json",
       "topics": [
@@ -553,6 +553,16 @@
           "id": "variant-six-section-7",
           "title": "Математикалық модельдеу мен талдау",
           "questionCount": 20
+        },
+        {
+          "id": "variant-seven-section-10",
+          "title": "Кеңістіктегі векторлар мен түрлендірулер",
+          "questionCount": 17
+        },
+        {
+          "id": "variant-seven-section-9",
+          "title": "Стереометрия",
+          "questionCount": 3
         }
       ],
       "approvedBreakdown": {
@@ -573,7 +583,8 @@
           "multiple-select": {},
           "matching": {}
         }
-      }
+      },
+      "availableQuestionCount": 143
     },
     {
       "id": "physics",

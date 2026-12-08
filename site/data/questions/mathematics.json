@@ -4661,6 +4661,758 @@
           "officialSection": "Математикалық модельдеу мен талдау"
         }
       ]
+    },
+    {
+      "id": "variant-seven-section-10",
+      "title": "Кеңістіктегі векторлар мен түрлендірулер",
+      "questions": [
+        {
+          "id": "mathematics-v7-01",
+          "subjectId": "mathematics",
+          "topicId": "variant-seven-section-10",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "A(−2; 3; 1) нүктесінен B(3; −1; 4) нүктесіне бағытталған AB векторының координаталарын тап.",
+          "answers": [
+            "(−5; 4; −3)",
+            "(5; −4; 3)",
+            "(1; 2; 5)",
+            "(5; 4; 3)"
+          ],
+          "correctIndex": 1,
+          "explanation": "B нүктесінің координаталарынан A нүктесінің сәйкес координаталарын азайтамыз: (3−(−2); −1−3; 4−1) = (5; −4; 3).",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 3 · 2.2 Vectors in Three Dimensions",
+            "url": "https://openstax.org/books/calculus-volume-3/pages/2-2-vectors-in-three-dimensions"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "(5; −4; 3). B нүктесінің координаталарынан A нүктесінің сәйкес координаталарын азайтамыз: (3−(−2); −1−3; 4−1) = (5; −4; 3)."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Вектор координаталары",
+          "learningObjective": "«Вектор координаталары» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Кеңістіктегі векторлар мен түрлендірулер"
+        },
+        {
+          "id": "mathematics-v7-02",
+          "subjectId": "mathematics",
+          "topicId": "variant-seven-section-10",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "u=(2; −1; 4) және v=(1; 4; −5). u+v қосындысы неге тең?",
+          "answers": [
+            "(1; −5; 9)",
+            "(3; 5; −1)",
+            "(3; 3; 9)",
+            "(3; 3; −1)"
+          ],
+          "correctIndex": 3,
+          "explanation": "Сәйкес координаталарды қосамыз: (2+1; −1+4; 4−5) = (3; 3; −1).",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 3 · 2.2 Vectors in Three Dimensions",
+            "url": "https://openstax.org/books/calculus-volume-3/pages/2-2-vectors-in-three-dimensions"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "(3; 3; −1). Сәйкес координаталарды қосамыз: (2+1; −1+4; 4−5) = (3; 3; −1)."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Векторларды қосу",
+          "learningObjective": "«Векторларды қосу» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Кеңістіктегі векторлар мен түрлендірулер"
+        },
+        {
+          "id": "mathematics-v7-03",
+          "subjectId": "mathematics",
+          "topicId": "variant-seven-section-10",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "a=(2; −3; 1) векторын −2 санына көбейт. Қандай вектор шығады?",
+          "answers": [
+            "(−4; 6; −2)",
+            "(−4; −6; −2)",
+            "(4; −6; 2)",
+            "(0; −5; −1)"
+          ],
+          "correctIndex": 0,
+          "explanation": "Әр координатаны −2-ге көбейтеміз: (−4; 6; −2).",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 3 · 2.2 Vectors in Three Dimensions",
+            "url": "https://openstax.org/books/calculus-volume-3/pages/2-2-vectors-in-three-dimensions"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "(−4; 6; −2). Әр координатаны −2-ге көбейтеміз: (−4; 6; −2)."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Векторды санға көбейту",
+          "learningObjective": "«Векторды санға көбейту» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Кеңістіктегі векторлар мен түрлендірулер"
+        },
+        {
+          "id": "mathematics-v7-04",
+          "subjectId": "mathematics",
+          "topicId": "variant-seven-section-10",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "v=(2; 3; 6) векторының ұзындығы қандай?",
+          "answers": [
+            "49",
+            "11",
+            "7",
+            "5"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ұзындық координаталар квадраттарының қосындысының түбіріне тең: √(4+9+36) = 7.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 3 · 2.2 Vectors in Three Dimensions",
+            "url": "https://openstax.org/books/calculus-volume-3/pages/2-2-vectors-in-three-dimensions"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "7. Ұзындық координаталар квадраттарының қосындысының түбіріне тең: √(4+9+36) = 7."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Вектор ұзындығы",
+          "learningObjective": "«Вектор ұзындығы» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Кеңістіктегі векторлар мен түрлендірулер"
+        },
+        {
+          "id": "mathematics-v7-05",
+          "subjectId": "mathematics",
+          "topicId": "variant-seven-section-10",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "u=(2; 0; −3) және v=(−1; 4; 2). u·v скаляр көбейтіндісін есепте.",
+          "answers": [
+            "−4",
+            "8",
+            "−2",
+            "−8"
+          ],
+          "correctIndex": 3,
+          "explanation": "Сәйкес координаталардың көбейтінділерін қосамыз: 2·(−1)+0·4+(−3)·2 = −8.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 3 · 2.3 The Dot Product",
+            "url": "https://openstax.org/books/calculus-volume-3/pages/2-3-the-dot-product"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "−8. Сәйкес координаталардың көбейтінділерін қосамыз: 2·(−1)+0·4+(−3)·2 = −8."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Скаляр көбейтінді",
+          "learningObjective": "«Скаляр көбейтінді» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Кеңістіктегі векторлар мен түрлендірулер"
+        },
+        {
+          "id": "mathematics-v7-06",
+          "subjectId": "mathematics",
+          "topicId": "variant-seven-section-10",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай вектор (2; −1; 3) векторына параллель?",
+          "answers": [
+            "(−6; 3; −9)",
+            "(6; −3; −9)",
+            "(−6; −3; −9)",
+            "(4; −2; 3)"
+          ],
+          "correctIndex": 0,
+          "explanation": "(−6; 3; −9) векторы бастапқы векторды −3-ке көбейткенде шығады. Қалған нұсқаларда үш координатаға ортақ көбейткіш жоқ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 3 · 2.2 Vectors in Three Dimensions",
+            "url": "https://openstax.org/books/calculus-volume-3/pages/2-2-vectors-in-three-dimensions"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "(−6; 3; −9). (−6; 3; −9) векторы бастапқы векторды −3-ке көбейткенде шығады. Қалған нұсқаларда үш координатаға ортақ көбейткіш жоқ."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Коллинеар векторлар",
+          "learningObjective": "«Коллинеар векторлар» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Кеңістіктегі векторлар мен түрлендірулер"
+        },
+        {
+          "id": "mathematics-v7-07",
+          "subjectId": "mathematics",
+          "topicId": "variant-seven-section-10",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "A(−3; 4; 1) мен B(5; −2; 7) нүктелерін қосатын кесіндінің ортасы қай нүкте?",
+          "answers": [
+            "(2; 2; 8)",
+            "(4; −3; 3)",
+            "(1; 1; 4)",
+            "(1; 3; 4)"
+          ],
+          "correctIndex": 2,
+          "explanation": "Кесіндінің ортасы A нүктесінен B-ға қарай жарты жолда жатыр. Сәйкес координаталардың арифметикалық орталары (1; 1; 4).",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 3 · 2.2 Vectors in Three Dimensions",
+            "url": "https://openstax.org/books/calculus-volume-3/pages/2-2-vectors-in-three-dimensions"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "(1; 1; 4). Кесіндінің ортасы A нүктесінен B-ға қарай жарты жолда жатыр. Сәйкес координаталардың арифметикалық орталары (1; 1; 4)."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Кесіндінің ортасы",
+          "learningObjective": "«Кесіндінің ортасы» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Кеңістіктегі векторлар мен түрлендірулер"
+        },
+        {
+          "id": "mathematics-v7-08",
+          "subjectId": "mathematics",
+          "topicId": "variant-seven-section-10",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "P(−1; 2; 4) нүктесін (3; −4; 1) векторы бойымен параллель көшір. Жаңа координаталар қандай?",
+          "answers": [
+            "(−4; 6; 3)",
+            "(2; −2; 5)",
+            "(2; 6; 5)",
+            "(3; −4; 1)"
+          ],
+          "correctIndex": 1,
+          "explanation": "P нүктесінің координаталарына көшіру векторының сәйкес координаталарын қосамыз: (−1+3; 2−4; 4+1).",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 3 · 2.2 Vectors in Three Dimensions",
+            "url": "https://openstax.org/books/calculus-volume-3/pages/2-2-vectors-in-three-dimensions"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "(2; −2; 5). P нүктесінің координаталарына көшіру векторының сәйкес координаталарын қосамыз: (−1+3; 2−4; 4+1)."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Параллель көшіру",
+          "learningObjective": "«Параллель көшіру» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Кеңістіктегі векторлар мен түрлендірулер"
+        },
+        {
+          "id": "mathematics-v7-09",
+          "subjectId": "mathematics",
+          "topicId": "variant-seven-section-10",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "P(2; −5; 3) нүктесіне Oxy жазықтығына қатысты симметриялы нүктені тап.",
+          "answers": [
+            "(2; −5; −3)",
+            "(−2; −5; 3)",
+            "(2; 5; 3)",
+            "(2; −5; 0)"
+          ],
+          "correctIndex": 0,
+          "explanation": "Oxy жазықтығының теңдеуі z=0. Оған қатысты шағылдырғанда x пен y өзгермейді, z қарама-қарсы таңбаға ауысады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Gauhati University · Computer Graphics, §2.6 Reflection",
+            "url": "https://gucdoe.gauhati.ac.in/sites/default/files/INF2046_1.pdf#page=183"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "(2; −5; −3). Oxy жазықтығының теңдеуі z=0. Оған қатысты шағылдырғанда x пен y өзгермейді, z қарама-қарсы таңбаға ауысады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Жазықтыққа қатысты симметрия",
+          "learningObjective": "«Жазықтыққа қатысты симметрия» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Кеңістіктегі векторлар мен түрлендірулер"
+        },
+        {
+          "id": "mathematics-v7-10",
+          "subjectId": "mathematics",
+          "topicId": "variant-seven-section-10",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2x−y+3z=5 жазықтығына перпендикуляр векторды таңда.",
+          "answers": [
+            "(2; 1; 3)",
+            "(1; 2; 3)",
+            "(2; −1; 5)",
+            "(2; −1; 3)"
+          ],
+          "correctIndex": 3,
+          "explanation": "Жазықтықтың нормаль векторын x, y, z айнымалыларының коэффициенттерінен құрамыз: (2; −1; 3).",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 3 · 2.5 Equations of Lines and Planes in Space",
+            "url": "https://openstax.org/books/calculus-volume-3/pages/2-5-equations-of-lines-and-planes-in-space"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "(2; −1; 3). Жазықтықтың нормаль векторын x, y, z айнымалыларының коэффициенттерінен құрамыз: (2; −1; 3)."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Жазықтықтың нормалі",
+          "learningObjective": "«Жазықтықтың нормалі» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Кеңістіктегі векторлар мен түрлендірулер"
+        },
+        {
+          "id": "mathematics-v7-11",
+          "subjectId": "mathematics",
+          "topicId": "variant-seven-section-10",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "m-нің қандай мәнінде (m; 2; −3) және (2; −1; 4) векторлары өзара перпендикуляр болады?",
+          "answers": [
+            "−7",
+            "5",
+            "7",
+            "14"
+          ],
+          "correctIndex": 2,
+          "explanation": "Перпендикуляр векторлардың скаляр көбейтіндісі нөл: 2m−2−12=0. Осыдан m=7.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 3 · 2.3 The Dot Product",
+            "url": "https://openstax.org/books/calculus-volume-3/pages/2-3-the-dot-product"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "7. Перпендикуляр векторлардың скаляр көбейтіндісі нөл: 2m−2−12=0. Осыдан m=7."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Перпендикулярлық шарты",
+          "learningObjective": "«Перпендикулярлық шарты» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Кеңістіктегі векторлар мен түрлендірулер"
+        },
+        {
+          "id": "mathematics-v7-12",
+          "subjectId": "mathematics",
+          "topicId": "variant-seven-section-10",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "u=(1; 1; 0) және v=(1; 0; 1) векторлары арасындағы бұрышты тап.",
+          "answers": [
+            "60°",
+            "30°",
+            "45°",
+            "90°"
+          ],
+          "correctIndex": 0,
+          "explanation": "Скаляр көбейтіндісі 1, ал әр вектордың ұзындығы √2. Бұрыштың косинусы 1/2, сондықтан бұрыш 60°.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 3 · 2.3 The Dot Product",
+            "url": "https://openstax.org/books/calculus-volume-3/pages/2-3-the-dot-product"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "60°. Скаляр көбейтіндісі 1, ал әр вектордың ұзындығы √2. Бұрыштың косинусы 1/2, сондықтан бұрыш 60°."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Векторлар арасындағы бұрыш",
+          "learningObjective": "«Векторлар арасындағы бұрыш» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Кеңістіктегі векторлар мен түрлендірулер"
+        },
+        {
+          "id": "mathematics-v7-13",
+          "subjectId": "mathematics",
+          "topicId": "variant-seven-section-10",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Параллелограммның қатар орналасқан үш төбесі A(1; 2; 3), B(3; 1; 5), C(6; 4; 4). Төртінші D төбесін тап.",
+          "answers": [
+            "(8; 3; 6)",
+            "(4; 5; 2)",
+            "(−2; −1; 4)",
+            "(4; 3; 6)"
+          ],
+          "correctIndex": 1,
+          "explanation": "AD және BC векторлары тең. BC=(3; 3; −1) векторын A нүктесіне қосқанда D=(4; 5; 2) шығады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 3 · 2.2 Vectors in Three Dimensions",
+            "url": "https://openstax.org/books/calculus-volume-3/pages/2-2-vectors-in-three-dimensions"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "(4; 5; 2). AD және BC векторлары тең. BC=(3; 3; −1) векторын A нүктесіне қосқанда D=(4; 5; 2) шығады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Параллелограмм төбесі",
+          "learningObjective": "«Параллелограмм төбесі» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Кеңістіктегі векторлар мен түрлендірулер"
+        },
+        {
+          "id": "mathematics-v7-14",
+          "subjectId": "mathematics",
+          "topicId": "variant-seven-section-10",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Түзу (3; −1; 2) нүктесі арқылы өтеді, бағыты (2; −1; 3). Осы түзудегі нүктенің x координатасы 9 болса, z координатасы қандай?",
+          "answers": [
+            "8",
+            "9",
+            "14",
+            "11"
+          ],
+          "correctIndex": 3,
+          "explanation": "Түзуде x=3+2t, z=2+3t. x=9 болғанда t=3, сондықтан z=11.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 3 · 2.5 Equations of Lines and Planes in Space",
+            "url": "https://openstax.org/books/calculus-volume-3/pages/2-5-equations-of-lines-and-planes-in-space"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "11. Түзуде x=3+2t, z=2+3t. x=9 болғанда t=3, сондықтан z=11."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Түзудің параметрлік теңдеуі",
+          "learningObjective": "«Түзудің параметрлік теңдеуі» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Кеңістіктегі векторлар мен түрлендірулер"
+        },
+        {
+          "id": "mathematics-v7-15",
+          "subjectId": "mathematics",
+          "topicId": "variant-seven-section-10",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "P(1; 2; −3) нүктесі 2x−y+2z=d жазықтығында жатыр. d мәнін тап.",
+          "answers": [
+            "6",
+            "0",
+            "−6",
+            "−2"
+          ],
+          "correctIndex": 2,
+          "explanation": "P нүктесінің координаталарын теңдеуге қойсақ, d=2·1−2+2·(−3)=−6.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 3 · 2.5 Equations of Lines and Planes in Space",
+            "url": "https://openstax.org/books/calculus-volume-3/pages/2-5-equations-of-lines-and-planes-in-space"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "−6. P нүктесінің координаталарын теңдеуге қойсақ, d=2·1−2+2·(−3)=−6."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Жазықтық теңдеуінің бос мүшесі",
+          "learningObjective": "«Жазықтық теңдеуінің бос мүшесі» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Кеңістіктегі векторлар мен түрлендірулер"
+        },
+        {
+          "id": "mathematics-v7-16",
+          "subjectId": "mathematics",
+          "topicId": "variant-seven-section-10",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "P нүктесі A(−2; 1; 5) мен B(7; 7; −1) нүктелерінің арасында жатыр. AP:PB=1:2 болса, P координаталарын тап.",
+          "answers": [
+            "(4; 5; 1)",
+            "(1; 3; 3)",
+            "(3; 2; −2)",
+            "(2,5; 4; 2)"
+          ],
+          "correctIndex": 1,
+          "explanation": "AP кесіндісі AB кесіндісінің үштен біріне тең. A нүктесіне (9; 6; −6) векторының үштен бірін қосамыз: P=(1; 3; 3).",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 3 · 2.2 Vectors in Three Dimensions",
+            "url": "https://openstax.org/books/calculus-volume-3/pages/2-2-vectors-in-three-dimensions"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "(1; 3; 3). AP кесіндісі AB кесіндісінің үштен біріне тең. A нүктесіне (9; 6; −6) векторының үштен бірін қосамыз: P=(1; 3; 3)."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Кесіндіні қатынас бойынша бөлу",
+          "learningObjective": "«Кесіндіні қатынас бойынша бөлу» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Кеңістіктегі векторлар мен түрлендірулер"
+        },
+        {
+          "id": "mathematics-v7-17",
+          "subjectId": "mathematics",
+          "topicId": "variant-seven-section-10",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "P(3; 3; 5) нүктесінен x+2y+2z=1 жазықтығына перпендикуляр түсірілді. Перпендикулярдың табаны қай нүкте?",
+          "answers": [
+            "(−1; 0; 1)",
+            "(1; 0; 0)",
+            "(1; −1; 1)",
+            "(2; 1; 3)"
+          ],
+          "correctIndex": 2,
+          "explanation": "Табанның координаталарын P−t(1; 2; 2) деп аламыз. Жазықтық теңдеуіне қойсақ, 19−9t=1, яғни t=2. Табаны (1; −1; 1).",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 3 · 2.5 Equations of Lines and Planes in Space",
+            "url": "https://openstax.org/books/calculus-volume-3/pages/2-5-equations-of-lines-and-planes-in-space"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "(1; −1; 1). Табанның координаталарын P−t(1; 2; 2) деп аламыз. Жазықтық теңдеуіне қойсақ, 19−9t=1, яғни t=2. Табаны (1; −1; 1)."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Жазықтыққа тік проекция",
+          "learningObjective": "«Жазықтыққа тік проекция» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Кеңістіктегі векторлар мен түрлендірулер"
+        }
+      ]
+    },
+    {
+      "id": "variant-seven-section-9",
+      "title": "Стереометрия",
+      "questions": [
+        {
+          "id": "mathematics-v7-18",
+          "subjectId": "mathematics",
+          "topicId": "variant-seven-section-9",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жазықтық координата осьтерін (6; 0; 0), (0; 3; 0), (0; 0; 2) нүктелерінде қиып өтеді. P(2; 2; 3) нүктесінен осы жазықтыққа дейінгі қашықтық қандай?",
+          "answers": [
+            "9/√14",
+            "15/√14",
+            "9/14",
+            "3/√14"
+          ],
+          "correctIndex": 0,
+          "explanation": "Осьтермен қиылысу нүктелері арқылы теңдеуді құрамыз: x/6+y/3+z/2=1, яғни x+2y+3z=6. Қашықтық |2+4+9−6|/√(1²+2²+3²)=9/√14.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 3 · 2.5 Equations of Lines and Planes in Space",
+            "url": "https://openstax.org/books/calculus-volume-3/pages/2-5-equations-of-lines-and-planes-in-space"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "9/√14. Осьтермен қиылысу нүктелері арқылы теңдеуді құрамыз: x/6+y/3+z/2=1, яғни x+2y+3z=6. Қашықтық |2+4+9−6|/√(1²+2²+3²)=9/√14."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Нүктеден жазықтыққа дейінгі қашықтық",
+          "learningObjective": "«Нүктеден жазықтыққа дейінгі қашықтық» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Стереометрия"
+        },
+        {
+          "id": "mathematics-v7-19",
+          "subjectId": "mathematics",
+          "topicId": "variant-seven-section-9",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Oz осінің бойындағы P нүктесі A(2; 1; 4) және B(3; 2; −2) нүктелерінен бірдей қашықтықта жатыр. P нүктесінің z координатасы қандай?",
+          "answers": [
+            "−1/3",
+            "1",
+            "2/3",
+            "1/3"
+          ],
+          "correctIndex": 3,
+          "explanation": "P=(0; 0; z) деп алып, қашықтықтардың квадраттарын теңестіреміз: 5+(z−4)²=13+(z+2)². Ықшамдағанда 12z=4, сондықтан z=1/3.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 3 · 2.2 Vectors in Three Dimensions",
+            "url": "https://openstax.org/books/calculus-volume-3/pages/2-2-vectors-in-three-dimensions"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "1/3. P=(0; 0; z) деп алып, қашықтықтардың квадраттарын теңестіреміз: 5+(z−4)²=13+(z+2)². Ықшамдағанда 12z=4, сондықтан z=1/3."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Тең қашықтықтағы нүкте",
+          "learningObjective": "«Тең қашықтықтағы нүкте» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Стереометрия"
+        },
+        {
+          "id": "mathematics-v7-20",
+          "subjectId": "mathematics",
+          "topicId": "variant-seven-section-9",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "A(1; −1; 1), B(3; 1; 1), C(3; −1; 3) төбелері берілген. ABC үшбұрышының ауданы қандай?",
+          "answers": [
+            "4√3",
+            "2√3",
+            "4",
+            "2√2"
+          ],
+          "correctIndex": 1,
+          "explanation": "AB=(2; 2; 0) және AC=(2; 0; 2). Олардың векторлық көбейтіндісі (4; −4; −4). ABC үшбұрышының ауданы осы вектордың ұзындығының жартысына тең: √48/2 = 2√3.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 3 · 2.4 The Cross Product",
+            "url": "https://openstax.org/books/calculus-volume-3/pages/2-4-the-cross-product"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "2√3. AB=(2; 2; 0) және AC=(2; 0; 2). Олардың векторлық көбейтіндісі (4; −4; −4). ABC үшбұрышының ауданы осы вектордың ұзындығының жартысына тең: √48/2 = 2√3."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Кеңістіктегі үшбұрыш ауданы",
+          "learningObjective": "«Кеңістіктегі үшбұрыш ауданы» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Стереометрия"
+        }
+      ]
     }
   ]
 }
