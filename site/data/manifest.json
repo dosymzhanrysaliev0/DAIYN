@@ -163,7 +163,7 @@
       "name": "Оқу сауаттылығы",
       "icon": "¶",
       "mandatory": true,
-      "questionCount": 163,
+      "questionCount": 183,
       "approvedQuestionCount": 0,
       "file": "./questions/reading-literacy.json",
       "topics": [
@@ -351,6 +351,36 @@
           "id": "text-v8-leaf-trail",
           "title": "Жапырақтағы ирек із",
           "questionCount": 5
+        },
+        {
+          "id": "text-v9-locker-notice",
+          "title": "Кешкі сақтау жәшігі",
+          "questionCount": 2
+        },
+        {
+          "id": "text-v9-backstage-rope",
+          "title": "Сахна артындағы арқан",
+          "questionCount": 3
+        },
+        {
+          "id": "text-v9-paper-bridge",
+          "title": "Қағаз көпірдің сынағы",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v9-snow-board",
+          "title": "Ауладағы қар өлшеуіші",
+          "questionCount": 2
+        },
+        {
+          "id": "text-v9-room-markers",
+          "title": "Үйірме бөлмелерінің белгілері",
+          "questionCount": 3
+        },
+        {
+          "id": "text-v9-wooden-whistle",
+          "title": "Ағаш ысқырықтың үні",
+          "questionCount": 5
         }
       ],
       "approvedBreakdown": {
@@ -372,7 +402,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 163
+      "availableQuestionCount": 183
     },
     {
       "id": "kazakhstan-history",
