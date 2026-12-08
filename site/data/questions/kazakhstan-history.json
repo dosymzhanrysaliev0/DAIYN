@@ -6182,6 +6182,752 @@
           "officialSection": "Ежелгі кезең"
         }
       ]
+    },
+    {
+      "id": "variant-nine-education",
+      "title": "Қазақстандағы ағарту, ғылым және баспа ісі",
+      "questions": [
+        {
+          "id": "kazakhstan-history-v9-01",
+          "subjectId": "kazakhstan-history",
+          "topicId": "variant-nine-education",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1841 жылы Жәңгір ханның бастамасымен ашылған мектеп қай жерде болды?",
+          "answers": [
+            "Бөкей ордасында",
+            "Қарқаралы округінде",
+            "Семей қаласында",
+            "Торғай уезінде"
+          ],
+          "correctIndex": 0,
+          "explanation": "Жәңгір хан бастамашы болған оқу орны Бөкей ордасында ашылды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "«Қазақ даласындағы алғашқы білім ордасы. Жәңгір мектебі»",
+            "url": "https://e-history.kz/kz/news/show/2122"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жәңгір хан бастамашы болған оқу орны Бөкей ордасында ашылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Жәңгір мектебінің орналасуы",
+          "learningObjective": "«Жәңгір мектебінің орналасуы» тақырыбын тарихи деректерге сүйеніп түсіндіру.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "kazakhstan-history-v9-02",
+          "subjectId": "kazakhstan-history",
+          "topicId": "variant-nine-education",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Шоқан Уәлиханов қай қаладағы Сібір кадет корпусында оқыды?",
+          "answers": [
+            "Орынборда",
+            "Семейде",
+            "Верныйда",
+            "Омбыда"
+          ],
+          "correctIndex": 3,
+          "explanation": "Шоқан Омбыдағы Сібір кадет корпусын 1853 жылы бітірді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "«Уалиханов Шокан», өмірбаяндық анықтама",
+            "url": "https://e-history.kz/ru/kazakhstanika/show/10901"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Шоқан Омбыдағы Сібір кадет корпусын 1853 жылы бітірді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Шоқанның білімі",
+          "learningObjective": "«Шоқанның білімі» тақырыбын тарихи деректерге сүйеніп түсіндіру.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "kazakhstan-history-v9-03",
+          "subjectId": "kazakhstan-history",
+          "topicId": "variant-nine-education",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ыбырай Алтынсарин оқытқан Торғай бастауыш мектебінің ашылу салтанаты қай жылы өтті?",
+          "answers": [
+            "1841 жылы",
+            "1864 жылы",
+            "1879 жылы",
+            "1887 жылы"
+          ],
+          "correctIndex": 1,
+          "explanation": "Мектеп 1864 жылғы қаңтарда ашылды. 1879 жыл мектептің ашылған емес, Ыбырайдың инспектор болып тағайындалған жылы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "«Мектептік және кәсіптік білім беру»",
+            "url": "https://e-history.kz/kz/history-of-kazakhstan/show/8676"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Мектеп 1864 жылғы қаңтарда ашылды. 1879 жыл мектептің ашылған емес, Ыбырайдың инспектор болып тағайындалған жылы."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Торғайдағы жаңа мектеп",
+          "learningObjective": "«Торғайдағы жаңа мектеп» тақырыбын тарихи деректерге сүйеніп түсіндіру.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "kazakhstan-history-v9-04",
+          "subjectId": "kazakhstan-history",
+          "topicId": "variant-nine-education",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Абай Құнанбайұлы оқыған Ахмет Риза медресесі қай қалада орналасқан?",
+          "answers": [
+            "Омбыда",
+            "Қазанда",
+            "Семейде",
+            "Орынборда"
+          ],
+          "correctIndex": 2,
+          "explanation": "Абай ауылда сауат ашқаннан кейін Семейдегі Ахмет Риза медресесінде оқыды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "«Қазақстан тарихы», § 36. Абай Құнанбайұлы, 117-бет",
+            "url": "https://e-history.kz/storage/upload/library_kk_files/iblock/b58/b5827d93a3670fe31f314446d75a8935.pdf#page=117"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Абай ауылда сауат ашқаннан кейін Семейдегі Ахмет Риза медресесінде оқыды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Медресе және қала",
+          "learningObjective": "«Медресе және қала» тақырыбын тарихи деректерге сүйеніп түсіндіру.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "kazakhstan-history-v9-05",
+          "subjectId": "kazakhstan-history",
+          "topicId": "variant-nine-education",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ыбырай Алтынсарин 1879 жылы қай қызметке тағайындалды?",
+          "answers": [
+            "Бөкей ордасы мектебінің меңгерушісі",
+            "Семей мұғалімдер семинариясының оқытушысы",
+            "Торғай облысы мектептерінің инспекторы",
+            "Омбы кадет корпусының тәрбиешісі"
+          ],
+          "correctIndex": 2,
+          "explanation": "1879 жылы Ыбырай Торғай облысының мектеп инспекторы болып, өңірде оқу орындарын ұйымдастыруды жалғастырды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстанның Ирандағы елшілігі, «Ыбырай Алтынсарин»",
+            "url": "https://www.gov.kz/org/mfa-tehran/press/news/details/259417"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "1879 жылы Ыбырай Торғай облысының мектеп инспекторы болып, өңірде оқу орындарын ұйымдастыруды жалғастырды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Мектеп инспекторы",
+          "learningObjective": "«Мектеп инспекторы» тақырыбын тарихи деректерге сүйеніп түсіндіру.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "kazakhstan-history-v9-06",
+          "subjectId": "kazakhstan-history",
+          "topicId": "variant-nine-education",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ыбырайдың «Қазақ хрестоматиясы» 1879 жылы қай қалада басылып шықты?",
+          "answers": [
+            "Орынборда",
+            "Торғайда",
+            "Омбыда",
+            "Санкт-Петербургте"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ыбырай хрестоматияны мектеп оқушыларына арнап құрастырып, Орынборда бастырып шығарды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстанның Ирандағы елшілігі, «Ыбырай Алтынсарин»",
+            "url": "https://www.gov.kz/org/mfa-tehran/press/news/details/259417"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ыбырай хрестоматияны мектеп оқушыларына арнап құрастырып, Орынборда бастырып шығарды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Қазақ хрестоматиясының басылған жері",
+          "learningObjective": "«Қазақ хрестоматиясының басылған жері» тақырыбын тарихи деректерге сүйеніп түсіндіру.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "kazakhstan-history-v9-07",
+          "subjectId": "kazakhstan-history",
+          "topicId": "variant-nine-education",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ыбырай Алтынсарин 1887 жылы қыздар мектебін қай жерде ұйымдастырды?",
+          "answers": [
+            "Ақмолада",
+            "Қарқаралыда",
+            "Қазалыда",
+            "Ырғызда"
+          ],
+          "correctIndex": 3,
+          "explanation": "1887 жылы қыздар мектебін ұйымдастыру ісі Ырғызда жүзеге асты.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстанның Ирандағы елшілігі, «Ыбырай Алтынсарин»",
+            "url": "https://www.gov.kz/org/mfa-tehran/press/news/details/259417"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "1887 жылы қыздар мектебін ұйымдастыру ісі Ырғызда жүзеге асты."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Қыз балаларға білім беру",
+          "learningObjective": "«Қыз балаларға білім беру» тақырыбын тарихи деректерге сүйеніп түсіндіру.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "kazakhstan-history-v9-08",
+          "subjectId": "kazakhstan-history",
+          "topicId": "variant-nine-education",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1857 жылы Шоқан Уәлиханов қай ұйымның толық мүшесі болды?",
+          "answers": [
+            "Орынбор шекара комиссиясының",
+            "Орыс географиялық қоғамының",
+            "Түркістан мұғалімдер семинариясының",
+            "Семей облыстық статистика комитетінің"
+          ],
+          "correctIndex": 1,
+          "explanation": "Шоқан Орыс географиялық қоғамына 1857 жылы толық мүше болып қабылданды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "«Уалиханов Шокан», өмірбаяндық анықтама",
+            "url": "https://e-history.kz/ru/kazakhstanika/show/10901"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Шоқан Орыс географиялық қоғамына 1857 жылы толық мүше болып қабылданды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Орыс географиялық қоғамы",
+          "learningObjective": "«Орыс географиялық қоғамы» тақырыбын тарихи деректерге сүйеніп түсіндіру.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "kazakhstan-history-v9-09",
+          "subjectId": "kazakhstan-history",
+          "topicId": "variant-nine-education",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Шоқан жазып алған «Көкетай ханның асы» қай эпостың үзіндісі?",
+          "answers": [
+            "«Манас»",
+            "«Қобыланды батыр»",
+            "«Алпамыс батыр»",
+            "«Ер Тарғын»"
+          ],
+          "correctIndex": 0,
+          "explanation": "«Көкетай ханның асы» — Шоқан 1856 жылы хатқа түсірген «Манас» эпосының үзіндісі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "«Шоқан Уәлиханов туралы көп айтыла бермейтін қызықты деректер», «Манас» бөлімі",
+            "url": "https://e-history.kz/kz/news/show/50001453"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Көкетай ханның асы» — Шоқан 1856 жылы хатқа түсірген «Манас» эпосының үзіндісі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Эпосты хатқа түсіру",
+          "learningObjective": "«Эпосты хатқа түсіру» тақырыбын тарихи деректерге сүйеніп түсіндіру.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "kazakhstan-history-v9-10",
+          "subjectId": "kazakhstan-history",
+          "topicId": "variant-nine-education",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қашғар сапарында жиналған деректер Шоқанның қай еңбегіне негіз болды?",
+          "answers": [
+            "«Қазақ халық поэзиясының жанрлары туралы»",
+            "«Қазақ хрестоматиясы»",
+            "«Алтышаһардың сипаттамасы»",
+            "«Ыстықкөл сапарының күнделігі»"
+          ],
+          "correctIndex": 2,
+          "explanation": "Қашғардағы бақылаулар мен жинаған мәліметтері Алтышаһар, яғни Қашғария жөніндегі зерттеуінде пайдаланылды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "«Уалиханов Шокан», өмірбаяндық анықтама",
+            "url": "https://e-history.kz/ru/kazakhstanika/show/10901"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қашғардағы бақылаулар мен жинаған мәліметтері Алтышаһар, яғни Қашғария жөніндегі зерттеуінде пайдаланылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Қашғар сапарының еңбегі",
+          "learningObjective": "«Қашғар сапарының еңбегі» тақырыбын тарихи деректерге сүйеніп түсіндіру.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "kazakhstan-history-v9-11",
+          "subjectId": "kazakhstan-history",
+          "topicId": "variant-nine-education",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай жұптағы оқиғалар ертеден кешке қарай дұрыс реттелген?",
+          "answers": [
+            "Ырғыз қыздар мектебінің ашылуы → Жәңгір мектебінің ашылуы",
+            "Жәңгір мектебінің ашылуы → Торғай бастауыш мектебінің ашылуы",
+            "Абайдың алғашқы жинағының басылуы → «Қазақ хрестоматиясының» басылуы",
+            "Шоқанның Қашғар сапары → Омбы кадет корпусын бітіруі"
+          ],
+          "correctIndex": 1,
+          "explanation": "Жәңгір мектебі туралы дерек оның 1841 жылы ашылғанын көрсетеді. Торғай мектебі 1864 жылы ашылған, демек Жәңгір мектебі ертерек.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "«Мектептік және кәсіптік білім беру»; 1841 жылғы мектеп: https://e-history.kz/kz/news/show/2122",
+            "url": "https://e-history.kz/kz/history-of-kazakhstan/show/8676"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жәңгір мектебі туралы дерек оның 1841 жылы ашылғанын көрсетеді. Торғай мектебі 1864 жылы ашылған, демек Жәңгір мектебі ертерек."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Хронология",
+          "learningObjective": "«Хронология» тақырыбын тарихи деректерге сүйеніп түсіндіру.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "kazakhstan-history-v9-12",
+          "subjectId": "kazakhstan-history",
+          "topicId": "variant-nine-education",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жәңгір мектебінің алғашқы түлектерінің бірі Мұхамед-Салық Бабажановтың естелігі оқу орнының қандай қызметін көрсетеді?",
+          "answers": [
+            "Оқушыларды Семейде кітап басуға мамандандырды.",
+            "Тек ауыл әкімшілігіне хатшылар даярлады.",
+            "Орта Азияға ғылыми сапарға міндетті түрде жіберді.",
+            "Оқушылардың бір бөлігін Орынбордағы кадет корпусына түсуге дайындады."
+          ],
+          "correctIndex": 3,
+          "explanation": "Бабажанов мектептің кадет корпусына даярлық сыныбы ретіндегі қызметін еске алады. Орынбордағы Неплюев кадет корпусына оның түлектері түскен.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "«Қазақ даласындағы алғашқы білім ордасы. Жәңгір мектебі»",
+            "url": "https://e-history.kz/kz/news/show/2122"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бабажанов мектептің кадет корпусына даярлық сыныбы ретіндегі қызметін еске алады. Орынбордағы Неплюев кадет корпусына оның түлектері түскен."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Мектептен кейінгі білім жолы",
+          "learningObjective": "«Мектептен кейінгі білім жолы» тақырыбын тарихи деректерге сүйеніп түсіндіру.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "kazakhstan-history-v9-13",
+          "subjectId": "kazakhstan-history",
+          "topicId": "variant-nine-education",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "XIX ғасырдың соңындағы кәсіптік білімге қатысты қай жұп дұрыс берілген?",
+          "answers": [
+            "Түркістан мұғалімдер семинариясы — 1841; Орынбор қазақ мұғалімдер мектебі — 1864",
+            "Түркістан мұғалімдер семинариясы — 1883; Орынбор қазақ мұғалімдер мектебі — 1879",
+            "Түркістан мұғалімдер семинариясы — 1887; Орынбор қазақ мұғалімдер мектебі — 1909",
+            "Түркістан мұғалімдер семинариясы — 1879; Орынбор қазақ мұғалімдер мектебі — 1883"
+          ],
+          "correctIndex": 3,
+          "explanation": "Түркістан мұғалімдер семинариясы 1879 жылы, Орынбор қазақ мұғалімдер мектебі 1883 жылы құрылды. Екеуі де маман мұғалім даярлау қажеттігімен байланысты.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "«Мектептік және кәсіптік білім беру»",
+            "url": "https://e-history.kz/kz/history-of-kazakhstan/show/8676"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Түркістан мұғалімдер семинариясы 1879 жылы, Орынбор қазақ мұғалімдер мектебі 1883 жылы құрылды. Екеуі де маман мұғалім даярлау қажеттігімен байланысты."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Маманданған оқу орындары",
+          "learningObjective": "«Маманданған оқу орындары» тақырыбын тарихи деректерге сүйеніп түсіндіру.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "kazakhstan-history-v9-14",
+          "subjectId": "kazakhstan-history",
+          "topicId": "variant-nine-education",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Алтынсарин хрестоматияға қазақ тіліндегі шағын көркем шығармаларды қандай мақсатпен енгізді?",
+          "answers": [
+            "Қашғария қалаларының құрылысын сипаттау үшін.",
+            "Мәтін арқылы оқушылардың білімін кеңейтіп, жақсы мінезге баулу үшін.",
+            "Сауда құжаттарының ресми үлгілерін жинақтау үшін.",
+            "Бөкей ордасының әскери шежіресін жазу үшін."
+          ],
+          "correctIndex": 1,
+          "explanation": "Ыбырай мазмұны қызықты, ана тіліндегі кітаптар баланың білімі мен тәрбиесіне қатар қызмет етуі керек деп санады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстанның Ирандағы елшілігі, «Ыбырай Алтынсарин»",
+            "url": "https://www.gov.kz/org/mfa-tehran/press/news/details/259417"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ыбырай мазмұны қызықты, ана тіліндегі кітаптар баланың білімі мен тәрбиесіне қатар қызмет етуі керек деп санады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Хрестоматияның мақсаты",
+          "learningObjective": "«Хрестоматияның мақсаты» тақырыбын тарихи деректерге сүйеніп түсіндіру.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "kazakhstan-history-v9-15",
+          "subjectId": "kazakhstan-history",
+          "topicId": "variant-nine-education",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Семейдегі тарихи-өлкетану музейінің ашылу тарихында Абаймен бірге аталған саяси жер аударылған зерттеушіні тап.",
+          "answers": [
+            "Ильяс Бораганский",
+            "Кәкітай Ысқақұлы",
+            "Евгений Михаэлис",
+            "Мұхамед-Салық Бабажанов"
+          ],
+          "correctIndex": 2,
+          "explanation": "Семей музейінің өз тарихында Е. П. Михаэлис пен Абайдың есімі мекеменің құрылуына үлес қосқан тұлғалар қатарында аталады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Семей облыстық тарихи-өлкетану музейі, «Музей тарихы»",
+            "url": "https://semeymuzey.kz/kz/service/istoriya-muzeya/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Семей музейінің өз тарихында Е. П. Михаэлис пен Абайдың есімі мекеменің құрылуына үлес қосқан тұлғалар қатарында аталады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Семейдегі өлкетану",
+          "learningObjective": "«Семейдегі өлкетану» тақырыбын тарихи деректерге сүйеніп түсіндіру.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "kazakhstan-history-v9-16",
+          "subjectId": "kazakhstan-history",
+          "topicId": "variant-nine-education",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Абайдың өлеңдерін жинақтап, алғашқы кітаптың жарық көруіне еңбек сіңірген тұлға кім?",
+          "answers": [
+            "Кәкітай Ысқақұлы",
+            "Евгений Михаэлис",
+            "Шоқан Уәлиханов",
+            "Ыбырай Алтынсарин"
+          ],
+          "correctIndex": 0,
+          "explanation": "Кәкітай ақынның өлеңдерін жинақтаған. Тұңғыш жинақ 1909 жылы Санкт-Петербургте басылды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "«Абай мұрасы қалай жинақталды?», 1909 жылғы басылым; М. Әуезов атындағы Әдебиет және өнер институты, көшірме: https://litart.kz/1909pdf/",
+            "url": "https://e-history.kz/kz/amp/news/show/50000350"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Кәкітай ақынның өлеңдерін жинақтаған. Тұңғыш жинақ 1909 жылы Санкт-Петербургте басылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Абай мұрасының алғашқы басылымы",
+          "learningObjective": "«Абай мұрасының алғашқы басылымы» тақырыбын тарихи деректерге сүйеніп түсіндіру.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "kazakhstan-history-v9-17",
+          "subjectId": "kazakhstan-history",
+          "topicId": "variant-nine-education",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Шоқанның екі еңбегін олардың дерек жинаған ортасымен дұрыс байланыстыратын нұсқаны таңда.",
+          "answers": [
+            "«Манас» эпосының үзіндісі — Қашғария қалалары; Алтышаһар жөніндегі еңбек — қырғыздың ауызша дәстүрі",
+            "«Манас» эпосының үзіндісі — қырғыздың ауызша дәстүрі; Алтышаһар жөніндегі еңбек — Қашғария сапары",
+            "«Манас» эпосының үзіндісі — Орынбор мұғалімдер мектебі; Алтышаһар жөніндегі еңбек — Семей медресесі",
+            "«Манас» эпосының үзіндісі — Торғайдағы кітап басу; Алтышаһар жөніндегі еңбек — Бөкей ордасы"
+          ],
+          "correctIndex": 1,
+          "explanation": "Шоқан «Манастың» үзіндісін қырғыздар арасында жазып алған, ал Алтышаһарға қатысты мәліметті Қашғарияда жинаған.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "«Уалиханов Шокан», өмірбаяндық анықтама; қырғыз эпосы жөніндегі қосымша дерек: https://e-history.kz/kz/news/show/50001453",
+            "url": "https://e-history.kz/ru/kazakhstanika/show/10901"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Шоқан «Манастың» үзіндісін қырғыздар арасында жазып алған, ал Алтышаһарға қатысты мәліметті Қашғарияда жинаған."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Ғылыми сапарлардың нысаны",
+          "learningObjective": "«Ғылыми сапарлардың нысаны» тақырыбын тарихи деректерге сүйеніп түсіндіру.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "kazakhstan-history-v9-18",
+          "subjectId": "kazakhstan-history",
+          "topicId": "variant-nine-education",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жәңгір мектебі мен Ыбырайдың 1887 жылғы Ырғыздағы бастамасын салыстырғанда қай тұжырымды екі дерек те қолдайды?",
+          "answers": [
+            "Екі оқу орны да бір жылы ашылып, тек кадет корпусына шәкірт дайындады.",
+            "Жәңгір мектебі тек қыздарға арналса, Ырғыз мектебінің басты міндеті әскерилер даярлау болды.",
+            "Екі бастама да оқу мүмкіндігін кеңейтті. Ырғыз мектебі арнайы қыз балаларға арналды.",
+            "Екі мектеп те Семейдегі өлкетану музейі жанынан ашылды."
+          ],
+          "correctIndex": 2,
+          "explanation": "1841 жылғы дерек Бөкей ордасында балаларға мектеп ашылғанын, 1887 жылғы дерек Ырғызда қыздарға арналған мектеп ұйымдастырылғанын растайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "«Қазақ даласындағы алғашқы білім ордасы. Жәңгір мектебі»; Ырғыз мектебі туралы қосымша дерек: https://www.gov.kz/org/mfa-tehran/press/news/details/259417",
+            "url": "https://e-history.kz/kz/news/show/2122"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "1841 жылғы дерек Бөкей ордасында балаларға мектеп ашылғанын, 1887 жылғы дерек Ырғызда қыздарға арналған мектеп ұйымдастырылғанын растайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Екі ағартушылық бағыт",
+          "learningObjective": "«Екі ағартушылық бағыт» тақырыбын тарихи деректерге сүйеніп түсіндіру.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "kazakhstan-history-v9-19",
+          "subjectId": "kazakhstan-history",
+          "topicId": "variant-nine-education",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1909 жылғы Абай жинағының титул бетінен қала, жыл және баспахана көрініп тұр. Осы деректің өзінен нені анықтауға болады?",
+          "answers": [
+            "Жинақтың 1909 жылы Санкт-Петербургте Ильяс Бораганскийдің баспаханасында басылғанын.",
+            "Жинақтағы барлық өлеңнің 1909 жылы жазылғанын.",
+            "Баспахана иесінің өлеңдердің авторы болғанын.",
+            "Жинақ басылғанша Абай өлеңдерін ешкім қолжазбамен таратпағанын."
+          ],
+          "correctIndex": 0,
+          "explanation": "Басылымның деректемелері кітаптың басылған жерін, уақытын және баспаханасын растайды. Олар өлеңнің жазылған мерзімін немесе бұрынғы таралуын өздігінен анықтамайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "«Абай мұрасы қалай жинақталды?», 1909 жылғы басылым; М. Әуезов атындағы Әдебиет және өнер институты, көшірме: https://litart.kz/1909pdf/",
+            "url": "https://e-history.kz/kz/amp/news/show/50000350"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Басылымның деректемелері кітаптың басылған жерін, уақытын және баспаханасын растайды. Олар өлеңнің жазылған мерзімін немесе бұрынғы таралуын өздігінен анықтамайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Басылымның дәлелдік шегі",
+          "learningObjective": "«Басылымның дәлелдік шегі» тақырыбын тарихи деректерге сүйеніп түсіндіру.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "kazakhstan-history-v9-20",
+          "subjectId": "kazakhstan-history",
+          "topicId": "variant-nine-education",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Музейге Абайдың Семейдегі мәдени ортамен байланысы және өлеңдерінің қала сыртында таралуы туралы қысқа анықтама керек. Қай екі деректі қатар қолдану осы екі бөлек тұжырымға негіз береді?",
+          "answers": [
+            "Омбыдағы Сібір кадет корпусының бітірушілер тізімі және Ырғыздағы қыздар мектебі туралы дерек",
+            "Семей музейінің 1883 жылғы құрылу тарихы және Бөкей ордасы мектебінің алғашқы түлектері туралы дерек",
+            "Алтышаһар туралы ғылыми еңбек және Санкт-Петербургте шыққан 1909 жылғы өлеңдер жинағы туралы дерек",
+            "Семей музейінің 1883 жылғы құрылу тарихы және Санкт-Петербургте шыққан 1909 жылғы өлеңдер жинағы туралы дерек"
+          ],
+          "correctIndex": 3,
+          "explanation": "Бірінші дерек Абайды Семейдегі музейдің алғашқы ұйымдастырушыларымен байланыстырады. Екінші дерек ақын өлеңдерінің Санкт-Петербургте де жарық көргенін растайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Семей облыстық тарихи-өлкетану музейі, «Музей тарихы»; 1909 жылғы алғашқы басылым: https://e-history.kz/kz/amp/news/show/50000350",
+            "url": "https://semeymuzey.kz/kz/service/istoriya-muzeya/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бірінші дерек Абайды Семейдегі музейдің алғашқы ұйымдастырушыларымен байланыстырады. Екінші дерек ақын өлеңдерінің Санкт-Петербургте де жарық көргенін растайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Өлкетану деректерінің шығу тегі",
+          "learningObjective": "«Өлкетану деректерінің шығу тегі» тақырыбын тарихи деректерге сүйеніп түсіндіру.",
+          "officialSection": "Жаңа заман"
+        }
+      ]
     }
   ]
 }

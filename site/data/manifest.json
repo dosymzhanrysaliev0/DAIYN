@@ -409,7 +409,7 @@
       "name": "Қазақстан тарихы",
       "icon": "⌁",
       "mandatory": true,
-      "questionCount": 164,
+      "questionCount": 184,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakhstan-history.json",
       "topics": [
@@ -522,6 +522,11 @@
           "id": "text-v8-berel-eleven",
           "title": "Берелдегі №11 оба",
           "questionCount": 5
+        },
+        {
+          "id": "variant-nine-education",
+          "title": "Қазақстандағы ағарту, ғылым және баспа ісі",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -543,7 +548,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 164
+      "availableQuestionCount": 184
     },
     {
       "id": "mathematics",
