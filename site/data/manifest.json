@@ -1106,7 +1106,7 @@
       "name": "Дүниежүзі тарихы",
       "icon": "⌛",
       "mandatory": false,
-      "questionCount": 123,
+      "questionCount": 143,
       "approvedQuestionCount": 0,
       "file": "./questions/world-history.json",
       "topics": [
@@ -1199,6 +1199,11 @@
           "id": "variant-six-section-4",
           "title": "Жаңа заман",
           "questionCount": 20
+        },
+        {
+          "id": "variant-seven-section-6",
+          "title": "Екі дүниежүзілік соғыстар арасындағы әлем",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -1220,7 +1225,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 123
+      "availableQuestionCount": 143
     },
     {
       "id": "law",
