@@ -21,11 +21,15 @@ self.addEventListener("fetch", (event) => {
   if (event.request.method !== "GET") return;
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin || url.pathname.includes("/admin")) return;
-  if (url.pathname.endsWith(".json") && url.pathname.includes("/data/questions/")) {
-    event.respondWith(fetch(event.request).then(async (response) => {
-      if (response.ok) await caches.open(CACHE_NAME).then((cache) => cache.put(event.request, response.clone()));
+  const isManifest = url.pathname.endsWith("/data/manifest.json");
+  const isQuestionBank = url.pathname.endsWith(".json") && url.pathname.includes("/data/questions/");
+  if (isManifest || isQuestionBank) {
+    event.respondWith(fetch(event.request, { cache: "no-cache" }).then(async (response) => {
+      if (response.ok) {
+        await caches.open(CACHE_NAME).then((cache) => cache.put(event.request, response.clone())).catch(() => {});
+      }
       return response;
-    }).catch(async () => (await caches.match(event.request)) || new Response("Offline question data is unavailable", { status: 503 })));
+    }).catch(async () => (await caches.match(event.request)) || new Response("Offline test data is unavailable", { status: 503 })));
     return;
   }
   if (event.request.mode === "navigate") {

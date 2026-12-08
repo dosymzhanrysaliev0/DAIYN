@@ -359,7 +359,7 @@
       "name": "Қазақстан тарихы",
       "icon": "⌁",
       "mandatory": true,
-      "questionCount": 144,
+      "questionCount": 164,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakhstan-history.json",
       "topics": [
@@ -457,6 +457,21 @@
           "id": "variant-seven-section-2",
           "title": "Ортағасырлық қалалар мен сәулет",
           "questionCount": 20
+        },
+        {
+          "id": "variant-eight-ancient-findings",
+          "title": "Ежелгі Қазақстанның археологиялық олжалары",
+          "questionCount": 10
+        },
+        {
+          "id": "text-v8-begazy-tombs",
+          "title": "Беғазының тас кесенелері",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v8-berel-eleven",
+          "title": "Берелдегі №11 оба",
+          "questionCount": 5
         }
       ],
       "approvedBreakdown": {
@@ -478,7 +493,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 144
+      "availableQuestionCount": 164
     },
     {
       "id": "mathematics",

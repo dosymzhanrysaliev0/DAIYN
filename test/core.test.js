@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
+import { runInNewContext } from "node:vm";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { difficultyQuotas, findDuplicatePrompts, findAnswerPositionImbalances, getPracticeVariantCounts, gradeQuestion, isValidPracticeSelection, prepareFullExamQuestions, preparePracticeQuestions, prepareSubjectQuestions, prepareTestQuestions, scoreTest, shuffle, validateQuestion } from "../site/core.js";
@@ -8,6 +9,44 @@ import { importSavedProgress, loadSavedProgress, normalizeProgress, saveSavedPro
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const json = async (name) => JSON.parse(await readFile(path.join(root, name), "utf8"));
+
+test("service worker updates a cached test manifest online and reuses it offline", async () => {
+  const origin = "http://localhost";
+  const request = new Request(`${origin}/data/manifest.json`);
+  let savedManifest = { revision: "old" };
+  let online = true;
+  let fetchManifest;
+  runInNewContext(await readFile(path.join(root, "site/sw.js"), "utf8"), {
+    self: {
+      location: { origin },
+      addEventListener(name, handler) { if (name === "fetch") fetchManifest = handler; },
+    },
+    URL,
+    Response,
+    fetch: async (resource, options) => {
+      assert.equal(resource, request);
+      assert.equal(options.cache, "no-cache");
+      if (!online) throw new Error("Offline");
+      return Response.json({ revision: "new" });
+    },
+    caches: {
+      async match(resource) {
+        assert.equal(resource, request);
+        return Response.json(savedManifest);
+      },
+      async open() {
+        return { put: async (resource, response) => {
+          assert.equal(resource, request);
+          savedManifest = await response.json();
+        } };
+      },
+    },
+  });
+  const getManifest = () => new Promise((respondWith) => fetchManifest({ request, respondWith }));
+  assert.deepEqual(await (await getManifest()).json(), { revision: "new" });
+  online = false;
+  assert.deepEqual(await (await getManifest()).json(), { revision: "new" });
+});
 
 test("shuffle leaves its input alone", () => {
   const source = [1, 2, 3];
@@ -253,7 +292,7 @@ test("all manifest question banks validate and preserve their real review status
     assert.equal(subject.questionCount, questions.length);
     assert.equal(subject.approvedQuestionCount, 0);
     const checkedVariants = getPracticeVariantCounts(bank, { includeDevelopmentContent: true });
-    const hasVariantEight = ["math-literacy", "reading-literacy"].includes(subject.id);
+    const hasVariantEight = ["math-literacy", "reading-literacy", "kazakhstan-history"].includes(subject.id);
     const expectedVariants = hasVariantEight ? [1, 2, 3, 4, 5, 6, 7, 8] : [1, 2, 3, 4, 5, 6, 7];
     assert.deepEqual(checkedVariants.filter((variant) => variant.ready).map((variant) => variant.variant), expectedVariants, subject.id);
     for (const question of questions) {
@@ -266,9 +305,9 @@ test("all manifest question banks validate and preserve their real review status
       }
     }
   }
-  assert.equal(count, 2330);
+  assert.equal(count, 2350);
   assert.equal(drafts, 50);
-  assert.equal(sourceVerified, 2280);
+  assert.equal(sourceVerified, 2300);
   const mathQuestions = mathBank.topics.flatMap((topic) => topic.questions);
   const bySubtopic = (name) => mathQuestions.filter((question) => question.subtopic === name && question.reviewStatus === "source-verified");
   assert.ok(bySubtopic("Деректер ауқымы").every((question) => question.topicId === "data-analysis"));
