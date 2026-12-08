@@ -5359,6 +5359,758 @@
           "officialSection": "Әлеуметтік география"
         }
       ]
+    },
+    {
+      "id": "variant-eight-hydrology",
+      "title": "Өзен, көл және жер асты сулары",
+      "questions": [
+        {
+          "id": "geography-v8-01",
+          "subjectId": "geography",
+          "topicId": "variant-eight-hydrology",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жотаның бір беткейіндегі беткі су А өзеніне, екінші беткейіндегі су Ә өзеніне қарай ағады. Екі алапты бөліп тұрған шекара қалай аталады?",
+          "answers": [
+            "Жайылма",
+            "Суайрық",
+            "Өзен сағасы",
+            "Су жинайтын ұңғыма"
+          ],
+          "correctIndex": 1,
+          "explanation": "Беткі ағынды екі көршілес алапқа бөліп жіберетін шекара суайрық деп аталады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS, Watersheds and Drainage Basins",
+            "url": "https://www.usgs.gov/water-science-school/science/watersheds-and-drainage-basins"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Беткі ағынды екі көршілес алапқа бөліп жіберетін шекара суайрық деп аталады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Суайрық",
+          "learningObjective": "Екі көршілес өзен алабы арасындағы шекараны атау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v8-02",
+          "subjectId": "geography",
+          "topicId": "variant-eight-hydrology",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Зерттеуші көпір тұсынан өтетін өзен суын бақылайды. Осы нүктенің су жинау алабына қандай аумақ кіреді?",
+          "answers": [
+            "Тек көпірден төмен жатқан жағалау",
+            "Тек өзен арнасындағы су басқан жер",
+            "Өзенмен шектес барлық әкімшілік аудан",
+            "Беткі ағыны сол тұсқа жететін жоғарыдағы жер аумағы"
+          ],
+          "correctIndex": 3,
+          "explanation": "Алап таңдалған шығу нүктесіне қарай анықталады. Көпірге дейінгі нүктеге су әкелетін жоғарыдағы аумақ соған кіреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS, Watersheds and Drainage Basins",
+            "url": "https://www.usgs.gov/water-science-school/science/watersheds-and-drainage-basins"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Алап таңдалған шығу нүктесіне қарай анықталады. Көпірге дейінгі нүктеге су әкелетін жоғарыдағы аумақ соған кіреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Ортақ ағын нүктесі",
+          "learningObjective": "Өзен алабын оның ортақ шығу нүктесі арқылы анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v8-03",
+          "subjectId": "geography",
+          "topicId": "variant-eight-hydrology",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Еркін жер асты суы бар жерде суға толық қаныққан аймақтың жоғарғы шекарасы қалай аталады?",
+          "answers": [
+            "Жер асты суының деңгейі",
+            "Өзеннің жиегі",
+            "Жауын-шашын шекарасы",
+            "Мәңгі тоңның төменгі шекарасы"
+          ],
+          "correctIndex": 0,
+          "explanation": "Еркін жер асты суының деңгейі — қаныққан аймақтың жоғарғы беті.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS, Rivers, Streams, and Creeks",
+            "url": "https://www.usgs.gov/water-science-school/science/rivers-streams-and-creeks"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Еркін жер асты суының деңгейі — қаныққан аймақтың жоғарғы беті."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Суға қанығу шекарасы",
+          "learningObjective": "Еркін жер асты суының деңгейін қаныққан қабатпен байланыстыру.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v8-04",
+          "subjectId": "geography",
+          "topicId": "variant-eight-hydrology",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Өзеннің көлденең қимасынан бір секундта өтетін су көлемі қай бірлікпен беріледі?",
+          "answers": [
+            "м/с",
+            "м²",
+            "м³/с",
+            "мм/жыл"
+          ],
+          "correctIndex": 2,
+          "explanation": "Су шығыны — қимадан уақыт бірлігінде өтетін көлем. Көлем текше метрмен, уақыт секундпен өлшенеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS, How Streamflow is Measured",
+            "url": "https://www.usgs.gov/water-science-school/science/how-streamflow-measured"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Су шығыны — қимадан уақыт бірлігінде өтетін көлем. Көлем текше метрмен, уақыт секундпен өлшенеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Су шығынының өлшем бірлігі",
+          "learningObjective": "Көлемнің уақытқа қатынасын көрсететін бірлікті тану.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v8-05",
+          "subjectId": "geography",
+          "topicId": "variant-eight-hydrology",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Өзен бекетінде су шығынын әр сағат сайын өлшеп, уақыт бойынша график сызды. Мұндай график қалай аталады?",
+          "answers": [
+            "Топографиялық қима",
+            "Гидрограф",
+            "Жел өрнегі",
+            "Климатограмма"
+          ],
+          "correctIndex": 1,
+          "explanation": "Гидрограф су шығыны немесе су деңгейі сияқты шамалардың уақыт бойынша өзгерісін көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS, Streamflow and the Water Cycle",
+            "url": "https://www.usgs.gov/water-science-school/science/streamflow-and-water-cycle"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Гидрограф су шығыны немесе су деңгейі сияқты шамалардың уақыт бойынша өзгерісін көрсетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Гидрограф",
+          "learningObjective": "Уақыт бойынша өзгеретін су шығынын көрсететін графикті атау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v8-06",
+          "subjectId": "geography",
+          "topicId": "variant-eight-hydrology",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жаңбыр суының бір бөлігі жер бетімен ақпай, топырақ кеуектеріне енді. Бұл үдеріс қалай аталады?",
+          "answers": [
+            "Конденсация",
+            "Булану",
+            "Беткі ағын",
+            "Инфильтрация"
+          ],
+          "correctIndex": 3,
+          "explanation": "Инфильтрация кезінде су жер бетінен топыраққа немесе кеуекті жынысқа енеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS, Water Resources Glossaries",
+            "url": "https://water.usgs.gov/water-basics_glossary.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Инфильтрация кезінде су жер бетінен топыраққа немесе кеуекті жынысқа енеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Инфильтрация",
+          "learningObjective": "Судың топыраққа енуін беткі ағын мен буланудан ажырату.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v8-11",
+          "subjectId": "geography",
+          "topicId": "variant-eight-hydrology",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Өзеннің суланған көлденең қимасының ауданы 12 м². Қимадағы судың орташа жылдамдығы 0,75 м/с. Су шығыны қанша?",
+          "answers": [
+            "9 м³/с",
+            "16 м³/с",
+            "12,75 м³/с",
+            "0,0625 м³/с"
+          ],
+          "correctIndex": 0,
+          "explanation": "Су шығыны қиманың ауданын қимадағы орташа жылдамдыққа көбейткенге тең. 12 × 0,75 = 9 м³/с.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS, How Streamflow is Measured",
+            "url": "https://www.usgs.gov/water-science-school/science/how-streamflow-measured"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Су шығыны қиманың ауданын қимадағы орташа жылдамдыққа көбейткенге тең. 12 × 0,75 = 9 м³/с."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Қимадағы су шығыны",
+          "learningObjective": "Қиманың ауданы мен орташа жылдамдық арқылы су шығынын есептеу.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v8-12",
+          "subjectId": "geography",
+          "topicId": "variant-eight-hydrology",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жаңбыр 12:00-де басталып, 14:00-де тоқтады. Өзен шығыны 15:30-да ең жоғары мәнге жетті. Жаңбыр тоқтағаннан кейін шығын шегі қанша уақыттан соң тіркелді?",
+          "answers": [
+            "30 минут",
+            "3 сағат 30 минут",
+            "1 сағат 30 минут",
+            "2 сағат"
+          ],
+          "correctIndex": 2,
+          "explanation": "Санауды жауынның аяқталған 14:00 мезетінен бастаймыз. 15:30 − 14:00 = 1 сағат 30 минут.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS, Streamflow and the Water Cycle",
+            "url": "https://www.usgs.gov/water-science-school/science/streamflow-and-water-cycle"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Санауды жауынның аяқталған 14:00 мезетінен бастаймыз. 15:30 − 14:00 = 1 сағат 30 минут."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Ағынның шегіне кешігіп жетуі",
+          "learningObjective": "Жаңбырдың аяқталуы мен гидрографтың шегі арасындағы айырманы оқу.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v8-13",
+          "subjectId": "geography",
+          "topicId": "variant-eight-hydrology",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Көптен бері жауын жаумады, қар ерімей тұр. Өзен бойындағы еркін жер асты суының деңгейі өзен бетінен жоғары, екі орта өзара жалғасқан. Өзеннің осы тұста ағуын қандай көз демей алады?",
+          "answers": [
+            "Өзен суының ауаға булануы",
+            "Қаныққан қабаттан өзен арнасына сіңіп шығатын жер асты суы",
+            "Суайрықтағы құрғақ жыныстың үгілуі",
+            "Өзен суының арнадан жоғары орналасқан қабатқа қарай ағуы"
+          ],
+          "correctIndex": 1,
+          "explanation": "Жер асты суының деңгейі жоғары болғанда су байланысқан қабаттан өзен арнасына қарай қозғалып, жауынсыз кездегі ағынды демей алады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS, Rivers, Streams, and Creeks",
+            "url": "https://www.usgs.gov/water-science-school/science/rivers-streams-and-creeks"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жер асты суының деңгейі жоғары болғанда су байланысқан қабаттан өзен арнасына қарай қозғалып, жауынсыз кездегі ағынды демей алады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Жауынсыз кездегі негіздік ағын",
+          "learningObjective": "Жер асты суы мен өзен деңгейінің орналасуынан су қозғалысын түсіндіру.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v8-14",
+          "subjectId": "geography",
+          "topicId": "variant-eight-hydrology",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тұйық көлде бастапқы тұз концентрациясы 8 г/л болды. Қарастырылған кезеңде тек су буланып, көлемі бастапқының 80%-ына түсті. Тұздың массасы өзгермесе, жаңа концентрация қандай?",
+          "answers": [
+            "6,4 г/л",
+            "8 г/л",
+            "12 г/л",
+            "10 г/л"
+          ],
+          "correctIndex": 3,
+          "explanation": "Концентрация — тұз массасын су көлеміне бөлген шама. Тұз массасы тұрақты болса, көлем 0,80 есеге қысқарғанда концентрация 8/0,80 = 10 г/л болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS, Geochemical Evolution of Saline and Hypersaline Lakes",
+            "url": "https://pubs.usgs.gov/of/2015/1092/pdf/ofr2015-1092.pdf#page=135"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Концентрация — тұз массасын су көлеміне бөлген шама. Тұз массасы тұрақты болса, көлем 0,80 есеге қысқарғанда концентрация 8/0,80 = 10 г/л болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Тұйық көлдің тұздылығы",
+          "learningObjective": "Еріген тұз массасы мен су көлемі өзгергенде концентрацияны салыстыру.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v8-17",
+          "subjectId": "geography",
+          "topicId": "variant-eight-hydrology",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Өзен қимасы екі бөлікке бөлінді. Біріншісінің ауданы 8 м², орташа жылдамдығы 0,5 м/с. Екіншісінің ауданы 12 м², орташа жылдамдығы 1,2 м/с. Бүкіл қима бойынша орташа жылдамдық қанша?",
+          "answers": [
+            "0,85 м/с",
+            "0,92 м/с",
+            "1,00 м/с",
+            "1,70 м/с"
+          ],
+          "correctIndex": 1,
+          "explanation": "Бөлік шығындары 8 × 0,5 = 4 және 12 × 1,2 = 14,4 м³/с. Жалпы шығын 18,4 м³/с, жалпы аудан 20 м². Орташа жылдамдық 18,4/20 = 0,92 м/с.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS, How Streamflow is Measured",
+            "url": "https://www.usgs.gov/water-science-school/science/how-streamflow-measured"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бөлік шығындары 8 × 0,5 = 4 және 12 × 1,2 = 14,4 м³/с. Жалпы шығын 18,4 м³/с, жалпы аудан 20 м². Орташа жылдамдық 18,4/20 = 0,92 м/с."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Өзен қималарын бірлесіп өлшеу",
+          "learningObjective": "Бөліктердің ағынын қосып, бүкіл қиманың орташа жылдамдығын есептеу.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v8-18",
+          "subjectId": "geography",
+          "topicId": "variant-eight-hydrology",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Өзенге жер асты суын беретін қабаттан бірнеше ай бойы су сорылды. Ауа райы ұқсас өткен маусымға қарағанда, ұңғыма маңындағы жер асты суының деңгейі төмендеді. Осы өзгеріс өзеннің төмен су кезеңіндегі ағынына қалай ықпал етуі мүмкін?",
+          "answers": [
+            "Өзенге өтетін жер асты суы міндетті түрде көбейеді",
+            "Жер асты суы төмендегенде оның өзенге өтуі өзгермейді",
+            "Сору әсері тек нөсердің алғашқы минуттарында білінеді",
+            "Қабаттан өзенге келетін су азайып, құрғақ кезеңдегі ағын төмендеуі мүмкін"
+          ],
+          "correctIndex": 3,
+          "explanation": "Өзен мен су қабаты жалғасқанда ұңғыма әдетте өзенге барар судың бір бөлігін өзіне тарта алады. Әсердің көрінуіне уақыт кетуі мүмкін.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS Circular 1376, жер асты суын сорудың өзен ағынына әсері",
+            "url": "https://pubs.usgs.gov/circ/1376/pdf/circ1376_barlow_report_508.pdf#page=19"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Өзен мен су қабаты жалғасқанда ұңғыма әдетте өзенге барар судың бір бөлігін өзіне тарта алады. Әсердің көрінуіне уақыт кетуі мүмкін."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Ұңғыма және өзеннің құрғақ кезеңдегі ағыны",
+          "learningObjective": "Су қабатымен жалғасқан өзенде сорудың кешігіп байқалатын ықпалын бағалау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        }
+      ]
+    },
+    {
+      "id": "variant-eight-water-ecology",
+      "title": "Су ресурстары және геоэкология",
+      "questions": [
+        {
+          "id": "geography-v8-07",
+          "subjectId": "geography",
+          "topicId": "variant-eight-water-ecology",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бұрын Арал теңізіне негізгі су ағынын әкелген қос өзен қайсы?",
+          "answers": [
+            "Сырдария мен Әмудария",
+            "Іле мен Қаратал",
+            "Ертіс пен Есіл",
+            "Жайық пен Жем"
+          ],
+          "correctIndex": 0,
+          "explanation": "Арал теңізін негізінен Сырдария мен Әмудария қоректендірді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NASA Earth Observatory, World of Change: Shrinking Aral Sea",
+            "url": "https://science.nasa.gov/earth/earth-observatory/world-of-change/aral-sea/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Арал теңізін негізінен Сырдария мен Әмудария қоректендірді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Аралды қоректендірген өзендер",
+          "learningObjective": "Арал теңізіне тарихи су әкелген екі өзенді тану.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v8-08",
+          "subjectId": "geography",
+          "topicId": "variant-eight-water-ecology",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Егістіктен шайылған су көлге артық фосфор әкелді. Қандай өзгеріс осы әсермен тікелей байланысты болуы мүмкін?",
+          "answers": [
+            "Көлдің суайрығы биіктейді",
+            "Көлдің табаны тек ірі тастан тұра бастайды",
+            "Балдырлар шамадан тыс көбейеді",
+            "Өзендегі ағыс бағыты өздігінен кері айналады"
+          ],
+          "correctIndex": 2,
+          "explanation": "Артық фосфор балдырлардың шамадан тыс өсуін қолдай алады. Бұл эвтрофикацияға тән өзгерістердің бірі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "АҚШ EPA, Indicators: Phosphorus",
+            "url": "https://www.epa.gov/national-aquatic-resource-surveys/indicators-phosphorus"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Артық фосфор балдырлардың шамадан тыс өсуін қолдай алады. Бұл эвтрофикацияға тән өзгерістердің бірі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Судағы қоректік заттардың көбеюі",
+          "learningObjective": "Фосфордың артық түсуін балдырлардың шамадан тыс өсуімен байланыстыру.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v8-09",
+          "subjectId": "geography",
+          "topicId": "variant-eight-water-ecology",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Көл суындағы еріген оттегі ұзақ уақыт төмен болып тұр. Қай топқа бұл жағдай тікелей әсер етеді?",
+          "answers": [
+            "Көлге ұшып келе жатқан қоныс аударатын құстардың барлығына",
+            "Еріген оттегімен тыныс алатын балықтар мен су омыртқасыздарына",
+            "Алаптан тыс тауда өсетін өсімдіктерге",
+            "Жағадан алыс жатқан құрлық жәндіктеріне"
+          ],
+          "correctIndex": 1,
+          "explanation": "Балықтар мен көптеген су омыртқасыздары тыныс алуға суда еріген оттегіні пайдаланады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "АҚШ EPA, Dissolved Oxygen",
+            "url": "https://www.epa.gov/caddis/dissolved-oxygen"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Балықтар мен көптеген су омыртқасыздары тыныс алуға суда еріген оттегіні пайдаланады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Еріген оттегі",
+          "learningObjective": "Судағы оттегі мөлшері азайғанда зардап шегетін тіршілік иелерін анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v8-10",
+          "subjectId": "geography",
+          "topicId": "variant-eight-water-ecology",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "XX ғасырдың екінші жартысында Аралға құятын өзен суының теңізге жететін мөлшерін азайтқан басты шаруашылық әрекет қандай?",
+          "answers": [
+            "Теңізден алыс таулардағы жол жөндеу",
+            "Өзен сағаларын балық аулауға жабу",
+            "Теңіздегі кеме қатынасын реттеу",
+            "Өзен ағынының бір бөлігін суармалы егіншілікке бұру"
+          ],
+          "correctIndex": 3,
+          "explanation": "Сырдария мен Әмударияның суы суаруға бұрылған соң Аралға баратын су мөлшері азайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NASA Earth Observatory, World of Change: Shrinking Aral Sea",
+            "url": "https://science.nasa.gov/earth/earth-observatory/world-of-change/aral-sea/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Сырдария мен Әмударияның суы суаруға бұрылған соң Аралға баратын су мөлшері азайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Аралдың тартылуы",
+          "learningObjective": "Суармалы егіншілікке бұрылған ағын мен теңіз деңгейін байланыстыру.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v8-15",
+          "subjectId": "geography",
+          "topicId": "variant-eight-water-ecology",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Егістік пен бұлақтың арасына тығыз шөп жолағы отырғызылды. Жаңбыр кезінде осы жолақ қандай қызмет атқара алады?",
+          "answers": [
+            "Беткі ағынды баяулатып, шөгінді мен кей қоректік заттың бір бөлігін ұстайды",
+            "Еріген заттың бәрін бірдей толық кетіреді",
+            "Бұлақ суын өздігінен тұщыландырады",
+            "Егістік үстіндегі жауын мөлшерін міндетті түрде тоқтатады"
+          ],
+          "correctIndex": 0,
+          "explanation": "Өсімдік жолағы үстімен жайылып ағатын су баяулайды. Бөлшектер шөгіп, суға жететін шөгінді мен кей қоректік заттардың мөлшері азаюы мүмкін.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "АҚШ EPA, Wetlands and Riparian Areas, өсімдік жамылғысы бар қорғаныш жолақтары",
+            "url": "https://www.epa.gov/sites/default/files/2015-10/documents/wetmeasures_guidance.pdf#page=23"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Өсімдік жолағы үстімен жайылып ағатын су баяулайды. Бөлшектер шөгіп, суға жететін шөгінді мен кей қоректік заттардың мөлшері азаюы мүмкін."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Жағалаудағы өсімдік жолағы",
+          "learningObjective": "Егістік пен су айдыны арасындағы өсімдік жолағының қызметін түсіндіру.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v8-16",
+          "subjectId": "geography",
+          "topicId": "variant-eight-water-ecology",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Көкарал бөгеті Солтүстік Аралдағы су деңгейі мен тұздылықтың өзгеруіне қалай көмектесті?",
+          "answers": [
+            "Сырдария ағынын түгел Оңтүстік Аралға бұрып жіберді",
+            "Өзен суының булануын мүлде тоқтатты",
+            "Сырдариядан келетін суды солтүстік бөлікте көбірек ұстап, су деңгейінің көтерілуі мен тұздылықтың төмендеуіне жағдай жасады",
+            "Солтүстік бөлікті қоректендіру үшін Әмударияның арнасын ауыстырды"
+          ],
+          "correctIndex": 2,
+          "explanation": "Көкарал бөгеті солтүстік бөліктен су шығуын реттеп, Сырдария суын көбірек сақтауға мүмкіндік берді. Жоба есебінде деңгейдің көтеріліп, тұздылықтың азайғаны көрсетілген.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Дүниежүзілік банк, Солтүстік Арал мен Сырдарияны реттеу жобасы",
+            "url": "https://documents1.worldbank.org/curated/en/963791468044357907/pdf/PID-Print-P152001-09-24-2014-1411590218955.pdf#page=4"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Көкарал бөгеті солтүстік бөліктен су шығуын реттеп, Сырдария суын көбірек сақтауға мүмкіндік берді. Жоба есебінде деңгейдің көтеріліп, тұздылықтың азайғаны көрсетілген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Көкарал бөгетінің қызметі",
+          "learningObjective": "Бөгеттің Солтүстік Аралдағы су мен тұз жағдайына қалай ықпал еткенін түсіндіру.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v8-19",
+          "subjectId": "geography",
+          "topicId": "variant-eight-water-ecology",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Балдырлары көп көлде еріген оттегі күн батарда жоғары, ал таң атар алдында төмен болды. Жел мен су ағысы өзгермегенде қай түсінік осы екі бақылауға сай?",
+          "answers": [
+            "Күндіз фотосинтез оттегі қосады, ал түнде фотосинтез тоқтап, ағзалар тыныс алуға оттегін жұмсайды",
+            "Балдырлар күндіз де, түнде де тек оттегі бөледі",
+            "Күн батқанда судың температурасы көтеріліп, барлық оттегі бірден жоғалады",
+            "Түнде суға қоректік зат түспегендіктен, суда тыныс алу жүруі мүмкін емес"
+          ],
+          "correctIndex": 0,
+          "explanation": "Жарықта балдырлар фотосинтез арқылы оттегі шығарады. Түнде фотосинтез тоқтайды, бірақ тыныс алу мен органикалық заттардың ыдырауы оттегі жұмсайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "АҚШ EPA, Dissolved Oxygen",
+            "url": "https://www.epa.gov/caddis/dissolved-oxygen"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жарықта балдырлар фотосинтез арқылы оттегі шығарады. Түнде фотосинтез тоқтайды, бірақ тыныс алу мен органикалық заттардың ыдырауы оттегі жұмсайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Балдырлар мен тәуліктік оттегі өзгерісі",
+          "learningObjective": "Күндізгі фотосинтез бен түнгі тыныс алуды біріктіріп, бақылауды түсіндіру.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v8-20",
+          "subjectId": "geography",
+          "topicId": "variant-eight-water-ecology",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жаңбырға дейін өзенде фосфор концентрациясы 2 мг/л, су шығыны 1 м³/с болды. Жаңбырдан кейін концентрация 1 мг/л-ге түсіп, шығын 3 м³/с-қа өсті. Екінші сәттегі фосфордың массалық шығыны қандай және ол бастапқыдан қалай өзгерді?",
+          "answers": [
+            "1 г/с, яғни бұрынғыдан аз",
+            "2 г/с, яғни бұрынғымен бірдей",
+            "3 г/с, яғни бұрынғыдан көп",
+            "6 г/с, яғни бұрынғыдан көп"
+          ],
+          "correctIndex": 2,
+          "explanation": "1 м³ = 1000 л. Жаңбырға дейін 2 × 1000 = 2000 мг/с, яғни 2 г/с өтті. Кейін 1 × 3000 = 3000 мг/с, яғни 3 г/с өтті. Концентрация төмендесе де, көбірек су өткендіктен масса артты.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS SIR 2023–5003, өзен ағызып өтетін фосфор массасын есептеу",
+            "url": "https://pubs.usgs.gov/publication/sir20235003/full"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "1 м³ = 1000 л. Жаңбырға дейін 2 × 1000 = 2000 мг/с, яғни 2 г/с өтті. Кейін 1 × 3000 = 3000 мг/с, яғни 3 г/с өтті. Концентрация төмендесе де, көбірек су өткендіктен масса артты."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Концентрация мен зат ағыны",
+          "learningObjective": "Судың шығыны өзгергенде бір секундта өтетін фосфор массасын салыстыру.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        }
+      ]
     }
   ]
 }
