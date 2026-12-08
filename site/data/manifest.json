@@ -1352,7 +1352,7 @@
       "name": "Құқық негіздері",
       "icon": "§",
       "mandatory": false,
-      "questionCount": 143,
+      "questionCount": 163,
       "approvedQuestionCount": 0,
       "file": "./questions/law.json",
       "topics": [
@@ -1455,6 +1455,11 @@
           "id": "variant-seven-section-3",
           "title": "Жеке құқық",
           "questionCount": 20
+        },
+        {
+          "id": "variant-eight-section-4",
+          "title": "Азаматтық іс жүргізу негіздері",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -1476,7 +1481,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 143
+      "availableQuestionCount": 163
     },
     {
       "id": "english",
