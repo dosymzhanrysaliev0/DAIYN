@@ -243,7 +243,6 @@ test("all manifest question banks validate and preserve their real review status
   let drafts = 0;
   let sourceVerified = 0;
   let mathBank;
-  const subjectsWithSevenVariants = new Set(["math-literacy", "reading-literacy", "kazakhstan-history", "mathematics", "physics", "informatics", "geography", "biology", "chemistry", "world-history", "law", "english", "kazakh-language", "kazakh-literature", "russian-language"]);
   for (const subject of manifest.subjects) {
     const bank = await json(`site/data/${subject.file.replace(/^\.\//, "")}`);
     const questions = bank.topics.flatMap((topic) => topic.questions);
@@ -254,8 +253,7 @@ test("all manifest question banks validate and preserve their real review status
     assert.equal(subject.questionCount, questions.length);
     assert.equal(subject.approvedQuestionCount, 0);
     const checkedVariants = getPracticeVariantCounts(bank, { includeDevelopmentContent: true });
-    const expectedVariants = subjectsWithSevenVariants.has(subject.id) ? 7 : 6;
-    assert.equal(checkedVariants.filter((variant) => variant.ready).length, expectedVariants, subject.id);
+    assert.deepEqual(checkedVariants.filter((variant) => variant.ready).map((variant) => variant.variant), [1, 2, 3, 4, 5, 6, 7], subject.id);
     for (const question of questions) {
       assert.deepEqual(validateQuestion(question, subject.id, new Set(subject.topics.map((topic) => topic.id))), []);
       assert.ok(["draft", "auto-validated", "source-verified", "reviewed", "approved", "rejected"].includes(question.reviewStatus));
@@ -266,9 +264,9 @@ test("all manifest question banks validate and preserve their real review status
       }
     }
   }
-  assert.equal(count, 2270);
+  assert.equal(count, 2290);
   assert.equal(drafts, 50);
-  assert.equal(sourceVerified, 2220);
+  assert.equal(sourceVerified, 2240);
   const mathQuestions = mathBank.topics.flatMap((topic) => topic.questions);
   const bySubtopic = (name) => mathQuestions.filter((question) => question.subtopic === name && question.reviewStatus === "source-verified");
   assert.ok(bySubtopic("Деректер ауқымы").every((question) => question.topicId === "data-analysis"));

@@ -1947,7 +1947,7 @@
       "name": "Орыс әдебиеті",
       "icon": "Л",
       "mandatory": false,
-      "questionCount": 123,
+      "questionCount": 143,
       "approvedQuestionCount": 0,
       "file": "./questions/russian-literature.json",
       "topics": [
@@ -2085,6 +2085,16 @@
           "id": "variant-six-section-2",
           "title": "А. П. Чехов: «Хамелеон»",
           "questionCount": 10
+        },
+        {
+          "id": "variant-seven-section-2",
+          "title": "Л. Н. Толстой: «После бала»",
+          "questionCount": 10
+        },
+        {
+          "id": "variant-seven-section-4",
+          "title": "А. С. Пушкин: «Моцарт и Сальери»",
+          "questionCount": 10
         }
       ],
       "approvedBreakdown": {
@@ -2106,7 +2116,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 123
+      "availableQuestionCount": 143
     }
   ],
   "combos": [
