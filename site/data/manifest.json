@@ -309,7 +309,7 @@
       "name": "Қазақстан тарихы",
       "icon": "⌁",
       "mandatory": true,
-      "questionCount": 124,
+      "questionCount": 144,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakhstan-history.json",
       "topics": [
@@ -402,6 +402,11 @@
           "id": "variant-six-section-5",
           "title": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан",
           "questionCount": 20
+        },
+        {
+          "id": "variant-seven-section-2",
+          "title": "Ортағасырлық қалалар мен сәулет",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -422,7 +427,8 @@
           "multiple-select": {},
           "matching": {}
         }
-      }
+      },
+      "availableQuestionCount": 144
     },
     {
       "id": "mathematics",
