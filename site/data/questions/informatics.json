@@ -4583,6 +4583,752 @@
           "officialSection": "Ақпараттық объектілерді құру және түрлендіру"
         }
       ]
+    },
+    {
+      "id": "variant-seven-section-3",
+      "title": "Компьютерлік ойлау",
+      "questions": [
+        {
+          "id": "informatics-v7-01",
+          "subjectId": "informatics",
+          "topicId": "variant-seven-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бағытталмаған графтың қырлары A–B, A–D, B–C, B–D және B–E. B төбесінің дәрежесі қандай?",
+          "answers": [
+            "2",
+            "4",
+            "3",
+            "5"
+          ],
+          "correctIndex": 1,
+          "explanation": "B төбесіне A–B, B–C, B–D және B–E қырлары тиеді. Демек, оның дәрежесі 4.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Princeton, Algorithms, 4th ed. · §4.1 Undirected Graphs",
+            "url": "https://algs4.cs.princeton.edu/41graph/index.php"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "4. B төбесіне A–B, B–C, B–D және B–E қырлары тиеді. Демек, оның дәрежесі 4."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Бағытталмаған графтағы төбе дәрежесі",
+          "learningObjective": "«Бағытталмаған графтағы төбе дәрежесі» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v7-02",
+          "subjectId": "informatics",
+          "topicId": "variant-seven-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Графта A→B, C→B, B→D, D→B және C→D доғалары бар. B төбесінің кіріс дәрежесі қандай?",
+          "answers": [
+            "1",
+            "2",
+            "4",
+            "3"
+          ],
+          "correctIndex": 3,
+          "explanation": "Кіріс дәрежесіне тек B төбесіне қарай бағытталған доғалар кіреді: A→B, C→B және D→B.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Princeton, Algorithms, 4th ed. · §4.2 Directed Graphs",
+            "url": "https://algs4.cs.princeton.edu/42digraph/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "3. Кіріс дәрежесіне тек B төбесіне қарай бағытталған доғалар кіреді: A→B, C→B және D→B."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Бағытталған графтағы кіріс дәрежесі",
+          "learningObjective": "«Бағытталған графтағы кіріс дәрежесі» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v7-03",
+          "subjectId": "informatics",
+          "topicId": "variant-seven-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ілмегі жоқ бағытталмаған графтың іргелестік матрицасында M[A,B]=1. M[B,A] қандай мәнге тең?",
+          "answers": [
+            "1",
+            "0",
+            "2",
+            "Мәнін анықтау мүмкін емес"
+          ],
+          "correctIndex": 0,
+          "explanation": "A–B қыры екі төбені де қосады. Бағытталмаған графта іргелестік симметриялы, сондықтан M[B,A]=1.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Princeton, Algorithms, 4th ed. · §4.1 Undirected Graphs",
+            "url": "https://algs4.cs.princeton.edu/41graph/index.php"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "1. A–B қыры екі төбені де қосады. Бағытталмаған графта іргелестік симметриялы, сондықтан M[B,A]=1."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Іргелестік матрицасының симметриясы",
+          "learningObjective": "«Іргелестік матрицасының симметриясы» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v7-04",
+          "subjectId": "informatics",
+          "topicId": "variant-seven-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бағытталмаған графтың әр қырының салмағы бірдей. Бастапқы төбеден басқа төбеге ең аз қыр арқылы бару үшін қандай алгоритм қолданылады?",
+          "answers": [
+            "Тереңдігі бойынша іздеу (DFS)",
+            "Көпірлерді табу",
+            "Ені бойынша іздеу (BFS)",
+            "Крускал алгоритмі"
+          ],
+          "correctIndex": 2,
+          "explanation": "BFS алдымен бір, содан кейін екі және одан да көп қыр арқылы жететін төбелерді қарайды. Сондықтан ол салмақтары бірдей графта ең қысқа жолды қыр саны бойынша табады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Princeton, Algorithms, 4th ed. · §4.1 Undirected Graphs",
+            "url": "https://algs4.cs.princeton.edu/41graph/index.php"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ені бойынша іздеу (BFS). BFS алдымен бір, содан кейін екі және одан да көп қыр арқылы жететін төбелерді қарайды. Сондықтан ол салмақтары бірдей графта ең қысқа жолды қыр саны бойынша табады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Ең аз қыр саны",
+          "learningObjective": "«Ең аз қыр саны» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v7-05",
+          "subjectId": "informatics",
+          "topicId": "variant-seven-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Рекурсиясыз тереңдігі бойынша іздеу (DFS) кезінде келесі төбе ретінде соңғы қосылған төбені алу керек. Қай деректер құрылымы осы тәртіпті береді?",
+          "answers": [
+            "Қарапайым FIFO кезек",
+            "Жиын",
+            "Сұрыпталған массив",
+            "Стек"
+          ],
+          "correctIndex": 3,
+          "explanation": "Стекте ең соңғы қосылған элемент бірінші алынады. Бұл DFS-ке басқа тармаққа ауыспай тұрып ағымдағы тармақпен әрі қарай жүруге мүмкіндік береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Princeton, Algorithms, 4th ed. · Nonrecursive depth-first search",
+            "url": "https://algs4.cs.princeton.edu/41graph/NonrecursiveDFS.java.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Стек. Стекте ең соңғы қосылған элемент бірінші алынады. Бұл DFS-ке басқа тармаққа ауыспай тұрып ағымдағы тармақпен әрі қарай жүруге мүмкіндік береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Тереңдігі бойынша іздеудегі стек",
+          "learningObjective": "«Тереңдігі бойынша іздеудегі стек» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v7-06",
+          "subjectId": "informatics",
+          "topicId": "variant-seven-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Графтың төбелері A, B, C және D. Қырлары A–B және B–C ғана. Бұл бағытталмаған графта неше байланыс компоненті бар?",
+          "answers": [
+            "2",
+            "1",
+            "3",
+            "4"
+          ],
+          "correctIndex": 0,
+          "explanation": "A, B және C арасында жол бар, сондықтан үшеуі бір компонент құрайды. Қыры жоқ D жеке компонент болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Princeton, Algorithms, 4th ed. · §4.1 Undirected Graphs",
+            "url": "https://algs4.cs.princeton.edu/41graph/index.php"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "2. A, B және C арасында жол бар, сондықтан үшеуі бір компонент құрайды. Қыры жоқ D жеке компонент болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Оқшау төбе және компонент",
+          "learningObjective": "«Оқшау төбе және компонент» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v7-07",
+          "subjectId": "informatics",
+          "topicId": "variant-seven-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бар `edges.txt` файлын өзгертпей, тек оқу үшін ашу керек. Python-да қай режим қолданылады?",
+          "answers": [
+            "\"w\"",
+            "\"a\"",
+            "\"r\"",
+            "\"x\""
+          ],
+          "correctIndex": 2,
+          "explanation": "`r` режимі файлды оқуға ашады. `w` бұрынғы мазмұнды өшіреді, `a` соңына жазуға, `x` жаңа файл жасауға арналған.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python documentation · Reading and Writing Files",
+            "url": "https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "\"r\". `r` режимі файлды оқуға ашады. `w` бұрынғы мазмұнды өшіреді, `a` соңына жазуға, `x` жаңа файл жасауға арналған."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Мәтіндік файлды ашу режимі",
+          "learningObjective": "«Мәтіндік файлды ашу режимі» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v7-08",
+          "subjectId": "informatics",
+          "topicId": "variant-seven-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Python-дағы `with open(\"edges.txt\", encoding=\"utf-8\") as f:` блогынан шыққанда ашылған файлға не болады?",
+          "answers": [
+            "Файл автоматты түрде жойылады.",
+            "Файл автоматты түрде жабылады.",
+            "Файл қайтадан жазу режимінде ашылады.",
+            "Файл ашық қалады."
+          ],
+          "correctIndex": 1,
+          "explanation": "Файл нысаны контекст менеджері ретінде қолданылады. `with` блогы аяқталғанда, файл автоматты түрде жабылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python documentation · Reading and Writing Files",
+            "url": "https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Файл автоматты түрде жабылады. Файл нысаны контекст менеджері ретінде қолданылады. `with` блогы аяқталғанда, файл автоматты түрде жабылады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Файлды уақытында жабу",
+          "learningObjective": "«Файлды уақытында жабу» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v7-09",
+          "subjectId": "informatics",
+          "topicId": "variant-seven-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Мәтіндік файл үш жолдан тұрады, оқу көрсеткіші файлдың басында тұр. `f.readline()` бір рет орындалғанда не оқылады?",
+          "answers": [
+            "Бірінші жол",
+            "Соңғы жол",
+            "Үш жолдың бәрі",
+            "Бірінші жолдың алғашқы таңбасы"
+          ],
+          "correctIndex": 0,
+          "explanation": "`readline()` оқу көрсеткіші тұрған жерден бір жолды қайтарады. Көрсеткіш файл басында тұрғандықтан бірінші жол оқылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python documentation · Reading and Writing Files",
+            "url": "https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бірінші жол. `readline()` оқу көрсеткіші тұрған жерден бір жолды қайтарады. Көрсеткіш файл басында тұрғандықтан бірінші жол оқылады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Файлдың бір жолын оқу",
+          "learningObjective": "«Файлдың бір жолын оқу» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v7-10",
+          "subjectId": "informatics",
+          "topicId": "variant-seven-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Python-да `\"  A   C  \".split()` нәтижесі қандай?",
+          "answers": [
+            "['', 'A', 'C', '']",
+            "['A   C']",
+            "['A', '', 'C']",
+            "['A', 'C']"
+          ],
+          "correctIndex": 3,
+          "explanation": "`split()` бөлгіш көрсетілмесе, қатар тұрған бос орындарды бір бөлгіш деп қарайды және екі шетіндегі бос орындар үшін бос элемент қайтармайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python documentation · str.split",
+            "url": "https://docs.python.org/3/library/stdtypes.html#str.split"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "['A', 'C']. `split()` бөлгіш көрсетілмесе, қатар тұрған бос орындарды бір бөлгіш деп қарайды және екі шетіндегі бос орындар үшін бос элемент қайтармайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Бос орындар бойынша бөлу",
+          "learningObjective": "«Бос орындар бойынша бөлу» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v7-11",
+          "subjectId": "informatics",
+          "topicId": "variant-seven-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "A төбесінен BFS баста. Бағытталмаған қырлар: A–C, A–D, C–B, D–E, B–F. Әр төбенің көршілерін әліпби ретімен кезекке қосып, қосқан сәтте барған деп белгіле. Кезектен алыну реті қандай?",
+          "answers": [
+            "A, C, B, F, D, E",
+            "A, D, C, E, B, F",
+            "A, C, D, B, E, F",
+            "A, C, D, F, E, B"
+          ],
+          "correctIndex": 2,
+          "explanation": "A-дан C мен D кезекке түседі. Кейін C арқылы B, D арқылы E, ал B арқылы F қосылады. Кезек төбелерді қосылған ретімен шығарады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Princeton, Algorithms, 4th ed. · §4.1 Undirected Graphs",
+            "url": "https://algs4.cs.princeton.edu/41graph/index.php"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "A, C, D, B, E, F. A-дан C мен D кезекке түседі. Кейін C арқылы B, D арқылы E, ал B арқылы F қосылады. Кезек төбелерді қосылған ретімен шығарады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Ені бойынша іздеу реті",
+          "learningObjective": "«Ені бойынша іздеу реті» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v7-12",
+          "subjectId": "informatics",
+          "topicId": "variant-seven-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "A төбесінен рекурсивті DFS баста. Қырлар: A–B, A–C, B–D, D–E, C–E. Граф бағытталмаған. Әр төбенің әлі қаралмаған көршілерін әліпби ретімен таңда. Төбелердің алғаш қаралу реті қандай?",
+          "answers": [
+            "A, B, D, E, C",
+            "A, B, C, D, E",
+            "A, C, E, D, B",
+            "A, B, D, C, E"
+          ],
+          "correctIndex": 0,
+          "explanation": "A-дан бірінші B таңдалады. Іздеу B-ден D-ге, D-ден E-ге, E-ден C-ге тереңдеп жалғасады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Princeton, Algorithms, 4th ed. · §4.1 Undirected Graphs",
+            "url": "https://algs4.cs.princeton.edu/41graph/index.php"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "A, B, D, E, C. A-дан бірінші B таңдалады. Іздеу B-ден D-ге, D-ден E-ге, E-ден C-ге тереңдеп жалғасады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Рекурсивті DFS реті",
+          "learningObjective": "«Рекурсивті DFS реті» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v7-13",
+          "subjectId": "informatics",
+          "topicId": "variant-seven-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ілмегі жоқ жай бағытталмаған графтың іргелестік матрицасында 1 мәні бар 14 ұяшық саналды. Графтың қыр саны қанша?",
+          "answers": [
+            "14",
+            "7",
+            "28",
+            "6"
+          ],
+          "correctIndex": 1,
+          "explanation": "Әр A–B қыры матрицада екі рет көрінеді: M[A,B] және M[B,A]. 14 бірлікке 14/2=7 қыр сәйкес келеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Princeton, Algorithms, 4th ed. · §4.1 Undirected Graphs",
+            "url": "https://algs4.cs.princeton.edu/41graph/index.php"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "7. Әр A–B қыры матрицада екі рет көрінеді: M[A,B] және M[B,A]. 14 бірлікке 14/2=7 қыр сәйкес келеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Матрица бойынша қыр санын есептеу",
+          "learningObjective": "«Матрица бойынша қыр санын есептеу» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v7-14",
+          "subjectId": "informatics",
+          "topicId": "variant-seven-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қырлардың салмақтары A–B: 6, A–C: 2, C–B: 1, B–D: 4, C–D: 8. Граф бағытталмаған. A-дан D-ге дейінгі ең қысқа жолдың жалпы салмағы қандай?",
+          "answers": [
+            "8",
+            "10",
+            "12",
+            "7"
+          ],
+          "correctIndex": 3,
+          "explanation": "A→C→B→D жолының салмағы 2+1+4=7. A→B→D және A→C→D жолдарының әрқайсысы 10, ал A→B→C→D жолы 15 болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Princeton, Algorithms, 4th ed. · §4.4 Dijkstra’s algorithm for undirected graphs",
+            "url": "https://algs4.cs.princeton.edu/44sp/DijkstraUndirectedSP.java.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "7. A→C→B→D жолының салмағы 2+1+4=7. A→B→D және A→C→D жолдарының әрқайсысы 10, ал A→B→C→D жолы 15 болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Салмақталған графтағы ең қысқа жол",
+          "learningObjective": "«Салмақталған графтағы ең қысқа жол» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v7-15",
+          "subjectId": "informatics",
+          "topicId": "variant-seven-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Мәтіндік файлдың төрт жолында кезегімен `7`, `2`, `8`, `5` жазылған. `sum(int(line) for line in f if int(line) % 2 == 0)` өрнегі файл басынан оқыса, қандай сан қайтарады?",
+          "answers": [
+            "22",
+            "2",
+            "10",
+            "12"
+          ],
+          "correctIndex": 2,
+          "explanation": "`for line in f` жолдарды ретімен береді. `int` жол соңындағы бос таңбаны ескермейді. Шарт тек 2 мен 8-ді өткізеді, сондықтан қосынды 10.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Python documentation · int and whitespace",
+            "url": "https://docs.python.org/3/library/functions.html#int"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "10. `for line in f` жолдарды ретімен береді. `int` жол соңындағы бос таңбаны ескермейді. Шарт тек 2 мен 8-ді өткізеді, сондықтан қосынды 10."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Файлдан сандарды оқып сүзу",
+          "learningObjective": "«Файлдан сандарды оқып сүзу» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v7-16",
+          "subjectId": "informatics",
+          "topicId": "variant-seven-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Берілген `adj` сөздігінде әр төбеге көршілерінің бос тізімі дайын. Қыр `(u, v)` бағытталмаған. Қай код көршілік тізімін толық жаңартады?",
+          "answers": [
+            "`adj[u].append(v)`",
+            "`adj[u].append(v); adj[v].append(u)`",
+            "`adj[u].append(u); adj[v].append(v)`",
+            "`adj[v].append(u)`"
+          ],
+          "correctIndex": 1,
+          "explanation": "Бағытталмаған қырдың екі ұшы бір-біріне көрші. Сондықтан v мәнін u тізіміне, ал u мәнін v тізіміне қосамыз.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Princeton, Algorithms, 4th ed. · §4.1 Undirected Graphs",
+            "url": "https://algs4.cs.princeton.edu/41graph/index.php"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "`adj[u].append(v); adj[v].append(u)`. Бағытталмаған қырдың екі ұшы бір-біріне көрші. Сондықтан v мәнін u тізіміне, ал u мәнін v тізіміне қосамыз."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Бағытталмаған графты сөздікке жазу",
+          "learningObjective": "«Бағытталмаған графты сөздікке жазу» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v7-17",
+          "subjectId": "informatics",
+          "topicId": "variant-seven-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бағытталған графтың доғалары: S→A, S→B, A→C, A→D, B→C, B→D, C→T, D→T, A→E, E→F, F→T. Барлығы бірдей салмақты. S-тен T-ге ең аз қырмен баратын неше түрлі жол бар?",
+          "answers": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "correctIndex": 2,
+          "explanation": "T-ге үш қырмен C не D арқылы жетуге болады. C-ге A және B арқылы екі жол, D-ге де екі жол бар. A→E→F тармағы T-ге төрт қырмен жеткізеді, сондықтан ең қысқа жолдар саны 4.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Princeton, Algorithms, 4th ed. · §4.2 Directed Graphs",
+            "url": "https://algs4.cs.princeton.edu/42digraph/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "4. T-ге үш қырмен C не D арқылы жетуге болады. C-ге A және B арқылы екі жол, D-ге де екі жол бар. A→E→F тармағы T-ге төрт қырмен жеткізеді, сондықтан ең қысқа жолдар саны 4."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Ең қысқа жолдар саны",
+          "learningObjective": "«Ең қысқа жолдар саны» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v7-18",
+          "subjectId": "informatics",
+          "topicId": "variant-seven-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "A, B, C, D, E жұмыстары бір-бірлеп орындалады. A мен B екеуі де C-ден бұрын, D тек B-ден кейін, ал E тек C мен D екеуі аяқталғаннан кейін басталуы тиіс. Осы шарттарды бұзбайтын неше түрлі толық рет бар?",
+          "answers": [
+            "5",
+            "3",
+            "4",
+            "6"
+          ],
+          "correctIndex": 0,
+          "explanation": "E міндетті түрде соңында. A бірінші болса, B екінші болып, C мен D екі ретпен орындала алады. B бірінші болса, қалған A, C, D үштігінде A тек C-ден бұрын келуі керек. Үш рет бар, барлығы 2+3=5.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Princeton, Algorithms, 4th ed. · Topological order",
+            "url": "https://algs4.cs.princeton.edu/code/javadoc/edu/princeton/cs/algs4/Topological.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "5. E міндетті түрде соңында. A бірінші болса, B екінші болып, C мен D екі ретпен орындала алады. B бірінші болса, қалған A, C, D үштігінде A тек C-ден бұрын келуі керек. Үш рет бар, барлығы 2+3=5."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Тәуелділіктердің орындалу реттері",
+          "learningObjective": "«Тәуелділіктердің орындалу реттері» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v7-19",
+          "subjectId": "informatics",
+          "topicId": "variant-seven-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бағытталмаған графтың қырлары A–B, B–C, C–A, C–D, D–E, E–F, F–D, F–G. Қай екі қырдың әрқайсысын жалғыз алып тастағанда графтың компонент саны өседі?",
+          "answers": [
+            "A–B және F–G",
+            "C–D және D–E",
+            "B–C және E–F",
+            "C–D және F–G"
+          ],
+          "correctIndex": 3,
+          "explanation": "A, B, C және D, E, F төбелері жеке үшбұрыштар құрайды. Үшбұрыштың кез келген қырын алып тастағанда оған балама жол қалады. C–D екі үшбұрышты, ал F–G жалғыз G төбесін қосып тұр.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Princeton, Algorithms, 4th ed. · Bridge",
+            "url": "https://algs4.cs.princeton.edu/41graph/Bridge.java.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "C–D және F–G. A, B, C және D, E, F төбелері жеке үшбұрыштар құрайды. Үшбұрыштың кез келген қырын алып тастағанда оған балама жол қалады. C–D екі үшбұрышты, ал F–G жалғыз G төбесін қосып тұр."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Графтың көпір қырлары",
+          "learningObjective": "«Графтың көпір қырлары» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v7-20",
+          "subjectId": "informatics",
+          "topicId": "variant-seven-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Төрт бекетті байланыстыратын бағытталмаған графта A–B: 1, B–C: 2, A–C: 3, C–D: 4, B–D: 6 салмақтары берілген. Барлық бекет бір компонент құрауы тиіс. Таңдалатын қырлардың ең аз жалпы салмағы қандай?",
+          "answers": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "correctIndex": 1,
+          "explanation": "Крускал алгоритмі A–B және B–C қырларынан бастайды. A–C қыры цикл жасайтындықтан алынбайды. D-ні жалғайтын арзан қыр C–D. Жалпы салмақ 1+2+4=7.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Princeton, Algorithms, 4th ed. · Kruskal’s algorithm",
+            "url": "https://algs4.cs.princeton.edu/code/javadoc/edu/princeton/cs/algs4/KruskalMST.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "7. Крускал алгоритмі A–B және B–C қырларынан бастайды. A–C қыры цикл жасайтындықтан алынбайды. D-ні жалғайтын арзан қыр C–D. Жалпы салмақ 1+2+4=7."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Ең аз салмақты қаңқа ағашы",
+          "learningObjective": "«Ең аз салмақты қаңқа ағашы» тақырыбындағы ережені қолданып, нәтижені негіздеу.",
+          "officialSection": "Компьютерлік ойлау"
+        }
+      ]
     }
   ]
 }
