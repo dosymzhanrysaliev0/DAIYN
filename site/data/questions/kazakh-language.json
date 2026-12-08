@@ -4763,6 +4763,752 @@
           "officialSection": "Грамматикалық норма: морфология және сөзжасам"
         }
       ]
+    },
+    {
+      "id": "variant-seven-section-4",
+      "title": "Грамматикалық норма: синтаксис",
+      "questions": [
+        {
+          "id": "kazakh-language-v7-01",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Мұражай ашылды, ал саябақ әлі жабық тұр». Мұны салалас құрмалас деп тануға қай белгі негіз болады?",
+          "answers": [
+            "Бірінші сыңардың баяндауышы шартты райда тұр.",
+            "Екі сыңарды бір ортақ баяндауыш аяқтайды.",
+            "Екі сыңардың да баяндауышы тиянақты, сыңарлар тең байланысқан.",
+            "Екінші сыңар сөз тіркесі ғана."
+          ],
+          "correctIndex": 2,
+          "explanation": "«Ашылды» және «жабық тұр» тиянақты баяндауыштар. Екі сыңар тең байланысып тұр.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "А. Аймуханова, Г. Үрістенбекова, «Практикалық қазақ тілінен жаттығулар жинағы (синтаксис)», 22-бет",
+            "url": "https://library.yu.edu.kz/wp-content/uploads/2024/08/ajmuhanova-a.a.praktikaly_-_aza_-t_l_nen-.pdf#page=22"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Екі сыңардың да баяндауышы тиянақты, сыңарлар тең байланысқан. «Ашылды» және «жабық тұр» тиянақты баяндауыштар. Екі сыңар тең байланысып тұр."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Салаластың тиянақты баяндауыштары",
+          "learningObjective": "«Салаластың тиянақты баяндауыштары» тақырыбы бойынша сөйлемдегі синтаксистік байланысты талдап, жауапты негіздеу.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        },
+        {
+          "id": "kazakh-language-v7-02",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Шебер құралдарын жинады, әрі көмекшісі жұмыс үстелін тазалады». Сыңарлардың мағыналық қатынасы қандай?",
+          "answers": [
+            "Ыңғайлас",
+            "Қарсылықты",
+            "Себеп-салдар",
+            "Талғаулы"
+          ],
+          "correctIndex": 0,
+          "explanation": "«Әрі» жалғаулығы бір ыңғайда орындалған екі істі қатар көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "А. Аймуханова, Г. Үрістенбекова, «Практикалық қазақ тілінен жаттығулар жинағы (синтаксис)», 22-бет",
+            "url": "https://library.yu.edu.kz/wp-content/uploads/2024/08/ajmuhanova-a.a.praktikaly_-_aza_-t_l_nen-.pdf#page=22"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ыңғайлас. «Әрі» жалғаулығы бір ыңғайда орындалған екі істі қатар көрсетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Ыңғайлас салалас",
+          "learningObjective": "«Ыңғайлас салалас» тақырыбы бойынша сөйлемдегі синтаксистік байланысты талдап, жауапты негіздеу.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        },
+        {
+          "id": "kazakh-language-v7-03",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Жоба шағын болды, дегенмен оны әзірлеуге бір ай кетті». Сөйлемнің түрін тап.",
+          "answers": [
+            "Ыңғайлас салалас",
+            "Кезектес салалас",
+            "Мезгіл бағыныңқылы сабақтас",
+            "Қарсылықты салалас"
+          ],
+          "correctIndex": 3,
+          "explanation": "«Дегенмен» көлемі шағын жобаны жасау ұзаққа созылғанын қарсы қояды. Екі баяндауыш та тиянақты.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "А. Аймуханова, Г. Үрістенбекова, «Практикалық қазақ тілінен жаттығулар жинағы (синтаксис)», 22-бет",
+            "url": "https://library.yu.edu.kz/wp-content/uploads/2024/08/ajmuhanova-a.a.praktikaly_-_aza_-t_l_nen-.pdf#page=22"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қарсылықты салалас. «Дегенмен» көлемі шағын жобаны жасау ұзаққа созылғанын қарсы қояды. Екі баяндауыш та тиянақты."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Қарсылықты салалас",
+          "learningObjective": "«Қарсылықты салалас» тақырыбы бойынша сөйлемдегі синтаксистік байланысты талдап, жауапты негіздеу.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        },
+        {
+          "id": "kazakh-language-v7-04",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Көрме ерте жабылды, өйткені залдағы жарық сөнді». Қай сыңар себепті білдіреді?",
+          "answers": [
+            "«Көрме ерте жабылды»",
+            "«Залдағы жарық сөнді»",
+            "Екі сыңар да салдарды білдіреді.",
+            "Сөйлемде себеп көрсетілмеген."
+          ],
+          "correctIndex": 1,
+          "explanation": "«Өйткені» арқылы жарықтың сөнуі көрменің ерте жабылу себебі ретінде берілген.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "А. Аймуханова, Г. Үрістенбекова, «Практикалық қазақ тілінен жаттығулар жинағы (синтаксис)», 23-бет",
+            "url": "https://library.yu.edu.kz/wp-content/uploads/2024/08/ajmuhanova-a.a.praktikaly_-_aza_-t_l_nen-.pdf#page=23"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Залдағы жарық сөнді». «Өйткені» арқылы жарықтың сөнуі көрменің ерте жабылу себебі ретінде берілген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Себеп-салдар салаластағы себеп",
+          "learningObjective": "«Себеп-салдар салаластағы себеп» тақырыбы бойынша сөйлемдегі синтаксистік байланысты талдап, жауапты негіздеу.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        },
+        {
+          "id": "kazakh-language-v7-05",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Не Нұрия бүгін баяндама жасайды, не Ерсін оны ертең таныстырады». Екі сыңар қалай байланысқан?",
+          "answers": [
+            "Талғаулы салалас",
+            "Кезектес салалас",
+            "Мақсат бағыныңқылы сабақтас",
+            "Себеп-салдар салалас"
+          ],
+          "correctIndex": 0,
+          "explanation": "Қайталанған «не» екі мүмкіндіктің бірін таңдауды білдіреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "А. Аймуханова, Г. Үрістенбекова, «Практикалық қазақ тілінен жаттығулар жинағы (синтаксис)», 23-бет",
+            "url": "https://library.yu.edu.kz/wp-content/uploads/2024/08/ajmuhanova-a.a.praktikaly_-_aza_-t_l_nen-.pdf#page=23"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Талғаулы салалас. Қайталанған «не» екі мүмкіндіктің бірін таңдауды білдіреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Талғаулы салалас",
+          "learningObjective": "«Талғаулы салалас» тақырыбы бойынша сөйлемдегі синтаксистік байланысты талдап, жауапты негіздеу.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        },
+        {
+          "id": "kazakh-language-v7-06",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Біресе су қоймасына құстар қонады, біресе жағадан балықтар секіреді». Сөйлемнің түрі қандай?",
+          "answers": [
+            "Талғаулы салалас",
+            "Қарсылықты салалас",
+            "Кезектес салалас",
+            "Шартты бағыныңқылы сабақтас"
+          ],
+          "correctIndex": 2,
+          "explanation": "Қайталанған «біресе» екі құбылыстың алма-кезек болып тұратынын білдіреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "А. Аймуханова, Г. Үрістенбекова, «Практикалық қазақ тілінен жаттығулар жинағы (синтаксис)», 23-бет",
+            "url": "https://library.yu.edu.kz/wp-content/uploads/2024/08/ajmuhanova-a.a.praktikaly_-_aza_-t_l_nen-.pdf#page=23"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Кезектес салалас. Қайталанған «біресе» екі құбылыстың алма-кезек болып тұратынын білдіреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Кезектес салалас",
+          "learningObjective": "«Кезектес салалас» тақырыбы бойынша сөйлемдегі синтаксистік байланысты талдап, жауапты негіздеу.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        },
+        {
+          "id": "kazakh-language-v7-07",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Егер бөлме босаса, пікірталас сол жерде өтеді». Бағыныңқы сыңар нені білдіреді?",
+          "answers": [
+            "Пікірталастың мақсатын",
+            "Пікірталастың сол жерде өту шартын",
+            "Пікірталастың қалай өткенін",
+            "Өткен іс туралы қосымша мәліметті"
+          ],
+          "correctIndex": 1,
+          "explanation": "«Босаса» шартты райда тұр. Бөлменің бос болуы пікірталастың сол жерде өтуіне шарт болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "А. Аймуханова, Г. Үрістенбекова, «Практикалық қазақ тілінен жаттығулар жинағы (синтаксис)», 27-бет",
+            "url": "https://library.yu.edu.kz/wp-content/uploads/2024/08/ajmuhanova-a.a.praktikaly_-_aza_-t_l_nen-.pdf#page=27"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Пікірталастың сол жерде өту шартын. «Босаса» шартты райда тұр. Бөлменің бос болуы пікірталастың сол жерде өтуіне шарт болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Шартты бағыныңқы",
+          "learningObjective": "«Шартты бағыныңқы» тақырыбы бойынша сөйлемдегі синтаксистік байланысты талдап, жауапты негіздеу.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        },
+        {
+          "id": "kazakh-language-v7-08",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Таң атқанда, зерттеушілер жолға шықты». Бағыныңқы сыңарға қандай сұрақ қойылады?",
+          "answers": [
+            "Не үшін?",
+            "Қайтсе?",
+            "Неліктен?",
+            "Қашан?"
+          ],
+          "correctIndex": 3,
+          "explanation": "«Таң атқанда» зерттеушілердің жолға шыққан мезгілін білдіреді. Сұрағы — «қашан?».",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "А. Аймуханова, Г. Үрістенбекова, «Практикалық қазақ тілінен жаттығулар жинағы (синтаксис)», 29-бет",
+            "url": "https://library.yu.edu.kz/wp-content/uploads/2024/08/ajmuhanova-a.a.praktikaly_-_aza_-t_l_nen-.pdf#page=29"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қашан?. «Таң атқанда» зерттеушілердің жолға шыққан мезгілін білдіреді. Сұрағы — «қашан?»."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Мезгіл бағыныңқы",
+          "learningObjective": "«Мезгіл бағыныңқы» тақырыбы бойынша сөйлемдегі синтаксистік байланысты талдап, жауапты негіздеу.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        },
+        {
+          "id": "kazakh-language-v7-09",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Көше жөнделіп жатқандықтан, автобус басқа бағытпен жүрді». Бірінші сыңардың қызметі қандай?",
+          "answers": [
+            "Бағыттың өзгеру мақсатын білдіреді.",
+            "Автобустың жүру амалын білдіреді.",
+            "Бағыттың өзгеру себебін білдіреді.",
+            "Автобустың жүруіне шарт қояды."
+          ],
+          "correctIndex": 2,
+          "explanation": "«Жөнделіп жатқандықтан» автобус не себепті басқа бағытпен жүргенін көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "А. Аймуханова, Г. Үрістенбекова, «Практикалық қазақ тілінен жаттығулар жинағы (синтаксис)», 31-бет",
+            "url": "https://library.yu.edu.kz/wp-content/uploads/2024/08/ajmuhanova-a.a.praktikaly_-_aza_-t_l_nen-.pdf#page=31"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бағыттың өзгеру себебін білдіреді. «Жөнделіп жатқандықтан» автобус не себепті басқа бағытпен жүргенін көрсетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Себеп бағыныңқы",
+          "learningObjective": "«Себеп бағыныңқы» тақырыбы бойынша сөйлемдегі синтаксистік байланысты талдап, жауапты негіздеу.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        },
+        {
+          "id": "kazakh-language-v7-10",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Кітаптар бүлінбесін деп, қызметкер оларды қорапқа салды». «Кітаптар бүлінбесін деп» сыңары нені білдіреді?",
+          "answers": [
+            "Қорапқа салудың мезгілін",
+            "Қорапқа салудың мақсатын",
+            "Кітаптар бүлінгеннен кейінгі салдарды",
+            "Істің орындалуына қарама-қарсы нәтижені"
+          ],
+          "correctIndex": 1,
+          "explanation": "Қызметкер кітаптарды бүлінуден сақтау үшін қорапқа салған. Бағыныңқы осы көзделген мақсатты білдіреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "А. Аймуханова, Г. Үрістенбекова, «Практикалық қазақ тілінен жаттығулар жинағы (синтаксис)», 33-бет",
+            "url": "https://library.yu.edu.kz/wp-content/uploads/2024/08/ajmuhanova-a.a.praktikaly_-_aza_-t_l_nen-.pdf#page=33"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қорапқа салудың мақсатын. Қызметкер кітаптарды бүлінуден сақтау үшін қорапқа салған. Бағыныңқы осы көзделген мақсатты білдіреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Мақсат бағыныңқы",
+          "learningObjective": "«Мақсат бағыныңқы» тақырыбы бойынша сөйлемдегі синтаксистік байланысты талдап, жауапты негіздеу.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        },
+        {
+          "id": "kazakh-language-v7-11",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Жел күшейсе де, жарыс жалғасты». Неге бұл сөйлем шартты емес, қарсылықты бағыныңқылы сабақтас саналады?",
+          "answers": [
+            "«Күшейсе де» жарыс жалғасуына бөгет болуы мүмкін жағдайды білдіреді, бірақ жарыс тоқтамаған.",
+            "«Күшейсе» жарыстың жалғасуына міндетті шарт болып тұр.",
+            "«Де» жарыстың басталған мезгілін дәл көрсетеді.",
+            "«Күшейсе» тиянақты баяндауыш, сондықтан екі сыңар тең."
+          ],
+          "correctIndex": 0,
+          "explanation": "Шартты райға тіркескен «де» бұл жерде қарсылық мәнін үстейді. Желдің күшеюіне қарамастан, жарыс жалғасты.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "А. Аймуханова, Г. Үрістенбекова, «Практикалық қазақ тілінен жаттығулар жинағы (синтаксис)», 28-бет",
+            "url": "https://library.yu.edu.kz/wp-content/uploads/2024/08/ajmuhanova-a.a.praktikaly_-_aza_-t_l_nen-.pdf#page=28"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Күшейсе де» жарыс жалғасуына бөгет болуы мүмкін жағдайды білдіреді, бірақ жарыс тоқтамаған. Шартты райға тіркескен «де» бұл жерде қарсылық мәнін үстейді. Желдің күшеюіне қарамастан, жарыс жалғасты."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Шарт пен қарсылықтың тұлғасын салыстыру",
+          "learningObjective": "«Шарт пен қарсылықтың тұлғасын салыстыру» тақырыбы бойынша сөйлемдегі синтаксистік байланысты талдап, жауапты негіздеу.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        },
+        {
+          "id": "kazakh-language-v7-12",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай сөйлем мезгіл бағыныңқылы сабақтасқа жатады?",
+          "answers": [
+            "«Дауыс естілмегендіктен, жүргізуші микрофонды ауыстырды».",
+            "«Жарық сөнбесін деп, техниктер қосалқы қуат көзін қосты».",
+            "«Егер перде ашылса, қойылым басталады».",
+            "«Перде ашылғанда, көрермендер қол соқты»."
+          ],
+          "correctIndex": 3,
+          "explanation": "Перденің ашылған сәті көрермендердің қашан қол соққанын көрсетеді. Өзге мысалдар тиісінше себеп, мақсат және шарт білдіреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "А. Аймуханова, Г. Үрістенбекова, «Практикалық қазақ тілінен жаттығулар жинағы (синтаксис)», 29-бет",
+            "url": "https://library.yu.edu.kz/wp-content/uploads/2024/08/ajmuhanova-a.a.praktikaly_-_aza_-t_l_nen-.pdf#page=29"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Перде ашылғанда, көрермендер қол соқты». Перденің ашылған сәті көрермендердің қашан қол соққанын көрсетеді. Өзге мысалдар тиісінше себеп, мақсат және шарт білдіреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Мезгіл бағыныңқыны табу",
+          "learningObjective": "«Мезгіл бағыныңқыны табу» тақырыбы бойынша сөйлемдегі синтаксистік байланысты талдап, жауапты негіздеу.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        },
+        {
+          "id": "kazakh-language-v7-13",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Ойыншының тізесі дірілдеп, ол алаңға шықты». Бірінші сыңар ойыншының алаңға қандай күйде шыққанын көрсетеді. Бұл қандай сабақтас?",
+          "answers": [
+            "Мақсат бағыныңқылы сабақтас",
+            "Қимыл-сын бағыныңқылы сабақтас",
+            "Шартты бағыныңқылы сабақтас",
+            "Қарсылықты бағыныңқылы сабақтас"
+          ],
+          "correctIndex": 1,
+          "explanation": "«Тізесі дірілдеп» деген көсемшелі сыңар ойыншының алаңға шыққан кездегі күйін, яғни қозғалыстың қимыл-сындық белгісін көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "А. Аймуханова, Г. Үрістенбекова, «Практикалық қазақ тілінен жаттығулар жинағы (синтаксис)», 32-бет",
+            "url": "https://library.yu.edu.kz/wp-content/uploads/2024/08/ajmuhanova-a.a.praktikaly_-_aza_-t_l_nen-.pdf#page=32"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қимыл-сын бағыныңқылы сабақтас. «Тізесі дірілдеп» деген көсемшелі сыңар ойыншының алаңға шыққан кездегі күйін, яғни қозғалыстың қимыл-сындық белгісін көрсетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Қимыл-сын бағыныңқы",
+          "learningObjective": "«Қимыл-сын бағыныңқы» тақырыбы бойынша сөйлемдегі синтаксистік байланысты талдап, жауапты негіздеу.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        },
+        {
+          "id": "kazakh-language-v7-14",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Нәтиже мынадай: жаңа кесте күту уақытын он минутқа қысқартты». Екінші сыңардың қызметін тап.",
+          "answers": [
+            "Бірінші сыңарға қарама-қарсы оқиғаны береді.",
+            "Оқырманға екі нәтиженің бірін таңдауды ұсынады.",
+            "Бірінші сыңарда аталған нәтиженің нақты мазмұнын ашады.",
+            "Бірінші сыңардың орындалу мезгілін білдіреді."
+          ],
+          "correctIndex": 2,
+          "explanation": "Екінші сыңар «мынадай» деп сілтенген нәтиженің қандай болғанын айқындайды. Бұл — түсіндірмелі қатынас.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "А. Аймуханова, Г. Үрістенбекова, «Практикалық қазақ тілінен жаттығулар жинағы (синтаксис)», 22-бет",
+            "url": "https://library.yu.edu.kz/wp-content/uploads/2024/08/ajmuhanova-a.a.praktikaly_-_aza_-t_l_nen-.pdf#page=22"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бірінші сыңарда аталған нәтиженің нақты мазмұнын ашады. Екінші сыңар «мынадай» деп сілтенген нәтиженің қандай болғанын айқындайды. Бұл — түсіндірмелі қатынас."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Түсіндірмелі салаластағы мағына",
+          "learningObjective": "«Түсіндірмелі салаластағы мағына» тақырыбы бойынша сөйлемдегі синтаксистік байланысты талдап, жауапты негіздеу.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        },
+        {
+          "id": "kazakh-language-v7-15",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Жолды су басты, сондықтан жолаушылар айналма жолмен кетті». Қай сызба мағыналық қатынасты көрсетеді?",
+          "answers": [
+            "Салдар → себеп",
+            "Шарт → мақсат",
+            "Қарсылық → талғау",
+            "Себеп → салдар"
+          ],
+          "correctIndex": 3,
+          "explanation": "Алдымен жолаушыларды басқа жолға бұрған себеп аталады. «Сондықтан» арқылы нәтижесі жалғасады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "А. Аймуханова, Г. Үрістенбекова, «Практикалық қазақ тілінен жаттығулар жинағы (синтаксис)», 23-бет",
+            "url": "https://library.yu.edu.kz/wp-content/uploads/2024/08/ajmuhanova-a.a.praktikaly_-_aza_-t_l_nen-.pdf#page=23"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Себеп → салдар. Алдымен жолаушыларды басқа жолға бұрған себеп аталады. «Сондықтан» арқылы нәтижесі жалғасады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Себеп пен салдардың орын тәртібі",
+          "learningObjective": "«Себеп пен салдардың орын тәртібі» тақырыбы бойынша сөйлемдегі синтаксистік байланысты талдап, жауапты негіздеу.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        },
+        {
+          "id": "kazakh-language-v7-16",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай нұсқада екі дербес баяндауышы бар екі жай сөйлем салаласып тұр?",
+          "answers": [
+            "«Ауладағы шам жанды, әрі қақпаның үстіндегі белгі жарқырады».",
+            "«Данияр дәптер мен қалам сатып алды».",
+            "«Айша әрі мұқият, әрі ұқыпты».",
+            "«Төменгі сөреде көк немесе жасыл қорап бар»."
+          ],
+          "correctIndex": 0,
+          "explanation": "«Шам жанды» және «белгі жарқырады» деген екі дербес грамматикалық негіз бар. Өзге нұсқаларда жалғаулық жай сөйлем ішіндегі мүшелерді байланыстырады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "А. Аймуханова, Г. Үрістенбекова, «Практикалық қазақ тілінен жаттығулар жинағы (синтаксис)», 22-бет",
+            "url": "https://library.yu.edu.kz/wp-content/uploads/2024/08/ajmuhanova-a.a.praktikaly_-_aza_-t_l_nen-.pdf#page=22"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Ауладағы шам жанды, әрі қақпаның үстіндегі белгі жарқырады». «Шам жанды» және «белгі жарқырады» деген екі дербес грамматикалық негіз бар. Өзге нұсқаларда жалғаулық жай сөйлем ішіндегі мүшелерді байланыстырады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Бірыңғай мүшелер мен құрмаласты ажырату",
+          "learningObjective": "«Бірыңғай мүшелер мен құрмаласты ажырату» тақырыбы бойынша сөйлемдегі синтаксистік байланысты талдап, жауапты негіздеу.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        },
+        {
+          "id": "kazakh-language-v7-17",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Дабыл естілмеді, өйткені ғимараттың терезелері жабық тұрды». Себеп пен салдарды сақтай отырып, сөйлемді себеп бағыныңқылы сабақтасқа айналдыр.",
+          "answers": [
+            "«Дабыл естілмегендіктен, ғимараттың терезелері жабық тұрды».",
+            "«Дабыл естілмесін деп, ғимараттың терезелерін жауып қойды».",
+            "«Ғимараттың терезелері жабық тұрғандықтан, дабыл естілмеді».",
+            "«Ғимараттың терезелері жабық тұрса да, дабыл естілді»."
+          ],
+          "correctIndex": 2,
+          "explanation": "«Жабық тұрғандықтан» себеп сыңарын тиянақсыз етеді. Дабылдың естілмеуі бастапқы сөйлемдегідей салдар болып қалады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "А. Аймуханова, Г. Үрістенбекова, «Практикалық қазақ тілінен жаттығулар жинағы (синтаксис)», 31-бет",
+            "url": "https://library.yu.edu.kz/wp-content/uploads/2024/08/ajmuhanova-a.a.praktikaly_-_aza_-t_l_nen-.pdf#page=31"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Ғимараттың терезелері жабық тұрғандықтан, дабыл естілмеді». «Жабық тұрғандықтан» себеп сыңарын тиянақсыз етеді. Дабылдың естілмеуі бастапқы сөйлемдегідей салдар болып қалады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Салаласты сабақтас түрінде қайта құру",
+          "learningObjective": "«Салаласты сабақтас түрінде қайта құру» тақырыбы бойынша сөйлемдегі синтаксистік байланысты талдап, жауапты негіздеу.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        },
+        {
+          "id": "kazakh-language-v7-18",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Күн батқанда, топ аялдамаға келді, бірақ соңғы автобус кетіп қалыпты». Құрмаласта қандай байланыстар бар?",
+          "answers": [
+            "Үш сыңардың бәрі тек мезгіл мәнінде сабақтасады.",
+            "Алғашқы сыңар екіншісіне мезгіл мәнімен бағынады, ал екінші мен үшінші қарсылықты мәнде салаласады.",
+            "Бірінші мен екінші талғаулы салалас, ал үшінші сыңар шарт мәнін береді.",
+            "Үш сыңар да тең дәрежеде және себеп-салдар мәнінде байланысқан."
+          ],
+          "correctIndex": 1,
+          "explanation": "«Күн батқанда» келу мезгілін көрсетеді. «Топ ... келді» мен «автобус кетіп қалыпты» тиянақты, «бірақ» оларды қарсылық мәнімен байланыстырады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "А. Аймуханова, Г. Үрістенбекова, «Практикалық қазақ тілінен жаттығулар жинағы (синтаксис)», 34-бет",
+            "url": "https://library.yu.edu.kz/wp-content/uploads/2024/08/ajmuhanova-a.a.praktikaly_-_aza_-t_l_nen-.pdf#page=34"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Алғашқы сыңар екіншісіне мезгіл мәнімен бағынады, ал екінші мен үшінші қарсылықты мәнде салаласады. «Күн батқанда» келу мезгілін көрсетеді. «Топ ... келді» мен «автобус кетіп қалыпты» тиянақты, «бірақ» оларды қарсылық мәнімен байланыстырады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Аралас құрмаластың құрылымы",
+          "learningObjective": "«Аралас құрмаластың құрылымы» тақырыбы бойынша сөйлемдегі синтаксистік байланысты талдап, жауапты негіздеу.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        },
+        {
+          "id": "kazakh-language-v7-19",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Өлшеу қате болмасын деп, Нәзира құралды қайта тексерді». Қай нұсқа екі әрекеттің бастапқы мағыналық қатынасын сақтайды?",
+          "answers": [
+            "«Өлшеу қатесіз шығуы үшін, Нәзира құралды қайта тексерді».",
+            "«Өлшеу қате болғандықтан, Нәзира құралды қайта тексерді».",
+            "«Нәзира құралды қайта тексергенімен, өлшеу қате шықты».",
+            "«Нәзира құралды қайта тексергенде, өлшеу қате шықты»."
+          ],
+          "correctIndex": 0,
+          "explanation": "Бастапқы сөйлемде қате өлшеу болғаны айтылмаған. Құралды қайта тексерудің мақсаты — қателікті болдырмау. «Үшін» осы мақсатты сақтайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "А. Аймуханова, Г. Үрістенбекова, «Практикалық қазақ тілінен жаттығулар жинағы (синтаксис)», 33-бет",
+            "url": "https://library.yu.edu.kz/wp-content/uploads/2024/08/ajmuhanova-a.a.praktikaly_-_aza_-t_l_nen-.pdf#page=33"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Өлшеу қатесіз шығуы үшін, Нәзира құралды қайта тексерді». Бастапқы сөйлемде қате өлшеу болғаны айтылмаған. Құралды қайта тексерудің мақсаты — қателікті болдырмау. «Үшін» осы мақсатты сақтайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Мақсат пен себепті қайта құру",
+          "learningObjective": "«Мақсат пен себепті қайта құру» тақырыбы бойынша сөйлемдегі синтаксистік байланысты талдап, жауапты негіздеу.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        },
+        {
+          "id": "kazakh-language-v7-20",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Кілт табылса, көрме залы ашылады». Бірінші сыңарды «Кілт табылғанда» деп өзгертсек, екі сыңардың мағыналық қатынасы қалай өзгереді?",
+          "answers": [
+            "Шарт мәні күшейіп, екі түрлі таңдау беріледі.",
+            "Қарсылық қатынасы себеп-салдарға ауысады.",
+            "Екі сыңар тең байланысып, қарсылықты салалас жасалады.",
+            "Шарт мәнінің орнына ашылу мезгілі көрсетіледі."
+          ],
+          "correctIndex": 3,
+          "explanation": "«Табылса» залдың ашылуына шарт қояды. «Табылғанда» ашылу сәтін кілттің табылған уақытымен байланыстырады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "А. Аймуханова, Г. Үрістенбекова, «Практикалық қазақ тілінен жаттығулар жинағы (синтаксис)», 29-бет",
+            "url": "https://library.yu.edu.kz/wp-content/uploads/2024/08/ajmuhanova-a.a.praktikaly_-_aza_-t_l_nen-.pdf#page=29"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Шарт мәнінің орнына ашылу мезгілі көрсетіледі. «Табылса» залдың ашылуына шарт қояды. «Табылғанда» ашылу сәтін кілттің табылған уақытымен байланыстырады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Бағыныңқының түрін сөйлемді өзгерту арқылы талдау",
+          "learningObjective": "«Бағыныңқының түрін сөйлемді өзгерту арқылы талдау» тақырыбы бойынша сөйлемдегі синтаксистік байланысты талдап, жауапты негіздеу.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        }
+      ]
     }
   ]
 }
