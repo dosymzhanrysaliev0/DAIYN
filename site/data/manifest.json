@@ -666,7 +666,7 @@
       "name": "Физика",
       "icon": "ƒ",
       "mandatory": false,
-      "questionCount": 143,
+      "questionCount": 163,
       "approvedQuestionCount": 0,
       "file": "./questions/physics.json",
       "topics": [
@@ -729,6 +729,16 @@
           "id": "variant-seven-section-2",
           "title": "Жылу физикасы",
           "questionCount": 20
+        },
+        {
+          "id": "variant-eight-geometric-optics",
+          "title": "Геометриялық оптика",
+          "questionCount": 9
+        },
+        {
+          "id": "variant-eight-wave-optics",
+          "title": "Толқындық оптика",
+          "questionCount": 11
         }
       ],
       "approvedBreakdown": {
@@ -750,7 +760,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 143
+      "availableQuestionCount": 163
     },
     {
       "id": "informatics",
