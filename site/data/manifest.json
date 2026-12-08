@@ -1805,7 +1805,7 @@
       "name": "Қазақ әдебиеті",
       "icon": "Ә",
       "mandatory": false,
-      "questionCount": 143,
+      "questionCount": 163,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakh-literature.json",
       "topics": [
@@ -1923,6 +1923,11 @@
           "id": "variant-seven-section-4",
           "title": "ХІХ ғасыр әдебиеті",
           "questionCount": 20
+        },
+        {
+          "id": "variant-eight-section-5",
+          "title": "Ахмет Байтұрсынұлының екі туындысы",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -1944,7 +1949,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 143
+      "availableQuestionCount": 163
     },
     {
       "id": "russian-language",
