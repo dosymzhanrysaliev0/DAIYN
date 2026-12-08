@@ -293,6 +293,7 @@ test("all manifest question banks validate and preserve their real review status
     assert.equal(subject.approvedQuestionCount, 0);
     const checkedVariants = getPracticeVariantCounts(bank, { includeDevelopmentContent: true });
     const expectedVariants = [1, 2, 3, 4, 5, 6, 7, 8];
+    if (subject.id === "math-literacy") expectedVariants.push(9);
     assert.deepEqual(checkedVariants.filter((variant) => variant.ready).map((variant) => variant.variant), expectedVariants, subject.id);
     for (const question of questions) {
       assert.deepEqual(validateQuestion(question, subject.id, new Set(subject.topics.map((topic) => topic.id))), []);
@@ -304,9 +305,9 @@ test("all manifest question banks validate and preserve their real review status
       }
     }
   }
-  assert.equal(count, 2610);
+  assert.equal(count, 2630);
   assert.equal(drafts, 50);
-  assert.equal(sourceVerified, 2560);
+  assert.equal(sourceVerified, 2580);
   const mathQuestions = mathBank.topics.flatMap((topic) => topic.questions);
   const bySubtopic = (name) => mathQuestions.filter((question) => question.subtopic === name && question.reviewStatus === "source-verified");
   assert.ok(bySubtopic("Деректер ауқымы").every((question) => question.topicId === "data-analysis"));
@@ -323,7 +324,7 @@ test("all manifest question banks validate and preserve their real review status
     }
   }
   const variants = getPracticeVariantCounts(mathBank, { includeDevelopmentContent: true });
-  assert.deepEqual(variants.map((variant) => variant.ready), Array(8).fill(true).concat(Array(2).fill(false)));
+  assert.deepEqual(variants.map((variant) => variant.ready), Array(9).fill(true).concat(false));
   for (const variant of variants.filter((entry) => entry.ready)) {
     const prepared = preparePracticeQuestions({ id: "math-literacy", name: "Математикалық сауаттылық" }, mathBank, 20, () => 0.31, { includeDevelopmentContent: true, variant: variant.variant });
     assert.equal(prepared.length, 20);
