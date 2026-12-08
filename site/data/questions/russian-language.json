@@ -4763,6 +4763,752 @@
           "officialSection": "Грамматические и пунктуационные нормы"
         }
       ]
+    },
+    {
+      "id": "variant-seven-section-2",
+      "title": "Грамматические и пунктуационные нормы",
+      "questions": [
+        {
+          "id": "russian-language-v7-01",
+          "subjectId": "russian-language",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Как связаны части предложения «Репетиция закончилась, но режиссёр остался в зале»?",
+          "answers": [
+            "Подчинительным союзом",
+            "Только интонацией, без союза",
+            "Сочинительным союзом",
+            "Предлогом"
+          ],
+          "correctIndex": 2,
+          "explanation": "«Но» — противительный сочинительный союз. Он связывает части с основами «репетиция закончилась» и «режиссёр остался».",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "О. А. Селеменева, «Разбор синтаксических единиц на занятиях по русскому языку», с. 43 · ЕГУ им. И. А. Бунина",
+            "url": "https://elsu.ru/uploads/files/2017-08/1503769267_selemeneva_o.a._-razbor-sintaksicheskih-edinic-na-zanyatiyah-po-russkomu-yazyku.pdf#page=43"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Сочинительным союзом. «Но» — противительный сочинительный союз. Он связывает части с основами «репетиция закончилась» и «режиссёр остался»."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Сочинительная связь",
+          "learningObjective": "Распознавать и объяснять синтаксические связи в задании по теме «Сочинительная связь».",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v7-02",
+          "subjectId": "russian-language",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Определите вид придаточной части в предложении «Редактор сообщил, что выпуск задержится».",
+          "answers": [
+            "Изъяснительное",
+            "Определительное",
+            "Придаточное цели",
+            "Придаточное условия"
+          ],
+          "correctIndex": 0,
+          "explanation": "От глагола «сообщил» можно задать вопрос «что?». Придаточная часть раскрывает содержание сообщения.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "О. А. Селеменева, «Разбор синтаксических единиц на занятиях по русскому языку», с. 30 · ЕГУ им. И. А. Бунина",
+            "url": "https://elsu.ru/uploads/files/2017-08/1503769267_selemeneva_o.a._-razbor-sintaksicheskih-edinic-na-zanyatiyah-po-russkomu-yazyku.pdf#page=30"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Изъяснительное. От глагола «сообщил» можно задать вопрос «что?». Придаточная часть раскрывает содержание сообщения."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Придаточное изъяснительное",
+          "learningObjective": "Распознавать и объяснять синтаксические связи в задании по теме «Придаточное изъяснительное».",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v7-03",
+          "subjectId": "russian-language",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Какую функцию выполняет придаточная часть в предложении «Мы остановились у дома, который построил мой дед»?",
+          "answers": [
+            "Называет причину остановки.",
+            "Сообщает время остановки.",
+            "Выражает условие, при котором состоится остановка.",
+            "Характеризует названный в главной части дом."
+          ],
+          "correctIndex": 3,
+          "explanation": "Оборот «который построил мой дед» относится к существительному «дома» и отвечает на вопрос «какого?».",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "О. А. Селеменева, «Разбор синтаксических единиц на занятиях по русскому языку», с. 30 · ЕГУ им. И. А. Бунина",
+            "url": "https://elsu.ru/uploads/files/2017-08/1503769267_selemeneva_o.a._-razbor-sintaksicheskih-edinic-na-zanyatiyah-po-russkomu-yazyku.pdf#page=30"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Характеризует названный в главной части дом. Оборот «который построил мой дед» относится к существительному «дома» и отвечает на вопрос «какого?»."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Придаточное определительное",
+          "learningObjective": "Распознавать и объяснять синтаксические связи в задании по теме «Придаточное определительное».",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v7-04",
+          "subjectId": "russian-language",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Выберите предложение с придаточным времени.",
+          "answers": [
+            "Мы вернёмся, если нам пришлют уведомление.",
+            "Когда откроется читальный зал, мы вернёмся за словарём.",
+            "Мы вернулись, потому что забыли ключи.",
+            "Мы вернулись, чтобы забрать тетради."
+          ],
+          "correctIndex": 1,
+          "explanation": "В правильном варианте придаточная часть показывает, когда состоится возвращение. Другие варианты выражают условие, причину и цель.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "О. А. Селеменева, «Разбор синтаксических единиц на занятиях по русскому языку», с. 31 · ЕГУ им. И. А. Бунина",
+            "url": "https://elsu.ru/uploads/files/2017-08/1503769267_selemeneva_o.a._-razbor-sintaksicheskih-edinic-na-zanyatiyah-po-russkomu-yazyku.pdf#page=31"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Когда откроется читальный зал, мы вернёмся за словарём. В правильном варианте придаточная часть показывает, когда состоится возвращение. Другие варианты выражают условие, причину и цель."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Придаточное времени",
+          "learningObjective": "Распознавать и объяснять синтаксические связи в задании по теме «Придаточное времени».",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v7-05",
+          "subjectId": "russian-language",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "«Тропа опустела, потому что началась гроза». Какой вопрос задаётся от главной части к придаточной?",
+          "answers": [
+            "Почему тропа опустела?",
+            "При каком условии начнётся гроза?",
+            "Зачем началась гроза?",
+            "Какая тропа опустела?"
+          ],
+          "correctIndex": 0,
+          "explanation": "Часть с «потому что» объясняет причину того, что тропа опустела.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "О. А. Селеменева, «Разбор синтаксических единиц на занятиях по русскому языку», с. 31 · ЕГУ им. И. А. Бунина",
+            "url": "https://elsu.ru/uploads/files/2017-08/1503769267_selemeneva_o.a._-razbor-sintaksicheskih-edinic-na-zanyatiyah-po-russkomu-yazyku.pdf#page=31"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Почему тропа опустела?. Часть с «потому что» объясняет причину того, что тропа опустела."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Причина и вопрос к придаточному",
+          "learningObjective": "Распознавать и объяснять синтаксические связи в задании по теме «Причина и вопрос к придаточному».",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v7-06",
+          "subjectId": "russian-language",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "«Мы передвинули лампу, чтобы луч падал на схему». Что поясняет придаточная часть?",
+          "answers": [
+            "Когда передвинули лампу.",
+            "Почему луч раньше не падал на схему.",
+            "Для чего передвинули лампу.",
+            "Какую именно лампу передвинули."
+          ],
+          "correctIndex": 2,
+          "explanation": "Часть с «чтобы» называет желаемый результат действия, то есть его цель.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "О. А. Селеменева, «Разбор синтаксических единиц на занятиях по русскому языку», с. 32 · ЕГУ им. И. А. Бунина",
+            "url": "https://elsu.ru/uploads/files/2017-08/1503769267_selemeneva_o.a._-razbor-sintaksicheskih-edinic-na-zanyatiyah-po-russkomu-yazyku.pdf#page=32"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Для чего передвинули лампу. Часть с «чтобы» называет желаемый результат действия, то есть его цель."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Придаточное цели",
+          "learningObjective": "Распознавать и объяснять синтаксические связи в задании по теме «Придаточное цели».",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v7-07",
+          "subjectId": "russian-language",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Какое значение имеет придаточная часть в предложении «Хотя зал был холодным, зрители досмотрели спектакль»?",
+          "answers": [
+            "Причина",
+            "Уступка",
+            "Место",
+            "Следствие"
+          ],
+          "correctIndex": 1,
+          "explanation": "Холод мог помешать просмотру, однако зрители остались. «Хотя» вводит обстоятельство, вопреки которому действие всё же произошло.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "О. А. Селеменева, «Разбор синтаксических единиц на занятиях по русскому языку», с. 31 · ЕГУ им. И. А. Бунина",
+            "url": "https://elsu.ru/uploads/files/2017-08/1503769267_selemeneva_o.a._-razbor-sintaksicheskih-edinic-na-zanyatiyah-po-russkomu-yazyku.pdf#page=31"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Уступка. Холод мог помешать просмотру, однако зрители остались. «Хотя» вводит обстоятельство, вопреки которому действие всё же произошло."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Уступка",
+          "learningObjective": "Распознавать и объяснять синтаксические связи в задании по теме «Уступка».",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v7-08",
+          "subjectId": "russian-language",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Какое слово выражает противопоставление в предложении «Первая тропа была короткой, зато вторая оказалась безопаснее»?",
+          "answers": [
+            "первая",
+            "оказалась",
+            "безопаснее",
+            "зато"
+          ],
+          "correctIndex": 3,
+          "explanation": "Союз «зато» сопоставляет недостаток одного варианта с преимуществом другого.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "О. А. Селеменева, «Разбор синтаксических единиц на занятиях по русскому языку», с. 43 · ЕГУ им. И. А. Бунина",
+            "url": "https://elsu.ru/uploads/files/2017-08/1503769267_selemeneva_o.a._-razbor-sintaksicheskih-edinic-na-zanyatiyah-po-russkomu-yazyku.pdf#page=43"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "зато. Союз «зато» сопоставляет недостаток одного варианта с преимуществом другого."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Противительные отношения",
+          "learningObjective": "Распознавать и объяснять синтаксические связи в задании по теме «Противительные отношения».",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v7-09",
+          "subjectId": "russian-language",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Укажите бессоюзное сложное предложение.",
+          "answers": [
+            "Занавес поднялся, и репетиция началась.",
+            "Репетиция началась, когда поднялся занавес.",
+            "Занавес поднялся: репетиция началась.",
+            "Актёры начали репетицию и вскоре закончили первый акт."
+          ],
+          "correctIndex": 2,
+          "explanation": "В выбранном предложении две грамматические основы, а союза между частями нет.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "О. А. Селеменева, «Разбор синтаксических единиц на занятиях по русскому языку», с. 50 · ЕГУ им. И. А. Бунина",
+            "url": "https://elsu.ru/uploads/files/2017-08/1503769267_selemeneva_o.a._-razbor-sintaksicheskih-edinic-na-zanyatiyah-po-russkomu-yazyku.pdf#page=50"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Занавес поднялся: репетиция началась. В выбранном предложении две грамматические основы, а союза между частями нет."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Бессоюзная связь",
+          "learningObjective": "Распознавать и объяснять синтаксические связи в задании по теме «Бессоюзная связь».",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v7-10",
+          "subjectId": "russian-language",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Что выражает часть «если лёд окрепнет» в предложении «Если лёд окрепнет, переправу откроют»?",
+          "answers": [
+            "Причину уже состоявшегося открытия",
+            "Условие открытия переправы",
+            "Цель укрепления льда",
+            "Уступку по отношению к открытию"
+          ],
+          "correctIndex": 1,
+          "explanation": "Возможное открытие переправы поставлено в зависимость от укрепления льда.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "О. А. Селеменева, «Разбор синтаксических единиц на занятиях по русскому языку», с. 31 · ЕГУ им. И. А. Бунина",
+            "url": "https://elsu.ru/uploads/files/2017-08/1503769267_selemeneva_o.a._-razbor-sintaksicheskih-edinic-na-zanyatiyah-po-russkomu-yazyku.pdf#page=31"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Условие открытия переправы. Возможное открытие переправы поставлено в зависимость от укрепления льда."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Условие",
+          "learningObjective": "Распознавать и объяснять синтаксические связи в задании по теме «Условие».",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v7-11",
+          "subjectId": "russian-language",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "В предложении «Мы нашли ключ, который потерял сторож» какую роль играет слово «который» внутри придаточной части?",
+          "answers": [
+            "Дополнение",
+            "Подлежащее",
+            "Обстоятельство времени",
+            "Сказуемое"
+          ],
+          "correctIndex": 0,
+          "explanation": "Сторож потерял что? — ключ. Союзное слово «который» заменяет слово «ключ» и служит дополнением.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "О. А. Селеменева, «Разбор синтаксических единиц на занятиях по русскому языку», с. 34 · ЕГУ им. И. А. Бунина",
+            "url": "https://elsu.ru/uploads/files/2017-08/1503769267_selemeneva_o.a._-razbor-sintaksicheskih-edinic-na-zanyatiyah-po-russkomu-yazyku.pdf#page=34"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Дополнение. Сторож потерял что? — ключ. Союзное слово «который» заменяет слово «ключ» и служит дополнением."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Союзное слово как член предложения",
+          "learningObjective": "Распознавать и объяснять синтаксические связи в задании по теме «Союзное слово как член предложения».",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v7-12",
+          "subjectId": "russian-language",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Где «что» является членом придаточной части, а не только средством связи?",
+          "answers": [
+            "Мы заметили, что створка приоткрылась.",
+            "Я уверен, что створка закрыта.",
+            "Мастер предупредил, что створку покрасят.",
+            "Мы выяснили, что мешало створке закрыться."
+          ],
+          "correctIndex": 3,
+          "explanation": "В «что мешало створке закрыться» слово «что» отвечает на вопрос «что мешало?» и служит подлежащим. В остальных примерах подлежащим оно не является и выступает союзом.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "О. А. Селеменева, «Разбор синтаксических единиц на занятиях по русскому языку», с. 33 · ЕГУ им. И. А. Бунина",
+            "url": "https://elsu.ru/uploads/files/2017-08/1503769267_selemeneva_o.a._-razbor-sintaksicheskih-edinic-na-zanyatiyah-po-russkomu-yazyku.pdf#page=33"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Мы выяснили, что мешало створке закрыться. В «что мешало створке закрыться» слово «что» отвечает на вопрос «что мешало?» и служит подлежащим. В остальных примерах подлежащим оно не является и выступает союзом."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "«Что» как союз и как союзное слово",
+          "learningObjective": "Распознавать и объяснять синтаксические связи в задании по теме ««Что» как союз и как союзное слово».",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v7-13",
+          "subjectId": "russian-language",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "«Сторож сообщил, что ворота закроются в восемь и что боковой вход останется открытым». Как подчинены две придаточные части?",
+          "answers": [
+            "Последовательно: вторая раскрывает слово «ворота».",
+            "Однородно: обе отвечают на вопрос «что?» от слова «сообщил».",
+            "Неоднородно: одна показывает причину, другая — время.",
+            "Между ними и главной частью только бессоюзная связь."
+          ],
+          "correctIndex": 1,
+          "explanation": "Придаточные одного вида раскрывают содержание одного сообщения. Их объединяет одиночный союз «и».",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "О. А. Селеменева, «Разбор синтаксических единиц на занятиях по русскому языку», с. 55 · ЕГУ им. И. А. Бунина",
+            "url": "https://elsu.ru/uploads/files/2017-08/1503769267_selemeneva_o.a._-razbor-sintaksicheskih-edinic-na-zanyatiyah-po-russkomu-yazyku.pdf#page=55"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Однородно: обе отвечают на вопрос «что?» от слова «сообщил». Придаточные одного вида раскрывают содержание одного сообщения. Их объединяет одиночный союз «и»."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Два однородных придаточных",
+          "learningObjective": "Распознавать и объяснять синтаксические связи в задании по теме «Два однородных придаточных».",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v7-14",
+          "subjectId": "russian-language",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "«Я вспомнила, что оставила зонт в кафе, которое уже закрылось». К какой части относится фрагмент «которое уже закрылось»?",
+          "answers": [
+            "Непосредственно к «я вспомнила», поскольку называет причину воспоминания.",
+            "К обеим предыдущим частям одинаково, поскольку даёт время действия.",
+            "К придаточному «что оставила зонт в кафе», поскольку поясняет слово «кафе».",
+            "Он ни к чему не относится и образует отдельное простое предложение."
+          ],
+          "correctIndex": 2,
+          "explanation": "Слово «кафе» находится в первом придаточном. Следующее придаточное характеризует это слово, поэтому зависимость последовательная.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "О. А. Селеменева, «Разбор синтаксических единиц на занятиях по русскому языку», с. 55 · ЕГУ им. И. А. Бунина",
+            "url": "https://elsu.ru/uploads/files/2017-08/1503769267_selemeneva_o.a._-razbor-sintaksicheskih-edinic-na-zanyatiyah-po-russkomu-yazyku.pdf#page=55"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "К придаточному «что оставила зонт в кафе», поскольку поясняет слово «кафе». Слово «кафе» находится в первом придаточном. Следующее придаточное характеризует это слово, поэтому зависимость последовательная."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Последовательное подчинение",
+          "learningObjective": "Распознавать и объяснять синтаксические связи в задании по теме «Последовательное подчинение».",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v7-15",
+          "subjectId": "russian-language",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "«Я сразу понял: маршрут нужно менять». Какое значение имеет вторая часть?",
+          "answers": [
+            "Указывает момент, когда он что-то понял.",
+            "Называет действие, совершившееся вопреки его решению.",
+            "Предлагает выбрать один из двух маршрутов.",
+            "Раскрывает содержание того, что понял говорящий."
+          ],
+          "correctIndex": 3,
+          "explanation": "Вторая часть отвечает на вопрос «что именно понял?». По смыслу возможна союзная передача через «что».",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "О. А. Селеменева, «Разбор синтаксических единиц на занятиях по русскому языку», с. 51 · ЕГУ им. И. А. Бунина",
+            "url": "https://elsu.ru/uploads/files/2017-08/1503769267_selemeneva_o.a._-razbor-sintaksicheskih-edinic-na-zanyatiyah-po-russkomu-yazyku.pdf#page=51"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Раскрывает содержание того, что понял говорящий. Вторая часть отвечает на вопрос «что именно понял?». По смыслу возможна союзная передача через «что»."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Значение второй части без союза",
+          "learningObjective": "Распознавать и объяснять синтаксические связи в задании по теме «Значение второй части без союза».",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v7-16",
+          "subjectId": "russian-language",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Выберите нормативную запись с общим обстоятельством времени для обеих частей.",
+          "answers": [
+            "К полудню ветер стих и облака рассеялись.",
+            "К полудню ветер стих, и облака рассеялись.",
+            "К полудню ветер, стих и облака рассеялись.",
+            "К полудню, ветер стих и облака рассеялись."
+          ],
+          "correctIndex": 0,
+          "explanation": "«К полудню» относится к обеим частям, соединённым одиночным «и». При таком общем обстоятельстве запятая перед «и» не ставится.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "О. А. Селеменева, «Разбор синтаксических единиц на занятиях по русскому языку», с. 45 · ЕГУ им. И. А. Бунина",
+            "url": "https://elsu.ru/uploads/files/2017-08/1503769267_selemeneva_o.a._-razbor-sintaksicheskih-edinic-na-zanyatiyah-po-russkomu-yazyku.pdf#page=45"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "К полудню ветер стих и облака рассеялись. «К полудню» относится к обеим частям, соединённым одиночным «и». При таком общем обстоятельстве запятая перед «и» не ставится."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Общий член сложносочинённого предложения",
+          "learningObjective": "Распознавать и объяснять синтаксические связи в задании по теме «Общий член сложносочинённого предложения».",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v7-17",
+          "subjectId": "russian-language",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "«Мы перенесли встречу, потому что помещение закрыли на ремонт». Какое бессоюзное предложение сохраняет исходный порядок и причинную связь?",
+          "answers": [
+            "Мы перенесли встречу: поэтому помещение закрыли на ремонт.",
+            "Помещение закрыли на ремонт: причину увидели в переносе встречи.",
+            "Мы перенесли встречу: помещение закрыли на ремонт.",
+            "Встреча состоится в прежний день: помещение закрыли на ремонт."
+          ],
+          "correctIndex": 2,
+          "explanation": "Двоеточие ставится перед второй частью, которая объясняет причину переноса. Перед ней по смыслу можно восстановить «потому что».",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "О. А. Селеменева, «Разбор синтаксических единиц на занятиях по русскому языку», с. 50 · ЕГУ им. И. А. Бунина",
+            "url": "https://elsu.ru/uploads/files/2017-08/1503769267_selemeneva_o.a._-razbor-sintaksicheskih-edinic-na-zanyatiyah-po-russkomu-yazyku.pdf#page=50"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Мы перенесли встречу: помещение закрыли на ремонт. Двоеточие ставится перед второй частью, которая объясняет причину переноса. Перед ней по смыслу можно восстановить «потому что»."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Преобразование причины без смены направления",
+          "learningObjective": "Распознавать и объяснять синтаксические связи в задании по теме «Преобразование причины без смены направления».",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v7-18",
+          "subjectId": "russian-language",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "В предложении «Когда стало тихо, зажглись фонари, а сторож вышел из будки» первая часть относится к моменту включения фонарей. Как описать связи между тремя частями?",
+          "answers": [
+            "Все части соединены только подчинением.",
+            "Первая подчинена второй, а вторая и третья соединены сочинительным союзом «а».",
+            "Первая и вторая связаны бессоюзно, третья подчинена слову «фонари».",
+            "Вторая и третья подчинены первой как однородные придаточные."
+          ],
+          "correctIndex": 1,
+          "explanation": "«Когда стало тихо» — придаточное времени для второй части. Союз «а» соединяет предикативные части с основами «фонари зажглись» и «сторож вышел».",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "О. А. Селеменева, «Разбор синтаксических единиц на занятиях по русскому языку», с. 68 · ЕГУ им. И. А. Бунина",
+            "url": "https://elsu.ru/uploads/files/2017-08/1503769267_selemeneva_o.a._-razbor-sintaksicheskih-edinic-na-zanyatiyah-po-russkomu-yazyku.pdf#page=68"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Первая подчинена второй, а вторая и третья соединены сочинительным союзом «а». «Когда стало тихо» — придаточное времени для второй части. Союз «а» соединяет предикативные части с основами «фонари зажглись» и «сторож вышел»."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Схема предложения с разными видами связи",
+          "learningObjective": "Распознавать и объяснять синтаксические связи в задании по теме «Схема предложения с разными видами связи».",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v7-19",
+          "subjectId": "russian-language",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "«Когда стемнело, диспетчер уточнил, кто остался на площадке». Какая схема точнее отражает зависимость частей?",
+          "answers": [
+            "Два неоднородных придаточных зависят от главной части: одно указывает время, другое раскрывает содержание вопроса.",
+            "Оба придаточных отвечают на вопрос «когда?» и являются однородными.",
+            "Придаточное со словом «кто» поясняет глагол «стемнело», поэтому подчинение последовательное.",
+            "Придаточных нет: части являются тремя равноправными сообщениями."
+          ],
+          "correctIndex": 0,
+          "explanation": "Первая часть сообщает, когда диспетчер уточнил. Вторая раскрывает, что именно он уточнил. Обе зависят от главной, но их функции различны.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "О. А. Селеменева, «Разбор синтаксических единиц на занятиях по русскому языку», с. 56 · ЕГУ им. И. А. Бунина",
+            "url": "https://elsu.ru/uploads/files/2017-08/1503769267_selemeneva_o.a._-razbor-sintaksicheskih-edinic-na-zanyatiyah-po-russkomu-yazyku.pdf#page=56"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Два неоднородных придаточных зависят от главной части: одно указывает время, другое раскрывает содержание вопроса. Первая часть сообщает, когда диспетчер уточнил. Вторая раскрывает, что именно он уточнил. Обе зависят от главной, но их функции различны."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Параллельные придаточные разных видов",
+          "learningObjective": "Распознавать и объяснять синтаксические связи в задании по теме «Параллельные придаточные разных видов».",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v7-20",
+          "subjectId": "russian-language",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "В каком варианте правильно выделены границы частей при последовательном подчинении?",
+          "answers": [
+            "Я спросил заметил ли мастер трещину, которая появилась на раме.",
+            "Я спросил, заметил ли мастер трещину которая появилась на раме.",
+            "Я спросил, заметил ли, мастер трещину которая появилась на раме.",
+            "Я спросил, заметил ли мастер трещину, которая появилась на раме."
+          ],
+          "correctIndex": 3,
+          "explanation": "Первая запятая отделяет косвенный вопрос от «я спросил». Вторая отделяет придаточное, характеризующее трещину.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "О. А. Селеменева, «Разбор синтаксических единиц на занятиях по русскому языку», с. 56 · ЕГУ им. И. А. Бунина",
+            "url": "https://elsu.ru/uploads/files/2017-08/1503769267_selemeneva_o.a._-razbor-sintaksicheskih-edinic-na-zanyatiyah-po-russkomu-yazyku.pdf#page=56"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Я спросил, заметил ли мастер трещину, которая появилась на раме. Первая запятая отделяет косвенный вопрос от «я спросил». Вторая отделяет придаточное, характеризующее трещину."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Пунктуация при цепочке зависимостей",
+          "learningObjective": "Распознавать и объяснять синтаксические связи в задании по теме «Пунктуация при цепочке зависимостей».",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        }
+      ]
     }
   ]
 }
