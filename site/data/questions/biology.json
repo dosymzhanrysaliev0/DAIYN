@@ -4589,6 +4589,752 @@
           "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
         }
       ]
+    },
+    {
+      "id": "variant-seven-section-1",
+      "title": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+      "questions": [
+        {
+          "id": "biology-v7-01",
+          "subjectId": "biology",
+          "topicId": "variant-seven-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қаңқаның қай тінінде қан жасушаларының түзілуі жүреді?",
+          "answers": [
+            "Сары сүйек кемігінде",
+            "Қызыл сүйек кемігінде",
+            "Буын шеміршегінде",
+            "Синовиальды қабықта"
+          ],
+          "correctIndex": 1,
+          "explanation": "Эритроциттер, лейкоциттер және тромбоциттер қызыл сүйек кемігіндегі қан түзуші жасушалардан пайда болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Anatomy and Physiology 2e · 6.1 The Functions of the Skeletal System",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-1-the-functions-of-the-skeletal-system"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қызыл сүйек кемігінде. Эритроциттер, лейкоциттер және тромбоциттер қызыл сүйек кемігіндегі қан түзуші жасушалардан пайда болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Қызыл сүйек кемігі",
+          "learningObjective": "«Қызыл сүйек кемігі» тақырыбы бойынша құрылым мен қызметті байланыстырып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v7-02",
+          "subjectId": "biology",
+          "topicId": "variant-seven-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қаңқа бұлшықетінің тарту күшін сүйекке жеткізетін құрылым қалай аталады?",
+          "answers": [
+            "Буын байламы",
+            "Сүйекқап",
+            "Буын қуысы",
+            "Сіңір"
+          ],
+          "correctIndex": 3,
+          "explanation": "Сіңір бұлшықетті сүйекке бекітіп, жиырылу күшін жеткізеді. Буын байламы әдетте екі сүйекті байланыстырады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Anatomy and Physiology 2e · 9.4 Synovial Joints",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Сіңір. Сіңір бұлшықетті сүйекке бекітіп, жиырылу күшін жеткізеді. Буын байламы әдетте екі сүйекті байланыстырады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Сіңірдің қызметі",
+          "learningObjective": "«Сіңірдің қызметі» тақырыбы бойынша құрылым мен қызметті байланыстырып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v7-03",
+          "subjectId": "biology",
+          "topicId": "variant-seven-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жаңа сүйектің органикалық матрицасын түзетін жасушаны таңда.",
+          "answers": [
+            "Остеобласт",
+            "Остеокласт",
+            "Эритроцит",
+            "Миоцит"
+          ],
+          "correctIndex": 0,
+          "explanation": "Остеобласт жаңа сүйек матрицасын бөледі. Остеокласт бұрынғы сүйек тінін ыдыратуға қатысады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Anatomy and Physiology 2e · 6.3 Bone Structure",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Остеобласт. Остеобласт жаңа сүйек матрицасын бөледі. Остеокласт бұрынғы сүйек тінін ыдыратуға қатысады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Сүйек түзетін жасуша",
+          "learningObjective": "«Сүйек түзетін жасуша» тақырыбы бойынша құрылым мен қызметті байланыстырып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v7-04",
+          "subjectId": "biology",
+          "topicId": "variant-seven-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қозғалмалы буындағы синовиальды сұйықтық қозғалыс кезінде қандай қызмет атқарады?",
+          "answers": [
+            "Сүйектердің арасындағы қозғалысты толық тоқтатады.",
+            "Бұлшықеттің қозуын жүйкеге жібереді.",
+            "Буын беттерінің арасындағы үйкелісті азайтады.",
+            "Сүйектердің өсу аймағын қатайтады."
+          ],
+          "correctIndex": 2,
+          "explanation": "Синовиальды сұйықтық буын беттерін майлайды. Соның арқасында буындағы сүйектер бір-біріне қатысты жеңіл қозғалады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Anatomy and Physiology 2e · 9.4 Synovial Joints",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Буын беттерінің арасындағы үйкелісті азайтады. Синовиальды сұйықтық буын беттерін майлайды. Соның арқасында буындағы сүйектер бір-біріне қатысты жеңіл қозғалады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Синовиальды сұйықтық",
+          "learningObjective": "«Синовиальды сұйықтық» тақырыбы бойынша құрылым мен қызметті байланыстырып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v7-05",
+          "subjectId": "biology",
+          "topicId": "variant-seven-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қалыпты ұршық буынында сан сүйегінің домалақ басы жамбас сүйегіндегі ойыққа кіреді. Бұл буын қай түрге жатады?",
+          "answers": [
+            "Блок тәрізді буын",
+            "Айналмалы буын",
+            "Жалпақ буын",
+            "Шар тәрізді буын"
+          ],
+          "correctIndex": 3,
+          "explanation": "Ұршық буыны шар тәрізді. Сан сүйегінің басы ойықта бірнеше ось бойымен қозғала алады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Anatomy and Physiology 2e · 9.4 Synovial Joints",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Шар тәрізді буын. Ұршық буыны шар тәрізді. Сан сүйегінің басы ойықта бірнеше ось бойымен қозғала алады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Шар тәрізді буын",
+          "learningObjective": "«Шар тәрізді буын» тақырыбы бойынша құрылым мен қызметті байланыстырып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v7-06",
+          "subjectId": "biology",
+          "topicId": "variant-seven-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қаңқа бұлшықетінің миофибрилінде бір саркомер қай екі шекараның арасында орналасады?",
+          "answers": [
+            "Көршілес екі Z сызығының арасында",
+            "Көршілес екі M сызығының арасында",
+            "Бір Z сызығы мен ең жақын M сызығының арасында",
+            "Бір A жолағының екі шетінің арасында"
+          ],
+          "correctIndex": 0,
+          "explanation": "Саркомер бір Z сызығынан келесі Z сызығына дейін созылады. Оның ортасында M сызығы орналасады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Anatomy and Physiology 2e · 10.2 Skeletal Muscle",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Көршілес екі Z сызығының арасында. Саркомер бір Z сызығынан келесі Z сызығына дейін созылады. Оның ортасында M сызығы орналасады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Саркомер шекарасы",
+          "learningObjective": "«Саркомер шекарасы» тақырыбы бойынша құрылым мен қызметті байланыстырып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v7-07",
+          "subjectId": "biology",
+          "topicId": "variant-seven-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қаңқа бұлшықетінің саркомерінде жіңішке филаменттің негізгі ақуызы қайсы?",
+          "answers": [
+            "Миозин",
+            "Коллаген",
+            "Актин",
+            "Гемоглобин"
+          ],
+          "correctIndex": 2,
+          "explanation": "Жіңішке филаменттің негізін актин құрайды. Миозин жуан филаменттің негізгі ақуызы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Anatomy and Physiology 2e · 10.2 Skeletal Muscle",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Актин. Жіңішке филаменттің негізін актин құрайды. Миозин жуан филаменттің негізгі ақуызы."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Жіңішке филамент",
+          "learningObjective": "«Жіңішке филамент» тақырыбы бойынша құрылым мен қызметті байланыстырып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v7-08",
+          "subjectId": "biology",
+          "topicId": "variant-seven-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қаңқа бұлшықеті қозғанда бөлінген кальций иондары актиндегі миозин байланысатын орындардың ашылуын бастайды. Кальций тікелей қандай ақуызбен байланысады?",
+          "answers": [
+            "Тропомиозинмен",
+            "Тропонинмен",
+            "Миозинмен",
+            "Титинмен"
+          ],
+          "correctIndex": 1,
+          "explanation": "Кальций тропонинмен байланысқанда тропомиозин ығысады. Сол кезде актиндегі миозин байланысатын орындар ашылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Anatomy and Physiology 2e · 10.3 Muscle Fiber Contraction and Relaxation",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тропонинмен. Кальций тропонинмен байланысқанда тропомиозин ығысады. Сол кезде актиндегі миозин байланысатын орындар ашылады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Кальций және тропонин",
+          "learningObjective": "«Кальций және тропонин» тақырыбы бойынша құрылым мен қызметті байланыстырып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v7-09",
+          "subjectId": "biology",
+          "topicId": "variant-seven-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қаңқа бұлшықетінің бір қозғалтқыш бірлігі неден тұрады?",
+          "answers": [
+            "Бір қозғалтқыш нейрон мен ол жүйкелендіретін барлық бұлшықет талшықтарынан.",
+            "Бір бұлшықет талшығы мен оған жалғасатын барлық сезгіш нейрондардан.",
+            "Бір бұлшықеттің барлық қозғалтқыш нейрондарынан ғана.",
+            "Бір сіңір мен екі буын байламынан."
+          ],
+          "correctIndex": 0,
+          "explanation": "Бір қозғалтқыш нейрон бірнеше талшыққа тармақталып бара алады. Сол нейрон мен оның барлық талшығы бір қозғалтқыш бірлікті құрайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Anatomy and Physiology 2e · 10.4 Nervous System Control of Muscle Tension",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бір қозғалтқыш нейрон мен ол жүйкелендіретін барлық бұлшықет талшықтарынан. Бір қозғалтқыш нейрон бірнеше талшыққа тармақталып бара алады. Сол нейрон мен оның барлық талшығы бір қозғалтқыш бірлікті құрайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Қозғалтқыш бірлік",
+          "learningObjective": "«Қозғалтқыш бірлік» тақырыбы бойынша құрылым мен қызметті байланыстырып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v7-10",
+          "subjectId": "biology",
+          "topicId": "variant-seven-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ұзын сүйектің ортаңғы бөлігінде иілуге төзімді қатты сыртқы қабатты негізінен қай тін түзеді?",
+          "answers": [
+            "Кемік сүйек тіні",
+            "Гиалинді шеміршек",
+            "Май тіні",
+            "Тығыз сүйек тіні"
+          ],
+          "correctIndex": 3,
+          "explanation": "Диафизді тығыз сүйек тінінің қалың сыртқы қабаты қоршайды. Кемік тін трабекулалардан тұрады және ұзын сүйектің ұштарында көбірек болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Anatomy and Physiology 2e · 6.3 Bone Structure",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тығыз сүйек тіні. Диафизді тығыз сүйек тінінің қалың сыртқы қабаты қоршайды. Кемік тін трабекулалардан тұрады және ұзын сүйектің ұштарында көбірек болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Тығыз және кемік сүйек тіні",
+          "learningObjective": "«Тығыз және кемік сүйек тіні» тақырыбы бойынша құрылым мен қызметті байланыстырып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v7-11",
+          "subjectId": "biology",
+          "topicId": "variant-seven-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Шынтақта білекті жазатын негізгі бұлшықет пен оған қарсы әрекет ететін бүккішті таңда.",
+          "answers": [
+            "Екібасты бұлшықет жазады, үшбасты бұлшықет бүгуге қатысады.",
+            "Үшбасты және екібасты бұлшықеттердің екеуі де шынтақты жазады.",
+            "Үшбасты бұлшықет жазады, екібасты бұлшықет бүгуге қатысады.",
+            "Шынтақты жазуды тек иықтың дельта тәрізді бұлшықеті атқарады."
+          ],
+          "correctIndex": 2,
+          "explanation": "Үшбасты бұлшықет шынтақ буынында білекті жазады. Иықтың екібасты бұлшықеті кері бағыттағы бүгу қозғалысына қатысады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Anatomy and Physiology 2e · 11.1 Interactions of Skeletal Muscles, Their Fascicle Arrangement, and Their Lever Systems",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-1-interactions-of-skeletal-muscles-their-fascicle-arrangement-and-their-lever-systems"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Үшбасты бұлшықет жазады, екібасты бұлшықет бүгуге қатысады. Үшбасты бұлшықет шынтақ буынында білекті жазады. Иықтың екібасты бұлшықеті кері бағыттағы бүгу қозғалысына қатысады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Шынтақты жазатын бұлшықет",
+          "learningObjective": "«Шынтақты жазатын бұлшықет» тақырыбы бойынша құрылым мен қызметті байланыстырып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v7-12",
+          "subjectId": "biology",
+          "topicId": "variant-seven-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қолдағы жүк баяу төмен түсірілгенде шынтақ жазылып барады, ал екібасты бұлшықет жүктің түсуін тежеп, белсенді күйде ұзарады. Қай жиырылу түрі жүріп жатыр?",
+          "answers": [
+            "Эксцентрлік жиырылу",
+            "Концентрлік жиырылу",
+            "Изометриялық жиырылу",
+            "Толық босаңсу"
+          ],
+          "correctIndex": 0,
+          "explanation": "Белсенді бұлшықет күш түсіре отырып ұзарса, жиырылу эксцентрлік деп аталады. Концентрлік жиырылуда ол қысқарады, ал изометриялық жиырылуда ұзындығы шамамен тұрақты.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Anatomy and Physiology 2e · 10.4 Nervous System Control of Muscle Tension",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Эксцентрлік жиырылу. Белсенді бұлшықет күш түсіре отырып ұзарса, жиырылу эксцентрлік деп аталады. Концентрлік жиырылуда ол қысқарады, ал изометриялық жиырылуда ұзындығы шамамен тұрақты."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Эксцентрлік жиырылу",
+          "learningObjective": "«Эксцентрлік жиырылу» тақырыбы бойынша құрылым мен қызметті байланыстырып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v7-13",
+          "subjectId": "biology",
+          "topicId": "variant-seven-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Өсіп келе жатқан ұзын сүйекте эпифиз бен диафиз аралығындағы өсу шеміршегі сүйек тінімен толық алмасты. Бұл сүйектің өсуіне қалай әсер етеді?",
+          "answers": [
+            "Сүйек енді тек ұшынан ұзарады.",
+            "Сүйектің ұзындыққа өсуі тоқтайды.",
+            "Сүйектің ұзындыққа өсуі бірден жылдамдайды.",
+            "Сүйек қалыңдығына да, ұзындығына да міндетті түрде өсе алмайды."
+          ],
+          "correctIndex": 1,
+          "explanation": "Эпифиздік өсу шеміршегі ұзындыққа өсуге мүмкіндік береді. Ол толық сүйектенгенде бұл өсу тоқтайды. Сүйектің жуандауы басқа механизммен жүреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Anatomy and Physiology 2e · 6.4 Bone Formation and Development",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-4-bone-formation-and-development"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Сүйектің ұзындыққа өсуі тоқтайды. Эпифиздік өсу шеміршегі ұзындыққа өсуге мүмкіндік береді. Ол толық сүйектенгенде бұл өсу тоқтайды. Сүйектің жуандауы басқа механизммен жүреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Ұзын сүйектің өсу аймағы",
+          "learningObjective": "«Ұзын сүйектің өсу аймағы» тақырыбы бойынша құрылым мен қызметті байланыстырып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v7-14",
+          "subjectId": "biology",
+          "topicId": "variant-seven-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бұлшықеттің белсенді қозғалтқыш бірліктеріне жіберілетін импульстердің жиілігі өзгермеді. Бұлшықет бұдан да күшті тартты. Қай механизм осы өзгерісті түсіндіреді?",
+          "answers": [
+            "Белсенді талшықтардың бір бөлігі ажыратылды.",
+            "Белсенді бірліктерге келген импульстер жиілігі төмендеді.",
+            "Сіңір бұлшықеттен ажырады.",
+            "Қосымша қозғалтқыш бірліктер белсендірілді."
+          ],
+          "correctIndex": 3,
+          "explanation": "Импульс жиілігі бірдей қалса да, қосымша қозғалтқыш бірліктердің талшықтары жиырылғанда олардың күштері қосылып, жалпы тарту күші артады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Anatomy and Physiology 2e · 10.4 Nervous System Control of Muscle Tension",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қосымша қозғалтқыш бірліктер белсендірілді. Импульс жиілігі бірдей қалса да, қосымша қозғалтқыш бірліктердің талшықтары жиырылғанда олардың күштері қосылып, жалпы тарту күші артады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Қозғалтқыш бірліктерді қосу",
+          "learningObjective": "«Қозғалтқыш бірліктерді қосу» тақырыбы бойынша құрылым мен қызметті байланыстырып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v7-15",
+          "subjectId": "biology",
+          "topicId": "variant-seven-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сүйек тінінің минералды бөлігі азайған, ал коллаген талшықтары сақталған деп елестет. Сүйектің материалдық қасиеті қалай өзгереді?",
+          "answers": [
+            "Минерал азайғандықтан қаттылығы артады.",
+            "Иілуі мен қаттылығы өзгермейді.",
+            "Қаттылығы азайып, иілуі оңайырақ болады.",
+            "Коллаген болғандықтан сүйек бірден екі есе қатаяды."
+          ],
+          "correctIndex": 2,
+          "explanation": "Минералдар сүйекке қаттылық береді, ал коллаген иілуге төзімділік пен созылу беріктігіне үлес қосады. Минерал мөлшері азайса, тіннің қаттылығы кемиді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Anatomy and Physiology 2e · 6.3 Bone Structure",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қаттылығы азайып, иілуі оңайырақ болады. Минералдар сүйекке қаттылық береді, ал коллаген иілуге төзімділік пен созылу беріктігіне үлес қосады. Минерал мөлшері азайса, тіннің қаттылығы кемиді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Сүйек матрицасындағы минерал мен коллаген",
+          "learningObjective": "«Сүйек матрицасындағы минерал мен коллаген» тақырыбы бойынша құрылым мен қызметті байланыстырып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v7-16",
+          "subjectId": "biology",
+          "topicId": "variant-seven-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қаңқа бұлшықетінің саркомері қысқарғанда A жолағы мен I жолағының ені қалай өзгереді?",
+          "answers": [
+            "Екі жолақ та бірдей шамада тарылады.",
+            "A жолағы өзгермейді, I жолағы тарылады.",
+            "A жолағы тарылады, I жолағы өзгермейді.",
+            "Екі жолақ та кеңейеді."
+          ],
+          "correctIndex": 1,
+          "explanation": "A жолағы жуан филаменттің толық ұзындығына сәйкес келеді. Филаменттер сырғиды, ұзындығы өзгермейді. Тек жіңішке филаменттер орналасқан I жолағы тарылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Anatomy and Physiology 2e · 10.3 Muscle Fiber Contraction and Relaxation",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "A жолағы өзгермейді, I жолағы тарылады. A жолағы жуан филаменттің толық ұзындығына сәйкес келеді. Филаменттер сырғиды, ұзындығы өзгермейді. Тек жіңішке филаменттер орналасқан I жолағы тарылады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Саркомер жолақтарының өзгеруі",
+          "learningObjective": "«Саркомер жолақтарының өзгеруі» тақырыбы бойынша құрылым мен қызметті байланыстырып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v7-17",
+          "subjectId": "biology",
+          "topicId": "variant-seven-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Шынтақ иінтірегінің үлгісінде жоғары бағытталған бұлшықет күші буыннан 4 см жерде әсер етеді. Салмағы 12 Н білек пен 18 Н жүктің ауырлық күштері төмен бағытталған, олардың әсер ету нүктелері буыннан тиісінше 15 см және 30 см жерде. Күштер білекке перпендикуляр. Білек қозғалмай тұрса, бұлшықет күші неше ньютон?",
+          "answers": [
+            "135 Н",
+            "90 Н",
+            "180 Н",
+            "30 Н"
+          ],
+          "correctIndex": 2,
+          "explanation": "Шынтаққа қатысты екі төмен бағытталған моменттің қосындысы 12·15+18·30=720 Н·см. Тепе-теңдікте бұлшықет моменті де 720 Н·см, демек, күші 720/4=180 Н.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax College Physics 2e · 9.6 Forces and Torques in Muscles and Joints",
+            "url": "https://openstax.org/books/college-physics-2e/pages/9-6-forces-and-torques-in-muscles-and-joints"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "180 Н. Шынтаққа қатысты екі төмен бағытталған моменттің қосындысы 12·15+18·30=720 Н·см. Тепе-теңдікте бұлшықет моменті де 720 Н·см, демек, күші 720/4=180 Н."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Шынтақтағы күш моменттерінің тепе-теңдігі",
+          "learningObjective": "«Шынтақтағы күш моменттерінің тепе-теңдігі» тақырыбы бойынша құрылым мен қызметті байланыстырып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v7-18",
+          "subjectId": "biology",
+          "topicId": "variant-seven-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі идеал иінтіректе жүк тіректен 24 см қашықта. Тарту нүктесі бірінші иінтіректе тіректен 4 см, екіншісінде 8 см жерде. Күштер бастапқы қалыпта иінтірекке перпендикуляр. Тарту нүктелері бірдей шағын қашықтыққа жылжиды. Біріншімен салыстырғанда, екінші иінтіректе жүкті тепе-теңдікте ұстайтын күш пен жүктің орын ауыстыруы қалай өзгереді?",
+          "answers": [
+            "Қажетті күш екі есе азаяды, жүктің орын ауыстыруы да шамамен екі есе азаяды.",
+            "Қажетті күш екі есе азаяды, жүктің орын ауыстыруы шамамен екі есе артады.",
+            "Қажетті күш екі есе артады, жүктің орын ауыстыруы шамамен екі есе азаяды.",
+            "Қажетті күш пен жүктің орын ауыстыруы өзгермейді."
+          ],
+          "correctIndex": 0,
+          "explanation": "Күш иіні екі есе ұлғайғанда сол жүк моментін теңестіруге екі есе аз күш керек. Бірдей шағын тарту орын ауыстыруында бұрылу бұрышы шамамен екі есе кіші, сондықтан жүк те екі есе аз жылжиды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax College Physics 2e · 9.6 Forces and Torques in Muscles and Joints",
+            "url": "https://openstax.org/books/college-physics-2e/pages/9-6-forces-and-torques-in-muscles-and-joints"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қажетті күш екі есе азаяды, жүктің орын ауыстыруы да шамамен екі есе азаяды. Күш иіні екі есе ұлғайғанда сол жүк моментін теңестіруге екі есе аз күш керек. Бірдей шағын тарту орын ауыстыруында бұрылу бұрышы шамамен екі есе кіші, сондықтан жүк те екі есе аз жылжиды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Иінтіректегі күш пен қозғалыс арақатынасы",
+          "learningObjective": "«Иінтіректегі күш пен қозғалыс арақатынасы» тақырыбы бойынша құрылым мен қызметті байланыстырып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v7-19",
+          "subjectId": "biology",
+          "topicId": "variant-seven-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір қаңқа бұлшықет талшығы бір импульстен кейін 80 мс шамасында толық босаңсиды. Екі қайталауда бірдей екі импульс берілді. Біріншіде аралық 40 мс, екіншіде 150 мс. Қай жағдайда екінші жиырылу біріншісінің үстіне қосылады?",
+          "answers": [
+            "Тек 150 мс аралықта",
+            "Екі аралықта да міндетті түрде бірдей қосылады",
+            "Екі жағдайда да қосылмайды",
+            "Тек 40 мс аралықта"
+          ],
+          "correctIndex": 3,
+          "explanation": "40 мс өткенде алғашқы жиырылу әлі аяқталмаған. Екінші жиырылу соның үстіне қосыла алады. 150 мс аралықта талшық бірінші жиырылудан кейін толық босаңсып үлгереді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Anatomy and Physiology 2e · 10.4 Nervous System Control of Muscle Tension",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тек 40 мс аралықта. 40 мс өткенде алғашқы жиырылу әлі аяқталмаған. Екінші жиырылу соның үстіне қосыла алады. 150 мс аралықта талшық бірінші жиырылудан кейін толық босаңсып үлгереді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Жиырылулардың уақыт бойынша қосылуы",
+          "learningObjective": "«Жиырылулардың уақыт бойынша қосылуы» тақырыбы бойынша құрылым мен қызметті байланыстырып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v7-20",
+          "subjectId": "biology",
+          "topicId": "variant-seven-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бірдей қоздырылған екі саркомердің бастапқы ұзындықтары әртүрлі. Біріншісінде актин мен миозиннің айқас көпірше түзуіне тиімді қабаттасу бар. Екіншісі шамадан тыс созылып, филаменттердің қабаттасуы азайған. Қай саркомер көбірек белсенді күш өндіреді және не себепті?",
+          "answers": [
+            "Екіншісі, өйткені филаменттер қабаттаспаса, көпіршелер көбірек түзіледі.",
+            "Біріншісі, өйткені көбірек актин–миозин айқас көпіршелері түзіле алады.",
+            "Екеуі бірдей, өйткені қозу бірдей болса, қабаттасу маңызды емес.",
+            "Екіншісі, өйткені саркомердің бастапқы ұзындығы күшті әрдайым арттырады."
+          ],
+          "correctIndex": 1,
+          "explanation": "Айқас көпіршелер жіңішке және жуан филаменттер қабаттасқан жерде түзіледі. Шамадан тыс созылған саркомерде қабаттасу мен белсенді күш азаяды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Anatomy and Physiology 2e · 10.4 Nervous System Control of Muscle Tension",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Біріншісі, өйткені көбірек актин–миозин айқас көпіршелері түзіле алады. Айқас көпіршелер жіңішке және жуан филаменттер қабаттасқан жерде түзіледі. Шамадан тыс созылған саркомерде қабаттасу мен белсенді күш азаяды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Саркомер ұзындығы және белсенді күш",
+          "learningObjective": "«Саркомер ұзындығы және белсенді күш» тақырыбы бойынша құрылым мен қызметті байланыстырып, жауапты негіздеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        }
+      ]
     }
   ]
 }
