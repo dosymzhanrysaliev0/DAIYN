@@ -984,7 +984,7 @@
       "name": "Биология",
       "icon": "◉",
       "mandatory": false,
-      "questionCount": 143,
+      "questionCount": 163,
       "approvedQuestionCount": 0,
       "file": "./questions/biology.json",
       "topics": [
@@ -1047,6 +1047,11 @@
           "id": "variant-seven-section-1",
           "title": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
           "questionCount": 20
+        },
+        {
+          "id": "variant-eight-section-1",
+          "title": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -1068,7 +1073,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 143
+      "availableQuestionCount": 163
     },
     {
       "id": "chemistry",

@@ -5335,6 +5335,752 @@
           "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
         }
       ]
+    },
+    {
+      "id": "variant-eight-section-1",
+      "title": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+      "questions": [
+        {
+          "id": "biology-v8-01",
+          "subjectId": "biology",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бүйректе түзілген несеп қуыққа қай құрылым арқылы өтеді?",
+          "answers": [
+            "Несеп шығару өзегі арқылы",
+            "Бүйрек артериясы арқылы",
+            "Несепағар арқылы",
+            "Бүйрек венасы арқылы"
+          ],
+          "correctIndex": 2,
+          "explanation": "Әр бүйректен шығатын несепағар несепті қуыққа апарады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NIDDK · The Urinary Tract & How It Works",
+            "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-tract-how-it-works"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Әр бүйректен шығатын несепағар несепті қуыққа апарады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Несептің тасымалдануы",
+          "learningObjective": "Қуыққа келетін несептің жолын анықтау.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v8-02",
+          "subjectId": "biology",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қанды сүзіп, кейін сүзіндінің құрамын өзгертетін бүйректің қызметтік бірлігі қалай аталады?",
+          "answers": [
+            "Нефрон",
+            "Альвеола",
+            "Нейрон",
+            "Остеон"
+          ],
+          "correctIndex": 0,
+          "explanation": "Нефронда шумақша қанды сүзеді, ал түтікше сүзіндінің құрамын өзгертеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NIDDK · Your Kidneys & How They Work",
+            "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Нефронда шумақша қанды сүзеді, ал түтікше сүзіндінің құрамын өзгертеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Нефрон қызметі",
+          "learningObjective": "Бүйректің қызметтік бірлігін тану.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v8-03",
+          "subjectId": "biology",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сұйықтық шумақша қылтамырларынан сүзілді. Ол нефронның қай бөлігіне тікелей жиналады?",
+          "answers": [
+            "Генле ілмегінің қуысына",
+            "Жинағыш түтікшенің қуысына",
+            "Несепағардың қуысына",
+            "Боумен капсуласының қуысына"
+          ],
+          "correctIndex": 3,
+          "explanation": "Боумен капсуласы шумақшаны қоршайды. Сүзінді алдымен капсула қуысына, одан әрі нефрон түтікшесіне өтеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Anatomy and Physiology 2e · 25.4 Microscopic Anatomy of the Kidney",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Боумен капсуласы шумақшаны қоршайды. Сүзінді алдымен капсула қуысына, одан әрі нефрон түтікшесіне өтеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Сүзіндінің жиналуы",
+          "learningObjective": "Шумақша сүзіндісінің алғашқы бағытын анықтау.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v8-04",
+          "subjectId": "biology",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сау бүйректе қайсысы өлшеміне байланысты шумақша сүзгісінен өтпей, қанда қалады?",
+          "answers": [
+            "Су молекуласы",
+            "Эритроцит",
+            "Глюкоза молекуласы",
+            "Натрий ионы"
+          ],
+          "correctIndex": 1,
+          "explanation": "Қан жасушалары сүзгі тосқауылынан өте алмайды. Су мен ұсақ еріген заттар сүзіндіге өте алады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Anatomy and Physiology 2e · 25.4 Microscopic Anatomy of the Kidney",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қан жасушалары сүзгі тосқауылынан өте алмайды. Су мен ұсақ еріген заттар сүзіндіге өте алады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Сүзгі тосқауылы",
+          "learningObjective": "Сау бүйректің сүзгі тосқауылынан өтпейтін бөлшекті ажырату.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v8-05",
+          "subjectId": "biology",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бүйрек түзетін эритропоэтин сүйек кемігінде қандай үдерісті ынталандырады?",
+          "answers": [
+            "Тромбоциттердің ыдырауын",
+            "Нейтрофилдердің фагоцитозын",
+            "Эритроциттердің түзілуін",
+            "В-лимфоциттердің антидене бөлуін"
+          ],
+          "correctIndex": 2,
+          "explanation": "Эритропоэтин сүйек кемігінде қызыл қан жасушаларының түзілуіне ықпал етеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Anatomy and Physiology 2e · 25.4 Microscopic Anatomy of the Kidney",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Эритропоэтин сүйек кемігінде қызыл қан жасушаларының түзілуіне ықпал етеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Эритропоэтин қызметі",
+          "learningObjective": "Бүйрек өндіретін эритропоэтиннің әсерін анықтау.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v8-06",
+          "subjectId": "biology",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қанды шумақша қылтамырларынан алып шығатын тамырды көрсет.",
+          "answers": [
+            "Әкелуші артериола",
+            "Бүйрек артериясы",
+            "Бүйрек венасы",
+            "Әкетуші артериола"
+          ],
+          "correctIndex": 3,
+          "explanation": "Әкелуші артериола қанды шумақшаға жеткізеді, әкетуші артериола оны шумақшадан алып шығады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Anatomy and Physiology 2e · 25.4 Microscopic Anatomy of the Kidney",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Әкелуші артериола қанды шумақшаға жеткізеді, әкетуші артериола оны шумақшадан алып шығады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Шумақшадан қанның шығуы",
+          "learningObjective": "Нефронның қан тамырларын бағыты бойынша ажырату.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v8-07",
+          "subjectId": "biology",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Нефрон түтікшесіндегі сүзіндіден пайдалы заттар қанға қайтты. Бұл үдеріс қалай аталады?",
+          "answers": [
+            "Реабсорбция",
+            "Шумақшалық сүзілу",
+            "Түтікшелік секреция",
+            "Несеп шығару"
+          ],
+          "correctIndex": 0,
+          "explanation": "Реабсорбция кезінде заттар түтікше қуысындағы сүзіндіден қанға қайта өтеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NIDDK · Your Kidneys & How They Work",
+            "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Реабсорбция кезінде заттар түтікше қуысындағы сүзіндіден қанға қайта өтеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Түтікшелік реабсорбция",
+          "learningObjective": "Қажетті заттың сүзіндіден қанға оралуын тану.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v8-08",
+          "subjectId": "biology",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Еріген зат түтікшені қоршаған қаннан нефрон түтікшесінің қуысына тасымалданды. Бұл қай үдеріс?",
+          "answers": [
+            "Түтікшелік реабсорбция",
+            "Түтікшелік секреция",
+            "Шумақшалық сүзілу",
+            "Несептің қуыққа өтуі"
+          ],
+          "correctIndex": 1,
+          "explanation": "Секрецияда зат түтікше қуысына қосылады. Шартта зат Боумен капсуласына емес, тікелей түтікшеге өткен.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Anatomy and Physiology 2e · 25.5 Physiology of Urine Formation",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Секрецияда зат түтікше қуысына қосылады. Шартта зат Боумен капсуласына емес, тікелей түтікшеге өткен."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Түтікшелік секреция",
+          "learningObjective": "Зат қозғалысының бағыты бойынша секрецияны тану.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v8-09",
+          "subjectId": "biology",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Дені сау адамда сүзіндіге өткен глюкоза әдетте нефронның қай бөлімінде қанға қайта сіңеді?",
+          "answers": [
+            "Боумен капсуласының қуысында",
+            "Генле ілмегінің төмендейтін бөлігінде",
+            "Жинағыш түтікшеде",
+            "Проксималды иірім түтікшеде"
+          ],
+          "correctIndex": 3,
+          "explanation": "Қалыпты жағдайда сүзілген глюкоза проксималды иірім түтікшедегі тасымалдаушылар арқылы қайта сіңеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Anatomy and Physiology 2e · 25.6 Tubular Reabsorption",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қалыпты жағдайда сүзілген глюкоза проксималды иірім түтікшедегі тасымалдаушылар арқылы қайта сіңеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Проксималды түтікше",
+          "learningObjective": "Глюкозаның негізгі реабсорбция орнын білу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v8-10",
+          "subjectId": "biology",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қуықтың несеп шығару жүйесіндегі негізгі қызметі қандай?",
+          "answers": [
+            "Алғашқы сүзіндіні қаннан бөлу",
+            "Глюкозаны сүзіндіден қанға қайтару",
+            "Несепті уақытша жинап, сақтау",
+            "Несепті бүйректен өзіне қарай айдау"
+          ],
+          "correctIndex": 2,
+          "explanation": "Қуық несеп шығарылатын сәтке дейін несепті сақтайды. Несеп бүйректе түзіліп, қуыққа несепағар арқылы келеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NIDDK · The Urinary Tract & How It Works",
+            "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-tract-how-it-works"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қуық несеп шығарылатын сәтке дейін несепті сақтайды. Несеп бүйректе түзіліп, қуыққа несепағар арқылы келеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Қуықтың негізгі қызметі",
+          "learningObjective": "Несеп сақтау мен несеп түзу қызметтерін ажырату.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v8-11",
+          "subjectId": "biology",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі бүйректің шумақшалық сүзілу жылдамдығы 110 мл/мин. Осы жылдамдық 30 минут тұрақты болса, қанша алғашқы сүзінді түзіледі?",
+          "answers": [
+            "0,33 л",
+            "3,3 л",
+            "1,1 л",
+            "33 л"
+          ],
+          "correctIndex": 1,
+          "explanation": "110 мл/мин × 30 мин = 3300 мл, яғни 3,3 л алғашқы сүзінді түзіледі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Anatomy and Physiology 2e · 25.5 Physiology of Urine Formation",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "110 мл/мин × 30 мин = 3300 мл, яғни 3,3 л алғашқы сүзінді түзіледі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Сүзу жылдамдығы",
+          "learningObjective": "Уақыт пен сүзу жылдамдығынан сүзінді көлемін есептеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v8-12",
+          "subjectId": "biology",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Генле ілмегінің төмендейтін бөлігіндегі сүзіндіден су осмоспен шығады. Еріген зат мөлшері өзгермесе, сүзіндінің концентрациясы қалай өзгереді?",
+          "answers": [
+            "Артады, өйткені сол мөлшердегі зат азырақ суда қалады",
+            "Кемиді, өйткені су көлемі азаяды",
+            "Өзгермейді, өйткені еріген заттың мөлшері тұрақты",
+            "Артады, өйткені еріген заттың мөлшері су көлемінен тез кемиді"
+          ],
+          "correctIndex": 0,
+          "explanation": "Су азайып, еріген заттың мөлшері сақталғанда оның көлем бірлігіне келетін мөлшері артады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Anatomy and Physiology 2e · 25.6 Tubular Reabsorption",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Су азайып, еріген заттың мөлшері сақталғанда оның көлем бірлігіне келетін мөлшері артады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Генле ілмегінің төмендейтін бөлігі",
+          "learningObjective": "Судың осмоспен шығуынан сүзінді концентрациясының өзгерісін түсіндіру.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v8-13",
+          "subjectId": "biology",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Генле ілмегінің жоғарылайтын қалың бөлігінен NaCl сыртқа тасымалданады, ал су қабырғадан өте алмайды. Сүзіндіге тікелей әсері қандай?",
+          "answers": [
+            "Сүзінді қоюланады",
+            "Сүзіндінің концентрациясы өзгермейді",
+            "Сүзінді сұйылады",
+            "Сүзіндідегі су түгел қайта сіңеді"
+          ],
+          "correctIndex": 2,
+          "explanation": "Су түтікшеде қалады, ал NaCl мөлшері азаяды. Соның әсерінен сүзінді сұйылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Anatomy and Physiology 2e · 25.6 Tubular Reabsorption",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Су түтікшеде қалады, ал NaCl мөлшері азаяды. Соның әсерінен сүзінді сұйылады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Генле ілмегінің жоғарылайтын бөлігі",
+          "learningObjective": "Су өтпейтін қабырға арқылы тұз шығуының салдарын түсіндіру.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v8-14",
+          "subjectId": "biology",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сүзілу жылдамдығы мен басқа шарттар тұрақты. АДГ бөлінуі төмендесе, ақырғы несептің көлемі мен концентрациясы қалай өзгереді?",
+          "answers": [
+            "Көлемі кеміп, концентрациясы артады",
+            "Көлемі мен концентрациясы қатар артады",
+            "Көлемі мен концентрациясы қатар кемиді",
+            "Көлемі артып, концентрациясы төмендейді"
+          ],
+          "correctIndex": 3,
+          "explanation": "АДГ азайғанда жинағыш түтікшеде су арналары азаяды. Су аз қайта сіңеді, сондықтан шыққан несеп көп әрі сұйық болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Anatomy and Physiology 2e · 25.6 Tubular Reabsorption",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "АДГ азайғанда жинағыш түтікшеде су арналары азаяды. Су аз қайта сіңеді, сондықтан шыққан несеп көп әрі сұйық болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Антидиурездік гормон",
+          "learningObjective": "АДГ мөлшерінен несеп құрамының бағытын анықтау.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v8-15",
+          "subjectId": "biology",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Альдостерон деңгейі жоғарылағанда, жинағыш түтікшеде натрийдің қайта сіңуі мен калийдің секрециясы қалай өзгереді?",
+          "answers": [
+            "Екеуі де төмендейді",
+            "Екеуі де артады",
+            "Натрийдің қайта сіңуі артады, калийдің секрециясы төмендейді",
+            "Натрийдің қайта сіңуі төмендейді, калийдің секрециясы артады"
+          ],
+          "correctIndex": 1,
+          "explanation": "Альдостерон натрийдің қанға қайтуын және калийдің түтікше қуысына өтуін күшейтеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Anatomy and Physiology 2e · 25.9 Regulation of Fluid Volume and Composition",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-9-regulation-of-fluid-volume-and-composition"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Альдостерон натрийдің қанға қайтуын және калийдің түтікше қуысына өтуін күшейтеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Альдостерон әсері",
+          "learningObjective": "Альдостеронның натрий мен калий тасымалына әсерін ажырату.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v8-16",
+          "subjectId": "biology",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тәулікте 160 л алғашқы сүзінді түзіліп, 2 л несеп шықты. Осы қарапайым модельде алғашқы сүзіндідегі судың қанша пайызы қайта сіңген?",
+          "answers": [
+            "98,75%",
+            "1,25%",
+            "87,50%",
+            "99,20%"
+          ],
+          "correctIndex": 0,
+          "explanation": "Қайта сіңген көлем 160 − 2 = 158 л. Үлесі 158 ÷ 160 × 100% = 98,75%.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Anatomy and Physiology 2e · 25.5 Physiology of Urine Formation",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қайта сіңген көлем 160 − 2 = 158 л. Үлесі 158 ÷ 160 × 100% = 98,75%."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Сүзіндінің қайта сіңген үлесі",
+          "learningObjective": "Сүзінді мен несеп көлемінен су реабсорбциясының пайызын есептеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v8-17",
+          "subjectId": "biology",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Модельде шумақша қылтамырының сұйықтық қысымы 54 мм сын. бағ. Сүзілуге қарсы Боумен капсуласындағы сұйықтық қысымы 16 мм сын. бағ., ал плазма нәруыздарының осмостық қысымы 26 мм сын. бағ. Қалған әсерлерді ескермегенде тиімді сүзілу қысымы қанша?",
+          "answers": [
+            "28 мм сын. бағ.",
+            "38 мм сын. бағ.",
+            "64 мм сын. бағ.",
+            "12 мм сын. бағ."
+          ],
+          "correctIndex": 3,
+          "explanation": "Шумақшадағы сұйықтық қысымы сүзілуді алға жылжытады. Екі қарсы қысым шегеріледі: 54 − 16 − 26 = 12 мм сын. бағ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Anatomy and Physiology 2e · 25.5 Physiology of Urine Formation",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Шумақшадағы сұйықтық қысымы сүзілуді алға жылжытады. Екі қарсы қысым шегеріледі: 54 − 16 − 26 = 12 мм сын. бағ."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Тиімді сүзілу қысымы",
+          "learningObjective": "Шумақшадағы қысымдардың бағытын қолданып, тиімді қысымды есептеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v8-18",
+          "subjectId": "biology",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Шартты модельде X затының плазмадағы концентрациясы 0,5 мг/мл, ал сүзілу жылдамдығы 100 мл/мин. Зат еркін сүзіледі. Түтікше минутына оның 18 мг-ын қанға қайтарып, тағы 4 мг-ын қаннан қуысқа бөледі. Несеппен минутына қанша X заты шығады?",
+          "answers": [
+            "28 мг/мин",
+            "36 мг/мин",
+            "46 мг/мин",
+            "72 мг/мин"
+          ],
+          "correctIndex": 1,
+          "explanation": "Сүзілген X мөлшері 0,5 × 100 = 50 мг/мин. Қанға қайта өткен 18 мг/мин шегеріледі, ал түтікшеге бөлінген 4 мг/мин қосылады. Несеппен 36 мг/мин шығады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Biology LibreTexts · 19.7 Excretion, Clearance, and Renal Handling",
+            "url": "https://bio.libretexts.org/Workbench/Human_Physiology:_A_Students_Open_Path_to_Understanding_the_Body/19:_Renal_Physiology/19.07:_Excretion_Clearance_and_Renal_Handling"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Сүзілген X мөлшері 0,5 × 100 = 50 мг/мин. Қанға қайта өткен 18 мг/мин шегеріледі, ал түтікшеге бөлінген 4 мг/мин қосылады. Несеппен 36 мг/мин шығады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Нефрондағы зат мөлшерінің балансы",
+          "learningObjective": "Сүзілген жүктемені есептеп, реабсорбция мен секрецияны ескеріп шығарылған зат мөлшерін анықтау.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v8-19",
+          "subjectId": "biology",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бүйрекке минутына 1000 мл қан келеді. Оның 40%-ын қан жасушалары алып жатыр. Минутына 120 мл алғашқы сүзінді түзілсе, бүйрекке келген плазманың қандай үлесі сүзіледі?",
+          "answers": [
+            "20%",
+            "12%",
+            "30%",
+            "60%"
+          ],
+          "correctIndex": 0,
+          "explanation": "Қан ағынының 60%-ы плазмаға тиесілі, яғни 600 мл/мин. Оның 120 мл/мин бөлігі сүзіледі. 120 ÷ 600 × 100% = 20%.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Anatomy and Physiology 2e · 25.5 Physiology of Urine Formation",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қан ағынының 60%-ы плазмаға тиесілі, яғни 600 мл/мин. Оның 120 мл/мин бөлігі сүзіледі. 120 ÷ 600 × 100% = 20%."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Шумақшалық сүзілу үлесі",
+          "learningObjective": "Гематокрит пен қан ағынынан плазма ағынын және сүзілу үлесін шығару.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v8-20",
+          "subjectId": "biology",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Шартты тәжірибеде екі жинағыш түтікшеге де АДГ әсер етіп, екеуінде бірдей су арналары пайда болды. X түтікшесінің сыртындағы сұйықтық ішіндегі сұйықтықтан қою, ал Y түтікшесінің екі жағында осмостық концентрация тең. Нетто су ағыны қай түтікшеде сыртқа бағытталады?",
+          "answers": [
+            "Тек Y түтікшесінде",
+            "X және Y түтікшелерінде бірдей",
+            "Тек X түтікшесінде",
+            "Екеуінде де нетто су ағыны жоқ"
+          ],
+          "correctIndex": 2,
+          "explanation": "Су арналары өткізгіштік береді. Осмостық концентрациясы сыртында жоғары X түтікшесінде су сыртқа көбірек өтеді. Y түтікшесінде осмостық айырма болмағандықтан, нетто ағын болмайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Anatomy and Physiology 2e · 25.6 Tubular Reabsorption",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Су арналары өткізгіштік береді. Осмостық концентрациясы сыртында жоғары X түтікшесінде су сыртқа көбірек өтеді. Y түтікшесінде осмостық айырма болмағандықтан, нетто ағын болмайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Жинағыш түтікше және осмостық градиент",
+          "learningObjective": "Суға өткізгіштік пен осмостық градиентті бірге қолданып су ағынын түсіндіру.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        }
+      ]
     }
   ]
 }
