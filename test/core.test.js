@@ -253,7 +253,8 @@ test("all manifest question banks validate and preserve their real review status
     assert.equal(subject.questionCount, questions.length);
     assert.equal(subject.approvedQuestionCount, 0);
     const checkedVariants = getPracticeVariantCounts(bank, { includeDevelopmentContent: true });
-    assert.deepEqual(checkedVariants.filter((variant) => variant.ready).map((variant) => variant.variant), [1, 2, 3, 4, 5, 6, 7], subject.id);
+    const expectedVariants = subject.id === "math-literacy" ? [1, 2, 3, 4, 5, 6, 7, 8] : [1, 2, 3, 4, 5, 6, 7];
+    assert.deepEqual(checkedVariants.filter((variant) => variant.ready).map((variant) => variant.variant), expectedVariants, subject.id);
     for (const question of questions) {
       assert.deepEqual(validateQuestion(question, subject.id, new Set(subject.topics.map((topic) => topic.id))), []);
       assert.ok(["draft", "auto-validated", "source-verified", "reviewed", "approved", "rejected"].includes(question.reviewStatus));
@@ -264,9 +265,9 @@ test("all manifest question banks validate and preserve their real review status
       }
     }
   }
-  assert.equal(count, 2290);
+  assert.equal(count, 2310);
   assert.equal(drafts, 50);
-  assert.equal(sourceVerified, 2240);
+  assert.equal(sourceVerified, 2260);
   const mathQuestions = mathBank.topics.flatMap((topic) => topic.questions);
   const bySubtopic = (name) => mathQuestions.filter((question) => question.subtopic === name && question.reviewStatus === "source-verified");
   assert.ok(bySubtopic("Деректер ауқымы").every((question) => question.topicId === "data-analysis"));
@@ -283,7 +284,7 @@ test("all manifest question banks validate and preserve their real review status
     }
   }
   const variants = getPracticeVariantCounts(mathBank, { includeDevelopmentContent: true });
-  assert.deepEqual(variants.map((variant) => variant.ready), Array(7).fill(true).concat(Array(3).fill(false)));
+  assert.deepEqual(variants.map((variant) => variant.ready), Array(8).fill(true).concat(Array(2).fill(false)));
   for (const variant of variants.filter((entry) => entry.ready)) {
     const prepared = preparePracticeQuestions({ id: "math-literacy", name: "Математикалық сауаттылық" }, mathBank, 20, () => 0.31, { includeDevelopmentContent: true, variant: variant.variant });
     assert.equal(prepared.length, 20);

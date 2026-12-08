@@ -5386,6 +5386,770 @@
           "officialSection": "Кеңістік пен форма"
         }
       ]
+    },
+    {
+      "id": "variant-eight-section-1",
+      "title": "Сандық талқылау",
+      "questions": [
+        {
+          "id": "math-literacy-v8-01",
+          "subjectId": "math-literacy",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Спорт алаңын өлшегенде оның ұзындығы 17,46 м шықты. Осы мәнді ондық үлеске дейін дөңгелектегенде не шығады?",
+          "answers": [
+            "17,4 м",
+            "17,46 м",
+            "17,5 м",
+            "18,0 м"
+          ],
+          "correctIndex": 2,
+          "explanation": "Жүздік үлестегі 6 цифры 5-тен кем емес. Сондықтан ондық үлестегі цифр 4-тен 5-ке өзгереді. Нәтиже 17,5 м.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Prealgebra 2e, 5-тарау. Ондық бөлшектер",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жүздік үлестегі 6 цифры 5-тен кем емес. Сондықтан ондық үлестегі цифр 4-тен 5-ке өзгереді. Нәтиже 17,5 м."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Ондық үлеске дөңгелектеу",
+          "learningObjective": "Өлшемді ондық үлеске дейін дөңгелектеу.",
+          "officialSection": "Сандық талқылау"
+        },
+        {
+          "id": "math-literacy-v8-02",
+          "subjectId": "math-literacy",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Төрт бірдей сүзгі арқылы бірдей көлемде су өткізілді. Әр сүзгіде қалған тұнбаның массасы өлшенді. Қай өлшем ең аз?",
+          "answers": [
+            "0,085 г",
+            "0,78 г",
+            "0,805 г",
+            "0,8 г"
+          ],
+          "correctIndex": 0,
+          "explanation": "Бәрін мыңдық үлеске келтірсек, 0,085 < 0,780 < 0,800 < 0,805.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Prealgebra 2e, 5-тарау. Ондық бөлшектер",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бәрін мыңдық үлеске келтірсек, 0,085 < 0,780 < 0,800 < 0,805."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Ондық бөлшектерді салыстыру",
+          "learningObjective": "Жүздік пен мыңдық үлестерді салыстыру.",
+          "officialSection": "Сандық талқылау"
+        },
+        {
+          "id": "math-literacy-v8-03",
+          "subjectId": "math-literacy",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Дыбысжазбаны бастапқы ойнату жылдамдығының 125%-ымен тыңдады. Жаңа жылдамдықтың бастапқы жылдамдыққа қатынасы қандай?",
+          "answers": [
+            "1/4",
+            "4/5",
+            "3/2",
+            "5/4"
+          ],
+          "correctIndex": 3,
+          "explanation": "125% = 125/100 = 5/4. 100% бастапқы жылдамдықтың өзіне тең.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Prealgebra 2e, 6-тарау. Пайыз және пропорция",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/6-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "125% = 125/100 = 5/4. 100% бастапқы жылдамдықтың өзіне тең."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Бір бүтіннен асатын пайыз",
+          "learningObjective": "100%-дан үлкен пайызды бөлшекке айналдыру.",
+          "officialSection": "Сандық талқылау"
+        },
+        {
+          "id": "math-literacy-v8-04",
+          "subjectId": "math-literacy",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Терезенің ені жүздік үлеске дейін жазылған. Оны ондық үлеске дейін дөңгелектегенде 1,6 м шықты. Қай мән бастапқы өлшем бола алады?",
+          "answers": [
+            "1,54 м",
+            "1,55 м",
+            "1,65 м",
+            "1,69 м"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ондық үлеске дөңгелектегенде 1,55 м мәні 1,6 м-ге айналады. 1,54 м → 1,5 м, ал 1,65 м мен 1,69 м → 1,7 м.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Prealgebra 2e, 5-тарау. Ондық бөлшектер",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/5-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ондық үлеске дөңгелектегенде 1,55 м мәні 1,6 м-ге айналады. 1,54 м → 1,5 м, ал 1,65 м мен 1,69 м → 1,7 м."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Кері дөңгелектеу",
+          "learningObjective": "Дөңгелектелген санның мүмкін болатын шегін табу.",
+          "officialSection": "Сандық талқылау"
+        },
+        {
+          "id": "math-literacy-v8-05",
+          "subjectId": "math-literacy",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Зертханада 30%-дық және 10%-дық ерітіндіден 4 л 15%-дық ерітінді дайындайды. Пайыздар көлемдік үлесті білдіреді, араластырғанда көлемдер қосылады. 30%-дық ерітіндіден қанша алу керек?",
+          "answers": [
+            "0,6 л",
+            "1,5 л",
+            "1 л",
+            "3 л"
+          ],
+          "correctIndex": 2,
+          "explanation": "30%-дық ерітінді x л болса, екіншісі 4 − x л. Еріген зат бойынша 0,30x + 0,10(4 − x) = 0,15 × 4. Сонда 0,20x = 0,20, яғни x = 1 л.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Elementary Algebra 2e, 5.5. Қоспа концентрациясы",
+            "url": "https://openstax.org/books/elementary-algebra-2e/pages/5-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "30%-дық ерітінді x л болса, екіншісі 4 − x л. Еріген зат бойынша 0,30x + 0,10(4 − x) = 0,15 × 4. Сонда 0,20x = 0,20, яғни x = 1 л."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Қоспаның пайыздық құрамы",
+          "learningObjective": "Еріген заттың үлесі арқылы екі ерітінді көлемін табу.",
+          "officialSection": "Сандық талқылау"
+        }
+      ]
+    },
+    {
+      "id": "variant-eight-section-2",
+      "title": "Анықсыздық",
+      "questions": [
+        {
+          "id": "math-literacy-v8-06",
+          "subjectId": "math-literacy",
+          "topicId": "variant-eight-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қағаз ұшақты 40 рет ұшырғанда, ол 14 рет белгіленген сызықтан асты. Осы сынақтарда сызықтан асудың салыстырмалы жиілігі неше пайыз?",
+          "answers": [
+            "30%",
+            "40%",
+            "65%",
+            "35%"
+          ],
+          "correctIndex": 3,
+          "explanation": "Сызықтан асқан 14 ұшуды барлық 40 ұшуға бөлеміз. 14/40 = 0,35 = 35%.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Contemporary Mathematics, 7.5 және 7.9. Ықтималдық",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/7-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Сызықтан асқан 14 ұшуды барлық 40 ұшуға бөлеміз. 14/40 = 0,35 = 35%."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Салыстырмалы жиілік",
+          "learningObjective": "Бақылау бойынша оқиғаның үлесін есептеу.",
+          "officialSection": "Анықсыздық"
+        },
+        {
+          "id": "math-literacy-v8-07",
+          "subjectId": "math-literacy",
+          "topicId": "variant-eight-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Алты қырына 1-ден 6-ға дейінгі сандар жазылған текшені бір рет лақтырды. Үстіңгі бетінде 8 саны шығу ықтималдығы қандай?",
+          "answers": [
+            "0",
+            "1/8",
+            "1/6",
+            "1"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ешбір қырында 8 саны жазылмаған. Оқиға мүмкін емес, сондықтан ықтималдығы 0.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Contemporary Mathematics, 7.5 және 7.9. Ықтималдық",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/7-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ешбір қырында 8 саны жазылмаған. Оқиға мүмкін емес, сондықтан ықтималдығы 0."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Мүмкін емес оқиға",
+          "learningObjective": "Нәтижелер жиынына кірмейтін оқиғаның ықтималдығын тану.",
+          "officialSection": "Анықсыздық"
+        },
+        {
+          "id": "math-literacy-v8-08",
+          "subjectId": "math-literacy",
+          "topicId": "variant-eight-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Мектеп бүкіл 10-сынып оқушыларының асхана туралы пікірін білгісі келеді. Мектепте төрт 10-сынып бар. Қай іріктеу төрт сыныптың да пікірін қамтиды?",
+          "answers": [
+            "Тек 10А сыныбынан кездейсоқ таңдау",
+            "Әр 10-сыныптан бірнеше оқушыны кездейсоқ таңдау",
+            "Асханада отырған алғашқы он оқушыны таңдау",
+            "Тек сынып жетекшілерінен сұрау"
+          ],
+          "correctIndex": 1,
+          "explanation": "Әр сыныптан бөлек кездейсоқ іріктеу жүргізілсе, сауалнамаға төрт сыныптың әрқайсысынан оқушы қатысады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Contemporary Mathematics, 8.1. Дерек жинау",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/8-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Әр сыныптан бөлек кездейсоқ іріктеу жүргізілсе, сауалнамаға төрт сыныптың әрқайсысынан оқушы қатысады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Іріктеу тобының өкілдігі",
+          "learningObjective": "Мақсатты топтың әр бөлігінен оқушы таңдауды тану.",
+          "officialSection": "Анықсыздық"
+        },
+        {
+          "id": "math-literacy-v8-09",
+          "subjectId": "math-literacy",
+          "topicId": "variant-eight-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бірінші сұрыптау желісіндегі 30 бұйымның 18-і, ал екіншісіндегі 40 бұйымның 20-сы қосымша өңдеуге жіберілді. Бірінші желідегі үлес екіншісінен неше пайыздық тармаққа жоғары?",
+          "answers": [
+            "2 пайыздық тармақ",
+            "5 пайыздық тармақ",
+            "10 пайыздық тармақ",
+            "20 пайыздық тармақ"
+          ],
+          "correctIndex": 2,
+          "explanation": "Бірінші желіде 18/30 = 60%, екінші желіде 20/40 = 50%. Айырмасы 10 пайыздық тармақ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Contemporary Mathematics, 7.5 және 7.9. Ықтималдық",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/7-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бірінші желіде 18/30 = 60%, екінші желіде 20/40 = 50%. Айырмасы 10 пайыздық тармақ."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Жиіліктерді ортақ өлшеммен салыстыру",
+          "learningObjective": "Көлемдері әртүрлі екі топтағы үлестер айырмасын табу.",
+          "officialSection": "Анықсыздық"
+        },
+        {
+          "id": "math-literacy-v8-10",
+          "subjectId": "math-literacy",
+          "topicId": "variant-eight-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бірінші бумадағы 5 суреттің 3-еуі тау көрінісі, екінші бумадағы 7 суреттің 4-еуі көл көрінісі. Әр бумадан бір сурет бөлек кездейсоқ таңдалады. Біріншіден тау, екіншіден көл шығу ықтималдығы қандай?",
+          "answers": [
+            "7/12",
+            "12/35",
+            "7/35",
+            "12/24"
+          ],
+          "correctIndex": 1,
+          "explanation": "Таңдаулар тәуелсіз. Қолайлы нәтиженің ықтималдығы (3/5) × (4/7) = 12/35.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Contemporary Mathematics, 7.5 және 7.9. Ықтималдық",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/7-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Таңдаулар тәуелсіз. Қолайлы нәтиженің ықтималдығы (3/5) × (4/7) = 12/35."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Тәуелсіз екі таңдаудың ықтималдығы",
+          "learningObjective": "Екі бөлек жиындағы қолайлы таңдаулардың қатар болу ықтималдығын есептеу.",
+          "officialSection": "Анықсыздық"
+        }
+      ]
+    },
+    {
+      "id": "variant-eight-section-3",
+      "title": "Өзгерістер мен тәуелділіктер",
+      "questions": [
+        {
+          "id": "math-literacy-v8-11",
+          "subjectId": "math-literacy",
+          "topicId": "variant-eight-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Галереяда 90 билет бар. Алғашқы жеті күн бойы күн сайын 12 билет сатылады. Осы аралықта d күннен кейін қалған билет саны қандай өрнекпен беріледі?",
+          "answers": [
+            "12d",
+            "90 + 12d",
+            "90d − 12",
+            "90 − 12d"
+          ],
+          "correctIndex": 3,
+          "explanation": "d күнде 12d билет сатылады. Қалған билетті табу үшін осы санды бастапқы 90-нан азайтамыз.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Elementary Algebra 2e, 2-тарау. Шарттан теңдеу құру",
+            "url": "https://openstax.org/books/elementary-algebra-2e/pages/2-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "d күнде 12d билет сатылады. Қалған билетті табу үшін осы санды бастапқы 90-нан азайтамыз."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Қалған шаманың өрнегі",
+          "learningObjective": "Күн сайын жұмсалатын тұрақты мөлшерді өрнектеу.",
+          "officialSection": "Өзгерістер мен тәуелділіктер"
+        },
+        {
+          "id": "math-literacy-v8-12",
+          "subjectId": "math-literacy",
+          "topicId": "variant-eight-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жұптағы алғашқы сан дорбалар санын, екінші сан сол дорбалардағы шайдың жалпы массасын граммен білдіреді. Қай жұптар тізбегінде бір дорбадағы шайдың массасы тұрақты?",
+          "answers": [
+            "(1, 60), (2, 120), (4, 240)",
+            "(1, 60), (2, 130), (4, 240)",
+            "(1, 60), (2, 100), (4, 200)",
+            "(1, 60), (2, 120), (4, 180)"
+          ],
+          "correctIndex": 0,
+          "explanation": "60/1 = 120/2 = 240/4 = 60. Осы тізбектегі әр жұп үшін бір дорбаға 60 г сәйкес келеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Prealgebra 2e, 6-тарау. Пайыз және пропорция",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/6-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "60/1 = 120/2 = 240/4 = 60. Осы тізбектегі әр жұп үшін бір дорбаға 60 г сәйкес келеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Кестедегі тура пропорция",
+          "learningObjective": "Шамалардың қатынасы тұрақты болатын жұптар тізбегін табу.",
+          "officialSection": "Өзгерістер мен тәуелділіктер"
+        },
+        {
+          "id": "math-literacy-v8-13",
+          "subjectId": "math-literacy",
+          "topicId": "variant-eight-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Мұз айдынында алғашқы 20 минут үшін 900 ₸ алынады. Одан кейін толық немесе басталған әр 10 минут үшін 200 ₸ қосылады. 57 минут сырғанаған адам қанша төлейді?",
+          "answers": [
+            "1 500 ₸",
+            "1 640 ₸",
+            "1 700 ₸",
+            "2 100 ₸"
+          ],
+          "correctIndex": 2,
+          "explanation": "Алғашқы 20 минуттан кейін 37 минут қалады. Бұл үш толық және бір басталған он минуттық аралық. Төлем 900 + 4 × 200 = 1 700 ₸.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Elementary Algebra 2e, 2-тарау. Шарттан теңдеу құру",
+            "url": "https://openstax.org/books/elementary-algebra-2e/pages/2-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Алғашқы 20 минуттан кейін 37 минут қалады. Бұл үш толық және бір басталған он минуттық аралық. Төлем 900 + 4 × 200 = 1 700 ₸."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Сатылы тариф",
+          "learningObjective": "Екі тарифтік аралық үшін шығынды бөлек есептеу.",
+          "officialSection": "Өзгерістер мен тәуелділіктер"
+        },
+        {
+          "id": "math-literacy-v8-14",
+          "subjectId": "math-literacy",
+          "topicId": "variant-eight-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бос ыдысқа алғашқы 10 минутта минутына 4 л су құйылады. Одан кейін құю жылдамдығы минутына 6 л болады. Ыдыста 94 л су жиналғанша қанша уақыт өтеді?",
+          "answers": [
+            "15 минут",
+            "16 минут",
+            "24 минут",
+            "19 минут"
+          ],
+          "correctIndex": 3,
+          "explanation": "Алғашқы 10 минутта 40 л жиналады. Қалған 54 л үшін 54 ÷ 6 = 9 минут қажет. Жалпы уақыт 10 + 9 = 19 минут.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Elementary Algebra 2e, 2-тарау. Шарттан теңдеу құру",
+            "url": "https://openstax.org/books/elementary-algebra-2e/pages/2-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Алғашқы 10 минутта 40 л жиналады. Қалған 54 л үшін 54 ÷ 6 = 9 минут қажет. Жалпы уақыт 10 + 9 = 19 минут."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Екі кезеңді толу",
+          "learningObjective": "Шаманың өсу қарқыны өзгерген кездегі жалпы уақытты табу.",
+          "officialSection": "Өзгерістер мен тәуелділіктер"
+        },
+        {
+          "id": "math-literacy-v8-15",
+          "subjectId": "math-literacy",
+          "topicId": "variant-eight-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жол бойындағы екі ауылдың арасы 28 км. Бірінші велосипедші өз ауылынан екіншісіне қарай 12 км/сағ жылдамдықпен шығады. 30 минуттан кейін 15 минут демалып, сол жылдамдықпен жүруін жалғастырады. Екіншісі өз ауылынан 15 минут кеш шығып, оған қарсы 16 км/сағ жылдамдықпен тоқтамай жүреді. Бірінші велосипедші шыққаннан кейін қанша уақыттан соң екеуі кездеседі?",
+          "answers": [
+            "75 минут",
+            "60 минут",
+            "90 минут",
+            "105 минут"
+          ],
+          "correctIndex": 0,
+          "explanation": "45 минутта бірінші велосипедші 6 км, екіншісі 8 км жүреді. Қалған аралық 28 − 6 − 8 = 14 км. Олар енді сағатына 28 км-ге жақындайды, сондықтан тағы 30 минутта, барлығы 75 минуттан кейін кездеседі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Elementary Algebra 2e, 3.5. Бірқалыпты қозғалыс",
+            "url": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "45 минутта бірінші велосипедші 6 км, екіншісі 8 км жүреді. Қалған аралық 28 − 6 − 8 = 14 км. Олар енді сағатына 28 км-ге жақындайды, сондықтан тағы 30 минутта, барлығы 75 минуттан кейін кездеседі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Үзілісі бар қарсы қозғалыс",
+          "learningObjective": "Әр кезеңдегі жолды қосып, кездесу уақытын табу.",
+          "officialSection": "Өзгерістер мен тәуелділіктер"
+        }
+      ]
+    },
+    {
+      "id": "variant-eight-section-4",
+      "title": "Кеңістік пен форма",
+      "questions": [
+        {
+          "id": "math-literacy-v8-16",
+          "subjectId": "math-literacy",
+          "topicId": "variant-eight-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Параллелограмм пішінді панноның табаны 11 дм, сол табанға түсірілген биіктігі 4 дм, ал көлбеу қабырғасы 5 дм. Панноның ауданы қанша?",
+          "answers": [
+            "22 дм²",
+            "44 дм²",
+            "55 дм²",
+            "32 дм²"
+          ],
+          "correctIndex": 1,
+          "explanation": "Аудан табан мен оған түсірілген биіктіктің көбейтіндісіне тең. 11 × 4 = 44 дм².",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Prealgebra 2e, C қосымшасы. Геометриялық формулалар",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/c-geometric-formulas"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Аудан табан мен оған түсірілген биіктіктің көбейтіндісіне тең. 11 × 4 = 44 дм²."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Параллелограммның ауданы",
+          "learningObjective": "Көлбеу қабырғадан табанға түсірілген биіктікті ажырату.",
+          "officialSection": "Кеңістік пен форма"
+        },
+        {
+          "id": "math-literacy-v8-17",
+          "subjectId": "math-literacy",
+          "topicId": "variant-eight-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Дұрыс алтыбұрыш пішініндегі қағазды екі бөлігі дәл беттесетіндей бүктейді. Қанша түрлі түзу бойымен осылай бүктеуге болады?",
+          "answers": [
+            "3",
+            "4",
+            "6",
+            "12"
+          ],
+          "correctIndex": 2,
+          "explanation": "Қарама-қарсы төбелерді қосатын 3 түзу және қарама-қарсы қабырғалардың орталарын қосатын тағы 3 түзу бар. Барлығы 6 симметрия осі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Math Is Fun, Regular Polygons. Алтыбұрыштың симметрия осьтері",
+            "url": "https://www.mathsisfun.com/geometry/symmetry-line-plane-shapes.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қарама-қарсы төбелерді қосатын 3 түзу және қарама-қарсы қабырғалардың орталарын қосатын тағы 3 түзу бар. Барлығы 6 симметрия осі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Дұрыс көпбұрыштың симметриясы",
+          "learningObjective": "Дұрыс алтыбұрыштың симметрия осьтерін санау.",
+          "officialSection": "Кеңістік пен форма"
+        },
+        {
+          "id": "math-literacy-v8-18",
+          "subjectId": "math-literacy",
+          "topicId": "variant-eight-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Шағын суреттегі тік төртбұрыштың ауданы 24 см². Баспа кезінде оның ені мен ұзындығының әрқайсысы 1,5 есе үлкейді. Басылған тік төртбұрыштың ауданы қанша?",
+          "answers": [
+            "54 см²",
+            "36 см²",
+            "48 см²",
+            "60 см²"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ұзындық та, ен де 1,5-ке көбейгендіктен, аудан 1,5 × 1,5 = 2,25 есе артады. 24 × 2,25 = 54 см².",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Contemporary Mathematics, 10.3. Ұқсастық және масштаб",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/10-3-triangles"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ұзындық та, ен де 1,5-ке көбейгендіктен, аудан 1,5 × 1,5 = 2,25 есе артады. 24 × 2,25 = 54 см²."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Сызықтық және аудандық масштаб",
+          "learningObjective": "Ұқсас фигура ауданының масштаб квадратымен өзгеретінін қолдану.",
+          "officialSection": "Кеңістік пен форма"
+        },
+        {
+          "id": "math-literacy-v8-19",
+          "subjectId": "math-literacy",
+          "topicId": "variant-eight-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Биіктігі 12 см, диаметрі 18 см цилиндр құтының бүйір бетін жапсырмамен толық қаптайды. Түбі мен қақпағы қапталмайды, жапсар қабаттаспайды. Жапсырма ауданы қанша?",
+          "answers": [
+            "108π см²",
+            "216π см²",
+            "297π см²",
+            "378π см²"
+          ],
+          "correctIndex": 1,
+          "explanation": "Жапсырманың бір өлшемі табан шеңберінің ұзындығына, екіншісі құтының биіктігіне тең. Аудан π × 18 × 12 = 216π см².",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Prealgebra 2e, C қосымшасы. Геометриялық формулалар",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/c-geometric-formulas"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жапсырманың бір өлшемі табан шеңберінің ұзындығына, екіншісі құтының биіктігіне тең. Аудан π × 18 × 12 = 216π см²."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Цилиндрдің бүйір беті",
+          "learningObjective": "Цилиндрдің жазбасындағы тіктөртбұрыш ауданын анықтау.",
+          "officialSection": "Кеңістік пен форма"
+        },
+        {
+          "id": "math-literacy-v8-20",
+          "subjectId": "math-literacy",
+          "topicId": "variant-eight-section-4",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қақпақсыз тікбұрышты қораптың сыртқы табаны 24 см × 18 см, ал биіктігі 10 см. Сыртқы табанды қаптау 1 см² үшін 3 ₸, ал төрт сыртқы бүйір қабырғаны қаптау 1 см² үшін 2 ₸ тұрады. Жалпы төлем қанша?",
+          "answers": [
+            "2 544 ₸",
+            "2 136 ₸",
+            "3 408 ₸",
+            "2 976 ₸"
+          ],
+          "correctIndex": 3,
+          "explanation": "Табанның ауданы 24 × 18 = 432 см². Төрт қабырғаның ауданы 2 × 24 × 10 + 2 × 18 × 10 = 840 см². Жалпы төлем 432 × 3 + 840 × 2 = 2 976 ₸.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Prealgebra 2e, C қосымшасы. Геометриялық формулалар",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/c-geometric-formulas"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Табанның ауданы 24 × 18 = 432 см². Төрт қабырғаның ауданы 2 × 24 × 10 + 2 × 18 × 10 = 840 см². Жалпы төлем 432 × 3 + 840 × 2 = 2 976 ₸."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Қақпақсыз қораптың беттерін қаптау",
+          "learningObjective": "Табан мен бүйірлер әртүрлі бағаланғанда шығынды есептеу.",
+          "officialSection": "Кеңістік пен форма"
+        }
+      ]
     }
   ]
 }
