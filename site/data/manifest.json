@@ -767,7 +767,7 @@
       "name": "Информатика",
       "icon": "01",
       "mandatory": false,
-      "questionCount": 143,
+      "questionCount": 163,
       "approvedQuestionCount": 0,
       "file": "./questions/informatics.json",
       "topics": [
@@ -825,6 +825,16 @@
           "id": "variant-seven-section-3",
           "title": "Компьютерлік ойлау",
           "questionCount": 20
+        },
+        {
+          "id": "variant-eight-section-1",
+          "title": "Компьютерлік жүйелер",
+          "questionCount": 11
+        },
+        {
+          "id": "variant-eight-section-4",
+          "title": "Аппараттық және программалық қамтамасыз ету",
+          "questionCount": 9
         }
       ],
       "approvedBreakdown": {
@@ -846,7 +856,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 143
+      "availableQuestionCount": 163
     },
     {
       "id": "geography",

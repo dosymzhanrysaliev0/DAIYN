@@ -5329,6 +5329,758 @@
           "officialSection": "Компьютерлік ойлау"
         }
       ]
+    },
+    {
+      "id": "variant-eight-section-1",
+      "title": "Компьютерлік жүйелер",
+      "questions": [
+        {
+          "id": "informatics-v8-01",
+          "subjectId": "informatics",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Процессор, жедел жад және ішкі жинақтауыштың өзара байланысуына компьютердің қай бөлігі негіз болады?",
+          "answers": [
+            "Қуат көзі",
+            "Аналық тақша",
+            "Салқындатқыш",
+            "Монитор"
+          ],
+          "correctIndex": 1,
+          "explanation": "Аналық тақша — орталық процессор, жад және басқа ішкі құрылғылар қосылатын негізгі тақша.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "IBM, Computer Hardware, ішкі құрылғылар және енгізу-шығару",
+            "url": "https://www.ibm.com/think/topics/hardware"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Аналық тақша — орталық процессор, жад және басқа ішкі құрылғылар қосылатын негізгі тақша."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Аналық тақша",
+          "learningObjective": "Негізгі бөліктерді байланыстыратын құрылғыны тану.",
+          "officialSection": "Компьютерлік жүйелер"
+        },
+        {
+          "id": "informatics-v8-02",
+          "subjectId": "informatics",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қағаздағы қолжазба сызбаны компьютерге сурет ретінде енгізу керек. Қай құрылғы осы міндетті тікелей орындайды?",
+          "answers": [
+            "Проектор",
+            "Принтер",
+            "Динамик",
+            "Сканер"
+          ],
+          "correctIndex": 3,
+          "explanation": "Сканер қағаздағы бейнені цифрлық кескінге айналдырып, компьютерге енгізеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "IBM, Computer Hardware, ішкі құрылғылар және енгізу-шығару",
+            "url": "https://www.ibm.com/think/topics/hardware"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Сканер қағаздағы бейнені цифрлық кескінге айналдырып, компьютерге енгізеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Құжатты цифрлау",
+          "learningObjective": "Енгізу құрылғысын атқаратын қызметі бойынша анықтау.",
+          "officialSection": "Компьютерлік жүйелер"
+        },
+        {
+          "id": "informatics-v8-03",
+          "subjectId": "informatics",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "3D модельді айналдырғанда оның жаңа көрінісін салып, экранға шығарылатын кескінді есептейтін арнайы бөлік қайсы?",
+          "answers": [
+            "Графикалық процессор (GPU)",
+            "Желі адаптері",
+            "Қуат көзі",
+            "Дыбыс картасы"
+          ],
+          "correctIndex": 0,
+          "explanation": "GPU кескіндерді және 3D графиканы есептеп салуға арналған. Дайын кескінді монитор көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "IBM, Computer Hardware, ішкі құрылғылар және енгізу-шығару",
+            "url": "https://www.ibm.com/think/topics/hardware"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "GPU кескіндерді және 3D графиканы есептеп салуға арналған. Дайын кескінді монитор көрсетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Графикалық өңдеу",
+          "learningObjective": "Көріністі есептеуге арналған құрылғының қызметін тану.",
+          "officialSection": "Компьютерлік жүйелер"
+        },
+        {
+          "id": "informatics-v8-04",
+          "subjectId": "informatics",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Оқушы жобасын ішкі SSD-ға сақтап, компьютерін толық өшірді. Жоба қай жерде сақталып қалады?",
+          "answers": [
+            "Процессор регистрінде",
+            "Процессор кэшінде",
+            "SSD жинақтауышында",
+            "Жедел жадта"
+          ],
+          "correctIndex": 2,
+          "explanation": "SSD энергияға тәуелсіз жадты қолданады. Қуат өшкенде оған жазылып қойған файл сақталады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "IBM, Flash vs. SSD Storage, энергияға тәуелсіз сақтау",
+            "url": "https://www.ibm.com/think/topics/flash-vs-ssd-storage"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "SSD энергияға тәуелсіз жадты қолданады. Қуат өшкенде оған жазылып қойған файл сақталады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Энергияға тәуелсіз сақтау",
+          "learningObjective": "Қуат өшкеннен кейін файлдың қайда сақталатынын анықтау.",
+          "officialSection": "Компьютерлік жүйелер"
+        },
+        {
+          "id": "informatics-v8-05",
+          "subjectId": "informatics",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Үстел компьютерінде розеткадағы электр қуатын ішкі бөліктерге қажетті кернеуге қай құрылғы түрлендіреді?",
+          "answers": [
+            "Аналық тақша",
+            "Қуат көзі",
+            "Салқындатқыш желдеткіш",
+            "Желі адаптері"
+          ],
+          "correctIndex": 1,
+          "explanation": "Қуат көзі розеткадан келген қуатты компьютер бөліктеріне жарамды кернеулерге түрлендіріп береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "IBM, Computer Hardware, ішкі құрылғылар және енгізу-шығару",
+            "url": "https://www.ibm.com/think/topics/hardware"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қуат көзі розеткадан келген қуатты компьютер бөліктеріне жарамды кернеулерге түрлендіріп береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Қуат көзі",
+          "learningObjective": "Электр қуатын түрлендіретін бөлшекті тану.",
+          "officialSection": "Компьютерлік жүйелер"
+        },
+        {
+          "id": "informatics-v8-09",
+          "subjectId": "informatics",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Процессор 2,5 ГГц тұрақты жиілікпен жұмыс істейді. Бір секундтағы такт саны қанша?",
+          "answers": [
+            "2,5 × 10⁶",
+            "2,5 × 10⁹",
+            "2,5 × 10¹²",
+            "2,5 × 10³"
+          ],
+          "correctIndex": 1,
+          "explanation": "1 ГГц секундына 10⁹ тактке тең. 2,5 ГГц жиілік секундына 2,5 × 10⁹ такт береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Intel, CPU Clock Speed, такт жиілігі және архитектура",
+            "url": "https://www.intel.com/content/www/us/en/gaming/resources/cpu-clock-speed.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "1 ГГц секундына 10⁹ тактке тең. 2,5 ГГц жиілік секундына 2,5 × 10⁹ такт береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Такт жиілігінің бірлігі",
+          "learningObjective": "Гигагерцті секундына орындалатын такт санына аудару.",
+          "officialSection": "Компьютерлік жүйелер"
+        },
+        {
+          "id": "informatics-v8-10",
+          "subjectId": "informatics",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Процессор өңдеп жатқан үлкен құжаттың жұмыс деректеріне жылдам қол жеткізу үшін олар әдетте қай негізгі жадта уақытша тұрады?",
+          "answers": [
+            "Сыртқы архив дискісінде",
+            "Мониторда",
+            "Тек SSD жинақтауышында",
+            "Жедел жадта (RAM)"
+          ],
+          "correctIndex": 3,
+          "explanation": "Орындалып тұрған қолданбаның белсенді жұмыс деректері жедел жадта ұсталады. SSD файлдың ұзақ сақталуына қызмет етеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Intel, Data Center Basics, жад пен сақтау иерархиясы",
+            "url": "https://www.intel.com/content/www/us/en/data-center/topics/data-center-basics.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Орындалып тұрған қолданбаның белсенді жұмыс деректері жедел жадта ұсталады. SSD файлдың ұзақ сақталуына қызмет етеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Жедел жадтың қызметі",
+          "learningObjective": "Орындалып жатқан программаның жұмыс деректері уақытша қайда тұратынын түсіндіру.",
+          "officialSection": "Компьютерлік жүйелер"
+        },
+        {
+          "id": "informatics-v8-11",
+          "subjectId": "informatics",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Процессордың дерекке қатынау кідірісі әдетте ең кішісінен ең үлкеніне қарай қалай реттеледі?",
+          "answers": [
+            "Процессор кэші → RAM → SSD",
+            "SSD → RAM → процессор кэші",
+            "RAM → SSD → процессор кэші",
+            "RAM → процессор кэші → SSD"
+          ],
+          "correctIndex": 0,
+          "explanation": "Процессорға жақын кэш әдетте ең жылдам. Жедел жад одан баяуырақ, ал SSD-дағы тұрақты деректі алу үшін көбірек уақыт қажет.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Intel, Data Center Basics, жад пен сақтау иерархиясы",
+            "url": "https://www.intel.com/content/www/us/en/data-center/topics/data-center-basics.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Процессорға жақын кэш әдетте ең жылдам. Жедел жад одан баяуырақ, ал SSD-дағы тұрақты деректі алу үшін көбірек уақыт қажет."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Жадқа қатынау жылдамдығы",
+          "learningObjective": "Кэш, жедел жад және дискіні процессордың әдеттегі кідірісі бойынша реттеу.",
+          "officialSection": "Компьютерлік жүйелер"
+        },
+        {
+          "id": "informatics-v8-14",
+          "subjectId": "informatics",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір есеп екі процессорда да дәл 6 × 10⁹ такт алады. Біріншісі тұрақты 2 ГГц, екіншісі 3 ГГц жиілікпен істейді. Бірінші процессордың есепті аяқтау уақыты екіншісінікінен неше секундқа ұзақ?",
+          "answers": [
+            "0,5 с",
+            "1,5 с",
+            "2 с",
+            "1 с"
+          ],
+          "correctIndex": 3,
+          "explanation": "Уақыт такт санын жиілікке бөлгенге тең. Бірінші процессор 3 секунд, екіншісі 2 секунд жұмсайды. Айырмасы 1 секунд.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Intel, CPU Clock Speed, такт жиілігі және архитектура",
+            "url": "https://www.intel.com/content/www/us/en/gaming/resources/cpu-clock-speed.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Уақыт такт санын жиілікке бөлгенге тең. Бірінші процессор 3 секунд, екіншісі 2 секунд жұмсайды. Айырмасы 1 секунд."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Такт жиілігі мен орындалу уақыты",
+          "learningObjective": "Жиілік пен бірдей такт саны арқылы екі орындалу уақытын салыстыру.",
+          "officialSection": "Компьютерлік жүйелер"
+        },
+        {
+          "id": "informatics-v8-17",
+          "subjectId": "informatics",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Процессор әр сұрауда кэшті 3 нс тексереді. Сұраулардың 90%-ында дерек кэштен табылады, ал қалғанда RAM-ға қатынау қосымша 70 нс алады. Бір сұрауға кететін орташа уақыт қанша?",
+          "answers": [
+            "7 нс",
+            "10 нс",
+            "9,7 нс",
+            "73 нс"
+          ],
+          "correctIndex": 1,
+          "explanation": "Барлық сұрау 3 нс кэш тексеруінен өтеді. Тек 10%-ына 70 нс қосылады. Орташа уақыт 3 + 0,10 × 70 = 10 нс.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "MIT OpenCourseWare, Computation Structures 14.1, жадқа қатынаудың орташа уақыты",
+            "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c14/c14s1/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Барлық сұрау 3 нс кэш тексеруінен өтеді. Тек 10%-ына 70 нс қосылады. Орташа уақыт 3 + 0,10 × 70 = 10 нс."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Кэшке қатынаудың орташа уақыты",
+          "learningObjective": "Кэшті тексеру уақыты мен сәтсіз іздеудің қосымша кідірісін ажырату.",
+          "officialSection": "Компьютерлік жүйелер"
+        },
+        {
+          "id": "informatics-v8-20",
+          "subjectId": "informatics",
+          "topicId": "variant-eight-section-1",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі процессор бір тапсырманы орындау үшін бірдей нұсқаулар санын орындайды. A процессоры 3 ГГц жиілікте бір тактіде орташа 2 нұсқау, B процессоры 4 ГГц жиілікте бір тактіде орташа 1,25 нұсқау орындайды. Осы есеп үшін нұсқауларды өңдеу жылдамдығын салыстыр.",
+          "answers": [
+            "B процессорының жылдамдығы A-дан 20% жоғары",
+            "Екеуінің жылдамдығы бірдей",
+            "A процессорының жылдамдығы B-дан 20% жоғары",
+            "A процессорының жылдамдығы B-дан 50% жоғары"
+          ],
+          "correctIndex": 2,
+          "explanation": "A секундына 3 × 2 = 6 млрд нұсқау, B 4 × 1,25 = 5 млрд нұсқау орындайды. B-мен салыстырғанда A жылдамдығы (6 − 5)/5 = 20% жоғары.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Intel, CPU Clock Speed, такт жиілігі және архитектура",
+            "url": "https://www.intel.com/content/www/us/en/gaming/resources/cpu-clock-speed.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "A секундына 3 × 2 = 6 млрд нұсқау, B 4 × 1,25 = 5 млрд нұсқау орындайды. B-мен салыстырғанда A жылдамдығы (6 − 5)/5 = 20% жоғары."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Жиілік пен бір тактідегі жұмыс",
+          "learningObjective": "Бірдей тапсырма үшін жиілік пен орташа бір тактідегі нұсқау санын бірге салыстыру.",
+          "officialSection": "Компьютерлік жүйелер"
+        }
+      ]
+    },
+    {
+      "id": "variant-eight-section-4",
+      "title": "Аппараттық және программалық қамтамасыз ету",
+      "questions": [
+        {
+          "id": "informatics-v8-06",
+          "subjectId": "informatics",
+          "topicId": "variant-eight-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қайсысы пайдаланушының нақты жұмысын орындайтын қолданбалы программа?",
+          "answers": [
+            "Операциялық жүйенің ядросы",
+            "Дыбыс құрылғысының драйвері",
+            "Процестерді жоспарлаушы",
+            "Мәтіндік редактор"
+          ],
+          "correctIndex": 3,
+          "explanation": "Мәтіндік редактор мәтін құру мен өңдеуге арналған қолданба. Қалғандары компьютер мен құрылғылардың жұмысын қамтамасыз етеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "IBM, Operating Systems, ресурстарды басқару",
+            "url": "https://www.ibm.com/think/topics/operating-systems"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Мәтіндік редактор мәтін құру мен өңдеуге арналған қолданба. Қалғандары компьютер мен құрылғылардың жұмысын қамтамасыз етеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Жүйелік және қолданбалы программалар",
+          "learningObjective": "Пайдаланушы тапсырмасын орындайтын қолданбаны жүйелік бөлшектерден ажырату.",
+          "officialSection": "Аппараттық және программалық қамтамасыз ету"
+        },
+        {
+          "id": "informatics-v8-07",
+          "subjectId": "informatics",
+          "topicId": "variant-eight-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Компьютерге қосылған принтерге операциялық жүйеден басып шығару бұйрығын жеткізуге қай программалық құрамдас қатысады?",
+          "answers": [
+            "Принтер драйвері",
+            "Файл архиваторы",
+            "Мәтіндік редактор",
+            "Гипервизор"
+          ],
+          "correctIndex": 0,
+          "explanation": "Драйвер операциялық жүйе мен принтердің байланысына қатысады. Басып шығару туралы сұраныс осы байланыс арқылы құрылғыға жетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Microsoft Learn, What is a Driver?, құрылғымен байланыс",
+            "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/gettingstarted/what-is-a-driver-"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Драйвер операциялық жүйе мен принтердің байланысына қатысады. Басып шығару туралы сұраныс осы байланыс арқылы құрылғыға жетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Драйвердің қызметі",
+          "learningObjective": "Құрылғы мен операциялық жүйе арасындағы программалық құрамдасты анықтау.",
+          "officialSection": "Аппараттық және программалық қамтамасыз ету"
+        },
+        {
+          "id": "informatics-v8-08",
+          "subjectId": "informatics",
+          "topicId": "variant-eight-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бірнеше қолданба жад, процессор уақыты және енгізу-шығару құрылғыларын бірге пайдаланады. Бұл ресурстарды бөлуді негізінен не басқарады?",
+          "answers": [
+            "Презентация редакторы",
+            "Құжат қарау құралы",
+            "Операциялық жүйе",
+            "Кестелік процессор"
+          ],
+          "correctIndex": 2,
+          "explanation": "Операциялық жүйе қолданбаларға процессор уақытын, жадты және енгізу-шығару ресурстарын бөледі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "IBM, Operating Systems, ресурстарды басқару",
+            "url": "https://www.ibm.com/think/topics/operating-systems"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Операциялық жүйе қолданбаларға процессор уақытын, жадты және енгізу-шығару ресурстарын бөледі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Операциялық жүйенің ресурстары",
+          "learningObjective": "Компьютер ресурстарын басқаратын программаны тану.",
+          "officialSection": "Аппараттық және программалық қамтамасыз ету"
+        },
+        {
+          "id": "informatics-v8-12",
+          "subjectId": "informatics",
+          "topicId": "variant-eight-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Оқушы негізгі операциялық жүйені жауып, компьютерді қайта жүктемей, басқа операциялық жүйенің жұмыс үстелін ашқысы келеді. Процессор екінші жүйені қолдайды. Қай тәсіл сай?",
+          "answers": [
+            "Дискіні екі жүктеу бөліміне бөлу",
+            "Екінші жүйенің орнатқыш файлын архивке салу",
+            "Екінші жүйені қонақ ОЖ ретінде виртуалды машинада іске қосу",
+            "Екінші жүйенің тақырыбына ұқсас түс таңдау"
+          ],
+          "correctIndex": 2,
+          "explanation": "Виртуалды машина өзінің қонақ операциялық жүйесін іске қосады және негізгі жүйемен қатар компьютердің ресурстарын бөлісе алады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "IBM, Server Virtualization, қонақ ОЖ және ортақ ресурстар",
+            "url": "https://www.ibm.com/think/topics/server-virtualization"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Виртуалды машина өзінің қонақ операциялық жүйесін іске қосады және негізгі жүйемен қатар компьютердің ресурстарын бөлісе алады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Қонақ операциялық жүйе",
+          "learningObjective": "Екі операциялық жүйені бір компьютерде қатар пайдалануға сай тәсілді таңдау.",
+          "officialSection": "Аппараттық және программалық қамтамасыз ету"
+        },
+        {
+          "id": "informatics-v8-13",
+          "subjectId": "informatics",
+          "topicId": "variant-eight-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір ядролы компьютерде екі есептеу процесінің орындалуы кезектесіп ілгеріледі. Операциялық жүйенің қай әрекеті мұны түсіндіреді?",
+          "answers": [
+            "Екеуін де бір сәтте бөлек физикалық ядроға орналастырды",
+            "Процестерге процессор уақытын кезекпен берді",
+            "Екі процестің кодын бір құжатқа біріктірді",
+            "Бір процестің есептеуін SSD-ға берді"
+          ],
+          "correctIndex": 1,
+          "explanation": "Жоспарлаушы бір ядроның уақытын процестерге кезекпен бөледі. Орындалып жатқан процесті ауыстыру екі жұмыс та бір уақытта ілгерілеп жатқандай көрінуіне мүмкіндік береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "IBM, Operating Systems, ресурстарды басқару",
+            "url": "https://www.ibm.com/think/topics/operating-systems"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жоспарлаушы бір ядроның уақытын процестерге кезекпен бөледі. Орындалып жатқан процесті ауыстыру екі жұмыс та бір уақытта ілгерілеп жатқандай көрінуіне мүмкіндік береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Процессор уақытын жоспарлау",
+          "learningObjective": "Бір ядролы жүйедегі кезектесу арқылы көптапсырмалылықты түсіндіру.",
+          "officialSection": "Аппараттық және программалық қамтамасыз ету"
+        },
+        {
+          "id": "informatics-v8-15",
+          "subjectId": "informatics",
+          "topicId": "variant-eight-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бағдарламалар көбейгенде жадқа түсетін жүктеме күрт өсті. Өлшеуде диск пен RAM арасында уақытша жад беттері жиі ауысқаны көрінді. Бұл баяулауды қалай түсіндіреді?",
+          "answers": [
+            "Жад жетпей, кей беттер дискіге көшіріледі, оларды кері оқу RAM-нан тікелей оқуға қарағанда баяу",
+            "Жад толғанда процессордың такт жиілігі міндетті түрде нөлге түседі",
+            "SSD бағдарламаларды өздігінен қайта жазады",
+            "Экран ажыратымдылығы жоғарылаған сайын диск автоматты түрде кішірейеді"
+          ],
+          "correctIndex": 0,
+          "explanation": "Жадқа қысым түскенде операциялық жүйе беттерді дискідегі ауыстыру аймағына жібере алады. Қажет беттерді қайта оқу жиілесе, бағдарламалар көбірек күтеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Apple, Activity Monitor User Guide, жад қысымы мен Swap Used",
+            "url": "https://support.apple.com/en-us/guide/activity-monitor/actmntr1004/mac"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жадқа қысым түскенде операциялық жүйе беттерді дискідегі ауыстыру аймағына жібере алады. Қажет беттерді қайта оқу жиілесе, бағдарламалар көбірек күтеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Жад тапшылығының белгісі",
+          "learningObjective": "Қолданбалар баяулағанда диск пен RAM арасындағы дерек ауысуын түсіндіру.",
+          "officialSection": "Аппараттық және программалық қамтамасыз ету"
+        },
+        {
+          "id": "informatics-v8-16",
+          "subjectId": "informatics",
+          "topicId": "variant-eight-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Hyper-V жүйесіндегі тәжірибеде оқушы виртуалды машинаны кейін қайта қосқандай емес, дәл қазір жұмыс істеп тұрған жад күйіне қайтарғысы келеді. Қай бақылау нүктесін таңдауы керек?",
+          "answers": [
+            "Жад күйін қоспайтын Production бақылау нүктесін",
+            "Жүйе орнатқышының ISO файлын",
+            "Жад күйін де сақтайтын Standard бақылау нүктесін",
+            "Тек виртуалды желі параметрлерін"
+          ],
+          "correctIndex": 2,
+          "explanation": "Microsoft құжаттамасы Standard бақылау нүктесіне жұмыс жадындағы күй кіретінін, ал Production бақылау нүктесі жад күйін жазбайтынын көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Microsoft Learn, Using checkpoints, Standard және Production бақылау нүктелері",
+            "url": "https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/checkpoints"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Microsoft құжаттамасы Standard бақылау нүктесіне жұмыс жадындағы күй кіретінін, ал Production бақылау нүктесі жад күйін жазбайтынын көрсетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Виртуалды машинаның күйін сақтау",
+          "learningObjective": "Hyper-V бақылау нүктелерін жедел жад күйін сақтауына қарай ажырату.",
+          "officialSection": "Аппараттық және программалық қамтамасыз ету"
+        },
+        {
+          "id": "informatics-v8-18",
+          "subjectId": "informatics",
+          "topicId": "variant-eight-section-4",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір ядро есепті 80 с орындайды. Уақыттың 25%-ын алатын бөлік қатар орындала алмайды. Қалған жұмыс төрт бірдей ядроға тең бөлінеді, қосымша шығын жоқ. Есеп қанша уақытта бітеді?",
+          "answers": [
+            "20 с",
+            "25 с",
+            "40 с",
+            "35 с"
+          ],
+          "correctIndex": 3,
+          "explanation": "Тізбекті бөлікке 80 × 0,25 = 20 с кетеді. Қалғаны бір ядрода 60 с, төрт ядрода 15 с алады. Жалпы 35 с.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cornell University, CS 5220, Amdahl’s Law",
+            "url": "https://www.cs.cornell.edu/courses/cs5220/2020fa/lec/2020-09-03-overview.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тізбекті бөлікке 80 × 0,25 = 20 с кетеді. Қалғаны бір ядрода 60 с, төрт ядрода 15 с алады. Жалпы 35 с."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Параллельдеудің шегі",
+          "learningObjective": "Тізбекті бөліктің уақытын сақтап, бөлінетін жұмыстың уақытын ядролар санына бөлу.",
+          "officialSection": "Аппараттық және программалық қамтамасыз ету"
+        },
+        {
+          "id": "informatics-v8-19",
+          "subjectId": "informatics",
+          "topicId": "variant-eight-section-4",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Физикалық компьютерде 32 ГиБ RAM бар. Негізгі жүйеге 7 ГиБ, виртуализацияның қосымша жұмысына 3 ГиБ қалдыру керек. Әр қонақ жүйеге 6 ГиБ RAM бөлінеді. Бөлінген жад көлемі физикалық жадтан аспаса, неше қонақ жүйені қатар қосуға болады?",
+          "answers": [
+            "3",
+            "4",
+            "5",
+            "2"
+          ],
+          "correctIndex": 0,
+          "explanation": "Қонақ жүйелерге 32 − 7 − 3 = 22 ГиБ қалады. Үш қонақ жүйе 18 ГиБ, ал төрт жүйе 24 ГиБ қажет етеді. Үшеуі сыяды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "IBM, Server Virtualization, қонақ ОЖ және ортақ ресурстар",
+            "url": "https://www.ibm.com/think/topics/server-virtualization"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қонақ жүйелерге 32 − 7 − 3 = 22 ГиБ қалады. Үш қонақ жүйе 18 ГиБ, ал төрт жүйе 24 ГиБ қажет етеді. Үшеуі сыяды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Бірнеше қонақ жүйенің жадын жоспарлау",
+          "learningObjective": "Негізгі жүйенің қорын алып тастап, виртуалды машиналардың ең көп санын есептеу.",
+          "officialSection": "Аппараттық және программалық қамтамасыз ету"
+        }
+      ]
     }
   ]
 }
