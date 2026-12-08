@@ -768,7 +768,7 @@
       "name": "География",
       "icon": "◎",
       "mandatory": false,
-      "questionCount": 123,
+      "questionCount": 143,
       "approvedQuestionCount": 0,
       "file": "./questions/geography.json",
       "topics": [
@@ -846,6 +846,11 @@
           "id": "variant-six-section-6",
           "title": "Елтану және саяси география негіздері. Геосаясат",
           "questionCount": 20
+        },
+        {
+          "id": "variant-seven-section-4",
+          "title": "Әлеуметтік география",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -866,7 +871,8 @@
           "multiple-select": {},
           "matching": {}
         }
-      }
+      },
+      "availableQuestionCount": 143
     },
     {
       "id": "biology",

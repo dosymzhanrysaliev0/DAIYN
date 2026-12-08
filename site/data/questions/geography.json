@@ -4613,6 +4613,752 @@
           "officialSection": "Елтану және саяси география негіздері. Геосаясат"
         }
       ]
+    },
+    {
+      "id": "variant-seven-section-4",
+      "title": "Әлеуметтік география",
+      "questions": [
+        {
+          "id": "geography-v7-01",
+          "subjectId": "geography",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Халық санағының сауалнамалары бірнеше күн бойы жиналады. Неліктен жауаптардағы халық саны бір белгіленген есептік сәтке қатысты болуы керек?",
+          "answers": [
+            "Барлық сауалнама бір уақытта толтырылуы үшін.",
+            "Тек сол күні туған тұрғындар санаққа кіруі үшін.",
+            "Барлық адам бір уақыт нүктесіне қатысты есептелуі үшін.",
+            "Санақта тек сол күні көшкендер жазылуы үшін."
+          ],
+          "correctIndex": 2,
+          "explanation": "Ортақ есептік сәт әр күні жиналған жауаптарды бір уақыт нүктесіне жатқызады. Бұл санақ барысында болған көшу, туу және өлім оқиғаларын әркелкі есептеуге жол бермейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "UN Statistics Division · Principles and Recommendations for Population and Housing Censuses, Rev. 3, §1.11",
+            "url": "https://unstats.un.org/unsd/demographic-social/Standards-and-Methods/files/Principles_and_Recommendations/Population-and-Housing-Censuses/Series_M67rev3-E.pdf#page=19"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Барлық адам бір уақыт нүктесіне қатысты есептелуі үшін. Ортақ есептік сәт әр күні жиналған жауаптарды бір уақыт нүктесіне жатқызады. Бұл санақ барысында болған көшу, туу және өлім оқиғаларын әркелкі есептеуге жол бермейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Халық санағының есептік сәті",
+          "learningObjective": "«Халық санағының есептік сәті» тақырыбы бойынша демографиялық деректі түсіндіріп, дұрыс қорытынды жасау.",
+          "officialSection": "Әлеуметтік география"
+        },
+        {
+          "id": "geography-v7-02",
+          "subjectId": "geography",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бесжылдық топтарға бөлінген жас-жыныс пирамидасында 0–4 және 5–9 жас жолақтары орта жастағы жолақтардан айқын кең. Диаграмма не көрсетеді?",
+          "answers": [
+            "Ең жас топтар орта жастағы топтардан көп.",
+            "Ең егде топтар ең жас топтардан көп.",
+            "Ерлер саны міндетті түрде әйелдер санынан көп.",
+            "Халық саны ертеңнен бастап қысқарады."
+          ],
+          "correctIndex": 0,
+          "explanation": "Жас-жыныс пирамидасында әр жолақ тиісті жас тобының санын немесе үлесін көрсетеді. Төменгі жолақтардың кеңдігі балалар топтарының салыстырмалы түрде көп екенін білдіреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "US Census Bureau · Age and Sex Composition, chapter 4",
+            "url": "https://www.census.gov/content/dam/Census/library/publications/2007/dec/4_age-and-sex.pdf#page=2"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ең жас топтар орта жастағы топтардан көп. Жас-жыныс пирамидасында әр жолақ тиісті жас тобының санын немесе үлесін көрсетеді. Төменгі жолақтардың кеңдігі балалар топтарының салыстырмалы түрде көп екенін білдіреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Халық пирамидасының табаны",
+          "learningObjective": "«Халық пирамидасының табаны» тақырыбы бойынша демографиялық деректі түсіндіріп, дұрыс қорытынды жасау.",
+          "officialSection": "Әлеуметтік география"
+        },
+        {
+          "id": "geography-v7-03",
+          "subjectId": "geography",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Өңір халқының медианалық жасы 36 жас. Бұл көрсеткіш нені білдіреді?",
+          "answers": [
+            "Тұрғындардың жастарын қосып, адам санына бөлгенде тура 36 шығады.",
+            "Өңірде 36 жастағы адамдар барлық басқа топтан көп.",
+            "Өңірдегі ең үлкен тұрғын 36 жаста.",
+            "Халықтың жас бойынша бөлінген екі жартысының шекарасы 36 жас."
+          ],
+          "correctIndex": 3,
+          "explanation": "Медиана жас бойынша реттелген халықты тең екі бөлікке бөледі. Жасты қосып, адам санына бөлу арифметикалық ортаны береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "WHO · Population median age",
+            "url": "https://www.who.int/data/gho/indicator-metadata-registry/imr-details/116"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Халықтың жас бойынша бөлінген екі жартысының шекарасы 36 жас. Медиана жас бойынша реттелген халықты тең екі бөлікке бөледі. Жасты қосып, адам санына бөлу арифметикалық ортаны береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Халықтың медианалық жасы",
+          "learningObjective": "«Халықтың медианалық жасы» тақырыбы бойынша демографиялық деректі түсіндіріп, дұрыс қорытынды жасау.",
+          "officialSection": "Әлеуметтік география"
+        },
+        {
+          "id": "geography-v7-04",
+          "subjectId": "geography",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Кезеңдік жиынтық туу коэффициенті бір әйелге 2,0 баланы құрады. Көрсеткіш қалай түсіндіріледі?",
+          "answers": [
+            "Елдегі әр әйел дәл екі бала туды.",
+            "Кезеңдегі жасқа тән туу деңгейлері сақталса, бір әйелдің репродуктивтік жасында орта есеппен екі баласы дүниеге келер еді.",
+            "Осы жылы 1000 тұрғынға екі нәресте келді.",
+            "Халық саны сол жылы 2%-ға өсті."
+          ],
+          "correctIndex": 1,
+          "explanation": "Кезеңдік коэффициент әр жаста байқалған туу деңгейлерін бір шартты ұрпақтың бүкіл репродуктивтік кезеңіне қолданады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "World Bank Metadata Glossary · Fertility rate, total",
+            "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SP.DYN.TFRT.IN"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Кезеңдегі жасқа тән туу деңгейлері сақталса, бір әйелдің репродуктивтік жасында орта есеппен екі баласы дүниеге келер еді. Кезеңдік коэффициент әр жаста байқалған туу деңгейлерін бір шартты ұрпақтың бүкіл репродуктивтік кезеңіне қолданады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Жиынтық туу коэффициентінің мағынасы",
+          "learningObjective": "«Жиынтық туу коэффициентінің мағынасы» тақырыбы бойынша демографиялық деректі түсіндіріп, дұрыс қорытынды жасау.",
+          "officialSection": "Әлеуметтік география"
+        },
+        {
+          "id": "geography-v7-05",
+          "subjectId": "geography",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Туған кездегі күтілетін өмір ұзақтығы 74 жыл деп есептелді. Бұл демографиялық көрсеткіш нені сипаттайды?",
+          "answers": [
+            "Кезеңдегі жасқа тән өлім деңгейлері сақталса, жаңа туған баланың өмір сүретін орташа жыл санын.",
+            "Барлық жаңа туған нәрестенің нақты өмір сүретін жасын.",
+            "Қазір өмір сүріп жатқан тұрғындардың арифметикалық орта жасын.",
+            "Бір жыл ішінде қайтыс болған ең егде адамның жасын."
+          ],
+          "correctIndex": 0,
+          "explanation": "Кезеңдік өмір кестесінде сол кезеңдегі жасқа тән өлім деңгейлері шартты ұрпаққа қолданылады. Көрсеткіш жеке адамның нақты өмір ұзақтығын болжамайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "World Bank WDI · Life expectancy at birth, method",
+            "url": "https://data360files.worldbank.org/data360-data/metadata/WB_WDI/WB_WDI_SP_DYN_LE00_IN.pdf#page=4"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Кезеңдегі жасқа тән өлім деңгейлері сақталса, жаңа туған баланың өмір сүретін орташа жыл санын. Кезеңдік өмір кестесінде сол кезеңдегі жасқа тән өлім деңгейлері шартты ұрпаққа қолданылады. Көрсеткіш жеке адамның нақты өмір ұзақтығын болжамайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Туған кездегі күтілетін өмір ұзақтығы",
+          "learningObjective": "«Туған кездегі күтілетін өмір ұзақтығы» тақырыбы бойынша демографиялық деректі түсіндіріп, дұрыс қорытынды жасау.",
+          "officialSection": "Әлеуметтік география"
+        },
+        {
+          "id": "geography-v7-06",
+          "subjectId": "geography",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір ел ішінде тұрғындар А өңірінен Б өңіріне тұрақты қоныс аударды. Осы көшу оқиғалары елдің халқы мен оның орналасуына тікелей қалай әсер етеді?",
+          "answers": [
+            "Ел халқы келгендер санына өседі, екі өңірдің саны өзгермейді.",
+            "Ел халқы көшкендер санына кемиді, екі өңірдің саны өзгермейді.",
+            "Елдің жиынтық саны сол күйінде қалады, өңірлер бойынша орналасуы өзгереді.",
+            "Тек елдің халықаралық көші-қон сальдосы өседі."
+          ],
+          "correctIndex": 2,
+          "explanation": "Көшкен адамдар А өңірінің есебінен шығып, сол елдегі Б өңірінің есебіне кіреді. Ел бойынша бұл екі өзгеріс бірін-бірі өтейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "IOM World Migration Education Toolkit · Internal migration",
+            "url": "https://wmr-educatorstoolkit.iom.int/glossary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Елдің жиынтық саны сол күйінде қалады, өңірлер бойынша орналасуы өзгереді. Көшкен адамдар А өңірінің есебінен шығып, сол елдегі Б өңірінің есебіне кіреді. Ел бойынша бұл екі өзгеріс бірін-бірі өтейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Ішкі көші-қон және қоныстану",
+          "learningObjective": "«Ішкі көші-қон және қоныстану» тақырыбы бойынша демографиялық деректі түсіндіріп, дұрыс қорытынды жасау.",
+          "officialSection": "Әлеуметтік география"
+        },
+        {
+          "id": "geography-v7-07",
+          "subjectId": "geography",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Дүниежүзілік банк қолданатын жалпы демографиялық жүктеме коэффициентінде 0–14 жастағы балалар мен 65 жастағы және одан үлкен адамдардың жиынтық саны қай топтың санына бөлінеді?",
+          "answers": [
+            "Барлық тұрғын санына",
+            "15–64 жастағы адамдар санына",
+            "Тек жұмыс істейтін адамдар санына",
+            "Тек 65 жастағы және одан үлкен адамдар санына"
+          ],
+          "correctIndex": 1,
+          "explanation": "Стандартты көрсеткіште бөлім — 15–64 жастағы халық саны. Ол нақты жұмыспен қамтылуды өлшемейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "World Bank Metadata Glossary · Age dependency ratio",
+            "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SP.POP.DPND"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "15–64 жастағы адамдар санына. Стандартты көрсеткіште бөлім — 15–64 жастағы халық саны. Ол нақты жұмыспен қамтылуды өлшемейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Демографиялық жүктеме көрсеткішінің бөлімі",
+          "learningObjective": "«Демографиялық жүктеме көрсеткішінің бөлімі» тақырыбы бойынша демографиялық деректі түсіндіріп, дұрыс қорытынды жасау.",
+          "officialSection": "Әлеуметтік география"
+        },
+        {
+          "id": "geography-v7-08",
+          "subjectId": "geography",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қала маңындағы елді мекеннің тұрғындарының едәуір бөлігі күнде өзек қалаға жұмысқа қатынайды. OECD функционалдық қалалық аумақты анықтағанда бұл байланыс неге маңызды?",
+          "answers": [
+            "Жұмысқа қатынайтындар түгел қалаға тұрақты көшкен деп есептеледі.",
+            "Қатынас ағыны қала шекарасын автоматты түрде заң жүзінде өзгертеді.",
+            "Қала халқы тек қала маңындағы ауылдардан құралады.",
+            "Еңбек нарығының нақты аумағы қаланың әкімшілік шекарасынан кең болуы мүмкін."
+          ],
+          "correctIndex": 3,
+          "explanation": "OECD жіктеуі өзек қала мен оған қатынайтын маңайын бірге қарастырады. Тұрақты қатынас қала маңын өзектің еңбек нарығымен байланыстырады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OECD · The EU-OECD definition of a functional urban area, commuting zone",
+            "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2019/12/the-eu-oecd-definition-of-a-functional-urban-area_cef4a128/d58cb34d-en.pdf#page=8"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Еңбек нарығының нақты аумағы қаланың әкімшілік шекарасынан кең болуы мүмкін. OECD жіктеуі өзек қала мен оған қатынайтын маңайын бірге қарастырады. Тұрақты қатынас қала маңын өзектің еңбек нарығымен байланыстырады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Функционалдық қалалық аумақ",
+          "learningObjective": "«Функционалдық қалалық аумақ» тақырыбы бойынша демографиялық деректі түсіндіріп, дұрыс қорытынды жасау.",
+          "officialSection": "Әлеуметтік география"
+        },
+        {
+          "id": "geography-v7-09",
+          "subjectId": "geography",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Демографиялық ауысу кезінде өлім деңгейі бұрынғыдан төмендеді, ал туу деңгейі өзгермей, жоғары қалды. Туу мен өлім арасындағы айырма қалай өзгереді?",
+          "answers": [
+            "Айырма міндетті түрде нөлге тең болады.",
+            "Айырма кішірейіп, табиғи өсім теріс болады.",
+            "Айырма ұлғайып, табиғи өсім жеделдейді.",
+            "Айырма тек халықаралық көші-қон арқылы өзгереді."
+          ],
+          "correctIndex": 2,
+          "explanation": "Туу деңгейі жоғары күйінде қалып, өлім деңгейі азайса, туу мен өлім көрсеткіштерінің арасы ашылады. Бұл табиғи өсімді арттырады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "UN DESA · World Population Prospects 2024 methodology, demographic transition",
+            "url": "https://population.un.org/wpp/assets/Files/WPP2024_Methodology-Report_Final.pdf#page=67"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Айырма ұлғайып, табиғи өсім жеделдейді. Туу деңгейі жоғары күйінде қалып, өлім деңгейі азайса, туу мен өлім көрсеткіштерінің арасы ашылады. Бұл табиғи өсімді арттырады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Демографиялық ауысудағы аралық өсу",
+          "learningObjective": "«Демографиялық ауысудағы аралық өсу» тақырыбы бойынша демографиялық деректі түсіндіріп, дұрыс қорытынды жасау.",
+          "officialSection": "Әлеуметтік география"
+        },
+        {
+          "id": "geography-v7-10",
+          "subjectId": "geography",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі адам бір облыстағы ауылдан қалаға жүреді. Біріншісі өзінің әдеттегі тұратын жерін қалаға ауыстырды, екіншісі күнде жұмысқа барып, ауылдағы үйіне қайтады. Қайсысы ішкі мигрант болып саналады?",
+          "answers": [
+            "Тек екінші адам",
+            "Тек бірінші адам",
+            "Екеуі де",
+            "Ешқайсысы"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ішкі көші-қонда әдеттегі тұратын жер сол елдің ішінде өзгереді. Күнделікті жұмыс сапары тұратын жерді өзгертпейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "IOM World Migration Education Toolkit · Internal migration",
+            "url": "https://wmr-educatorstoolkit.iom.int/glossary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тек бірінші адам. Ішкі көші-қонда әдеттегі тұратын жер сол елдің ішінде өзгереді. Күнделікті жұмыс сапары тұратын жерді өзгертпейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Тұрақты қоныс аудару және күнделікті қатынау",
+          "learningObjective": "«Тұрақты қоныс аудару және күнделікті қатынау» тақырыбы бойынша демографиялық деректі түсіндіріп, дұрыс қорытынды жасау.",
+          "officialSection": "Әлеуметтік география"
+        },
+        {
+          "id": "geography-v7-11",
+          "subjectId": "geography",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Шартты ауданда 0–14 жаста 22 мың, 15–64 жаста 60 мың, 65 және одан үлкен жаста 18 мың тұрғын бар. 15–64 жастағы 100 адамға 65 жастағы және одан үлкен неше тұрғын келеді?",
+          "answers": [
+            "30",
+            "18",
+            "40",
+            "67"
+          ],
+          "correctIndex": 0,
+          "explanation": "Егде жастағылар коэффициенті үшін 18 мыңды 60 мыңға бөліп, 100-ге көбейтеміз. Нәтижесі — 30.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "World Bank Metadata Glossary · Age dependency ratio, old",
+            "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SP.POP.DPND.OL"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "30. Егде жастағылар коэффициенті үшін 18 мыңды 60 мыңға бөліп, 100-ге көбейтеміз. Нәтижесі — 30."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Егде жастағылар жүктемесін есептеу",
+          "learningObjective": "«Егде жастағылар жүктемесін есептеу» тақырыбы бойынша демографиялық деректі түсіндіріп, дұрыс қорытынды жасау.",
+          "officialSection": "Әлеуметтік география"
+        },
+        {
+          "id": "geography-v7-12",
+          "subjectId": "geography",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Шартты бір жылда 2 100 ұл және 2 000 қыз тірі туды. 100 қызға неше ұл келеді?",
+          "answers": [
+            "95",
+            "51",
+            "100",
+            "105"
+          ],
+          "correctIndex": 3,
+          "explanation": "Ұлдардың тірі туу санын қыздардың тірі туу санына бөліп, 100-ге көбейтеміз: 2 100/2 000·100=105.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "UN DESA · World Population Prospects 2024 methodology, sex ratio at birth",
+            "url": "https://population.un.org/wpp/assets/Files/WPP2024_Methodology-Report_Final.pdf#page=20"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "105. Ұлдардың тірі туу санын қыздардың тірі туу санына бөліп, 100-ге көбейтеміз: 2 100/2 000·100=105."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Туу кезіндегі жыныс арақатынасы",
+          "learningObjective": "«Туу кезіндегі жыныс арақатынасы» тақырыбы бойынша демографиялық деректі түсіндіріп, дұрыс қорытынды жасау.",
+          "officialSection": "Әлеуметтік география"
+        },
+        {
+          "id": "geography-v7-13",
+          "subjectId": "geography",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "А өңірінде егде жастағы адамдардың үлесі Б өңірінен анағұрлым жоғары. Жас құрамы айырмасының әсерін алып тастап, екі өңірдегі өлім деңгейін салыстыруға қай көрсеткіш жарайды?",
+          "answers": [
+            "Қайтыс болғандардың жалпы саны",
+            "Бірдей стандартты жас құрамына келтірілген өлім коэффициенті",
+            "Бүкіл халыққа бөлінген жалпы өлім коэффициенті",
+            "Халықтың медианалық жасы"
+          ],
+          "correctIndex": 1,
+          "explanation": "Жас бойынша стандарттауда екі өңірдің жасқа тән коэффициенттеріне бірдей жас салмақтары қолданылады. Сол себепті нәтиже өңірлердің нақты жас құрамындағы айырмаға тәуелді болмайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "WHO · Mortality rates, age standardized",
+            "url": "https://www.who.int/data/gho/indicator-metadata-registry/imr-details/78"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бірдей стандартты жас құрамына келтірілген өлім коэффициенті. Жас бойынша стандарттауда екі өңірдің жасқа тән коэффициенттеріне бірдей жас салмақтары қолданылады. Сол себепті нәтиже өңірлердің нақты жас құрамындағы айырмаға тәуелді болмайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Өлімді салыстырудағы жас құрылымы",
+          "learningObjective": "«Өлімді салыстырудағы жас құрылымы» тақырыбы бойынша демографиялық деректі түсіндіріп, дұрыс қорытынды жасау.",
+          "officialSection": "Әлеуметтік география"
+        },
+        {
+          "id": "geography-v7-14",
+          "subjectId": "geography",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "OECD әдістемесіне сай өзек қалаға жұмысқа қатынайтындар жұмыспен қамтылған тұрғындардың кемінде 15%-ын құруы керек. Қалаға тікелей шектесетін А аумағынан жұмыспен қамтылған 500 адамның 90-ы, Б аумағынан 1 000 адамның 140-ы қатынайды. Қайсысы шекке жетеді?",
+          "answers": [
+            "Тек Б аумағы",
+            "Екі аумақ та",
+            "Тек А аумағы",
+            "Екі аумақ та жетпейді"
+          ],
+          "correctIndex": 2,
+          "explanation": "А аумағында үлес 90/500=18%, Б аумағында 140/1 000=14%. 15% шегіне тек А жетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OECD · The EU-OECD definition of a functional urban area, commuting zone",
+            "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2019/12/the-eu-oecd-definition-of-a-functional-urban-area_cef4a128/d58cb34d-en.pdf#page=8"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тек А аумағы. А аумағында үлес 90/500=18%, Б аумағында 140/1 000=14%. 15% шегіне тек А жетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Қалаға қатынау үлесінің шегі",
+          "learningObjective": "«Қалаға қатынау үлесінің шегі» тақырыбы бойынша демографиялық деректі түсіндіріп, дұрыс қорытынды жасау.",
+          "officialSection": "Әлеуметтік география"
+        },
+        {
+          "id": "geography-v7-15",
+          "subjectId": "geography",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Шартты ауданда бір жылда 375 адам қайтыс болды. Сол жылы халықтың орташа саны 125 000. Жалпы өлім коэффициенті 1000 тұрғынға шаққанда қандай?",
+          "answers": [
+            "0,3‰",
+            "30‰",
+            "12‰",
+            "3‰"
+          ],
+          "correctIndex": 3,
+          "explanation": "375-ті 125 000-ға бөліп, 1000-ға көбейтеміз. Мың тұрғынға 3 өлім келеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "World Bank Metadata Glossary · Death rate, crude",
+            "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SP.DYN.CDRT.IN"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "3‰. 375-ті 125 000-ға бөліп, 1000-ға көбейтеміз. Мың тұрғынға 3 өлім келеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Жалпы өлім коэффициенті",
+          "learningObjective": "«Жалпы өлім коэффициенті» тақырыбы бойынша демографиялық деректі түсіндіріп, дұрыс қорытынды жасау.",
+          "officialSection": "Әлеуметтік география"
+        },
+        {
+          "id": "geography-v7-16",
+          "subjectId": "geography",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Көші-қон теңгерімі нөлге жуық елде туу бірден ұрпақ алмасу деңгейіне түсті. Соған қарамастан, жас халқы көп елдің саны біраз уақыт өсуі мүмкін. Неліктен?",
+          "answers": [
+            "Бала туу жасына кіретін үлкен топтар саны жағынан өлім жиі кездесетін егде топтардан басым болуы мүмкін.",
+            "Туу коэффициенті төмендеген сайын әр әйелдің балалары міндетті түрде көбейеді.",
+            "Ұрпақ алмасу деңгейі халық санының бірден екі есе өсуін білдіреді.",
+            "Ұрпақ алмасу деңгейі өлім деңгейін нөлге түсіреді."
+          ],
+          "correctIndex": 0,
+          "explanation": "Жас құрамы халық өсіміне инерция береді. Ірі жас топтары репродуктивтік жасқа өткенде, бір әйелге шаққандағы туу төмендесе де, туу саны біраз уақыт өлім санынан артық болуы мүмкін.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "UN DESA · Global Population Growth and Sustainable Development, demographic momentum",
+            "url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2022_global_population_growth.pdf#page=60"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бала туу жасына кіретін үлкен топтар саны жағынан өлім жиі кездесетін егде топтардан басым болуы мүмкін. Жас құрамы халық өсіміне инерция береді. Ірі жас топтары репродуктивтік жасқа өткенде, бір әйелге шаққандағы туу төмендесе де, туу саны біраз уақыт өлім санынан артық болуы мүмкін."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Халық өсімінің инерциясы",
+          "learningObjective": "«Халық өсімінің инерциясы» тақырыбы бойынша демографиялық деректі түсіндіріп, дұрыс қорытынды жасау.",
+          "officialSection": "Әлеуметтік география"
+        },
+        {
+          "id": "geography-v7-17",
+          "subjectId": "geography",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Стандартты халықта 0–64 жас тобының салмағы 75%, 65+ тобыныкі 25%. Өлім коэффициенттері 1000 адамға шаққанда: А өңірінде тиісінше 2 және 16, Б өңірінде 3 және 11. Стандартталған өлім коэффициенті қай өңірде төмен және айырмасы қанша?",
+          "answers": [
+            "А өңірінде 0,5‰-ге төмен",
+            "Б өңірінде 4‰-ге төмен",
+            "Б өңірінде 0,5‰-ге төмен",
+            "Екі өңірде тең"
+          ],
+          "correctIndex": 2,
+          "explanation": "А өңірінің салмақталған коэффициенті 0,75·2+0,25·16=5,5‰. Б өңірінде 0,75·3+0,25·11=5,0‰. Айырмасы 0,5‰.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "WHO · Mortality rates, age standardized",
+            "url": "https://www.who.int/data/gho/indicator-metadata-registry/imr-details/78"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Б өңірінде 0,5‰-ге төмен. А өңірінің салмақталған коэффициенті 0,75·2+0,25·16=5,5‰. Б өңірінде 0,75·3+0,25·11=5,0‰. Айырмасы 0,5‰."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Жас бойынша тікелей стандарттау",
+          "learningObjective": "«Жас бойынша тікелей стандарттау» тақырыбы бойынша демографиялық деректі түсіндіріп, дұрыс қорытынды жасау.",
+          "officialSection": "Әлеуметтік география"
+        },
+        {
+          "id": "geography-v7-18",
+          "subjectId": "geography",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір өңірде 2025 жылдың басында 2000–2004 жылдары туған 8 200 тұрғын, 2026 жылдың басында сол туу когортының 8 350 тұрғыны тіркелді. Арада осы когорттан 120 адам қайтыс болды. Шекара өзгерген жоқ және тіркеу қатесі еленбейді. Осы когорттағы таза көші-қон қанша адам?",
+          "answers": [
+            "+150 адам",
+            "+270 адам",
+            "+30 адам",
+            "−270 адам"
+          ],
+          "correctIndex": 1,
+          "explanation": "Когорт туу жылына қарай бекітілгендіктен оған жаңа туғандар қосылмайды. Көші-қонсыз 8 200−120=8 080 адам қалар еді. Тіркелген 8 350 мен 8 080 айырмасы — таза көші-қон, +270.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "UN DESA · World Population Prospects 2024 methodology, cohort-component method",
+            "url": "https://population.un.org/wpp/assets/Files/WPP2024_Methodology-Report_Final.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "+270 адам. Когорт туу жылына қарай бекітілгендіктен оған жаңа туғандар қосылмайды. Көші-қонсыз 8 200−120=8 080 адам қалар еді. Тіркелген 8 350 мен 8 080 айырмасы — таза көші-қон, +270."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Туу когорты бойынша көші-қон балансы",
+          "learningObjective": "«Туу когорты бойынша көші-қон балансы» тақырыбы бойынша демографиялық деректі түсіндіріп, дұрыс қорытынды жасау.",
+          "officialSection": "Әлеуметтік география"
+        },
+        {
+          "id": "geography-v7-19",
+          "subjectId": "geography",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Шартты модельде 0–14 жаста 24 мың, 15–64 жаста 60 мың, 65+ жаста 16 мың адам бар. Келесі жылы жас шегінен өтіп, 5 мың адам 15–64 тобына, сол топтан 6 мың адам 65+ тобына өтеді. Туу, өлім және көші-қон жоқ деп ал. 15–64 жастағы 100 адамға 0–14 және 65+ топтарынан барлығы шамамен неше адам келеді?",
+          "answers": [
+            "69,5",
+            "66,7",
+            "41,0",
+            "71,9"
+          ],
+          "correctIndex": 0,
+          "explanation": "Жас топтары тиісінше 19, 59 және 22 мың болады. Жүктеме коэффициенті (19+22)/59·100≈69,5.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "World Bank Metadata Glossary · Age dependency ratio",
+            "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SP.POP.DPND"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "69,5. Жас топтары тиісінше 19, 59 және 22 мың болады. Жүктеме коэффициенті (19+22)/59·100≈69,5."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Жас топтары ауысқаннан кейінгі жүктеме",
+          "learningObjective": "«Жас топтары ауысқаннан кейінгі жүктеме» тақырыбы бойынша демографиялық деректі түсіндіріп, дұрыс қорытынды жасау.",
+          "officialSection": "Әлеуметтік география"
+        },
+        {
+          "id": "geography-v7-20",
+          "subjectId": "geography",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "15–49 жас аралығындағы жеті бесжылдық топ үшін жасқа тән туу коэффициенттері әр топтағы 1000 әйелге шаққанда 20, 80, 110, 85, 50, 10 және 5. Басқа жас топтары есепке алынбайды. Жиынтық туу коэффициенті қанша балаға тең?",
+          "answers": [
+            "0,36",
+            "2,16",
+            "3,60",
+            "1,80"
+          ],
+          "correctIndex": 3,
+          "explanation": "Коэффициенттердің қосындысы 360. Әр топтың ені 5 жыл, ал коэффициент бөлігі 1000 әйелге шаққан. Бір әйелге шаққандағы жиынтық коэффициент 360·5/1000=1,80.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "CDC National Center for Health Statistics · 2021 Natality Public Use File, technical notes on total fertility rate",
+            "url": "https://ftp.cdc.gov/pub/health_statistics/nchs/dataset_documentation/DVS/natality/UserGuide2021.pdf#page=76"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "1,80. Коэффициенттердің қосындысы 360. Әр топтың ені 5 жыл, ал коэффициент бөлігі 1000 әйелге шаққан. Бір әйелге шаққандағы жиынтық коэффициент 360·5/1000=1,80."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Жасқа тән туу деңгейлерінен жиынтық коэффициент",
+          "learningObjective": "«Жасқа тән туу деңгейлерінен жиынтық коэффициент» тақырыбы бойынша демографиялық деректі түсіндіріп, дұрыс қорытынды жасау.",
+          "officialSection": "Әлеуметтік география"
+        }
+      ]
     }
   ]
 }
