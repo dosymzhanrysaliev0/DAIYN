@@ -5413,6 +5413,758 @@
           "officialSection": "Стереометрия"
         }
       ]
+    },
+    {
+      "id": "variant-eight-section-4",
+      "title": "Теңсіздіктер",
+      "questions": [
+        {
+          "id": "mathematics-v8-01",
+          "subjectId": "mathematics",
+          "topicId": "variant-eight-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "x < −1,2 теңсіздігін қанағаттандыратын ең үлкен бүтін санды тап.",
+          "answers": [
+            "−3",
+            "−1",
+            "−2",
+            "0"
+          ],
+          "correctIndex": 2,
+          "explanation": "−2 саны −1,2-ден кіші, ал одан кейінгі бүтін сан −1 берілген шектен үлкен.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Intermediate Algebra 2e, 2.5. Сызықтық теңсіздіктер, сан аралықтары",
+            "url": "https://openstax.org/books/intermediate-algebra-2e/pages/2-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "−2 саны −1,2-ден кіші, ал одан кейінгі бүтін сан −1 берілген шектен үлкен."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Сан аралығындағы бүтін шек",
+          "learningObjective": "Қатаң шектен кіші ең үлкен бүтін санды табу.",
+          "officialSection": "Теңсіздіктер"
+        },
+        {
+          "id": "mathematics-v8-02",
+          "subjectId": "mathematics",
+          "topicId": "variant-eight-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "6x + 7 ≤ 8x − 1 теңсіздігін шеш.",
+          "answers": [
+            "x ≥ 4",
+            "x ≤ 4",
+            "x > 4",
+            "x ≥ −4"
+          ],
+          "correctIndex": 0,
+          "explanation": "Екі жақтан 6x-ті азайтып, 1-ді қосқанда 8 ≤ 2x шығады. 2-ге бөлгенде x ≥ 4.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Intermediate Algebra 2e, 2.5. Сызықтық теңсіздіктер, сан аралықтары",
+            "url": "https://openstax.org/books/intermediate-algebra-2e/pages/2-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Екі жақтан 6x-ті азайтып, 1-ді қосқанда 8 ≤ 2x шығады. 2-ге бөлгенде x ≥ 4."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Айнымалысы екі жақта тұрған теңсіздік",
+          "learningObjective": "Ұқсас мүшелерді жинап, төменгі шекті анықтау.",
+          "officialSection": "Теңсіздіктер"
+        },
+        {
+          "id": "mathematics-v8-03",
+          "subjectId": "mathematics",
+          "topicId": "variant-eight-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "3(x − 2) > 3x + 4 теңсіздігінің шешімдер жиынын тап.",
+          "answers": [
+            "ℝ",
+            "(−∞; 10)",
+            "{10}",
+            "∅"
+          ],
+          "correctIndex": 3,
+          "explanation": "Жақшаны ашып, екі жақтан 3x-ті азайтсақ, −6 > 4 қалады. Бұл шарт ешқашан орындалмайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Intermediate Algebra 2e, 2.5. Сызықтық теңсіздіктер, сан аралықтары",
+            "url": "https://openstax.org/books/intermediate-algebra-2e/pages/2-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жақшаны ашып, екі жақтан 3x-ті азайтсақ, −6 > 4 қалады. Бұл шарт ешқашан орындалмайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Шешімі жоқ сызықтық теңсіздік",
+          "learningObjective": "Айнымалы қысқарғаннан кейін қалған шартты бағалау.",
+          "officialSection": "Теңсіздіктер"
+        },
+        {
+          "id": "mathematics-v8-04",
+          "subjectId": "mathematics",
+          "topicId": "variant-eight-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "(x + 1)² ≤ 0 теңсіздігінің шешімдер жиыны қандай?",
+          "answers": [
+            "∅",
+            "{−1}",
+            "{1}",
+            "ℝ"
+          ],
+          "correctIndex": 1,
+          "explanation": "Квадрат теріс мән қабылдамайды. Шарт тек x + 1 = 0 болғанда, яғни x = −1 нүктесінде орындалады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Intermediate Algebra 2e, 9.8. Квадрат теңсіздіктер",
+            "url": "https://openstax.org/books/intermediate-algebra-2e/pages/9-8-solve-quadratic-inequalities"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Квадрат теріс мән қабылдамайды. Шарт тек x + 1 = 0 болғанда, яғни x = −1 нүктесінде орындалады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Квадраттың нөлге тең болуы",
+          "learningObjective": "Квадраттың теріс болмайтынын қолданып шешімді табу.",
+          "officialSection": "Теңсіздіктер"
+        },
+        {
+          "id": "mathematics-v8-05",
+          "subjectId": "mathematics",
+          "topicId": "variant-eight-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "x² − 4x − 5 < 0 теңсіздігін шеш.",
+          "answers": [
+            "[−1; 5]",
+            "(−∞; −1) ∪ (5; +∞)",
+            "(−1; 5)",
+            "(1; 5)"
+          ],
+          "correctIndex": 2,
+          "explanation": "Көпмүше (x + 1)(x − 5) түріне жіктеледі. Екі көбейткіштің таңбасы −1 мен 5 арасында қарама-қарсы. Қатаң теңсіздік шеткі нүктелерді қамтымайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Intermediate Algebra 2e, 9.8. Квадрат теңсіздіктер",
+            "url": "https://openstax.org/books/intermediate-algebra-2e/pages/9-8-solve-quadratic-inequalities"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Көпмүше (x + 1)(x − 5) түріне жіктеледі. Екі көбейткіштің таңбасы −1 мен 5 арасында қарама-қарсы. Қатаң теңсіздік шеткі нүктелерді қамтымайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Параболаның осьтен төмен бөлігі",
+          "learningObjective": "Түбірлер арасындағы таңбаны анықтап, қатаң аралықты жазу.",
+          "officialSection": "Теңсіздіктер"
+        },
+        {
+          "id": "mathematics-v8-06",
+          "subjectId": "mathematics",
+          "topicId": "variant-eight-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "|3 − x| < 2 теңсіздігіне сай аралықты тап.",
+          "answers": [
+            "(1; 5)",
+            "[1; 5]",
+            "(−5; −1)",
+            "(−∞; 1) ∪ (5; +∞)"
+          ],
+          "correctIndex": 0,
+          "explanation": "|3 − x| — x пен 3-тің арақашықтығы. Ол 2-ден кем болса, 3 − 2 < x < 3 + 2, яғни 1 < x < 5.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Intermediate Algebra 2e, 2.7. Модуль таңбасы бар теңсіздіктер",
+            "url": "https://openstax.org/books/intermediate-algebra-2e/pages/2-7-solve-absolute-value-inequalities"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "|3 − x| — x пен 3-тің арақашықтығы. Ол 2-ден кем болса, 3 − 2 < x < 3 + 2, яғни 1 < x < 5."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Санның нүктеден қашықтығы",
+          "learningObjective": "Модульді екі жақты қатаң аралық ретінде түсіндіру.",
+          "officialSection": "Теңсіздіктер"
+        },
+        {
+          "id": "mathematics-v8-07",
+          "subjectId": "mathematics",
+          "topicId": "variant-eight-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай сан (x + 2)/(x − 4) < 0 теңсіздігін қанағаттандырады?",
+          "answers": [
+            "−3",
+            "−2",
+            "5",
+            "0"
+          ],
+          "correctIndex": 3,
+          "explanation": "x = 0 кезінде бөлшек 2/(−4) = −1/2. x = −3 және x = 5 кезінде мән оң, ал x = −2 кезінде нөл.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Intermediate Algebra 2e, 7.6. Рационал теңсіздіктер, нөлдер мен анықталу облысы",
+            "url": "https://openstax.org/books/intermediate-algebra-2e/pages/7-6-solve-rational-inequalities"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "x = 0 кезінде бөлшек 2/(−4) = −1/2. x = −3 және x = 5 кезінде мән оң, ал x = −2 кезінде нөл."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Рационал өрнектің таңбасын тексеру",
+          "learningObjective": "Берілген сандарды қойып, теріс бөлшек беретін мәнді табу.",
+          "officialSection": "Теңсіздіктер"
+        },
+        {
+          "id": "mathematics-v8-09",
+          "subjectId": "mathematics",
+          "topicId": "variant-eight-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "x ≤ −7 немесе x > 2 болатын сандар жиынын жаз.",
+          "answers": [
+            "[−7; 2]",
+            "(−∞; −7) ∪ [2; +∞)",
+            "(−∞; −7] ∪ (2; +∞)",
+            "(−7; 2)"
+          ],
+          "correctIndex": 2,
+          "explanation": "«Немесе» екі аралықты біріктіреді. Бірінші шарт −7-ні қамтиды. Екінші шарт 2-ні қамтымайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Intermediate Algebra 2e, 2.6. Құрама теңсіздік, қиылысу және бірігу",
+            "url": "https://openstax.org/books/intermediate-algebra-2e/pages/2-6-solve-compound-inequalities"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "«Немесе» екі аралықты біріктіреді. Бірінші шарт −7-ні қамтиды. Екінші шарт 2-ні қамтымайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Ажыратылған аралықтардың бірігуі",
+          "learningObjective": "Кемінде бір шарт орындалатын екі аралықты дұрыс біріктіру.",
+          "officialSection": "Теңсіздіктер"
+        },
+        {
+          "id": "mathematics-v8-11",
+          "subjectId": "mathematics",
+          "topicId": "variant-eight-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "−2x² + 4x + 6 ≥ 0 теңсіздігін шеш.",
+          "answers": [
+            "(−∞; −1] ∪ [3; +∞)",
+            "(−1; 3)",
+            "[1; 3]",
+            "[−1; 3]"
+          ],
+          "correctIndex": 3,
+          "explanation": "Өрнек −2(x + 1)(x − 3) түріне жіктеледі. Парабола тармақтары төмен қарайды. Сондықтан түбірлердің арасында өрнек оң, түбірлерде нөлге тең.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Intermediate Algebra 2e, 9.8. Квадрат теңсіздіктер",
+            "url": "https://openstax.org/books/intermediate-algebra-2e/pages/9-8-solve-quadratic-inequalities"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Өрнек −2(x + 1)(x − 3) түріне жіктеледі. Парабола тармақтары төмен қарайды. Сондықтан түбірлердің арасында өрнек оң, түбірлерде нөлге тең."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Теріс бас коэффициенті бар квадрат теңсіздік",
+          "learningObjective": "Параболаның бағытын және нөлдерін қолданып нөлден кем емес аралықты анықтау.",
+          "officialSection": "Теңсіздіктер"
+        },
+        {
+          "id": "mathematics-v8-12",
+          "subjectId": "mathematics",
+          "topicId": "variant-eight-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "(x² − 9)/(x − 3) ≥ 5 теңсіздігінің шешімі қандай?",
+          "answers": [
+            "[2; +∞)",
+            "[2; 3) ∪ (3; +∞)",
+            "(3; +∞)",
+            "(−∞; 2]"
+          ],
+          "correctIndex": 1,
+          "explanation": "x ≠ 3 кезінде бөлшек x + 3-ке тең. x + 3 ≥ 5 шарты x ≥ 2 береді. Бастапқы бөлшек x = 3 нүктесінде анықталмаған.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Intermediate Algebra 2e, 7.6. Рационал теңсіздіктер, нөлдер мен анықталу облысы",
+            "url": "https://openstax.org/books/intermediate-algebra-2e/pages/7-6-solve-rational-inequalities"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "x ≠ 3 кезінде бөлшек x + 3-ке тең. x + 3 ≥ 5 шарты x ≥ 2 береді. Бастапқы бөлшек x = 3 нүктесінде анықталмаған."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Қысқартудан кейінгі анықталу облысы",
+          "learningObjective": "Қысқартылған көбейткіштің нөлін шешімнен алып тастау.",
+          "officialSection": "Теңсіздіктер"
+        },
+        {
+          "id": "mathematics-v8-13",
+          "subjectId": "mathematics",
+          "topicId": "variant-eight-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "|2x + 1| ≥ 7 теңсіздігін шеш.",
+          "answers": [
+            "[−4; 3]",
+            "(−∞; −3] ∪ [4; +∞)",
+            "(−∞; −4] ∪ [3; +∞)",
+            "(−∞; −4) ∪ (3; +∞)"
+          ],
+          "correctIndex": 2,
+          "explanation": "2x + 1 ≤ −7 немесе 2x + 1 ≥ 7. Біріншісінен x ≤ −4, екіншісінен x ≥ 3 шығады. Екі шекара да кіреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Intermediate Algebra 2e, 2.7. Модуль таңбасы бар теңсіздіктер",
+            "url": "https://openstax.org/books/intermediate-algebra-2e/pages/2-7-solve-absolute-value-inequalities"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "2x + 1 ≤ −7 немесе 2x + 1 ≥ 7. Біріншісінен x ≤ −4, екіншісінен x ≥ 3 шығады. Екі шекара да кіреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Модульдің төменгі шегі",
+          "learningObjective": "Үлкен не тең модуль теңсіздігін екі тармаққа жіктеу.",
+          "officialSection": "Теңсіздіктер"
+        },
+        {
+          "id": "mathematics-v8-16",
+          "subjectId": "mathematics",
+          "topicId": "variant-eight-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "3/(x − 1) > 1 теңсіздігін шеш.",
+          "answers": [
+            "(−∞; 1) ∪ (4; +∞)",
+            "(1; 4)",
+            "[1; 4]",
+            "(1; 4]"
+          ],
+          "correctIndex": 1,
+          "explanation": "1-ді сол жаққа шығарсақ, (4 − x)/(x − 1) > 0. Алым мен бөлім қатар оң болатын 1 < x < 4 аралығы ғана жарайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Intermediate Algebra 2e, 7.6. Рационал теңсіздіктер, нөлдер мен анықталу облысы",
+            "url": "https://openstax.org/books/intermediate-algebra-2e/pages/7-6-solve-rational-inequalities"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "1-ді сол жаққа шығарсақ, (4 − x)/(x − 1) > 0. Алым мен бөлім қатар оң болатын 1 < x < 4 аралығы ғана жарайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Рационал теңсіздікті нөлмен салыстыру",
+          "learningObjective": "Бір бөлшекке келтіріп, алым мен бөлімнің таңбасын талдау.",
+          "officialSection": "Теңсіздіктер"
+        },
+        {
+          "id": "mathematics-v8-17",
+          "subjectId": "mathematics",
+          "topicId": "variant-eight-section-4",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "|x − 1| < x + 3 теңсіздігінің барлық шешімдерін тап.",
+          "answers": [
+            "(−3; +∞)",
+            "[−1; +∞)",
+            "(−1; +∞)",
+            "(−∞; −1)"
+          ],
+          "correctIndex": 2,
+          "explanation": "|u| < v шарты u < v және −u < v шарттарына тең. x − 1 < x + 3 әрқашан орындалады. 1 − x < x + 3 шарты x > −1 береді, бұл аралықта x + 3 оң.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Intermediate Algebra 2e, 2.7. Модуль таңбасы бар теңсіздіктер",
+            "url": "https://openstax.org/books/intermediate-algebra-2e/pages/2-7-solve-absolute-value-inequalities"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "|u| < v шарты u < v және −u < v шарттарына тең. x − 1 < x + 3 әрқашан орындалады. 1 − x < x + 3 шарты x > −1 береді, бұл аралықта x + 3 оң."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Айнымалы өрнекпен шектелген модуль",
+          "learningObjective": "Модульді екі теңсіздікке түрлендіріп, екеуінің ортақ шешімін табу.",
+          "officialSection": "Теңсіздіктер"
+        },
+        {
+          "id": "mathematics-v8-18",
+          "subjectId": "mathematics",
+          "topicId": "variant-eight-section-4",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "x² − 6x + a ≥ 0 теңсіздігі барлық нақты x үшін орындалуы үшін a қандай болуы керек?",
+          "answers": [
+            "a ≥ 9",
+            "a > 9",
+            "a ≤ 9",
+            "a ≥ 6"
+          ],
+          "correctIndex": 0,
+          "explanation": "Өрнек (x − 3)² + a − 9 түріне келеді. Ең кіші мән x = 3 кезінде a − 9-ға тең. Демек a − 9 ≥ 0, яғни a ≥ 9.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Intermediate Algebra 2e, 9.2 және 9.8. Толық квадрат және квадрат теңсіздік",
+            "url": "https://openstax.org/books/intermediate-algebra-2e/pages/9-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Өрнек (x − 3)² + a − 9 түріне келеді. Ең кіші мән x = 3 кезінде a − 9-ға тең. Демек a − 9 ≥ 0, яғни a ≥ 9."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Параметр және параболаның минимумы",
+          "learningObjective": "Өрнектің барлық нақты x үшін теріс болмау шартын табу.",
+          "officialSection": "Теңсіздіктер"
+        },
+        {
+          "id": "mathematics-v8-20",
+          "subjectId": "mathematics",
+          "topicId": "variant-eight-section-4",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "(x − 6)²(x + 3)/(x − 4) ≤ 0 теңсіздігінің шешімдер жиынын тап.",
+          "answers": [
+            "[−3; 4)",
+            "[−3; 4) ∪ {6}",
+            "[−3; 4] ∪ {6}",
+            "[−3; 6]"
+          ],
+          "correctIndex": 1,
+          "explanation": "x ≠ 6 кезінде квадрат көбейткіш оң, сондықтан таңбаны (x + 3)/(x − 4) береді. Осы бөлшек [−3; 4) аралығында оң емес. x = 6 кезінде бастапқы алым нөл, бөлім нөл емес, сондықтан 6 да шешім.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Intermediate Algebra 2e, 7.6. Рационал теңсіздіктер, нөлдер мен анықталу облысы",
+            "url": "https://openstax.org/books/intermediate-algebra-2e/pages/7-6-solve-rational-inequalities"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "x ≠ 6 кезінде квадрат көбейткіш оң, сондықтан таңбаны (x + 3)/(x − 4) береді. Осы бөлшек [−3; 4) аралығында оң емес. x = 6 кезінде бастапқы алым нөл, бөлім нөл емес, сондықтан 6 да шешім."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Жұп еселі түбір және жеке шешім",
+          "learningObjective": "Таңба ауыспайтын алым түбірін, бөлім нөлін және шешім аралығын ажырату.",
+          "officialSection": "Теңсіздіктер"
+        }
+      ]
+    },
+    {
+      "id": "variant-eight-section-5",
+      "title": "Теңсіздіктер жүйесі",
+      "questions": [
+        {
+          "id": "mathematics-v8-08",
+          "subjectId": "mathematics",
+          "topicId": "variant-eight-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "x ≥ −4 және x < 1 шарттарын қатар қанағаттандыратын аралық қандай?",
+          "answers": [
+            "(−4; 1]",
+            "[−4; 1)",
+            "(−∞; 1)",
+            "[−4; +∞)"
+          ],
+          "correctIndex": 1,
+          "explanation": "Сандар −4-тен кіші болмауы және 1-ден кіші болуы керек. −4 кіреді, 1 кірмейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Intermediate Algebra 2e, 2.6. Құрама теңсіздік, қиылысу және бірігу",
+            "url": "https://openstax.org/books/intermediate-algebra-2e/pages/2-6-solve-compound-inequalities"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Сандар −4-тен кіші болмауы және 1-ден кіші болуы керек. −4 кіреді, 1 кірмейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Екі сан аралығының қиылысуы",
+          "learningObjective": "Екі сызықтық шартқа бірдей сай аралықты табу.",
+          "officialSection": "Теңсіздіктер жүйесі"
+        },
+        {
+          "id": "mathematics-v8-10",
+          "subjectId": "mathematics",
+          "topicId": "variant-eight-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "x ≥ 3 және x < 3 теңсіздіктер жүйесінің шешімдер жиынын тап.",
+          "answers": [
+            "∅",
+            "{3}",
+            "ℝ",
+            "(−∞; 3)"
+          ],
+          "correctIndex": 0,
+          "explanation": "3-тен кіші сан бірінші шартты орындамайды. 3 және одан үлкен сандар екінші шартты орындамайды. Ортақ шешім жоқ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Intermediate Algebra 2e, 2.6. Құрама теңсіздік, қиылысу және бірігу",
+            "url": "https://openstax.org/books/intermediate-algebra-2e/pages/2-6-solve-compound-inequalities"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "3-тен кіші сан бірінші шартты орындамайды. 3 және одан үлкен сандар екінші шартты орындамайды. Ортақ шешім жоқ."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Үйлеспейтін шекаралар",
+          "learningObjective": "Ортақ нүктесі жоқ екі теңсіздікті анықтау.",
+          "officialSection": "Теңсіздіктер жүйесі"
+        },
+        {
+          "id": "mathematics-v8-14",
+          "subjectId": "mathematics",
+          "topicId": "variant-eight-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "(x + 5)(x − 2) ≤ 0 және x − 1 > 0 шарттарын қатар шеш.",
+          "answers": [
+            "(1; 2]",
+            "[1; 2]",
+            "[−5; 2]",
+            "(1; +∞)"
+          ],
+          "correctIndex": 0,
+          "explanation": "Көбейтінді [−5; 2] аралығында оң емес. Екінші шарт x > 1 болғандықтан, қиылысуы (1; 2].",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Intermediate Algebra 2e, 9.8. Квадрат теңсіздіктер",
+            "url": "https://openstax.org/books/intermediate-algebra-2e/pages/9-8-solve-quadratic-inequalities"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Көбейтінді [−5; 2] аралығында оң емес. Екінші шарт x > 1 болғандықтан, қиылысуы (1; 2]."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Сызықтық және квадрат шарттардың қиылысуы",
+          "learningObjective": "Квадрат теңсіздігінің шешіміне екінші шектеуді қолдану.",
+          "officialSection": "Теңсіздіктер жүйесі"
+        },
+        {
+          "id": "mathematics-v8-15",
+          "subjectId": "mathematics",
+          "topicId": "variant-eight-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2x + y ≤ 9 және x − y ≤ 1. Егер x = 2 болса, y-тің мүмкін мәндері қай аралықта?",
+          "answers": [
+            "[−1; 5]",
+            "(1; 5)",
+            "[1; 7]",
+            "[1; 5]"
+          ],
+          "correctIndex": 3,
+          "explanation": "x = 2 болғанда 4 + y ≤ 9 шарты y ≤ 5 береді. Ал 2 − y ≤ 1 шартынан y ≥ 1 шығады. Екі шеткі мән де жарайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Intermediate Algebra 2e, 4.7. Екі айнымалысы бар сызықтық теңсіздіктер жүйесі",
+            "url": "https://openstax.org/books/intermediate-algebra-2e/pages/4-key-concepts"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "x = 2 болғанда 4 + y ≤ 9 шарты y ≤ 5 береді. Ал 2 − y ≤ 1 шартынан y ≥ 1 шығады. Екі шеткі мән де жарайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Екі айнымалы жүйесіндегі бекітілген қима",
+          "learningObjective": "x белгілі болғанда y-тің екі шегін жүйеден шығару.",
+          "officialSection": "Теңсіздіктер жүйесі"
+        },
+        {
+          "id": "mathematics-v8-19",
+          "subjectId": "mathematics",
+          "topicId": "variant-eight-section-5",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "(x + 2)/(x − 2) ≥ 0 және (x − 1)/(x + 4) < 0 теңсіздіктер жүйесін шеш.",
+          "answers": [
+            "[−4; −2]",
+            "(−4; 1)",
+            "(2; +∞)",
+            "(−4; −2]"
+          ],
+          "correctIndex": 3,
+          "explanation": "Бірінші шарттың шешімі (−∞; −2] ∪ (2; +∞). Екінші шарт (−4; 1) аралығында орындалады. Қиылысуы (−4; −2].",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Intermediate Algebra 2e, 7.6. Рационал теңсіздіктер, нөлдер мен анықталу облысы",
+            "url": "https://openstax.org/books/intermediate-algebra-2e/pages/7-6-solve-rational-inequalities"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бірінші шарттың шешімі (−∞; −2] ∪ (2; +∞). Екінші шарт (−4; 1) аралығында орындалады. Қиылысуы (−4; −2]."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Рационал теңсіздіктердің қиылысуы",
+          "learningObjective": "Бөлім нөлдерін бөлек алып, екі таңба кестесінің шешімін қиылыстыру.",
+          "officialSection": "Теңсіздіктер жүйесі"
+        }
+      ]
     }
   ]
 }

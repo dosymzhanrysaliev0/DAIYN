@@ -500,7 +500,7 @@
       "name": "Математика",
       "icon": "∑",
       "mandatory": false,
-      "questionCount": 143,
+      "questionCount": 163,
       "approvedQuestionCount": 0,
       "file": "./questions/mathematics.json",
       "topics": [
@@ -628,6 +628,16 @@
           "id": "variant-seven-section-9",
           "title": "Стереометрия",
           "questionCount": 3
+        },
+        {
+          "id": "variant-eight-section-4",
+          "title": "Теңсіздіктер",
+          "questionCount": 15
+        },
+        {
+          "id": "variant-eight-section-5",
+          "title": "Теңсіздіктер жүйесі",
+          "questionCount": 5
         }
       ],
       "approvedBreakdown": {
@@ -649,7 +659,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 143
+      "availableQuestionCount": 163
     },
     {
       "id": "physics",
