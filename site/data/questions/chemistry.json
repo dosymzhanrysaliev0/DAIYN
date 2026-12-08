@@ -5389,6 +5389,752 @@
           "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
         }
       ]
+    },
+    {
+      "id": "variant-eight-section-5",
+      "title": "Көмірсутектердің құрылысы мен изомериясы",
+      "questions": [
+        {
+          "id": "chemistry-v8-01",
+          "subjectId": "chemistry",
+          "topicId": "variant-eight-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ашық тізбекті алканның молекуласында 7 көміртек атомы бар. Оның молекулалық формуласы қандай?",
+          "answers": [
+            "C₇H₁₄",
+            "C₇H₁₆",
+            "C₇H₁₂",
+            "C₇H₁₈"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ашық тізбекті алкандардың формуласы CₙH₂ₙ₊₂. n = 7 болса, сутек атомдарының саны 16 болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Organic Chemistry · 3.2 Alkanes and Alkane Isomers",
+            "url": "https://openstax.org/books/organic-chemistry/pages/3-2-alkanes-and-alkane-isomers"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ашық тізбекті алкандардың формуласы CₙH₂ₙ₊₂. n = 7 болса, сутек атомдарының саны 16 болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Алкандардың жалпы формуласы",
+          "learningObjective": "Ашық тізбекті алканның формуласын көміртек санынан табу.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v8-02",
+          "subjectId": "chemistry",
+          "topicId": "variant-eight-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "CH₃–CH₂–CH₃ молекуласы көмірсутектердің қай класына жатады?",
+          "answers": [
+            "Алкендерге",
+            "Алкиндерге",
+            "Циклоалкандарға",
+            "Алкандарға"
+          ],
+          "correctIndex": 3,
+          "explanation": "Пропанның көміртек тізбегі ашық және онда тек дара байланыстар бар. Сондықтан ол алканға жатады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Organic Chemistry · 3.2 Alkanes and Alkane Isomers",
+            "url": "https://openstax.org/books/organic-chemistry/pages/3-2-alkanes-and-alkane-isomers"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Пропанның көміртек тізбегі ашық және онда тек дара байланыстар бар. Сондықтан ол алканға жатады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Қаныққан көмірсутек",
+          "learningObjective": "Ашық тізбекті қаныққан көмірсутекті байланыс түрімен анықтау.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v8-03",
+          "subjectId": "chemistry",
+          "topicId": "variant-eight-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Алкендегі бір C=C қос байланысының құрамы қандай?",
+          "answers": [
+            "Екі σ байланысы",
+            "Екі π байланысы",
+            "Бір σ және бір π байланысы",
+            "Бір σ және екі π байланысы"
+          ],
+          "correctIndex": 2,
+          "explanation": "Қос байланыстың бір бөлігі көміртек атомдарын қосатын ось бойымен қабысудан, ал екінші бөлігі p-орбитальдардың бүйірлей қабысуынан түзіледі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Organic Chemistry · 7.4 Cis–Trans Isomerism in Alkenes",
+            "url": "https://openstax.org/books/organic-chemistry/pages/7-4-cis-trans-isomerism-in-alkenes"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қос байланыстың бір бөлігі көміртек атомдарын қосатын ось бойымен қабысудан, ал екінші бөлігі p-орбитальдардың бүйірлей қабысуынан түзіледі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Алкеннің қос байланысы",
+          "learningObjective": "Қос байланыстың құрамындағы σ және π байланыстарын ажырату.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v8-04",
+          "subjectId": "chemistry",
+          "topicId": "variant-eight-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Пентан мен 2-метилбутанның формуласы C₅H₁₂. Біріншісінің көміртек тізбегі түзу, екіншісінікі тармақталған. Екеуінің арасындағы қатынас қандай?",
+          "answers": [
+            "Құрылыстық изомерлер",
+            "Қатарлас гомологтар",
+            "Бір молекуланың екі түрлі жазылуы",
+            "Цис-транс изомерлер"
+          ],
+          "correctIndex": 0,
+          "explanation": "Молекулалық формула бірдей, ал көміртек атомдарының байланысу реті әртүрлі. Бұл құрылыстық изомерияға жатады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Organic Chemistry · 3.2 Alkanes and Alkane Isomers",
+            "url": "https://openstax.org/books/organic-chemistry/pages/3-2-alkanes-and-alkane-isomers"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Молекулалық формула бірдей, ал көміртек атомдарының байланысу реті әртүрлі. Бұл құрылыстық изомерияға жатады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Құрылыстық изомер ұғымы",
+          "learningObjective": "Молекулалық формула мен байланысу ретін пайдаланып изомерді тану.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v8-05",
+          "subjectId": "chemistry",
+          "topicId": "variant-eight-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Негізгі тізбекке бірінші көміртегі арқылы жалғанатын –CH₂–CH₃ орынбасары қалай аталады?",
+          "answers": [
+            "Метил",
+            "Этил",
+            "Пропил",
+            "Изопропил"
+          ],
+          "correctIndex": 1,
+          "explanation": "Екі көміртектен тұратын –CH₂–CH₃ орынбасары этил тобы деп аталады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Organic Chemistry · 3.3 Alkyl Groups",
+            "url": "https://openstax.org/books/organic-chemistry/pages/3-3-alkyl-groups"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Екі көміртектен тұратын –CH₂–CH₃ орынбасары этил тобы деп аталады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Этил тобы",
+          "learningObjective": "Қысқартылған формуладан этил тобын ажырату.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v8-06",
+          "subjectId": "chemistry",
+          "topicId": "variant-eight-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Циклооктанның сегіз көміртегі бір сақина құрайды, байланыстардың бәрі дара. Оның формуласы қандай?",
+          "answers": [
+            "C₈H₁₈",
+            "C₈H₁₄",
+            "C₈H₁₆",
+            "C₈H₈"
+          ],
+          "correctIndex": 2,
+          "explanation": "Сақинадағы әр көміртек екі көршісімен байланысады және екі сутек ұстайды. Сегіз CH₂ тобының жалпы формуласы C₈H₁₆.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Organic Chemistry · 4.1 Naming Cycloalkanes",
+            "url": "https://openstax.org/books/organic-chemistry/pages/4-1-naming-cycloalkanes"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Сақинадағы әр көміртек екі көршісімен байланысады және екі сутек ұстайды. Сегіз CH₂ тобының жалпы формуласы C₈H₁₆."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Бір сақиналы циклоалкан",
+          "learningObjective": "Қос байланысы жоқ бір сақиналы көмірсутектің формуласын анықтау.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v8-07",
+          "subjectId": "chemistry",
+          "topicId": "variant-eight-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "CH₃–CH₂–CH(CH₂CH₂CH₃)–CH₂–CH₃ формуласындағы алканды атау үшін ең ұзын тізбек неше көміртекті қамтуы керек?",
+          "answers": [
+            "6",
+            "5",
+            "7",
+            "8"
+          ],
+          "correctIndex": 0,
+          "explanation": "Жолды бір этил тармағының шетінен орталық CH арқылы жақшадағы пропилдің шетіне дейін жүргізсек, 2 + 1 + 3 = 6 көміртек қамтылады. Формуладағы көлденең жолда бес көміртек бар.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Organic Chemistry · 3.4 Naming Alkanes",
+            "url": "https://openstax.org/books/organic-chemistry/pages/3-4-naming-alkanes"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жолды бір этил тармағының шетінен орталық CH арқылы жақшадағы пропилдің шетіне дейін жүргізсек, 2 + 1 + 3 = 6 көміртек қамтылады. Формуладағы көлденең жолда бес көміртек бар."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Тізбектегі негізгі атау",
+          "learningObjective": "Тармақталған алканның ең ұзын тізбегін тану.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v8-08",
+          "subjectId": "chemistry",
+          "topicId": "variant-eight-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "CH₃–CH(CH₃)–CH₂–CH₃ молекуласындағы жақшадағы метил жалғанған CH атомы қандай көміртекке жатады?",
+          "answers": [
+            "Біріншілік",
+            "Екіншілік",
+            "Төртіншілік",
+            "Үшіншілік"
+          ],
+          "correctIndex": 3,
+          "explanation": "Көрсетілген CH көміртегі екі CH₃ тобымен және бір CH₂ тобымен тікелей жалғасқан. Үш көміртек көршісі бар атом үшіншілік деп аталады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Organic Chemistry · 3.3 Alkyl Groups",
+            "url": "https://openstax.org/books/organic-chemistry/pages/3-3-alkyl-groups"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Көрсетілген CH көміртегі екі CH₃ тобымен және бір CH₂ тобымен тікелей жалғасқан. Үш көміртек көршісі бар атом үшіншілік деп аталады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Үшіншілік көміртек",
+          "learningObjective": "Көміртек атомының көршілерін санап, түрін анықтау.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v8-09",
+          "subjectId": "chemistry",
+          "topicId": "variant-eight-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бут-2-енде екі метил тобы қос байланыстың бір жағында орналасқан. Қай белгі дұрыс?",
+          "answers": [
+            "Транс",
+            "Гош",
+            "Цис",
+            "Анти"
+          ],
+          "correctIndex": 2,
+          "explanation": "Қос байланыспен жалғасқан көміртектердің әрқайсысына метил мен сутек жалғанған. Екі метил бір жақта тұрса, бұл цис-бут-2-ен болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Organic Chemistry · 7.4 Cis–Trans Isomerism in Alkenes",
+            "url": "https://openstax.org/books/organic-chemistry/pages/7-4-cis-trans-isomerism-in-alkenes"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қос байланыспен жалғасқан көміртектердің әрқайсысына метил мен сутек жалғанған. Екі метил бір жақта тұрса, бұл цис-бут-2-ен болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Цис орналасу",
+          "learningObjective": "Қос байланысқа қатысты бірдей топтардың кеңістікте орналасуын тану.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v8-10",
+          "subjectId": "chemistry",
+          "topicId": "variant-eight-section-5",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бес көміртекті дара байланыстардан тұратын сақинаға бір метил тобы жалғанған. Қосылыстың атауы қандай?",
+          "answers": [
+            "Метилциклопентан",
+            "Этилциклобутан",
+            "Метилциклогексан",
+            "Циклогексан"
+          ],
+          "correctIndex": 0,
+          "explanation": "Негізгі қаңқа бес көміртекті сақина болғандықтан циклопентан деп аталады. Бір –CH₃ орынбасары атауға «метил» сөзін қосады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Organic Chemistry · 4.1 Naming Cycloalkanes",
+            "url": "https://openstax.org/books/organic-chemistry/pages/4-1-naming-cycloalkanes"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Негізгі қаңқа бес көміртекті сақина болғандықтан циклопентан деп аталады. Бір –CH₃ орынбасары атауға «метил» сөзін қосады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Циклоалканның атауы",
+          "learningObjective": "Сақинаны негізгі қаңқа ретінде таңдап, орынбасарды атау.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v8-11",
+          "subjectId": "chemistry",
+          "topicId": "variant-eight-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "CH₃–CH₂–CH₂–CH(CH₃)–CH₃ үшін жүйелік атауды таңда.",
+          "answers": [
+            "4-метилпентан",
+            "2-метилпентан",
+            "2-этилбутан",
+            "3-метилпентан"
+          ],
+          "correctIndex": 1,
+          "explanation": "Бес көміртек негізгі тізбекке кіреді. Оң жақтан санағанда тармақ 2-көміртекте, сол жақтан санағанда 4-көміртекте. Кіші нөмір алынады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Organic Chemistry · 3.4 Naming Alkanes",
+            "url": "https://openstax.org/books/organic-chemistry/pages/3-4-naming-alkanes"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бес көміртек негізгі тізбекке кіреді. Оң жақтан санағанда тармақ 2-көміртекте, сол жақтан санағанда 4-көміртекте. Кіші нөмір алынады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Алканды нөмірлеу",
+          "learningObjective": "Алкан атауында орынбасардың ең кіші нөмірін қолдану.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v8-12",
+          "subjectId": "chemistry",
+          "topicId": "variant-eight-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "CH₃–CH(CH₃)–CH₂–CH=CH–CH₃ құрылымының жүйелік атауы қандай?",
+          "answers": [
+            "2-метилгекс-4-ен",
+            "5-метилгекс-4-ен",
+            "2-метилгекс-2-ен",
+            "5-метилгекс-2-ен"
+          ],
+          "correctIndex": 3,
+          "explanation": "Қос байланысы бар негізгі тізбек алты көміртекті. Қос байланыс нөмірін 2 ету үшін оң жақтан санаймыз, сонда метил 5-орында.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Organic Chemistry · 7.3 Naming Alkenes",
+            "url": "https://openstax.org/books/organic-chemistry/pages/7-3-naming-alkenes"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қос байланысы бар негізгі тізбек алты көміртекті. Қос байланыс нөмірін 2 ету үшін оң жақтан санаймыз, сонда метил 5-орында."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Алкенді нөмірлеу",
+          "learningObjective": "Орынбасардан бұрын қос байланыстың нөміріне басымдық беру.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v8-13",
+          "subjectId": "chemistry",
+          "topicId": "variant-eight-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай қосылыстың цис және транс изомерлері болуы мүмкін?",
+          "answers": [
+            "Пент-1-ен",
+            "2-метилбут-2-ен",
+            "2-метилпропен",
+            "Гекс-3-ен"
+          ],
+          "correctIndex": 3,
+          "explanation": "Гекс-3-еннің қос байланысындағы әр көміртекке бір сутек пен бір этил жалғанған. Қалған нұсқалардың кемінде бір қос байланысты көміртегіне екі бірдей топ жалғанған.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Organic Chemistry · 7.4 Cis–Trans Isomerism in Alkenes",
+            "url": "https://openstax.org/books/organic-chemistry/pages/7-4-cis-trans-isomerism-in-alkenes"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Гекс-3-еннің қос байланысындағы әр көміртекке бір сутек пен бір этил жалғанған. Қалған нұсқалардың кемінде бір қос байланысты көміртегіне екі бірдей топ жалғанған."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Цис-транс изомерия шарты",
+          "learningObjective": "Қос байланыстың екі көміртегіндегі орынбасарларды салыстыру.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v8-14",
+          "subjectId": "chemistry",
+          "topicId": "variant-eight-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "н-Октан мен 2,2,4-триметилпентан (изооктан) бірдей қысымда қайнатылады. Қайсысының қайнау температурасы жоғары?",
+          "answers": [
+            "Изооктандікі жоғары",
+            "Қайнау температуралары бірдей",
+            "н-Октандікі жоғары",
+            "Берілген екі заттың қайнау температурасын салыстыру мүмкін емес"
+          ],
+          "correctIndex": 2,
+          "explanation": "н-Октан шамамен 125,7 °C-та, ал тармақталған изооктан 99,3 °C-та қайнайды. Мұндағы мәндер бірдей қалыпты қысымға қатысты.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Organic Chemistry · 3.5 Properties of Alkanes",
+            "url": "https://openstax.org/books/organic-chemistry/pages/3-5-properties-of-alkanes"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "н-Октан шамамен 125,7 °C-та, ал тармақталған изооктан 99,3 °C-та қайнайды. Мұндағы мәндер бірдей қалыпты қысымға қатысты."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Алкандардың қайнау температурасы",
+          "learningObjective": "Көміртек қаңқасының тармақталуын және физикалық қасиетті байланыстыру.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v8-15",
+          "subjectId": "chemistry",
+          "topicId": "variant-eight-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Гекс-1-ен мен гекс-2-еннің молекулалық формуласы және көміртек қаңқасы бірдей. Оларды қандай белгі ажыратады?",
+          "answers": [
+            "Көміртек саны",
+            "Қос байланыстың орны",
+            "Көміртек тізбегінің тармақталуы",
+            "Алкандарға не алкиндерге жатуы"
+          ],
+          "correctIndex": 1,
+          "explanation": "Екі қосылыс та алты көміртекті ашық тізбекті алкен. Атауындағы 1 және 2 сандары қос байланыс басталатын көміртектің нөмірін көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Organic Chemistry · 7.3 Naming Alkenes",
+            "url": "https://openstax.org/books/organic-chemistry/pages/7-3-naming-alkenes"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Екі қосылыс та алты көміртекті ашық тізбекті алкен. Атауындағы 1 және 2 сандары қос байланыс басталатын көміртектің нөмірін көрсетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Қос байланыстың орны бойынша изомерия",
+          "learningObjective": "Тізбекті өзгертпей, қос байланыс орнының өзгерісін тану.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v8-16",
+          "subjectId": "chemistry",
+          "topicId": "variant-eight-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "C₉H₁₆ көмірсутегінің қанықпаушылық дәрежесі қанша? Бір сақина немесе бір қос байланыс бір дәрежеге тең.",
+          "answers": [
+            "2",
+            "1",
+            "3",
+            "4"
+          ],
+          "correctIndex": 0,
+          "explanation": "Тоғыз көміртекті ашық қаныққан молекулада 20 сутек болар еді. Төрт сутек жетіспейді, әр екі сутекке бір дәреже сәйкес келеді. (20 − 16) ÷ 2 = 2.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Organic Chemistry · 7.2 Calculating the Degree of Unsaturation",
+            "url": "https://openstax.org/books/organic-chemistry/pages/7-2-calculating-the-degree-of-unsaturation"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тоғыз көміртекті ашық қаныққан молекулада 20 сутек болар еді. Төрт сутек жетіспейді, әр екі сутекке бір дәреже сәйкес келеді. (20 − 16) ÷ 2 = 2."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Формуладан қанықпаушылықты табу",
+          "learningObjective": "Молекулалық формуладан сутектің жетіспеуін және қанықпаушылық дәрежесін есептеу.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v8-17",
+          "subjectId": "chemistry",
+          "topicId": "variant-eight-section-5",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "C₆H₁₄ алканының ең ұзын үздіксіз көміртек тізбегі дәл төрт атом болатын неше құрылыстық изомері бар?",
+          "answers": [
+            "1",
+            "3",
+            "2",
+            "5"
+          ],
+          "correctIndex": 2,
+          "explanation": "Бұлар 2,2-диметилбутан және 2,3-диметилбутан. Нөмірді кері бағыттан беру бөлек қаңқа жасамайды. Гексанның ең ұзын тізбегі алты, метилпентандардікі бес атом.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Organic Chemistry · 3.2 Alkanes and Alkane Isomers",
+            "url": "https://openstax.org/books/organic-chemistry/pages/3-2-alkanes-and-alkane-isomers"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бұлар 2,2-диметилбутан және 2,3-диметилбутан. Нөмірді кері бағыттан беру бөлек қаңқа жасамайды. Гексанның ең ұзын тізбегі алты, метилпентандардікі бес атом."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Алкан қаңқасын толық түгендеу",
+          "learningObjective": "Қаңқаларды ең ұзын тізбек бойынша жіктеп, қайталанбайтын изомерлерді санау.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v8-18",
+          "subjectId": "chemistry",
+          "topicId": "variant-eight-section-5",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қос байланыстың сол көміртегінде жоғарыда –CH₃, төменде –CH₂CH₃ тұр. Оң көміртегінде жоғарыда –CH₂CH₂CH₃, төменде –CH(CH₃)₂ тұр. Басымдығы жоғары топтар қай жақта және белгісі қандай?",
+          "answers": [
+            "Екі басым топ та төменде, Z",
+            "Екі басым топ та жоғарыда, Z",
+            "Сол жақта төменде, оң жақта жоғарыда, E",
+            "Сол жақта жоғарыда, оң жақта төменде, E"
+          ],
+          "correctIndex": 0,
+          "explanation": "Сол жақта этил ([C,H,H]) метилден ([H,H,H]) басым. Оң жақта изопропил ([C,C,H]) түзу пропилден ([C,H,H]) басым. Екеуі де төменде орналасқандықтан белгісі Z.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Organic Chemistry · 7.5 Alkene Stereochemistry and the E,Z Designation",
+            "url": "https://openstax.org/books/organic-chemistry/pages/7-5-alkene-stereochemistry-and-the-e-z-designation"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Сол жақта этил ([C,H,H]) метилден ([H,H,H]) басым. Оң жақта изопропил ([C,C,H]) түзу пропилден ([C,H,H]) басым. Екеуі де төменде орналасқандықтан белгісі Z."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "E/Z белгісіне орынбасар басымдығы",
+          "learningObjective": "Көрші атомдар бойынша басымдықты есептеп, қос байланыстың конфигурациясын табу.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v8-19",
+          "subjectId": "chemistry",
+          "topicId": "variant-eight-section-5",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Көмірсутекте 10 көміртек атомы, бір сақина, бір C=C байланысы және бір C≡C байланысы бар. Басқа сақина не еселі байланыс жоқ. Молекулалық формуласы қандай?",
+          "answers": [
+            "C₁₀H₁₆",
+            "C₁₀H₁₄",
+            "C₁₀H₁₂",
+            "C₁₀H₁₈"
+          ],
+          "correctIndex": 1,
+          "explanation": "Қанықпаушылық дәрежесі 1 + 1 + 2 = 4. Ашық алкандағы 22 сутектен 2 × 4 = 8 сутекті шегерсек, 14 сутек қалады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Organic Chemistry · 7.2 Calculating the Degree of Unsaturation",
+            "url": "https://openstax.org/books/organic-chemistry/pages/7-2-calculating-the-degree-of-unsaturation"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қанықпаушылық дәрежесі 1 + 1 + 2 = 4. Ашық алкандағы 22 сутектен 2 × 4 = 8 сутекті шегерсек, 14 сутек қалады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Сақина мен үштік байланыстан формула",
+          "learningObjective": "Сақина мен бірнеше байланыс үлесін қосып, молекулалық формула табу.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v8-20",
+          "subjectId": "chemistry",
+          "topicId": "variant-eight-section-5",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "C₆H₁₂ формулалы ашық тізбекті алкеннің қос байланысы шеткі. Қос байланысты қамтитын ең ұзын тізбегінде дәл бес көміртек бар. Осы шарттарға сай неше құрылыстық изомер болады?",
+          "answers": [
+            "2",
+            "4",
+            "5",
+            "3"
+          ],
+          "correctIndex": 3,
+          "explanation": "Негізгі тізбек пент-1-ен, қалған бір көміртек метил тармағын береді. Оны тізбекті ұзартпай және қос байланысты шеткі күйінде сақтай отырып 2-, 3- немесе 4-орынға ғана жалғауға болады. Үш қаңқа шығады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Organic Chemistry · 7.3 Naming Alkenes",
+            "url": "https://openstax.org/books/organic-chemistry/pages/7-3-naming-alkenes"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Негізгі тізбек пент-1-ен, қалған бір көміртек метил тармағын береді. Оны тізбекті ұзартпай және қос байланысты шеткі күйінде сақтай отырып 2-, 3- немесе 4-орынға ғана жалғауға болады. Үш қаңқа шығады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Шеткі қос байланысы бар алкендерді санау",
+          "learningObjective": "Қос байланысты қамтитын негізгі тізбекті таңдап, жалғыз метил тармағының рұқсат етілген орындарын санау.",
+          "officialSection": "Химия және қоршаған орта"
+        }
+      ]
     }
   ]
 }
