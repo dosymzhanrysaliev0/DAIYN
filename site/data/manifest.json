@@ -591,7 +591,7 @@
       "name": "Физика",
       "icon": "ƒ",
       "mandatory": false,
-      "questionCount": 123,
+      "questionCount": 143,
       "approvedQuestionCount": 0,
       "file": "./questions/physics.json",
       "topics": [
@@ -649,6 +649,11 @@
           "id": "variant-six-section-3",
           "title": "Электр және магнетизм",
           "questionCount": 20
+        },
+        {
+          "id": "variant-seven-section-2",
+          "title": "Жылу физикасы",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -669,7 +674,8 @@
           "multiple-select": {},
           "matching": {}
         }
-      }
+      },
+      "availableQuestionCount": 143
     },
     {
       "id": "informatics",

@@ -243,7 +243,7 @@ test("all manifest question banks validate and preserve their real review status
   let drafts = 0;
   let sourceVerified = 0;
   let mathBank;
-  const subjectsWithSevenVariants = new Set(["math-literacy", "reading-literacy", "kazakhstan-history", "mathematics"]);
+  const subjectsWithSevenVariants = new Set(["math-literacy", "reading-literacy", "kazakhstan-history", "mathematics", "physics"]);
   for (const subject of manifest.subjects) {
     const bank = await json(`site/data/${subject.file.replace(/^\.\//, "")}`);
     const questions = bank.topics.flatMap((topic) => topic.questions);
@@ -266,9 +266,9 @@ test("all manifest question banks validate and preserve their real review status
       }
     }
   }
-  assert.equal(count, 2050);
+  assert.equal(count, 2070);
   assert.equal(drafts, 50);
-  assert.equal(sourceVerified, 2000);
+  assert.equal(sourceVerified, 2020);
   const mathQuestions = mathBank.topics.flatMap((topic) => topic.questions);
   const bySubtopic = (name) => mathQuestions.filter((question) => question.subtopic === name && question.reviewStatus === "source-verified");
   assert.ok(bySubtopic("Деректер ауқымы").every((question) => question.topicId === "data-analysis"));
