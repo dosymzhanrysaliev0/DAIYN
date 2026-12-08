@@ -5509,6 +5509,752 @@
           "officialSection": "Грамматикалық норма: синтаксис"
         }
       ]
+    },
+    {
+      "id": "variant-eight-section-2",
+      "title": "Лексика және сөздің қолданысы",
+      "questions": [
+        {
+          "id": "kazakh-language-v8-01",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-eight-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай сөйлемде «ауыр» сөзі заттың салмағын тікелей білдіреді?",
+          "answers": [
+            "Ауыр хабарды естіген жұрт үнсіз қалды.",
+            "Ауыр жәшікті екі адам көтерді.",
+            "Суретші ауыр кезеңді еске алды.",
+            "Ол досына ауыр сөз айтқысы келмеді."
+          ],
+          "correctIndex": 1,
+          "explanation": "Жәшік көтеруге салмағы жағынан ауыр. Қалған сөйлемдерде сөз хабардың, кезеңнің немесе сөздің адамға қалай әсер еткенін білдіреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "А. Аймұханова, Б. Нұрдәулетова · Практикалық қазақ тілінен жаттығулар жинағы · Лексика, § 1",
+            "url": "https://library.yu.edu.kz/wp-content/uploads/2024/08/ajmuhanova-a.a.-n%D2%B1rd%D3%99uletova-b.i.praktikaly%D2%9B-%D2%9Baza%D2%9B-tilinen-zhatty%D2%93ular-zhmna%D2%93y-fonetikaleksmkas%D3%A9z-%D2%9B%D2%B1ramy.pdf#page=22"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жәшік көтеруге салмағы жағынан ауыр. Қалған сөйлемдерде сөз хабардың, кезеңнің немесе сөздің адамға қалай әсер еткенін білдіреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Тура мағына",
+          "learningObjective": "Заттың нақты белгісін білдіретін қолданысты тану.",
+          "officialSection": "Лексикалық норма"
+        },
+        {
+          "id": "kazakh-language-v8-02",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-eight-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Жаңа келген оқушыға жетекшісі жылы сөз айтты» дегендегі «жылы» қандай мағына береді?",
+          "answers": [
+            "Бөлмені жылытатын",
+            "Дауыс қатты шыққан",
+            "Қатаң ескерту ретінде айтылған",
+            "Ілтипатпен, мейіріммен айтылған"
+          ],
+          "correctIndex": 3,
+          "explanation": "«Жылы» сөзінің тура мағынасы температураға қатысты. Бұл сөйлемде ол адамға көрсетілген мейірім мен ілтипатты білдіреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "А. Аймұханова, Б. Нұрдәулетова · Практикалық қазақ тілінен жаттығулар жинағы · Лексика, § 1",
+            "url": "https://library.yu.edu.kz/wp-content/uploads/2024/08/ajmuhanova-a.a.-n%D2%B1rd%D3%99uletova-b.i.praktikaly%D2%9B-%D2%9Baza%D2%9B-tilinen-zhatty%D2%93ular-zhmna%D2%93y-fonetikaleksmkas%D3%A9z-%D2%9B%D2%B1ramy.pdf#page=22"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Жылы» сөзінің тура мағынасы температураға қатысты. Бұл сөйлемде ол адамға көрсетілген мейірім мен ілтипатты білдіреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Ауыспалы мағына",
+          "learningObjective": "Температура атауының қарым-қатынасқа ауысуын тану.",
+          "officialSection": "Лексикалық норма"
+        },
+        {
+          "id": "kazakh-language-v8-03",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-eight-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай жұп батылдыққа қатысты мағыналас сөздерден тұрады?",
+          "answers": [
+            "Батыл — қорқақ",
+            "Ұқыпты — асығыс",
+            "Батыл — ержүрек",
+            "Салқын — жылы"
+          ],
+          "correctIndex": 2,
+          "explanation": "«Батыл» және «ержүрек» сөздері қорықпай әрекет ететін адамға қатысты жұмсала алады. Берілген жұптардың ішінде осы екеуінің мағынасы жақын.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "А. Аймұханова, Б. Нұрдәулетова · Практикалық қазақ тілінен жаттығулар жинағы · Лексика, § 2",
+            "url": "https://library.yu.edu.kz/wp-content/uploads/2024/08/ajmuhanova-a.a.-n%D2%B1rd%D3%99uletova-b.i.praktikaly%D2%9B-%D2%9Baza%D2%9B-tilinen-zhatty%D2%93ular-zhmna%D2%93y-fonetikaleksmkas%D3%A9z-%D2%9B%D2%B1ramy.pdf#page=23"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Батыл» және «ержүрек» сөздері қорықпай әрекет ететін адамға қатысты жұмсала алады. Берілген жұптардың ішінде осы екеуінің мағынасы жақын."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Синонимдік жұп",
+          "learningObjective": "Мағыналары жақын екі сөзді анықтау.",
+          "officialSection": "Лексикалық норма"
+        },
+        {
+          "id": "kazakh-language-v8-04",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-eight-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай сөздер қашықтыққа қатысты қарама-қарсы мағына береді?",
+          "answers": [
+            "Жақын — алыс",
+            "Жақын — жуық",
+            "Алыс — шалғай",
+            "Алыс — биік"
+          ],
+          "correctIndex": 0,
+          "explanation": "«Жақын» және «алыс» бір өлшемнің екі жағын, арақашықтықтың аз не көп екенін білдіреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "А. Аймұханова, Б. Нұрдәулетова · Практикалық қазақ тілінен жаттығулар жинағы · Лексика, § 2",
+            "url": "https://library.yu.edu.kz/wp-content/uploads/2024/08/ajmuhanova-a.a.-n%D2%B1rd%D3%99uletova-b.i.praktikaly%D2%9B-%D2%9Baza%D2%9B-tilinen-zhatty%D2%93ular-zhmna%D2%93y-fonetikaleksmkas%D3%A9z-%D2%9B%D2%B1ramy.pdf#page=23"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Жақын» және «алыс» бір өлшемнің екі жағын, арақашықтықтың аз не көп екенін білдіреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Антонимдік жұп",
+          "learningObjective": "Бір өлшемнің қарама-қарсы бағаларын тану.",
+          "officialSection": "Лексикалық норма"
+        },
+        {
+          "id": "kazakh-language-v8-05",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-eight-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Жаз биыл ерте келді» және «Есіміңді тізімге жаз» сөйлемдеріндегі «жаз» нені білдіреді?",
+          "answers": [
+            "Біріншісі демалысты, екіншісі сол демалыстың уақытын",
+            "Біріншісі жыл мезгілін, екіншісі таңбалап түсіру әрекетін",
+            "Екі сөйлемде де тек жыл мезгілін",
+            "Екі сөйлемде де тек қағазға түсіру әрекетін"
+          ],
+          "correctIndex": 1,
+          "explanation": "Бірінші «жаз» — жыл мезгілінің атауы. Екінші сөйлемде етістік бұйрық райда тұр. Тұлғалары бірдей болғанымен, мағыналары бөлек.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Торайғыров университеті · Қазіргі қазақ тілі лексикологиясы · Омонимдер",
+            "url": "https://textbook.tou.edu.kz/books/189/4.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бірінші «жаз» — жыл мезгілінің атауы. Екінші сөйлемде етістік бұйрық райда тұр. Тұлғалары бірдей болғанымен, мағыналары бөлек."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Тұлғасы сәйкес сөздер",
+          "learningObjective": "Бірдей жазылған сөздің мағынасын контекстен ажырату.",
+          "officialSection": "Лексикалық норма"
+        },
+        {
+          "id": "kazakh-language-v8-06",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-eight-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Жастар бұлақтың көзін жапқан жапырақтарды алды» деген сөйлемде «көз» дегеніміз не?",
+          "answers": [
+            "Судың жиналатын ыдысы",
+            "Судың бетіне түскен жарық",
+            "Су шығатын қайнар жер",
+            "Жерге түскен көлеңке"
+          ],
+          "correctIndex": 2,
+          "explanation": "«Бұлақтың көзі» тіркесінде «көз» судың шығып жатқан жерін атайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Г.Т. Әбікенова · Қазіргі қазақ тілі лексикологиясы · Көп мағыналы сөздер",
+            "url": "https://lib.tau-edu.kz/wp-content/uploads/2023/11/%D3%98%D0%B1%D1%96%D0%BA%D0%B5%D0%BD%D0%BE%D0%B2%D0%B0-%D0%93.%D0%A2.-%D2%9A%D0%B0%D0%B7%D1%96%D1%80%D0%B3%D1%96-%D2%9B%D0%B0%D0%B7%D0%B0%D2%9B-%D1%82%D1%96%D0%BB%D1%96-%D0%BB%D0%B5%D0%BA%D1%81%D0%B8%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F%D1%81%D1%8B.pdf#page=15"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Бұлақтың көзі» тіркесінде «көз» судың шығып жатқан жерін атайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Көп мағыналы сөз",
+          "learningObjective": "Сөздің контекстегі қосымша мағынасын түсіндіру.",
+          "officialSection": "Лексикалық норма"
+        },
+        {
+          "id": "kazakh-language-v8-07",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-eight-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Аружан өз сызбасының көрмеге таңдалғанын білгенде төбесі көкке жетті. Тұрақты тіркес қандай күйді білдіреді?",
+          "answers": [
+            "Қатты қуанды",
+            "Күтпеген жерден адасты",
+            "Қатты ұялды",
+            "Жаңалыққа сенбеді"
+          ],
+          "correctIndex": 0,
+          "explanation": "«Төбесі көкке жетті» тұтас қалпында өте қатты қуануды білдіреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Тіл саясаты комитеті · B1 қазақ тілінің лексика-грамматикалық минимумы · Тұрақты тіркестер",
+            "url": "https://portal.mtdi.kz/storage/media-files/1345/%D0%B21-%D0%BB%D0%B5%D0%BA%D1%81.-%D0%BC%D0%B8%D0%BD%D0%B8%D0%BC%D1%83%D0%BC.pdf#page=75"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Төбесі көкке жетті» тұтас қалпында өте қатты қуануды білдіреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Қатты қуану мәніндегі тіркес",
+          "learningObjective": "Фразеологизмнің тұтас мағынасын анықтау.",
+          "officialSection": "Лексикалық норма"
+        },
+        {
+          "id": "kazakh-language-v8-08",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-eight-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тарихи мәтінде «Уәзір ханға кеңес берді» делінген. «Хан» бұл сөйлемде лексиканың қай тобына жатады?",
+          "answers": [
+            "Жаңа сөз",
+            "Диалект сөз",
+            "Дыбысқа еліктеуіш сөз",
+            "Тарихи сөз"
+          ],
+          "correctIndex": 3,
+          "explanation": "Мұндағы «хан» өткен дәуірдегі билеуші лауазымын білдіреді. Осындай көне қоғамдық атаулар тарихи сөздерге жатады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Г.Т. Әбікенова · Қазіргі қазақ тілі лексикологиясы · Сөздік құрам және тарихи сөздер",
+            "url": "https://lib.tau-edu.kz/wp-content/uploads/2023/11/%D3%98%D0%B1%D1%96%D0%BA%D0%B5%D0%BD%D0%BE%D0%B2%D0%B0-%D0%93.%D0%A2.-%D2%9A%D0%B0%D0%B7%D1%96%D1%80%D0%B3%D1%96-%D2%9B%D0%B0%D0%B7%D0%B0%D2%9B-%D1%82%D1%96%D0%BB%D1%96-%D0%BB%D0%B5%D0%BA%D1%81%D0%B8%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F%D1%81%D1%8B.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Мұндағы «хан» өткен дәуірдегі билеуші лауазымын білдіреді. Осындай көне қоғамдық атаулар тарихи сөздерге жатады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Тарихи атау",
+          "learningObjective": "Белгілі дәуірдің билік жүйесін атайтын сөзді анықтау.",
+          "officialSection": "Лексикалық норма"
+        },
+        {
+          "id": "kazakh-language-v8-09",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-eight-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай тіркестің мағынасы ондағы сөздердің тура мағыналарынан құралады?",
+          "answers": [
+            "Таяқ тастам жер",
+            "Екі езуі екі құлағына жету",
+            "Қағазды бүктеу",
+            "Тайға таңба басқандай"
+          ],
+          "correctIndex": 2,
+          "explanation": "«Қағазды бүктеу» нақты зат пен шын әрекетті атайды. Өзге жауаптарда тіркес тұтас мағынаға ие.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Г.Т. Әбікенова · Қазіргі қазақ тілі лексикологиясы · Дәріс 11. Фразеологизмдердің қолданылу аясы",
+            "url": "https://lib.tau-edu.kz/wp-content/uploads/2023/11/%D3%98%D0%B1%D1%96%D0%BA%D0%B5%D0%BD%D0%BE%D0%B2%D0%B0-%D0%93.%D0%A2.-%D2%9A%D0%B0%D0%B7%D1%96%D1%80%D0%B3%D1%96-%D2%9B%D0%B0%D0%B7%D0%B0%D2%9B-%D1%82%D1%96%D0%BB%D1%96-%D0%BB%D0%B5%D0%BA%D1%81%D0%B8%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F%D1%81%D1%8B.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Қағазды бүктеу» нақты зат пен шын әрекетті атайды. Өзге жауаптарда тіркес тұтас мағынаға ие."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Еркін тіркес",
+          "learningObjective": "Тура мағынада құралған еркін тіркесті тұрақты тіркестерден ажырату.",
+          "officialSection": "Лексикалық норма"
+        },
+        {
+          "id": "kazakh-language-v8-10",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-eight-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Қас пен көздің арасында дәліз босап қалды» дегенде дәліз қаншалық тез босаған?",
+          "answers": [
+            "Лезде",
+            "Таңға жуық",
+            "Бірнеше сағаттан кейін",
+            "Келесі күні"
+          ],
+          "correctIndex": 0,
+          "explanation": "«Қас пен көздің арасында» өте қысқа мезгілді білдіреді. Сөйлемнің мағынасы — дәліздің лезде босауы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Торайғыров университеті · Мәшһүртанудың ғылыми негіздері және қазіргі гуманитарлық ғылымдар · Уақыт мәнді тіркестер",
+            "url": "https://www.sci-conf.tou.edu.kz/archiv/%D0%9C%D3%99%D1%88%D2%BB%D2%AF%D1%80%D1%82%D0%B0%D0%BD%D1%83%D0%B4%D1%8B%D2%A3%20%D2%93%D1%8B%D0%BB%D1%8B%D0%BC%D0%B8%20%D0%BD%D0%B5%D0%B3%D1%96%D0%B7%D0%B4%D0%B5%D1%80%D1%96%20%D0%B6%D3%99%D0%BD%D0%B5%20%D2%9B%D0%B0%D0%B7%D1%96%D1%80%D0%B3%D1%96%20%D0%B3%D1%83%D0%BC%D0%B0%D0%BD%D0%B8%D1%82%D0%B0%D1%80%D0%BB%D1%8B%D2%9B%20%D2%93%D1%8B%D0%BB%D1%8B%D0%BC%D0%B4%D0%B0%D1%80%D1%8B-2022-02-28%2017%3A03%3A54pm.pdf#page=118"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Қас пен көздің арасында» өте қысқа мезгілді білдіреді. Сөйлемнің мағынасы — дәліздің лезде босауы."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Лезде орындалған әрекет",
+          "learningObjective": "Мезгіл мәнді тұрақты тіркесті түсіну.",
+          "officialSection": "Лексикалық норма"
+        },
+        {
+          "id": "kazakh-language-v8-11",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-eight-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Хабар тарағанда бүкіл ауыл алаңға жиналды» деген сөйлемде «ауыл» сөзі нені білдіреді?",
+          "answers": [
+            "Тек ауыл үйлерін",
+            "Ауыл тұрғындарын",
+            "Ауылдың аумағын",
+            "Ауылдың орнын көрсететін картаны"
+          ],
+          "correctIndex": 1,
+          "explanation": "Алаңға мекеннің өзі жиналмайды. «Ауыл» сөзі мекен мен оны мекендейтін адамдардың байланысы арқылы тұрғындарды білдіріп тұр.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Г.Т. Әбікенова · Қазіргі қазақ тілі лексикологиясы · Мағынаның метонимиялық ауысуы",
+            "url": "https://lib.tau-edu.kz/wp-content/uploads/2023/11/%D3%98%D0%B1%D1%96%D0%BA%D0%B5%D0%BD%D0%BE%D0%B2%D0%B0-%D0%93.%D0%A2.-%D2%9A%D0%B0%D0%B7%D1%96%D1%80%D0%B3%D1%96-%D2%9B%D0%B0%D0%B7%D0%B0%D2%9B-%D1%82%D1%96%D0%BB%D1%96-%D0%BB%D0%B5%D0%BA%D1%81%D0%B8%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F%D1%81%D1%8B.pdf#page=5"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Алаңға мекеннің өзі жиналмайды. «Ауыл» сөзі мекен мен оны мекендейтін адамдардың байланысы арқылы тұрғындарды білдіріп тұр."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Мекен және оның адамдары",
+          "learningObjective": "Атау бірлігінің байланысты ұғымға ауысуын ажырату.",
+          "officialSection": "Лексикалық норма"
+        },
+        {
+          "id": "kazakh-language-v8-12",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-eight-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Олар шалғай ауылдағы кітапханаға кітап апарды». «Шалғай» сөзін қай сөзбен ауыстырғанда мекеннің қашықтығы туралы мағына сақталады?",
+          "answers": [
+            "Көрші",
+            "Іргелес",
+            "Ескі",
+            "Алыс"
+          ],
+          "correctIndex": 3,
+          "explanation": "«Шалғай» мен «алыс» бұл сөйлемде арақашықтықтың үлкен екенін білдіреді. Қалған сөздер жақындықты немесе уақытқа қатысты сипатты қосады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "А. Аймұханова, Б. Нұрдәулетова · Практикалық қазақ тілінен жаттығулар жинағы · Лексика, § 2",
+            "url": "https://library.yu.edu.kz/wp-content/uploads/2024/08/ajmuhanova-a.a.-n%D2%B1rd%D3%99uletova-b.i.praktikaly%D2%9B-%D2%9Baza%D2%9B-tilinen-zhatty%D2%93ular-zhmna%D2%93y-fonetikaleksmkas%D3%A9z-%D2%9B%D2%B1ramy.pdf#page=23"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Шалғай» мен «алыс» бұл сөйлемде арақашықтықтың үлкен екенін білдіреді. Қалған сөздер жақындықты немесе уақытқа қатысты сипатты қосады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Контекстегі синоним",
+          "learningObjective": "Синонимді сөйлем мағынасын сақтай отырып таңдау.",
+          "officialSection": "Лексикалық норма"
+        },
+        {
+          "id": "kazakh-language-v8-13",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-eight-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жүргізуші еске алу жиынында «Ол өткен жылы өмірден өтті» деді. «Өмірден өтті» деген қолданыстың қызметі қандай?",
+          "answers": [
+            "Оның басқа елге көшкенін айту",
+            "Қай күні туғанын дәл көрсету",
+            "Оқиғаның болғанын теріске шығару",
+            "Қайтыс болғанын жұмсартып жеткізу"
+          ],
+          "correctIndex": 3,
+          "explanation": "«Өмірден өтті» өлім туралы хабарды жұмсартады. Адамға ауыр тиетін ұғымды осылай сыпайы жеткізу эвфемизмге жатады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Г.Т. Әбікенова · Қазіргі қазақ тілі лексикологиясы · Эвфемизм",
+            "url": "https://lib.tau-edu.kz/wp-content/uploads/2023/11/%D3%98%D0%B1%D1%96%D0%BA%D0%B5%D0%BD%D0%BE%D0%B2%D0%B0-%D0%93.%D0%A2.-%D2%9A%D0%B0%D0%B7%D1%96%D1%80%D0%B3%D1%96-%D2%9B%D0%B0%D0%B7%D0%B0%D2%9B-%D1%82%D1%96%D0%BB%D1%96-%D0%BB%D0%B5%D0%BA%D1%81%D0%B8%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F%D1%81%D1%8B.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Өмірден өтті» өлім туралы хабарды жұмсартады. Адамға ауыр тиетін ұғымды осылай сыпайы жеткізу эвфемизмге жатады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Сыпайы сөз қолданысы",
+          "learningObjective": "Ойды әдепті жеткізетін эвфемизмді тану.",
+          "officialSection": "Лексикалық норма"
+        },
+        {
+          "id": "kazakh-language-v8-14",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-eight-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Қанат қараңғы дәлізге кіруден бас тартқан еді. Ағасы оны су жүрек деп әзілдеді». «Су жүрек» нені білдіреді?",
+          "answers": [
+            "Сабырлы",
+            "Аңғал",
+            "Қорқақ",
+            "Өркөкірек"
+          ],
+          "correctIndex": 2,
+          "explanation": "«Су жүрек» тіркесі қорқақтықты білдіреді. Дәлізге кіруден қорқуы осы мағынаны нақтылап тұр.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Тіл саясаты комитеті · B1 қазақ тілінің лексика-грамматикалық минимумы · Тұрақты тіркестер",
+            "url": "https://portal.mtdi.kz/storage/media-files/1345/%D0%B21-%D0%BB%D0%B5%D0%BA%D1%81.-%D0%BC%D0%B8%D0%BD%D0%B8%D0%BC%D1%83%D0%BC.pdf#page=75"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Су жүрек» тіркесі қорқақтықты білдіреді. Дәлізге кіруден қорқуы осы мағынаны нақтылап тұр."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Қорқақтықты бейнелейтін тіркес",
+          "learningObjective": "Тұрақты тіркестің бағалауыш мағынасын контекстен табу.",
+          "officialSection": "Лексикалық норма"
+        },
+        {
+          "id": "kazakh-language-v8-15",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-eight-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Адамның көзі» мен «иненің көзі» тіркестеріндегі «көз» туралы қай тұжырым дұрыс?",
+          "answers": [
+            "Екі тіркес те тек көру мүшесін атайды",
+            "Инедегі шағын тесіктің пішіндік ұқсастығы сөздің ауыспалы мағынасын тудырған",
+            "Ине туралы сөйлемде «көз» сан мөлшерін білдіреді",
+            "Бұл тіркестер сөз мағынасын тек жалғау арқылы өзгерткен"
+          ],
+          "correctIndex": 1,
+          "explanation": "Адамның көзі — көру мүшесі. Иненің көзі — жіп өткізетін шағын тесік. Оқу құралында бұл бір сөздің ұқсастыққа негізделген мағыналары ретінде беріледі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Торайғыров университеті · Қазіргі қазақ тілі лексикологиясы · Сөздің көп мағыналылығы",
+            "url": "https://textbook.tou.edu.kz/books/189/2.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Адамның көзі — көру мүшесі. Иненің көзі — жіп өткізетін шағын тесік. Оқу құралында бұл бір сөздің ұқсастыққа негізделген мағыналары ретінде беріледі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Мағыналық ортақ белгі",
+          "learningObjective": "Адам мүшесі мен зат бөлшегіне берілген ортақ атаудың негізін түсіндіру.",
+          "officialSection": "Лексикалық норма"
+        },
+        {
+          "id": "kazakh-language-v8-16",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-eight-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Күні жылы болса да, қонақ үйдегі қабылдау салқын болды: ешкім амандаспады». Осы сөйлемдегі «салқын» қай сипатты білдіреді?",
+          "answers": [
+            "Қарым-қатынастың ықылассыз болғанын",
+            "Сырттағы ауа температурасының төмен болғанын",
+            "Қабылдау бөлмесінде терезе ашық қалғанын",
+            "Қонақтардың әңгімесі ұзаққа созылғанын"
+          ],
+          "correctIndex": 0,
+          "explanation": "Амандаспау туралы кейінгі бөлік «салқын» сөзінің қабылдаудағы ықылассыздықты білдіріп тұрғанын көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "А. Аймұханова, Б. Нұрдәулетова · Практикалық қазақ тілінен жаттығулар жинағы · Лексика, § 1",
+            "url": "https://library.yu.edu.kz/wp-content/uploads/2024/08/ajmuhanova-a.a.-n%D2%B1rd%D3%99uletova-b.i.praktikaly%D2%9B-%D2%9Baza%D2%9B-tilinen-zhatty%D2%93ular-zhmna%D2%93y-fonetikaleksmkas%D3%A9z-%D2%9B%D2%B1ramy.pdf#page=22"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Амандаспау туралы кейінгі бөлік «салқын» сөзінің қабылдаудағы ықылассыздықты білдіріп тұрғанын көрсетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Ауысып қолданылған сын",
+          "learningObjective": "Физикалық қасиет адамның қатынасына ауысқанын контекстен анықтау.",
+          "officialSection": "Лексикалық норма"
+        },
+        {
+          "id": "kazakh-language-v8-17",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-eight-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Көрермен залы ду қол шапалақтады. Алғашқы орындаушы — жас домбырашы, өнердің жарық жұлдызы». «Зал» мен «жұлдыз» сөздерінің мағынасы қандай негізде ауысқан?",
+          "answers": [
+            "Екі сөз де бір заттың пішініне ұқсатылған",
+            "«Зал» ұқсастықпен, «жұлдыз» мекен мен адам байланысымен ауысқан",
+            "«Зал» мекен мен адамдардың байланысымен, «жұлдыз» бейнелік ұқсастықпен ауысқан",
+            "«Зал» мен «жұлдыз» тек тура мағынада жұмсалған"
+          ],
+          "correctIndex": 2,
+          "explanation": "Қол шапалақтағандар — залдағы көрермендер. Орын арқылы адамдарды айту метонимияға жатады. Өнерімен көзге түскен адамды жарық жұлдызға балау бейнелік ұқсастыққа, яғни метафораға негізделген.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Г.Т. Әбікенова · Қазіргі қазақ тілі лексикологиясы · Мағынаның метонимиялық ауысуы",
+            "url": "https://lib.tau-edu.kz/wp-content/uploads/2023/11/%D3%98%D0%B1%D1%96%D0%BA%D0%B5%D0%BD%D0%BE%D0%B2%D0%B0-%D0%93.%D0%A2.-%D2%9A%D0%B0%D0%B7%D1%96%D1%80%D0%B3%D1%96-%D2%9B%D0%B0%D0%B7%D0%B0%D2%9B-%D1%82%D1%96%D0%BB%D1%96-%D0%BB%D0%B5%D0%BA%D1%81%D0%B8%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F%D1%81%D1%8B.pdf#page=5"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қол шапалақтағандар — залдағы көрермендер. Орын арқылы адамдарды айту метонимияға жатады. Өнерімен көзге түскен адамды жарық жұлдызға балау бейнелік ұқсастыққа, яғни метафораға негізделген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Метонимия мен метафораны ажырату",
+          "learningObjective": "Мағына ауысуының негізін салыстырып, шектестік пен ұқсастықты ажырату.",
+          "officialSection": "Лексикалық норма"
+        },
+        {
+          "id": "kazakh-language-v8-18",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-eight-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ұстаз: «Атаңның атын дұрыс ата», — деді. Осы сөйлемдегі «атаңның» және жеке тұрған «ата» сөздері қандай мағына береді?",
+          "answers": [
+            "«Атаңның» туыстық атауды, «ата» есімді айту туралы бұйрықты білдіреді",
+            "Екеуі де туыстық қатынасты білдіреді",
+            "«Атаңның» бұйрықты, «ата» туыстық атауды білдіреді",
+            "Екеуі де атау туралы бұйрықты білдіреді"
+          ],
+          "correctIndex": 0,
+          "explanation": "«Атаңның» — туыс атауына тәуелдік пен ілік жалғауы жалғанған тұлға. «Ата» — атау етістігінің бұйрық райдағы тұлғасы. Түбірлердің дыбысталуы сәйкес болғанымен, осы жерде қызметтері бөлек.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Торайғыров университеті · Қазіргі қазақ тілі лексикологиясы · Омонимдер",
+            "url": "https://textbook.tou.edu.kz/books/189/4.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Атаңның» — туыс атауына тәуелдік пен ілік жалғауы жалғанған тұлға. «Ата» — атау етістігінің бұйрық райдағы тұлғасы. Түбірлердің дыбысталуы сәйкес болғанымен, осы жерде қызметтері бөлек."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Омоформа және сөз табы",
+          "learningObjective": "Бірдей жазылған тұлғаларды сөйлемдегі қызметі арқылы ажырату.",
+          "officialSection": "Лексикалық норма"
+        },
+        {
+          "id": "kazakh-language-v8-19",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-eight-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Оқушы өте анық түсіндірілген ойды «тайға таңба басқандай» деп сипаттады. «Таңба» сөзін «сурет» деп ауыстырып, сол қалыптасқан тіркесті сақтауға бола ма?",
+          "answers": [
+            "Иә, өйткені кез келген сөзді мағыналас сөзбен еркін ауыстыруға болады",
+            "Жоқ, тұрақты тіркестің қалыптасқан құрамы өзгерсе, оның дағдылы қалпы сақталмайды",
+            "Иә, себебі тіркестің қалыптасқан құрамын соңғы сөз ғана анықтайды",
+            "Жоқ, өйткені тұрақты тіркесті жазбаша қолдануға болмайды"
+          ],
+          "correctIndex": 1,
+          "explanation": "«Тайға таңба басқандай» анықтықты білдіретін дайын орам. «Сурет» сөзімен өзгертілген нұсқа әдеттегі қалыптасқан орамды сақтамайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Г.Т. Әбікенова · Қазіргі қазақ тілі лексикологиясы · Дәріс 11. Фразеологизмдердің қолданылу аясы",
+            "url": "https://lib.tau-edu.kz/wp-content/uploads/2023/11/%D3%98%D0%B1%D1%96%D0%BA%D0%B5%D0%BD%D0%BE%D0%B2%D0%B0-%D0%93.%D0%A2.-%D2%9A%D0%B0%D0%B7%D1%96%D1%80%D0%B3%D1%96-%D2%9B%D0%B0%D0%B7%D0%B0%D2%9B-%D1%82%D1%96%D0%BB%D1%96-%D0%BB%D0%B5%D0%BA%D1%81%D0%B8%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F%D1%81%D1%8B.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Тайға таңба басқандай» анықтықты білдіретін дайын орам. «Сурет» сөзімен өзгертілген нұсқа әдеттегі қалыптасқан орамды сақтамайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Тұтас тіркес және сөз алмастыру",
+          "learningObjective": "Тұрақты тіркестегі сөзді ауыстырғанда мағынаның сақталуын бағалау.",
+          "officialSection": "Лексикалық норма"
+        },
+        {
+          "id": "kazakh-language-v8-20",
+          "subjectId": "kazakh-language",
+          "topicId": "variant-eight-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Мәтінде «Ол қалың дәптер алды. Таңертең қалаға қалың тұман түсті» деген екі сөйлем бар. Редактор «қалың» сөзін қайталамау үшін екі жерге де «жуан» сөзін ұсынды. Қай түзету екі мағынаны да сақтайды?",
+          "answers": [
+            "«Жуан дәптер алды. Қалаға жуан тұман түсті».",
+            "«Ауыр дәптер алды. Қалаға алыс тұман түсті».",
+            "«Жуан дәптер алды. Қалаға жұқа тұман түсті».",
+            "«Қалың дәптер алды. Қалаға қою тұман түсті»."
+          ],
+          "correctIndex": 3,
+          "explanation": "Дәптер туралы сөз оның қалыңдығын білдіреді. Тұманның бұл жердегі сипаты — қоюлығы. «Қою тұман» мағынаны сақтайды, ал «жуан» сөзі бұл тіркеске үйлеспейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "А. Аймұханова, Б. Нұрдәулетова · Практикалық қазақ тілінен жаттығулар жинағы · Лексика, § 2",
+            "url": "https://library.yu.edu.kz/wp-content/uploads/2024/08/ajmuhanova-a.a.-n%D2%B1rd%D3%99uletova-b.i.praktikaly%D2%9B-%D2%9Baza%D2%9B-tilinen-zhatty%D2%93ular-zhmna%D2%93y-fonetikaleksmkas%D3%A9z-%D2%9B%D2%B1ramy.pdf#page=23"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Дәптер туралы сөз оның қалыңдығын білдіреді. Тұманның бұл жердегі сипаты — қоюлығы. «Қою тұман» мағынаны сақтайды, ал «жуан» сөзі бұл тіркеске үйлеспейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Сөздің тіркесімділігі және мағынаның дәлдігі",
+          "learningObjective": "Мағыналас сөздердің тіркесімділігін бағалап, екі сөйлемге сәйкес қолданысты табу.",
+          "officialSection": "Лексикалық норма"
+        }
+      ]
     }
   ]
 }
