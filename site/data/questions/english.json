@@ -5545,6 +5545,758 @@
           "officialSection": "Synthesis and analysis"
         }
       ]
+    },
+    {
+      "id": "variant-eight-section-3",
+      "title": "Modal verbs in sentences",
+      "questions": [
+        {
+          "id": "english-v8-01",
+          "subjectId": "english",
+          "topicId": "variant-eight-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "A museum sign says: “You ___ touch the drawings.” Touching them is forbidden. Choose the correct option.",
+          "answers": [
+            "do not have to",
+            "need not",
+            "must not",
+            "may"
+          ],
+          "correctIndex": 2,
+          "explanation": "Must not expresses a prohibition. Do not have to and need not would make the action optional.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "British Council LearnEnglish · Modals: permission and obligation",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Must not expresses a prohibition. Do not have to and need not would make the action optional."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Prohibition on a notice",
+          "learningObjective": "Recognize that must not expresses prohibition.",
+          "officialSection": "Syntax"
+        },
+        {
+          "id": "english-v8-02",
+          "subjectId": "english",
+          "topicId": "variant-eight-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "The workshop provides aprons, so participants ___ bring their own. They may bring one if they like.",
+          "answers": [
+            "do not have to",
+            "must not",
+            "cannot",
+            "have to"
+          ],
+          "correctIndex": 0,
+          "explanation": "Do not have to means bringing one is optional. Must not and cannot would express a ban in this context.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "British Council LearnEnglish · Modals: permission and obligation",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Do not have to means bringing one is optional. Must not and cannot would express a ban in this context."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Optional equipment",
+          "learningObjective": "Distinguish a missing requirement from a ban.",
+          "officialSection": "Syntax"
+        },
+        {
+          "id": "english-v8-03",
+          "subjectId": "english",
+          "topicId": "variant-eight-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "A guide states: “Members may book the piano room after 4 p.m.” What does may express here?",
+          "answers": [
+            "Past ability",
+            "A requirement",
+            "A prediction",
+            "Permission"
+          ],
+          "correctIndex": 3,
+          "explanation": "The guide gives members permission to make a booking after the stated time.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "British Council LearnEnglish · Modals: permission and obligation",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The guide gives members permission to make a booking after the stated time."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Formal written permission",
+          "learningObjective": "Identify may as a way to grant formal permission.",
+          "officialSection": "Syntax"
+        },
+        {
+          "id": "english-v8-04",
+          "subjectId": "english",
+          "topicId": "variant-eight-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Choose the polite question that asks for permission to borrow a visitor badge.",
+          "answers": [
+            "Shall I return your visitor badge?",
+            "Could I borrow a visitor badge?",
+            "Must I buy a visitor badge?",
+            "Did you borrow a visitor badge?"
+          ],
+          "correctIndex": 1,
+          "explanation": "Could I followed by the base form is a polite way to ask for permission. The other questions ask different things.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "British Council LearnEnglish · Modals: permission and obligation",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Could I followed by the base form is a polite way to ask for permission. The other questions ask different things."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "A polite request for permission",
+          "learningObjective": "Use could I to ask for permission politely.",
+          "officialSection": "Syntax"
+        },
+        {
+          "id": "english-v8-05",
+          "subjectId": "english",
+          "topicId": "variant-eight-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Last Friday, the venue had a rule that volunteers could enter only through the rear door. All volunteers ___ use that entrance.",
+          "answers": [
+            "might",
+            "can",
+            "had to",
+            "must have"
+          ],
+          "correctIndex": 2,
+          "explanation": "Had to expresses a past requirement. With a past participle, must have normally expresses a conclusion about a past event.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge English Grammar Today · Must",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/must"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Had to expresses a past requirement. With a past participle, must have normally expresses a conclusion about a past event."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Past requirement",
+          "learningObjective": "Use had to to describe a requirement in the past.",
+          "officialSection": "Syntax"
+        },
+        {
+          "id": "english-v8-06",
+          "subjectId": "english",
+          "topicId": "variant-eight-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Your friend is sorting name tags for a school event. Which question offers to take some of the work off their hands?",
+          "answers": [
+            "Do I have to wear a name tag?",
+            "Could I borrow your name tag?",
+            "Where should the name tags go?",
+            "Shall I sort the remaining name tags?"
+          ],
+          "correctIndex": 3,
+          "explanation": "Shall I plus a verb can offer to do a task for someone. Here the speaker offers to finish sorting the tags.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge English Grammar Today · Shall",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/shall"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Shall I plus a verb can offer to do a task for someone. Here the speaker offers to finish sorting the tags."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "An offer with shall I",
+          "learningObjective": "Recognize a speaker’s offer to do something.",
+          "officialSection": "Syntax"
+        },
+        {
+          "id": "english-v8-07",
+          "subjectId": "english",
+          "topicId": "variant-eight-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Choose the sentence that advises a beginner to save a spare copy of a file.",
+          "answers": [
+            "You should save a spare copy of the file.",
+            "You may have saved a spare copy of the file.",
+            "You must have saved a spare copy of the file.",
+            "You need not save a spare copy of the file."
+          ],
+          "correctIndex": 0,
+          "explanation": "Should save gives advice about an action. The other sentences express past possibility, a past conclusion, or lack of necessity.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge English Grammar Today · Should",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/should"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Should save gives advice about an action. The other sentences express past possibility, a past conclusion, or lack of necessity."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Present advice",
+          "learningObjective": "Recognize should as advice in context.",
+          "officialSection": "Syntax"
+        },
+        {
+          "id": "english-v8-08",
+          "subjectId": "english",
+          "topicId": "variant-eight-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "The recording starts in a minute. “We’d better close the window now, or the street noise will spoil the first take.” What does had better express?",
+          "answers": [
+            "An obligation the speakers already completed",
+            "Strong advice for this particular situation",
+            "An uncertain guess about the past",
+            "A request for permission to open the window"
+          ],
+          "correctIndex": 1,
+          "explanation": "Had better points to an advisable action now or in the future. Here street noise is the stated consequence of leaving the window open.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge English Grammar Today · Had better",
+            "url": "https://dictionary.cambridge.org/us/grammar/british-grammar/had-better"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Had better points to an advisable action now or in the future. Here street noise is the stated consequence of leaving the window open."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "A specific warning",
+          "learningObjective": "Use had better to give advice with an urgent consequence.",
+          "officialSection": "Syntax"
+        },
+        {
+          "id": "english-v8-09",
+          "subjectId": "english",
+          "topicId": "variant-eight-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "The label is already attached. You need not ___ it again.",
+          "answers": [
+            "to print",
+            "printing",
+            "printed",
+            "print"
+          ],
+          "correctIndex": 3,
+          "explanation": "In the semi-modal construction need not, the following verb is in its base form without to.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge English Grammar Today · Need",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/need"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "In the semi-modal construction need not, the following verb is in its base form without to."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Semi-modal need with a verb",
+          "learningObjective": "Choose the base form after need not.",
+          "officialSection": "Syntax"
+        },
+        {
+          "id": "english-v8-10",
+          "subjectId": "english",
+          "topicId": "variant-eight-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "By the age of ten, Daniya ___ read music well enough to play new songs on her own. Choose the form that describes her general ability then.",
+          "answers": [
+            "can",
+            "would have",
+            "could",
+            "has to"
+          ],
+          "correctIndex": 2,
+          "explanation": "Could can express a general past ability. The sentence describes an acquired skill she could use repeatedly.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge English Grammar Today · Could",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/could"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Could can express a general past ability. The sentence describes an acquired skill she could use repeatedly."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "General past ability",
+          "learningObjective": "Use could for an ability over a period in the past.",
+          "officialSection": "Syntax"
+        },
+        {
+          "id": "english-v8-11",
+          "subjectId": "english",
+          "topicId": "variant-eight-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "A ruler is optional. Which sentence correctly uses need with the noun phrase a ruler?",
+          "answers": [
+            "You need not a ruler.",
+            "You do not need a ruler.",
+            "You do not need to a ruler.",
+            "You need not to a ruler."
+          ],
+          "correctIndex": 1,
+          "explanation": "Before a noun phrase, need is a main verb and can be negated with do not. The semi-modal need not is followed by a base-form verb.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge English Grammar Today · Need",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/need"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Before a noun phrase, need is a main verb and can be negated with do not. The semi-modal need not is followed by a base-form verb."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Need followed by a noun",
+          "learningObjective": "Choose a main-verb form of need with a noun phrase.",
+          "officialSection": "Syntax"
+        },
+        {
+          "id": "english-v8-12",
+          "subjectId": "english",
+          "topicId": "variant-eight-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "When the hall’s clock stopped during the show, Sam ___ restart it before the next scene. The audience saw it working again. Which option directly expresses this single successful action?",
+          "answers": [
+            "managed to",
+            "might",
+            "used to",
+            "had to"
+          ],
+          "correctIndex": 0,
+          "explanation": "Managed to restart directly states that Sam succeeded. Had to describes a requirement and by itself does not say whether he succeeded.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge English Grammar Today · Could",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/could"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Managed to restart directly states that Sam succeeded. Had to describes a requirement and by itself does not say whether he succeeded."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Successful past action",
+          "learningObjective": "Distinguish a successful action on one occasion from general ability.",
+          "officialSection": "Syntax"
+        },
+        {
+          "id": "english-v8-13",
+          "subjectId": "english",
+          "topicId": "variant-eight-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "The clay model is still soft. Which sentence gives immediate advice against moving it?",
+          "answers": [
+            "You had better not to move it yet.",
+            "You had not better to move it yet.",
+            "You had better not move it yet.",
+            "You had better to not move it yet."
+          ],
+          "correctIndex": 2,
+          "explanation": "The standard negative construction is had better not plus the base form move.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge English Grammar Today · Had better",
+            "url": "https://dictionary.cambridge.org/us/grammar/british-grammar/had-better"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The standard negative construction is had better not plus the base form move."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Negative position with had better",
+          "learningObjective": "Place not after had better when giving urgent negative advice.",
+          "officialSection": "Syntax"
+        },
+        {
+          "id": "english-v8-14",
+          "subjectId": "english",
+          "topicId": "variant-eight-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "The order left the warehouse this morning and the driver is on schedule. The dispatcher says, “It should arrive by three.” What is the dispatcher expressing?",
+          "answers": [
+            "An instruction for the customer to collect it",
+            "A conclusion that it already arrived",
+            "Permission for the driver to start work",
+            "An expected arrival time"
+          ],
+          "correctIndex": 3,
+          "explanation": "Based on the stated schedule, should arrive expresses what the dispatcher expects to happen.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge English Grammar Today · Should",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/should"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Based on the stated schedule, should arrive expresses what the dispatcher expects to happen."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Should as a prediction",
+          "learningObjective": "Use context to distinguish expected timing from advice.",
+          "officialSection": "Syntax"
+        },
+        {
+          "id": "english-v8-15",
+          "subjectId": "english",
+          "topicId": "variant-eight-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "“The meeting room is empty. They might be in the courtyard, but I haven’t checked.” What is the speaker saying?",
+          "answers": [
+            "The group is required to be in the courtyard",
+            "Being in the courtyard is one possible explanation",
+            "The group certainly left the building yesterday",
+            "The group is forbidden to use the courtyard"
+          ],
+          "correctIndex": 1,
+          "explanation": "Might be presents a possible current explanation. The speaker explicitly says it has not been checked.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "British Council LearnEnglish · Modals: deductions about the present",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-present"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Might be presents a possible current explanation. The speaker explicitly says it has not been checked."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "An uncertain deduction about the present",
+          "learningObjective": "Identify might as a tentative explanation about a current situation.",
+          "officialSection": "Syntax"
+        },
+        {
+          "id": "english-v8-16",
+          "subjectId": "english",
+          "topicId": "variant-eight-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "I wrote the final figures on a loose sheet and lost it. I ought to have copied them into the logbook. What does the second sentence imply in this context?",
+          "answers": [
+            "Copying the figures would have been better, but I did not do it",
+            "I definitely copied the figures before the sheet was lost",
+            "Someone gave me permission to copy the figures later",
+            "The logbook would not have held all the figures"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ought to have copied describes a preferable past action that the speaker did not take. It expresses regret in this context.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge English Grammar Today · Ought to",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/ought"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ought to have copied describes a preferable past action that the speaker did not take. It expresses regret in this context."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Past advice with ought to have",
+          "learningObjective": "Interpret past regret using ought to have plus a past participle.",
+          "officialSection": "Syntax"
+        }
+      ]
+    },
+    {
+      "id": "variant-eight-section-4",
+      "title": "Modal meanings in context",
+      "questions": [
+        {
+          "id": "english-v8-17",
+          "subjectId": "english",
+          "topicId": "variant-eight-section-4",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Alina did print three copies before she learned that the organisers already had them. Which rewrite preserves both the fact that she printed them and the lack of necessity?",
+          "answers": [
+            "Alina didn’t have to print three copies.",
+            "Alina must not print three copies.",
+            "Alina should have printed three copies.",
+            "Alina needn’t have printed three copies."
+          ],
+          "correctIndex": 3,
+          "explanation": "Needn’t have printed explicitly presents printing as something that happened and was unnecessary. Didn’t have to print states only that there was no requirement.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge English Grammar Today · Need",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/need"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Needn’t have printed explicitly presents printing as something that happened and was unnecessary. Didn’t have to print states only that there was no requirement."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Unnecessary action that took place",
+          "learningObjective": "Distinguish an action actually performed from absence of a requirement.",
+          "officialSection": "Synthesis and analysis"
+        },
+        {
+          "id": "english-v8-18",
+          "subjectId": "english",
+          "topicId": "variant-eight-section-4",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Only part of the rehearsal was recorded. The technician says the microphone may have stopped working before the last song. Which report preserves the technician’s degree of certainty?",
+          "answers": [
+            "The technician is certain the microphone stopped before the last song.",
+            "The microphone possibly stopped working before the last song.",
+            "The microphone was required to stop before the last song.",
+            "The recording proves the microphone worked through the last song."
+          ],
+          "correctIndex": 1,
+          "explanation": "May have stopped presents a possible past event. An incomplete recording leaves the explanation uncertain.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "British Council LearnEnglish · Modals: deductions about the past",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-past"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "May have stopped presents a possible past event. An incomplete recording leaves the explanation uncertain."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "A tentative past explanation",
+          "learningObjective": "Select a past modal that preserves uncertainty in a report.",
+          "officialSection": "Synthesis and analysis"
+        },
+        {
+          "id": "english-v8-19",
+          "subjectId": "english",
+          "topicId": "variant-eight-section-4",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "The studio guide gives two rules: bringing your own brushes is optional, and taking studio brushes home is forbidden. Which notice preserves both rules?",
+          "answers": [
+            "You don’t have to bring your own brushes, and you mustn’t take studio brushes home.",
+            "You mustn’t bring your own brushes, and you don’t have to take studio brushes home.",
+            "You must bring your own brushes, and you may take studio brushes home.",
+            "You don’t have to bring your own brushes, and you may take studio brushes home."
+          ],
+          "correctIndex": 0,
+          "explanation": "Don’t have to preserves the optional first action. Mustn’t preserves the ban on the second action.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "British Council LearnEnglish · Modals: permission and obligation",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Don’t have to preserves the optional first action. Mustn’t preserves the ban on the second action."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Two separate rules in one instruction",
+          "learningObjective": "Write a permission and a prohibition without changing the original meaning.",
+          "officialSection": "Synthesis and analysis"
+        },
+        {
+          "id": "english-v8-20",
+          "subjectId": "english",
+          "topicId": "variant-eight-section-4",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Compare two messages. (1) Rule on the form: “Applicants must save a copy.” (2) After finding the only copy in an archive: “Someone must have saved a copy.” How do the two uses differ?",
+          "answers": [
+            "The first grants permission. The second makes a request.",
+            "Both sentences describe obligations that were imposed in the past.",
+            "The first sets a requirement. The second gives a strong conclusion about the past.",
+            "Both sentences present uncertain guesses about what will happen next."
+          ],
+          "correctIndex": 2,
+          "explanation": "Must save in the rule expresses a requirement. Must have saved in the second message expresses a strong inference about an earlier action.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge English Grammar Today · Must",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/must"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Must save in the rule expresses a requirement. Must have saved in the second message expresses a strong inference about an earlier action."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 8,
+          "subtopic": "Must in an obligation and a deduction",
+          "learningObjective": "Interpret the same modal by using evidence and speech context.",
+          "officialSection": "Synthesis and analysis"
+        }
+      ]
     }
   ]
 }
