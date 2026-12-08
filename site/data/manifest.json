@@ -970,7 +970,7 @@
       "name": "Химия",
       "icon": "⚗",
       "mandatory": false,
-      "questionCount": 123,
+      "questionCount": 143,
       "approvedQuestionCount": 0,
       "file": "./questions/chemistry.json",
       "topics": [
@@ -1073,6 +1073,11 @@
           "id": "variant-six-section-4",
           "title": "Химия және өмір",
           "questionCount": 2
+        },
+        {
+          "id": "variant-seven-section-2",
+          "title": "Химиялық реакциялардың жүру заңдылықтары",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -1094,7 +1099,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 123
+      "availableQuestionCount": 143
     },
     {
       "id": "world-history",

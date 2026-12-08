@@ -4643,6 +4643,752 @@
           "officialSection": "Химия және өмір"
         }
       ]
+    },
+    {
+      "id": "variant-seven-section-2",
+      "title": "Химиялық реакциялардың жүру заңдылықтары",
+      "questions": [
+        {
+          "id": "chemistry-v7-01",
+          "subjectId": "chemistry",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жабық жүйе тұрақты температурада химиялық тепе-теңдікке жетті. Осы кезде реагенттер мен өнімдердің концентрациялары туралы қай тұжырым дұрыс?",
+          "answers": [
+            "Тура және кері реакция тоқтағандықтан барлығы нөлге тең.",
+            "Барлық реагент пен өнімнің концентрациясы өзара тең.",
+            "Уақыт бойынша тұрақты, өзара тең болуы міндетті емес.",
+            "Тура реакция жүретіндіктен өнімдердің концентрациясы өсе береді."
+          ],
+          "correctIndex": 2,
+          "explanation": "Тура және кері реакциялар бірін-бірі өтегендіктен, әр заттың концентрациясы уақыт бойынша өзгермейді. Әр заттың тепе-теңдік концентрациясы бірдей болмауы мүмкін.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · 13.1 Chemical Equilibria",
+            "url": "https://openstax.org/books/chemistry-2e/pages/13-1-chemical-equilibria"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Уақыт бойынша тұрақты, өзара тең болуы міндетті емес. Тура және кері реакциялар бірін-бірі өтегендіктен, әр заттың концентрациясы уақыт бойынша өзгермейді. Әр заттың тепе-теңдік концентрациясы бірдей болмауы мүмкін."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Тепе-теңдіктегі концентрациялар",
+          "learningObjective": "«Тепе-теңдіктегі концентрациялар» тақырыбы бойынша химиялық заңдылықты қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v7-02",
+          "subjectId": "chemistry",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "CaCO₃(қ) ⇌ CaO(қ) + CO₂(г) тепе-теңдігінде екі таза қатты фаза да бар. Қысым арқылы жазылған Kₚ өрнегіне қай бөлшектің парциал қысымы кіреді?",
+          "answers": [
+            "Тек CO₂",
+            "Тек CaO",
+            "CaO және CO₂",
+            "CaCO₃ және CO₂"
+          ],
+          "correctIndex": 0,
+          "explanation": "Таза қатты фазалардың активтілігі бірге тең, сондықтан олар Kₚ өрнегіне көбейткіш ретінде кірмейді. Бұл жүйеде қысым тек CO₂-ге қатысты.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · 13.2 Equilibrium Constants",
+            "url": "https://openstax.org/books/chemistry-2e/pages/13-2-equilibrium-constants"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тек CO₂. Таза қатты фазалардың активтілігі бірге тең, сондықтан олар Kₚ өрнегіне көбейткіш ретінде кірмейді. Бұл жүйеде қысым тек CO₂-ге қатысты."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Гетерогенді тепе-теңдіктің өрнегі",
+          "learningObjective": "«Гетерогенді тепе-теңдіктің өрнегі» тақырыбы бойынша химиялық заңдылықты қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v7-03",
+          "subjectId": "chemistry",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Белгілі бір температурада A(г) ⇌ B(г) реакциясының Kc мәні 100. Тепе-теңдік құрамында қай зат басым?",
+          "answers": [
+            "A, өйткені [A]/[B]=100.",
+            "A мен B тең мөлшерде.",
+            "Бұны білу үшін тура реакцияның жылдамдық константасы керек.",
+            "B, өйткені [B]/[A]=100."
+          ],
+          "correctIndex": 3,
+          "explanation": "Теңдеуде коэффициенттер бірдей, сондықтан Kc=[B]/[A]. Ол 100 болса, тепе-теңдікте B концентрациясы A концентрациясынан 100 есе үлкен.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · 13.2 Equilibrium Constants",
+            "url": "https://openstax.org/books/chemistry-2e/pages/13-2-equilibrium-constants"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "B, өйткені [B]/[A]=100. Теңдеуде коэффициенттер бірдей, сондықтан Kc=[B]/[A]. Ол 100 болса, тепе-теңдікте B концентрациясы A концентрациясынан 100 есе үлкен."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Тепе-теңдік константасын түсіндіру",
+          "learningObjective": "«Тепе-теңдік константасын түсіндіру» тақырыбы бойынша химиялық заңдылықты қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v7-04",
+          "subjectId": "chemistry",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "A(г) ⇌ B(г) реакциясы үшін белгілі температурада Kc=0,25. Сол температурада B(г) ⇌ A(г) реакциясының константасы қандай?",
+          "answers": [
+            "0,25",
+            "4",
+            "0,50",
+            "−0,25"
+          ],
+          "correctIndex": 1,
+          "explanation": "Кері бағытта тепе-теңдік өрнегіндегі алым мен бөлім орын ауыстырады. Жаңа константа 1/0,25=4.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · 13.2 Equilibrium Constants",
+            "url": "https://openstax.org/books/chemistry-2e/pages/13-2-equilibrium-constants"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "4. Кері бағытта тепе-теңдік өрнегіндегі алым мен бөлім орын ауыстырады. Жаңа константа 1/0,25=4."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Кері реакцияның константасы",
+          "learningObjective": "«Кері реакцияның константасы» тақырыбы бойынша химиялық заңдылықты қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v7-05",
+          "subjectId": "chemistry",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "A(г) + B(г) ⇌ C(г) реакциясында Kc=5. Қай ([A]; [B]; [C]) концентрациялар үштігі тепе-теңдікке сай? Барлық мән моль/л.",
+          "answers": [
+            "(0,20; 0,40; 0,40)",
+            "(0,20; 0,40; 0,20)",
+            "(0,40; 0,40; 0,40)",
+            "(0,40; 0,40; 0,50)"
+          ],
+          "correctIndex": 0,
+          "explanation": "Тепе-теңдікте [C]/([A][B])=5. [A]=0,20, [B]=0,40 және [C]=0,40 моль/л болғанда 0,40/(0,20·0,40)=5. Қалған құрамдарда бұл қатынас басқаша.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · 13.2 Equilibrium Constants",
+            "url": "https://openstax.org/books/chemistry-2e/pages/13-2-equilibrium-constants"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "(0,20; 0,40; 0,40). Тепе-теңдікте [C]/([A][B])=5. [A]=0,20, [B]=0,40 және [C]=0,40 моль/л болғанда 0,40/(0,20·0,40)=5. Қалған құрамдарда бұл қатынас басқаша."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Тепе-теңдік құрамын кестеден тану",
+          "learningObjective": "«Тепе-теңдік құрамын кестеден тану» тақырыбы бойынша химиялық заңдылықты қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v7-06",
+          "subjectId": "chemistry",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Реагенттің концентрациясы 60 секундта 0,84 моль/л-ден 0,60 моль/л-ге төмендеді. Оның осы аралықтағы орташа жұмсалу жылдамдығы қандай?",
+          "answers": [
+            "0,0140 моль/(л·с)",
+            "0,0240 моль/(л·с)",
+            "0,0040 моль/(л·с)",
+            "0,2400 моль/(л·с)"
+          ],
+          "correctIndex": 2,
+          "explanation": "Концентрацияның азаюы 0,84−0,60=0,24 моль/л. Орташа жұмсалу жылдамдығы 0,24/60=0,0040 моль/(л·с).",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · 12.1 Chemical Reaction Rates",
+            "url": "https://openstax.org/books/chemistry-2e/pages/12-1-chemical-reaction-rates"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "0,0040 моль/(л·с). Концентрацияның азаюы 0,84−0,60=0,24 моль/л. Орташа жұмсалу жылдамдығы 0,24/60=0,0040 моль/(л·с)."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Реагенттің орташа жұмсалу жылдамдығы",
+          "learningObjective": "«Реагенттің орташа жұмсалу жылдамдығы» тақырыбы бойынша химиялық заңдылықты қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v7-07",
+          "subjectId": "chemistry",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Реакцияның энергия сызбасында реагенттердің деңгейі 60 кДж/моль, ал өтпелі күйдің деңгейі 125 кДж/моль. Тура реакцияның белсендіру энергиясы қандай?",
+          "answers": [
+            "60 кДж/моль",
+            "65 кДж/моль",
+            "125 кДж/моль",
+            "185 кДж/моль"
+          ],
+          "correctIndex": 1,
+          "explanation": "Белсендіру энергиясы — өтпелі күй мен реагенттердің энергия деңгейлерінің айырмасы. 125−60=65 кДж/моль.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · 12.5 Collision Theory",
+            "url": "https://openstax.org/books/chemistry-2e/pages/12-5-collision-theory"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "65 кДж/моль. Белсендіру энергиясы — өтпелі күй мен реагенттердің энергия деңгейлерінің айырмасы. 125−60=65 кДж/моль."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Белсендіру энергиясының сызбасы",
+          "learningObjective": "«Белсендіру энергиясының сызбасы» тақырыбы бойынша химиялық заңдылықты қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v7-08",
+          "subjectId": "chemistry",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі реагент молекуласы жеткілікті энергиямен соқтығысты, бірақ реакция жүрмеді. Соқтығысу теориясы бойынша қандай түсініктеме мүмкін?",
+          "answers": [
+            "Жеткілікті энергия болса, кеңістіктегі бағдар ешқашан маңызды емес.",
+            "Химиялық реакция үшін молекулалар соқтығыспауы керек.",
+            "Кез келген соқтығысу химиялық байланысты міндетті түрде өзгертеді.",
+            "Молекулалар реакцияға қажетті бағытта түйіспеді."
+          ],
+          "correctIndex": 3,
+          "explanation": "Тиімді соқтығыс үшін энергия жеткілікті болып, молекулалардың реакцияға қатысатын бөліктері дұрыс бағдарлануы керек.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · 12.5 Collision Theory",
+            "url": "https://openstax.org/books/chemistry-2e/pages/12-5-collision-theory"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Молекулалар реакцияға қажетті бағытта түйіспеді. Тиімді соқтығыс үшін энергия жеткілікті болып, молекулалардың реакцияға қатысатын бөліктері дұрыс бағдарлануы керек."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Соқтығысу кезіндегі бөлшектердің бағыты",
+          "learningObjective": "«Соқтығысу кезіндегі бөлшектердің бағыты» тақырыбы бойынша химиялық заңдылықты қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v7-09",
+          "subjectId": "chemistry",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тәжірибеде жылдамдық заңы v=k[A][B]² деп анықталды. Реакцияның жалпы реті қандай?",
+          "answers": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "correctIndex": 2,
+          "explanation": "Жалпы ретті табу үшін концентрация дәрежелерін қосамыз: A бойынша 1, B бойынша 2. Барлығы 3.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · 12.3 Rate Laws",
+            "url": "https://openstax.org/books/chemistry-2e/pages/12-3-rate-laws"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "3. Жалпы ретті табу үшін концентрация дәрежелерін қосамыз: A бойынша 1, B бойынша 2. Барлығы 3."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Реакцияның жалпы реті",
+          "learningObjective": "«Реакцияның жалпы реті» тақырыбы бойынша химиялық заңдылықты қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v7-10",
+          "subjectId": "chemistry",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Белгілі концентрациялар аралығында реакция A бойынша нөлінші ретті: v=k[A]⁰. Температура мен өзге жағдайлар тұрақты болса, [A] екі еселенгенде жылдамдық қалай өзгереді?",
+          "answers": [
+            "Екі есе артады.",
+            "Өзгермейді.",
+            "Төрт есе артады.",
+            "Екі есе төмендейді."
+          ],
+          "correctIndex": 1,
+          "explanation": "Мұнда [A]⁰=1. Сондықтан A концентрациясы нөлінші реттілік сақталатын аралықта өзгерсе де, v=k болып қалады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · 12.3 Rate Laws",
+            "url": "https://openstax.org/books/chemistry-2e/pages/12-3-rate-laws"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Өзгермейді. Мұнда [A]⁰=1. Сондықтан A концентрациясы нөлінші реттілік сақталатын аралықта өзгерсе де, v=k болып қалады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Реакцияның нөлінші реті",
+          "learningObjective": "«Реакцияның нөлінші реті» тақырыбы бойынша химиялық заңдылықты қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v7-11",
+          "subjectId": "chemistry",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "v=k[A]² заңында [A] моль/л-мен, ал v моль/(л·с)-пен өлшенеді. k константасының өлшем бірлігі қандай?",
+          "answers": [
+            "л/(моль·с)",
+            "с⁻¹",
+            "моль/(л·с)",
+            "л²/(моль²·с)"
+          ],
+          "correctIndex": 0,
+          "explanation": "k=v/[A]². Бірліктерді қойсақ, (моль·л⁻¹·с⁻¹)/(моль²·л⁻²)=л·моль⁻¹·с⁻¹.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · 12.3 Rate Laws",
+            "url": "https://openstax.org/books/chemistry-2e/pages/12-3-rate-laws"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "л/(моль·с). k=v/[A]². Бірліктерді қойсақ, (моль·л⁻¹·с⁻¹)/(моль²·л⁻²)=л·моль⁻¹·с⁻¹."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Екінші ретті жылдамдық константасының бірлігі",
+          "learningObjective": "«Екінші ретті жылдамдық константасының бірлігі» тақырыбы бойынша химиялық заңдылықты қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v7-12",
+          "subjectId": "chemistry",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тура бағыты экзотермиялық A(г) ⇌ B(г) реакциясы тепе-теңдікте. Жүйенің температурасын арттырғанда жаңа тепе-теңдік пен Kc қалай өзгереді?",
+          "answers": [
+            "B үлесі артады, Kc артады.",
+            "A үлесі артады, Kc сол күйінде қалады.",
+            "B үлесі артады, Kc азаяды.",
+            "A үлесі артады, Kc азаяды."
+          ],
+          "correctIndex": 3,
+          "explanation": "Қыздыру эндотермиялық кері бағытқа қолайлы. Жаңа тепе-теңдікте [B]/[A] қатынасы төмендейді, сондықтан Kc азаяды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · 13.3 Shifting Equilibria: Le Châtelier’s Principle",
+            "url": "https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "A үлесі артады, Kc азаяды. Қыздыру эндотермиялық кері бағытқа қолайлы. Жаңа тепе-теңдікте [B]/[A] қатынасы төмендейді, сондықтан Kc азаяды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Экзотермиялық тепе-теңдікті қыздыру",
+          "learningObjective": "«Экзотермиялық тепе-теңдікті қыздыру» тақырыбы бойынша химиялық заңдылықты қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v7-13",
+          "subjectId": "chemistry",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "CaCO₃(қ) ⇌ CaO(қ) + CO₂(г) жүйесінде екі таза қатты фаза да бар. Тұрақты температура мен газ көлемінде газ құрамына тимей аздап таза CaO қосылса, CO₂-нің тепе-теңдік парциал қысымы қалай өзгереді?",
+          "answers": [
+            "CaO массасына тура пропорционал артады.",
+            "Өзгермейді.",
+            "CaO массасына кері пропорционал кемиді.",
+            "Бірден нөлге дейін кемиді."
+          ],
+          "correctIndex": 1,
+          "explanation": "Екі таза қатты фаза бар кезде олардың мөлшері Kₚ өрнегіне кірмейді. Температура мен газ көлемі өзгермесе, CaO қосу тепе-теңдік қысымын өзгертпейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · 13.2 Equilibrium Constants",
+            "url": "https://openstax.org/books/chemistry-2e/pages/13-2-equilibrium-constants"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Өзгермейді. Екі таза қатты фаза бар кезде олардың мөлшері Kₚ өрнегіне кірмейді. Температура мен газ көлемі өзгермесе, CaO қосу тепе-теңдік қысымын өзгертпейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Таза қатты фазаның мөлшері",
+          "learningObjective": "«Таза қатты фазаның мөлшері» тақырыбы бойынша химиялық заңдылықты қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v7-14",
+          "subjectId": "chemistry",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бірінші ретті реакцияда A концентрациясы 18 минутта 0,80 моль/л-ден 0,10 моль/л-ге түсті. Жартылай ыдырау уақыты неше минут?",
+          "answers": [
+            "3 минут",
+            "9 минут",
+            "6 минут",
+            "18 минут"
+          ],
+          "correctIndex": 2,
+          "explanation": "0,80 → 0,40 → 0,20 → 0,10 аралығында концентрация үш рет екі есе азайды. Бірінші ретті реакцияда осы үш аралық тең, сондықтан әрқайсысы 18/3=6 минут.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · 12.4 Integrated Rate Laws",
+            "url": "https://openstax.org/books/chemistry-2e/pages/12-4-integrated-rate-laws"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "6 минут. 0,80 → 0,40 → 0,20 → 0,10 аралығында концентрация үш рет екі есе азайды. Бірінші ретті реакцияда осы үш аралық тең, сондықтан әрқайсысы 18/3=6 минут."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Бірінші ретті реакцияның жартылай ыдырау уақыты",
+          "learningObjective": "«Бірінші ретті реакцияның жартылай ыдырау уақыты» тақырыбы бойынша химиялық заңдылықты қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v7-15",
+          "subjectId": "chemistry",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2A → 3B реакциясында A концентрациясының кему жылдамдығы 0,060 моль/(л·с). Осы сәтте B концентрациясы қандай жылдамдықпен артады?",
+          "answers": [
+            "0,040 моль/(л·с)",
+            "0,060 моль/(л·с)",
+            "0,180 моль/(л·с)",
+            "0,090 моль/(л·с)"
+          ],
+          "correctIndex": 3,
+          "explanation": "Әр 2 моль A жұмсалғанда 3 моль B түзіледі. Бірдей көлемде B түзілу жылдамдығы 0,060·3/2=0,090 моль/(л·с).",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · 12.1 Chemical Reaction Rates",
+            "url": "https://openstax.org/books/chemistry-2e/pages/12-1-chemical-reaction-rates"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "0,090 моль/(л·с). Әр 2 моль A жұмсалғанда 3 моль B түзіледі. Бірдей көлемде B түзілу жылдамдығы 0,060·3/2=0,090 моль/(л·с)."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Стехиометрия және жылдамдық",
+          "learningObjective": "«Стехиометрия және жылдамдық» тақырыбы бойынша химиялық заңдылықты қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v7-16",
+          "subjectId": "chemistry",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір өтпелі күй арқылы жүретін реакцияның тура бағытының белсендіру энергиясы 80 кДж/моль, кері бағытынікі 115 кДж/моль. Тура реакция өнімдерінің энергиясы реагенттерден қалай ерекшеленеді?",
+          "answers": [
+            "35 кДж/моль төмен.",
+            "35 кДж/моль жоғары.",
+            "195 кДж/моль жоғары.",
+            "Екеуі тең."
+          ],
+          "correctIndex": 0,
+          "explanation": "Өтпелі күйден өнімдерге дейінгі энергия айырмасы 115, реагенттерге дейін 80 кДж/моль. Демек, өнімдер реагенттерден 115−80=35 кДж/моль төмен.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · 12.5 Collision Theory",
+            "url": "https://openstax.org/books/chemistry-2e/pages/12-5-collision-theory"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "35 кДж/моль төмен. Өтпелі күйден өнімдерге дейінгі энергия айырмасы 115, реагенттерге дейін 80 кДж/моль. Демек, өнімдер реагенттерден 115−80=35 кДж/моль төмен."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Тура және кері белсендіру энергиялары",
+          "learningObjective": "«Тура және кері белсендіру энергиялары» тақырыбы бойынша химиялық заңдылықты қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v7-17",
+          "subjectId": "chemistry",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "A(г) ⇌ 2B(г) үшін Kc=0,40. Тұрақты көлемдегі ыдыста бастапқы [A]=0,60 моль/л, [B]=0. Тепе-теңдіктегі [B] қандай?",
+          "answers": [
+            "0,20 моль/л",
+            "0,60 моль/л",
+            "0,40 моль/л",
+            "0,80 моль/л"
+          ],
+          "correctIndex": 2,
+          "explanation": "A концентрациясы x-ке азайса, B концентрациясы 2x-ке өседі. (2x)²/(0,60−x)=0,40 теңдеуінің жарамды шешімі x=0,20. Сондықтан [B]=0,40 моль/л.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · 13.4 Equilibrium Calculations",
+            "url": "https://openstax.org/books/chemistry-2e/pages/13-4-equilibrium-calculations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "0,40 моль/л. A концентрациясы x-ке азайса, B концентрациясы 2x-ке өседі. (2x)²/(0,60−x)=0,40 теңдеуінің жарамды шешімі x=0,20. Сондықтан [B]=0,40 моль/л."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Бастапқы құрамнан тепе-теңдікті есептеу",
+          "learningObjective": "«Бастапқы құрамнан тепе-теңдікті есептеу» тақырыбы бойынша химиялық заңдылықты қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v7-18",
+          "subjectId": "chemistry",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "A мен B реакциясында бірінші тәжірибеде ([A]; [B])=(0,10; 0,20) моль/л кезінде v=0,012 моль/(л·с). Екіншісінде (0,20; 0,20) кезінде v=0,024, үшіншісінде (0,20; 0,40) кезінде v=0,096. ([A]; [B])=(0,30; 0,10) кезінде v қандай?",
+          "answers": [
+            "0,018 моль/(л·с)",
+            "0,009 моль/(л·с)",
+            "0,036 моль/(л·с)",
+            "0,048 моль/(л·с)"
+          ],
+          "correctIndex": 1,
+          "explanation": "A екі еселенгенде жылдамдық екі есе, B екі еселенгенде төрт есе өскен. Демек, v=k[A][B]². Бірінші тәжірибемен салыстырғанда жылдамдық 3·(1/2)²=3/4 есе, яғни 0,012·3/4=0,009.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · 12.3 Rate Laws",
+            "url": "https://openstax.org/books/chemistry-2e/pages/12-3-rate-laws"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "0,009 моль/(л·с). A екі еселенгенде жылдамдық екі есе, B екі еселенгенде төрт есе өскен. Демек, v=k[A][B]². Бірінші тәжірибемен салыстырғанда жылдамдық 3·(1/2)²=3/4 есе, яғни 0,012·3/4=0,009."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Бастапқы жылдамдықтар әдісі",
+          "learningObjective": "«Бастапқы жылдамдықтар әдісі» тақырыбы бойынша химиялық заңдылықты қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v7-19",
+          "subjectId": "chemistry",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір температурада A(г) ⇌ B(г) үшін K₁=6, ал C(г) ⇌ B(г) үшін K₂=2. Осы температурада 2A(г) ⇌ 2C(г) теңдеуінің тепе-теңдік константасы қандай?",
+          "answers": [
+            "9",
+            "3",
+            "12",
+            "36"
+          ],
+          "correctIndex": 0,
+          "explanation": "Екінші теңдеуді кері аударып, біріншісіне қосқанда A ⇌ C шығады. Оның константасы 6·(1/2)=3. Барлық коэффициентті екі еселесек, константа квадратталады: 3²=9.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e · 13.2 Equilibrium Constants",
+            "url": "https://openstax.org/books/chemistry-2e/pages/13-2-equilibrium-constants"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "9. Екінші теңдеуді кері аударып, біріншісіне қосқанда A ⇌ C шығады. Оның константасы 6·(1/2)=3. Барлық коэффициентті екі еселесек, константа квадратталады: 3²=9."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Байланысқан тепе-теңдіктер константасы",
+          "learningObjective": "«Байланысқан тепе-теңдіктер константасы» тақырыбы бойынша химиялық заңдылықты қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        },
+        {
+          "id": "chemistry-v7-20",
+          "subjectId": "chemistry",
+          "topicId": "variant-seven-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі идеал газ қоспасында 2A(г) ⇌ B(г) тепе-теңдікте. Температураны өзгертпей екеуіне де инертті газ қосылды. Біріншісінде көлем, екіншісінде жалпы қысым тұрақты ұсталды. Тепе-теңдікке әсерлері қандай?",
+          "answers": [
+            "Біріншісінде B түзілуі артады, екіншісінде ығысу жоқ.",
+            "Екеуінде де B түзілуі артады.",
+            "Екеуінде де тепе-теңдік ығыспайды.",
+            "Біріншісінде ығысу жоқ, екіншісінде A түзілуі артады."
+          ],
+          "correctIndex": 3,
+          "explanation": "Көлем тұрақты болса, A және B парциал қысымдары өзгермейді. Жалпы қысым тұрақты болса, көлем ұлғайып, олардың парциал қысымдары кемиді. Qₚ=p(B)/p(A)² артып, Kₚ-дан асып кетеді, сондықтан реакция A түзілетін жаққа жүреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "University of Texas at Austin CH302 · Le Châtelier’s Principle: changes in volume and pressure",
+            "url": "https://ch302.cm.utexas.edu/chemEQ/equilibrium/selector.php?name=lechat-volume"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Біріншісінде ығысу жоқ, екіншісінде A түзілуі артады. Көлем тұрақты болса, A және B парциал қысымдары өзгермейді. Жалпы қысым тұрақты болса, көлем ұлғайып, олардың парциал қысымдары кемиді. Qₚ=p(B)/p(A)² артып, Kₚ-дан асып кетеді, сондықтан реакция A түзілетін жаққа жүреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Инертті газ және парциал қысым",
+          "learningObjective": "«Инертті газ және парциал қысым» тақырыбы бойынша химиялық заңдылықты қолданып, жауапты негіздеу.",
+          "officialSection": "Химиялық реакциялардың жүру заңдылықтары"
+        }
+      ]
     }
   ]
 }
