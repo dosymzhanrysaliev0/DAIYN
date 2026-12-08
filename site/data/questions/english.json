@@ -4793,6 +4793,758 @@
           "officialSection": "Synthesis and analysis"
         }
       ]
+    },
+    {
+      "id": "variant-seven-section-3",
+      "title": "Syntax",
+      "questions": [
+        {
+          "id": "english-v7-01",
+          "subjectId": "english",
+          "topicId": "variant-seven-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Complete the general rule: ‘If a traffic light ___ red, drivers must stop.’",
+          "answers": [
+            "were",
+            "had been",
+            "is",
+            "would be"
+          ],
+          "correctIndex": 2,
+          "explanation": "Жалпы ереже берілген. If-тен кейін осы шақтағы is қолданылады, ал негізгі бөліктегі must міндетті әрекетті көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "British Council LearnEnglish · Conditionals: zero, first and second",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-zero-first-second"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "is. Жалпы ереже берілген. If-тен кейін осы шақтағы is қолданылады, ал негізгі бөліктегі must міндетті әрекетті көрсетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Zero conditional in a general rule",
+          "learningObjective": "Apply or interpret zero conditional in a general rule in a new context.",
+          "officialSection": "Syntax"
+        },
+        {
+          "id": "english-v7-02",
+          "subjectId": "english",
+          "topicId": "variant-seven-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "The delivery is due tomorrow. Complete the realistic plan: ‘If the parcel arrives before noon, we ___ it to the workshop that afternoon.’",
+          "answers": [
+            "will take",
+            "would have taken",
+            "had taken",
+            "took"
+          ],
+          "correctIndex": 0,
+          "explanation": "Болашақта орындалуы мүмкін шарт if + present simple түрінде, ал оның нәтижесі will + етістік түрінде беріледі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "British Council LearnEnglish · Conditionals: zero, first and second",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-zero-first-second"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "will take. Болашақта орындалуы мүмкін шарт if + present simple түрінде, ал оның нәтижесі will + етістік түрінде беріледі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "First conditional for a future delivery",
+          "learningObjective": "Apply or interpret first conditional for a future delivery in a new context.",
+          "officialSection": "Syntax"
+        },
+        {
+          "id": "english-v7-03",
+          "subjectId": "english",
+          "topicId": "variant-seven-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Complete the rule: ‘You can’t borrow equipment ___ you show your membership card.’",
+          "answers": [
+            "even if",
+            "as long as",
+            "provided that",
+            "unless"
+          ],
+          "correctIndex": 3,
+          "explanation": "Unless бұл жерде ‘if you do not’ мағынасын береді. Карточка көрсетілгенде, осы кедергі жойылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge English Grammar Today · Conditionals: other expressions",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals-other-expressions-"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "unless. Unless бұл жерде ‘if you do not’ мағынасын береді. Карточка көрсетілгенде, осы кедергі жойылады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Unless with a requirement",
+          "learningObjective": "Apply or interpret unless with a requirement in a new context.",
+          "officialSection": "Syntax"
+        },
+        {
+          "id": "english-v7-04",
+          "subjectId": "english",
+          "topicId": "variant-seven-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "The teacher allows the class to use the hall only on condition that they put the chairs back. Complete: ‘You can use the hall ___ you put the chairs back.’",
+          "answers": [
+            "even though",
+            "as long as",
+            "unless",
+            "in case"
+          ],
+          "correctIndex": 1,
+          "explanation": "As long as рұқсаттың шарты ретінде орындықтарды орнына қоюды көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge English Grammar Today · Conditionals: other expressions",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals-other-expressions-"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "as long as. As long as рұқсаттың шарты ретінде орындықтарды орнына қоюды көрсетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "As long as for permission",
+          "learningObjective": "Apply or interpret as long as for permission in a new context.",
+          "officialSection": "Syntax"
+        },
+        {
+          "id": "english-v7-05",
+          "subjectId": "english",
+          "topicId": "variant-seven-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "We’ll download the map before leaving, because the phone signal might disappear later. Complete: ‘Download the map now ___ we lose the signal.’",
+          "answers": [
+            "in case",
+            "only if",
+            "unless",
+            "as if"
+          ],
+          "correctIndex": 0,
+          "explanation": "In case алдын ала сақтық шарасының себебін береді. Картаны байланыс жоғалмай тұрып жүктеу керек.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge English Grammar Today · In case (of)",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/in-case"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "in case. In case алдын ала сақтық шарасының себебін береді. Картаны байланыс жоғалмай тұрып жүктеу керек."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "In case as a precaution",
+          "learningObjective": "Apply or interpret in case as a precaution in a new context.",
+          "officialSection": "Syntax"
+        },
+        {
+          "id": "english-v7-06",
+          "subjectId": "english",
+          "topicId": "variant-seven-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "I’ll attend the rehearsal whether it rains or not. Complete: ‘I’ll attend the rehearsal ___ it rains.’",
+          "answers": [
+            "only if",
+            "unless",
+            "even if",
+            "in case"
+          ],
+          "correctIndex": 2,
+          "explanation": "Even if жаңбыр жауғанның өзінде шешім өзгермейтінін көрсетеді. Репетицияға екі жағдайда да барады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge English Grammar Today · Conjunctions: contrasting, even if and even though",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/even-if-even-though"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "even if. Even if жаңбыр жауғанның өзінде шешім өзгермейтінін көрсетеді. Репетицияға екі жағдайда да барады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Even if and an unchanged decision",
+          "learningObjective": "Apply or interpret even if and an unchanged decision in a new context.",
+          "officialSection": "Syntax"
+        },
+        {
+          "id": "english-v7-07",
+          "subjectId": "english",
+          "topicId": "variant-seven-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "I don’t know how to repair a bike, but I’d like to. Complete: ‘I wish I ___ how to repair one.’",
+          "answers": [
+            "had known",
+            "knew",
+            "will know",
+            "am knowing"
+          ],
+          "correctIndex": 1,
+          "explanation": "Қазіргі жағдай басқа болса деген тілек wish + past simple арқылы беріледі. Knew мұнда өткен әрекетті білдірмейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "British Council LearnEnglish · Wishes: wish and if only",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/wishes-wish-if-only"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "knew. Қазіргі жағдай басқа болса деген тілек wish + past simple арқылы беріледі. Knew мұнда өткен әрекетті білдірмейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Wish about a present situation",
+          "learningObjective": "Apply or interpret wish about a present situation in a new context.",
+          "officialSection": "Syntax"
+        },
+        {
+          "id": "english-v7-08",
+          "subjectId": "english",
+          "topicId": "variant-seven-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "I sent the application yesterday without checking the attachment. I regret that. ‘If only I ___ the attachment before sending it!’",
+          "answers": [
+            "would check",
+            "will check",
+            "check",
+            "had checked"
+          ],
+          "correctIndex": 3,
+          "explanation": "Өткенде орындалмаған әрекетке өкініш if only + past perfect құрылымымен беріледі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "British Council LearnEnglish · Wishes: wish and if only",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/wishes-wish-if-only"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "had checked. Өткенде орындалмаған әрекетке өкініш if only + past perfect құрылымымен беріледі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "If only and a past regret",
+          "learningObjective": "Apply or interpret if only and a past regret in a new context.",
+          "officialSection": "Syntax"
+        },
+        {
+          "id": "english-v7-13",
+          "subjectId": "english",
+          "topicId": "variant-seven-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "The upstairs neighbours keep moving chairs after midnight. Which sentence uses wish + would to express a desire for them to change this repeated behaviour?",
+          "answers": [
+            "I wish they had stopped moving the chairs last night.",
+            "I wish they would stop moving the chairs after midnight.",
+            "I wish they knew how heavy the chairs were.",
+            "I hope they will move the chairs after midnight."
+          ],
+          "correctIndex": 1,
+          "explanation": "Wish + would басқа адамның немесе сыртқы жағдайдың мазаны алған әдеті өзгерсе деген тілекті білдіреді. Had stopped тек өткендегі бір жағдайға өкінішті білдіреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "British Council LearnEnglish · Wishes: wish and if only",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/wishes-wish-if-only"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "I wish they would stop moving the chairs after midnight. Wish + would басқа адамның немесе сыртқы жағдайдың мазаны алған әдеті өзгерсе деген тілекті білдіреді. Had stopped тек өткендегі бір жағдайға өкінішті білдіреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Wish with would and a requested change",
+          "learningObjective": "Apply or interpret wish with would and a requested change in a new context.",
+          "officialSection": "Syntax"
+        },
+        {
+          "id": "english-v7-14",
+          "subjectId": "english",
+          "topicId": "variant-seven-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Dana has never visited the island, but she describes it so confidently that she sounds like a former visitor. Which sentence captures this impression?",
+          "answers": [
+            "Dana talks because she had visited the island.",
+            "Dana talks even though she had visited the island.",
+            "Dana talks as if she had visited the island.",
+            "Dana talks provided that she had visited the island."
+          ],
+          "correctIndex": 2,
+          "explanation": "As if шындыққа сәйкес келуі міндетті емес әсерді сипаттайды. Had visited сөйлеуден бұрын болғандай көрінетін әрекетке қатысты.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge English Grammar Today · As if and as though",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/as-if-and-as-though"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Dana talks as if she had visited the island. As if шындыққа сәйкес келуі міндетті емес әсерді сипаттайды. Had visited сөйлеуден бұрын болғандай көрінетін әрекетке қатысты."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "As if and an appearance",
+          "learningObjective": "Apply or interpret as if and an appearance in a new context.",
+          "officialSection": "Syntax"
+        },
+        {
+          "id": "english-v7-15",
+          "subjectId": "english",
+          "topicId": "variant-seven-section-3",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Complete the formal rewrite without if: ‘If we had checked the address, we would have reached the hall.’ ‘___ the address, we would have reached the hall.’",
+          "answers": [
+            "We had checked",
+            "Should we check",
+            "Were we checking",
+            "Had we checked"
+          ],
+          "correctIndex": 3,
+          "explanation": "Өткендегі орындалмаған шартты ресми түрде if сөзінсіз беру үшін had бастауыштың алдына шығады. Нәтиже would have reached болып қалады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "British Council LearnEnglish · Inversion and conditionals",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-conditionals"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Had we checked. Өткендегі орындалмаған шартты ресми түрде if сөзінсіз беру үшін had бастауыштың алдына шығады. Нәтиже would have reached болып қалады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Had inversion and a past condition",
+          "learningObjective": "Apply or interpret had inversion and a past condition in a new context.",
+          "officialSection": "Syntax"
+        }
+      ]
+    },
+    {
+      "id": "variant-seven-section-4",
+      "title": "Synthesis and analysis",
+      "questions": [
+        {
+          "id": "english-v7-09",
+          "subjectId": "english",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "The student has lost a book and is asking what to do. Which reply gives hypothetical advice?",
+          "answers": [
+            "I asked the librarian for help yesterday.",
+            "You were the librarian’s assistant last month.",
+            "I’ll ask the librarian for help after class.",
+            "The librarian offered to help me yesterday."
+          ],
+          "correctIndex": 2,
+          "explanation": "If I were you тіркесі сөйлеушінің өзін ойша тыңдаушының орнына қойып, кеңес беріп тұрғанын көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "British Council LearnEnglish · Conditionals: zero, first and second",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-zero-first-second"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "I’ll ask the librarian for help after class. If I were you тіркесі сөйлеушінің өзін ойша тыңдаушының орнына қойып, кеңес беріп тұрғанын көрсетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "If I were you as advice",
+          "learningObjective": "Apply or interpret if I were you as advice in a new context.",
+          "officialSection": "Synthesis and analysis"
+        },
+        {
+          "id": "english-v7-10",
+          "subjectId": "english",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Which sentence gives a repeated instruction for every time a warning light comes on?",
+          "answers": [
+            "If the light came on, I would call you.",
+            "If the light comes on, press the reset button.",
+            "If the light had come on, we would have stopped.",
+            "If the light comes on tomorrow, I’ll tell the technician."
+          ],
+          "correctIndex": 1,
+          "explanation": "If + present simple және нұсқау райындағы press кез келген осындай жағдайда орындалатын әрекетті береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "British Council LearnEnglish · Conditionals: zero, first and second",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-zero-first-second"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "If the light comes on, press the reset button. If + present simple және нұсқау райындағы press кез келген осындай жағдайда орындалатын әрекетті береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Zero conditional versus a one-off plan",
+          "learningObjective": "Apply or interpret zero conditional versus a one-off plan in a new context.",
+          "officialSection": "Synthesis and analysis"
+        },
+        {
+          "id": "english-v7-11",
+          "subjectId": "english",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Which sign keeps the meaning of ‘If the door is not locked, the alarm will sound’?",
+          "answers": [
+            "The alarm will sound unless the door is locked.",
+            "The alarm will sound unless the door is not locked.",
+            "The alarm will sound only if the door is locked.",
+            "The alarm will sound whether or not the door is locked."
+          ],
+          "correctIndex": 0,
+          "explanation": "Unless the door is locked тіркесінің мағынасы if the door is not locked дегенге сәйкес. Unless-тен кейін тағы not қоссақ, шарт кері өзгереді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge English Grammar Today · Conditionals: other expressions",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals-other-expressions-"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The alarm will sound unless the door is locked. Unless the door is locked тіркесінің мағынасы if the door is not locked дегенге сәйкес. Unless-тен кейін тағы not қоссақ, шарт кері өзгереді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Unless without double negation",
+          "learningObjective": "Apply or interpret unless without double negation in a new context.",
+          "officialSection": "Synthesis and analysis"
+        },
+        {
+          "id": "english-v7-12",
+          "subjectId": "english",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "A rule says, ‘You can submit the form only if a parent has signed it.’ What can we conclude from that rule alone?",
+          "answers": [
+            "A signature guarantees that every form will be accepted.",
+            "Unsigned forms must always be accepted.",
+            "The rule applies only after the form has been submitted.",
+            "A parent’s signature is required to submit the form."
+          ],
+          "correctIndex": 3,
+          "explanation": "Only if қажетті шартты көрсетеді. Қолтаңбасыз өткізуге болмайды, бірақ қолтаңбаның өзі қабылдауға жеткілікті екені айтылмаған.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge English Grammar Today · Only",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/only"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "A parent’s signature is required to submit the form. Only if қажетті шартты көрсетеді. Қолтаңбасыз өткізуге болмайды, бірақ қолтаңбаның өзі қабылдауға жеткілікті екені айтылмаған."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Only if as a necessary condition",
+          "learningObjective": "Apply or interpret only if as a necessary condition in a new context.",
+          "officialSection": "Synthesis and analysis"
+        },
+        {
+          "id": "english-v7-16",
+          "subjectId": "english",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Choose the formal notice that means ‘If you need a larger print version, email the coordinator.’",
+          "answers": [
+            "Should you need a larger print version, email the coordinator.",
+            "Had you needed a larger print version, you would have emailed the coordinator.",
+            "Were you to ignore the print version, email the coordinator.",
+            "You should email the coordinator even if you do not need a larger print version."
+          ],
+          "correctIndex": 0,
+          "explanation": "Ресми нұсқауда should бастауыштың алдында тұрса, болса деген шартты білдіреді. Хабарламаның мақсаты — нұсқа қажет болғанда ғана не істеу керегін айту.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "British Council LearnEnglish · Inversion and conditionals",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-conditionals"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Should you need a larger print version, email the coordinator. Ресми нұсқауда should бастауыштың алдында тұрса, болса деген шартты білдіреді. Хабарламаның мақсаты — нұсқа қажет болғанда ғана не істеу керегін айту."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Should inversion in formal instructions",
+          "learningObjective": "Apply or interpret should inversion in formal instructions in a new context.",
+          "officialSection": "Synthesis and analysis"
+        },
+        {
+          "id": "english-v7-17",
+          "subjectId": "english",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Mira left her umbrella at home this morning. Now she is getting soaked. Which sentence gives an unreal past condition and its present result?",
+          "answers": [
+            "If Mira brought her umbrella tomorrow, she wouldn’t be getting soaked now.",
+            "If Mira had brought her umbrella, she wouldn’t have been getting soaked yesterday.",
+            "If Mira had brought her umbrella, she wouldn’t be getting soaked now.",
+            "If Mira hadn’t brought her umbrella, she wouldn’t be getting soaked now."
+          ],
+          "correctIndex": 2,
+          "explanation": "Had brought таңертеңгі орындалмаған шартты білдіреді. Wouldn’t be getting soaked now сол шарт орындалса, қазіргі нәтиженің қандай болатынын көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "British Council LearnEnglish · Conditionals: third and mixed",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-third-mixed"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "If Mira had brought her umbrella, she wouldn’t be getting soaked now. Had brought таңертеңгі орындалмаған шартты білдіреді. Wouldn’t be getting soaked now сол шарт орындалса, қазіргі нәтиженің қандай болатынын көрсетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Past condition with a present result",
+          "learningObjective": "Apply or interpret past condition with a present result in a new context.",
+          "officialSection": "Synthesis and analysis"
+        },
+        {
+          "id": "english-v7-18",
+          "subjectId": "english",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Arman cannot read music. That is why he didn’t audition for the orchestra last week. Which sentence links the unreal current ability to the unreal past result?",
+          "answers": [
+            "If Arman had auditioned last week, he could read music now.",
+            "If Arman could read music, he would have auditioned last week.",
+            "If Arman could read music, he would audition next year.",
+            "If Arman couldn’t read music, he would have auditioned last week."
+          ],
+          "correctIndex": 1,
+          "explanation": "Could read қазіргі қабілеттің ойша баламасын білдіреді. Would have auditioned өткен аптада болмаған нәтижені көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "British Council LearnEnglish · Conditionals: third and mixed",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-third-mixed"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "If Arman could read music, he would have auditioned last week. Could read қазіргі қабілеттің ойша баламасын білдіреді. Would have auditioned өткен аптада болмаған нәтижені көрсетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Present characteristic with a past result",
+          "learningObjective": "Apply or interpret present characteristic with a past result in a new context.",
+          "officialSection": "Synthesis and analysis"
+        },
+        {
+          "id": "english-v7-19",
+          "subjectId": "english",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "The guest speaker did arrive late, but the event began at nine. Which sentence reports both established facts and shows their contrast?",
+          "answers": [
+            "Even though the guest speaker arrived late, the event began at nine.",
+            "Even if the guest speaker arrives late, the event will begin at nine.",
+            "Only if the guest speaker arrives late will the event begin at nine.",
+            "The event began at nine, provided the guest speaker would arrive late."
+          ],
+          "correctIndex": 0,
+          "explanation": "Even though мұнда белгілі болған фактіні, қонақтың кешіккенін, оқиғаның сағат тоғызда басталуымен қатар қояды. Even if сөйлемі ықтимал жағдай туралы айтар еді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge English Grammar Today · Conjunctions: contrasting, even if and even though",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/even-if-even-though"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Even though the guest speaker arrived late, the event began at nine. Even though мұнда белгілі болған фактіні, қонақтың кешіккенін, оқиғаның сағат тоғызда басталуымен қатар қояды. Even if сөйлемі ықтимал жағдай туралы айтар еді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Even though and an established fact",
+          "learningObjective": "Choose a conjunction that marks contrast between two confirmed past events.",
+          "officialSection": "Synthesis and analysis"
+        },
+        {
+          "id": "english-v7-20",
+          "subjectId": "english",
+          "topicId": "variant-seven-section-4",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "A writer wants to present the server failure as an unlikely future event, keep the hypothetical result and omit if. Choose the best rewrite of ‘If the server were to fail, we would switch to the backup.’",
+          "answers": [
+            "Had the server failed, we would have switched to the backup.",
+            "Should the server fail, we will definitely switch to the backup.",
+            "The server failed, so we switched to the backup.",
+            "Were the server to fail, we would switch to the backup."
+          ],
+          "correctIndex": 3,
+          "explanation": "Were the server to fail — ресми инверсия. Ол бастапқы сөйлемдегідей болашақтағы ойша жағдайды білдіреді және would switch нәтижесін сақтайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "British Council LearnEnglish · Inversion and conditionals",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-conditionals"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-08",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Were the server to fail, we would switch to the backup. Were the server to fail — ресми инверсия. Ол бастапқы сөйлемдегідей болашақтағы ойша жағдайды білдіреді және would switch нәтижесін сақтайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-08",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 7,
+          "subtopic": "Were inversion for an unlikely future",
+          "learningObjective": "Apply or interpret were inversion for an unlikely future in a new context.",
+          "officialSection": "Synthesis and analysis"
+        }
+      ]
     }
   ]
 }

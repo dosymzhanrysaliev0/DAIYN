@@ -1363,7 +1363,7 @@
       "name": "Ағылшын тілі",
       "icon": "A",
       "mandatory": false,
-      "questionCount": 123,
+      "questionCount": 143,
       "approvedQuestionCount": 0,
       "file": "./questions/english.json",
       "topics": [
@@ -1491,6 +1491,16 @@
           "id": "variant-six-section-4",
           "title": "Synthesis and analysis",
           "questionCount": 3
+        },
+        {
+          "id": "variant-seven-section-3",
+          "title": "Syntax",
+          "questionCount": 11
+        },
+        {
+          "id": "variant-seven-section-4",
+          "title": "Synthesis and analysis",
+          "questionCount": 9
         }
       ],
       "approvedBreakdown": {
@@ -1512,7 +1522,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 123
+      "availableQuestionCount": 143
     },
     {
       "id": "kazakh-language",
