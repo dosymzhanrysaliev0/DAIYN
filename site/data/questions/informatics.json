@@ -6081,6 +6081,752 @@
           "officialSection": "Аппараттық және программалық қамтамасыз ету"
         }
       ]
+    },
+    {
+      "id": "variant-nine-computer-networks",
+      "title": "Компьютерлік желілер",
+      "questions": [
+        {
+          "id": "informatics-v9-01",
+          "subjectId": "informatics",
+          "topicId": "variant-nine-computer-networks",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір мектеп ғимаратындағы информатика кабинеттері мен ортақ басып шығарғыш бір желіге қосылған. Қамту аймағы бойынша бұл қандай желі?",
+          "answers": [
+            "WAN",
+            "DNS",
+            "LAN",
+            "HTTP"
+          ],
+          "correctIndex": 2,
+          "explanation": "LAN шағын географиялық аумақтағы құрылғыларды біріктіреді. Мұнда желі бір ғимаратты қамтиды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "IBM, What is computer networking? · LAN және WAN",
+            "url": "https://www.ibm.com/think/topics/networking"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "LAN шағын географиялық аумақтағы құрылғыларды біріктіреді. Мұнда желі бір ғимаратты қамтиды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Жергілікті желі",
+          "learningObjective": "«Жергілікті желі» тақырыбындағы желілік қағиданы қолдану.",
+          "officialSection": "Компьютерлік жүйелер"
+        },
+        {
+          "id": "informatics-v9-02",
+          "subjectId": "informatics",
+          "topicId": "variant-nine-computer-networks",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі бөлек IP желісінің арасында пакеттерді өткізу қай құрылғының негізгі қызметі?",
+          "answers": [
+            "Маршрутизатордың",
+            "Желіге қосылған басып шығарғыштың",
+            "Қайталағыштың",
+            "Дыбыс картасының"
+          ],
+          "correctIndex": 0,
+          "explanation": "Маршрутизатор тағайындалған IP мекенжайын пайдаланып, пакетті тиісті желіге бағыттайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cisco, How does a router work?",
+            "url": "https://www.cisco.com/site/us/en/learn/topics/small-business/how-does-a-router-work.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Маршрутизатор тағайындалған IP мекенжайын пайдаланып, пакетті тиісті желіге бағыттайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Маршрутизатор",
+          "learningObjective": "«Маршрутизатор» тақырыбындағы желілік қағиданы қолдану.",
+          "officialSection": "Компьютерлік жүйелер"
+        },
+        {
+          "id": "informatics-v9-03",
+          "subjectId": "informatics",
+          "topicId": "variant-nine-computer-networks",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір Ethernet желісінде коммутатор кадрды қай портқа жіберетінін үйренген кестесіне қарап анықтайды. Ол кадрдың қай өрісін пайдаланады?",
+          "answers": [
+            "Жіберушінің браузер нұсқасын",
+            "Файлдың кеңейтімін",
+            "Алушының домен атауын",
+            "Алушының MAC мекенжайын"
+          ],
+          "correctIndex": 3,
+          "explanation": "Коммутатор белгілі бір алушыға жіберілген Ethernet кадрын тағайындалған MAC мекенжайының кестедегі портына өткізеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cisco, What is an Ethernet switch?",
+            "url": "https://www.cisco.com/site/us/en/learn/topics/networking/what-is-an-ethernet-switch.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Коммутатор белгілі бір алушыға жіберілген Ethernet кадрын тағайындалған MAC мекенжайының кестедегі портына өткізеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Коммутатор",
+          "learningObjective": "«Коммутатор» тақырыбындағы желілік қағиданы қолдану.",
+          "officialSection": "Компьютерлік жүйелер"
+        },
+        {
+          "id": "informatics-v9-04",
+          "subjectId": "informatics",
+          "topicId": "variant-nine-computer-networks",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Барлық компьютер жеке кабельмен бір орталық коммутаторға жалғанған. Кабельдер компьютерлерді өзара тікелей жалғамайды. Бұл қандай физикалық топология?",
+          "answers": [
+            "Сақина",
+            "Жұлдызша",
+            "Шина",
+            "Толық тор"
+          ],
+          "correctIndex": 1,
+          "explanation": "Жұлдызшада әр шеткі құрылғының жеке байланысы ортақ орталық құрылғыға келеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "IBM, What is network topology? · Star topology",
+            "url": "https://www.ibm.com/think/topics/network-topology"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жұлдызшада әр шеткі құрылғының жеке байланысы ортақ орталық құрылғыға келеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Жұлдызша топологиясы",
+          "learningObjective": "«Жұлдызша топологиясы» тақырыбындағы желілік қағиданы қолдану.",
+          "officialSection": "Компьютерлік жүйелер"
+        },
+        {
+          "id": "informatics-v9-05",
+          "subjectId": "informatics",
+          "topicId": "variant-nine-computer-networks",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Браузер домен атауын пайдаланып серверге қосылмақ. Доменге сәйкес IP мекенжайын табуға қандай жүйе көмектеседі?",
+          "answers": [
+            "DNS",
+            "DHCP",
+            "SMTP",
+            "USB"
+          ],
+          "correctIndex": 0,
+          "explanation": "DNS атауға қатысты жазбаларды, соның ішінде A немесе AAAA түріндегі мекенжай жазбаларын табуға мүмкіндік береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "IETF RFC 1034, § 3.6 · DNS ресурс жазбалары",
+            "url": "https://datatracker.ietf.org/doc/html/rfc1034#section-3.6"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "DNS атауға қатысты жазбаларды, соның ішінде A немесе AAAA түріндегі мекенжай жазбаларын табуға мүмкіндік береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "DNS қызметі",
+          "learningObjective": "«DNS қызметі» тақырыбындағы желілік қағиданы қолдану.",
+          "officialSection": "Компьютерлік жүйелер"
+        },
+        {
+          "id": "informatics-v9-06",
+          "subjectId": "informatics",
+          "topicId": "variant-nine-computer-networks",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ноутбук жаңа жергілікті желіге қосылғанда IP мекенжайы мен желі параметрлерін автоматты алуы керек. Қай хаттама осыған арналған?",
+          "answers": [
+            "HTTP",
+            "SMTP",
+            "DHCP",
+            "IMAP"
+          ],
+          "correctIndex": 2,
+          "explanation": "DHCP клиенттерге IP мекенжайын және қажет желі параметрлерін автоматты түрде беруге арналған.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "IETF RFC 2131, § 1 · Клиент параметрлерін беру",
+            "url": "https://datatracker.ietf.org/doc/html/rfc2131#section-1"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "DHCP клиенттерге IP мекенжайын және қажет желі параметрлерін автоматты түрде беруге арналған."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "DHCP қызметі",
+          "learningObjective": "«DHCP қызметі» тақырыбындағы желілік қағиданы қолдану.",
+          "officialSection": "Компьютерлік жүйелер"
+        },
+        {
+          "id": "informatics-v9-07",
+          "subjectId": "informatics",
+          "topicId": "variant-nine-computer-networks",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Төмендегінің қайсысы октеттері нүктемен ажыратылған дұрыс IPv4 мекенжайы?",
+          "answers": [
+            "192.0.2.260",
+            "192.0.2.25",
+            "192.0.25",
+            "192.0.2.25.1"
+          ],
+          "correctIndex": 1,
+          "explanation": "IPv4 нүктелік жазылымында төрт 8 биттік бөлік болады. Әр бөліктің ондық мәні 0–255 аралығында.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "IETF RFC 791, § 3.2 · 32 биттік IPv4 мекенжайы; RFC 1878, нүктелік маска мен префикс кестесі: https://datatracker.ietf.org/doc/html/rfc1878",
+            "url": "https://datatracker.ietf.org/doc/html/rfc791#section-3.2"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "IPv4 нүктелік жазылымында төрт 8 биттік бөлік болады. Әр бөліктің ондық мәні 0–255 аралығында."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "IPv4 форматы",
+          "learningObjective": "«IPv4 форматы» тақырыбындағы желілік қағиданы қолдану.",
+          "officialSection": "Компьютерлік жүйелер"
+        },
+        {
+          "id": "informatics-v9-08",
+          "subjectId": "informatics",
+          "topicId": "variant-nine-computer-networks",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай IPv4 мекенжайы RFC 1918 құжатындағы жеке желі ауқымдарының біріне жатады?",
+          "answers": [
+            "172.32.4.8",
+            "192.169.4.8",
+            "11.22.4.8",
+            "172.22.4.8"
+          ],
+          "correctIndex": 3,
+          "explanation": "RFC 1918 ауқымдарының бірі — 172.16.0.0–172.31.255.255. Оның ішінде 172.22.4.8 бар.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "IETF RFC 1918, § 3 · Private Address Space",
+            "url": "https://datatracker.ietf.org/doc/html/rfc1918#section-3"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "RFC 1918 ауқымдарының бірі — 172.16.0.0–172.31.255.255. Оның ішінде 172.22.4.8 бар."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Жеке мекенжай кеңістігі",
+          "learningObjective": "«Жеке мекенжай кеңістігі» тақырыбындағы желілік қағиданы қолдану.",
+          "officialSection": "Компьютерлік жүйелер"
+        },
+        {
+          "id": "informatics-v9-09",
+          "subjectId": "informatics",
+          "topicId": "variant-nine-computer-networks",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қабылдаушыға деректерді сенімді әрі дұрыс ретпен байттар ағыны ретінде жеткізуді қай тасымалдау хаттамасы қамтамасыз етеді?",
+          "answers": [
+            "UDP",
+            "DNS",
+            "ARP",
+            "TCP"
+          ],
+          "correctIndex": 3,
+          "explanation": "TCP қолданбаға деректерді сенімді және реттелген байттар ағыны ретінде ұсынады. Жоғалған деректерді қайта жіберу соған көмектеседі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "IETF RFC 9293, § 2.2 · TCP service",
+            "url": "https://datatracker.ietf.org/doc/html/rfc9293#section-2.2"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "TCP қолданбаға деректерді сенімді және реттелген байттар ағыны ретінде ұсынады. Жоғалған деректерді қайта жіберу соған көмектеседі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Реттелген байттар ағыны",
+          "learningObjective": "«Реттелген байттар ағыны» тақырыбындағы желілік қағиданы қолдану.",
+          "officialSection": "Компьютерлік жүйелер"
+        },
+        {
+          "id": "informatics-v9-10",
+          "subjectId": "informatics",
+          "topicId": "variant-nine-computer-networks",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қолданба UDP арқылы бір дерек бірлігін жіберді. UDP өздігінен қандай кепілдік бермейді?",
+          "answers": [
+            "Деректегі порт нөмірін көрсетпейді.",
+            "Дерек міндетті түрде жеткізіледі деген кепілдік бермейді.",
+            "Бір құрылғыдан екіншісіне дерек жіберуге жол бермейді.",
+            "Бір хабардың ұзындығын көрсетуге мүмкіндік бермейді."
+          ],
+          "correctIndex": 1,
+          "explanation": "UDP деректің жеткізілуіне және келу ретіне кепілдік бермейді. Тақырыбында порттар мен ұзындық өрісі бар.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "IETF RFC 768, Introduction and Format",
+            "url": "https://datatracker.ietf.org/doc/html/rfc768"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "UDP деректің жеткізілуіне және келу ретіне кепілдік бермейді. Тақырыбында порттар мен ұзындық өрісі бар."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "UDP кепілдігі",
+          "learningObjective": "«UDP кепілдігі» тақырыбындағы желілік қағиданы қолдану.",
+          "officialSection": "Компьютерлік жүйелер"
+        },
+        {
+          "id": "informatics-v9-11",
+          "subjectId": "informatics",
+          "topicId": "variant-nine-computer-networks",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "IPv4 мекенжайының /26 префиксіне қай желі маскасы сәйкес келеді?",
+          "answers": [
+            "255.255.255.224",
+            "255.255.255.128",
+            "255.255.255.192",
+            "255.255.255.240"
+          ],
+          "correctIndex": 2,
+          "explanation": "Алғашқы 24 бірлік бит үш 255 октетін береді. Соңғы октетте алғашқы екі бит бірлік, 128 + 64 = 192.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "IETF RFC 4632, § 3.1 және § 5.1 · IPv4 префикстері және жолды таңдау; RFC 1878: https://datatracker.ietf.org/doc/html/rfc1878",
+            "url": "https://datatracker.ietf.org/doc/html/rfc4632"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Алғашқы 24 бірлік бит үш 255 октетін береді. Соңғы октетте алғашқы екі бит бірлік, 128 + 64 = 192."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Префикс пен маска",
+          "learningObjective": "«Префикс пен маска» тақырыбындағы желілік қағиданы қолдану.",
+          "officialSection": "Компьютерлік жүйелер"
+        },
+        {
+          "id": "informatics-v9-12",
+          "subjectId": "informatics",
+          "topicId": "variant-nine-computer-networks",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "192.0.2.173/27 мекенжайы үшін ішкі желінің желілік мекенжайын тап.",
+          "answers": [
+            "192.0.2.160",
+            "192.0.2.128",
+            "192.0.2.172",
+            "192.0.2.176"
+          ],
+          "correctIndex": 0,
+          "explanation": "/27 префиксінде соңғы бес бит желі бөлігіне кірмейді. Блок қадамы 32, 173 саны 160–191 аралығында, сондықтан желі 192.0.2.160.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "IETF RFC 4632, § 3.1 және § 5.1 · IPv4 префикстері және жолды таңдау; RFC 1878: https://datatracker.ietf.org/doc/html/rfc1878",
+            "url": "https://datatracker.ietf.org/doc/html/rfc4632"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "/27 префиксінде соңғы бес бит желі бөлігіне кірмейді. Блок қадамы 32, 173 саны 160–191 аралығында, сондықтан желі 192.0.2.160."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Мекенжай блогының басы",
+          "learningObjective": "«Мекенжай блогының басы» тақырыбындағы желілік қағиданы қолдану.",
+          "officialSection": "Компьютерлік жүйелер"
+        },
+        {
+          "id": "informatics-v9-13",
+          "subjectId": "informatics",
+          "topicId": "variant-nine-computer-networks",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "192.0.2.65/26 мекенжайымен бір ішкі желіде жатқан басқа құрылғының жарамды мекенжайын тап.",
+          "answers": [
+            "192.0.2.63",
+            "192.0.2.127",
+            "192.0.2.100",
+            "192.0.2.128"
+          ],
+          "correctIndex": 2,
+          "explanation": "/26 блогы мұнда 64–127 аралығын қамтиды. 64 — желі, 127 — кеңтаралымды мекенжай. 100 ішкі желідегі құрылғыға беріле алады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "IETF RFC 4632, § 3.1 және § 5.1 · IPv4 префикстері және жолды таңдау; RFC 1878: https://datatracker.ietf.org/doc/html/rfc1878",
+            "url": "https://datatracker.ietf.org/doc/html/rfc4632"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "/26 блогы мұнда 64–127 аралығын қамтиды. 64 — желі, 127 — кеңтаралымды мекенжай. 100 ішкі желідегі құрылғыға беріле алады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Бір ішкі желідегі мекенжай",
+          "learningObjective": "«Бір ішкі желідегі мекенжай» тақырыбындағы желілік қағиданы қолдану.",
+          "officialSection": "Компьютерлік жүйелер"
+        },
+        {
+          "id": "informatics-v9-14",
+          "subjectId": "informatics",
+          "topicId": "variant-nine-computer-networks",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Мектеп сервері мен оқушы компьютері арасындағы бірізді екі арнаның шекті жылдамдығы 100 Мбит/с және 40 Мбит/с. Өзге жүктеме мен қызметтік деректерді елемесек, беріліс жылдамдығы ең көбі қанша?",
+          "answers": [
+            "70 Мбит/с",
+            "100 Мбит/с",
+            "140 Мбит/с",
+            "40 Мбит/с"
+          ],
+          "correctIndex": 3,
+          "explanation": "Деректің бәрі екі арнадан да өтеді. Баяу 40 Мбит/с арна бүкіл жолдың шегін анықтайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cisco, Capacity and Performance Management: Best Practices · Throughput and network delay",
+            "url": "https://www.cisco.com/c/en/us/support/docs/availability/high-availability/20769-performwp.pdf#page=3"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Деректің бәрі екі арнадан да өтеді. Баяу 40 Мбит/с арна бүкіл жолдың шегін анықтайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Шекаралық байланыс жылдамдығы",
+          "learningObjective": "«Шекаралық байланыс жылдамдығы» тақырыбындағы желілік қағиданы қолдану.",
+          "officialSection": "Компьютерлік жүйелер"
+        },
+        {
+          "id": "informatics-v9-15",
+          "subjectId": "informatics",
+          "topicId": "variant-nine-computer-networks",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "18 МБ файл 12 Мбит/с тұрақты жылдамдықпен жіберіледі. 1 байт = 8 бит. МБ мен Мбит ондық өлшемде, үстеме деректер еленбейді. Тасымалдау қанша секунд алады?",
+          "answers": [
+            "12 с",
+            "1,5 с",
+            "6 с",
+            "24 с"
+          ],
+          "correctIndex": 0,
+          "explanation": "18 МБ = 144 Мбит. Уақыт көлемді жылдамдыққа бөлгенде шығады: 144/12 = 12 с.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cisco, Capacity and Performance Management: Best Practices · Throughput and network delay",
+            "url": "https://www.cisco.com/c/en/us/support/docs/availability/high-availability/20769-performwp.pdf#page=3"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "18 МБ = 144 Мбит. Уақыт көлемді жылдамдыққа бөлгенде шығады: 144/12 = 12 с."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Файлды тасымалдау уақыты",
+          "learningObjective": "«Файлды тасымалдау уақыты» тақырыбындағы желілік қағиданы қолдану.",
+          "officialSection": "Компьютерлік жүйелер"
+        },
+        {
+          "id": "informatics-v9-16",
+          "subjectId": "informatics",
+          "topicId": "variant-nine-computer-networks",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жұлдызша үлгісіндегі сымды желіде қосалқы жол жоқ. Бір жұмыс орнының орталық коммутаторға баратын кабелі ажыратылды. Қандай әсер күтіледі?",
+          "answers": [
+            "Коммутаторға жалғанған барлық орынның байланысы бірден үзіледі.",
+            "Тек сол жұмыс орнының осы коммутаторға байланысы үзіледі.",
+            "Желідегі барлық IP мекенжайлары өзгереді.",
+            "Қалған компьютерлер сақина топологиясына ауысады."
+          ],
+          "correctIndex": 1,
+          "explanation": "Әр құрылғы орталыққа бөлек кабельмен жалғанады. Бір тармақ үзілсе, қалған кабельдер арқылы орталыққа қатынас сақталады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "IBM, What is network topology? · Star topology",
+            "url": "https://www.ibm.com/think/topics/network-topology"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Әр құрылғы орталыққа бөлек кабельмен жалғанады. Бір тармақ үзілсе, қалған кабельдер арқылы орталыққа қатынас сақталады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Орталыққа тәуелділік",
+          "learningObjective": "«Орталыққа тәуелділік» тақырыбындағы желілік қағиданы қолдану.",
+          "officialSection": "Компьютерлік жүйелер"
+        },
+        {
+          "id": "informatics-v9-17",
+          "subjectId": "informatics",
+          "topicId": "variant-nine-computer-networks",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "192.0.2.0/24 блогынан 50 құрылғыға және 25 құрылғыға қабаттаспайтын ең кіші екі кәдімгі IPv4 ішкі желі бөлу керек. Алғашқысына 192.0.2.0 мекенжайынан басталатын блок берілсе, келесі бос мекенжайдан қай блок басталады?",
+          "answers": [
+            "192.0.2.32/27",
+            "192.0.2.64/27",
+            "192.0.2.64/28",
+            "192.0.2.128/26"
+          ],
+          "correctIndex": 1,
+          "explanation": "50 құрылғыға /26 қажет: 64 мекенжайдың 62-сі жарамды. Ол 0–63 аралығын алады. 25 құрылғыға /27 жеткілікті: 32 мекенжайдың 30-ы жарамды. Ол келесі бос 64-тен басталады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "IETF RFC 4632, § 3.1 және § 5.1 · IPv4 префикстері және жолды таңдау; RFC 1878: https://datatracker.ietf.org/doc/html/rfc1878",
+            "url": "https://datatracker.ietf.org/doc/html/rfc4632"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "50 құрылғыға /26 қажет: 64 мекенжайдың 62-сі жарамды. Ол 0–63 аралығын алады. 25 құрылғыға /27 жеткілікті: 32 мекенжайдың 30-ы жарамды. Ол келесі бос 64-тен басталады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Екі ішкі желіні жоспарлау",
+          "learningObjective": "«Екі ішкі желіні жоспарлау» тақырыбындағы желілік қағиданы қолдану.",
+          "officialSection": "Компьютерлік жүйелер"
+        },
+        {
+          "id": "informatics-v9-18",
+          "subjectId": "informatics",
+          "topicId": "variant-nine-computer-networks",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Маршрутизатор кестесінде /0 әдепкі жолы, 192.0.2.0/24 → A, 192.0.2.128/25 → B және 192.0.2.160/27 → C бар. 192.0.2.177 мекенжайына пакет қай бағытқа жіберіледі?",
+          "answers": [
+            "B бағытына",
+            "A бағытына",
+            "C бағытына",
+            "Әдепкі бағытқа"
+          ],
+          "correctIndex": 2,
+          "explanation": "Бұл мекенжай /24, /25 және /27 блоктарының үшеуіне де кіреді. Ең ұзын сәйкес префикс /27, сондықтан C бағыты таңдалады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "IETF RFC 4632, § 3.1 және § 5.1 · IPv4 префикстері және жолды таңдау; RFC 1878: https://datatracker.ietf.org/doc/html/rfc1878",
+            "url": "https://datatracker.ietf.org/doc/html/rfc4632"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бұл мекенжай /24, /25 және /27 блоктарының үшеуіне де кіреді. Ең ұзын сәйкес префикс /27, сондықтан C бағыты таңдалады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Ең ұзын сәйкес префикс",
+          "learningObjective": "«Ең ұзын сәйкес префикс» тақырыбындағы желілік қағиданы қолдану.",
+          "officialSection": "Компьютерлік жүйелер"
+        },
+        {
+          "id": "informatics-v9-19",
+          "subjectId": "informatics",
+          "topicId": "variant-nine-computer-networks",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "10 МБ файл үшін A жолының бастапқы кідірісі 0,1 с, пайдалы жылдамдығы 8 Мбит/с. B жолының бастапқы кідірісі 1,5 с, пайдалы жылдамдығы 10 Мбит/с. Әр жолда жалпы уақыт бір реттік кідіріс пен беріліс уақытының қосындысы. Қай жол қаншаға жылдам?",
+          "answers": [
+            "A жолы 0,6 с жылдам.",
+            "B жолы 2 с жылдам.",
+            "Екі жолдың жалпы уақыты тең.",
+            "B жолы 0,6 с жылдам."
+          ],
+          "correctIndex": 3,
+          "explanation": "10 МБ = 80 Мбит. A: 0,1 + 80/8 = 10,1 с. B: 1,5 + 80/10 = 9,5 с. Айырмасы 0,6 с.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cisco, Capacity and Performance Management: Best Practices · Throughput and network delay",
+            "url": "https://www.cisco.com/c/en/us/support/docs/availability/high-availability/20769-performwp.pdf#page=3"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "10 МБ = 80 Мбит. A: 0,1 + 80/8 = 10,1 с. B: 1,5 + 80/10 = 9,5 с. Айырмасы 0,6 с."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Жолдарды тасымалдау уақытымен салыстыру",
+          "learningObjective": "«Жолдарды тасымалдау уақытымен салыстыру» тақырыбындағы желілік қағиданы қолдану.",
+          "officialSection": "Компьютерлік жүйелер"
+        },
+        {
+          "id": "informatics-v9-20",
+          "subjectId": "informatics",
+          "topicId": "variant-nine-computer-networks",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Маршрутизаторда 192.0.2.0/26 және 192.0.2.64/26 блоктары бір бағытқа кетеді. Осы екі блоктың дәл өзін бір жолмен көрсетуге қай префикс жарайды?",
+          "answers": [
+            "192.0.2.0/25",
+            "192.0.2.0/24",
+            "192.0.2.0/27",
+            "192.0.2.128/25"
+          ],
+          "correctIndex": 0,
+          "explanation": "Бірінші /26 блогы 0–63, екіншісі 64–127. /25 префиксі 192.0.2.0-ден бастап дәл 0–127 мекенжайларын қамтиды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "IETF RFC 4632, § 3.1 және § 5.1 · IPv4 префикстері және жолды таңдау; RFC 1878: https://datatracker.ietf.org/doc/html/rfc1878",
+            "url": "https://datatracker.ietf.org/doc/html/rfc4632"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бірінші /26 блогы 0–63, екіншісі 64–127. /25 префиксі 192.0.2.0-ден бастап дәл 0–127 мекенжайларын қамтиды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Екі префиксті біріктіру",
+          "learningObjective": "«Екі префиксті біріктіру» тақырыбындағы желілік қағиданы қолдану.",
+          "officialSection": "Компьютерлік жүйелер"
+        }
+      ]
     }
   ]
 }
