@@ -6123,6 +6123,752 @@
           "officialSection": "Жаңа заман"
         }
       ]
+    },
+    {
+      "id": "variant-nine-us-independence",
+      "title": "АҚШ тәуелсіздігі және конституциялық құрылым",
+      "questions": [
+        {
+          "id": "world-history-v9-01",
+          "subjectId": "world-history",
+          "topicId": "variant-nine-us-independence",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Континенттік конгресс Тәуелсіздік декларациясын қашан қабылдады?",
+          "answers": [
+            "1775 жылғы 19 сәуірде",
+            "1776 жылғы 4 шілдеде",
+            "1783 жылғы 3 қыркүйекте",
+            "1787 жылғы 17 қыркүйекте"
+          ],
+          "correctIndex": 1,
+          "explanation": "Декларация мәтінінің басында 1776 жылғы 4 шілде көрсетілген. Конгресс құжаттың мәтінін осы күні қабылдады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "АҚШ Ұлттық архиві, Тәуелсіздік декларациясының мәтіні",
+            "url": "https://www.archives.gov/founding-docs/declaration-transcript"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Декларация мәтінінің басында 1776 жылғы 4 шілде көрсетілген. Конгресс құжаттың мәтінін осы күні қабылдады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Декларацияның қабылданған күні",
+          "learningObjective": "«Декларацияның қабылданған күні» тақырыбында бастапқы тарихи құжаттан дәлел табу.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "world-history-v9-02",
+          "subjectId": "world-history",
+          "topicId": "variant-nine-us-independence",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тәуелсіздік декларациясында аталған отарлар қай мемлекетке саяси бағыныштылығын тоқтатқанын жариялады?",
+          "answers": [
+            "Францияға",
+            "Испанияға",
+            "Нидерландқа",
+            "Ұлыбританияға"
+          ],
+          "correctIndex": 3,
+          "explanation": "Құжат бұрынғы отарлардың Британ тәжіне адалдығы тоқтағанын және Ұлыбританиямен саяси байланысы үзілгенін жариялайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "АҚШ Ұлттық архиві, Тәуелсіздік декларациясының мәтіні",
+            "url": "https://www.archives.gov/founding-docs/declaration-transcript"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Құжат бұрынғы отарлардың Британ тәжіне адалдығы тоқтағанын және Ұлыбританиямен саяси байланысы үзілгенін жариялайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Байланыстың үзілуі",
+          "learningObjective": "«Байланыстың үзілуі» тақырыбында бастапқы тарихи құжаттан дәлел табу.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "world-history-v9-03",
+          "subjectId": "world-history",
+          "topicId": "variant-nine-us-independence",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1783 жылы АҚШ пен Ұлыбритания арасындағы тәуелсіздік соғысын аяқтаған шарт қалай аталды?",
+          "answers": [
+            "Париж шарты",
+            "Гент шарты",
+            "Версаль шарты",
+            "Гринвилл шарты"
+          ],
+          "correctIndex": 0,
+          "explanation": "АҚШ пен Ұлыбритания өкілдері 1783 жылы Париж шартын жасады. Ол соғысты аяқтап, АҚШ-тың тәуелсіздігін таныды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "АҚШ Ұлттық архиві, 1783 жылғы Париж шарты, I бап",
+            "url": "https://www.archives.gov/milestone-documents/treaty-of-paris"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "АҚШ пен Ұлыбритания өкілдері 1783 жылы Париж шартын жасады. Ол соғысты аяқтап, АҚШ-тың тәуелсіздігін таныды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Бейбіт шарт",
+          "learningObjective": "«Бейбіт шарт» тақырыбында бастапқы тарихи құжаттан дәлел табу.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "world-history-v9-04",
+          "subjectId": "world-history",
+          "topicId": "variant-nine-us-independence",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Конфедерация баптары бойынша әр штат Конгрестегі шешімдерге қанша дауыс берді?",
+          "answers": [
+            "Екі дауыс",
+            "Халық санына қарай кемінде үш дауыс",
+            "Бір дауыс",
+            "Конгреске келген әр делегатқа бір дауыстан"
+          ],
+          "correctIndex": 2,
+          "explanation": "Баптардың V тарауында делегаттар саны әртүрлі болуы мүмкін екені, бірақ әр штатта бір дауыс болатыны жазылған.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "АҚШ Ұлттық архиві, Конфедерация баптары (1777), тарихи анықтама және V бап",
+            "url": "https://www.archives.gov/milestone-documents/articles-of-confederation"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Баптардың V тарауында делегаттар саны әртүрлі болуы мүмкін екені, бірақ әр штатта бір дауыс болатыны жазылған."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Конфедерациядағы дауыс",
+          "learningObjective": "«Конфедерациядағы дауыс» тақырыбында бастапқы тарихи құжаттан дәлел табу.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "world-history-v9-05",
+          "subjectId": "world-history",
+          "topicId": "variant-nine-us-independence",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1787 жылы АҚШ Конституциясын әзірлеген конвент қай қалада өтті?",
+          "answers": [
+            "Бостонда",
+            "Нью-Йоркте",
+            "Балтиморда",
+            "Филадельфияда"
+          ],
+          "correctIndex": 3,
+          "explanation": "Конституциялық конвент 1787 жылғы мамыр мен қыркүйек аралығында Филадельфияда өтті.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "АҚШ Мемлекеттік департаментінің тарихшылар кеңсесі, Constitutional Convention and Ratification, 1787–1789",
+            "url": "https://history.state.gov/milestones/1784-1800/convention-and-ratification/html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Конституциялық конвент 1787 жылғы мамыр мен қыркүйек аралығында Филадельфияда өтті."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Конвент өткен қала",
+          "learningObjective": "«Конвент өткен қала» тақырыбында бастапқы тарихи құжаттан дәлел табу.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "world-history-v9-06",
+          "subjectId": "world-history",
+          "topicId": "variant-nine-us-independence",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1787 жылғы Конституцияның I бабына сәйкес АҚШ Конгресі қандай екі палатадан тұрды?",
+          "answers": [
+            "Жоғарғы сот пен Сенаттан",
+            "Сенат пен Өкілдер палатасынан",
+            "Президент кеңесі мен Өкілдер палатасынан",
+            "Конфедерация конгресі мен штат соттарынан"
+          ],
+          "correctIndex": 1,
+          "explanation": "I бап федералдық заң шығарушы билікті екі палатадан тұратын Конгреске береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "АҚШ Ұлттық архиві, 1787 жылғы Конституцияның бастапқы мәтіні",
+            "url": "https://www.archives.gov/founding-docs/constitution-transcript"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "I бап федералдық заң шығарушы билікті екі палатадан тұратын Конгреске береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Екі палаталы заң шығарушы орган",
+          "learningObjective": "«Екі палаталы заң шығарушы орган» тақырыбында бастапқы тарихи құжаттан дәлел табу.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "world-history-v9-07",
+          "subjectId": "world-history",
+          "topicId": "variant-nine-us-independence",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1787 жылғы Конституцияның II бабы федералдық атқарушы билікті кімге берді?",
+          "answers": [
+            "Сенат төрағасына",
+            "Жоғарғы сотқа",
+            "Президентке",
+            "Өкілдер палатасының спикеріне"
+          ],
+          "correctIndex": 2,
+          "explanation": "II бап атқарушы билікті АҚШ президентіне жүктейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "АҚШ Ұлттық архиві, 1787 жылғы Конституцияның бастапқы мәтіні",
+            "url": "https://www.archives.gov/founding-docs/constitution-transcript"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "II бап атқарушы билікті АҚШ президентіне жүктейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Атқарушы билік",
+          "learningObjective": "«Атқарушы билік» тақырыбында бастапқы тарихи құжаттан дәлел табу.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "world-history-v9-08",
+          "subjectId": "world-history",
+          "topicId": "variant-nine-us-independence",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "АҚШ тарихындағы Құқықтар туралы билль Конституцияның қандай бөлігі?",
+          "answers": [
+            "Алғашқы он түзетуі",
+            "Бастапқы жеті бабы",
+            "Соңғы он түзетуі",
+            "Париж шартының қосымшасы"
+          ],
+          "correctIndex": 0,
+          "explanation": "1791 жылы күшіне енген алғашқы он түзету Құқықтар туралы билль ретінде белгілі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "АҚШ Ұлттық архиві, Құқықтар туралы билль және Бірінші түзету",
+            "url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "1791 жылы күшіне енген алғашқы он түзету Құқықтар туралы билль ретінде белгілі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Құқықтар туралы билль",
+          "learningObjective": "«Құқықтар туралы билль» тақырыбында бастапқы тарихи құжаттан дәлел табу.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "world-history-v9-09",
+          "subjectId": "world-history",
+          "topicId": "variant-nine-us-independence",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Құқықтар туралы билльдің Бірінші түзетуі қандай еркіндікті қамтиды?",
+          "answers": [
+            "Сөз және баспасөз бостандығын",
+            "Штаттың өз ақшасын шығаруын",
+            "Президенттің Конгресті тарату құқығын",
+            "Кез келген кеден салығын төлемеу құқығын"
+          ],
+          "correctIndex": 0,
+          "explanation": "Бірінші түзету Конгреске сөз және баспасөз бостандығын шектейтін заң шығаруға тыйым салады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "АҚШ Ұлттық архиві, Құқықтар туралы билль және Бірінші түзету",
+            "url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бірінші түзету Конгреске сөз және баспасөз бостандығын шектейтін заң шығаруға тыйым салады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Бірінші түзетудің кепілдігі",
+          "learningObjective": "«Бірінші түзетудің кепілдігі» тақырыбында бастапқы тарихи құжаттан дәлел табу.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "world-history-v9-10",
+          "subjectId": "world-history",
+          "topicId": "variant-nine-us-independence",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Конституцияның VII бабы оны ратификациялаған штаттар арасында күшіне енгізу үшін неше штаттың келісімі жеткілікті деп белгіледі?",
+          "answers": [
+            "Жеті штат",
+            "Он штат",
+            "Тоғыз штат",
+            "Он үш штат"
+          ],
+          "correctIndex": 2,
+          "explanation": "VII бап бойынша тоғыз штаттың ратификациялауы құжатты сол ратификациялаған штаттар арасында күшіне енгізуге жеткілікті еді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "АҚШ Ұлттық архиві, 1787 жылғы Конституцияның бастапқы мәтіні",
+            "url": "https://www.archives.gov/founding-docs/constitution-transcript"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "VII бап бойынша тоғыз штаттың ратификациялауы құжатты сол ратификациялаған штаттар арасында күшіне енгізуге жеткілікті еді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Ратификациялаудың шегі",
+          "learningObjective": "«Ратификациялаудың шегі» тақырыбында бастапқы тарихи құжаттан дәлел табу.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "world-history-v9-11",
+          "subjectId": "world-history",
+          "topicId": "variant-nine-us-independence",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Конфедерация баптары 1777 жылы Конгресте қабылданса да, неліктен толық күшіне тек 1781 жылы енді?",
+          "answers": [
+            "Британ парламенті құжатқа қол қоюы қажет болды.",
+            "Барлық он үш штат ратификациялауы тиіс еді, соңғы болып Мэриленд келісті.",
+            "Президент құжатты кейінге қалдырды.",
+            "Конгресс шешімі үшін алғашында штаттардың барлығы қарсы дауыс берді."
+          ],
+          "correctIndex": 1,
+          "explanation": "Баптарды іске қосу үшін он үш штаттың келісімі қажет болды. Мэриленд 1781 жылғы наурызда соңғы болып ратификациялады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "АҚШ Ұлттық архиві, Конфедерация баптары (1777), тарихи анықтама және V бап",
+            "url": "https://www.archives.gov/milestone-documents/articles-of-confederation"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Баптарды іске қосу үшін он үш штаттың келісімі қажет болды. Мэриленд 1781 жылғы наурызда соңғы болып ратификациялады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Конфедерацияны ратификациялау",
+          "learningObjective": "«Конфедерацияны ратификациялау» тақырыбында бастапқы тарихи құжаттан дәлел табу.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "world-history-v9-12",
+          "subjectId": "world-history",
+          "topicId": "variant-nine-us-independence",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Конфедерацияның қаржыландыру қиындығын азайтатын қандай өкілеттік 1787 жылғы Конституцияда Конгреске берілді?",
+          "answers": [
+            "Штаттардың барлық қазынасын жабу.",
+            "Тек ерікті қайырымдылықпен қаржылану.",
+            "Салыққа қатысты шешімдерді Британ парламентіне беру.",
+            "Федералдық салықтарды белгілеу және жинау."
+          ],
+          "correctIndex": 3,
+          "explanation": "Конфедерацияның орталық билігінде тікелей салық салудың жеткілікті құралы болмады. Конституцияның I бабының 8-бөлімі Конгреске салық салу және жинау өкілеттігін берді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "АҚШ Ұлттық архиві, 1787 жылғы Конституцияның бастапқы мәтіні; қосымша деректер: https://www.archives.gov/milestone-documents/articles-of-confederation",
+            "url": "https://www.archives.gov/founding-docs/constitution-transcript"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Конфедерацияның орталық билігінде тікелей салық салудың жеткілікті құралы болмады. Конституцияның I бабының 8-бөлімі Конгреске салық салу және жинау өкілеттігін берді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Федералдық салық өкілеттігі",
+          "learningObjective": "«Федералдық салық өкілеттігі» тақырыбында бастапқы тарихи құжаттан дәлел табу.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "world-history-v9-13",
+          "subjectId": "world-history",
+          "topicId": "variant-nine-us-independence",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1787 жылғы құрылымда шағын және ірі штаттардың өкілдігі қай жолмен ұштастырылды?",
+          "answers": [
+            "Екі палатада да әр штатқа бір өкілден берілді.",
+            "Сенатта штаттар халық санына, ал Өкілдер палатасында бәрі тең болды.",
+            "Сенатта штаттар тең, Өкілдер палатасында орын саны халыққа қатысты есептелді.",
+            "Әр штаттың өкілін Ұлыбританияның королі тағайындады."
+          ],
+          "correctIndex": 2,
+          "explanation": "I бап әр штатқа екі сенатор берді. Өкілдер палатасының орындары халық санына қатысты сол кездегі конституциялық ереже бойынша бөлінді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "АҚШ Ұлттық архиві, 1787 жылғы Конституцияның бастапқы мәтіні",
+            "url": "https://www.archives.gov/founding-docs/constitution-transcript"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "I бап әр штатқа екі сенатор берді. Өкілдер палатасының орындары халық санына қатысты сол кездегі конституциялық ереже бойынша бөлінді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Штаттардың екі палатадағы өкілдігі",
+          "learningObjective": "«Штаттардың екі палатадағы өкілдігі» тақырыбында бастапқы тарихи құжаттан дәлел табу.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "world-history-v9-14",
+          "subjectId": "world-history",
+          "topicId": "variant-nine-us-independence",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бастапқы Конституцияның V бабы бойынша түзетуді ұсынуға Конгрестің әр палатасында үштен екі дауыс жиналды. Оны күшіне енгізудің келесі шарты қандай?",
+          "answers": [
+            "Штаттардың төрттен үш бөлігінің ратификациялауы.",
+            "Жоғарғы соттың жай көпшілік дауысы.",
+            "Президенттің жалғыз қолы.",
+            "Тек сол түзетуді ұсынған екі штаттың келісімі."
+          ],
+          "correctIndex": 0,
+          "explanation": "V бап түзетуді ұсыну мен ратификациялауды бөлек бекітеді. Түзету тиісті тәртіппен штаттардың төрттен үшінің келісімінен кейін күшіне енеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "АҚШ Ұлттық архиві, 1787 жылғы Конституцияның бастапқы мәтіні",
+            "url": "https://www.archives.gov/founding-docs/constitution-transcript"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "V бап түзетуді ұсыну мен ратификациялауды бөлек бекітеді. Түзету тиісті тәртіппен штаттардың төрттен үшінің келісімінен кейін күшіне енеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Конституцияны өзгерту рәсімі",
+          "learningObjective": "«Конституцияны өзгерту рәсімі» тақырыбында бастапқы тарихи құжаттан дәлел табу.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "world-history-v9-15",
+          "subjectId": "world-history",
+          "topicId": "variant-nine-us-independence",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Декларациядағы ойды қай тұжырым дәл жеткізеді?",
+          "answers": [
+            "Билік тек мұрагерлік тақ иесіне беріледі.",
+            "Заң шығару билігі тек әскерге тиесілі.",
+            "Билеуші азаматтардың келісімінсіз кез келген құқықты жоя алады.",
+            "Үкіметтің заңды өкілеттігі басқарылатын халықтың келісімінен туындайды."
+          ],
+          "correctIndex": 3,
+          "explanation": "Декларация үкімет адамдардың құқықтарын қорғау үшін құрылатынын және әділ билігі халықтың келісімінен шығатынын айтады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "АҚШ Ұлттық архиві, Тәуелсіздік декларациясының мәтіні",
+            "url": "https://www.archives.gov/founding-docs/declaration-transcript"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Декларация үкімет адамдардың құқықтарын қорғау үшін құрылатынын және әділ билігі халықтың келісімінен шығатынын айтады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Халықтың келісіміне сүйену",
+          "learningObjective": "«Халықтың келісіміне сүйену» тақырыбында бастапқы тарихи құжаттан дәлел табу.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "world-history-v9-16",
+          "subjectId": "world-history",
+          "topicId": "variant-nine-us-independence",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Құжаттар мен оқиғалардың қай реті ертеден кешке қарай дұрыс берілген?",
+          "answers": [
+            "Париж шарты → Тәуелсіздік декларациясы → Құқықтар туралы билль → Конституциялық конвент",
+            "Тәуелсіздік декларациясы → Париж шарты → Конституциялық конвент → Құқықтар туралы билль",
+            "Тәуелсіздік декларациясы → Конституциялық конвент → Париж шарты → Құқықтар туралы билль",
+            "Құқықтар туралы билль → Париж шарты → Конституциялық конвент → Тәуелсіздік декларациясы"
+          ],
+          "correctIndex": 1,
+          "explanation": "Декларация 1776 жылы, Париж шарты 1783 жылы, конвент 1787 жылы болды. Алғашқы он түзету 1791 жылы күшіне енді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "АҚШ Мемлекеттік департаментінің тарихшылар кеңсесі, Constitutional Convention and Ratification, 1787–1789; қосымша деректер: https://www.archives.gov/founding-docs/declaration-transcript, https://www.archives.gov/milestone-documents/treaty-of-paris, https://www.archives.gov/founding-docs/bill-of-rights-transcript",
+            "url": "https://history.state.gov/milestones/1784-1800/convention-and-ratification/html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Декларация 1776 жылы, Париж шарты 1783 жылы, конвент 1787 жылы болды. Алғашқы он түзету 1791 жылы күшіне енді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Мемлекеттіліктің хронологиясы",
+          "learningObjective": "«Мемлекеттіліктің хронологиясы» тақырыбында бастапқы тарихи құжаттан дәлел табу.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "world-history-v9-17",
+          "subjectId": "world-history",
+          "topicId": "variant-nine-us-independence",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Зерттеуші АҚШ-тың өз тәуелсіздігін жариялауы мен Ұлыбританияның оны ресми тануын бөлек көрсеткісі келеді. Қай екі дерек осы мақсатқа сай?",
+          "answers": [
+            "Конституцияның V бабы және Бірінші түзету.",
+            "Конфедерацияның V бабы және Конституцияның II бабы.",
+            "1776 жылғы Декларацияның кіріспесі және 1787 жылғы Конституцияның VII бабы.",
+            "1776 жылғы Декларацияның қорытынды бөлігі және 1783 жылғы Париж шартының I бабы."
+          ],
+          "correctIndex": 3,
+          "explanation": "Декларацияның қорытындысы отарлардың тәуелсіздігін жариялайды. Париж шартының I бабы Британияның тәуелсіз штаттарды мойындағанын растайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "АҚШ Ұлттық архиві, 1783 жылғы Париж шарты, I бап; қосымша деректер: https://www.archives.gov/founding-docs/declaration-transcript",
+            "url": "https://www.archives.gov/milestone-documents/treaty-of-paris"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Декларацияның қорытындысы отарлардың тәуелсіздігін жариялайды. Париж шартының I бабы Британияның тәуелсіз штаттарды мойындағанын растайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Жариялау мен сыртқы тану",
+          "learningObjective": "«Жариялау мен сыртқы тану» тақырыбында бастапқы тарихи құжаттан дәлел табу.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "world-history-v9-18",
+          "subjectId": "world-history",
+          "topicId": "variant-nine-us-independence",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Штаттар арасындағы саудаға федералдық ереже енгізу ұсынылды. Конфедерация мен 1787 жылғы Конституцияны салыстырғанда қай тұжырым дәл?",
+          "answers": [
+            "Конфедерация Конгресі бұл саланы толық бақылаған, Конституция мұны Британ тәжіне берді.",
+            "Конфедерациялық орталықта бұл салада жеткілікті өкілеттік болмады. Конституция Конгреске штаттар арасындағы сауданы реттеуді тапсырды.",
+            "Екі жүйе де штаттар арасындағы сауданы реттеуге федералдық билікке нақты тыйым салды.",
+            "Конституцияда сауда ережесін тек президенттің жеке өкімімен енгізуге болады."
+          ],
+          "correctIndex": 1,
+          "explanation": "Конфедерация кезінде орталық билік сауданы тиімді реттей алмады. Жаңа Конституцияның I бабының 8-бөлімі штаттар арасындағы сауданы реттеу құқығын Конгреске береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "АҚШ Ұлттық архиві, 1787 жылғы Конституцияның бастапқы мәтіні; қосымша деректер: https://www.archives.gov/milestone-documents/articles-of-confederation",
+            "url": "https://www.archives.gov/founding-docs/constitution-transcript"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Конфедерация кезінде орталық билік сауданы тиімді реттей алмады. Жаңа Конституцияның I бабының 8-бөлімі штаттар арасындағы сауданы реттеу құқығын Конгреске береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Сауданы реттеудегі өзгеріс",
+          "learningObjective": "«Сауданы реттеудегі өзгеріс» тақырыбында бастапқы тарихи құжаттан дәлел табу.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "world-history-v9-19",
+          "subjectId": "world-history",
+          "topicId": "variant-nine-us-independence",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1787 жылғы Конституцияның бастапқы I бабының 2-бөлімінде өкілдік есебіне құлдықта ұсталған адамдардың бестен үш үлесі қосылды. Бұл ережені қалай дұрыс түсіндіруге болады?",
+          "answers": [
+            "Бұл әр құлдықтағы адамға Конгресте бір дауыстың бестен үш бөлігін берді.",
+            "Бұл барлық штатта құлдықты сол кезде жойды.",
+            "Бұл Өкілдер палатасындағы орындар мен тікелей салықты бөлуге арналған халық санының есебі еді. Ол дауыс беру құқығын бермеді.",
+            "Бұл әр штаттың Сенаттағы сенаторларының санын халыққа қарай өзгертті."
+          ],
+          "correctIndex": 2,
+          "explanation": "Баптағы есеп өкілдік пен тікелей салықты бөлуге қатысты. Сенаттағы екі орын мен сайлау құқығы өзге ережелермен анықталды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "АҚШ Ұлттық архиві, 1787 жылғы Конституцияның бастапқы мәтіні",
+            "url": "https://www.archives.gov/founding-docs/constitution-transcript"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Баптағы есеп өкілдік пен тікелей салықты бөлуге қатысты. Сенаттағы екі орын мен сайлау құқығы өзге ережелермен анықталды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Халық саны туралы деректің шегі",
+          "learningObjective": "«Халық саны туралы деректің шегі» тақырыбында бастапқы тарихи құжаттан дәлел табу.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "world-history-v9-20",
+          "subjectId": "world-history",
+          "topicId": "variant-nine-us-independence",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Зерттеуші 1787 жылғы Конституцияда Конгреске заң шығарушы билік берілгенін, ал 1791 жылғы Бірінші түзету оның сөз бостандығын шектемеуін талап еткенін байқады. Осы деректерге сүйенгенде қай тұжырым орынды?",
+          "answers": [
+            "Түзету Конгрестің бастапқы заң шығару өкілеттігіне нақты шек қосты. Оның штаттарға кейін қалай қолданылғанын анықтау үшін қосымша дерек қажет.",
+            "Түзету Конгресті таратып, заң шығару билігін Жоғарғы сотқа берді.",
+            "Негізгі мәтін мен түзетуден барлық штаттың 1791 жылы бірдей сайлау заңын қабылдағаны көрінеді.",
+            "Түзету заң шығарушы органның өкілеттігін алғаш рет Ұлыбритания парламентіне берді."
+          ],
+          "correctIndex": 0,
+          "explanation": "1787 жылғы мәтін Конгрестің құрылымын белгілейді. Бірінші түзету тікелей Конгреске бағытталған. Штаттарға қатысты кейінгі қолданылу тәртібін осы екі мәтін ғана анықтамайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "АҚШ Ұлттық архиві, Құқықтар туралы билль және Бірінші түзету; қосымша деректер: https://www.archives.gov/founding-docs/constitution-transcript",
+            "url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "1787 жылғы мәтін Конгрестің құрылымын белгілейді. Бірінші түзету тікелей Конгреске бағытталған. Штаттарға қатысты кейінгі қолданылу тәртібін осы екі мәтін ғана анықтамайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Бастапқы түзетулердің ауқымы",
+          "learningObjective": "«Бастапқы түзетулердің ауқымы» тақырыбында бастапқы тарихи құжаттан дәлел табу.",
+          "officialSection": "Жаңа заман"
+        }
+      ]
     }
   ]
 }

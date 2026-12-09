@@ -1306,7 +1306,7 @@
       "name": "Дүниежүзі тарихы",
       "icon": "⌛",
       "mandatory": false,
-      "questionCount": 163,
+      "questionCount": 183,
       "approvedQuestionCount": 0,
       "file": "./questions/world-history.json",
       "topics": [
@@ -1409,6 +1409,11 @@
           "id": "variant-eight-section-4",
           "title": "XVII ғасырдағы Англияда тәж бен Парламенттің қатынасы",
           "questionCount": 20
+        },
+        {
+          "id": "variant-nine-us-independence",
+          "title": "АҚШ тәуелсіздігі және конституциялық құрылым",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -1430,7 +1435,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 163
+      "availableQuestionCount": 183
     },
     {
       "id": "law",
