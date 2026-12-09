@@ -1023,7 +1023,7 @@
       "name": "География",
       "icon": "◎",
       "mandatory": false,
-      "questionCount": 183,
+      "questionCount": 203,
       "approvedQuestionCount": 0,
       "file": "./questions/geography.json",
       "topics": [
@@ -1121,6 +1121,11 @@
           "id": "variant-nine-remote-sensing",
           "title": "Жерді қашықтан зерделеу",
           "questionCount": 20
+        },
+        {
+          "id": "variant-ten-remote-sensing-history",
+          "title": "Қашықтан зерделеудің теориясы мен тарихы",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -1142,14 +1147,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 183
+      "availableQuestionCount": 203
     },
     {
       "id": "biology",
       "name": "Биология",
       "icon": "◉",
       "mandatory": false,
-      "questionCount": 183,
+      "questionCount": 203,
       "approvedQuestionCount": 0,
       "file": "./questions/biology.json",
       "topics": [
@@ -1222,6 +1227,21 @@
           "id": "variant-nine-flowering-plants",
           "title": "Гүлді өсімдіктердің көбеюі және дамуы",
           "questionCount": 20
+        },
+        {
+          "id": "variant-ten-section-1",
+          "title": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "questionCount": 6
+        },
+        {
+          "id": "variant-ten-section-2",
+          "title": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму",
+          "questionCount": 9
+        },
+        {
+          "id": "variant-ten-section-3",
+          "title": "Қолданбалы кіріктірілген ғылымдар",
+          "questionCount": 5
         }
       ],
       "approvedBreakdown": {
@@ -1243,14 +1263,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 183
+      "availableQuestionCount": 203
     },
     {
       "id": "chemistry",
       "name": "Химия",
       "icon": "⚗",
       "mandatory": false,
-      "questionCount": 183,
+      "questionCount": 203,
       "approvedQuestionCount": 0,
       "file": "./questions/chemistry.json",
       "topics": [
@@ -1368,6 +1388,31 @@
           "id": "variant-nine-oxygen-organic",
           "title": "Оттекті органикалық қосылыстар",
           "questionCount": 20
+        },
+        {
+          "id": "variant-ten-section-1",
+          "title": "Заттардың бөлшектері",
+          "questionCount": 10
+        },
+        {
+          "id": "variant-ten-section-3",
+          "title": "Химиялық реакциялардың энергетикасы",
+          "questionCount": 3
+        },
+        {
+          "id": "variant-ten-section-4",
+          "title": "Химия және өмір",
+          "questionCount": 2
+        },
+        {
+          "id": "variant-ten-section-5",
+          "title": "Химия және қоршаған орта",
+          "questionCount": 2
+        },
+        {
+          "id": "variant-ten-section-6",
+          "title": "Есептер",
+          "questionCount": 3
         }
       ],
       "approvedBreakdown": {
@@ -1389,14 +1434,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 183
+      "availableQuestionCount": 203
     },
     {
       "id": "world-history",
       "name": "Дүниежүзі тарихы",
       "icon": "⌛",
       "mandatory": false,
-      "questionCount": 183,
+      "questionCount": 203,
       "approvedQuestionCount": 0,
       "file": "./questions/world-history.json",
       "topics": [
@@ -1504,6 +1549,21 @@
           "id": "variant-nine-us-independence",
           "title": "АҚШ тәуелсіздігі және конституциялық құрылым",
           "questionCount": 20
+        },
+        {
+          "id": "world-history-v10-peacekeeping",
+          "title": "БҰҰ бітімгерлігі",
+          "questionCount": 8
+        },
+        {
+          "id": "world-history-v10-europe",
+          "title": "НАТО және Еуропадағы өзгерістер",
+          "questionCount": 8
+        },
+        {
+          "id": "world-history-v10-space",
+          "title": "Ғарыш дәуірі",
+          "questionCount": 4
         }
       ],
       "approvedBreakdown": {
@@ -1525,14 +1585,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 183
+      "availableQuestionCount": 203
     },
     {
       "id": "law",
       "name": "Құқық негіздері",
       "icon": "§",
       "mandatory": false,
-      "questionCount": 183,
+      "questionCount": 203,
       "approvedQuestionCount": 0,
       "file": "./questions/law.json",
       "topics": [
@@ -1650,6 +1710,21 @@
           "id": "variant-nine-administrative-justice",
           "title": "Әкімшілік сот ісін жүргізу",
           "questionCount": 7
+        },
+        {
+          "id": "law-v10-constitutional-foundations",
+          "title": "Конституциялық құрылыс және мемлекет",
+          "questionCount": 8
+        },
+        {
+          "id": "law-v10-rights-and-institutions",
+          "title": "Құқықтар және халықаралық қатынастар",
+          "questionCount": 8
+        },
+        {
+          "id": "law-v10-constitutional-cases",
+          "title": "Конституциялық нормаларды жағдайға қолдану",
+          "questionCount": 4
         }
       ],
       "approvedBreakdown": {
@@ -1671,14 +1746,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 183
+      "availableQuestionCount": 203
     },
     {
       "id": "english",
       "name": "Ағылшын тілі",
       "icon": "A",
       "mandatory": false,
-      "questionCount": 183,
+      "questionCount": 203,
       "approvedQuestionCount": 0,
       "file": "./questions/english.json",
       "topics": [
@@ -1836,6 +1911,16 @@
           "id": "variant-nine-pattern-meaning",
           "title": "Verb patterns and differences in meaning",
           "questionCount": 4
+        },
+        {
+          "id": "english-v10-morphology",
+          "title": "Morphology",
+          "questionCount": 15
+        },
+        {
+          "id": "english-v10-syntax",
+          "title": "Syntax",
+          "questionCount": 5
         }
       ],
       "approvedBreakdown": {
@@ -1857,14 +1942,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 183
+      "availableQuestionCount": 203
     },
     {
       "id": "kazakh-language",
       "name": "Қазақ тілі",
       "icon": "Қ",
       "mandatory": false,
-      "questionCount": 183,
+      "questionCount": 203,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakh-language.json",
       "topics": [
@@ -1982,6 +2067,11 @@
           "id": "orthoepic-norm",
           "title": "Орфоэпиялық норма",
           "questionCount": 20
+        },
+        {
+          "id": "kazakh-language-v10-orthography",
+          "title": "Орфографиялық норма — 10-нұсқа",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -2003,14 +2093,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 183
+      "availableQuestionCount": 203
     },
     {
       "id": "kazakh-literature",
       "name": "Қазақ әдебиеті",
       "icon": "Ә",
       "mandatory": false,
-      "questionCount": 183,
+      "questionCount": 203,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakh-literature.json",
       "topics": [
@@ -2138,6 +2228,11 @@
           "id": "mailin-shuga",
           "title": "Бейімбет Майлиннің «Шұғаның белгісі»",
           "questionCount": 20
+        },
+        {
+          "id": "kazakh-literature-v10-first-half-20c",
+          "title": "ХХ ғасырдың бірінші жартысындағы әдебиет — 10-нұсқа",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -2159,14 +2254,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 183
+      "availableQuestionCount": 203
     },
     {
       "id": "russian-language",
       "name": "Орыс тілі",
       "icon": "Я",
       "mandatory": false,
-      "questionCount": 183,
+      "questionCount": 203,
       "approvedQuestionCount": 0,
       "file": "./questions/russian-language.json",
       "topics": [
@@ -2284,6 +2379,11 @@
           "id": "prefix-spelling-and-separators",
           "title": "Приставки и разделительные знаки",
           "questionCount": 20
+        },
+        {
+          "id": "russian-language-v10-orthography",
+          "title": "Орфографические нормы — вариант 10",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -2305,14 +2405,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 183
+      "availableQuestionCount": 203
     },
     {
       "id": "russian-literature",
       "name": "Орыс әдебиеті",
       "icon": "Л",
       "mandatory": false,
-      "questionCount": 183,
+      "questionCount": 203,
       "approvedQuestionCount": 0,
       "file": "./questions/russian-literature.json",
       "topics": [
@@ -2470,6 +2570,11 @@
           "id": "paustovsky-telegram",
           "title": "К. Г. Паустовский: «Телеграмма»",
           "questionCount": 20
+        },
+        {
+          "id": "russian-literature-v10-life-and-work",
+          "title": "01 · Климат и природа; Семья; Ценности: дружба и любовь; Кем я хочу стать?; Жизнь и творчество; Культура одежды; Мир фантазии; Мы выбираем спорт; Каникулы и отдых",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -2491,7 +2596,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 183
+      "availableQuestionCount": 203
     }
   ],
   "combos": [

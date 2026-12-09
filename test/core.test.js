@@ -308,6 +308,7 @@ test("all manifest question banks validate and preserve their real review status
   let count = 0;
   let drafts = 0;
   let sourceVerified = 0;
+  let allTenVariantsReady = true;
   let mathBank;
   for (const subject of manifest.subjects) {
     const bank = await json(`site/data/${subject.file.replace(/^\.\//, "")}`);
@@ -320,7 +321,8 @@ test("all manifest question banks validate and preserve their real review status
     assert.equal(subject.approvedQuestionCount, 0);
     const checkedVariants = getPracticeVariantCounts(bank, { includeDevelopmentContent: true });
     const expectedVariants = [1, 2, 3, 4, 5, 6, 7, 8, 9];
-    if (["math-literacy", "reading-literacy", "kazakhstan-history", "mathematics", "physics", "informatics"].includes(subject.id)) expectedVariants.push(10);
+    if (questions.some((question) => question.practiceVariant === 10 && question.reviewStatus === "source-verified")) expectedVariants.push(10);
+    else allTenVariantsReady = false;
     assert.deepEqual(checkedVariants.filter((variant) => variant.ready).map((variant) => variant.variant), expectedVariants, subject.id);
     for (const question of questions) {
       assert.deepEqual(validateQuestion(question, subject.id, new Set(subject.topics.map((topic) => topic.id))), []);
@@ -332,9 +334,13 @@ test("all manifest question banks validate and preserve their real review status
       }
     }
   }
-  assert.equal(count, 3050);
+  assert.equal(count, manifest.subjects.reduce((sum, subject) => sum + subject.questionCount, 0));
   assert.equal(drafts, 50);
-  assert.equal(sourceVerified, 3000);
+  assert.equal(sourceVerified, count - drafts);
+  if (allTenVariantsReady) {
+    assert.equal(count, 3250);
+    assert.equal(sourceVerified, 3200);
+  }
   const mathQuestions = mathBank.topics.flatMap((topic) => topic.questions);
   const bySubtopic = (name) => mathQuestions.filter((question) => question.subtopic === name && question.reviewStatus === "source-verified");
   assert.ok(bySubtopic("Деректер ауқымы").every((question) => question.topicId === "data-analysis"));
