@@ -6129,6 +6129,758 @@
           "officialSection": "Іс жүргізу құқығының негіздері"
         }
       ]
+    },
+    {
+      "id": "variant-nine-administrative-procedure",
+      "title": "Әкімшілік рәсім негіздері",
+      "questions": [
+        {
+          "id": "law-v9-01",
+          "subjectId": "law",
+          "topicId": "variant-nine-administrative-procedure",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Әкімшілік акт мөлшерлес болу үшін ӘРПК бойынша қандай үш талапқа сай болуы керек?",
+          "answers": [
+            "Жарамды, қажетті және пропорциялы болуы керек.",
+            "Ауызша, уақытша және құпия болуы керек.",
+            "Қымбат, жедел және қайтарымсыз болуы керек.",
+            "Алдын ала, алқалы және мерзімсіз болуы керек."
+          ],
+          "correctIndex": 0,
+          "explanation": "10-бапта мөлшерлес шараның жарамдылығы, қажеттілігі және пропорциялылығы жеке аталады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Әкімшілік рәсімдік-процестік кодексі · 10-бап · «Әділет»: https://adilet.zan.kz/kaz/docs/K2000000350 · 14.07.2026 редакциясымен салыстыру: https://tsnik.kz/kz/normativno-pravovye-akty/144260/14.07.2026/",
+            "url": "https://www.gov.kz/org/kgd-gdu/documents/details/462576"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "10-бапта мөлшерлес шараның жарамдылығы, қажеттілігі және пропорциялылығы жеке аталады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Мөлшерлестіктің үш шарты",
+          "learningObjective": "«Мөлшерлестіктің үш шарты» тақырыбында ӘРПК ережесін оқу жағдайына қолдану.",
+          "officialSection": "Жария құқық"
+        },
+        {
+          "id": "law-v9-02",
+          "subjectId": "law",
+          "topicId": "variant-nine-administrative-procedure",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Әкімшілік орган шешімнің бірнеше нұсқасынан таңдау құқығын пайдаланғанда нені басшылыққа алады?",
+          "answers": [
+            "Тек лауазымды адамның жеке қалауын.",
+            "Басқа мекеменің өзіне қатысы жоқ нұсқауын.",
+            "Заңнамадағы шектер мен өзіне берілген өкілеттіктің мақсатын.",
+            "Әрқашан рәсімге қатысушы ұсынған нұсқаны."
+          ],
+          "correctIndex": 2,
+          "explanation": "11-бап таңдаудың заңнамада белгіленген шектерден шықпауын және өкілеттіктің мақсатына сай болуын талап етеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Әкімшілік рәсімдік-процестік кодексі · 11-бап · «Әділет»: https://adilet.zan.kz/kaz/docs/K2000000350 · 14.07.2026 редакциясымен салыстыру: https://tsnik.kz/kz/normativno-pravovye-akty/144260/14.07.2026/",
+            "url": "https://www.gov.kz/org/kgd-gdu/documents/details/462576"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "11-бап таңдаудың заңнамада белгіленген шектерден шықпауын және өкілеттіктің мақсатына сай болуын талап етеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Қалауды қолдану шегі",
+          "learningObjective": "«Қалауды қолдану шегі» тақырыбында ӘРПК ережесін оқу жағдайына қолдану.",
+          "officialSection": "Жария құқық"
+        },
+        {
+          "id": "law-v9-03",
+          "subjectId": "law",
+          "topicId": "variant-nine-administrative-procedure",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Әкімшілік рәсім туралы заңнамадағы көмескілік кімнің пайдасына түсіндіріледі?",
+          "answers": [
+            "Мемлекеттік орган басшысының",
+            "Әкімшілік рәсімге қатысушының",
+            "Іске қатысы жоқ ұйымның",
+            "Лауазымды адамның"
+          ],
+          "correctIndex": 1,
+          "explanation": "12-бапта әкімшілік рәсім заңнамасындағы күмән, қайшылық пен көмескілік қатысушының пайдасына түсіндірілетіні белгіленген.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Әкімшілік рәсімдік-процестік кодексі · 12-бап · «Әділет»: https://adilet.zan.kz/kaz/docs/K2000000350 · 14.07.2026 редакциясымен салыстыру: https://tsnik.kz/kz/normativno-pravovye-akty/144260/14.07.2026/",
+            "url": "https://www.gov.kz/org/kgd-gdu/documents/details/462576"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "12-бапта әкімшілік рәсім заңнамасындағы күмән, қайшылық пен көмескілік қатысушының пайдасына түсіндірілетіні белгіленген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Құқықтар басымдығы",
+          "learningObjective": "«Құқықтар басымдығы» тақырыбында ӘРПК ережесін оқу жағдайына қолдану.",
+          "officialSection": "Жария құқық"
+        },
+        {
+          "id": "law-v9-04",
+          "subjectId": "law",
+          "topicId": "variant-nine-administrative-procedure",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Әкімшілік орган өтініш иесі берген мәліметтерді теріс деп анықтамаса, олар қалай бағаланады?",
+          "answers": [
+            "Автоматты түрде жалған деп есептеледі.",
+            "Сот мақұлдағанға дейін жарамсыз.",
+            "Рәсімде мүлде қаралмайды.",
+            "Анық деп есептеледі."
+          ],
+          "correctIndex": 3,
+          "explanation": "15-баптың 1-бөлігі қатысушының құжаттары мен мәліметтері теріс екені белгіленгенге дейін анық деп есептелетінін айтады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Әкімшілік рәсімдік-процестік кодексі · 15-баптың 1-бөлігі · «Әділет»: https://adilet.zan.kz/kaz/docs/K2000000350 · 14.07.2026 редакциясымен салыстыру: https://tsnik.kz/kz/normativno-pravovye-akty/144260/14.07.2026/",
+            "url": "https://www.gov.kz/org/kgd-gdu/documents/details/462576"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "15-баптың 1-бөлігі қатысушының құжаттары мен мәліметтері теріс екені белгіленгенге дейін анық деп есептелетінін айтады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Анықтық презумпциясы",
+          "learningObjective": "«Анықтық презумпциясы» тақырыбында ӘРПК ережесін оқу жағдайына қолдану.",
+          "officialSection": "Жария құқық"
+        },
+        {
+          "id": "law-v9-05",
+          "subjectId": "law",
+          "topicId": "variant-nine-administrative-procedure",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "ӘРПК-нің 73-бабы бойынша тыңдаудың негізгі мақсаты қандай?",
+          "answers": [
+            "Соңғы әкімшілік актінің мәтінін өзгеріссіз жариялау.",
+            "Сот шешімін әкімшілік органның атынан орындау.",
+            "Қатысушыға алдын ала шешімге қатысты өз ұстанымын білдіруге мүмкіндік беру.",
+            "Қатысушыны өз өтінішін қайтарып алуға көндіру."
+          ],
+          "correctIndex": 2,
+          "explanation": "Тыңдау кезінде адам алдын ала шешім туралы өз пікірін жеткізе алады. Кодекс тыңдау жүргізілмейтін жағдайларды бөлек белгілейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Әкімшілік рәсімдік-процестік кодексі · 73-баптың 1 және 2-бөліктері · «Әділет»: https://adilet.zan.kz/kaz/docs/K2000000350 · 14.07.2026 редакциясымен салыстыру: https://tsnik.kz/kz/normativno-pravovye-akty/144260/14.07.2026/",
+            "url": "https://www.gov.kz/org/kgd-gdu/documents/details/462576"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тыңдау кезінде адам алдын ала шешім туралы өз пікірін жеткізе алады. Кодекс тыңдау жүргізілмейтін жағдайларды бөлек белгілейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Тыңдаудың мақсаты",
+          "learningObjective": "«Тыңдаудың мақсаты» тақырыбында ӘРПК ережесін оқу жағдайына қолдану.",
+          "officialSection": "Жария құқық"
+        },
+        {
+          "id": "law-v9-06",
+          "subjectId": "law",
+          "topicId": "variant-nine-administrative-procedure",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Әкімшілік іс үшін маңызы бар нақты мән-жайларды жан-жақты зерттеуді ұйымдастыру кімнің міндеті?",
+          "answers": [
+            "Істі қарайтын әкімшілік органның немесе лауазымды адамның.",
+            "Тек өтініш иесінің.",
+            "Тек өтініш иесінің өкілінің.",
+            "Әкімшілік іске қатысы жоқ куәнің."
+          ],
+          "correctIndex": 0,
+          "explanation": "72-баптың 1-бөлігі зерттеу үшін қажетті шараларды қабылдау міндетін істі қарайтын органға немесе лауазымды адамға жүктейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Әкімшілік рәсімдік-процестік кодексі · 72-баптың 1-бөлігі · «Әділет»: https://adilet.zan.kz/kaz/docs/K2000000350 · 14.07.2026 редакциясымен салыстыру: https://tsnik.kz/kz/normativno-pravovye-akty/144260/14.07.2026/",
+            "url": "https://www.gov.kz/org/kgd-gdu/documents/details/462576"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "72-баптың 1-бөлігі зерттеу үшін қажетті шараларды қабылдау міндетін істі қарайтын органға немесе лауазымды адамға жүктейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Істің мән-жайын зерттеу",
+          "learningObjective": "«Істің мән-жайын зерттеу» тақырыбында ӘРПК ережесін оқу жағдайына қолдану.",
+          "officialSection": "Жария құқық"
+        },
+        {
+          "id": "law-v9-10",
+          "subjectId": "law",
+          "topicId": "variant-nine-administrative-procedure",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Әкімшілік орган адамның құқығын іске асыруы үшін заңнамада қарастырылмаған қосымша анықтаманы міндеттеді. Қай қағидат осы жағдайға тікелей қатысты?",
+          "answers": [
+            "Құжатты архивте сақтау міндеті.",
+            "Депутаттың жеке дауыс беру құқығы.",
+            "Сот талқылауының жариялылығы.",
+            "Формальды талаптарды теріс пайдалануға тыйым салу."
+          ],
+          "correctIndex": 3,
+          "explanation": "14-бап заңнамада белгіленбеген талапты орындату үшін адамға міндет жүктеуге немесе құқығын шектеуге тыйым салады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Әкімшілік рәсімдік-процестік кодексі · 14-бап · «Әділет»: https://adilet.zan.kz/kaz/docs/K2000000350 · 14.07.2026 редакциясымен салыстыру: https://tsnik.kz/kz/normativno-pravovye-akty/144260/14.07.2026/",
+            "url": "https://www.gov.kz/org/kgd-gdu/documents/details/462576"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "14-бап заңнамада белгіленбеген талапты орындату үшін адамға міндет жүктеуге немесе құқығын шектеуге тыйым салады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Заңда жоқ талап",
+          "learningObjective": "«Заңда жоқ талап» тақырыбында ӘРПК ережесін оқу жағдайына қолдану.",
+          "officialSection": "Жария құқық"
+        },
+        {
+          "id": "law-v9-11",
+          "subjectId": "law",
+          "topicId": "variant-nine-administrative-procedure",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қатысушы ұсынған құжаттың түпнұсқалығына күмән туды. 15-бап бойынша оны кім тексеруге міндетті?",
+          "answers": [
+            "Күмән айтқан сәтте құжат тексерусіз жалған саналады.",
+            "Тексеруді тек қатысушы өзі жүргізуге міндетті.",
+            "Әкімшілік орган немесе лауазымды адам дербес тексереді.",
+            "Тексеруді міндетті түрде құжатқа қатысы жоқ азамат жүргізеді."
+          ],
+          "correctIndex": 2,
+          "explanation": "15-баптың 2-бөлігі мұндай күмән болса, түпнұсқалықты органның немесе лауазымды адамның өзі тексеруін талап етеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Әкімшілік рәсімдік-процестік кодексі · 15-баптың 2-бөлігі · «Әділет»: https://adilet.zan.kz/kaz/docs/K2000000350 · 14.07.2026 редакциясымен салыстыру: https://tsnik.kz/kz/normativno-pravovye-akty/144260/14.07.2026/",
+            "url": "https://www.gov.kz/org/kgd-gdu/documents/details/462576"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "15-баптың 2-бөлігі мұндай күмән болса, түпнұсқалықты органның немесе лауазымды адамның өзі тексеруін талап етеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Түпнұсқалыққа күмән",
+          "learningObjective": "«Түпнұсқалыққа күмән» тақырыбында ӘРПК ережесін оқу жағдайына қолдану.",
+          "officialSection": "Жария құқық"
+        },
+        {
+          "id": "law-v9-12",
+          "subjectId": "law",
+          "topicId": "variant-nine-administrative-procedure",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "73-баптағы тыңдау міндетінің ерекшеліктері қолданылмайтын әкімшілік рәсімде қатысушыға ең кеш қашан хабар беріледі?",
+          "answers": [
+            "Әкімшілік акт қабылданардан кемінде үш жұмыс күні бұрын.",
+            "Әкімшілік акт қабылданған күні.",
+            "Әкімшілік акт қабылданғаннан кейін үш жұмыс күні ішінде.",
+            "Әкімшілік акт қабылданардан бір күнтізбелік күн бұрын."
+          ],
+          "correctIndex": 0,
+          "explanation": "Жалпы тәртіпте 73-баптың 1-бөлігі хабарлау мен акт қабылдау арасындағы кемінде үш жұмыс күнін көздейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Әкімшілік рәсімдік-процестік кодексі · 73-баптың 1-бөлігі · «Әділет»: https://adilet.zan.kz/kaz/docs/K2000000350 · 14.07.2026 редакциясымен салыстыру: https://tsnik.kz/kz/normativno-pravovye-akty/144260/14.07.2026/",
+            "url": "https://www.gov.kz/org/kgd-gdu/documents/details/462576"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жалпы тәртіпте 73-баптың 1-бөлігі хабарлау мен акт қабылдау арасындағы кемінде үш жұмыс күнін көздейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Тыңдау туралы алдын ала хабарлау",
+          "learningObjective": "«Тыңдау туралы алдын ала хабарлау» тақырыбында ӘРПК ережесін оқу жағдайына қолдану.",
+          "officialSection": "Жария құқық"
+        },
+        {
+          "id": "law-v9-13",
+          "subjectId": "law",
+          "topicId": "variant-nine-administrative-procedure",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Әкімшілік актіні басып шығарғанда көше атауында теру қатесі кеткен. Іс материалдарында дұрыс атау көрсетілген және шешімнің мазмұны өзгермейді. Оны қабылдаған орган 82-бапты қалай қолдана алады?",
+          "answers": [
+            "Түзету сылтауымен шешімнің шарттарын қайта жаза алады.",
+            "Әріп қатесі шықса, актіні міндетті түрде толық жояды.",
+            "Теру қатесін заң өзгерткеннен кейін ғана қарай алады.",
+            "Мазмұнды сақтап, теру қатесін түзете алады."
+          ],
+          "correctIndex": 3,
+          "explanation": "82-бап қате жазуды немесе арифметикалық қатені әкімшілік актінің мазмұнын өзгертпей түзетуге мүмкіндік береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Әкімшілік рәсімдік-процестік кодексі · 82-баптың 1-бөлігі · «Әділет»: https://adilet.zan.kz/kaz/docs/K2000000350 · 14.07.2026 редакциясымен салыстыру: https://tsnik.kz/kz/normativno-pravovye-akty/144260/14.07.2026/",
+            "url": "https://www.gov.kz/org/kgd-gdu/documents/details/462576"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "82-бап қате жазуды немесе арифметикалық қатені әкімшілік актінің мазмұнын өзгертпей түзетуге мүмкіндік береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Актідегі теру қатесін түзету",
+          "learningObjective": "«Актідегі теру қатесін түзету» тақырыбында ӘРПК ережесін оқу жағдайына қолдану.",
+          "officialSection": "Жария құқық"
+        },
+        {
+          "id": "law-v9-16",
+          "subjectId": "law",
+          "topicId": "variant-nine-administrative-procedure",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жазбаша әкімшілік акт дүйсенбіде қабылданды. Онда күшіне енуінің кейінгі уақыты көрсетілмеген. Акт сәрсенбіде тиісті тәртіппен адресаттың назарына жеткізілді. Қай тұжырым дұрыс?",
+          "answers": [
+            "Екі оқиға да дүйсенбіде болды.",
+            "Екі оқиға да сәрсенбіде болды.",
+            "Күшіне дүйсенбіде енді, қолданысқа сәрсенбіде енгізілді.",
+            "Күшіне сәрсенбіде енді, қолданысқа дүйсенбіде енгізілді."
+          ],
+          "correctIndex": 2,
+          "explanation": "83-бап күшіне енуді акт қабылданған, ал қолданысқа енгізуді қатысушының назарына жеткізілген уақытпен байланыстырады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Әкімшілік рәсімдік-процестік кодексі · 83-баптың 1 және 2-бөліктері · «Әділет»: https://adilet.zan.kz/kaz/docs/K2000000350 · 14.07.2026 редакциясымен салыстыру: https://tsnik.kz/kz/normativno-pravovye-akty/144260/14.07.2026/",
+            "url": "https://www.gov.kz/org/kgd-gdu/documents/details/462576"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "83-бап күшіне енуді акт қабылданған, ал қолданысқа енгізуді қатысушының назарына жеткізілген уақытпен байланыстырады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Актінің күшіне енуі мен қолданылуы",
+          "learningObjective": "«Актінің күшіне енуі мен қолданылуы» тақырыбында ӘРПК ережесін оқу жағдайына қолдану.",
+          "officialSection": "Жария құқық"
+        },
+        {
+          "id": "law-v9-17",
+          "subjectId": "law",
+          "topicId": "variant-nine-administrative-procedure",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Орган заңды мақсатқа жететін екі шараны қарады. Екеуі де бірдей тиімді, біреуі ғана қатысушының қызметін әлдеқайда аз шектейді. Қай тұжырым 10-бапқа сай?",
+          "answers": [
+            "Екеуі бірдей тиімді болса, қатаң шара өздігінен қажетті болады.",
+            "Заңды мақсат бар кезде шектеулердің көлемі есепке алынбайды.",
+            "Аз шектейтін шара қажеттілік талабына сай. Оның қоғамдық пайдасы мен келтіретін зиянын да бағалау керек.",
+            "Рәсімді қатысушы бастаса, мөлшерлестік мүлде қолданылмайды."
+          ],
+          "correctIndex": 2,
+          "explanation": "10-баптағы қажеттілік — құқықты барынша аз шектеу. Пропорциялылық үшін алынған қоғамдық игілікті шектеу келтірген зиянмен де салыстырады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Әкімшілік рәсімдік-процестік кодексі · 10-баптың 1 және 2-бөліктері · «Әділет»: https://adilet.zan.kz/kaz/docs/K2000000350 · 14.07.2026 редакциясымен салыстыру: https://tsnik.kz/kz/normativno-pravovye-akty/144260/14.07.2026/",
+            "url": "https://www.gov.kz/org/kgd-gdu/documents/details/462576"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "10-баптағы қажеттілік — құқықты барынша аз шектеу. Пропорциялылық үшін алынған қоғамдық игілікті шектеу келтірген зиянмен де салыстырады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Мақсат және жеңілірек құрал",
+          "learningObjective": "«Мақсат және жеңілірек құрал» тақырыбында ӘРПК ережесін оқу жағдайына қолдану.",
+          "officialSection": "Жария құқық"
+        },
+        {
+          "id": "law-v9-18",
+          "subjectId": "law",
+          "topicId": "variant-nine-administrative-procedure",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Орган құжаттың түпнұсқалығына күмәнданып, оны тексерместен заңнамада белгіленбеген үстеме анықтама талап етті. Кодекстің қандай екі талабы қатар қолданылады?",
+          "answers": [
+            "Орган түпнұсқалықты өзі тексереді және заңнамада жоқ талапты құқықты іске асырудың міндетті шарты ете алмайды.",
+            "Орган мәліметті автоматты түрде жалған деп белгілейді және кез келген анықтаманы еркін сұрата алады.",
+            "Қатысушы түпнұсқалықты тек сотта дәлелдейді, ал орган өтінішті тексерусіз жабады.",
+            "Құжатқа күмән туған соң қатысушының құқығы өздігінен тоқтайды."
+          ],
+          "correctIndex": 0,
+          "explanation": "15-бап күмәнді түпнұсқалықты органның өзі тексеруін, ал 14-бап заңнамада жоқ талап арқылы құқықты шектемеуін белгілейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Әкімшілік рәсімдік-процестік кодексі · 14-бап және 15-баптың 2-бөлігі · «Әділет»: https://adilet.zan.kz/kaz/docs/K2000000350 · 14.07.2026 редакциясымен салыстыру: https://tsnik.kz/kz/normativno-pravovye-akty/144260/14.07.2026/",
+            "url": "https://www.gov.kz/org/kgd-gdu/documents/details/462576"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "15-бап күмәнді түпнұсқалықты органның өзі тексеруін, ал 14-бап заңнамада жоқ талап арқылы құқықты шектемеуін белгілейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Бір рәсімдегі екі қағидат",
+          "learningObjective": "«Бір рәсімдегі екі қағидат» тақырыбында ӘРПК ережесін оқу жағдайына қолдану.",
+          "officialSection": "Жария құқық"
+        }
+      ]
+    },
+    {
+      "id": "variant-nine-administrative-justice",
+      "title": "Әкімшілік сот ісін жүргізу",
+      "questions": [
+        {
+          "id": "law-v9-07",
+          "subjectId": "law",
+          "topicId": "variant-nine-administrative-justice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Әкімшілік сот іс жүргізу кезінде қосымша дәлелдемелерді өз бастамасымен жинай ала ма?",
+          "answers": [
+            "Жоқ, сотқа тек дайын дәлелдерді оқуға рұқсат етіледі.",
+            "Тек талап қоюшы істен бас тартқан соң жинайды.",
+            "Тек істі шешімсіз жапқан соң жинайды.",
+            "Иә, соттың белсенді рөлі бұған мүмкіндік береді."
+          ],
+          "correctIndex": 3,
+          "explanation": "16-бапқа сәйкес сот қосымша материалдар мен дәлелдемелерді өз бастамасымен немесе қатысушының уәжді өтінішхаты бойынша жинайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Әкімшілік рәсімдік-процестік кодексі · 16-баптың 3-бөлігі · «Әділет»: https://adilet.zan.kz/kaz/docs/K2000000350 · 14.07.2026 редакциясымен салыстыру: https://tsnik.kz/kz/normativno-pravovye-akty/144260/14.07.2026/",
+            "url": "https://www.gov.kz/org/kgd-gdu/documents/details/462576"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "16-бапқа сәйкес сот қосымша материалдар мен дәлелдемелерді өз бастамасымен немесе қатысушының уәжді өтінішхаты бойынша жинайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Соттың белсенді рөлі",
+          "learningObjective": "«Соттың белсенді рөлі» тақырыбында ӘРПК ережесін оқу жағдайына қолдану.",
+          "officialSection": "Іс жүргізу құқығының негіздері"
+        },
+        {
+          "id": "law-v9-08",
+          "subjectId": "law",
+          "topicId": "variant-nine-administrative-justice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ауыртпалық түсіретін қолданыстағы акт адамның құқығын бұзды. Адам соттан сол актінің күшін жоюды сұрайды. Бұл талаптың түрі қандай?",
+          "answers": [
+            "Мәжбүрлеу туралы талап қою",
+            "Дау айту туралы талап қою",
+            "Әрекет жасау туралы талап қою",
+            "Тану туралы талап қою"
+          ],
+          "correctIndex": 1,
+          "explanation": "132-бап бойынша бұзылған құқықтарға әсер ететін ауыртпалық түсіретін актіні толық немесе ішінара жою үшін дау айту талабы қолданылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Әкімшілік рәсімдік-процестік кодексі · 132-бап · «Әділет»: https://adilet.zan.kz/kaz/docs/K2000000350 · 14.07.2026 редакциясымен салыстыру: https://tsnik.kz/kz/normativno-pravovye-akty/144260/14.07.2026/",
+            "url": "https://www.gov.kz/org/kgd-gdu/documents/details/462576"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "132-бап бойынша бұзылған құқықтарға әсер ететін ауыртпалық түсіретін актіні толық немесе ішінара жою үшін дау айту талабы қолданылады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Дау айту туралы талап",
+          "learningObjective": "«Дау айту туралы талап» тақырыбында ӘРПК ережесін оқу жағдайына қолдану.",
+          "officialSection": "Іс жүргізу құқығының негіздері"
+        },
+        {
+          "id": "law-v9-09",
+          "subjectId": "law",
+          "topicId": "variant-nine-administrative-justice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Орган адамға қажет қолайлы әкімшілік актіні қабылдаудан бас тартты. Адам соттан сол актінің қабылдануын талап етеді. Кодексте бұл қалай аталады?",
+          "answers": [
+            "Тек дау айту туралы талап қою",
+            "Мәжбүрлеу туралы талап қою",
+            "Тек тану туралы талап қою",
+            "Талап қоюды қайтару туралы өтініш"
+          ],
+          "correctIndex": 1,
+          "explanation": "133-бап қабылданбаған қолайлы әкімшілік актіні қабылдатуды мәжбүрлеу туралы талаптың нысаны ретінде қарастырады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Әкімшілік рәсімдік-процестік кодексі · 133-баптың 1-бөлігі · «Әділет»: https://adilet.zan.kz/kaz/docs/K2000000350 · 14.07.2026 редакциясымен салыстыру: https://tsnik.kz/kz/normativno-pravovye-akty/144260/14.07.2026/",
+            "url": "https://www.gov.kz/org/kgd-gdu/documents/details/462576"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "133-бап қабылданбаған қолайлы әкімшілік актіні қабылдатуды мәжбүрлеу туралы талаптың нысаны ретінде қарастырады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Мәжбүрлеу туралы талап",
+          "learningObjective": "«Мәжбүрлеу туралы талап» тақырыбында ӘРПК ережесін оқу жағдайына қолдану.",
+          "officialSection": "Іс жүргізу құқығының негіздері"
+        },
+        {
+          "id": "law-v9-14",
+          "subjectId": "law",
+          "topicId": "variant-nine-administrative-justice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Азамат қолданыстағы ауыртпалық түсіретін әкімшілік актіге дау айтты. Кодекс бойынша ауыртпалық түсіретін актіні қабылдаған тарап ретінде дәлелдеу міндеті кімге жүктеледі?",
+          "answers": [
+            "Сот отырысының хатшысына.",
+            "Сол актіні қабылдаған жауапкерге.",
+            "Істегі аудармашыға.",
+            "Актіні қабылдауға қатыспаған куәға."
+          ],
+          "correctIndex": 1,
+          "explanation": "129-баптың 2-бөлігі бойынша дау айту талабында ауыртпалық түсіретін актіні қабылдаған жауапкер актіні негіздеуге тиіс.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Әкімшілік рәсімдік-процестік кодексі · 129-баптың 2-бөлігінің 1) тармақшасы · «Әділет»: https://adilet.zan.kz/kaz/docs/K2000000350 · 14.07.2026 редакциясымен салыстыру: https://tsnik.kz/kz/normativno-pravovye-akty/144260/14.07.2026/",
+            "url": "https://www.gov.kz/org/kgd-gdu/documents/details/462576"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "129-баптың 2-бөлігі бойынша дау айту талабында ауыртпалық түсіретін актіні қабылдаған жауапкер актіні негіздеуге тиіс."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Дәлелдеу ауыртпалығы",
+          "learningObjective": "«Дәлелдеу ауыртпалығы» тақырыбында ӘРПК ережесін оқу жағдайына қолдану.",
+          "officialSection": "Іс жүргізу құқығының негіздері"
+        },
+        {
+          "id": "law-v9-15",
+          "subjectId": "law",
+          "topicId": "variant-nine-administrative-justice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Адам органнан әкімшілік акт қабылдауды көздемейтін нақты әрекетті жасауды сұрайды. 134-бапта қандай талап түрі көзделген?",
+          "answers": [
+            "Әрекет жасау туралы талап қою.",
+            "Дау айту туралы талап қою.",
+            "Мәжбүрлеу туралы талап қою.",
+            "Тек конституциялық шағым беру."
+          ],
+          "correctIndex": 0,
+          "explanation": "134-бап әкімшілік акт қабылдауға бағытталмаған белгілі бір әрекетті жасауды немесе одан қалыс қалуды талап етуге мүмкіндік береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Әкімшілік рәсімдік-процестік кодексі · 134-баптың 1-бөлігі · «Әділет»: https://adilet.zan.kz/kaz/docs/K2000000350 · 14.07.2026 редакциясымен салыстыру: https://tsnik.kz/kz/normativno-pravovye-akty/144260/14.07.2026/",
+            "url": "https://www.gov.kz/org/kgd-gdu/documents/details/462576"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "134-бап әкімшілік акт қабылдауға бағытталмаған белгілі бір әрекетті жасауды немесе одан қалыс қалуды талап етуге мүмкіндік береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Әрекет жасау туралы талап",
+          "learningObjective": "«Әрекет жасау туралы талап» тақырыбында ӘРПК ережесін оқу жағдайына қолдану.",
+          "officialSection": "Іс жүргізу құқығының негіздері"
+        },
+        {
+          "id": "law-v9-19",
+          "subjectId": "law",
+          "topicId": "variant-nine-administrative-justice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ауыртпалық түсірген әкімшілік актінің қолданылу мерзімі бітті. Құқығын қалпына келтіру үшін азамат соттан бұдан былай күші жоқ сол актіні заңсыз деп тануды сұрайды. Қандай талап осы нысанға сәйкес?",
+          "answers": [
+            "Дау айту туралы талаппен күшіндегі актіні жою.",
+            "Тану туралы талап қою.",
+            "Қолайлы жаңа актіні қабылдату туралы талап.",
+            "Соттан куәгерді шақыру жөніндегі өтініш."
+          ],
+          "correctIndex": 1,
+          "explanation": "135-баптың 2-бөлігі бұдан былай заңды күші жоқ ауыртпалық түсіретін әкімшілік актіні заңсыз деп тануды сұрауға мүмкіндік береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Әкімшілік рәсімдік-процестік кодексі · 135-баптың 2-бөлігі · «Әділет»: https://adilet.zan.kz/kaz/docs/K2000000350 · 14.07.2026 редакциясымен салыстыру: https://tsnik.kz/kz/normativno-pravovye-akty/144260/14.07.2026/",
+            "url": "https://www.gov.kz/org/kgd-gdu/documents/details/462576"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "135-баптың 2-бөлігі бұдан былай заңды күші жоқ ауыртпалық түсіретін әкімшілік актіні заңсыз деп тануды сұрауға мүмкіндік береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Бұрынғы акт туралы талап",
+          "learningObjective": "«Бұрынғы акт туралы талап» тақырыбында ӘРПК ережесін оқу жағдайына қолдану.",
+          "officialSection": "Іс жүргізу құқығының негіздері"
+        },
+        {
+          "id": "law-v9-20",
+          "subjectId": "law",
+          "topicId": "variant-nine-administrative-justice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қолайлы әкімшілік актіні қабылдаудан бас тартылған. Талап қоюшы соттан сол қолайлы актінің қабылдануын сұрайды. Мәжбүрлеу талабымен бірге бас тартуға жеке дау айту міндетті ме?",
+          "answers": [
+            "Иә, кез келген істе екі түрлі талапты қатар беру міндетті.",
+            "Жоқ, өйткені сот мұндай өтініштерді мүлде қарай алмайды.",
+            "Иә, сот тек бас тартуды қарап, қолайлы акт туралы талапты қабылдамайды.",
+            "Жоқ, қолайлы актіні қабылдату жөніндегі мәжбүрлеу талабы үшін бас тартуға бөлек дау айту талап етілмейді."
+          ],
+          "correctIndex": 3,
+          "explanation": "133-баптың 1-бөлігі мұндай жағдайда бас тартуға жеке дау айтудың міндетті еместігін тікелей белгілейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Әкімшілік рәсімдік-процестік кодексі · 133-баптың 1-бөлігі · «Әділет»: https://adilet.zan.kz/kaz/docs/K2000000350 · 14.07.2026 редакциясымен салыстыру: https://tsnik.kz/kz/normativno-pravovye-akty/144260/14.07.2026/",
+            "url": "https://www.gov.kz/org/kgd-gdu/documents/details/462576"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "133-баптың 1-бөлігі мұндай жағдайда бас тартуға жеке дау айтудың міндетті еместігін тікелей белгілейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Бас тарту мен қажетті нәтижені ажырату",
+          "learningObjective": "«Бас тарту мен қажетті нәтижені ажырату» тақырыбында ӘРПК ережесін оқу жағдайына қолдану.",
+          "officialSection": "Іс жүргізу құқығының негіздері"
+        }
+      ]
     }
   ]
 }

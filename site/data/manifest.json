@@ -1442,7 +1442,7 @@
       "name": "Құқық негіздері",
       "icon": "§",
       "mandatory": false,
-      "questionCount": 163,
+      "questionCount": 183,
       "approvedQuestionCount": 0,
       "file": "./questions/law.json",
       "topics": [
@@ -1550,6 +1550,16 @@
           "id": "variant-eight-section-4",
           "title": "Азаматтық іс жүргізу негіздері",
           "questionCount": 20
+        },
+        {
+          "id": "variant-nine-administrative-procedure",
+          "title": "Әкімшілік рәсім негіздері",
+          "questionCount": 13
+        },
+        {
+          "id": "variant-nine-administrative-justice",
+          "title": "Әкімшілік сот ісін жүргізу",
+          "questionCount": 7
         }
       ],
       "approvedBreakdown": {
@@ -1571,7 +1581,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 163
+      "availableQuestionCount": 183
     },
     {
       "id": "english",
