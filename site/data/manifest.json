@@ -2076,7 +2076,7 @@
       "name": "Орыс тілі",
       "icon": "Я",
       "mandatory": false,
-      "questionCount": 163,
+      "questionCount": 183,
       "approvedQuestionCount": 0,
       "file": "./questions/russian-language.json",
       "topics": [
@@ -2189,6 +2189,11 @@
           "id": "variant-eight-section-1",
           "title": "Правописание НЕ и НИ",
           "questionCount": 20
+        },
+        {
+          "id": "prefix-spelling-and-separators",
+          "title": "Приставки и разделительные знаки",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -2210,7 +2215,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 163
+      "availableQuestionCount": 183
     },
     {
       "id": "russian-literature",

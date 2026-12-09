@@ -6255,6 +6255,752 @@
           "officialSection": "Орфографические нормы"
         }
       ]
+    },
+    {
+      "id": "prefix-spelling-and-separators",
+      "title": "Приставки и разделительные знаки",
+      "questions": [
+        {
+          "id": "russian-language-v9-01",
+          "subjectId": "russian-language",
+          "topicId": "prefix-spelling-and-separators",
+          "difficulty": "easy",
+          "prompt": "Как правильно написать прилагательное о зиме, в которую почти не выпало снега?",
+          "answers": [
+            "безснежная",
+            "бесснежная",
+            "бизснежная",
+            "беснежная"
+          ],
+          "correctIndex": 1,
+          "explanation": "В приставке бес- перед глухим с пишется с. Корень начинается ещё с одной с.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "ru",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Согласные в приставках на з/с",
+            "url": "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/otrazhenie-gluhostizvonkosti-soglasnyh-na-pisme"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "З и С в приставках",
+          "learningObjective": "Применить орфографическое правило: з и с в приставках",
+          "officialSection": "Орфографические нормы",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "В приставке бес- перед глухим с пишется с. Корень начинается ещё с одной с."
+          }
+        },
+        {
+          "id": "russian-language-v9-02",
+          "subjectId": "russian-language",
+          "topicId": "prefix-spelling-and-separators",
+          "difficulty": "easy",
+          "prompt": "Выберите правильное написание глагола в сочетании «… поездку».",
+          "answers": [
+            "отзрочить",
+            "оцрочить",
+            "отсрочеть",
+            "отсрочить"
+          ],
+          "correctIndex": 3,
+          "explanation": "Приставка от- сохраняет т, а корень слова «срок» начинается с с.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "ru",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Согласные в приставках на з/с",
+            "url": "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/otrazhenie-gluhostizvonkosti-soglasnyh-na-pisme"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "З и С в приставках",
+          "learningObjective": "Применить орфографическое правило: з и с в приставках",
+          "officialSection": "Орфографические нормы",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Приставка от- сохраняет т, а корень слова «срок» начинается с с."
+          }
+        },
+        {
+          "id": "russian-language-v9-03",
+          "subjectId": "russian-language",
+          "topicId": "prefix-spelling-and-separators",
+          "difficulty": "easy",
+          "prompt": "Какую букву нужно поставить в слове «бе…жалостный»?",
+          "answers": [
+            "с",
+            "ж",
+            "з",
+            "ш"
+          ],
+          "correctIndex": 2,
+          "explanation": "Начальный ж в корне — звонкий, поэтому в приставке пишется з.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "ru",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Согласные в приставках на з/с",
+            "url": "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/otrazhenie-gluhostizvonkosti-soglasnyh-na-pisme"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "З и С в приставках",
+          "learningObjective": "Применить орфографическое правило: з и с в приставках",
+          "officialSection": "Орфографические нормы",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Начальный ж в корне — звонкий, поэтому в приставке пишется з."
+          }
+        },
+        {
+          "id": "russian-language-v9-04",
+          "subjectId": "russian-language",
+          "topicId": "prefix-spelling-and-separators",
+          "difficulty": "easy",
+          "prompt": "Курьеру нужно «…дать пропуск охраннику». Как пишется глагол?",
+          "answers": [
+            "сдать",
+            "здать",
+            "ссдать",
+            "ъздать"
+          ],
+          "correctIndex": 0,
+          "explanation": "В слове «сдать» приставка с- сохраняет написание и перед звонким д.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "ru",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Согласные в приставках на з/с",
+            "url": "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/otrazhenie-gluhostizvonkosti-soglasnyh-na-pisme"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "З и С в приставках",
+          "learningObjective": "Применить орфографическое правило: з и с в приставках",
+          "officialSection": "Орфографические нормы",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "В слове «сдать» приставка с- сохраняет написание и перед звонким д."
+          }
+        },
+        {
+          "id": "russian-language-v9-05",
+          "subjectId": "russian-language",
+          "topicId": "prefix-spelling-and-separators",
+          "difficulty": "easy",
+          "prompt": "В саду к осени решили «пр…строить к сараю навес». Как пишется глагол?",
+          "answers": [
+            "престроить",
+            "приестроить",
+            "престроеть",
+            "пристроить"
+          ],
+          "correctIndex": 3,
+          "explanation": "Приставка при- передаёт присоединение навеса к существующему строению.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "ru",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Гласные в приставках ПРЕ- и ПРИ-",
+            "url": "https://gramota.ru/uchebnik/pravila/glasnye-v-pristavkakh-pre-i-pri"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "ПРЕ- и ПРИ-",
+          "learningObjective": "Применить орфографическое правило: пре- и при-",
+          "officialSection": "Орфографические нормы",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Приставка при- передаёт присоединение навеса к существующему строению."
+          }
+        },
+        {
+          "id": "russian-language-v9-06",
+          "subjectId": "russian-language",
+          "topicId": "prefix-spelling-and-separators",
+          "difficulty": "easy",
+          "prompt": "Какое объяснение подходит к слову «прегромкий» в сочетании «прегромкий смех»?",
+          "answers": [
+            "Пре- выражает приближение",
+            "Пре- выражает высокую степень признака",
+            "Пре- выражает кратковременность действия",
+            "Пре- выражает присоединение к предмету"
+          ],
+          "correctIndex": 1,
+          "explanation": "В этом сочетании «прегромкий» означает «очень громкий».",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "ru",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Гласные в приставках ПРЕ- и ПРИ-",
+            "url": "https://gramota.ru/uchebnik/pravila/glasnye-v-pristavkakh-pre-i-pri"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "ПРЕ- и ПРИ-",
+          "learningObjective": "Применить орфографическое правило: пре- и при-",
+          "officialSection": "Орфографические нормы",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "В этом сочетании «прегромкий» означает «очень громкий»."
+          }
+        },
+        {
+          "id": "russian-language-v9-07",
+          "subjectId": "russian-language",
+          "topicId": "prefix-spelling-and-separators",
+          "difficulty": "easy",
+          "prompt": "Как пишется слово, обозначающее устройство, которое ловит радиосигнал?",
+          "answers": [
+            "приёмник",
+            "преемник",
+            "преёмник",
+            "приемщик"
+          ],
+          "correctIndex": 0,
+          "explanation": "Устройство, которое принимает радиосигнал, называется радиоприёмником. Преемник продолжает чьё-либо дело.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "ru",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Безударные гласные в приставках",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/bezudarnye-glasnye-v-pristavkakh"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "ПРЕ- и ПРИ-",
+          "learningObjective": "Применить орфографическое правило: пре- и при-",
+          "officialSection": "Орфографические нормы",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Устройство, которое принимает радиосигнал, называется радиоприёмником. Преемник продолжает чьё-либо дело."
+          }
+        },
+        {
+          "id": "russian-language-v9-08",
+          "subjectId": "russian-language",
+          "topicId": "prefix-spelling-and-separators",
+          "difficulty": "easy",
+          "prompt": "Как пишется слово в сочетании «подробная … открытия»?",
+          "answers": [
+            "предистория",
+            "предъистория",
+            "предыстория",
+            "предьистория"
+          ],
+          "correctIndex": 2,
+          "explanation": "После русской приставки пред- на согласную начальная и слова «история» переходит в ы.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "ru",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правописание Ы и И после приставок",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoj-orfografii-i-punktuacii/glasnye-y-i-i-posle-pristavok"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Ы и И после приставок",
+          "learningObjective": "Применить орфографическое правило: ы и и после приставок",
+          "officialSection": "Орфографические нормы",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "После русской приставки пред- на согласную начальная и слова «история» переходит в ы."
+          }
+        },
+        {
+          "id": "russian-language-v9-09",
+          "subjectId": "russian-language",
+          "topicId": "prefix-spelling-and-separators",
+          "difficulty": "easy",
+          "prompt": "На табло нужно написать «… поезда» о его отправлении. Выберите правильное слово.",
+          "answers": [
+            "отьезд",
+            "отезд",
+            "отьездъ",
+            "отъезд"
+          ],
+          "correctIndex": 3,
+          "explanation": "Перед е после приставки от- ставится разделительный твёрдый знак.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "ru",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Разделительные Ъ и Ь",
+            "url": "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/funkcii-i-pravopisanie-myagkogo-i-tverdogo-znakov"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Разделительные Ъ и Ь",
+          "learningObjective": "Применить орфографическое правило: разделительные ъ и ь",
+          "officialSection": "Орфографические нормы",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Перед е после приставки от- ставится разделительный твёрдый знак."
+          }
+        },
+        {
+          "id": "russian-language-v9-10",
+          "subjectId": "russian-language",
+          "topicId": "prefix-spelling-and-separators",
+          "difficulty": "easy",
+          "prompt": "Как пишется слово, обозначающее сильную снежную бурю?",
+          "answers": [
+            "въюга",
+            "вьюга",
+            "вюга",
+            "вийюга"
+          ],
+          "correctIndex": 1,
+          "explanation": "В корне слова «вьюга» перед ю пишется разделительный мягкий знак.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "ru",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Разделительные Ъ и Ь",
+            "url": "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/funkcii-i-pravopisanie-myagkogo-i-tverdogo-znakov"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Разделительные Ъ и Ь",
+          "learningObjective": "Применить орфографическое правило: разделительные ъ и ь",
+          "officialSection": "Орфографические нормы",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "В корне слова «вьюга» перед ю пишется разделительный мягкий знак."
+          }
+        },
+        {
+          "id": "russian-language-v9-11",
+          "subjectId": "russian-language",
+          "topicId": "prefix-spelling-and-separators",
+          "difficulty": "medium",
+          "prompt": "Где одинаково звучащий конечный согласный двух приставок требует разных букв?",
+          "answers": [
+            "сделать · бездомный",
+            "избрать · безветренный",
+            "испечь · беспечный",
+            "сгладить · сбросить"
+          ],
+          "correctIndex": 0,
+          "explanation": "Перед звонкими д приставка с- сохраняет с, а приставка без- оканчивается на з. В обоих словах на стыке слышится звонкий согласный.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "ru",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Согласные в приставках на з/с",
+            "url": "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/otrazhenie-gluhostizvonkosti-soglasnyh-na-pisme"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "З и С в приставках",
+          "learningObjective": "Применить орфографическое правило: з и с в приставках",
+          "officialSection": "Орфографические нормы",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Перед звонкими д приставка с- сохраняет с, а приставка без- оканчивается на з. В обоих словах на стыке слышится звонкий согласный."
+          }
+        },
+        {
+          "id": "russian-language-v9-12",
+          "subjectId": "russian-language",
+          "topicId": "prefix-spelling-and-separators",
+          "difficulty": "medium",
+          "prompt": "Выберите правильную пару для фраз «… ткань на полосы» и «… листья по ветру».",
+          "answers": [
+            "расрезать · разсеять",
+            "разрезать · разсеять",
+            "разрезать · рассеять",
+            "расрезать · рассеять"
+          ],
+          "correctIndex": 2,
+          "explanation": "Перед сонорным р пишется раз-, а перед глухим с — рас-. В «рассеять» вторая с относится к корню.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "ru",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Согласные в приставках на з/с",
+            "url": "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/otrazhenie-gluhostizvonkosti-soglasnyh-na-pisme"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "З и С в приставках",
+          "learningObjective": "Применить орфографическое правило: з и с в приставках",
+          "officialSection": "Орфографические нормы",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Перед сонорным р пишется раз-, а перед глухим с — рас-. В «рассеять» вторая с относится к корню."
+          }
+        },
+        {
+          "id": "russian-language-v9-13",
+          "subjectId": "russian-language",
+          "topicId": "prefix-spelling-and-separators",
+          "difficulty": "medium",
+          "prompt": "Заполните пропуски: «Делегация должна пр…быть к девяти и будет пр…бывать в городе три дня».",
+          "answers": [
+            "пребыть · прибывать",
+            "прибыть · пребывать",
+            "пребыть · пребывать",
+            "прибыть · прибывать"
+          ],
+          "correctIndex": 1,
+          "explanation": "Прибыть означает «приехать», а пребывать означает «находиться где-либо».",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "ru",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Безударные гласные в приставках",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/bezudarnye-glasnye-v-pristavkakh"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "ПРЕ- и ПРИ-",
+          "learningObjective": "Применить орфографическое правило: пре- и при-",
+          "officialSection": "Орфографические нормы",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Прибыть означает «приехать», а пребывать означает «находиться где-либо»."
+          }
+        },
+        {
+          "id": "russian-language-v9-14",
+          "subjectId": "russian-language",
+          "topicId": "prefix-spelling-and-separators",
+          "difficulty": "medium",
+          "prompt": "Выберите правильно написанные прилагательные для описаний «не проявляющий инициативы» и «не вызывающий интереса».",
+          "answers": [
+            "безинициативный · безинтересный",
+            "безъинициативный · безъинтересный",
+            "безынициативный · безинтересный",
+            "безынициативный · безынтересный"
+          ],
+          "correctIndex": 3,
+          "explanation": "В обоих прилагательных начальная и после русской приставки без- на согласную переходит в ы.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "ru",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правописание Ы и И после приставок",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoj-orfografii-i-punktuacii/glasnye-y-i-i-posle-pristavok"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Ы и И после приставок",
+          "learningObjective": "Применить орфографическое правило: ы и и после приставок",
+          "officialSection": "Орфографические нормы",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "В обоих прилагательных начальная и после русской приставки без- на согласную переходит в ы."
+          }
+        },
+        {
+          "id": "russian-language-v9-15",
+          "subjectId": "russian-language",
+          "topicId": "prefix-spelling-and-separators",
+          "difficulty": "medium",
+          "prompt": "Как пишутся слова в сочетаниях «… на холм» и «… тропа»?",
+          "answers": [
+            "подьём · лисъя",
+            "подъём · лисъя",
+            "подъём · лисья",
+            "подьём · лисья"
+          ],
+          "correctIndex": 2,
+          "explanation": "В слове «подъём» перед ё после приставки ставится ъ. В слове «лисья» перед я внутри слова ставится ь.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "ru",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Разделительные Ъ и Ь",
+            "url": "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/funkcii-i-pravopisanie-myagkogo-i-tverdogo-znakov"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Разделительные Ъ и Ь",
+          "learningObjective": "Применить орфографическое правило: разделительные ъ и ь",
+          "officialSection": "Орфографические нормы",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "В слове «подъём» перед ё после приставки ставится ъ. В слове «лисья» перед я внутри слова ставится ь."
+          }
+        },
+        {
+          "id": "russian-language-v9-16",
+          "subjectId": "russian-language",
+          "topicId": "prefix-spelling-and-separators",
+          "difficulty": "medium",
+          "prompt": "Выберите нормативные написания. Первое слово означает обменять купюру на более мелкие, второе — конкурсное распределение призов.",
+          "answers": [
+            "разменять · розыгрыш",
+            "розменять · разыгрыш",
+            "разменять · разыгрыш",
+            "розменять · розыгрыш"
+          ],
+          "correctIndex": 0,
+          "explanation": "В безударной раз- пишется а. В слове «розыгрыш» гласная приставки стоит под ударением и произносится как о.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "ru",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Безударные гласные в приставках",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/bezudarnye-glasnye-v-pristavkakh"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Гласные в РАЗ- и РОЗ-",
+          "learningObjective": "Применить орфографическое правило: гласные в раз- и роз-",
+          "officialSection": "Орфографические нормы",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "В безударной раз- пишется а. В слове «розыгрыш» гласная приставки стоит под ударением и произносится как о."
+          }
+        },
+        {
+          "id": "russian-language-v9-17",
+          "subjectId": "russian-language",
+          "topicId": "prefix-spelling-and-separators",
+          "difficulty": "hard",
+          "prompt": "Заполните обе позиции: «Прежде чем пр…ступить к работе, проверьте, не пр…ступает ли новая процедура закон».",
+          "answers": [
+            "преступить · приступает",
+            "приступить · приступает",
+            "приступить · преступает",
+            "преступить · преступает"
+          ],
+          "correctIndex": 2,
+          "explanation": "Приступить к работе означает начать её. Преступать закон означает нарушать его.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "ru",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Безударные гласные в приставках",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/bezudarnye-glasnye-v-pristavkakh"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "ПРЕ- и ПРИ-",
+          "learningObjective": "Применить орфографическое правило: пре- и при-",
+          "officialSection": "Орфографические нормы",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Приступить к работе означает начать её. Преступать закон означает нарушать его."
+          }
+        },
+        {
+          "id": "russian-language-v9-18",
+          "subjectId": "russian-language",
+          "topicId": "prefix-spelling-and-separators",
+          "difficulty": "hard",
+          "prompt": "Выберите пару, которая правильно показывает разное написание и после русской и иноязычной приставок.",
+          "answers": [
+            "подытожить · дезинформировать",
+            "подитожить · дезынформировать",
+            "подытожить · дезынформировать",
+            "подитожить · дезинформировать"
+          ],
+          "correctIndex": 0,
+          "explanation": "После русской под- начальная и переходит в ы. После иноязычной дез- буква и сохраняется.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "ru",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правописание Ы и И после приставок",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoj-orfografii-i-punktuacii/glasnye-y-i-i-posle-pristavok"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Ы и И после приставок",
+          "learningObjective": "Применить орфографическое правило: ы и и после приставок",
+          "officialSection": "Орфографические нормы",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "После русской под- начальная и переходит в ы. После иноязычной дез- буква и сохраняется."
+          }
+        },
+        {
+          "id": "russian-language-v9-19",
+          "subjectId": "russian-language",
+          "topicId": "prefix-spelling-and-separators",
+          "difficulty": "hard",
+          "prompt": "Какой ряд одновременно показывает твёрдый знак после приставки, мягкий знак внутри слова и твёрдый знак после «двух-»?",
+          "answers": [
+            "сьезд · ручъи · двухьярусный",
+            "съезд · ручьи · двухъярусный",
+            "съезд · ручъи · двухьярусный",
+            "сьезд · ручьи · двухъярусный"
+          ],
+          "correctIndex": 1,
+          "explanation": "В «съезд» ъ стоит после приставки с-, в «ручьи» внутри слова пишется разделительный ь, а в «двухъярусный» перед я после двух- пишется ъ.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "ru",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Разделительные Ъ и Ь",
+            "url": "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/funkcii-i-pravopisanie-myagkogo-i-tverdogo-znakov"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Разделительные Ъ и Ь",
+          "learningObjective": "Применить орфографическое правило: разделительные ъ и ь",
+          "officialSection": "Орфографические нормы",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "В «съезд» ъ стоит после приставки с-, в «ручьи» внутри слова пишется разделительный ь, а в «двухъярусный» перед я после двух- пишется ъ."
+          }
+        },
+        {
+          "id": "russian-language-v9-20",
+          "subjectId": "russian-language",
+          "topicId": "prefix-spelling-and-separators",
+          "difficulty": "hard",
+          "prompt": "Выберите отредактированный вариант: «Перед пр…ездом гостей волонтёры пр…крепили к двери ра…писание».",
+          "answers": [
+            "преездом · прекрепили · разписание",
+            "приездом · прекрепили · разписание",
+            "преездом · прикрепили · расписание",
+            "приездом · прикрепили · расписание"
+          ],
+          "correctIndex": 3,
+          "explanation": "Первые две приставки обозначают прибытие и присоединение. В слове «расписание» перед глухим п пишется рас-.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "ru",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Гласные в приставках ПРЕ- и ПРИ-",
+            "url": "https://gramota.ru/uchebnik/pravila/glasnye-v-pristavkakh-pre-i-pri"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Сочетание правил",
+          "learningObjective": "Применить орфографическое правило: сочетание правил",
+          "officialSection": "Орфографические нормы",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Первые две приставки обозначают прибытие и присоединение. В слове «расписание» перед глухим п пишется рас-."
+          }
+        }
+      ]
     }
   ]
 }
