@@ -6914,6 +6914,770 @@
           "officialSection": "Кеңістік пен форма"
         }
       ]
+    },
+    {
+      "id": "v10-numerical-reasoning",
+      "title": "Сандық талқылау",
+      "questions": [
+        {
+          "id": "math-literacy-v10-01",
+          "subjectId": "math-literacy",
+          "topicId": "v10-numerical-reasoning",
+          "difficulty": "easy",
+          "prompt": "Мұрағаттағы 53 суретті бір бетке ең көбі 8 суреттен орналастырады. Барлық сурет сыюы үшін кемінде неше бет керек?",
+          "answers": [
+            "7 бет",
+            "6 бет",
+            "8 бет",
+            "9 бет"
+          ],
+          "correctIndex": 0,
+          "explanation": "6 толық бетке 48 сурет сыяды. Қалған 5 суретке тағы бір бет керек.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Contemporary Mathematics · 5.4 Ratios and Proportions",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/5-4-ratios-and-proportions"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Қалдықты түсіндіру",
+          "learningObjective": "Қалдықты түсіндіру бойынша есептің шартынан қажетті амалдарды таңдау",
+          "officialSection": "Сандық талқылау",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "6 толық бетке 48 сурет сыяды. Қалған 5 суретке тағы бір бет керек."
+          }
+        },
+        {
+          "id": "math-literacy-v10-02",
+          "subjectId": "math-literacy",
+          "topicId": "v10-numerical-reasoning",
+          "difficulty": "easy",
+          "prompt": "Дыбыс жазу бөлмесі әр басталған 15 минут үшін 450 ₸ алады. Бөлме 32 минут қолданылды. Жалпы төлем қанша?",
+          "answers": [
+            "900 ₸",
+            "960 ₸",
+            "1 350 ₸",
+            "1 800 ₸"
+          ],
+          "correctIndex": 2,
+          "explanation": "32 минут үшін үш 15 минуттық аралық басталады. Төлем 3 × 450 = 1 350 ₸.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Contemporary Mathematics · 5.4 Ratios and Proportions",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/5-4-ratios-and-proportions"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Төлем бірлігін түсіндіру",
+          "learningObjective": "Төлем бірлігін түсіндіру бойынша есептің шартынан қажетті амалдарды таңдау",
+          "officialSection": "Сандық талқылау",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "32 минут үшін үш 15 минуттық аралық басталады. Төлем 3 × 450 = 1 350 ₸."
+          }
+        },
+        {
+          "id": "math-literacy-v10-03",
+          "subjectId": "math-literacy",
+          "topicId": "v10-numerical-reasoning",
+          "difficulty": "easy",
+          "prompt": "Кепкен жемістің массасы бастапқы массаның 60%-ын құрайды. Кепкен жеміс 360 г шықса, бастапқы масса қанша?",
+          "answers": [
+            "216 г",
+            "420 г",
+            "540 г",
+            "600 г"
+          ],
+          "correctIndex": 3,
+          "explanation": "Бастапқы массаның 0,60 бөлігі 360 г. Сондықтан 360 ÷ 0,60 = 600 г.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Contemporary Mathematics · 6.1 Understanding Percent",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/6-1-understanding-percent"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Кері пайыз",
+          "learningObjective": "Кері пайыз бойынша есептің шартынан қажетті амалдарды таңдау",
+          "officialSection": "Сандық талқылау",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бастапқы массаның 0,60 бөлігі 360 г. Сондықтан 360 ÷ 0,60 = 600 г."
+          }
+        },
+        {
+          "id": "math-literacy-v10-11",
+          "subjectId": "math-literacy",
+          "topicId": "v10-numerical-reasoning",
+          "difficulty": "medium",
+          "prompt": "Жаңа шеберханада алғашқы 80 тапсырыстың 25%-ы ағаштан жасалған. Одан кейін түскен 20 тапсырыстың бәрі ағаштан жасалды. Енді барлық тапсырыстың қанша пайызы ағаштан жасалған?",
+          "answers": [
+            "25%",
+            "40%",
+            "32%",
+            "45%"
+          ],
+          "correctIndex": 1,
+          "explanation": "Алғашқы 80 тапсырыстың 20-сы ағаштан. Кейінгі 20-ны қосқанда 100 тапсырыстың 40-ы ағаштан жасалған.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Contemporary Mathematics · 6.1 Understanding Percent",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/6-1-understanding-percent"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Пайызды жаңа негізден есептеу",
+          "learningObjective": "Пайызды жаңа негізден есептеу бойынша есептің шартынан қажетті амалдарды таңдау",
+          "officialSection": "Сандық талқылау",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Алғашқы 80 тапсырыстың 20-сы ағаштан. Кейінгі 20-ны қосқанда 100 тапсырыстың 40-ы ағаштан жасалған."
+          }
+        },
+        {
+          "id": "math-literacy-v10-17",
+          "subjectId": "math-literacy",
+          "topicId": "v10-numerical-reasoning",
+          "difficulty": "hard",
+          "prompt": "Жәрмеңкедегі белгі саны 50-ден көп, 70-тен аз. Оларды 6-дан бөлгенде 1, 8-ден бөлгенде 3 белгі артық қалады. Барлығы неше белгі бар?",
+          "answers": [
+            "61",
+            "55",
+            "64",
+            "67"
+          ],
+          "correctIndex": 3,
+          "explanation": "6-ға бөлгенде 1 қалатын 55, 61, 67 сандарын қараймыз. Тек 67-ні 8-ге бөлгенде 3 қалады.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Contemporary Mathematics · 3.1 Prime and Composite Numbers",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/3-1-prime-and-composite-numbers"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Екі шартқа сай бүтін сан",
+          "learningObjective": "Екі шартқа сай бүтін сан бойынша есептің шартынан қажетті амалдарды таңдау",
+          "officialSection": "Сандық талқылау",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "6-ға бөлгенде 1 қалатын 55, 61, 67 сандарын қараймыз. Тек 67-ні 8-ге бөлгенде 3 қалады."
+          }
+        }
+      ]
+    },
+    {
+      "id": "v10-uncertainty",
+      "title": "Анықсыздық",
+      "questions": [
+        {
+          "id": "math-literacy-v10-04",
+          "subjectId": "math-literacy",
+          "topicId": "v10-uncertainty",
+          "difficulty": "easy",
+          "prompt": "Күн сайын қайтарылған кітаптар саны 7, 9, 7, 11, 9 және 10 болды. Деректер жиынында қай мәндер мода болады?",
+          "answers": [
+            "7 және 11",
+            "7 және 9",
+            "9 және 10",
+            "10 және 11"
+          ],
+          "correctIndex": 1,
+          "explanation": "7 және 9 екі реттен, ал қалған мәндер бір реттен кездеседі.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Contemporary Mathematics · 8.3 Mean, Median and Mode",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/8-3-mean-median-and-mode"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Қос моданы оқу",
+          "learningObjective": "Қос моданы оқу бойынша есептің шартынан қажетті амалдарды таңдау",
+          "officialSection": "Анықсыздық",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "7 және 9 екі реттен, ал қалған мәндер бір реттен кездеседі."
+          }
+        },
+        {
+          "id": "math-literacy-v10-05",
+          "subjectId": "math-literacy",
+          "topicId": "v10-uncertainty",
+          "difficulty": "easy",
+          "prompt": "Қорапта боялған 3 және боялмаған 9 ағаш жетон бар. Бір жетонды кездейсоқ алғанда, оның боялмаған болу ықтималдығы қандай?",
+          "answers": [
+            "3/4",
+            "1/4",
+            "1/3",
+            "2/3"
+          ],
+          "correctIndex": 0,
+          "explanation": "12 жетонның 9-ы шартқа сай. 9/12 бөлшегі 3/4-ке қысқарады.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Contemporary Mathematics · 7.5 Basic Concepts of Probability",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/7-5-basic-concepts-of-probability"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Толықтауыш оқиға",
+          "learningObjective": "Толықтауыш оқиға бойынша есептің шартынан қажетті амалдарды таңдау",
+          "officialSection": "Анықсыздық",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "12 жетонның 9-ы шартқа сай. 9/12 бөлшегі 3/4-ке қысқарады."
+          }
+        },
+        {
+          "id": "math-literacy-v10-06",
+          "subjectId": "math-literacy",
+          "topicId": "v10-uncertainty",
+          "difficulty": "easy",
+          "prompt": "Топта 24 адам бар. Олардың 17-сі би немесе домбыра үйірмесінің кемінде біреуіне қатысады. Екі үйірмеге де қатыспайтындар нешеу?",
+          "answers": [
+            "17",
+            "7",
+            "24",
+            "41"
+          ],
+          "correctIndex": 1,
+          "explanation": "Үйірмелердің кемінде біреуіне кіретін 17 адамды бәрінен алып тастаймыз: 24 − 17 = 7.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Contemporary Mathematics · 1.3 Understanding Venn Diagrams",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/1-3-understanding-venn-diagrams"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Жиынға кірмегендер",
+          "learningObjective": "Жиынға кірмегендер бойынша есептің шартынан қажетті амалдарды таңдау",
+          "officialSection": "Анықсыздық",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Үйірмелердің кемінде біреуіне кіретін 17 адамды бәрінен алып тастаймыз: 24 − 17 = 7."
+          }
+        },
+        {
+          "id": "math-literacy-v10-12",
+          "subjectId": "math-literacy",
+          "topicId": "v10-uncertainty",
+          "difficulty": "medium",
+          "prompt": "12 күннің 5 күнінде 2 қорап, 4 күнінде 5 қорап, қалған күндері 6 қорап жөнелтілді. Күніне орта есеппен неше қорап жөнелтілді?",
+          "answers": [
+            "3",
+            "4,5",
+            "5",
+            "4"
+          ],
+          "correctIndex": 3,
+          "explanation": "Қалғаны 3 күн. Жалпы саны 5 × 2 + 4 × 5 + 3 × 6 = 48. Орташа 48 ÷ 12 = 4.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Contemporary Mathematics · 8.3 Mean, Median and Mode",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/8-3-mean-median-and-mode"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Жиілік деректерінен орташа",
+          "learningObjective": "Жиілік деректерінен орташа бойынша есептің шартынан қажетті амалдарды таңдау",
+          "officialSection": "Анықсыздық",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қалғаны 3 күн. Жалпы саны 5 × 2 + 4 × 5 + 3 × 6 = 48. Орташа 48 ÷ 12 = 4."
+          }
+        },
+        {
+          "id": "math-literacy-v10-13",
+          "subjectId": "math-literacy",
+          "topicId": "v10-uncertainty",
+          "difficulty": "medium",
+          "prompt": "Екі цифрлы кодтың бірінші орнында 1, 2, 3, 4 цифрларының бірі, екінші орнында 0, 1, 2 цифрларының бірі тұра алады. Екі цифры бірдей болуға тыйым салынса, неше код шығады?",
+          "answers": [
+            "10",
+            "8",
+            "11",
+            "12"
+          ],
+          "correctIndex": 0,
+          "explanation": "Шектеусіз 4 × 3 = 12 код бар. Бірдей цифрлы 11 және 22 кодтарын алып тастаймыз.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Contemporary Mathematics · 7.1 The Multiplication Rule for Counting",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Шартты жұптарды санау",
+          "learningObjective": "Шартты жұптарды санау бойынша есептің шартынан қажетті амалдарды таңдау",
+          "officialSection": "Анықсыздық",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Шектеусіз 4 × 3 = 12 код бар. Бірдей цифрлы 11 және 22 кодтарын алып тастаймыз."
+          }
+        },
+        {
+          "id": "math-literacy-v10-18",
+          "subjectId": "math-literacy",
+          "topicId": "v10-uncertainty",
+          "difficulty": "hard",
+          "prompt": "Сандықта 5 қалыпты және 3 мерекелік белгі бар. Екі белгі кездейсоқ алынады, біріншісі кері салынбайды. Кемінде бір мерекелік белгі шығу ықтималдығы қандай?",
+          "answers": [
+            "3/8",
+            "9/14",
+            "5/14",
+            "3/7"
+          ],
+          "correctIndex": 1,
+          "explanation": "Екеуі де қалыпты шығатын ретті жұп саны 5 × 4, барлық ретті жұп 8 × 7. Толықтауыш ықтималдық 1 − 20/56 = 9/14.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Contemporary Mathematics · 7.5 Basic Concepts of Probability",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/7-5-basic-concepts-of-probability"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Екі реттік таңдаудың толықтауышы",
+          "learningObjective": "Екі реттік таңдаудың толықтауышы бойынша есептің шартынан қажетті амалдарды таңдау",
+          "officialSection": "Анықсыздық",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Екеуі де қалыпты шығатын ретті жұп саны 5 × 4, барлық ретті жұп 8 × 7. Толықтауыш ықтималдық 1 − 20/56 = 9/14."
+          }
+        }
+      ]
+    },
+    {
+      "id": "v10-dependencies",
+      "title": "Өзгерістер мен тәуелділіктер",
+      "questions": [
+        {
+          "id": "math-literacy-v10-07",
+          "subjectId": "math-literacy",
+          "topicId": "v10-dependencies",
+          "difficulty": "easy",
+          "prompt": "Көрме шамы жасыл, көк, ақ, ақ ретімен жанып, сол төрт түсті қайталайды. Бірінші жануы жасыл болса, 10-рет қай түс жанады?",
+          "answers": [
+            "Жасыл",
+            "Ақ",
+            "Анықтау мүмкін емес",
+            "Көк"
+          ],
+          "correctIndex": 3,
+          "explanation": "10 = 4 × 2 + 2. Екі толық айналымнан кейінгі екінші түс — көк.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Contemporary Mathematics · 5.4 Ratios and Proportions",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/5-4-ratios-and-proportions"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Қайталанатын тізбек",
+          "learningObjective": "Қайталанатын тізбек бойынша есептің шартынан қажетті амалдарды таңдау",
+          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "10 = 4 × 2 + 2. Екі толық айналымнан кейінгі екінші түс — көк."
+          }
+        },
+        {
+          "id": "math-literacy-v10-08",
+          "subjectId": "math-literacy",
+          "topicId": "v10-dependencies",
+          "difficulty": "easy",
+          "prompt": "Қораптағы моншақ саны 18 + 7k формуласымен берілген. Мұндағы k — салынған қалташалар саны. Қалташалар саны біреуге артқанда моншақ саны қалай өзгереді?",
+          "answers": [
+            "18-ге артады",
+            "25-ке артады",
+            "7-ге артады",
+            "7-ге кемиді"
+          ],
+          "correctIndex": 2,
+          "explanation": "k бір бірлікке өскенде 7k мүшесі 7-ге артады. Бастапқы 18 өзгермейді.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Contemporary Mathematics · 5.8 Graphing Functions",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/5-8-graphing-functions"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Өрнектегі өзгеріс қарқыны",
+          "learningObjective": "Өрнектегі өзгеріс қарқыны бойынша есептің шартынан қажетті амалдарды таңдау",
+          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "k бір бірлікке өскенде 7k мүшесі 7-ге артады. Бастапқы 18 өзгермейді."
+          }
+        },
+        {
+          "id": "math-literacy-v10-14",
+          "subjectId": "math-literacy",
+          "topicId": "v10-dependencies",
+          "difficulty": "medium",
+          "prompt": "Қондырғы бірқалыпты жұмыс істеді: 3 сағаттан соң қорда 78 л, 7 сағаттан соң 54 л су қалды. Осы қарқынмен 9 сағаттан соң қанша су қалады?",
+          "answers": [
+            "36 л",
+            "46 л",
+            "42 л",
+            "48 л"
+          ],
+          "correctIndex": 2,
+          "explanation": "Төрт сағатта 24 л, яғни сағатына 6 л кемиді. Келесі екі сағатта 54 − 2 × 6 = 42 л қалады.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Contemporary Mathematics · 5.8 Graphing Functions",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/5-8-graphing-functions"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Кестеден бірқалыпты кему",
+          "learningObjective": "Кестеден бірқалыпты кему бойынша есептің шартынан қажетті амалдарды таңдау",
+          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Төрт сағатта 24 л, яғни сағатына 6 л кемиді. Келесі екі сағатта 54 − 2 × 6 = 42 л қалады."
+          }
+        },
+        {
+          "id": "math-literacy-v10-15",
+          "subjectId": "math-literacy",
+          "topicId": "v10-dependencies",
+          "difficulty": "medium",
+          "prompt": "Бір таспа 22 секундта 5 белгі, екіншісі 30 секундта 8 белгі шығарады. Екеуі де бір мезетте тоқтамай жұмыс істейді және әр толық цикл аяқталғанда белгілер бірден шығады. Алғашқы 90 секундта барлығы неше белгі шығады?",
+          "answers": [
+            "39",
+            "45",
+            "49",
+            "44"
+          ],
+          "correctIndex": 3,
+          "explanation": "90 секундта бірінші таспа 4 толық циклде 20, екіншісі 3 толық циклде 24 белгі шығарады. Барлығы 44.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Contemporary Mathematics · 5.4 Ratios and Proportions",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/5-4-ratios-and-proportions"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Екі құрылғының жұмыс айналымын санау",
+          "learningObjective": "Екі құрылғының жұмыс айналымын санау бойынша есептің шартынан қажетті амалдарды таңдау",
+          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "90 секундта бірінші таспа 4 толық циклде 20, екіншісі 3 толық циклде 24 белгі шығарады. Барлығы 44."
+          }
+        },
+        {
+          "id": "math-literacy-v10-19",
+          "subjectId": "math-literacy",
+          "topicId": "v10-dependencies",
+          "difficulty": "hard",
+          "prompt": "Фотоматериалды кептіргіш әр жұмыс минутында 18 бет өңдейді. Ол 8 минут жұмыс істеп, 2 минут үзіліс жасайтын айналымды қайталайды. Бірінші айналым жұмыс істеуден басталады. 360 бетті аяқтауға қанша уақыт кетеді?",
+          "answers": [
+            "24 минут",
+            "20 минут",
+            "22 минут",
+            "26 минут"
+          ],
+          "correctIndex": 0,
+          "explanation": "20 жұмыс минуты қажет. Алғашқы 16 жұмыс минуты екі үзіліспен бірге 20 минут алады, соңғы 4 жұмыс минутында тапсырма бітеді.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Contemporary Mathematics · 5.8 Graphing Functions",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/5-8-graphing-functions"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Үзілісі бар жұмыс",
+          "learningObjective": "Үзілісі бар жұмыс бойынша есептің шартынан қажетті амалдарды таңдау",
+          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "20 жұмыс минуты қажет. Алғашқы 16 жұмыс минуты екі үзіліспен бірге 20 минут алады, соңғы 4 жұмыс минутында тапсырма бітеді."
+          }
+        }
+      ]
+    },
+    {
+      "id": "v10-space-and-shape",
+      "title": "Кеңістік пен форма",
+      "questions": [
+        {
+          "id": "math-literacy-v10-09",
+          "subjectId": "math-literacy",
+          "topicId": "v10-space-and-shape",
+          "difficulty": "easy",
+          "prompt": "Гүлзардың қарама-қарсы параллель жиектері 5 м және 9 м, олардың арасы 4 м. Трапецияның ауданы қанша?",
+          "answers": [
+            "20 м²",
+            "36 м²",
+            "28 м²",
+            "56 м²"
+          ],
+          "correctIndex": 2,
+          "explanation": "Трапеция ауданы табандардың орташа ұзындығын биіктікке көбейту арқылы табылады: (5 + 9) × 4 ÷ 2 = 28 м².",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Contemporary Mathematics · 10.6 Area",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/10-6-area"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Трапеция ауданы",
+          "learningObjective": "Трапеция ауданы бойынша есептің шартынан қажетті амалдарды таңдау",
+          "officialSection": "Кеңістік пен форма",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Трапеция ауданы табандардың орташа ұзындығын биіктікке көбейту арқылы табылады: (5 + 9) × 4 ÷ 2 = 28 м²."
+          }
+        },
+        {
+          "id": "math-literacy-v10-10",
+          "subjectId": "math-literacy",
+          "topicId": "v10-space-and-shape",
+          "difficulty": "easy",
+          "prompt": "Дөңгелек құтының диаметрі 9 см. Қағаз белдік оны бір айналым орайды, бекітуге қосымша 2 см қажет. Қағаздың ұзындығын π арқылы көрсет.",
+          "answers": [
+            "(9π + 2) см",
+            "(18π + 2) см",
+            "(9π − 2) см",
+            "11π см"
+          ],
+          "correctIndex": 0,
+          "explanation": "Шеңбердің ұзындығы диаметрдің π-ге көбейтіндісі, яғни 9π см. Бекітуге 2 см қосылады.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Contemporary Mathematics · 10.4 Polygons, Perimeter, and Circumference",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/10-4-polygons-perimeter-and-circumference"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Қағаз белдіктің ұзындығы",
+          "learningObjective": "Қағаз белдіктің ұзындығы бойынша есептің шартынан қажетті амалдарды таңдау",
+          "officialSection": "Кеңістік пен форма",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Шеңбердің ұзындығы диаметрдің π-ге көбейтіндісі, яғни 9π см. Бекітуге 2 см қосылады."
+          }
+        },
+        {
+          "id": "math-literacy-v10-16",
+          "subjectId": "math-literacy",
+          "topicId": "v10-space-and-shape",
+          "difficulty": "medium",
+          "prompt": "Қақпақсыз тікбұрышты қораптың табаны 10 см × 6 см, биіктігі 4 см. Табаны мен төрт бүйірін жасауға, жапсарды есептемегенде, қанша картон керек?",
+          "answers": [
+            "128 см²",
+            "188 см²",
+            "248 см²",
+            "240 см²"
+          ],
+          "correctIndex": 1,
+          "explanation": "Табан ауданы 60 см², ал бүйірлерінің ауданы 2 × (10 + 6) × 4 = 128 см². Қосындысы 188 см².",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Contemporary Mathematics · 10.7 Volume and Surface Area",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/10-7-volume-and-surface-area"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Қақпақсыз қораптың беті",
+          "learningObjective": "Қақпақсыз қораптың беті бойынша есептің шартынан қажетті амалдарды таңдау",
+          "officialSection": "Кеңістік пен форма",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Табан ауданы 60 см², ал бүйірлерінің ауданы 2 × (10 + 6) × 4 = 128 см². Қосындысы 188 см²."
+          }
+        },
+        {
+          "id": "math-literacy-v10-20",
+          "subjectId": "math-literacy",
+          "topicId": "v10-space-and-shape",
+          "difficulty": "hard",
+          "prompt": "Сызбадағы тік төртбұрыш гүлзардың өлшемі 6 см × 4 см, масштаб 1:250. Гүлзардың нақты ауданынан 18 м² жолға бөлінеді. Отырғызуға қанша аудан қалады?",
+          "answers": [
+            "150 м²",
+            "42 м²",
+            "132 м²",
+            "222 м²"
+          ],
+          "correctIndex": 2,
+          "explanation": "1 см сызбада 2,5 м-ге тең. Шын өлшемдері 15 және 10 м. 15 × 10 − 18 = 132 м².",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Contemporary Mathematics · 10.6 Area",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/10-6-area"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Масштабпен өзгерген аудан",
+          "learningObjective": "Масштабпен өзгерген аудан бойынша есептің шартынан қажетті амалдарды таңдау",
+          "officialSection": "Кеңістік пен форма",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "1 см сызбада 2,5 м-ге тең. Шын өлшемдері 15 және 10 м. 15 × 10 − 18 = 132 м²."
+          }
+        }
+      ]
     }
   ]
 }
