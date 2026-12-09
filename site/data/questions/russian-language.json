@@ -7001,6 +7001,752 @@
           }
         }
       ]
+    },
+    {
+      "id": "russian-language-v10-orthography",
+      "title": "Орфографические нормы — вариант 10",
+      "questions": [
+        {
+          "id": "russian-language-v10-01",
+          "subjectId": "russian-language",
+          "topicId": "russian-language-v10-orthography",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Архивариус ... новую дату в журнал. Выберите нормативное написание.",
+          "answers": [
+            "незаписал",
+            "не записалл",
+            "не записал",
+            "ни записал"
+          ],
+          "correctIndex": 2,
+          "explanation": "НЕ с обычным глаголом пишется раздельно.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, НЕ с глаголами и деепричастиями",
+            "url": "https://gramota.ru/uchebnik/pravila/ne-s-glagolami-i-deeprichastiyami"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Не записал: НЕ с употребляющимся без неё глаголом пишется раздельно."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "НЕ с глаголами",
+          "learningObjective": "Применить раздельное написание НЕ с глаголом в контексте.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v10-02",
+          "subjectId": "russian-language",
+          "topicId": "russian-language-v10-orthography",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Из-за грозы мы ... на экскурсию. Как правильно написать глагол?",
+          "answers": [
+            "не поехали",
+            "непоехали",
+            "ни поехали",
+            "не поехолии"
+          ],
+          "correctIndex": 0,
+          "explanation": "Глагол поехали употребляется без НЕ, поэтому отрицательная частица пишется отдельно.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, НЕ с глаголами и деепричастиями",
+            "url": "https://gramota.ru/uchebnik/pravila/ne-s-glagolami-i-deeprichastiyami"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Не поехали: обычный глагол пишется с НЕ раздельно."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "НЕ с глаголами",
+          "learningObjective": "Выбрать нормативное раздельное написание НЕ с глаголом.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v10-03",
+          "subjectId": "russian-language",
+          "topicId": "russian-language-v10-orthography",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Какой глагол пишется слитно, потому что без НЕ не употребляется?",
+          "answers": [
+            "не желать",
+            "не идти",
+            "не шуметь",
+            "ненавидеть"
+          ],
+          "correctIndex": 3,
+          "explanation": "Ненавидеть — глагол, который не употребляется без НЕ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, НЕ с глаголами и деепричастиями",
+            "url": "https://gramota.ru/uchebnik/pravila/ne-s-glagolami-i-deeprichastiyami"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ненавидеть пишется слитно, поскольку глагол не употребляется без НЕ."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "НЕ с глаголами: исключения",
+          "learningObjective": "Распознать глагол, который не употребляется без НЕ.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v10-04",
+          "subjectId": "russian-language",
+          "topicId": "russian-language-v10-orthography",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Пешеход шёл, ... по сторонам. Выберите правильное написание деепричастия.",
+          "answers": [
+            "неоглядываясь",
+            "не оглядываясь",
+            "ни оглядываясь",
+            "не оглядываяс"
+          ],
+          "correctIndex": 1,
+          "explanation": "НЕ с деепричастием в этом употреблении пишется раздельно.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, НЕ с глаголами и деепричастиями",
+            "url": "https://gramota.ru/uchebnik/pravila/ne-s-glagolami-i-deeprichastiyami"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Не оглядываясь пишется раздельно по правилу НЕ с деепричастиями."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "НЕ с деепричастиями",
+          "learningObjective": "Проверить написание НЕ с деепричастием.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v10-05",
+          "subjectId": "russian-language",
+          "topicId": "russian-language-v10-orthography",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Укажите прилагательное со значением «очень красивый».",
+          "answers": [
+            "прикрасный",
+            "прекрастный",
+            "прекрасний",
+            "прекрасный"
+          ],
+          "correctIndex": 3,
+          "explanation": "В прекрасный приставка пре- передаёт высокую степень качества.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, Гласные в приставках ПРЕ- и ПРИ-",
+            "url": "https://gramota.ru/uchebnik/pravila/glasnye-v-pristavkakh-pre-i-pri"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Прекрасный пишется с ПРЕ-; приставка выражает высокую степень признака."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Значение приставки ПРЕ-",
+          "learningObjective": "Соотнести приставку ПРЕ- со значением высокой степени качества.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v10-06",
+          "subjectId": "russian-language",
+          "topicId": "russian-language-v10-orthography",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Дорогу, расположенную рядом с морем, называют ... дорогой.",
+          "answers": [
+            "преморской",
+            "приморцкой",
+            "приморской",
+            "приморскои"
+          ],
+          "correctIndex": 2,
+          "explanation": "При- может обозначать близость или расположение рядом с чем-либо.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, Гласные в приставках ПРЕ- и ПРИ-",
+            "url": "https://gramota.ru/uchebnik/pravila/glasnye-v-pristavkakh-pre-i-pri"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Приморский пишется с ПРИ-; здесь приставка указывает на расположение у моря."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Значение приставки ПРИ-",
+          "learningObjective": "Выбрать ПРИ- в значении близости или расположения рядом.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v10-07",
+          "subjectId": "russian-language",
+          "topicId": "russian-language-v10-orthography",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Как пишется глагол со значением «слегка открыть»?",
+          "answers": [
+            "преоткрыть",
+            "приоткрыть",
+            "приоткрыт",
+            "припоткрыть"
+          ],
+          "correctIndex": 1,
+          "explanation": "Приоткрыть обозначает неполноту действия.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, Гласные в приставках ПРЕ- и ПРИ-",
+            "url": "https://gramota.ru/uchebnik/pravila/glasnye-v-pristavkakh-pre-i-pri"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Приоткрыть пишется с ПРИ- и обозначает неполное действие — открыть немного."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "ПРИ-: неполнота действия",
+          "learningObjective": "Выбрать приставку ПРИ- для неполноты действия.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v10-08",
+          "subjectId": "russian-language",
+          "topicId": "russian-language-v10-orthography",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Выберите правильное написание глагола со значением «сделать так, чтобы кто-то проснулся».",
+          "answers": [
+            "разбудить",
+            "расбудить",
+            "разбодить",
+            "разбудеть"
+          ],
+          "correctIndex": 0,
+          "explanation": "В приставке раз-/рас- перед звонким согласным б пишется з.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, Приставки на З (С)",
+            "url": "https://gramota.ru/uchebnik/pravila/pristavki-na-z-s"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "В слове разбудить перед звонким б в приставке пишется з."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Приставки на З и С",
+          "learningObjective": "Применить чередование З/С в приставке перед звонким согласным.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v10-09",
+          "subjectId": "russian-language",
+          "topicId": "russian-language-v10-orthography",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Мастер решил ... стену узором. Выберите нормативный глагол.",
+          "answers": [
+            "разписать",
+            "расписать",
+            "расписеть",
+            "рассписать"
+          ],
+          "correctIndex": 1,
+          "explanation": "Перед глухим п в приставке раз-/рас- пишется с.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, Приставки на З (С)",
+            "url": "https://gramota.ru/uchebnik/pravila/pristavki-na-z-s"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "В слове расписать перед глухим п пишется с в приставке рас-."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Приставки на З и С",
+          "learningObjective": "Выбрать вариант с С перед глухим согласным в приставке.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v10-10",
+          "subjectId": "russian-language",
+          "topicId": "russian-language-v10-orthography",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "В каком прилагательном в суффиксе пишется одна Н?",
+          "answers": [
+            "стеклянный",
+            "деревянный",
+            "оловянный",
+            "кожаный"
+          ],
+          "correctIndex": 3,
+          "explanation": "В суффиксе -ан- обычно пишется одна н; деревянный, стеклянный и оловянный — исключения с нн.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, Буквы Н и НН в отымённых прилагательных",
+            "url": "https://gramota.ru/uchebnik/pravila/bukvy-n-i-nn-v-otymennykh-prilagatelnykh-i-obrazovannykh-ot-nikh-narechiyakh-i-sushchestvitelnykh"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Кожаный пишется с одной н; стеклянный, деревянный и оловянный — исключения с нн."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Н и НН в отымённых прилагательных",
+          "learningObjective": "Различать одну Н в суффиксе -ан- и слова-исключения.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v10-11",
+          "subjectId": "russian-language",
+          "topicId": "russian-language-v10-orthography",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Выберите нормативное написание инфинитива: «Мы должны ... природу».",
+          "answers": [
+            "береч",
+            "береж",
+            "беречь",
+            "беречъ"
+          ],
+          "correctIndex": 2,
+          "explanation": "В неопределённой форме глагола мягкий знак пишется на конце, в том числе после ч.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, Правописание Ь в глагольных формах",
+            "url": "https://gramota.ru/uchebnik/pravila/pravopisanie-v-glagolnykh-formakh"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Беречь — инфинитив; на конце неопределённой формы пишется ь."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Ь в неопределённой форме",
+          "learningObjective": "Проверить конечный мягкий знак инфинитива.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v10-12",
+          "subjectId": "russian-language",
+          "topicId": "russian-language-v10-orthography",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Заполните предложение: «Ты хорошо ... аккуратные заметки».",
+          "answers": [
+            "пишешь",
+            "пишеш",
+            "пишишь",
+            "пишешъ"
+          ],
+          "correctIndex": 0,
+          "explanation": "Во втором лице единственного числа настоящего времени в окончании -ешь пишется мягкий знак.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, Правописание Ь в глагольных формах",
+            "url": "https://gramota.ru/uchebnik/pravila/pravopisanie-v-glagolnykh-formakh"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Пишешь — форма второго лица единственного числа с окончанием -ешь и мягким знаком."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Ь во втором лице глагола",
+          "learningObjective": "Применить правило мягкого знака в окончании глагола второго лица.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v10-13",
+          "subjectId": "russian-language",
+          "topicId": "russian-language-v10-orthography",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Какой вариант содержит прилагательное-исключение, в котором пишется НН?",
+          "answers": [
+            "кожаный",
+            "серебряный",
+            "глиняный",
+            "деревянный"
+          ],
+          "correctIndex": 3,
+          "explanation": "Деревянный относится к традиционным исключениям с нн.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, Буквы Н и НН в отымённых прилагательных",
+            "url": "https://gramota.ru/uchebnik/pravila/bukvy-n-i-nn-v-otymennykh-prilagatelnykh-i-obrazovannykh-ot-nikh-narechiyakh-i-sushchestvitelnykh"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Деревянный — исключение, в котором пишутся две н."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Н и НН: исключения",
+          "learningObjective": "Распознать исключение с НН среди прилагательных на -ан- и -ян-.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v10-14",
+          "subjectId": "russian-language",
+          "topicId": "russian-language-v10-orthography",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Какое прилагательное с НЕ можно заменить близким по смыслу словом «тихий»?",
+          "answers": [
+            "не громкий, а резкий",
+            "негромкий",
+            "не громче",
+            "ни громкий"
+          ],
+          "correctIndex": 1,
+          "explanation": "Без противопоставления негромкий пишется слитно и означает тихий.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, НЕ с прилагательными",
+            "url": "https://gramota.ru/uchebnik/pravila/ne-s-prilagatelnymi"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Негромкий пишется слитно и может быть заменено синонимом тихий."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "НЕ с прилагательными: слитное написание",
+          "learningObjective": "Выбрать слитное написание НЕ с прилагательным, образующим новое качество.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v10-15",
+          "subjectId": "russian-language",
+          "topicId": "russian-language-v10-orthography",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Укажите правильное написание при явном противопоставлении: «Это был ... сигнал, а приглушённый».",
+          "answers": [
+            "не громкий",
+            "негромкий",
+            "ни громкий",
+            "не-громкий"
+          ],
+          "correctIndex": 0,
+          "explanation": "При противопоставлении с а частица НЕ с прилагательным пишется раздельно.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, НЕ с прилагательными",
+            "url": "https://gramota.ru/uchebnik/pravila/ne-s-prilagatelnymi"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Не громкий, а приглушённый: при противопоставлении с а НЕ пишется раздельно."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "НЕ с прилагательными: противопоставление",
+          "learningObjective": "Применить раздельное написание НЕ при противопоставлении с а.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v10-16",
+          "subjectId": "russian-language",
+          "topicId": "russian-language-v10-orthography",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Выберите раздельное написание НЕ с причастием, у которого есть зависимое слово.",
+          "answers": [
+            "непроверенный текст",
+            "непроверенный заранее текст",
+            "не проверенный редактором текст",
+            "непроверенный, а испорченный текст"
+          ],
+          "correctIndex": 2,
+          "explanation": "Зависимое слово редактором требует раздельного написания НЕ с причастием.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, НЕ с причастиями",
+            "url": "https://gramota.ru/uchebnik/pravila/ne-s-prichastiyami"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Не проверенный редактором: зависимое слово редактором требует раздельного написания НЕ с причастием."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "НЕ с причастиями и зависимыми словами",
+          "learningObjective": "Учитывать зависимое слово при написании НЕ с причастием.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v10-17",
+          "subjectId": "russian-language",
+          "topicId": "russian-language-v10-orthography",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Выберите слитное написание НЕ с причастием без зависимых слов и противопоставления.",
+          "answers": [
+            "незаконченная работа",
+            "не законченная автором работа",
+            "не законченная, а отложенная работа",
+            "ни законченная работа"
+          ],
+          "correctIndex": 0,
+          "explanation": "Без зависимых слов и противопоставления причастие незаконченная пишется с НЕ слитно.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, НЕ с причастиями",
+            "url": "https://gramota.ru/uchebnik/pravila/ne-s-prichastiyami"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Незаконченная работа пишется слитно: нет зависимых слов и противопоставления."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "НЕ с причастиями без зависимых слов",
+          "learningObjective": "Различать слитное написание причастия без зависимых слов и противопоставления.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v10-18",
+          "subjectId": "russian-language",
+          "topicId": "russian-language-v10-orthography",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Выберите ряд, где оба прилагательных написаны нормативно.",
+          "answers": [
+            "серебрянный кулон; стекляная банка",
+            "серебряный кулон; стекляная банка",
+            "серебрянный кулон; стеклянная банка",
+            "серебряный кулон; стеклянная банка"
+          ],
+          "correctIndex": 3,
+          "explanation": "В серебряный пишется одна н; стеклянный относится к исключениям с нн.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, Буквы Н и НН в отымённых прилагательных",
+            "url": "https://gramota.ru/uchebnik/pravila/bukvy-n-i-nn-v-otymennykh-prilagatelnykh-i-obrazovannykh-ot-nikh-narechiyakh-i-sushchestvitelnykh"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Серебряный пишется с одной н, а стеклянный — с двумя как исключение."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Н и НН: правило и исключение",
+          "learningObjective": "Сопоставить обычный суффиксальный вариант и исключение с НН.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v10-19",
+          "subjectId": "russian-language",
+          "topicId": "russian-language-v10-orthography",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Выберите предложение, в котором НЕ с существительным пишется слитно и слово можно заменить синонимом «ложь».",
+          "answers": [
+            "Это была не правда, а вымысел.",
+            "Он рассказал неправду о встрече.",
+            "Не правда помогла спору, а точные данные.",
+            "Неужели это неправда ли?"
+          ],
+          "correctIndex": 1,
+          "explanation": "В предложении слово неправду употреблено как существительное со значением «ложь», без противопоставления, поэтому оно пишется слитно.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Gramota.ru, поиск по словарям: неправда — ложь",
+            "url": "https://gramota.ru/poisk?query=%D0%BD%D0%B5%D0%BF%D1%80%D0%B0%D0%B2%D0%B4%D0%B0&mode=slovari"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Словарь Gramota.ru фиксирует существительное неправда со значением ложь; в данном контексте оно употреблено без противопоставления."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Словарное написание НЕ с существительными",
+          "learningObjective": "Использовать орфографическую и толковую словарную статью для проверки написания и значения слова.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v10-20",
+          "subjectId": "russian-language",
+          "topicId": "russian-language-v10-orthography",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Выберите пару, где ПРЕ- передаёт высокую степень, а ПРИ- — близость.",
+          "answers": [
+            "примудрый; пришкольный",
+            "премудрый; преморской",
+            "премудрый; пришкольный",
+            "прикрасный; примудрый"
+          ],
+          "correctIndex": 2,
+          "explanation": "Премудрый выражает высокую степень качества, а пришкольный указывает на расположение рядом со школой.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, Гласные в приставках ПРЕ- и ПРИ-",
+            "url": "https://gramota.ru/uchebnik/pravila/glasnye-v-pristavkakh-pre-i-pri"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Премудрый пишется с ПРЕ- в значении высокой степени; пришкольный — с ПРИ- в значении близости."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Различение ПРЕ- и ПРИ-",
+          "learningObjective": "Различить значения приставок ПРЕ- и ПРИ- в паре слов.",
+          "officialSection": "Орфографические нормы"
+        }
+      ]
     }
   ]
 }
