@@ -257,6 +257,10 @@ try {
   await evaluate("document.querySelector('[data-action=\"history-search\"]').value='олимп'; document.querySelector('[data-action=\"history-search\"]').dispatchEvent(new Event('input',{bubbles:true}))");
   await waitForElement(".history-event-card");
   assert.ok(await count(".history-event-card") > 0, "history search filters real event data");
+  await click('[data-action="library-tab"][data-tab="flashcards"]');
+  await waitForElement('[data-action="topic-flash-reveal"]');
+  await click('[data-action="topic-flash-reveal"]');
+  assert.ok(await count(".history-flashcard.revealed") === 1, "topic flashcards reveal their answers");
   for (const viewport of [{ width: 320, height: 568 }, { width: 390, height: 844 }, { width: 768, height: 1024 }, { width: 1440, height: 900 }]) {
     await call("Emulation.setDeviceMetricsOverride", { width: viewport.width, height: viewport.height, deviceScaleFactor: 1, mobile: viewport.width < 821 });
     await call("Page.navigate", { url: preview + "/?view=progress" });

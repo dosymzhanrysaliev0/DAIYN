@@ -21,9 +21,26 @@ const materials = [
   { id: "chemistry", subject: "Химия", title: "Зат мөлшері және формула", tag: "Қысқа конспект", icon: "⚗", time: "6 мин", intro: "Есепті бастамас бұрын берілген шамаларды және олардың өлшем бірлігін жаз.", sections: ["Зат мөлшері n мольмен өлшенеді. Бөлшек саны N = n × Nₐ формуласымен табылады.", "Молярлық масса M — бір моль заттың массасы. Масса m = n × M.", "Реакция теңдеуін теңестіріп, коэффициенттер арқылы заттардың мольдік қатынасын тап."], check: "Өзіңді тексер: 2 моль судың молярлық массасын ескеріп, массасын қалай табасың?" },
   { id: "reading", subject: "Оқу сауаттылығы", title: "Мәтінді талдаудың үш қадамы", tag: "Оқу әдісі", icon: "¶", time: "4 мин", intro: "Алдымен сұрақты түсін, содан кейін мәтіннен дәлел ізде.", sections: ["Сұрақтағы тірек сөздерді белгіле: себеп, мақсат, қорытынды, автор пікірі.", "Мәтіннің тиісті бөлігін қайта оқып, жауапты дәлелдейтін сөйлемді тап.", "Өз біліміңмен толықтырып жібермей, тек мәтінде берілген ақпаратқа сүйен."], check: "Өзіңді тексер: автордың пікірін дәлелденген деректен қалай ажыратасың?" },
   { id: "physics", subject: "Физика", title: "Қозғалыс пен күш формулалары", tag: "Формула парағы", icon: "∑", time: "5 мин", intro: "Формула қолданарда шамалардың өлшем бірліктерін бір жүйеге келтір.", sections: ["Жылдамдық: v = s/t. Жол: s = vt. Уақыт: t = s/v.", "Үдеу: a = (v − v₀)/t. Күш: F = ma.", "Ом заңы: U = IR. Кернеу вольтпен, ток ампермен, кедергі оммен өлшенеді."], check: "Өзіңді тексер: 12 В кернеу мен 3 Ом кедергі болса, ток күші неше ампер?" },
+  { id: "english", subject: "Ағылшын тілі", title: "Present tenses және сөз тіркесі", tag: "Грамматика", icon: "A", time: "6 мин", intro: "Уақыт мәні мен іс-әрекет түрін ажыратып, сөйлемдегі форманы таңда.", sections: ["Present Simple — тұрақты әдет немесе факті: I study every day.", "Present Continuous — сөйлеп тұрған сәттегі әрекет: I am studying now.", "Present Perfect — өткен тәжірибе мен қазіргі нәтиже байланысы: I have studied this lesson.", "Кездемеуі: have/has + үшінші форма немесе -ed жұрнағы."], check: "Өзіңді тексер: «Мен қазір оқып жатырмын» ағылшын тілінде қалай?" },
+];
+
+const topicFlashcards = [
+  { topic: "Математика", prompt: "Квадрат түбір а > 0 үшін a²=...?", answer: "√a² = |a|" },
+  { topic: "Физика", prompt: "Ньютонның екінші заңы?", answer: "F = ma" },
+  { topic: "Химия", prompt: "Мольдік зат мөлшері қай формуламен есептеледі?", answer: "n = m/M" },
+  { topic: "Геометрия", prompt: "Тік төртбұрыш ауданы?", answer: "S = ab" },
+  { topic: "Қазақстан тарихы", prompt: "Қазақ хандығы қай ғасырда құрылды?", answer: "XV ғасыр" },
+  { topic: "Ағылшын тілі", prompt: "Present Perfect құрылысы?", answer: "have/has + үшінші форма" },
+  { topic: "Биология", prompt: "Жасушадағы жасушалық тыныс алаңы?", answer: "Митохондрия" },
 ];
 
 const tables = {
+  english: { title: "Ағылшын тілі · Present формалары", columns: ["Форма", "Қолдану", "Мысал"], rows: [
+    ["Present Simple", "Тұрақты іс-әрекет/факт", "I study every day."],
+    ["Present Continuous", "Сөйлеп тұрған сәт", "I am studying now."],
+    ["Present Perfect", "Өткен тәжірибе мен қазіргі нәтиже", "I have studied this lesson."],
+    ["Present Perfect Continuous", "Ұзаққа созылған әрекет", "I have been studying for one hour."],
+  ] },
   history: { title: "Қазақстан тарихы · кезеңдер", columns: ["Кезең", "Негізгі ұғым", "Өзіңе сұрақ"], rows: [
     ["Ежелгі дәуір", "Сақ, үйсін, қаңлы, ғұн", "Әр бірлестіктің орналасқан аймағын есіңе түсір."],
     ["Ерте орта ғасыр", "Түрік қағанаттары", "Қағанаттардың құрылуы мен бөлінуін ретімен айт."],
@@ -44,7 +61,7 @@ const tables = {
 };
 
 const store = { attempts: [], checks: {}, tasks: [], minutesByDate: {}, readMaterials: [], reports: [], reviewItems: [], dailyGoalMinutes: 30, activeTest: null, latestResult: null };
-const state = { view: "home", testMode: "combo", comboIndex: 0, singleSubject: "math-literacy", practiceVariant: 1, libraryTab: "books", tableId: "history", scheduleWeekOffset: 0, readerId: null, activeTest: null, finishConfirm: false, timer: null, loadingTest: false, saveError: false, resumeAvailable: false, importInput: null, reportQuestionId: null, reportDraftText: "", progressMetric: "score", selectedProgressDate: "", historyRegion: "kazakhstan", historyQuery: "", historyCentury: "all", historyIndex: 0, historyFlashRevealed: false, historyTestIndex: 0, historyTestScore: 0, historyTestAnswered: false };
+const state = { view: "home", testMode: "combo", comboIndex: 0, singleSubject: "math-literacy", practiceVariant: 1, libraryTab: "books", tableId: "history", scheduleWeekOffset: 0, readerId: null, activeTest: null, finishConfirm: false, timer: null, loadingTest: false, saveError: false, resumeAvailable: false, importInput: null, reportQuestionId: null, reportDraftText: "", progressMetric: "score", selectedProgressDate: "", historyRegion: "kazakhstan", historyQuery: "", historyCentury: "all", historyIndex: 0, historyFlashRevealed: false, historyTestIndex: 0, historyTestScore: 0, historyTestAnswered: false, topicFlashIndex: 0, topicFlashRevealed: false };
 let saveQueue = Promise.resolve(true);
 
 function saveStore() {
@@ -382,8 +399,18 @@ function reportDialogView() {
 function libraryView() {
   if (state.readerId) return readerView();
   return `${pageHeading("ТЕГІН КІТАПХАНА", "Қайталауға керек материал бір жерде.", "Қысқа авторлық конспектілер мен есте сақтауды тексеретін кестелер. Материалдарды өзіңе ыңғайлы ретпен аш.")}
-    <div class="tabs" role="tablist" aria-label="Кітапхана бөлімі"><button class="tab-button ${state.libraryTab === "books" ? "active" : ""}" data-action="library-tab" data-tab="books">Оқу кітапшалары</button><button class="tab-button ${state.libraryTab === "tables" ? "active" : ""}" data-action="library-tab" data-tab="tables">Кестелер</button><button class="tab-button ${state.libraryTab === "history" ? "active" : ""}" data-action="library-tab" data-tab="history">Тарих оқиғалары</button><button class="tab-button ${state.libraryTab === "links" ? "active" : ""}" data-action="library-tab" data-tab="links">Ресми дереккөздер</button></div>
-    ${state.libraryTab === "books" ? `<div class="library-grid">${materials.map((book)=>`<article class="book-card"><span class="book-cover">${book.icon}</span><div class="eyebrow">${book.tag} · ${book.time}</div><h3>${book.title}</h3><p>${book.intro}</p><button class="button button-quiet button-small" data-action="read-material" data-id="${book.id}">${store.readMaterials.includes(book.id) ? "Қайталап оқу" : "Оқи бастау"}</button></article>`).join("")}</div><div class="notice"><span>ⓘ</span><span>Бұл — авторлық қысқа конспектілер. Толық оқулық немесе ҰТО-ның тапсырма жинағы емес.</span></div>` : state.libraryTab === "tables" ? tablesView() : state.libraryTab === "history" ? historyLibraryView() : officialLinksView()}`;
+    <div class="tabs" role="tablist" aria-label="Кітапхана бөлімі"><button class="tab-button ${state.libraryTab === "books" ? "active" : ""}" data-action="library-tab" data-tab="books">Оқу кітапшалары</button><button class="tab-button ${state.libraryTab === "tables" ? "active" : ""}" data-action="library-tab" data-tab="tables">Кестелер</button><button class="tab-button ${state.libraryTab === "flashcards" ? "active" : ""}" data-action="library-tab" data-tab="flashcards">Флеш-карталар</button><button class="tab-button ${state.libraryTab === "history" ? "active" : ""}" data-action="library-tab" data-tab="history">Тарих оқиғалары</button><button class="tab-button ${state.libraryTab === "links" ? "active" : ""}" data-action="library-tab" data-tab="links">Ресми дереккөздер</button></div>
+    ${state.libraryTab === "books" ? `<div class="library-grid">${materials.map((book)=>`<article class="book-card"><span class="book-cover">${book.icon}</span><div class="eyebrow">${book.tag} · ${book.time}</div><h3>${book.title}</h3><p>${book.intro}</p><button class="button button-quiet button-small" data-action="read-material" data-id="${book.id}">${store.readMaterials.includes(book.id) ? "Қайталап оқу" : "Оқи бастау"}</button></article>`).join("")}</div><div class="notice"><span>ⓘ</span><span>Бұл — авторлық қысқа конспектілер. Толық оқулық немесе ҰТО-ның тапсырма жинағы емес.</span></div>` : state.libraryTab === "tables" ? tablesView() : state.libraryTab === "flashcards" ? topicFlashcardsView() : state.libraryTab === "history" ? historyLibraryView() : officialLinksView()}`;
+}
+
+function topicFlashcardsView() {
+  const card = topicFlashcards[state.topicFlashIndex % topicFlashcards.length];
+  return `<section class="history-learning-grid"><article class="history-flashcard ${state.topicFlashRevealed ? "revealed" : ""}">
+    <span class="eyebrow">${escapeHtml(card.topic)} · ${state.topicFlashIndex + 1}/${topicFlashcards.length}</span>
+    <h3>${escapeHtml(card.prompt)}</h3>
+    ${state.topicFlashRevealed ? `<p><strong>Жауап:</strong> ${escapeHtml(card.answer)}</p>` : '<p class="muted">Жауабын өзің ойлап, содан кейін аш.</p>'}
+    <div class="history-card-actions"><button class="button button-primary button-small" data-action="topic-flash-reveal">${state.topicFlashRevealed ? "Жауап ашылды" : "Жауабын ашу"}</button><button class="button button-quiet button-small" data-action="topic-flash-next">Келесі карточка</button></div>
+  </article></section>`;
 }
 
 function historyLibraryView() {
@@ -807,6 +834,8 @@ document.addEventListener("click", (event) => {
     return;
   }
   if (action === "history-test-next") { state.historyTestIndex += 1; state.historyTestAnswered = false; render(); return; }
+  if (action === "topic-flash-reveal") { state.topicFlashRevealed = true; render(); return; }
+  if (action === "topic-flash-next") { state.topicFlashIndex = (state.topicFlashIndex + 1) % topicFlashcards.length; state.topicFlashRevealed = false; render(); return; }
   if (action === "read-material") { state.readerId = button.dataset.id; render(); window.scrollTo({top:0,behavior:"smooth"}); return; }
   if (action === "close-reader") { state.readerId = null; render(); window.scrollTo({top:0,behavior:"smooth"}); return; }
   if (action === "mark-read") { const book=materials.find((item)=>item.id===button.dataset.id);if(book&&!store.readMaterials.includes(book.id)){store.readMaterials.push(book.id);saveStore();render();notify("Қайталағаның белгіленді. Жақсы жұмыс!");}return; }

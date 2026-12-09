@@ -7,11 +7,12 @@
 - Сұрақ банктері өзгерген жоқ: 16 пән, 3050 жазба (3000 `source-verified`, 50 `draft`), 0 `approved`.
 - LEVEL 2 тарихи дерекқоры қосылды: Қазақстан тарихы — 100 оқиға, дүниежүзі тарихы — 100 оқиға. Іздеу, ғасыр сүзгісі, флеш-карта және жаттау тесті static-first браузерде жұмыс істейді.
 - LEVEL 3 blueprint 2026 күйіне сәйкестендірілді. 120/140/240 генератор, профильдік комбинациялар, таймер және көпжауап/сәйкестендіру Rule 18 логикасы код пен unit test-пен бар; 0 approved қорына байланысты толық режим әлі блокталған.
+- LEVEL 5 кітапхана кеңейтілді: пәндік конспектілер, формула/деректер кестелері, ағылшын тілінің Present tense кестесі және тақырыптық флеш-карталар қосылды.
 - Public build тек approved жазбаларды көшіріп, қазір unapproved сұрақтардың 16 JSON файлын да қамтымайды. `npm run check:build` тексерісі approved source ID/status-тарын public output-пен салыстырады; browser regression сұрақ JSON endpoint-терін қарайды.
 - Source Preview және loopback Private Preview checked практикаға қол жеткізе алады; public build approved-only болып қалады.
 - Прогресс IndexedDB-де сақталады; localStorage — mirror/fallback. Бұрынғы IDB жазбасы ескі mirror-ден басым болуы және fallback/reset жолдары unit test арқылы қамтылады.
 - Жеке статистика, 14 күндік график, қате сұрақтарды қайта тапсыру, әлсіз тақырып, жеке ұсыныс, күндік мақсат және 1/3/7/14/30 күндік spaced review локал прогресс дерегінен іске асады. Review жинағы 100 элементпен шектеледі және UI-де бұл шек ашық көрсетіледі. v2 прогресс сақталады; ескі backup-та мақсат өрісі болмағанда қазіргі күндік мақсат өзгермейді.
-- 36 unit test, lint (25 JS модулі/3 HTML), typecheck, validate, coverage, public build/check:build, private build және Chromium browser regression өтті. Browser suite 16 пән/150 нұсқа, жеке оқу сценарийлері, reload, public JSON gate және 320/390/768/1440 px responsive өлшемдерін қамтыды. Толық нәтижелер [TESTING.md](TESTING.md) құжатында.
+- 38 unit test, lint (53 JS модулі/3 HTML), typecheck, validate, coverage, public build/check:build, private build және Chromium browser regression өтті. Browser suite 16 пән/150 нұсқа, жеке оқу сценарийлері, 200 тарихи оқиға, reload, public JSON gate және 320/390/768/1440 px responsive өлшемдерін қамтыды. Толық нәтижелер [TESTING.md](TESTING.md) құжатында.
 - Deploy, push және merge жасалмады. Мазмұн құқығы/сапа және толық WCAG/Safari/Firefox аудиті әлі release blocker/қалған жұмыс.
 
 | Талап | Мәртебе | Нақты дәлел / қалған жұмыс |
