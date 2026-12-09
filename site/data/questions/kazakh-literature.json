@@ -6267,6 +6267,752 @@
           "officialSection": "ХХ ғасырдың бірінші жартысындағы әдебиет"
         }
       ]
+    },
+    {
+      "id": "mailin-shuga",
+      "title": "Бейімбет Майлиннің «Шұғаның белгісі»",
+      "questions": [
+        {
+          "id": "kazakh-literature-v9-01",
+          "subjectId": "kazakh-literature",
+          "topicId": "mailin-shuga",
+          "difficulty": "easy",
+          "prompt": "«Шұғаның белгісі» хикаятының авторы кім?",
+          "answers": [
+            "Сәкен Сейфуллин",
+            "Жүсіпбек Аймауытов",
+            "Спандияр Көбеев",
+            "Бейімбет Майлин"
+          ],
+          "correctIndex": 3,
+          "explanation": "Хикаят Бейімбет Майлиннің прозалық туындысы.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Kitap.kz · Б. Майлин, «Шұғаның белгісі»",
+            "url": "https://kitap.kz/books/shuhanyng-belgisi"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Автор және жанр",
+          "learningObjective": "«Шұғаның белгісі» хикаятындағы автор және жанр бойынша мәтіннен дәлел табу",
+          "officialSection": "ХХ ғасырдың бірінші жартысындағы әдебиет",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Хикаят Бейімбет Майлиннің прозалық туындысы."
+          }
+        },
+        {
+          "id": "kazakh-literature-v9-02",
+          "subjectId": "kazakh-literature",
+          "topicId": "mailin-shuga",
+          "difficulty": "easy",
+          "prompt": "Шұғаның әкесі кім?",
+          "answers": [
+            "Айнабай",
+            "Есімбек",
+            "Қасымжан",
+            "Беркімбай"
+          ],
+          "correctIndex": 1,
+          "explanation": "Шұға — Есімбектің қызы. Әкесінің үйінде болған оқиғалар хикаятта бірнеше рет суреттеледі.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Б. Майлин, «Шұғаның белгісі» · II",
+            "url": "https://abai.kz/post/7483"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Кейіпкерлер",
+          "learningObjective": "«Шұғаның белгісі» хикаятындағы кейіпкерлер бойынша мәтіннен дәлел табу",
+          "officialSection": "ХХ ғасырдың бірінші жартысындағы әдебиет",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Шұға — Есімбектің қызы. Әкесінің үйінде болған оқиғалар хикаятта бірнеше рет суреттеледі."
+          }
+        },
+        {
+          "id": "kazakh-literature-v9-03",
+          "subjectId": "kazakh-literature",
+          "topicId": "mailin-shuga",
+          "difficulty": "easy",
+          "prompt": "Әбдірахман білім алған соң қыс айларында немен айналысады?",
+          "answers": [
+            "Бала оқытады",
+            "Жәрмеңкеде мал сатады",
+            "Болыстың хатшысы болады",
+            "Дуанда тілмаш болады"
+          ],
+          "correctIndex": 0,
+          "explanation": "Әбдірахман тілмаш пен песір қызметін қабылдамай, ауылдағы мектепте бала оқытады.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Б. Майлин, «Шұғаның белгісі» · IV",
+            "url": "https://abai.kz/post/7483"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Кейіпкерлер",
+          "learningObjective": "«Шұғаның белгісі» хикаятындағы кейіпкерлер бойынша мәтіннен дәлел табу",
+          "officialSection": "ХХ ғасырдың бірінші жартысындағы әдебиет",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Әбдірахман тілмаш пен песір қызметін қабылдамай, ауылдағы мектепте бала оқытады."
+          }
+        },
+        {
+          "id": "kazakh-literature-v9-04",
+          "subjectId": "kazakh-literature",
+          "topicId": "mailin-shuga",
+          "difficulty": "easy",
+          "prompt": "Жол серіктері ер-тоқымын түзеп, әңгімені жалғастырмай тұрып қай көлдің басында кідіреді?",
+          "answers": [
+            "Алакөл",
+            "Марқакөл",
+            "Қамысақты",
+            "Теңіз"
+          ],
+          "correctIndex": 2,
+          "explanation": "Екі жолшы Қамысақтының басына түсіп, ер-тұрманын реттеген соң қайта жолға шығады.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Б. Майлин, «Шұғаның белгісі» · II",
+            "url": "https://abai.kz/post/7483"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Оқиға орны",
+          "learningObjective": "«Шұғаның белгісі» хикаятындағы оқиға орны бойынша мәтіннен дәлел табу",
+          "officialSection": "ХХ ғасырдың бірінші жартысындағы әдебиет",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Екі жолшы Қамысақтының басына түсіп, ер-тұрманын реттеген соң қайта жолға шығады."
+          }
+        },
+        {
+          "id": "kazakh-literature-v9-05",
+          "subjectId": "kazakh-literature",
+          "topicId": "mailin-shuga",
+          "difficulty": "easy",
+          "prompt": "Әбдірахман Шұғамен оңаша сөйлесуге сол кеште қай ауыл ойыны мүмкіндік береді деп үміттенеді?",
+          "answers": [
+            "Көкпар",
+            "Асық ату",
+            "Қыз қуу",
+            "Алтыбақан"
+          ],
+          "correctIndex": 3,
+          "explanation": "Досы Есімбек ауылының келіндерінен кешке алтыбақан құрылатынын естіп, Әбдірахманға хабарлайды.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Б. Майлин, «Шұғаның белгісі» · V",
+            "url": "https://abai.kz/post/7483"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Оқиға желісі",
+          "learningObjective": "«Шұғаның белгісі» хикаятындағы оқиға желісі бойынша мәтіннен дәлел табу",
+          "officialSection": "ХХ ғасырдың бірінші жартысындағы әдебиет",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Досы Есімбек ауылының келіндерінен кешке алтыбақан құрылатынын естіп, Әбдірахманға хабарлайды."
+          }
+        },
+        {
+          "id": "kazakh-literature-v9-06",
+          "subjectId": "kazakh-literature",
+          "topicId": "mailin-shuga",
+          "difficulty": "easy",
+          "prompt": "Шұғаның жауап хатын етігінің қонышынан алып, Әбдірахманға ұсынған кім?",
+          "answers": [
+            "Базарбай",
+            "Айтбай",
+            "Текей",
+            "Кәрім"
+          ],
+          "correctIndex": 0,
+          "explanation": "Базарбай Шұғаның хатын жұртқа сездірмей жеткізеді.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Б. Майлин, «Шұғаның белгісі» · IX",
+            "url": "https://abai.kz/post/7483"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Кейіпкерлер",
+          "learningObjective": "«Шұғаның белгісі» хикаятындағы кейіпкерлер бойынша мәтіннен дәлел табу",
+          "officialSection": "ХХ ғасырдың бірінші жартысындағы әдебиет",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Базарбай Шұғаның хатын жұртқа сездірмей жеткізеді."
+          }
+        },
+        {
+          "id": "kazakh-literature-v9-07",
+          "subjectId": "kazakh-literature",
+          "topicId": "mailin-shuga",
+          "difficulty": "easy",
+          "prompt": "Оқиға соңында Шұғаның ақтық хатын жол серігіне кім береді?",
+          "answers": [
+            "Шұғаның шешесі",
+            "Күлзипа",
+            "Зәйкүл",
+            "Маржанбике"
+          ],
+          "correctIndex": 2,
+          "explanation": "Шұғаның сырлас жеңгесі Зәйкүл оны ымдап шақырып, ақтық хатты ұсынады.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Б. Майлин, «Шұғаның белгісі» · соңғы бөлім",
+            "url": "https://abai.kz/post/7483"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Кейіпкерлер",
+          "learningObjective": "«Шұғаның белгісі» хикаятындағы кейіпкерлер бойынша мәтіннен дәлел табу",
+          "officialSection": "ХХ ғасырдың бірінші жартысындағы әдебиет",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Шұғаның сырлас жеңгесі Зәйкүл оны ымдап шақырып, ақтық хатты ұсынады."
+          }
+        },
+        {
+          "id": "kazakh-literature-v9-08",
+          "subjectId": "kazakh-literature",
+          "topicId": "mailin-shuga",
+          "difficulty": "easy",
+          "prompt": "Әбдірахман Шұғаның қайтыс болғанын қай кезде біледі?",
+          "answers": [
+            "Алтыбақанға шыққан кеште",
+            "Қаладан ауылға оралған соң",
+            "Мектепте жұмысқа тұрған күні",
+            "Өзін алып кетуге күзетші келгенде"
+          ],
+          "correctIndex": 1,
+          "explanation": "Әбдірахман қаладан оралғанда екеуі ауылға асығады. Ауыл адамдары жеткен соң суық хабарды айтады.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Б. Майлин, «Шұғаның белгісі» · соңғы бөлім",
+            "url": "https://abai.kz/post/7483"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Оқиға желісі",
+          "learningObjective": "«Шұғаның белгісі» хикаятындағы оқиға желісі бойынша мәтіннен дәлел табу",
+          "officialSection": "ХХ ғасырдың бірінші жартысындағы әдебиет",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Әбдірахман қаладан оралғанда екеуі ауылға асығады. Ауыл адамдары жеткен соң суық хабарды айтады."
+          }
+        },
+        {
+          "id": "kazakh-literature-v9-09",
+          "subjectId": "kazakh-literature",
+          "topicId": "mailin-shuga",
+          "difficulty": "easy",
+          "prompt": "Айнабай Әбдірахманды қай қызымен үйлендірмек болады?",
+          "answers": [
+            "Күлзипамен",
+            "Зәйкүлмен",
+            "Маржанбикемен",
+            "Шұғамен"
+          ],
+          "correctIndex": 0,
+          "explanation": "Айнабай Әбдірахманды қызы Күлзипаға лайық көреді. Әбдірахман оған үйленуге ықылас танытпайды.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Б. Майлин, «Шұғаның белгісі» · VIII",
+            "url": "https://abai.kz/post/7483"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Кейіпкерлер",
+          "learningObjective": "«Шұғаның белгісі» хикаятындағы кейіпкерлер бойынша мәтіннен дәлел табу",
+          "officialSection": "ХХ ғасырдың бірінші жартысындағы әдебиет",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Айнабай Әбдірахманды қызы Күлзипаға лайық көреді. Әбдірахман оған үйленуге ықылас танытпайды."
+          }
+        },
+        {
+          "id": "kazakh-literature-v9-10",
+          "subjectId": "kazakh-literature",
+          "topicId": "mailin-shuga",
+          "difficulty": "easy",
+          "prompt": "Хикаяттың басында жолаушылар арасында Шұға туралы әңгіме неден басталады?",
+          "answers": [
+            "Кәрімнің өлеңі көпшілік алдында оқылады",
+            "Есімбек ауылын іздеп жүрген жолаушылар жолдан адасады",
+            "Жолаушы жердегі белгінің не екенін сұрайды",
+            "Зәйкүл жолшыбай ақтық хатты ұсынады"
+          ],
+          "correctIndex": 2,
+          "explanation": "Жолаушы бұрын естімеген белгі туралы сұрап, серігінен оның шығу тарихын айтып беруін өтінеді.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Б. Майлин, «Шұғаның белгісі» · I",
+            "url": "https://abai.kz/post/7483"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Шығарма құрылысы",
+          "learningObjective": "«Шұғаның белгісі» хикаятындағы шығарма құрылысы бойынша мәтіннен дәлел табу",
+          "officialSection": "ХХ ғасырдың бірінші жартысындағы әдебиет",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жолаушы бұрын естімеген белгі туралы сұрап, серігінен оның шығу тарихын айтып беруін өтінеді."
+          }
+        },
+        {
+          "id": "kazakh-literature-v9-11",
+          "subjectId": "kazakh-literature",
+          "topicId": "mailin-shuga",
+          "difficulty": "medium",
+          "prompt": "Есімбек бірнеше құда түсушіге келісім бермей жүреді. Әңгімеші кейін оның қандай себебін естиді?",
+          "answers": [
+            "Есімбек Шұғаны Кәрімге беруге уәде еткен",
+            "Есімбек Қалимен ертеректе құда болуға серттескен",
+            "Шұға өзі елден біржола көшуді ұйғарған",
+            "Әбдірахман алғашқы құда түсушілерді ауылдан қайтарған"
+          ],
+          "correctIndex": 1,
+          "explanation": "Әңгімеші Есімбек пен Қалидың бірінің ұлы мен екіншісінің қызы болса, құда боламыз деп ерте серттескенін кейін білгенін айтады.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Б. Майлин, «Шұғаның белгісі» · II",
+            "url": "https://abai.kz/post/7483"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Себеп пен салдар",
+          "learningObjective": "«Шұғаның белгісі» хикаятындағы себеп пен салдар бойынша мәтіннен дәлел табу",
+          "officialSection": "ХХ ғасырдың бірінші жартысындағы әдебиет",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Әңгімеші Есімбек пен Қалидың бірінің ұлы мен екіншісінің қызы болса, құда боламыз деп ерте серттескенін кейін білгенін айтады."
+          }
+        },
+        {
+          "id": "kazakh-literature-v9-12",
+          "subjectId": "kazakh-literature",
+          "topicId": "mailin-shuga",
+          "difficulty": "medium",
+          "prompt": "Есімбектің Әбдірахманға саудаға байланысты өкпесі неден туған?",
+          "answers": [
+            "Әбдірахман күздегі астықты Есімбекке сатуға тыйым салады",
+            "Әбдірахман киізді өз мектебіне тегін алып кетеді",
+            "Әбдірахман киіздің кемшілігін тауып, базарды жауып тастайды",
+            "Әбдірахман елге киізді астық жиналған соң арзанырақ алуға кеңес береді"
+          ],
+          "correctIndex": 3,
+          "explanation": "Есімбек киізін күзгі астыққа қымбатқа сататын. Әбдірахман жұртқа асықпай алса, арзанырақ түсетінін түсіндіреді.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Б. Майлин, «Шұғаның белгісі» · IV",
+            "url": "https://abai.kz/post/7483"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Кейіпкер әрекетінің себебі",
+          "learningObjective": "«Шұғаның белгісі» хикаятындағы кейіпкер әрекетінің себебі бойынша мәтіннен дәлел табу",
+          "officialSection": "ХХ ғасырдың бірінші жартысындағы әдебиет",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Есімбек киізін күзгі астыққа қымбатқа сататын. Әбдірахман жұртқа асықпай алса, арзанырақ түсетінін түсіндіреді."
+          }
+        },
+        {
+          "id": "kazakh-literature-v9-13",
+          "subjectId": "kazakh-literature",
+          "topicId": "mailin-shuga",
+          "difficulty": "medium",
+          "prompt": "Айнабайдың қай әрекеті екі жастың жеке қарым-қатынасындағы тартысты билік араласатын іске айналдырады?",
+          "answers": [
+            "Әбдірахман жасырын ақша жинады деп арыз түсіруі",
+            "Есімбекке жастардың кездесіп жүргенін айтуы",
+            "Қызына Әбдірахманды лайық көруі",
+            "Әбдірахманның әкесіне шөп беруі"
+          ],
+          "correctIndex": 0,
+          "explanation": "Айнабайдың Есімбекке сөзі отбасы ішіндегі қысымды күшейтеді. Әбдірахман жөніндегі арыздан кейін күзетші келіп, оны алып кетеді.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Б. Майлин, «Шұғаның белгісі» · X–XI",
+            "url": "https://abai.kz/post/7483"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Тартыстың өршуі",
+          "learningObjective": "«Шұғаның белгісі» хикаятындағы тартыстың өршуі бойынша мәтіннен дәлел табу",
+          "officialSection": "ХХ ғасырдың бірінші жартысындағы әдебиет",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Айнабайдың Есімбекке сөзі отбасы ішіндегі қысымды күшейтеді. Әбдірахман жөніндегі арыздан кейін күзетші келіп, оны алып кетеді."
+          }
+        },
+        {
+          "id": "kazakh-literature-v9-14",
+          "subjectId": "kazakh-literature",
+          "topicId": "mailin-shuga",
+          "difficulty": "medium",
+          "prompt": "Айдауға бара жатқанда ауылдан өте берген арбаны әңгімеші неге тежейді?",
+          "answers": [
+            "Құдыққа соғып, шөлін басқысы келеді",
+            "Жолдағы қалың жылқыны есептеп алмақ болады",
+            "Есімбектің келінінен құпия хат күтеді",
+            "Әбдірахман Шұғаны тағы бір көруге үлгерсе дейді"
+          ],
+          "correctIndex": 3,
+          "explanation": "Ол ұзақ айырылысуы мүмкін екенін ойлап, ауылдан тез өтіп кетуге асықпайды.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Б. Майлин, «Шұғаның белгісі» · XII",
+            "url": "https://abai.kz/post/7483"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Кейіпкерді мінездеу",
+          "learningObjective": "«Шұғаның белгісі» хикаятындағы кейіпкерді мінездеу бойынша мәтіннен дәлел табу",
+          "officialSection": "ХХ ғасырдың бірінші жартысындағы әдебиет",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ол ұзақ айырылысуы мүмкін екенін ойлап, ауылдан тез өтіп кетуге асықпайды."
+          }
+        },
+        {
+          "id": "kazakh-literature-v9-15",
+          "subjectId": "kazakh-literature",
+          "topicId": "mailin-shuga",
+          "difficulty": "medium",
+          "prompt": "Әбдірахманды алып кетердің алдында ауылда мал дауысы шығып, құлындар ойнайды. Екі достың оны елемеуін қалай түсінуге болады?",
+          "answers": [
+            "Мал дауысы екі достың көңілін көтеріп, уайымын тарқатады",
+            "Құлындар арбаның ауылға кіруіне кедергі жасайды",
+            "Ауылдың әдеттегі тіршілігі екі достың ішкі алаңын айқындайды",
+            "Ауыл толығымен көшіп, екі дос жалғыз қалады"
+          ],
+          "correctIndex": 2,
+          "explanation": "Әңгімеші күнделікті тіршіліктің дыбысын тізеді, бірақ екі жігіттің ойы Шұға мен алдағы қиындықта екенін көрсетеді.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Б. Майлин, «Шұғаның белгісі» · XI",
+            "url": "https://abai.kz/post/7483"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Пейзаж қызметі",
+          "learningObjective": "«Шұғаның белгісі» хикаятындағы пейзаж қызметі бойынша мәтіннен дәлел табу",
+          "officialSection": "ХХ ғасырдың бірінші жартысындағы әдебиет",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Әңгімеші күнделікті тіршіліктің дыбысын тізеді, бірақ екі жігіттің ойы Шұға мен алдағы қиындықта екенін көрсетеді."
+          }
+        },
+        {
+          "id": "kazakh-literature-v9-16",
+          "subjectId": "kazakh-literature",
+          "topicId": "mailin-shuga",
+          "difficulty": "medium",
+          "prompt": "Қорытынды бөлім ауыл маңындағы обашықты қай оқиғамен байланыстырады?",
+          "answers": [
+            "Әбдірахман қаладан келген күні белгі жалғыз өзі тұрғызған",
+            "Келесі жылы Шұғаның асы берілгенде белгі тұрғызылған",
+            "Қали мен Есімбек алғаш серттескен жерде белгі қойылған",
+            "Қамысақтыға түскен жолшылар жаңа белгі тұрғызған"
+          ],
+          "correctIndex": 1,
+          "explanation": "Мәтін сүйекті ескі қорымға апару мен кейін ас берілген жерге белгі тұрғызуды бөлек оқиғалар ретінде баяндайды.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Б. Майлин, «Шұғаның белгісі» · соңғы бөлім",
+            "url": "https://abai.kz/post/7483"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Белгінің мәні",
+          "learningObjective": "«Шұғаның белгісі» хикаятындағы белгінің мәні бойынша мәтіннен дәлел табу",
+          "officialSection": "ХХ ғасырдың бірінші жартысындағы әдебиет",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Мәтін сүйекті ескі қорымға апару мен кейін ас берілген жерге белгі тұрғызуды бөлек оқиғалар ретінде баяндайды."
+          }
+        },
+        {
+          "id": "kazakh-literature-v9-17",
+          "subjectId": "kazakh-literature",
+          "topicId": "mailin-shuga",
+          "difficulty": "hard",
+          "prompt": "Шығарма басындағы жол үстіндегі сұрақ пен соңындағы обашықтың көрінуі композицияда бірге қандай қызмет атқарады?",
+          "answers": [
+            "Өткен оқиға үзіліп, сапардың қайда аяқталғаны негізгі жұмбақ болып қалады",
+            "Есімбектің көзқарасы екі жолаушының әңгімесін алмастырады",
+            "Бір оқиға екі рет қарама-қарсы шешіммен баяндалады",
+            "Қазіргі сапар өткен оқиғаға жақтау құрып, белгінің мәнін ашады"
+          ],
+          "correctIndex": 3,
+          "explanation": "Белгінің не екені туралы сұрақ естелікті бастайды. Жолшылардың сол белгіні көруі естелікті қазіргі сапарға қайта жалғайды.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Б. Майлин, «Шұғаның белгісі» · I және соңғы бөлім",
+            "url": "https://abai.kz/post/7483"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Жақтаулы баяндау",
+          "learningObjective": "«Шұғаның белгісі» хикаятындағы жақтаулы баяндау бойынша мәтіннен дәлел табу",
+          "officialSection": "ХХ ғасырдың бірінші жартысындағы әдебиет",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Белгінің не екені туралы сұрақ естелікті бастайды. Жолшылардың сол белгіні көруі естелікті қазіргі сапарға қайта жалғайды."
+          }
+        },
+        {
+          "id": "kazakh-literature-v9-18",
+          "subjectId": "kazakh-literature",
+          "topicId": "mailin-shuga",
+          "difficulty": "hard",
+          "prompt": "Шұғаның алғашқы жауабы мен ақтық хатының берілуіндегі айырма қандай?",
+          "answers": [
+            "Алғашқы жауапты Зәйкүл жазады, ақтық хатты Базарбай құрастырады",
+            "Алғашқы хатта Шұға болған оқиғаны толық баяндайды, ақтық хатта жауапты кейінге қалдырады",
+            "Алғашқы қысқа жауап сезімін ашық айтпайды, ақтық өлең хатта өкініші мен қоштасуы айтылады",
+            "Екеуінде де оқиға кейіпкерлерден тыс, бейтарап баяндалады"
+          ],
+          "correctIndex": 2,
+          "explanation": "Алғашқы хатта Шұға әзірге нақты жауап бере алмайтынын жазады. Соңғы хатта орындалмаған сертін еске алып, қоштасады.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Б. Майлин, «Шұғаның белгісі» · IX және соңғы бөлім",
+            "url": "https://abai.kz/post/7483"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Хаттың композициядағы орны",
+          "learningObjective": "«Шұғаның белгісі» хикаятындағы хаттың композициядағы орны бойынша мәтіннен дәлел табу",
+          "officialSection": "ХХ ғасырдың бірінші жартысындағы әдебиет",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Алғашқы хатта Шұға әзірге нақты жауап бере алмайтынын жазады. Соңғы хатта орындалмаған сертін еске алып, қоштасады."
+          }
+        },
+        {
+          "id": "kazakh-literature-v9-19",
+          "subjectId": "kazakh-literature",
+          "topicId": "mailin-shuga",
+          "difficulty": "hard",
+          "prompt": "Әбдірахманның оқу арқылы жетілуі мен Шұғамен қосылуына қарсы әрекеттерді қатар қарастырғанда, қандай қорытынды мәтінге сай?",
+          "answers": [
+            "Әбдірахманның білім алғанын ауыл бірден құптап, екі жасты өзі қосуға тырысады",
+            "Жеке еңбегі Әбдірахманға жол ашады, ал некеге ру мен отбасының қысымы ықпал етеді",
+            "Негізгі қайшылық Әбдірахманның оқу мен мал бағудың бірін таңдауымен аяқталады",
+            "Екі жастың арасын алыстатқан басты себеп екеуінің бір-бірін ұнатпауы болады"
+          ],
+          "correctIndex": 1,
+          "explanation": "Әбдірахман жалданып жүріп білім алып, бала оқытады. Шұғамен араласуына ақсақалдар, отбасы және Айнабайдың әрекеті кедергі болады.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Б. Майлин, «Шұғаның белгісі» · IV, X–XI",
+            "url": "https://abai.kz/post/7483"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Тартыстың қоғамдық сипаты",
+          "learningObjective": "«Шұғаның белгісі» хикаятындағы тартыстың қоғамдық сипаты бойынша мәтіннен дәлел табу",
+          "officialSection": "ХХ ғасырдың бірінші жартысындағы әдебиет",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Әбдірахман жалданып жүріп білім алып, бала оқытады. Шұғамен араласуына ақсақалдар, отбасы және Айнабайдың әрекеті кедергі болады."
+          }
+        },
+        {
+          "id": "kazakh-literature-v9-20",
+          "subjectId": "kazakh-literature",
+          "topicId": "mailin-shuga",
+          "difficulty": "hard",
+          "prompt": "Жолсеріктің Әбдірахманға бейтарап бақылаушыдан гөрі жақын дос болғанын қай қос дәлел айқын көрсетеді?",
+          "answers": [
+            "Алтыбақанға ертіп баруға келіседі, айдауда ауылдан өтерде Шұғаны көрсін деп атты тежейді",
+            "Есімбектің үйіне бірнеше жыл бармайды, Шұғаның хатын ашпай кері береді",
+            "Айнабайдың арызын өзі жазады, күзетшімен бірге Әбдірахманды іздейді",
+            "Ауылға келгенде Әбдірахманды танымайды, хатты Кәрімнен сұрайды"
+          ],
+          "correctIndex": 0,
+          "explanation": "Досы Әбдірахманның тілегін қолдайтын екі бөлек әрекетке барады. Оның естелігі оқиғаға қатысқан адамның көзқарасын береді.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Б. Майлин, «Шұғаның белгісі» · V және XII",
+            "url": "https://abai.kz/post/7483"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Баяндаушының көзқарасы",
+          "learningObjective": "«Шұғаның белгісі» хикаятындағы баяндаушының көзқарасы бойынша мәтіннен дәлел табу",
+          "officialSection": "ХХ ғасырдың бірінші жартысындағы әдебиет",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Досы Әбдірахманның тілегін қолдайтын екі бөлек әрекетке барады. Оның естелігі оқиғаға қатысқан адамның көзқарасын береді."
+          }
+        }
+      ]
     }
   ]
 }

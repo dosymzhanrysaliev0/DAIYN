@@ -1920,7 +1920,7 @@
       "name": "Қазақ әдебиеті",
       "icon": "Ә",
       "mandatory": false,
-      "questionCount": 163,
+      "questionCount": 183,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakh-literature.json",
       "topics": [
@@ -2043,6 +2043,11 @@
           "id": "variant-eight-section-5",
           "title": "Ахмет Байтұрсынұлының екі туындысы",
           "questionCount": 20
+        },
+        {
+          "id": "mailin-shuga",
+          "title": "Бейімбет Майлиннің «Шұғаның белгісі»",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -2064,7 +2069,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 163
+      "availableQuestionCount": 183
     },
     {
       "id": "russian-language",
