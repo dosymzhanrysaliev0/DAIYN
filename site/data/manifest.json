@@ -1059,7 +1059,7 @@
       "name": "Биология",
       "icon": "◉",
       "mandatory": false,
-      "questionCount": 163,
+      "questionCount": 183,
       "approvedQuestionCount": 0,
       "file": "./questions/biology.json",
       "topics": [
@@ -1127,6 +1127,11 @@
           "id": "variant-eight-section-1",
           "title": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
           "questionCount": 20
+        },
+        {
+          "id": "variant-nine-flowering-plants",
+          "title": "Гүлді өсімдіктердің көбеюі және дамуы",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -1148,7 +1153,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 163
+      "availableQuestionCount": 183
     },
     {
       "id": "chemistry",

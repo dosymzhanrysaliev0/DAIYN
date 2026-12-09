@@ -6081,6 +6081,752 @@
           "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
         }
       ]
+    },
+    {
+      "id": "variant-nine-flowering-plants",
+      "title": "Гүлді өсімдіктердің көбеюі және дамуы",
+      "questions": [
+        {
+          "id": "biology-v9-01",
+          "subjectId": "biology",
+          "topicId": "variant-nine-flowering-plants",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Гүлдегі тозаң түйіршіктері аталықтың қай бөлігінде түзіледі?",
+          "answers": [
+            "Тозаңқапта",
+            "Аталық жіпшесінде",
+            "Аналық аузында",
+            "Гүлтабанында"
+          ],
+          "correctIndex": 0,
+          "explanation": "Аталықтың тозаңқабындағы тозаң ұяларында микроспоралар түзіліп, олар тозаң түйіршіктеріне дамиды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Biology 2e · § 32.1. Көбею мүшелерінің құрылысы және гаметалардың дамуы",
+            "url": "https://openstax.org/books/biology-2e/pages/32-1-reproductive-development-and-structure"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Аталықтың тозаңқабындағы тозаң ұяларында микроспоралар түзіліп, олар тозаң түйіршіктеріне дамиды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Тозаң түзілетін мүше",
+          "learningObjective": "Гүлді өсімдіктердегі «Тозаң түзілетін мүше» тақырыбын құрылымы мен қызметіне сүйеніп түсіндіру.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v9-02",
+          "subjectId": "biology",
+          "topicId": "variant-nine-flowering-plants",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Гүлдің қай бөлігі тозаңды алдымен қабылдайды?",
+          "answers": [
+            "Аналық жатынының түбі",
+            "Тұқым қабығы",
+            "Күлте жапырақшасы",
+            "Аналық аузы"
+          ],
+          "correctIndex": 3,
+          "explanation": "Тозаң аналық аузына түседі. Үйлесімді тозаң сол жерде өніп, түтік өсіре алады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Biology 2e · § 32.1. Көбею мүшелерінің құрылысы және гаметалардың дамуы",
+            "url": "https://openstax.org/books/biology-2e/pages/32-1-reproductive-development-and-structure"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тозаң аналық аузына түседі. Үйлесімді тозаң сол жерде өніп, түтік өсіре алады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Тозаңды қабылдайтын бөлік",
+          "learningObjective": "Гүлді өсімдіктердегі «Тозаңды қабылдайтын бөлік» тақырыбын құрылымы мен қызметіне сүйеніп түсіндіру.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v9-03",
+          "subjectId": "biology",
+          "topicId": "variant-nine-flowering-plants",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тозаңдану кезінде ең алдымен қандай тасымал жүреді?",
+          "answers": [
+            "Жұмыртқа жасушасы аналық аузынан тозаңқапқа өтеді.",
+            "Тозаң тозаңқаптан аналық аузына өтеді.",
+            "Ұрық тұқымбүрінен күлте жапырақшасына өтеді.",
+            "Эндосперм жатыннан тозаңқапқа өтеді."
+          ],
+          "correctIndex": 1,
+          "explanation": "Тозаңның аналық аузына жеткізілуі тозаңдану деп аталады. Аталық және аналық жыныс жасушаларының қосылуы одан кейін жүреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Biology 2e · § 32.2. Тозаңдану, қосарлы ұрықтану және тұқымның өнуі",
+            "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тозаңның аналық аузына жеткізілуі тозаңдану деп аталады. Аталық және аналық жыныс жасушаларының қосылуы одан кейін жүреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Тозаңдану ұғымы",
+          "learningObjective": "Гүлді өсімдіктердегі «Тозаңдану ұғымы» тақырыбын құрылымы мен қызметіне сүйеніп түсіндіру.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v9-04",
+          "subjectId": "biology",
+          "topicId": "variant-nine-flowering-plants",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір гүлдің тозаңы сол гүлдің аналық аузына түсті. Бұл тозаңданудың қай түрі?",
+          "answers": [
+            "Айқас тозаңдану",
+            "Қосарлы ұрықтану",
+            "Өздігінен тозаңдану",
+            "Вегетативті көбею"
+          ],
+          "correctIndex": 2,
+          "explanation": "Тозаң мен оны қабылдайтын аналық аузы бір гүлге тиесілі, сондықтан бұл өздігінен тозаңдануға жатады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Biology 2e · § 32.2. Тозаңдану, қосарлы ұрықтану және тұқымның өнуі",
+            "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тозаң мен оны қабылдайтын аналық аузы бір гүлге тиесілі, сондықтан бұл өздігінен тозаңдануға жатады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Өздігінен тозаңдану",
+          "learningObjective": "Гүлді өсімдіктердегі «Өздігінен тозаңдану» тақырыбын құрылымы мен қызметіне сүйеніп түсіндіру.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v9-05",
+          "subjectId": "biology",
+          "topicId": "variant-nine-flowering-plants",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тозаң түтігі аналық аузынан жатынға қарай аналықтың қай бөлігі арқылы өседі?",
+          "answers": [
+            "Аталық жіпшесі арқылы",
+            "Аналық мойны арқылы",
+            "Тостағанша жапырақша арқылы",
+            "Гүлсағақ арқылы"
+          ],
+          "correctIndex": 1,
+          "explanation": "Тозаң түтігі аналық аузына түскен тозаңнан өсіп, аналық мойны арқылы жатындағы тұқымбүріне қарай бағытталады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Biology 2e · § 32.2. Тозаңдану, қосарлы ұрықтану және тұқымның өнуі",
+            "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тозаң түтігі аналық аузына түскен тозаңнан өсіп, аналық мойны арқылы жатындағы тұқымбүріне қарай бағытталады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Тозаң түтігінің жолы",
+          "learningObjective": "Гүлді өсімдіктердегі «Тозаң түтігінің жолы» тақырыбын құрылымы мен қызметіне сүйеніп түсіндіру.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v9-06",
+          "subjectId": "biology",
+          "topicId": "variant-nine-flowering-plants",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қосарлы ұрықтануда зигота қай жасушалардың қосылуынан түзіледі?",
+          "answers": [
+            "Бір спермий мен жұмыртқа жасушасының",
+            "Екі спермийдің",
+            "Екі полярлық ядроның ғана",
+            "Бір спермий мен орталық жасушаның"
+          ],
+          "correctIndex": 0,
+          "explanation": "Бір спермий жұмыртқа жасушасымен қосылып, зигота түзеді. Екінші спермий орталық жасушамен қосылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Biology 2e · § 32.2. Тозаңдану, қосарлы ұрықтану және тұқымның өнуі",
+            "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бір спермий жұмыртқа жасушасымен қосылып, зигота түзеді. Екінші спермий орталық жасушамен қосылады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Зиготаның түзілуі",
+          "learningObjective": "Гүлді өсімдіктердегі «Зиготаның түзілуі» тақырыбын құрылымы мен қызметіне сүйеніп түсіндіру.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v9-07",
+          "subjectId": "biology",
+          "topicId": "variant-nine-flowering-plants",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ұрықтанудан кейін гүлдің қай құрылымынан тұқым дамиды?",
+          "answers": [
+            "Аналық аузынан",
+            "Тозаңқаптан",
+            "Тұқымбүрінен",
+            "Күлте жапырақшасынан"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ұрықтанған тұқымбүрі тұқымға айналады. Жатын ұлпалары әдетте жеміс түзуге қатысады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Biology 2e · § 32.2. Тозаңдану, қосарлы ұрықтану және тұқымның өнуі",
+            "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ұрықтанған тұқымбүрі тұқымға айналады. Жатын ұлпалары әдетте жеміс түзуге қатысады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Тұқымның бастамасы",
+          "learningObjective": "Гүлді өсімдіктердегі «Тұқымның бастамасы» тақырыбын құрылымы мен қызметіне сүйеніп түсіндіру.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v9-08",
+          "subjectId": "biology",
+          "topicId": "variant-nine-flowering-plants",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Гүлді өсімдікте жеміс қабырғасы әдетте гүлдің қай бөлігінен түзіледі?",
+          "answers": [
+            "Тұқымбүрінің ұрық қалтасынан",
+            "Аналық аузынан",
+            "Аталық жіпшесінен",
+            "Аналық жатынының қабырғасынан"
+          ],
+          "correctIndex": 3,
+          "explanation": "Жатын қабырғасы жеміс жетілгенде жеміс қабырғасын, яғни перикарпийді түзеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Biology 2e · § 32.2. Тозаңдану, қосарлы ұрықтану және тұқымның өнуі",
+            "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жатын қабырғасы жеміс жетілгенде жеміс қабырғасын, яғни перикарпийді түзеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Жеміс қабырғасының бастамасы",
+          "learningObjective": "Гүлді өсімдіктердегі «Жеміс қабырғасының бастамасы» тақырыбын құрылымы мен қызметіне сүйеніп түсіндіру.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v9-09",
+          "subjectId": "biology",
+          "topicId": "variant-nine-flowering-plants",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Дамып келе жатқан көптеген гүлді өсімдіктердің тұқымында эндосперм қандай қызмет атқарады?",
+          "answers": [
+            "Тозаңды басқа өсімдікке тасымалдайды.",
+            "Тозаңқапты жарып ашады.",
+            "Ұрықты қоректік заттармен қамтамасыз етеді.",
+            "Гүлдің аналық аузын түзеді."
+          ],
+          "correctIndex": 2,
+          "explanation": "Эндосперм — ұрықты қоректендіретін ұлпа. Кей өсімдіктерде қор кейін тұқымжарнақтарға ауысады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Biology 2e · § 32.2. Тозаңдану, қосарлы ұрықтану және тұқымның өнуі",
+            "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Эндосперм — ұрықты қоректендіретін ұлпа. Кей өсімдіктерде қор кейін тұқымжарнақтарға ауысады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Эндоспермнің қызметі",
+          "learningObjective": "Гүлді өсімдіктердегі «Эндоспермнің қызметі» тақырыбын құрылымы мен қызметіне сүйеніп түсіндіру.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v9-10",
+          "subjectId": "biology",
+          "topicId": "variant-nine-flowering-plants",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тұқымға тыныштық күйі қандай мүмкіндік береді?",
+          "answers": [
+            "Тозаң түйіршігін тозаңқапта түзуге.",
+            "Қолайсыз кезеңнен тіршілік қабілетін сақтап өтуге.",
+            "Ұрықтанусыз бірден жеміс беруге.",
+            "Қордағы затты бірден толық жұмсауға."
+          ],
+          "correctIndex": 1,
+          "explanation": "Тыныштық кезінде тұқымның зат алмасуы өте төмендейді. Қолайлы жағдай немесе қажетті сигнал келгенде ол өне алады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Biology 2e · § 32.2. Тозаңдану, қосарлы ұрықтану және тұқымның өнуі",
+            "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тыныштық кезінде тұқымның зат алмасуы өте төмендейді. Қолайлы жағдай немесе қажетті сигнал келгенде ол өне алады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Тұқымның тыныштық күйі",
+          "learningObjective": "Гүлді өсімдіктердегі «Тұқымның тыныштық күйі» тақырыбын құрылымы мен қызметіне сүйеніп түсіндіру.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v9-11",
+          "subjectId": "biology",
+          "topicId": "variant-nine-flowering-plants",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Диплоидты микроспораның аналық жасушасы мейоздан өткенде тікелей қандай нәтиже шығады?",
+          "answers": [
+            "Екі диплоидты жасуша",
+            "Төрт диплоидты тозаң түтігі",
+            "Бір гаплоидты спермий",
+            "Төрт гаплоидты микроспора"
+          ],
+          "correctIndex": 3,
+          "explanation": "Бір диплоидты аналық жасушаның мейозы төрт гаплоидты микроспора түзеді. Олар кейін митоз арқылы дами алады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Biology 2e · § 32.1. Көбею мүшелерінің құрылысы және гаметалардың дамуы",
+            "url": "https://openstax.org/books/biology-2e/pages/32-1-reproductive-development-and-structure"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бір диплоидты аналық жасушаның мейозы төрт гаплоидты микроспора түзеді. Олар кейін митоз арқылы дами алады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Микроспора және мейоз",
+          "learningObjective": "Гүлді өсімдіктердегі «Микроспора және мейоз» тақырыбын құрылымы мен қызметіне сүйеніп түсіндіру.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v9-12",
+          "subjectId": "biology",
+          "topicId": "variant-nine-flowering-plants",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Гүлді өсімдік тозаңының гаплоидты генеративті жасушасы митоздан өткеннен кейін не түзіледі?",
+          "answers": [
+            "Екі гаплоидты спермий",
+            "Екі диплоидты спермий",
+            "Төрт гаплоидты микроспора",
+            "Бір диплоидты зигота"
+          ],
+          "correctIndex": 0,
+          "explanation": "Митоз хромосома жиынтығын өзгертпейді. Генеративті жасушадан екі гаплоидты спермий түзіледі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Biology 2e · § 32.1. Көбею мүшелерінің құрылысы және гаметалардың дамуы",
+            "url": "https://openstax.org/books/biology-2e/pages/32-1-reproductive-development-and-structure"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Митоз хромосома жиынтығын өзгертпейді. Генеративті жасушадан екі гаплоидты спермий түзіледі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Генеративті жасушаның бөлінуі",
+          "learningObjective": "Гүлді өсімдіктердегі «Генеративті жасушаның бөлінуі» тақырыбын құрылымы мен қызметіне сүйеніп түсіндіру.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v9-13",
+          "subjectId": "biology",
+          "topicId": "variant-nine-flowering-plants",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Желмен тозаңданатын гүл үшін қай белгі үйлесімді?",
+          "answers": [
+            "Жеңіл тозаңның көп түзілуі және тозаңды ұстайтын қауырсын тәрізді аналық аузы.",
+            "Ауыр жабысқақ тозаңның аз түзілуі және түнде көп шірне бөлінуі.",
+            "Тозаңқаптың гүл ашылмай тұрып өмір бойы жабық қалуы.",
+            "Тозаңның жер асты сабағы арқылы ғана көшуі."
+          ],
+          "correctIndex": 0,
+          "explanation": "Жел жеңіл әрі көп тозаң тарата алады. Үлкен немесе қауырсын тәрізді аналық аузы ауадағы тозаңды ұстайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Biology 2e · § 32.2. Тозаңдану, қосарлы ұрықтану және тұқымның өнуі",
+            "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жел жеңіл әрі көп тозаң тарата алады. Үлкен немесе қауырсын тәрізді аналық аузы ауадағы тозаңды ұстайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Желмен тозаңдануға бейімделу",
+          "learningObjective": "Гүлді өсімдіктердегі «Желмен тозаңдануға бейімделу» тақырыбын құрылымы мен қызметіне сүйеніп түсіндіру.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v9-14",
+          "subjectId": "biology",
+          "topicId": "variant-nine-flowering-plants",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Гүлді өсімдіктің сомалық жасушаларында 2n = 18. Екі гаплоидты полярлық ядро мен бір гаплоидты спермий қосылса, эндоспермнің бастапқы ядросында неше хромосома болады?",
+          "answers": [
+            "18",
+            "9",
+            "27",
+            "36"
+          ],
+          "correctIndex": 2,
+          "explanation": "Гаплоидты жиынтық n = 9. Үш гаплоидты ядро қосылғанда 3n = 27 хромосома болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Biology 2e · § 32.2. Тозаңдану, қосарлы ұрықтану және тұқымның өнуі",
+            "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Гаплоидты жиынтық n = 9. Үш гаплоидты ядро қосылғанда 3n = 27 хромосома болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Қалыпты эндоспермнің хромосома саны",
+          "learningObjective": "Гүлді өсімдіктердегі «Қалыпты эндоспермнің хромосома саны» тақырыбын құрылымы мен қызметіне сүйеніп түсіндіру.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v9-15",
+          "subjectId": "biology",
+          "topicId": "variant-nine-flowering-plants",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тозаң аналық аузына түсті. Кейін тозаң түтігі жатынға жетпей өсуін тоқтатты. Осы тозаңға қатысты қай тұжырым дұрыс?",
+          "answers": [
+            "Тозаңдану болған жоқ, бірақ ұрықтану аяқталды.",
+            "Тозаңдану болды, бірақ ұрықтану болған жоқ.",
+            "Тозаңдану да, қосарлы ұрықтану да аяқталды.",
+            "Бұл жағдайда тұқымбүрі тозаңқапқа айналады."
+          ],
+          "correctIndex": 1,
+          "explanation": "Тозаң аналық аузына түскенде тозаңдану болды. Түтік тұқымбүріне жетпегендіктен спермийлер ұрық қалтасына жете алмады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Biology 2e · § 32.2. Тозаңдану, қосарлы ұрықтану және тұқымның өнуі",
+            "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тозаң аналық аузына түскенде тозаңдану болды. Түтік тұқымбүріне жетпегендіктен спермийлер ұрық қалтасына жете алмады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Тозаңдану мен ұрықтануды ажырату",
+          "learningObjective": "Гүлді өсімдіктердегі «Тозаңдану мен ұрықтануды ажырату» тақырыбын құрылымы мен қызметіне сүйеніп түсіндіру.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v9-16",
+          "subjectId": "biology",
+          "topicId": "variant-nine-flowering-plants",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Асбұршақ тұқымы жетілгенде эндосперм қорындағы қоректік заттар негізінен қай құрылымда жиналады?",
+          "answers": [
+            "Тұқым қабығының сыртында",
+            "Тозаң түтігінде",
+            "Жемістің сабағында",
+            "Тұқымжарнақтарда"
+          ],
+          "correctIndex": 3,
+          "explanation": "Бұршақ тұқымдасының мұндай тұқымдарында эндоспермнің қоры жетілу барысында тұқымжарнақтарға ауысады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Biology 2e · § 32.2. Тозаңдану, қосарлы ұрықтану және тұқымның өнуі",
+            "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бұршақ тұқымдасының мұндай тұқымдарында эндоспермнің қоры жетілу барысында тұқымжарнақтарға ауысады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Тұқым қорының орналасуы",
+          "learningObjective": "Гүлді өсімдіктердегі «Тұқым қорының орналасуы» тақырыбын құрылымы мен қызметіне сүйеніп түсіндіру.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v9-17",
+          "subjectId": "biology",
+          "topicId": "variant-nine-flowering-plants",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Өсімдікке 2n = 16 тән. Қалыпты қосарлы ұрықтанудан кейін тұқымдағы ұрық, эндосперм және аналық өсімдіктің тұқымбүрі жабындарынан дамыған тұқым қабығының хромосома сандары ретімен қандай?",
+          "answers": [
+            "8, 24, 8",
+            "16, 16, 24",
+            "24, 16, 16",
+            "16, 24, 16"
+          ],
+          "correctIndex": 3,
+          "explanation": "Ұрық екі гаплоидты жасушаның қосылуынан түзіліп, 16 хромосома алады. Эндосперм үш гаплоидты жиынтықтан 24 хромосома алады. Тұқым қабығы аналық өсімдіктің диплоидты ұлпасынан дамиды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Biology 2e · § 32.2. Тозаңдану, қосарлы ұрықтану және тұқымның өнуі",
+            "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ұрық екі гаплоидты жасушаның қосылуынан түзіліп, 16 хромосома алады. Эндосперм үш гаплоидты жиынтықтан 24 хромосома алады. Тұқым қабығы аналық өсімдіктің диплоидты ұлпасынан дамиды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Тұқым ұлпаларының шығу тегі",
+          "learningObjective": "Гүлді өсімдіктердегі «Тұқым ұлпаларының шығу тегі» тақырыбын құрылымы мен қызметіне сүйеніп түсіндіру.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v9-18",
+          "subjectId": "biology",
+          "topicId": "variant-nine-flowering-plants",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тозаң түзген өсімдіктің барлық спермийінде аналық өсімдікте жоқ ядролық ДНҚ белгісі бар. Қалыпты қосарлы ұрықтанудан кейін жаңа тұқымның қай бөліктерінде осы аталық белгі болады?",
+          "answers": [
+            "Тек тұқым қабығында",
+            "Ұрық пен эндоспермде",
+            "Тек ұрықта",
+            "Эндосперм мен тұқым қабығында"
+          ],
+          "correctIndex": 1,
+          "explanation": "Бір спермий ұрықтың, екіншісі эндоспермнің түзілуіне қатысады. Тұқым қабығы аналық өсімдіктің жабын ұлпасынан дамиды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Biology 2e · § 32.2. Тозаңдану, қосарлы ұрықтану және тұқымның өнуі",
+            "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бір спермий ұрықтың, екіншісі эндоспермнің түзілуіне қатысады. Тұқым қабығы аналық өсімдіктің жабын ұлпасынан дамиды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Аталық геномының үлесі",
+          "learningObjective": "Гүлді өсімдіктердегі «Аталық геномының үлесі» тақырыбын құрылымы мен қызметіне сүйеніп түсіндіру.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v9-19",
+          "subjectId": "biology",
+          "topicId": "variant-nine-flowering-plants",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тұқымы құрғақта өнбеген өсімдікте ылғалдың ықпалын тексергісі келеді. Бір партия тұқым пайдаланылады. Қай тәжірибе бұл болжамды ең тікелей тексереді?",
+          "answers": [
+            "Бір топты жылы әрі ылғалды, екіншісін салқын әрі құрғақ жерде ұстау.",
+            "Ылғалды топқа бір түрді, құрғақ топқа басқа түрді салу.",
+            "Температурасы, жарығы және оттегіге қолжетімділігі бірдей екі топта тек ылғалды өзгерту.",
+            "Барлық тұқымды ылғалдап, тек өнгендердің ұзындығын салыстыру."
+          ],
+          "correctIndex": 2,
+          "explanation": "Ылғалдың үлесін бөлек білу үшін температура, жарық, аэрация және тұқым қоры бірдей болуы қажет. Топтар тек ылғалы бойынша ерекшеленеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Biology 2e · § 32.2. Тозаңдану, қосарлы ұрықтану және тұқымның өнуі",
+            "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ылғалдың үлесін бөлек білу үшін температура, жарық, аэрация және тұқым қоры бірдей болуы қажет. Топтар тек ылғалы бойынша ерекшеленеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Өнуге қажетті шартты бөлек тексеру",
+          "learningObjective": "Гүлді өсімдіктердегі «Өнуге қажетті шартты бөлек тексеру» тақырыбын құрылымы мен қызметіне сүйеніп түсіндіру.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v9-20",
+          "subjectId": "biology",
+          "topicId": "variant-nine-flowering-plants",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір партиядан кездейсоқ бөлінген екі топтың әрқайсысында 100 тұқым бар. Бірінші топтағы 12 тұқым өнді. Екінші топта тұқым қабығын ұрықты зақымдамай жұқартқанда 78-і өнді. Қалған жағдайлар бірдей. Қандай қорытынды орынды?",
+          "answers": [
+            "Көп тұқым тірі болған, ал қабықтың қасиеті олардың өнуін тежеуі мүмкін.",
+            "Бірінші топтағы 88 тұқымның бәрі өлгені дәлелденді.",
+            "Өну айырмасы тек жарық деңгейі өзгергеннен болды.",
+            "Қабықты жұқартпай тұқымдардың бәрі бірдей жылдам өнеді."
+          ],
+          "correctIndex": 0,
+          "explanation": "Жұқартылған топтың өнуі артты. Осыдан белгілі тұқымдардың тіршілікке қабілетті болғаны және қабық өнуге кедергі келтіруі мүмкін екені көрінеді. Барлық өнбеген тұқымның жай-күйі жеке тексерілмеген.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, Biology 2e · § 32.2. Тозаңдану, қосарлы ұрықтану және тұқымның өнуі",
+            "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жұқартылған топтың өнуі артты. Осыдан белгілі тұқымдардың тіршілікке қабілетті болғаны және қабық өнуге кедергі келтіруі мүмкін екені көрінеді. Барлық өнбеген тұқымның жай-күйі жеке тексерілмеген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Өну мен тыныштықты ажырату",
+          "learningObjective": "Гүлді өсімдіктердегі «Өну мен тыныштықты ажырату» тақырыбын құрылымы мен қызметіне сүйеніп түсіндіру.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        }
+      ]
     }
   ]
 }
