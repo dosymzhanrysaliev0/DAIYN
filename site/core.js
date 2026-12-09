@@ -297,6 +297,13 @@ export function prepareSubjectQuestions(subject, bank, plan, random = Math.rando
 
 export const MAX_PRACTICE_VARIANT = 10;
 
+export function resolvePracticeMode(manifest) {
+  const buildMode = manifest?.buildMode;
+  if (buildMode === "source-preview" || buildMode === "private-preview") return "development";
+  if (manifest?.privatePreview === true) return "development";
+  return "public";
+}
+
 const APPROVED_PRACTICE_STATUSES = new Set(["approved"]);
 const LOCAL_PRACTICE_STATUSES = new Set(["approved", "source-verified"]);
 

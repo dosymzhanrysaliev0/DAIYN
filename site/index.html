@@ -16,7 +16,7 @@
   <title>Дайын — тегін ҰБТ дайындығы</title>
   <script src="./theme.js?v=1"></script>
   <link rel="stylesheet" href="./styles.css?v=7">
-  <script type="module" src="./app.js?v=15"></script>
+  <script type="module" src="./app.js?v=16"></script>
 </head>
 <body>
   <div class="app-shell">
@@ -27,17 +27,17 @@
       </a>
       <div class="topbar-center"><span class="free-pill"><i></i> ӘРҚАШАН ТЕГІН</span><span class="topbar-note">Төлемсіз. Тіркелусіз. Өз қарқыныңмен.</span></div>
       <button class="theme-button" type="button" data-theme-toggle aria-label="Қараңғы режимді қосу"><span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Қараңғы режим</span></button>
-      <button class="profile-button" data-view="progress" aria-label="Менің нәтижем"><span class="avatar">С</span><span class="profile-copy"><strong>Оқушы</strong><small>Менің оқуым</small></span><span class="profile-chevron">⌄</span></button>
+      <button class="profile-button" type="button" data-view="progress" aria-label="Менің нәтижем"><span class="avatar">С</span><span class="profile-copy"><strong>Оқушы</strong><small>Менің оқуым</small></span><span class="profile-chevron">⌄</span></button>
     </header>
 
     <div class="page-layout">
       <aside class="sidebar" aria-label="Негізгі мәзір">
         <div class="sidebar-label">ОҚУ АЙМАҒЫ</div>
-        <button class="side-link active" data-view="home"><span class="nav-icon">⌂</span>Басты бет</button>
-        <button class="side-link" data-view="tests"><span class="nav-icon">▤</span>Тест тапсыру</button>
-        <button class="side-link" data-view="library"><span class="nav-icon">▣</span>Кітапхана</button>
-        <button class="side-link" data-view="schedule"><span class="nav-icon">▦</span>Оқу кестесі</button>
-        <button class="side-link" data-view="progress"><span class="nav-icon">⌁</span>Нәтижелер</button>
+        <button class="side-link active" type="button" data-view="home"><span class="nav-icon">⌂</span>Басты бет</button>
+        <button class="side-link" type="button" data-view="tests"><span class="nav-icon">▤</span>Тест тапсыру</button>
+        <button class="side-link" type="button" data-view="library"><span class="nav-icon">▣</span>Кітапхана</button>
+        <button class="side-link" type="button" data-view="schedule"><span class="nav-icon">▦</span>Оқу кестесі</button>
+        <button class="side-link" type="button" data-view="progress"><span class="nav-icon">⌁</span>Нәтижелер</button>
         <div class="sidebar-bottom">
           <div class="sidebar-help-icon">✦</div>
           <strong>Аз-аздан. Күн сайын.</strong>
@@ -45,7 +45,7 @@
           <div class="help-progress"><i></i></div>
           <small>Бүгінгі мақсатың · <b id="today-progress-label">0 / 30 мин</b></small>
         </div>
-        <a class="official-link" href="https://testcenter.kz/?page_id=23360" target="_blank" rel="noreferrer">Ресми ҰБТ ақпараты <span>ҰТО</span></a>
+        <a class="official-link" href="https://testcenter.kz/?page_id=23360" target="_blank" rel="noopener noreferrer">Ресми ҰБТ ақпараты <span>ҰТО</span></a>
         <a class="official-link" href="./subjects/index.html">Пәндер мен бөлімдер</a>
         <a class="official-link privacy-link" href="./privacy.html">Құпиялық туралы</a>
       </aside>
@@ -60,11 +60,11 @@
       </main>
     </div>
     <nav class="mobile-nav" aria-label="Төменгі мәзір">
-      <button class="active" data-view="home"><span>⌂</span>Басты</button>
-      <button data-view="tests"><span>▤</span>Тест</button>
-      <button data-view="library"><span>▣</span>Кітапхана</button>
-      <button data-view="schedule"><span>▦</span>Кесте</button>
-      <button data-view="progress"><span>⌁</span>Нәтиже</button>
+      <button class="active" type="button" data-view="home"><span>⌂</span>Басты</button>
+      <button type="button" data-view="tests"><span>▤</span>Тест</button>
+      <button type="button" data-view="library"><span>▣</span>Кітапхана</button>
+      <button type="button" data-view="schedule"><span>▦</span>Кесте</button>
+      <button type="button" data-view="progress"><span>⌁</span>Нәтиже</button>
     </nav>
     <div id="toast" class="toast" role="status" aria-live="polite"></div>
     <div class="site-attribution">Дайын · оқу демосы · <a href="./privacy.html">Құпиялық</a></div>

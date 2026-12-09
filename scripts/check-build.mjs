@@ -37,6 +37,27 @@ for (const [file, canonical, expectedType] of pages) {
 for (const subject of manifest.subjects) {
   const html = await read(`subjects/${subject.id}/index.html`);
   if (!html.includes("official-section") && !html.includes("guide-sections")) errors.push(`${subject.id}: official subject sections were not rendered.`);
+  const bankPath = path.join(dist, "data", subject.file);
+  let builtBank;
+  try { builtBank = await readFile(bankPath, "utf8"); }
+  catch (error) {
+    if (error.code !== "ENOENT") throw error;
+    builtBank = null;
+  }
+  if (!subject.approvedQuestionCount) {
+    if (builtBank !== null) errors.push(`${subject.id}: public build exposes a question bank with no approved questions.`);
+    continue;
+  }
+  if (builtBank === null) {
+    errors.push(`${subject.id}: approved question bank is missing from the public build.`);
+    continue;
+  }
+  const questions = JSON.parse(builtBank).topics.flatMap((topic) => topic.questions);
+  const sourceBank = JSON.parse(await readFile(path.join(root, "site", "data", subject.file), "utf8"));
+  const approvedIds = sourceBank.topics.flatMap((topic) => topic.questions).filter((question) => question.reviewStatus === "approved").map((question) => question.id).sort();
+  const builtIds = questions.map((question) => question.id).sort();
+  if (questions.some((question) => question.reviewStatus !== "approved")) errors.push(`${subject.id}: public question JSON contains an unapproved question.`);
+  if (JSON.stringify(builtIds) !== JSON.stringify(approvedIds)) errors.push(`${subject.id}: public question JSON does not match the approved source records.`);
 }
 const guideCss = await stat(path.join(dist, "subject-guide.css")).catch(() => null);
 if (!guideCss?.isFile()) errors.push("Subject guide stylesheet is missing from the build.");

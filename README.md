@@ -4,10 +4,10 @@
 
 ## Қазір бар
 
-- Жергілікті режим мен жабық Preview-де 16 пәннің әрқайсында 20 сұрақтан 5 нұсқа бар. Оқу сауаттылығы, математика, физика, информатика және география бойынша алтыншы нұсқа да дайын. Барлығы 85 нұсқа.
-- 15 сұрақтық комбо демо: үш міндетті пән мен таңдалған профильдік жұптан 3 сұрақтан; әр пәннен 3 сұрақтық жеке демо. Демо бағасы ресми ҰБТ балын көрсетпейді.
+- Source Preview және loopback Private Preview-де 150 дайын checked нұсқа бар: алты пәнде 10 нұсқа, он пәнде 9 нұсқа. Әр нұсқа 20 бірегей сұрақтан тұрады. Public build тек approved сұрақтарды жинайды; қазір мақұлданғаны 0 болғандықтан, public артефактта сұрақ банкінің JSON файлдары жоқ.
+- Preview режимінде 15 сұрақтық комбо демо бар: үш міндетті пән мен таңдалған профильдік жұптан 3 сұрақтан. Public build комбо мен жеке практиканы тек қажетті approved сұрақтар болғанда ашады. Демо бағасы ресми ҰБТ балын көрсетпейді.
 - Жауаптарды ауыстыру, белгілеу, тазалау және пәндер арасында тест уақытын тоқтатпай ауысу.
-- Аяқталмаған тест, нәтижелер, жоспар және прогресс осы браузердің IndexedDB жадында сақталады.
+- Аяқталмаған тест, нәтижелер, жоспар және прогресс осы браузердің IndexedDB жадында сақталады; localStorage тек сақтық көшірме/fallback ретінде қолданылады.
 - Сақталған прогресті экспорттау, импорттау және осы құрылғыдан тазалау.
 - Кітапхана, қайталау кестелері, ресми ҰТО сілтемелері, пәндердің 2026 ресми бөлім беттері, 404 және құпиялық беті.
 - Қате сұрақ туралы жеке дерексіз хабарлама: жазба құрылғыда қалады және иесіне жіберуге дайын мәтін көшіріледі; автоматты жеткізу жоқ.
@@ -29,9 +29,9 @@ npm run coverage  # refresh docs/SUBJECT_COVERAGE.md from current bank/specs
 npm run build     # static output in dist/; local canonical URL by default
 npm run check:build # canonical links, sitemap, robots and structured data
 npm run preview   # serve dist/ on 127.0.0.1:4173
-npm run build:private-preview # dist-preview/, authenticated preview artifact with noindex
+npm run build:private-preview # dist-preview/, checked-content artifact with noindex
 npm run preview:private       # serve dist-preview/ on loopback only
-npm run test:browser          # test both built artifacts with Chromium, Node 24
+npm run test:browser          # test public/private artifacts with Chromium or Chrome
 npm run admin -- help
 npm run backup    # local source snapshot
 npm run clean     # remove only this project's dist/
@@ -41,7 +41,7 @@ npm run clean     # remove only this project's dist/
 
 ## Мазмұн шектеуі
 
-Қорда 1 770 сұрақ бар. Оның 1 700-сы дереккөзбен салыстырылған, 70-і `draft`, сарапшы мақұлдағаны 0. Толық 120 сұрақтық комбо режимін іске қосу үшін пәндер, тапсырма түрлері және балл квотасына сай мақұлданған қор қажет. Жұмыс барысы мен қалған міндеттер [өндірістік аудитте](docs/PRODUCTION_AUDIT.md) және [жол картасында](docs/ROADMAP.md).
+Қорда 3050 сұрақ жазбасы бар: 3000-ы `source-verified`, 50-і `draft`, сарапшы мақұлдағаны 0. Қор тексерісі өтті, бірақ деректер банкі өзгертілген жоқ. Толық 120 сұрақтық комбо режимін іске қосу үшін пәндер, тапсырма түрлері және балл квотасына сай мақұлданған қор қажет. Ағымдағы сауат және қалған міндеттер [сапа аудитінде](docs/QUESTION_QUALITY_AUDIT.md), [өндірістік аудитте](docs/PRODUCTION_AUDIT.md) және [жол картасында](docs/ROADMAP.md) көрсетілген.
 
 ## GitHub мәртебесі
 

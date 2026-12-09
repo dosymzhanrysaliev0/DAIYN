@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { spawn } from "node:child_process";
+import { spawn, spawnSync } from "node:child_process";
 import { mkdtemp, readFile, rm } from "node:fs/promises";
 import { createServer } from "node:net";
 import { tmpdir } from "node:os";
@@ -24,6 +24,20 @@ async function freePort() {
   return port;
 }
 
+const chromiumCandidates = [
+  process.env.CHROMIUM,
+  "chromium",
+  "chromium-browser",
+  "google-chrome",
+  "google-chrome-stable",
+  ...(process.platform === "darwin" ? ["/Applications/Google Chrome.app/Contents/MacOS/Google Chrome", "/Applications/Chromium.app/Contents/MacOS/Chromium"] : []),
+].filter(Boolean);
+const chromium = chromiumCandidates.find((candidate) => {
+  const result = spawnSync(candidate, ["--version"], { stdio: "ignore" });
+  return result.status === 0;
+});
+if (!chromium) throw new Error("Chromium/Chrome not found; install Chromium or set CHROMIUM to its executable path.");
+
 const [previewPort, productionPort] = await Promise.all([freePort(), freePort()]);
 const profile = await mkdtemp(join(tmpdir(), "daiyn-browser-"));
 const children = [];
@@ -41,7 +55,7 @@ try {
     run(process.execPath, ["scripts/serve.mjs", folder], { ...process.env, PORT: String(port) });
     await waitFor(() => fetch(`http://127.0.0.1:${port}/`).then((r) => r.ok, () => false), folder);
   }
-  run(process.env.CHROMIUM || "chromium", [
+  run(chromium, [
     "--headless", ...(process.env.CHROMIUM_OUTER_SANDBOX === "1" ? ["--no-sandbox"] : []), "--no-proxy-server", "--remote-debugging-port=0", `--user-data-dir=${profile}`,
     "--host-resolver-rules=MAP daiyn.test 127.0.0.1", "about:blank",
   ]);
@@ -101,6 +115,8 @@ try {
   await waitForElement(mode);
   await click(mode);
   const manifest = JSON.parse(await readFile("dist-preview/data/manifest.json", "utf8"));
+  assert.equal(manifest.privatePreview, true);
+  assert.equal(manifest.buildMode, "private-preview");
   assert.equal(await count(selector("single-choice")), 16);
   assert.equal(banks.length, 0, "subject banks are loaded only when needed");
   let verified = 0;
@@ -145,6 +161,18 @@ try {
         questions.add(await value(prompt));
       }
       assert.equal(questions.size, 20);
+      if (!verified) {
+        await click(selector("finish-now"));
+        await waitForElement(".finish-dialog");
+        await waitFor(() => evaluate("document.activeElement.closest('.finish-dialog') !== null"), "dialog receives focus");
+        await evaluate("document.querySelector('.finish-dialog button:last-of-type').focus()");
+        await call("Input.dispatchKeyEvent", { type: "keyDown", key: "Tab", code: "Tab", windowsVirtualKeyCode: 9 });
+        assert.equal(await evaluate("document.activeElement === document.querySelector('.finish-dialog button:first-of-type')"), true, "Tab wraps within the dialog");
+        await call("Input.dispatchKeyEvent", { type: "keyDown", key: "Escape", code: "Escape", windowsVirtualKeyCode: 27 });
+        await call("Input.dispatchKeyEvent", { type: "keyUp", key: "Escape", code: "Escape", windowsVirtualKeyCode: 27 });
+        await waitFor(async () => (await count(".finish-dialog")) === 0, "dialog Escape close");
+        assert.equal(await evaluate("document.activeElement?.dataset.action === 'finish-now'"), true, "focus returns to the dialog trigger");
+      }
       await click(selector("finish-now"));
       await click(selector("confirm-finish"));
       await waitForElement(".result-hero");
@@ -163,8 +191,12 @@ try {
     }
     console.log(`${subject.name}: card checked, ${matches} ready variants completed and retaken`);
   }
-  await call("Emulation.setDeviceMetricsOverride", { width: 375, height: 750, deviceScaleFactor: 1, mobile: true });
-  assert.equal(await evaluate("document.documentElement.scrollWidth <= innerWidth"), true);
+  for (const viewport of [{ width: 320, height: 568 }, { width: 390, height: 844 }, { width: 768, height: 1024 }, { width: 1440, height: 900 }]) {
+    await call("Emulation.setDeviceMetricsOverride", { width: viewport.width, height: viewport.height, deviceScaleFactor: 1, mobile: viewport.width < 821 });
+    await call("Page.navigate", { url: production + "/?view=tests" });
+    await waitForElement(mode);
+    assert.equal(await evaluate("document.documentElement.scrollWidth <= innerWidth"), true, `horizontal overflow at ${viewport.width}px`);
+  }
   await click("[data-theme-toggle]");
   const theme = await evaluate("document.documentElement.dataset.theme");
   await call("Page.reload");
@@ -172,22 +204,18 @@ try {
   assert.equal(await evaluate("document.documentElement.dataset.theme"), theme);
   await click(selector("test-mode") + '[data-mode="combo"]');
   assert.equal(await count(selector("start-full-exam") + ":enabled"), 0);
-  await click(selector("start-combo"));
-  await waitForElement(prompt);
-  assert.equal(await count(selector("go-question")), 15);
-  const firstComboQuestion = await value(prompt);
-  await click(selector("answer"));
-  const subjectNav = selector("go-subject");
-  const firstSubject = await evaluate(`document.querySelector('${subjectNav}[aria-pressed="true"]').dataset.subject`);
-  await click(subjectNav + '[aria-pressed="false"]');
-  assert.notEqual(await value(prompt), firstComboQuestion);
-  await click(subjectNav + `[data-subject="${firstSubject}"]`);
-  assert.equal(await value(prompt), firstComboQuestion);
-  assert.equal(await count(selector("answer") + '[aria-pressed="true"]'), 1);
+  assert.equal(await count(selector("start-combo") + ":enabled"), 0, "public combo remains unavailable without approved questions");
   await call("Page.navigate", { url: production + "/?view=tests" });
   await waitFor(() => evaluate(`location.origin === ${JSON.stringify(production)} && !!document.querySelector(${JSON.stringify(mode)})`), "production");
   await click(mode);
-  assert.equal(await count(selector("practice-variant") + ":enabled"), manifest.subjects[0].practice.approved.length);
+  const publicManifest = JSON.parse(await readFile("dist/data/manifest.json", "utf8"));
+  assert.equal(publicManifest.privatePreview, false);
+  assert.equal(publicManifest.buildMode, "public");
+  assert.equal(await count(selector("practice-variant") + ":enabled"), publicManifest.subjects[0].practice.approved.length);
+  for (const subject of publicManifest.subjects) {
+    const status = await evaluate(`fetch(${JSON.stringify(`./data/${subject.file}`)}).then((response) => response.status)`);
+    assert.equal(status, subject.approvedQuestionCount ? 200 : 404, `${subject.id} public JSON route`);
+  }
   assert.deepEqual(errors, []);
   console.log(`Browser checks passed: 16 subject cards, ${verified} completed variants, reload/timer, mobile width and public status gate.`);
 } finally {

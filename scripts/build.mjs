@@ -8,6 +8,7 @@ import { generateSubjectPages } from "./seo-pages.mjs";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const source = path.join(root, "site");
 const privatePreview = process.argv[2] === "--private-preview";
+const sourcePreview = process.argv[2] === "--source-preview";
 const output = path.join(root, privatePreview ? "dist-preview" : "dist");
 const rawUrl = process.env.SITE_URL || "http://localhost:4173";
 let siteUrl;
@@ -24,22 +25,38 @@ await cp(source, output, { recursive: true });
 const manifestPath = path.join(output, "data", "manifest.json");
 const manifest = JSON.parse(await readFile(manifestPath, "utf8"));
 manifest.privatePreview = privatePreview;
+manifest.buildMode = privatePreview ? "private-preview" : sourcePreview ? "source-preview" : "public";
 const revision = createHash("sha256");
 for (const subject of manifest.subjects) {
-  const data = await readFile(path.join(output, "data", subject.file), "utf8");
-  const bank = JSON.parse(data);
+  const bankPath = path.join(output, "data", subject.file);
+  const sourceBank = JSON.parse(await readFile(bankPath, "utf8"));
+  const bank = privatePreview || sourcePreview ? sourceBank : {
+    ...sourceBank,
+    topics: sourceBank.topics
+      .map((topic) => ({ ...topic, questions: topic.questions.filter((question) => question.reviewStatus === "approved") }))
+      .filter((topic) => topic.questions.length > 0),
+  };
+  const data = JSON.stringify(bank);
+  if (!privatePreview && !sourcePreview) {
+    if (bank.topics.some((topic) => topic.questions.length > 0)) await writeFile(bankPath, data);
+    else await rm(bankPath, { force: true });
+    subject.practice = {
+      approved: getPracticeVariantCounts(bank).filter((variant) => variant.ready),
+    };
+  } else {
+    subject.practice = {
+      approved: getPracticeVariantCounts(bank).filter((variant) => variant.ready),
+      checked: getPracticeVariantCounts(bank, { includeDevelopmentContent: true }).filter((variant) => variant.ready),
+    };
+  }
   subject.bankVersion = createHash("sha256").update(data).digest("hex").slice(0, 12);
   revision.update(subject.bankVersion);
-  subject.practice = {
-    approved: getPracticeVariantCounts(bank).filter((variant) => variant.ready),
-    checked: getPracticeVariantCounts(bank, { includeDevelopmentContent: true }).filter((variant) => variant.ready),
-  };
 }
 await writeFile(manifestPath, JSON.stringify(manifest));
 const workerPath = path.join(output, "sw.js");
 const worker = await readFile(workerPath, "utf8");
-const cacheVersion = revision.update(String(privatePreview)).digest("hex").slice(0, 12);
-await writeFile(workerPath, worker.replace("shell-v22", `shell-v22-${cacheVersion}`));
+const cacheVersion = revision.update(`${privatePreview}:${sourcePreview}`).digest("hex").slice(0, 12);
+await writeFile(workerPath, worker.replace("shell-v23", `shell-v23-${cacheVersion}`));
 const publicUrls = await generateSubjectPages(output, siteUrl);
 const indexPath = path.join(output, "index.html");
 const siteData = JSON.stringify({ "@context": "https://schema.org", "@type": "WebSite", name: "Дайын — тегін ҰБТ дайындығы", url: `${siteUrl}/`, inLanguage: "kk" }).replace(/</g, "\\u003c");

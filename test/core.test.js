@@ -4,7 +4,7 @@ import { readFile } from "node:fs/promises";
 import { runInNewContext } from "node:vm";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { difficultyQuotas, findDuplicatePrompts, findAnswerPositionImbalances, getPracticeVariantCounts, gradeQuestion, isValidPracticeSelection, prepareFullExamQuestions, preparePracticeQuestions, prepareSubjectQuestions, prepareTestQuestions, scoreTest, shuffle, validateQuestion } from "../site/core.js";
+import { difficultyQuotas, findDuplicatePrompts, findAnswerPositionImbalances, getPracticeVariantCounts, gradeQuestion, isValidPracticeSelection, prepareFullExamQuestions, preparePracticeQuestions, prepareSubjectQuestions, prepareTestQuestions, resolvePracticeMode, scoreTest, shuffle, validateQuestion } from "../site/core.js";
 import { importSavedProgress, loadSavedProgress, normalizeProgress, saveSavedProgress } from "../site/progress-store.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -46,6 +46,15 @@ test("service worker updates a cached test manifest online and reuses it offline
   assert.deepEqual(await (await getManifest()).json(), { revision: "new" });
   online = false;
   assert.deepEqual(await (await getManifest()).json(), { revision: "new" });
+});
+
+test("build mode controls public, private preview and source preview practice access", () => {
+  assert.equal(resolvePracticeMode({ buildMode: "public", privatePreview: false }), "public");
+  assert.equal(resolvePracticeMode({ buildMode: "public", privatePreview: false }), "public");
+  assert.equal(resolvePracticeMode({ buildMode: "private-preview", privatePreview: true }), "development");
+  assert.equal(resolvePracticeMode({ buildMode: "source-preview", privatePreview: false }), "development");
+  assert.equal(resolvePracticeMode({ privatePreview: true }), "development");
+  assert.equal(resolvePracticeMode({ privatePreview: false }), "public");
 });
 
 test("shuffle leaves its input alone", () => {
@@ -401,7 +410,56 @@ test("progress remains readable through localStorage if IndexedDB is unavailable
   try {
     const progress = { tasks: [{ id: "task-1", date: "2026-12-06", subject: "Математика", minutes: 20, done: true }] };
     assert.equal(await saveSavedProgress(progress), true);
+    assert.equal(values.has("daiyn-ubt-progress-v1"), true);
     assert.deepEqual((await loadSavedProgress()).tasks, progress.tasks);
+  } finally {
+    if (originalIndexedDB) Object.defineProperty(globalThis, "indexedDB", originalIndexedDB);
+    else delete globalThis.indexedDB;
+    if (originalLocalStorage) Object.defineProperty(globalThis, "localStorage", originalLocalStorage);
+    else delete globalThis.localStorage;
+  }
+});
+
+test("existing IndexedDB progress wins over an older localStorage mirror", async () => {
+  const originalIndexedDB = Object.getOwnPropertyDescriptor(globalThis, "indexedDB");
+  const originalLocalStorage = Object.getOwnPropertyDescriptor(globalThis, "localStorage");
+  const mirror = new Map([["daiyn-ubt-progress-v1", JSON.stringify({ tasks: [{ id: "old-task", date: "2026-12-06", subject: "Ескі", minutes: 10, done: true }] })]]);
+  const currentProgress = { tasks: [{ id: "current-task", date: "2026-12-07", subject: "Жаңа", minutes: 20, done: true }] };
+  const indexedDB = {
+    open() {
+      const request = {};
+      queueMicrotask(() => {
+        request.result = {
+          objectStoreNames: { contains: () => true },
+          transaction: () => ({
+            objectStore: () => ({
+              get: () => {
+                const read = {};
+                queueMicrotask(() => {
+                  read.result = { id: "student-state", value: currentProgress };
+                  read.onsuccess();
+                });
+                return read;
+              },
+            }),
+          }),
+          close() {},
+        };
+        request.onsuccess();
+      });
+      return request;
+    },
+  };
+  Object.defineProperty(globalThis, "indexedDB", { configurable: true, value: indexedDB });
+  Object.defineProperty(globalThis, "localStorage", { configurable: true, value: {
+    getItem: (key) => mirror.get(key) ?? null,
+    setItem: (key, value) => mirror.set(key, String(value)),
+    removeItem: (key) => mirror.delete(key),
+  } });
+  try {
+    const loaded = await loadSavedProgress();
+    assert.deepEqual(loaded.tasks, currentProgress.tasks);
+    assert.deepEqual(JSON.parse(mirror.get("daiyn-ubt-progress-v1")).tasks, currentProgress.tasks);
   } finally {
     if (originalIndexedDB) Object.defineProperty(globalThis, "indexedDB", originalIndexedDB);
     else delete globalThis.indexedDB;

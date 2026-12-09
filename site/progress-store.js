@@ -138,12 +138,14 @@ async function idbWrite(value) {
 export async function loadSavedProgress() {
   try {
     const saved = await idbRead();
-    if (saved) return saved;
+    if (saved) {
+      try { localStorage.setItem(LEGACY_KEY, JSON.stringify(saved)); } catch { /* Synchronous mirror is optional. */ }
+      return saved;
+    }
     const legacyText = localStorage.getItem(LEGACY_KEY);
     if (legacyText) {
       const migrated = cleanProgress(JSON.parse(legacyText));
       await idbWrite(migrated);
-      localStorage.removeItem(LEGACY_KEY);
       return migrated;
     }
     return emptyProgress();
@@ -157,6 +159,7 @@ export async function loadSavedProgress() {
 
 export async function saveSavedProgress(value) {
   const safe = cleanProgress(value);
+  try { localStorage.setItem(LEGACY_KEY, JSON.stringify(safe)); } catch { /* Synchronous mirror is optional. */ }
   try { return await idbWrite(safe); }
   catch {
     try { localStorage.setItem(LEGACY_KEY, JSON.stringify(safe)); return true; }
