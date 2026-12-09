@@ -7,10 +7,11 @@ const STATE_KEY = "student-state";
 const LEGACY_KEY = "daiyn-ubt-progress-v1";
 const MAX_IMPORT_BYTES = 5_000_000;
 const MAX_TASKS = 200;
+const MAX_REVIEW_ITEMS = 100;
 const REPORT_ERROR_TYPES = new Set(["answer-key", "question-wording", "answer-options", "explanation", "other"]);
 
 export function emptyProgress() {
-  return { schemaVersion: 2, attempts: [], checks: {}, tasks: [], minutesByDate: {}, readMaterials: [], reports: [], activeTest: null, latestResult: null };
+  return { schemaVersion: 3, attempts: [], checks: {}, tasks: [], minutesByDate: {}, readMaterials: [], reports: [], reviewItems: [], dailyGoalMinutes: 30, activeTest: null, latestResult: null };
 }
 
 export function normalizeProgress(value) { return cleanProgress(value); }
@@ -24,9 +25,37 @@ function cleanProgress(value) {
   const minutesByDate = isRecord(value.minutesByDate) ? Object.fromEntries(Object.entries(value.minutesByDate).slice(0, 400).filter(([date, minutes]) => isDateKey(date) && Number.isFinite(minutes) && minutes >= 0 && minutes <= 1440)) : {};
   const readMaterials = Array.isArray(value.readMaterials) ? [...new Set(value.readMaterials.filter((item) => typeof item === "string" && item.length <= 100))].slice(0, 200) : [];
   const reports = Array.isArray(value.reports) ? value.reports.filter((item) => isRecord(item) && typeof item.id === "string" && item.id.length <= 120 && typeof item.type === "string" && item.type.length <= 60 && typeof item.reportedAt === "string").slice(-500).map((item) => ({ id: item.id, type: item.type, reportedAt: item.reportedAt.slice(0, 40), questionId: typeof item.questionId === "string" ? item.questionId.slice(0, 120) : undefined, version: Number.isInteger(item.version) && item.version > 0 ? item.version : undefined, topicId: typeof item.topicId === "string" ? item.topicId.slice(0, 120) : undefined, errorType: REPORT_ERROR_TYPES.has(item.errorType) ? item.errorType : undefined, description: typeof item.description === "string" ? item.description.slice(0, 500) : undefined })) : [];
+  const reviewItems = cleanReviewItems(value.reviewItems);
+  const dailyGoalMinutes = Number.isInteger(value.dailyGoalMinutes) && value.dailyGoalMinutes >= 10 && value.dailyGoalMinutes <= 240 && value.dailyGoalMinutes % 5 === 0 ? value.dailyGoalMinutes : 30;
   const activeTest = sanitizeTest(value.activeTest, false);
   const latestResult = sanitizeTest(value.latestResult, true);
-  return { schemaVersion: 2, attempts, checks, tasks, minutesByDate, readMaterials, reports, activeTest, latestResult };
+  return { schemaVersion: 3, attempts, checks, tasks, minutesByDate, readMaterials, reports, reviewItems, dailyGoalMinutes, activeTest, latestResult };
+}
+
+function cleanReviewItems(value) {
+  if (!Array.isArray(value)) return [];
+  const items = [];
+  for (const item of value.slice(-MAX_REVIEW_ITEMS)) {
+    if (!isRecord(item) || !isSafeId(item.id) || !isDateKey(item.dueAt) || !isDateKey(item.lastReviewedAt)
+      || !Number.isInteger(item.repetitions) || item.repetitions < 0 || item.repetitions > 10
+      || !Number.isInteger(item.intervalDays) || item.intervalDays < 1 || item.intervalDays > 365
+      || !["correct", "incorrect"].includes(item.lastOutcome)) continue;
+    const safeTest = sanitizeTest({
+      mode: "review", title: "Қайталау", startedAt: 0, endsAt: 0, questions: [item.question], answers: {},
+    }, false);
+    const question = safeTest?.questions[0];
+    if (!question || question.id !== item.id) continue;
+    items.push({
+      id: item.id,
+      question,
+      dueAt: item.dueAt,
+      lastReviewedAt: item.lastReviewedAt,
+      repetitions: item.repetitions,
+      intervalDays: item.intervalDays,
+      lastOutcome: item.lastOutcome,
+    });
+  }
+  return [...new Map(items.map((item) => [item.id, item])).values()];
 }
 
 function isRecord(value) { return Boolean(value) && typeof value === "object" && !Array.isArray(value); }
@@ -168,7 +197,7 @@ export async function saveSavedProgress(value) {
 }
 
 export async function exportSavedProgress() {
-  return { format: "daiyn-ubt-progress", schemaVersion: 2, exportedAt: new Date().toISOString(), data: cleanProgress(await loadSavedProgress()) };
+  return { format: "daiyn-ubt-progress", schemaVersion: 3, exportedAt: new Date().toISOString(), data: cleanProgress(await loadSavedProgress()) };
 }
 
 export async function importSavedProgress(input) {
@@ -177,9 +206,12 @@ export async function importSavedProgress(input) {
     if (new Blob([input]).size > MAX_IMPORT_BYTES) throw new RangeError("Файл 5 МБ-тан үлкен.");
     parsed = JSON.parse(input);
   }
-  if (!isRecord(parsed) || parsed.format !== "daiyn-ubt-progress" || ![1, 2].includes(parsed.schemaVersion) || !isRecord(parsed.data)) throw new TypeError("Бұл файл Дайын деректерінің танылатын көшірмесі емес.");
+  if (!isRecord(parsed) || parsed.format !== "daiyn-ubt-progress" || ![1, 2, 3].includes(parsed.schemaVersion) || !isRecord(parsed.data)) throw new TypeError("Бұл файл Дайын деректерінің танылатын көшірмесі емес.");
   const incoming = cleanProgress(parsed.data);
   const existing = await loadSavedProgress();
+  const hasImportedDailyGoal = Number.isInteger(parsed.data.dailyGoalMinutes)
+    && parsed.data.dailyGoalMinutes >= 10 && parsed.data.dailyGoalMinutes <= 240
+    && parsed.data.dailyGoalMinutes % 5 === 0;
   const mergeById = (left, right) => [...new Map([...left, ...right].filter((item) => typeof item.id === "string").map((item) => [item.id, item])).values()];
   const merged = cleanProgress({
     ...existing,
@@ -189,6 +221,8 @@ export async function importSavedProgress(input) {
     minutesByDate: Object.fromEntries([...new Set([...Object.keys(existing.minutesByDate), ...Object.keys(incoming.minutesByDate)])].map((date) => [date, Math.max(existing.minutesByDate[date] || 0, incoming.minutesByDate[date] || 0)])),
     readMaterials: [...new Set([...existing.readMaterials, ...incoming.readMaterials])],
     reports: [...existing.reports, ...incoming.reports].slice(-500),
+    reviewItems: [...new Map([...existing.reviewItems, ...incoming.reviewItems].map((item) => [item.id, item])).values()].slice(-MAX_REVIEW_ITEMS),
+    dailyGoalMinutes: hasImportedDailyGoal ? incoming.dailyGoalMinutes : existing.dailyGoalMinutes,
     activeTest: incoming.activeTest || existing.activeTest,
     latestResult: incoming.latestResult || existing.latestResult,
   });

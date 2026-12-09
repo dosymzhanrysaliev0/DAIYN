@@ -4,7 +4,7 @@ import { readFile } from "node:fs/promises";
 import { runInNewContext } from "node:vm";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { difficultyQuotas, findDuplicatePrompts, findAnswerPositionImbalances, getPracticeVariantCounts, gradeQuestion, isValidPracticeSelection, prepareFullExamQuestions, preparePracticeQuestions, prepareSubjectQuestions, prepareTestQuestions, resolvePracticeMode, scoreTest, shuffle, validateQuestion } from "../site/core.js";
+import { aggregateTopicPerformance, difficultyQuotas, findDuplicatePrompts, findAnswerPositionImbalances, getPracticeVariantCounts, getWeakTopics, gradeQuestion, isValidPracticeSelection, prepareFullExamQuestions, preparePracticeQuestions, prepareSubjectQuestions, prepareTestQuestions, resolvePracticeMode, scheduleSpacedReview, scoreTest, shuffle, validateQuestion } from "../site/core.js";
 import { importSavedProgress, loadSavedProgress, normalizeProgress, saveSavedProgress } from "../site/progress-store.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -341,8 +341,104 @@ test("all manifest question banks validate and preserve their real review status
   }
 });
 
+test("personal topic analysis uses saved attempt data and excludes sparse topics", () => {
+  const attempts = [
+    { byTopic: [
+      { subjectId: "math", subject: "Математика", topicId: "algebra", topic: "Алгебра", points: 1, maxPoints: 4, total: 4 },
+      { subjectId: "math", subject: "Математика", topicId: "sparse", topic: "Аз дерек", points: 0, maxPoints: 1, total: 1 },
+    ] },
+    { byTopic: [
+      { subjectId: "math", subject: "Математика", topicId: "algebra", topic: "Алгебра", points: 2, maxPoints: 4, total: 4 },
+    ] },
+  ];
+  assert.deepEqual(aggregateTopicPerformance(attempts).map(({ topicId, questions, percent }) => ({ topicId, questions, percent })), [
+    { topicId: "algebra", questions: 8, percent: 38 },
+    { topicId: "sparse", questions: 1, percent: 0 },
+  ]);
+  assert.deepEqual(getWeakTopics(attempts).map(({ topicId }) => topicId), ["algebra"]);
+  assert.deepEqual(getWeakTopics([]), []);
+});
+
+test("spaced review advances intervals after correct answers and resets after mistakes", () => {
+  const item = { id: "math-q-1", repetitions: 0, intervalDays: 1, dueAt: "2026-12-10", lastReviewedAt: "2026-12-09", lastOutcome: "incorrect" };
+  const first = scheduleSpacedReview(item, true, "2026-12-10");
+  assert.equal(first.repetitions, 1);
+  assert.equal(first.intervalDays, 3);
+  assert.equal(first.dueAt, "2026-12-13");
+  const second = scheduleSpacedReview(first, true, "2026-12-13");
+  assert.equal(second.intervalDays, 7);
+  assert.equal(second.dueAt, "2026-12-20");
+  const reset = scheduleSpacedReview(second, false, "2026-12-20");
+  assert.equal(reset.repetitions, 0);
+  assert.equal(reset.intervalDays, 1);
+  assert.equal(reset.dueAt, "2026-12-21");
+});
+
 test("progress import rejects an unrecognized payload", async () => {
   await assert.rejects(() => importSavedProgress({ format: "nope", schemaVersion: 1, data: {} }), /танылатын көшірмесі/);
+});
+
+test("legacy progress import preserves the existing daily goal when the backup has no goal", async () => {
+  const originalIndexedDB = Object.getOwnPropertyDescriptor(globalThis, "indexedDB");
+  const originalLocalStorage = Object.getOwnPropertyDescriptor(globalThis, "localStorage");
+  const values = new Map([["daiyn-ubt-progress-v1", JSON.stringify({ dailyGoalMinutes: 60 })]]);
+  Object.defineProperty(globalThis, "indexedDB", { configurable: true, value: undefined });
+  Object.defineProperty(globalThis, "localStorage", { configurable: true, value: {
+    getItem: (key) => values.get(key) ?? null,
+    setItem: (key, value) => values.set(key, String(value)),
+    removeItem: (key) => values.delete(key),
+  } });
+  try {
+    const imported = await importSavedProgress({ format: "daiyn-ubt-progress", schemaVersion: 2, data: {} });
+    assert.equal(imported.dailyGoalMinutes, 60);
+  } finally {
+    if (originalIndexedDB) Object.defineProperty(globalThis, "indexedDB", originalIndexedDB);
+    else delete globalThis.indexedDB;
+    if (originalLocalStorage) Object.defineProperty(globalThis, "localStorage", originalLocalStorage);
+    else delete globalThis.localStorage;
+  }
+});
+
+test("progress schema upgrades saved v2 records without losing history or accepting invalid review data", () => {
+  const question = { id: "math-q-1", subjectId: "mathematics", subject: "Математика", topicId: "algebra", topicTitle: "Алгебра", questionType: "single-choice", prompt: "1 + 1?", answers: ["2", "3"], correctIndex: 0, maxPoints: 1 };
+  const migrated = normalizeProgress({
+    schemaVersion: 2,
+    attempts: [{ id: "attempt-1", title: "Бұрынғы тест", date: "2026-12-09", correct: 1, total: 1, percent: 100 }],
+    tasks: [{ id: "task-1", date: "2026-12-09", subject: "Математика", minutes: 20, done: true }],
+    minutesByDate: { "2026-12-09": 20 },
+    reviewItems: [
+      { id: "math-q-1", question, dueAt: "2026-12-10", lastReviewedAt: "2026-12-09", repetitions: 0, intervalDays: 1, lastOutcome: "incorrect" },
+      { id: "<script>", question, dueAt: "2026-12-10", lastReviewedAt: "2026-12-09", repetitions: 0, intervalDays: 1, lastOutcome: "incorrect" },
+    ],
+    dailyGoalMinutes: 45,
+  });
+  assert.equal(migrated.schemaVersion, 3);
+  assert.equal(migrated.attempts[0].title, "Бұрынғы тест");
+  assert.equal(migrated.tasks[0].done, true);
+  assert.equal(migrated.minutesByDate["2026-12-09"], 20);
+  assert.equal(migrated.dailyGoalMinutes, 45);
+  assert.equal(migrated.reviewItems.length, 1);
+  assert.equal(migrated.reviewItems[0].question.prompt, "1 + 1?");
+  assert.equal(normalizeProgress({ dailyGoalMinutes: 247 }).dailyGoalMinutes, 30);
+});
+
+test("review collection keeps the latest 100 valid question snapshots", () => {
+  const reviewItems = Array.from({ length: 101 }, (_, index) => {
+    const id = `math-q-${index}`;
+    return {
+      id,
+      question: { id, subjectId: "mathematics", subject: "Математика", topicId: "algebra", topicTitle: "Алгебра", questionType: "single-choice", prompt: `${index} + 1?`, answers: ["1", "2"], correctIndex: 0 },
+      dueAt: "2026-12-10",
+      lastReviewedAt: "2026-12-09",
+      repetitions: 0,
+      intervalDays: 1,
+      lastOutcome: "incorrect",
+    };
+  });
+  const normalized = normalizeProgress({ reviewItems });
+  assert.equal(normalized.reviewItems.length, 100);
+  assert.equal(normalized.reviewItems[0].id, "math-q-1");
+  assert.equal(normalized.reviewItems.at(-1).id, "math-q-100");
 });
 
 test("saved result data is rebuilt from bounded question data, not imported score fields", () => {

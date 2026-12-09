@@ -1,5 +1,5 @@
-import { prepareTestQuestions, prepareFullExamQuestions, preparePracticeQuestions, isValidPracticeSelection, scoreTest, findDuplicatePrompts, validateQuestion, resolvePracticeMode } from "./core.js?v=9";
-import { clearSavedProgress, exportSavedProgress, importSavedProgress, loadSavedProgress, normalizeProgress, saveSavedProgress } from "./progress-store.js?v=3";
+import { prepareTestQuestions, prepareFullExamQuestions, preparePracticeQuestions, isValidPracticeSelection, scoreTest, findDuplicatePrompts, validateQuestion, resolvePracticeMode, getWeakTopics, scheduleSpacedReview } from "./core.js?v=10";
+import { clearSavedProgress, exportSavedProgress, importSavedProgress, loadSavedProgress, normalizeProgress, saveSavedProgress } from "./progress-store.js?v=4";
 
 const app = document.querySelector("#app");
 const questionCache = new Map();
@@ -42,8 +42,8 @@ const tables = {
   ] },
 };
 
-const store = { attempts: [], checks: {}, tasks: [], minutesByDate: {}, readMaterials: [], reports: [], activeTest: null, latestResult: null };
-const state = { view: "home", testMode: "combo", comboIndex: 0, singleSubject: "math-literacy", practiceVariant: 1, libraryTab: "books", tableId: "history", scheduleWeekOffset: 0, readerId: null, activeTest: null, finishConfirm: false, timer: null, loadingTest: false, saveError: false, resumeAvailable: false, importInput: null, reportQuestionId: null, reportDraftText: "" };
+const store = { attempts: [], checks: {}, tasks: [], minutesByDate: {}, readMaterials: [], reports: [], reviewItems: [], dailyGoalMinutes: 30, activeTest: null, latestResult: null };
+const state = { view: "home", testMode: "combo", comboIndex: 0, singleSubject: "math-literacy", practiceVariant: 1, libraryTab: "books", tableId: "history", scheduleWeekOffset: 0, readerId: null, activeTest: null, finishConfirm: false, timer: null, loadingTest: false, saveError: false, resumeAvailable: false, importInput: null, reportQuestionId: null, reportDraftText: "", progressMetric: "score", selectedProgressDate: "" };
 let saveQueue = Promise.resolve(true);
 
 function saveStore() {
@@ -106,9 +106,6 @@ function homeView() {
   const attempts = store.attempts.length;
   const best = attempts.length ? Math.max(...store.attempts.map(accuracy)) : null;
   const totalAnswers = store.attempts.reduce((sum, attempt) => sum + attempt.correct, 0);
-  const minutesToday = store.minutesByDate[todayKey()] || 0;
-  document.querySelector("#today-progress-label").textContent = `${minutesToday} / 30 мин`;
-  document.querySelector(".help-progress i").style.width = `${Math.min(100, Math.round(minutesToday / 30 * 100))}%`;
   const latest = store.attempts[0];
   return `${pageHeading("БҮГІННЕН БАСТА", "Сәлем! Қай пәннен бастаймыз?", "Тегін демо-тест тапсыр, қысқа конспект оқы немесе өзіңе ыңғайлы оқу кестесін жаса.")}
     <section class="hero"><div class="hero-copy"><div class="eyebrow">ТӨЛЕМСІЗ ДАЙЫНДЫҚ АЛАҢЫ</div><h1>ҰБТ-ға дайындал. Қолыңнан келеді.</h1><p>Комбо сынақ немесе бір пәнді таңда. Әр жауаптан кейін нені қайталау керегін көр.</p><div class="hero-actions"><button class="button button-primary" data-action="choose-combo">Комбо тест таңдау</button><button class="button button-white" data-action="choose-single">Бір пәнді таңдау</button></div></div><div class="hero-art" aria-hidden="true"><div class="hero-art-ring"><div class="hero-art-inner">✓</div></div><div class="hero-art-caption">ӨЗ ҚАРҚЫНЫҢМЕН ОҚЫ</div></div></section>
@@ -324,9 +321,34 @@ function finishTest() {
   const attempt = { id: crypto.randomUUID(), title: test.title, date: test.date, correct: test.correct, partial: test.partial, points: test.points, maxPoints: test.maxPoints, percent: test.percent, total: test.total, elapsedMinutes: test.elapsedMinutes, bySubject: test.bySubject, byTopic: test.byTopic };
   store.attempts.unshift(attempt);
   store.minutesByDate[test.date] = (store.minutesByDate[test.date] || 0) + test.elapsedMinutes;
+  updateReviewQueue(test);
   store.latestResult = test;
   store.activeTest = null;
   void saveStore(); state.finishConfirm = false; state.view = "results"; render();
+}
+
+function updateReviewQueue(test) {
+  const items = new Map(store.reviewItems.map((item) => [item.id, item]));
+  test.questions.forEach((question, index) => {
+    const outcome = test.scoring.answers[index]?.status === "correct";
+    if (test.mode === "review") {
+      const current = items.get(question.id);
+      if (current) items.set(question.id, scheduleSpacedReview(current, outcome, test.date));
+      return;
+    }
+    if (outcome) return;
+    const current = items.get(question.id) || {
+      id: question.id,
+      question,
+      repetitions: 0,
+      intervalDays: 1,
+      dueAt: test.date,
+      lastReviewedAt: test.date,
+      lastOutcome: "incorrect",
+    };
+    items.set(question.id, scheduleSpacedReview({ ...current, question }, false, test.date));
+  });
+  store.reviewItems = [...items.values()].slice(-100);
 }
 
 function resultsView() {
@@ -425,23 +447,81 @@ function scheduleView() {
   const completedMinutes = completedTasks.reduce((sum, task)=>sum + task.minutes, 0);
   const weekStart = dayDate(0), weekEnd = dayDate(6), canMoveForward = dayDate(7) <= maxScheduleDate();
   const defaultDate = state.scheduleWeekOffset > 0 ? todayKey(weekStart) : today;
+  const minutesToday = store.minutesByDate[today] || 0;
+  const goal = store.dailyGoalMinutes || 30;
   return `${pageHeading("ӨЗ КЕСТЕҢ", "Дайындықты өз уақытыңа сыйғыз.", "Апталық жоспарыңды құр, орындалған тақырыпты белгіле. Кесте осы құрылғыда сақталады.")}
+    <section class="card daily-goal-card"><div><div class="eyebrow">БҮГІНГІ ОҚУ МАҚСАТЫ</div><strong>${minutesToday} / ${goal} минут</strong><p>${minutesToday >= goal ? "Мақсат орындалды. Керемет!" : `Тағы ${goal - minutesToday} минут оқуға уақыт бөл.`}</p></div><form class="goal-inline-form" data-daily-goal-form><label class="field-label" for="schedule-daily-goal">Күндік мақсат</label><select id="schedule-daily-goal" name="dailyGoalMinutes">${[15,20,30,45,60,90,120].map((minutes)=>`<option value="${minutes}" ${goal===minutes?"selected":""}>${minutes} минут</option>`).join("")}</select><button class="button button-quiet button-small">Сақтау</button></form></section>
     <div class="schedule-toolbar"><div><div class="eyebrow">${state.scheduleWeekOffset === 0 ? "ОСЫ АПТА" : state.scheduleWeekOffset > 0 ? "КЕЛЕСІ АПТАЛАР" : "ӨТКЕН АПТАЛАР"}</div><strong>${formatDate(weekStart,{day:"numeric",month:"long"})} – ${formatDate(weekEnd,{day:"numeric",month:"long"})}</strong><div class="week-summary">${weekTasks.length} жоспар · ${completedTasks.length} орындалды · ${completedMinutes}/${plannedMinutes} минут</div></div><div class="week-controls"><button class="button button-quiet button-small" data-action="schedule-week" data-step="-1" aria-label="Алдыңғы апта">←</button><button class="button button-quiet button-small" data-action="schedule-current" ${state.scheduleWeekOffset === 0 ? "disabled" : ""}>Осы апта</button><button class="button button-quiet button-small" data-action="schedule-week" data-step="1" aria-label="Келесі апта" ${canMoveForward ? "" : "disabled"}>Келесі →</button></div></div><div class="week-grid">${dayCards}</div>
     <form class="card add-task-card" id="add-task-form"><label class="field-label">Күні<input name="date" type="date" min="${today}" max="${maxScheduleKey()}" value="${defaultDate}" required></label><label class="field-label">Пән<select name="subject">${validSubjects}</select></label><label class="field-label">Уақыты<select name="minutes"><option value="15">15 минут</option><option value="20" selected>20 минут</option><option value="30">30 минут</option><option value="45">45 минут</option></select></label><button class="button button-primary">Кестеге қосу</button></form>
     <div class="notice"><span>✦</span><span>Ұзақ оқуға міндетті емессің: 15–20 минут зейін қойып оқу да пайдалы.</span></div>`;
 }
 
+function dateOffset(dateKey, days) {
+  const date = new Date(`${dateKey}T12:00:00`);
+  date.setDate(date.getDate() + days);
+  return todayKey(date);
+}
+
+function progressChart() {
+  const days = Array.from({ length: 14 }, (_, index) => dateOffset(todayKey(), index - 13));
+  const selectedDate = days.includes(state.selectedProgressDate) ? state.selectedProgressDate : todayKey();
+  state.selectedProgressDate = selectedDate;
+  const values = days.map((date) => {
+    const attempts = store.attempts.filter((attempt) => attempt.date === date);
+    return state.progressMetric === "score"
+      ? attempts.length ? Math.round(attempts.reduce((sum, attempt) => sum + accuracy(attempt), 0) / attempts.length) : 0
+      : store.minutesByDate[date] || 0;
+  });
+  const max = Math.max(1, ...values);
+  const selectedAttempts = store.attempts.filter((attempt) => attempt.date === selectedDate);
+  const selectedMinutes = store.minutesByDate[selectedDate] || 0;
+  const chart = days.map((date, index) => {
+    const value = values[index];
+    const label = formatDate(date, { day: "numeric", month: "short" });
+    const height = value ? Math.max(5, Math.round(value / max * 100)) : 3;
+    return `<button class="trend-column ${selectedDate===date?"selected":""}" type="button" data-action="select-progress-date" data-date="${date}" aria-pressed="${selectedDate===date}" aria-label="${label}: ${value}${state.progressMetric==="score"?" пайыз":" минут"}"><span>${value}${state.progressMetric==="score"?"%":"м"}</span><i style="height:${height}%"></i><small>${formatDate(date,{day:"numeric",month:"numeric"})}</small></button>`;
+  }).join("");
+  return `<section class="card card-pad progress-chart-card"><div class="chart-heading"><div><div class="eyebrow">СОҢҒЫ 14 КҮН</div><h2>Оқу барысының графигі</h2></div><div class="chart-controls" role="group" aria-label="График өлшемі"><button class="tab-button ${state.progressMetric==="score"?"active":""}" type="button" data-action="progress-metric" data-metric="score" aria-pressed="${state.progressMetric==="score"}">Ұпай үлесі</button><button class="tab-button ${state.progressMetric==="minutes"?"active":""}" type="button" data-action="progress-metric" data-metric="minutes" aria-pressed="${state.progressMetric==="minutes"}">Оқу минуты</button></div></div><div class="trend-chart" role="group" aria-label="Күнді таңдау арқылы сол күннің нақты нәтижесін қара">${chart}</div><p class="chart-detail" aria-live="polite"><strong>${formatDate(selectedDate,{day:"numeric",month:"long"})}:</strong> ${state.progressMetric==="score" ? selectedAttempts.length ? `${selectedAttempts.length} тест · орташа ${values[days.indexOf(selectedDate)]}%` : "сақталған тест нәтижесі жоқ" : `${selectedMinutes} минут оқу${store.tasks.some((task)=>task.date===selectedDate&&task.done)?" · жоспар орындалған":""}`}</p><p class="source-note">График тек құрылғыда сақталған нақты оқу деректеріне сүйенеді. Бос күндер нөл болып көрсетіледі.</p></section>`;
+}
+
+function reviewQueueView() {
+  const reviewItems = [...store.reviewItems].sort((left,right)=>left.dueAt.localeCompare(right.dueAt));
+  const dueItems = reviewItems.filter((item)=>item.dueAt<=todayKey());
+  const content = reviewItems.length ? `<div class="review-queue-list">${reviewItems.slice(0,12).map((item)=>`<article class="review-queue-item"><strong>${escapeHtml(item.question.subject)} · ${escapeHtml(item.question.topicTitle)}</strong><p>${escapeHtml(item.question.prompt)}</p><small>${item.dueAt<=todayKey()?"Қайталау уақыты келді":`Келесі қайталау: ${formatDate(item.dueAt,{day:"numeric",month:"short"})}`} · аралығы ${item.intervalDays} күн</small></article>`).join("")}</div>${reviewItems.length>12?`<p class="source-note">Тағы ${reviewItems.length-12} сұрақ жергілікті жинақта сақтаулы.</p>`:""}` : `<div class="recent-empty"><span class="empty-icon">✓</span><strong>Қате сұрақ әлі жоқ</strong><p>Тест нәтижесіндегі қате немесе жауапсыз сұрақтар осында жергілікті сақталады.</p></div>`;
+  const queueLimitNotice = reviewItems.length >= 100 ? `<p class="source-note review-limit-note">Жергілікті жинақ ең көбі 100 сұрақ сақтайды. Жаңа қате сұрақ қосылғанда ең ерте қосылған жазба алмасады.</p>` : "";
+  return `<section class="card card-pad review-queue-card"><div class="queue-heading"><div><div class="eyebrow">ЖЕКЕ ҚАТЕ СҰРАҚТАР ЖИНАҒЫ</div><h2>Аралықпен қайталау</h2><p>${reviewItems.length} сұрақ сақталған · ${dueItems.length} сұрақты бүгін қайталауға болады</p></div><div class="queue-actions"><button class="button button-primary button-small" type="button" data-action="review-due" ${dueItems.length?"":"disabled"}>Кезектегіні қайталау (${dueItems.length})</button>${reviewItems.length?`<button class="button button-quiet button-small" type="button" data-action="review-all">Барлығын қайталау</button>`:""}</div></div>${queueLimitNotice}${content}</section>`;
+}
+
+function recommendationsView(weakTopics, dueCount, minutesToday, goal) {
+  const recommendations = [];
+  if (dueCount) recommendations.push(`<article class="recommendation-card"><span class="recommendation-icon">↻</span><div><strong>${dueCount} қате сұрақты қайталау уақыты келді</strong><p>Алдымен сақталған сұрақтарыңды қайта орында.</p></div><button class="button button-quiet button-small" data-action="review-due">Қайталау</button></article>`);
+  for (const topic of weakTopics.slice(0,3)) recommendations.push(`<article class="recommendation-card"><span class="recommendation-icon">◎</span><div><strong>${escapeHtml(topic.subject)} · ${escapeHtml(topic.topic)}</strong><p>${topic.percent}% оқу ұпайы · ${topic.questions} сұрақ нақты нәтижелерден есептелді.</p></div><button class="button button-quiet button-small" data-action="plan-topic" data-subject="${escapeHtml(topic.subjectId)}" data-topic="${escapeHtml(topic.topicId)}">15 мин жоспарлау</button></article>`);
+  if (minutesToday < goal) recommendations.push(`<article class="recommendation-card"><span class="recommendation-icon">◷</span><div><strong>Бүгін ${goal-minutesToday} минут қалды</strong><p>Қысқа оқу қадамын жоспарлап, бүгінгі мақсатыңды жалғастыр.</p></div><button class="button button-quiet button-small" data-view="schedule">Кесте ашу</button></article>`);
+  if (!store.attempts.length && !store.reviewItems.length) return `<section class="card card-pad"><div class="eyebrow">ЖЕКЕ ҰСЫНЫС</div><h2>Алғашқы оқу дерегін жина</h2><p class="muted">Тест аяқталғаннан кейін қате сұрақтарың, әлсіз тақырыптарың және ұсыныстар осы жерде нақты нәтижең бойынша шығады.</p><button class="button button-quiet button-small" data-view="tests">Тесттерді көру</button></section>`;
+  return `<section class="card card-pad recommendations"><div class="eyebrow">ЖЕКЕ ДАЙЫНДЫҚ ҰСЫНЫСЫ</div><h2>Келесі пайдалы қадам</h2>${recommendations.length?recommendations.join(""):`<p class="muted">Қазір жиналған деректерде шұғыл қайталау немесе мақсаттан қалған уақыт жоқ. Жоспарды жалғастыра бер.</p>`}</section>`;
+}
+
 function progressView() {
   const total = store.attempts.length;
   const best = total ? Math.max(...store.attempts.map(accuracy)) : 0;
+  const average = total ? Math.round(store.attempts.reduce((sum,attempt)=>sum+accuracy(attempt),0)/total) : 0;
+  const correctAnswers = store.attempts.reduce((sum,attempt)=>sum+(attempt.correct||0),0);
+  const studyMinutes = Object.values(store.minutesByDate).reduce((sum,minutes)=>sum+minutes,0);
   const checksDone = Object.values(store.checks).filter(Boolean).length;
   const booksRead = store.readMaterials.length;
   const tasksDone = store.tasks.filter((task)=>task.done).length;
-  const recentAttempts = store.attempts.slice(0, 7).reverse();
-  const trendChart = recentAttempts.length ? `<section class="card card-pad"><div class="eyebrow">СОҢҒЫ 7 ТЕСТ</div><div class="trend-chart" role="img" aria-label="Соңғы жеті тесттегі жиналған ұпай үлесі">${recentAttempts.map((attempt,index)=>`<div class="trend-column"><span>${accuracy(attempt)}%</span><i style="height:${Math.max(4,accuracy(attempt))}%"></i><small>${index + 1}</small></div>`).join("")}</div><p class="source-note">Бұл график құрылғыда сақталған оқу нәтижелерін ғана көрсетеді.</p></section>` : `<section class="card card-pad recent-empty"><strong>Нәтиже графигі алғашқы тесттен кейін шығады</strong><p>График жиналған ұпай үлесін көрсетеді.</p></section>`;
+  const weakTopics = getWeakTopics(store.attempts);
+  const dueItems = store.reviewItems.filter((item)=>item.dueAt<=todayKey());
+  const minutesToday = store.minutesByDate[todayKey()] || 0;
+  const goal = store.dailyGoalMinutes || 30;
+  const goalProgress = Math.min(100,Math.round(minutesToday/goal*100));
   return `${pageHeading("СЕНІҢ БАРЫСЫҢ", "Әр қадамың есепте.", "Нәтижелер мен оқу белгілері тек осы браузерде сақталады. Аккаунт та, төлем де керек емес.")}
-    <div class="progress-grid"><section class="card progress-card"><small>Аяқтаған тест</small><strong>${total}</strong><p>Барлық оқу режимі</p></section><section class="card progress-card"><small>Ең жоғары ұпай үлесі</small><strong>${total ? `${best}%` : "—"}</strong><p>Жиналған балл / мүмкін балл</p></section><section class="card progress-card"><small>Кестедегі орындалған</small><strong>${tasksDone}</strong><p>Оқу жоспары</p></section><section class="card progress-card"><small>Қайталаған кесте жолы</small><strong>${checksDone}</strong><p>Өзіңді тексеру</p></section><section class="card progress-card"><small>Қайталаған кітапша</small><strong>${booksRead}</strong><p>Кітапхана</p></section></div>
-    <div class="section-row"><div><div class="eyebrow">ҮЛГІ ДӘЛДІГІ</div><h2>Оқу қарқыныңды бақыла</h2></div></div>${trendChart}
+    <div class="progress-grid"><section class="card progress-card"><small>Аяқтаған тест</small><strong>${total}</strong><p>Барлық оқу режимі</p></section><section class="card progress-card"><small>Орташа ұпай үлесі</small><strong>${total ? `${average}%` : "—"}</strong><p>${total?`Ең жоғары нәтиже ${best}%`:"Нақты нәтижеден есептеледі"}</p></section><section class="card progress-card"><small>Дұрыс жауап</small><strong>${correctAnswers}</strong><p>Аяқталған тесттер бойынша</p></section><section class="card progress-card"><small>Оқу уақыты</small><strong>${studyMinutes}</strong><p>Жоспар және тест уақытынан, минут</p></section><section class="card progress-card"><small>Қайталау кезегі</small><strong>${store.reviewItems.length}</strong><p>${dueItems.length} сұрақ бүгін кезекте</p></section><section class="card progress-card"><small>Кестедегі орындалған</small><strong>${tasksDone}</strong><p>Жоспарланған тапсырмалар</p></section><section class="card progress-card"><small>Қайталаған кесте жолы</small><strong>${checksDone}</strong><p>Өзіңді тексеру</p></section><section class="card progress-card"><small>Қайталаған кітапша</small><strong>${booksRead}</strong><p>Кітапхана</p></section></div>
+    <section class="card daily-goal-card"><div><div class="eyebrow">БҮГІНГІ ОҚУ МАҚСАТЫ</div><strong>${minutesToday} / ${goal} минут · ${goalProgress}%</strong><p>${minutesToday>=goal?"Бүгінгі мақсатың орындалды.":`Мақсатқа ${goal-minutesToday} минут қалды.`}</p><div class="goal-progress" role="progressbar" aria-label="Бүгінгі оқу мақсаты" aria-valuenow="${Math.min(minutesToday,goal)}" aria-valuemin="0" aria-valuemax="${goal}"><i style="width:${goalProgress}%"></i></div></div><form class="goal-inline-form" data-daily-goal-form><label class="field-label" for="progress-daily-goal">Күндік минут мақсаты</label><select id="progress-daily-goal" name="dailyGoalMinutes">${[15,20,30,45,60,90,120].map((minutes)=>`<option value="${minutes}" ${goal===minutes?"selected":""}>${minutes} минут</option>`).join("")}</select><button class="button button-primary button-small">Мақсатты сақтау</button></form></section>
+    <div class="section-row"><div><div class="eyebrow">ЖЕКЕ СТАТИСТИКА</div><h2>Оқу барысының графигі</h2></div></div>${progressChart()}
+    <div class="section-row"><div><div class="eyebrow">ТӘУЕКЕЛГЕ НЕГІЗДЕЛГЕН ТАЛДАУ</div><h2>Әлсіз тақырыптар</h2></div></div>${weakTopics.length?`<section class="card card-pad weak-topic-list">${weakTopics.slice(0,8).map((topic)=>`<article class="weak-topic-row"><div><strong>${escapeHtml(topic.subject)} · ${escapeHtml(topic.topic)}</strong><small>${topic.percent}% оқу ұпайы · ${topic.questions} сұрақ · ${topic.attempts} тесттен</small></div><div class="weak-topic-value">${topic.percent}%</div></article>`).join("")}</section>`:`<section class="card card-pad"><p class="muted">${total?"Әлсіз тақырып деп белгілеуге кемінде үш сұрақтық дерек әлі жиналмады.":"Бірнеше тест тапсырғаннан кейін нақты нәтижелерден әлсіз тақырыптар анықталады."}</p></section>`}
+    <div class="section-row"><div><div class="eyebrow">КЕЛЕСІ ҚАДАМ</div><h2>Жеке дайындық ұсыныстары</h2></div></div>${recommendationsView(weakTopics,dueItems.length,minutesToday,goal)}
+    <div class="section-row"><div><div class="eyebrow">ҚАТЕ СҰРАҚТАР</div><h2>Жеке қайталау жинағы</h2></div></div>${reviewQueueView()}
     <div class="section-row"><div><div class="eyebrow">ТЕСТ ТАРИХЫ</div><h2>Соңғы тапсырғандарың</h2></div><button class="section-link" data-view="tests">Жаңа тест таңдау</button></div><section class="card card-pad">${total ? store.attempts.slice(0,12).map((attempt)=>`<div class="history-row"><strong>${escapeHtml(attempt.title)}</strong><small>${formatDate(attempt.date,{day:"numeric",month:"short",year:"numeric"})} · ${attempt.correct}/${attempt.total} дұрыс</small><span class="history-score">${accuracy(attempt)}%</span></div>`).join("") : `<div class="recent-empty"><span class="empty-icon">▤</span><strong>Нәтиже әзірге жоқ</strong><p>Алғашқы демо-тесті аяқтағанда, талдауың осы жерде шығады.</p><button class="button button-primary button-small" data-view="tests">Демо-тест таңдау</button></div>`}</section>
     <div class="section-row"><div><div class="eyebrow">ЕРКІН ҚОЛЖЕТІМДІЛІК</div><h2>Оқу деректеріңді басқару</h2></div></div><section class="card card-pad"><div class="notice" style="margin:0 0 16px"><span>✓</span><span>Демо-тесттер, қысқа конспектілер, кестелер және оқу жоспары тегін. Нәтижелер браузер жадында сақталады, қолданба серверіне жіберілмейді. Браузер дерегін өшірсең, сақталғандарың жоғалуы мүмкін.</span></div><div class="privacy-actions"><button class="button button-quiet button-small" data-action="export-progress">Деректерді көшіріп алу</button><button class="button button-quiet button-small" data-action="import-progress">Көшірмені біріктіру</button><button class="button button-danger button-small" data-action="clear-progress">Осы құрылғыдан өшіру</button><input id="progress-import" type="file" accept="application/json,.json" hidden></div><p class="source-note">Көшірме құрылғыңда өңделеді. Басқа адамға жібермес бұрын ішінде жеке мәлімет бар-жоғын тексер.</p></section>`;
 }
@@ -449,7 +529,7 @@ function progressView() {
 async function downloadProgress() {
   try {
     const snapshot = state.saveError
-      ? { format: "daiyn-ubt-progress", schemaVersion: 2, exportedAt: new Date().toISOString(), data: normalizeProgress(store) }
+      ? { format: "daiyn-ubt-progress", schemaVersion: 3, exportedAt: new Date().toISOString(), data: normalizeProgress(store) }
       : await exportSavedProgress();
     const url = URL.createObjectURL(new Blob([JSON.stringify(snapshot, null, 2)], { type: "application/json" }));
     const link = document.createElement("a"); link.href = url; link.download = `daiyn-ubt-progress-${todayKey()}.json`; link.click(); setTimeout(() => URL.revokeObjectURL(url), 1000);
@@ -458,7 +538,7 @@ async function downloadProgress() {
 }
 async function clearProgress() {
   if (!await clearSavedProgress()) { notify("Құрылғы жадын тазалай алмадым."); return; }
-  Object.assign(store, { attempts: [], checks: {}, tasks: [], minutesByDate: {}, readMaterials: [], reports: [], activeTest: null, latestResult: null });
+  Object.assign(store, { attempts: [], checks: {}, tasks: [], minutesByDate: {}, readMaterials: [], reports: [], reviewItems: [], dailyGoalMinutes: 30, activeTest: null, latestResult: null });
   state.activeTest = null; clearInterval(state.timer); state.timer = null; state.view = "progress"; render(); notify("Осы браузердегі оқу деректері өшірілді.");
 }
 function shareResult() {
@@ -479,14 +559,15 @@ async function copyReportText() {
     notify("Дайын мәтін көшірілді. Оны жоба иесіне өзің жібере аласың.");
   } catch { notify("Мәтін белгіленді. Көшіріп, жоба иесіне өзің жібер."); }
 }
-async function startMissedReview() {
-  const previous = store.latestResult;
-  if (!previous?.scoring?.answers) return;
-  const questions = previous.questions.filter((_, index) => previous.scoring.answers[index]?.status !== "correct");
-  if (!questions.length) return;
+async function startMissedReview(scope = "all") {
+  const items = [...store.reviewItems]
+    .filter((item) => scope !== "due" || item.dueAt <= todayKey())
+    .sort((left,right)=>left.dueAt.localeCompare(right.dueAt));
+  const questions = items.map((item)=>item.question);
+  if (!questions.length) { notify(scope==="due"?"Бүгін қайталауға кезек келген сұрақ жоқ.":"Қайталау жинағында сұрақ жоқ."); return; }
   const now = Date.now();
   const subjectIds = [...new Set(questions.map((question) => question.subjectId))];
-  state.activeTest = { mode: "review", title: "Қате сұрақтарды қайталау", subjectIds, subjects: subjectIds.map(subjectName), profileSubjectIds: previous.profileSubjectIds || [], questions, answers: {}, lastBySubject: Object.fromEntries(subjectIds.map((id) => [id, questions.findIndex((question) => question.subjectId === id)])), index: 0, startedAt: now, endsAt: now + Math.max(10, questions.length * 2) * 60 * 1000 };
+  state.activeTest = { mode: "review", title: scope==="due"?"Бүгінгі сұрақтарды қайталау":"Қате сұрақтарды қайталау", subjectIds, subjects: subjectIds.map(subjectName), profileSubjectIds: [], questions, answers: {}, lastBySubject: Object.fromEntries(subjectIds.map((id) => [id, questions.findIndex((question) => question.subjectId === id)])), index: 0, startedAt: now, endsAt: now + Math.max(10, questions.length * 2) * 60 * 1000 };
   store.activeTest = state.activeTest; await saveStore(); state.view = "taking"; state.finishConfirm = false; render(); clearInterval(state.timer); state.timer = setInterval(updateTimer, 1000);
 }
 
@@ -569,6 +650,12 @@ function render() {
   const views = { home: homeView, tests: testsView, taking: takingView, results: resultsView, library: libraryView, schedule: scheduleView, progress: progressView };
   const storageWarning = state.saveError ? `<div class="notice storage-warning" role="alert"><span aria-hidden="true">ⓘ</span><span>Прогресс браузерге сақталмады. Бұл бет жабылса, соңғы өзгерістер жоғалуы мүмкін. Қазір құрылғыңа көшірме жүктеп ал.</span><button class="button button-quiet button-small" data-action="export-progress">Көшірме жүктеу</button></div>` : "";
   app.innerHTML = `${storageWarning}${(views[state.view] || homeView)()}${reportDialogView()}`;
+  const minutesToday = store.minutesByDate[todayKey()] || 0;
+  const dailyGoal = store.dailyGoalMinutes || 30;
+  const progressLabel = document.querySelector("#today-progress-label");
+  const progressBar = document.querySelector(".help-progress i");
+  if (progressLabel) progressLabel.textContent = `${minutesToday} / ${dailyGoal} мин`;
+  if (progressBar) progressBar.style.width = `${Math.min(100, Math.round(minutesToday / dailyGoal * 100))}%`;
   document.querySelectorAll("[data-view]").forEach((button)=>button.classList.toggle("active",button.dataset.view===state.view || (state.view==="taking"&&button.dataset.view==="tests") || (state.view==="results"&&button.dataset.view==="progress")));
   if (state.view === "taking") updateTimer();
   const modal = document.querySelector(".finish-dialog,.report-dialog");
@@ -632,6 +719,23 @@ document.addEventListener("click", (event) => {
   if (action === "confirm-finish") { finishTest(); return; }
   if (action === "retry-test") { void retryTest(); return; }
   if (action === "retry-missed") { startMissedReview(); return; }
+  if (action === "review-due") { startMissedReview("due"); return; }
+  if (action === "review-all") { startMissedReview("all"); return; }
+  if (action === "progress-metric") {
+    if (["score","minutes"].includes(button.dataset.metric)) state.progressMetric = button.dataset.metric;
+    render(); return;
+  }
+  if (action === "select-progress-date") {
+    if (/^\d{4}-\d{2}-\d{2}$/.test(button.dataset.date)) state.selectedProgressDate = button.dataset.date;
+    render(); return;
+  }
+  if (action === "plan-topic") {
+    const topic = getWeakTopics(store.attempts).find((item)=>item.subjectId===button.dataset.subject&&item.topicId===button.dataset.topic);
+    if (!topic) { notify("Тақырып ұсынысы ескірген. Статистиканы қайта аш."); return; }
+    if (store.tasks.length>=200||store.tasks.filter((task)=>task.date===todayKey()).reduce((sum,task)=>sum+task.minutes,0)+15>360) { notify("Бүгінгі кестеге тапсырма қосу мүмкін болмады. Күндік жоспар шегін тексер."); return; }
+    store.tasks.push({id:`${Date.now()}-${Math.random().toString(16).slice(2,6)}`,date:todayKey(),subject:`${topic.subject} · ${topic.topic}`,minutes:15,done:false});
+    state.scheduleWeekOffset=0; state.view="schedule"; void saveStore(); render(); notify("Әлсіз тақырыпқа 15 минуттық жоспар қосылды."); return;
+  }
   if (action === "share-result") { shareResult(); return; }
   if (action === "report-question") {
     rememberModalTrigger(button);
@@ -710,6 +814,16 @@ document.addEventListener("submit", async (event) => {
     await saveStore();
     render();
     void copyReportText();
+    return;
+  }
+  if (event.target.matches("[data-daily-goal-form]")) {
+    event.preventDefault();
+    const minutes = Number(new FormData(event.target).get("dailyGoalMinutes"));
+    if (![15,20,30,45,60,90,120].includes(minutes)) { notify("Күндік оқу мақсатын тізімнен таңда."); return; }
+    store.dailyGoalMinutes = minutes;
+    const saved = await saveStore();
+    render();
+    if (saved) notify(`Күндік мақсат ${minutes} минут болып сақталды.`);
     return;
   }
   if (event.target.id !== "add-task-form") return;

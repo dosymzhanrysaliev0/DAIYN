@@ -8,7 +8,8 @@
 - Public build тек approved жазбаларды көшіріп, қазір unapproved сұрақтардың 16 JSON файлын да қамтымайды. `npm run check:build` тексерісі approved source ID/status-тарын public output-пен салыстырады; browser regression сұрақ JSON endpoint-терін қарайды.
 - Source Preview және loopback Private Preview checked практикаға қол жеткізе алады; public build approved-only болып қалады.
 - Прогресс IndexedDB-де сақталады; localStorage — mirror/fallback. Бұрынғы IDB жазбасы ескі mirror-ден басым болуы және fallback/reset жолдары unit test арқылы қамтылады.
-- 31 unit test, lint, typecheck, validate, coverage, public build/check:build, private build және Chromium browser regression іске қосылды. Толық нақты нәтижелер [TECHNICAL_AUDIT.md](TECHNICAL_AUDIT.md) құжатында.
+- Жеке статистика, 14 күндік график, қате сұрақтарды қайта тапсыру, әлсіз тақырып, жеке ұсыныс, күндік мақсат және 1/3/7/14/30 күндік spaced review локал прогресс дерегінен іске асады. Review жинағы 100 элементпен шектеледі және UI-де бұл шек ашық көрсетіледі. v2 прогресс сақталады; ескі backup-та мақсат өрісі болмағанда қазіргі күндік мақсат өзгермейді.
+- 36 unit test, lint (25 JS модулі/3 HTML), typecheck, validate, coverage, public build/check:build, private build және Chromium browser regression өтті. Browser suite 16 пән/150 нұсқа, жеке оқу сценарийлері, reload, public JSON gate және 320/390/768/1440 px responsive өлшемдерін қамтыды. Толық нәтижелер [TESTING.md](TESTING.md) құжатында.
 - Deploy, push және merge жасалмады. Мазмұн құқығы/сапа және толық WCAG/Safari/Firefox аудиті әлі release blocker/қалған жұмыс.
 
 | Талап | Мәртебе | Нақты дәлел / қалған жұмыс |
@@ -26,7 +27,7 @@
 | Қысқа демо | PARTIAL | Preview-дегі тексеру нұсқалары checked мәртебесімен белгіленеді; public build approved сұрақ жеткіліксіз болғанда combo/practice бастатпайды. Балл ресми емес. |
 | 16 пән банкі/валидатор | PASS (құрылым) / PARTIAL (сапа) | 3050 жазба: 3000 source-verified, 50 draft, 0 approved. Unit test және validate өтеді; адам сарапшысының тексеруі мен лицензияны қарау қажет. |
 | Соңғы 40 нәтижемен шектеу | PASS | Жасанды шектеу жоқ; unit test 55 нәтижені сақтайтынын дәлелдейді. |
-| IndexedDB, импорт және экспорт | PARTIAL | Chrome reload регрессиясы, IndexedDB/localStorage precedence және fallback unit test өтті; Safari/Firefox және үлкен файл QA керек. |
+| IndexedDB, импорт және экспорт | PARTIAL | Chrome reload регрессиясы, IndexedDB/localStorage precedence, fallback, ескі схема көшіруі және күндік мақсатты сақтау unit/browser test-тен өтті; Safari/Firefox және үлкен файл QA керек. |
 | Offline/PWA | PARTIAL | Сервер тоқтағанда shell қайта жүктеліп, тест/кітапхана/кесте навигациясы ашылды. Сұрақ JSON-ы интернетте бірінші рет алынғаннан кейін ғана офлайн кэштеледі; офлайн тестті толық аяқтау тексерілмеді. |
 | Қате туралы хабарлау | PARTIAL | Сұрақ ID, түрі және қысқа түсіндірмесі бар мәтін локал сақталып, көшіріледі; автоматты жеткізу арнасы жоқ. |
 | Қауіпсіздік headers және XSS | PARTIAL | CSP/escape/import шектеуі кодта бар; host response пен тәуелсіз XSS review керек. |
@@ -37,7 +38,8 @@
 | 10k–100k сұрақ масштабы | PARTIAL | Пәнге бөлек JSON; өнімділік benchmark жасалмаған. |
 | GitHub private және CI | PARTIAL | .github/workflows/quality.yml бар; папкада Git репозиторийі, remote, gh CLI жоқ. Workflow GitHub-та іске қосылмаған, push болмаған. |
 | Хостинг/жариялау/шығын | N/A | Жергілікті build қана; жариялау жасалмады. Міндетті жергілікті шығын 0 ₸/ай. |
-| Автоматты сынақтар | PASS | 31 Node test, 51 JavaScript модулі/3 HTML құжатының lint-і, typecheck, validate, coverage, public/private build, check:build және Chrome regression өтті 2026-12-09. |
+| Жеке оқу функциялары | PASS (local) | Статистика, 14 күндік score/minutes графигі, нақты attempt-тен weak topics/recommendation, күндік мақсат, 100 элементпен шектелген error retry collection, 1/3/7/14/30 spaced review; IndexedDB/localStorage прогресі жергілікті. |
+| Автоматты сынақтар | PASS | 36 Node test, 25 JavaScript модулі/3 HTML құжатының lint-і, typecheck, validate, coverage, public/private build, check:build және Chrome regression өтті 2026-12-09. |
 | Ашық/қараңғы режим | PASS (desktop smoke test) | Қолмен ауыстыру, негізгі бет пен пән каталогында қайта жүктегеннен кейін сақталу тексерілді; mobile/assistive-technology QA қалады. |
 
 ## Жариялауға дейін қалатын бөгеттер

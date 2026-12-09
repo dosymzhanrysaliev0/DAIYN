@@ -297,6 +297,61 @@ export function prepareSubjectQuestions(subject, bank, plan, random = Math.rando
 
 export const MAX_PRACTICE_VARIANT = 10;
 
+export function aggregateTopicPerformance(attempts) {
+  const topics = new Map();
+  for (const attempt of attempts || []) {
+    for (const item of attempt.byTopic || []) {
+      if (!item.topicId || !Number.isFinite(item.maxPoints) || item.maxPoints <= 0) continue;
+      const key = `${item.subjectId || item.subject}:${item.topicId}`;
+      const current = topics.get(key) || {
+        subjectId: item.subjectId || "",
+        subject: item.subject || "",
+        topicId: item.topicId,
+        topic: item.topic || item.topicId,
+        points: 0,
+        maxPoints: 0,
+        questions: 0,
+        attempts: 0,
+      };
+      current.points += Number(item.points) || 0;
+      current.maxPoints += item.maxPoints;
+      current.questions += Number(item.total) || 0;
+      current.attempts += 1;
+      topics.set(key, current);
+    }
+  }
+  return [...topics.values()].map((item) => ({
+    ...item,
+    percent: Math.round(item.points / item.maxPoints * 100),
+  }));
+}
+
+export function getWeakTopics(attempts, minimumQuestions = 3, thresholdPercent = 65) {
+  return aggregateTopicPerformance(attempts)
+    .filter((topic) => topic.questions >= minimumQuestions && topic.percent < thresholdPercent)
+    .sort((left, right) => left.percent - right.percent || right.questions - left.questions);
+}
+
+function addDays(dateKey, days) {
+  const date = new Date(`${dateKey}T12:00:00Z`);
+  date.setUTCDate(date.getUTCDate() + days);
+  return date.toISOString().slice(0, 10);
+}
+
+export function scheduleSpacedReview(item, correct, reviewedAt) {
+  const repetitions = correct ? Math.min(10, (item.repetitions || 0) + 1) : 0;
+  const intervals = [1, 3, 7, 14, 30];
+  const intervalDays = correct ? intervals[Math.min(repetitions, intervals.length - 1)] : 1;
+  return {
+    ...item,
+    repetitions,
+    intervalDays,
+    dueAt: addDays(reviewedAt, intervalDays),
+    lastReviewedAt: reviewedAt,
+    lastOutcome: correct ? "correct" : "incorrect",
+  };
+}
+
 export function resolvePracticeMode(manifest) {
   const buildMode = manifest?.buildMode;
   if (buildMode === "source-preview" || buildMode === "private-preview") return "development";
