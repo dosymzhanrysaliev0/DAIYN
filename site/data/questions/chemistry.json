@@ -6881,6 +6881,776 @@
           "officialSection": "Химия және қоршаған орта"
         }
       ]
+    },
+    {
+      "id": "variant-ten-section-1",
+      "title": "Заттардың бөлшектері",
+      "questions": [
+        {
+          "id": "chemistry-v10-01",
+          "subjectId": "chemistry",
+          "topicId": "variant-ten-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Электрондық конфигурациядағы 3p⁴ белгісінің жоғарғы 4 саны нені білдіреді?",
+          "answers": [
+            "Үшінші қабаттағы протон санын",
+            "p-орбитальдардың санын",
+            "3p-деңгейшесіндегі электрон санын",
+            "Атомдағы нейтрон санын"
+          ],
+          "correctIndex": 2,
+          "explanation": "Электрондық конфигурацияда деңгейше әрпінің үстіндегі сан сол деңгейшедегі электрондар санын көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 6.4-бөлім",
+            "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Электрондық конфигурациядағы жоғарғы сан тиісті деңгейшедегі электрон санын көрсетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Электрондық конфигурация белгіленімі",
+          "learningObjective": "Электрондық конфигурациядағы қабат, деңгейше және электрон саны белгілерін түсіндіру.",
+          "officialSection": "Заттардың бөлшектері"
+        },
+        {
+          "id": "chemistry-v10-02",
+          "subjectId": "chemistry",
+          "topicId": "variant-ten-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бірдей n = 3 қабатында 3s және 3p деңгейшелерінің қайсысының энергиясы төмен?",
+          "answers": [
+            "3s",
+            "3p",
+            "Екеуінің энергиясы әрқашан тең",
+            "3p тек бос кезде төмен"
+          ],
+          "correctIndex": 0,
+          "explanation": "Бір қабат ішінде s деңгейшесі p деңгейшесінен төмен энергиялы болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 6.4-бөлім",
+            "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бір қабат ішінде орбиталь энергиялары s < p < d < f ретімен өседі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Атомдық орбиталь энергиясы",
+          "learningObjective": "Бір қабаттағы s және p деңгейшелерінің салыстырмалы энергиясын анықтау.",
+          "officialSection": "Заттардың бөлшектері"
+        },
+        {
+          "id": "chemistry-v10-03",
+          "subjectId": "chemistry",
+          "topicId": "variant-ten-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Орталық атомның айналасында үш электрондық тығыздық аймағы болса, VSEPR бойынша электрон-жұп геометриясы қандай?",
+          "answers": [
+            "Сызықтық",
+            "Тетраэдрлік",
+            "Октаэдрлік",
+            "Жазық үшбұрышты"
+          ],
+          "correctIndex": 3,
+          "explanation": "Үш электрондық аймақ бір-бірінен тебілуді азайту үшін жазық үшбұрышты геометрияда орналасады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 7.6-бөлім",
+            "url": "https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "VSEPR бойынша орталық атом маңындағы үш электрондық аймақ жазық үшбұрышты орналасады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "VSEPR электрон-жұп геометриясы",
+          "learningObjective": "Орталық атом маңындағы электрондық аймақ санын кеңістіктік геометриямен сәйкестендіру.",
+          "officialSection": "Заттардың бөлшектері"
+        },
+        {
+          "id": "chemistry-v10-04",
+          "subjectId": "chemistry",
+          "topicId": "variant-ten-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бейтарап атомдар мен молекулалар арасында уақытша дипольдерден пайда болатын тартылыс қалай аталады?",
+          "answers": [
+            "Иондық байланыс",
+            "Лондон дисперсиялық күші",
+            "Металдық байланыс",
+            "Коваленттік байланыстың өзі"
+          ],
+          "correctIndex": 1,
+          "explanation": "Электрондардың лездік біркелкі емес таралуы уақытша және индукцияланған дипольдер туғызып, дисперсиялық тартылыс жасайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 10.1-бөлім",
+            "url": "https://openstax.org/books/chemistry-2e/pages/10-1-intermolecular-forces"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Лондон дисперсиялық күші уақытша және индукцияланған дипольдердің тартылуынан пайда болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Лондон дисперсиялық күші",
+          "learningObjective": "Бейтарап бөлшектер арасындағы дисперсиялық күштің пайда болуын тану.",
+          "officialSection": "Заттардың бөлшектері"
+        },
+        {
+          "id": "chemistry-v10-08",
+          "subjectId": "chemistry",
+          "topicId": "variant-ten-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бірдей температурада молекулааралық тартылыс күштірек сұйықтың бу қысымы әдетте қандай болады?",
+          "answers": [
+            "Жоғарырақ",
+            "Әрқашан өзгеріссіз",
+            "Тек ыдыс көлеміне тәуелді",
+            "Төменірек"
+          ],
+          "correctIndex": 3,
+          "explanation": "Күшті молекулааралық тартылыс молекулалардың сұйықтан ұшуын тежеп, бу қысымын төмендетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 10.3-бөлім",
+            "url": "https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Күшті молекулааралық тартылыс булануды тежеп, тепе-тең бу қысымын төмендетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Молекулааралық күш және бу қысымы",
+          "learningObjective": "Молекулааралық тартылыс күшін сұйықтың бу қысымымен байланыстыру.",
+          "officialSection": "Заттардың бөлшектері"
+        },
+        {
+          "id": "chemistry-v10-09",
+          "subjectId": "chemistry",
+          "topicId": "variant-ten-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ерітіндідегі еріген зат концентрациясы оның берілген жағдайдағы ерігіштігіне тең болса, ерітінді қалай аталады?",
+          "answers": [
+            "Қанықпаған",
+            "Аса сұйытылған",
+            "Қаныққан",
+            "Газ тәрізді"
+          ],
+          "correctIndex": 2,
+          "explanation": "Еріген зат концентрациясы ерігіштік шегіне жеткен ерітінді қаныққан деп аталады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 11.3-бөлім",
+            "url": "https://openstax.org/books/chemistry-2e/pages/11-3-solubility"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Еріген зат концентрациясы ерігіштікке тең болған ерітінді қаныққан болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Қаныққан ерітінді",
+          "learningObjective": "Ерітінді күйін концентрацияның ерігіштікпен салыстырылуына қарай анықтау.",
+          "officialSection": "Заттардың бөлшектері"
+        },
+        {
+          "id": "chemistry-v10-10",
+          "subjectId": "chemistry",
+          "topicId": "variant-ten-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қалыпты қайнау температурасы сұйықтың бу қысымы қандай мәнге жеткенде анықталады?",
+          "answers": [
+            "0 атм",
+            "1 атм",
+            "2 атм",
+            "Тек қаныққан бу болмайтын мәнде"
+          ],
+          "correctIndex": 1,
+          "explanation": "Қалыпты қайнау температурасы — сұйық бу қысымы 1 атм-ға тең болатын температура.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 10.3-бөлім",
+            "url": "https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қалыпты қайнау температурасында сұйықтың тепе-тең бу қысымы 1 атм болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Қалыпты қайнау температурасы",
+          "learningObjective": "Қайнау температурасын бу қысымы мен сыртқы қысымның теңдігі арқылы анықтау.",
+          "officialSection": "Заттардың бөлшектері"
+        },
+        {
+          "id": "chemistry-v10-13",
+          "subjectId": "chemistry",
+          "topicId": "variant-ten-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жабық ыдыста сұйық пен оның буы динамикалық тепе-теңдікке жеткенде қандай шарт орындалады?",
+          "answers": [
+            "Булану мен конденсация жылдамдықтары тең, екі үдеріс те жалғасады",
+            "Булану толығымен тоқтайды",
+            "Барлық бу бірден сұйыққа айналады",
+            "Конденсация буланудан әрдайым жылдам"
+          ],
+          "correctIndex": 0,
+          "explanation": "Динамикалық тепе-теңдікте булану мен конденсация жылдамдықтары тең, бірақ молекулалар екі бағытта да ауысады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 10.3-бөлім",
+            "url": "https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Сұйық-бу тепе-теңдігінде булану және конденсация жылдамдықтары тең болып, екі процесс жалғасады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Булану-конденсация тепе-теңдігі",
+          "learningObjective": "Динамикалық тепе-теңдікті үдерістердің жылдамдығы арқылы сипаттау.",
+          "officialSection": "Заттардың бөлшектері"
+        },
+        {
+          "id": "chemistry-v10-14",
+          "subjectId": "chemistry",
+          "topicId": "variant-ten-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Еріген заттың концентрациясы оның ерігіштігінен жоғары болатын ерітінді қалай аталады?",
+          "answers": [
+            "Қаныққан",
+            "Аса қаныққан",
+            "Қанықпаған",
+            "Стандартты"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ерігіштіктен артық концентрациясы бар ерітінді аса қаныққан және тепе-теңдік емес күйде болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 11.3-бөлім",
+            "url": "https://openstax.org/books/chemistry-2e/pages/11-3-solubility"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Еріген зат концентрациясы ерігіштіктен жоғары ерітінді аса қаныққан болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Аса қаныққан ерітінді",
+          "learningObjective": "Ерітінді концентрациясын ерігіштікпен салыстырып күйін анықтау.",
+          "officialSection": "Заттардың бөлшектері"
+        },
+        {
+          "id": "chemistry-v10-15",
+          "subjectId": "chemistry",
+          "topicId": "variant-ten-section-1",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Таулы жерде атмосфералық қысым төмендегенде су неге төменірек температурада қайнайды?",
+          "answers": [
+            "Судың химиялық құрамы өзгереді",
+            "Судың молекулалары жоғалады",
+            "Атмосфералық қысым бу қысымын үнемі арттырады",
+            "Қайнау үшін қажет бу қысымы сыртқы қысымға төменірек температурада теңеседі"
+          ],
+          "correctIndex": 3,
+          "explanation": "Қайнау бу қысымы сыртқы қысымға тең болғанда басталады; сыртқы қысым төмен болса, теңдік төмен температурада орнайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 10.3-бөлім",
+            "url": "https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Сұйық сыртқы қысымы төмендегенде бу қысымы сол мәнге төмен температурада жетіп, қайнау температурасы төмендейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Сыртқы қысым және қайнау температурасы",
+          "learningObjective": "Сыртқы қысымның қайнау температурасына әсерін бу қысымы арқылы түсіндіру.",
+          "officialSection": "Заттардың бөлшектері"
+        }
+      ]
+    },
+    {
+      "id": "variant-ten-section-3",
+      "title": "Химиялық реакциялардың энергетикасы",
+      "questions": [
+        {
+          "id": "chemistry-v10-05",
+          "subjectId": "chemistry",
+          "topicId": "variant-ten-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бензин молекулаларында сақталған энергия, отын жанғанда механикалық қозғалысқа айналатын бастапқы түрі бойынша қандай энергия?",
+          "answers": [
+            "Дыбыс энергиясы",
+            "Ядролық байланыс энергиясы",
+            "Химиялық потенциалдық энергия",
+            "Тек жарық энергиясы"
+          ],
+          "correctIndex": 2,
+          "explanation": "Отын молекулаларындағы химиялық энергия — потенциалдық энергия; жану кезінде ол өзге түрлерге, соның ішінде механикалық энергияға ауыса алады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 5.1-бөлім",
+            "url": "https://openstax.org/books/chemistry-2e/pages/5-1-energy-basics"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бензиндегі химиялық энергия — потенциалдық энергия, жанғанда басқа түрлерге айналады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Химиялық энергияның түрі",
+          "learningObjective": "Химиялық жүйелердегі энергияны потенциалдық және кинетикалық түрлерімен байланыстыру.",
+          "officialSection": "Химиялық реакциялардың энергетикасы"
+        },
+        {
+          "id": "chemistry-v10-06",
+          "subjectId": "chemistry",
+          "topicId": "variant-ten-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Энергияны ғылымда қалай анықтауға болады?",
+          "answers": [
+            "Жылу беруге немесе жұмыс атқаруға қабілет",
+            "Заттағы бөлшектер саны",
+            "Дененің көлемі",
+            "Тек қозғалыс жылдамдығы"
+          ],
+          "correctIndex": 0,
+          "explanation": "Энергия — жылу беруге немесе жұмыс атқаруға қабілет.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 5.1-бөлім",
+            "url": "https://openstax.org/books/chemistry-2e/pages/5-1-energy-basics"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Энергия жылу беруге немесе жұмыс атқаруға қабілет ретінде анықталады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Энергияның анықтамасы",
+          "learningObjective": "Энергия ұғымын химиялық және физикалық өзгерістер контексінде анықтау.",
+          "officialSection": "Химиялық реакциялардың энергетикасы"
+        },
+        {
+          "id": "chemistry-v10-07",
+          "subjectId": "chemistry",
+          "topicId": "variant-ten-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Температурасы әртүрлі екі дене жанасқанда жылу өздігінен қай бағытта беріледі?",
+          "answers": [
+            "Салқын денеден жылы денеге",
+            "Екі бағытта да тек бірдей мөлшерде",
+            "Тек массасы аз денеге",
+            "Жылы денеден салқын денеге"
+          ],
+          "correctIndex": 3,
+          "explanation": "Жылулық энергия жылы денеден салқын денеге өтіп, температуралары теңескенше алмасады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 5.1-бөлім",
+            "url": "https://openstax.org/books/chemistry-2e/pages/5-1-energy-basics"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жылулық энергия жоғары температуралы денеден төмен температуралы денеге беріледі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Жылу алмасу бағыты",
+          "learningObjective": "Жылудың өздігінен берілу бағытын температурамен анықтау.",
+          "officialSection": "Химиялық реакциялардың энергетикасы"
+        }
+      ]
+    },
+    {
+      "id": "variant-ten-section-4",
+      "title": "Химия және өмір",
+      "questions": [
+        {
+          "id": "chemistry-v10-16",
+          "subjectId": "chemistry",
+          "topicId": "variant-ten-section-4",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қанттың немесе глюкозаның химиялық түрі әртүрлі болса да, бірдей молял ерітінділерінің қай қасиеті бірдей болуы күтіледі?",
+          "answers": [
+            "Еріген заттың түсі",
+            "Қайнау температурасының көтерілуі",
+            "Еріткіштің химиялық құрамы",
+            "Молекула пішіні"
+          ],
+          "correctIndex": 1,
+          "explanation": "Коллигативтік әсер еріген бөлшектердің жалпы мөлшеріне тәуелді, олардың химиялық түріне емес.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 11.4-бөлім",
+            "url": "https://openstax.org/books/chemistry-2e/pages/11-4-colligative-properties"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Коллигативтік әсерлер еріген бөлшектердің жалпы санына тәуелді, химиялық сәйкестігіне тәуелді емес."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Коллигативтік қасиеттер",
+          "learningObjective": "Ерітінді қасиеттерін еріген бөлшектер санына тәуелділігі бойынша салыстыру.",
+          "officialSection": "Химия және өмір"
+        },
+        {
+          "id": "chemistry-v10-20",
+          "subjectId": "chemistry",
+          "topicId": "variant-ten-section-4",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Идеал ерітіндіде глюкозаның концентрациясы 0,10 моль/л, температура 300 K. R = 0,0821 л·атм/(моль·K) болса, осмостық қысым шамамен неге тең?",
+          "answers": [
+            "2,46 атм",
+            "0,00246 атм",
+            "24,6 атм",
+            "0,10 атм"
+          ],
+          "correctIndex": 0,
+          "explanation": "Осмостық қысым Π = MRT = 0,10 × 0,0821 × 300 ≈ 2,46 атм.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 11.4-бөлім",
+            "url": "https://openstax.org/books/chemistry-2e/pages/11-4-colligative-properties"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Сұйытылған ерітіндінің осмостық қысымы Π = MRT қатынасымен анықталады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Осмостық қысымды есептеу",
+          "learningObjective": "Ерітінді концентрациясы мен абсолют температурадан осмостық қысымды есептеу.",
+          "officialSection": "Химия және өмір"
+        }
+      ]
+    },
+    {
+      "id": "variant-ten-section-5",
+      "title": "Химия және қоршаған орта",
+      "questions": [
+        {
+          "id": "chemistry-v10-11",
+          "subjectId": "chemistry",
+          "topicId": "variant-ten-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Температура тұрақты кезде газдың үстіндегі парциал қысым артса, оның сұйықта ерігіштігі қалай өзгереді?",
+          "answers": [
+            "Азаяды",
+            "Өзгермейді",
+            "Артады",
+            "Алдымен нөл болады"
+          ],
+          "correctIndex": 2,
+          "explanation": "Генри заңы бойынша газдың сұйықтағы ерігіштігі оның үстіндегі парциал қысымға тура пропорционал.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 11.3-бөлім",
+            "url": "https://openstax.org/books/chemistry-2e/pages/11-3-solubility"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тұрақты температурада газдың сұйықта ерігіштігі оның парциал қысымы артқан сайын артады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Генри заңы",
+          "learningObjective": "Газ қысымының ерігіштікке әсерін түсіндіру.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v10-12",
+          "subjectId": "chemistry",
+          "topicId": "variant-ten-section-5",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Өзен суының температурасы көтерілгенде ондағы еріген оттек мөлшері әдетте қалай өзгереді?",
+          "answers": [
+            "Азаяды, себебі газдардың суда ерігіштігі температура артқанда төмендейді",
+            "Артады, себебі барлық газдар ыстық суда жақсы ериді",
+            "Өзгермейді, ерігіштік температураға тәуелсіз",
+            "Оттек бірден химиялық элементке айналады"
+          ],
+          "correctIndex": 0,
+          "explanation": "Жылыған суда оттектің ерігіштігі төмендеп, су экожүйелеріне қолжетімді оттек азаюы мүмкін.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 11.3-бөлім",
+            "url": "https://openstax.org/books/chemistry-2e/pages/11-3-solubility"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Су температурасы көтерілгенде оттектің ерігіштігі төмендеп, су экожүйесіне қауіп төндіруі мүмкін."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Термиялық ластану және оттек",
+          "learningObjective": "Су температурасының өзгерісін еріген оттек пен экожүйе жағдайымен байланыстыру.",
+          "officialSection": "Химия және қоршаған орта"
+        }
+      ]
+    },
+    {
+      "id": "variant-ten-section-6",
+      "title": "Есептер",
+      "questions": [
+        {
+          "id": "chemistry-v10-17",
+          "subjectId": "chemistry",
+          "topicId": "variant-ten-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тұрақты температурада газдың ерігіштігі 0,020 моль/л қысым 0,80 атм болғанда өлшенді. Қысым 1,20 атм-ға көтерілсе, ерігіштік шамамен неше моль/л болады?",
+          "answers": [
+            "0,013",
+            "0,020",
+            "0,050",
+            "0,030"
+          ],
+          "correctIndex": 3,
+          "explanation": "Генри заңы бойынша ерігіштік қысымға тура пропорционал: 0,020 × 1,20/0,80 = 0,030 моль/л.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 11.3-бөлім",
+            "url": "https://openstax.org/books/chemistry-2e/pages/11-3-solubility"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тұрақты температурада газ ерігіштігі парциал қысымға тура пропорционал."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Генри заңы бойынша есептеу",
+          "learningObjective": "Қысым өзгергендегі газ ерігіштігін пропорционалдық қатынаспен есептеу.",
+          "officialSection": "Есептер"
+        },
+        {
+          "id": "chemistry-v10-18",
+          "subjectId": "chemistry",
+          "topicId": "variant-ten-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "0,24 моль еріген зат 0,40 кг еріткіште ерітілді. Ерітіндінің молялдығы қандай?",
+          "answers": [
+            "0,096 моль/кг",
+            "0,60 моль/кг",
+            "1,67 моль/кг",
+            "0,40 моль/кг"
+          ],
+          "correctIndex": 1,
+          "explanation": "Молялдық = еріген зат моль саны / еріткіш массасы (кг) = 0,24/0,40 = 0,60 моль/кг.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 11.4-бөлім",
+            "url": "https://openstax.org/books/chemistry-2e/pages/11-4-colligative-properties"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Молялдық еріген заттың моль санын еріткіштің килограмына бөлу арқылы есептеледі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Молялдықты есептеу",
+          "learningObjective": "Еріген зат мөлшері мен еріткіш массасынан молялдықты табу.",
+          "officialSection": "Есептер"
+        },
+        {
+          "id": "chemistry-v10-19",
+          "subjectId": "chemistry",
+          "topicId": "variant-ten-section-6",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Судағы ұшпайтын, электролит емес ерітіндінің молялдығы 0,50 моль/кг. Судың Kf = 1,86 °C·кг/моль және таза судың қату температурасы 0 °C болса, ерітіндінің қату температурасы қандай?",
+          "answers": [
+            "+0,93 °C",
+            "−3,72 °C",
+            "−0,93 °C",
+            "0 °C"
+          ],
+          "correctIndex": 2,
+          "explanation": "Қату температурасының төмендеуі ΔTf = Kf·m = 1,86 × 0,50 = 0,93 °C. Сондықтан ерітінді 0−0,93 = −0,93 °C-та қатады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 11.4-бөлім",
+            "url": "https://openstax.org/books/chemistry-2e/pages/11-4-colligative-properties"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ұшпайтын еріген заттың қату температурасын төмендету шамасы ΔTf = Kf·m қатынасымен анықталады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Қату температурасының төмендеуін есептеу",
+          "learningObjective": "Молялдық пен криоскопиялық тұрақтыны пайдаланып ерітіндінің қату температурасын табу.",
+          "officialSection": "Есептер"
+        }
+      ]
     }
   ]
 }
