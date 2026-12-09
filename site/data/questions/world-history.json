@@ -6869,6 +6869,764 @@
           "officialSection": "Жаңа заман"
         }
       ]
+    },
+    {
+      "id": "world-history-v10-peacekeeping",
+      "title": "БҰҰ бітімгерлігі",
+      "questions": [
+        {
+          "id": "world-history-v10-01",
+          "subjectId": "world-history",
+          "topicId": "world-history-v10-peacekeeping",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "БҰҰ-ның бітімгерлік қызметі қай жылы басталды?",
+          "answers": [
+            "1945 жылы",
+            "1956 жылы",
+            "1948 жылы",
+            "1960 жылы"
+          ],
+          "correctIndex": 2,
+          "explanation": "БҰҰ бітімгерлігі 1948 жылы Қауіпсіздік Кеңесі Таяу Шығысқа әскери бақылаушыларды жіберуге рұқсат берген кезде басталды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "UN Peacekeeping, Our history",
+            "url": "https://peacekeeping.un.org/en/our-history"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "БҰҰ бітімгерлігі 1948 жылы Қауіпсіздік Кеңесі Таяу Шығысқа әскери бақылаушыларды жіберуге рұқсат берген кезде басталды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "БҰҰ бітімгерлігінің басталуы",
+          "learningObjective": "БҰҰ бітімгерлік қызметінің басталу жылын анықтау.",
+          "officialSection": "ХХ ғасырдың екінші жартысындағы әлем"
+        },
+        {
+          "id": "world-history-v10-02",
+          "subjectId": "world-history",
+          "topicId": "world-history-v10-peacekeeping",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "БҰҰ-ның алғашқы бітімгерлік операциясы қалай аталды?",
+          "answers": [
+            "UNTSO",
+            "UNEF I",
+            "ONUC",
+            "UNPROFOR"
+          ],
+          "correctIndex": 0,
+          "explanation": "БҰҰ-ның алғашқы бітімгерлік миссиясы United Nations Truce Supervision Organization (UNTSO) деп аталды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "UN Peacekeeping, Our history",
+            "url": "https://peacekeeping.un.org/en/our-history"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "БҰҰ-ның алғашқы бітімгерлік миссиясы United Nations Truce Supervision Organization (UNTSO) деп аталды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "UNTSO миссиясы",
+          "learningObjective": "БҰҰ-ның алғашқы бітімгерлік миссиясын деректен тану.",
+          "officialSection": "ХХ ғасырдың екінші жартысындағы әлем"
+        },
+        {
+          "id": "world-history-v10-03",
+          "subjectId": "world-history",
+          "topicId": "world-history-v10-peacekeeping",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "UNTSO бастапқыда қандай міндет атқарды?",
+          "answers": [
+            "Суэц каналын басқарды",
+            "Кипрде парламент сайлауын ұйымдастырды",
+            "Конгода тұрақты үкімет құрды",
+            "Израиль мен араб көршілері арасындағы бітім келісімін бақылап отырды"
+          ],
+          "correctIndex": 3,
+          "explanation": "UNTSO-ның бастапқы рөлі Израиль мен оның араб көршілері арасындағы бітім келісімін бақылау болды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "UN Peacekeeping, Our history",
+            "url": "https://peacekeeping.un.org/en/our-history"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "UNTSO-ның бастапқы рөлі Израиль мен оның араб көршілері арасындағы бітім келісімін бақылау болды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "UNTSO мандаты",
+          "learningObjective": "Бітімгерлік бақылау миссиясының нақты міндетін деректен ажырату.",
+          "officialSection": "ХХ ғасырдың екінші жартысындағы әлем"
+        },
+        {
+          "id": "world-history-v10-04",
+          "subjectId": "world-history",
+          "topicId": "world-history-v10-peacekeeping",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Суэц дағдарысына жауап ретінде 1956 жылы орналастырылған БҰҰ-ның алғашқы қарулы бітімгерлік күші қалай аталды?",
+          "answers": [
+            "UNMOGIP",
+            "UNEF I",
+            "ONUC",
+            "UNTAG"
+          ],
+          "correctIndex": 1,
+          "explanation": "БҰҰ-ның алғашқы қарулы бітімгерлік операциясы UNEF I 1956 жылы Суэц дағдарысына байланысты орналастырылды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "UN Peacekeeping, Our history",
+            "url": "https://peacekeeping.un.org/en/our-history"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "БҰҰ-ның алғашқы қарулы бітімгерлік операциясы UNEF I 1956 жылы Суэц дағдарысына байланысты орналастырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "UNEF I және Суэц дағдарысы",
+          "learningObjective": "Алғашқы қарулы бітімгерлік операцияны тиісті дағдарыспен байланыстыру.",
+          "officialSection": "ХХ ғасырдың екінші жартысындағы әлем"
+        },
+        {
+          "id": "world-history-v10-05",
+          "subjectId": "world-history",
+          "topicId": "world-history-v10-peacekeeping",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "БҰҰ-ның Конгодағы операциясы (ONUC) қай жылы басталды?",
+          "answers": [
+            "1948 жылы",
+            "1956 жылы",
+            "1988 жылы",
+            "1960 жылы"
+          ],
+          "correctIndex": 3,
+          "explanation": "БҰҰ-ның Конгодағы операциясы ONUC 1960 жылы басталды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "UN Peacekeeping, Our history",
+            "url": "https://peacekeeping.un.org/en/our-history"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "БҰҰ-ның Конгодағы операциясы ONUC 1960 жылы басталды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "ONUC миссиясы",
+          "learningObjective": "ONUC операциясының басталу жылын еске түсіру.",
+          "officialSection": "ХХ ғасырдың екінші жартысындағы әлем"
+        },
+        {
+          "id": "world-history-v10-06",
+          "subjectId": "world-history",
+          "topicId": "world-history-v10-peacekeeping",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1988 жылы Нобель бейбітшілік сыйлығына ие болған қызметті таңдаңыз.",
+          "answers": [
+            "НАТО-ның Парламенттік ассамблеясы",
+            "Еуропалық көмір және болат бірлестігі",
+            "БҰҰ бітімгерлік күштері",
+            "NASA-ның Аполлон бағдарламасы"
+          ],
+          "correctIndex": 2,
+          "explanation": "БҰҰ бітімгерлері 1988 жылы Нобель бейбітшілік сыйлығымен марапатталды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "UN Peacekeeping, Our history",
+            "url": "https://peacekeeping.un.org/en/our-history"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "БҰҰ бітімгерлері 1988 жылы Нобель бейбітшілік сыйлығымен марапатталды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Бітімгерлер және Нобель сыйлығы",
+          "learningObjective": "БҰҰ бітімгерлігінің халықаралық мойындалуын дерекпен байланыстыру.",
+          "officialSection": "ХХ ғасырдың екінші жартысындағы әлем"
+        },
+        {
+          "id": "world-history-v10-07",
+          "subjectId": "world-history",
+          "topicId": "world-history-v10-peacekeeping",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "БҰҰ бітімгерлерінің саны 1989 жылғы 11 000-нан 1994 жылы 75 000-ға өсті. Бастапқы санға қатысты өсім шамамен қанша пайыз болды?",
+          "answers": [
+            "64%",
+            "582%",
+            "682%",
+            "6.8%"
+          ],
+          "correctIndex": 1,
+          "explanation": "Алдымен өсімді табамыз: 75 000 − 11 000 = 64 000. Бастапқы санға бөлсек, 64 000 / 11 000 × 100 ≈ 581.8%, яғни шамамен 582%.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "UN Peacekeeping, Our history",
+            "url": "https://peacekeeping.un.org/en/our-history"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "БҰҰ келтірген 1989 жылғы 11 000 және 1994 жылғы 75 000 көрсеткіштері бойынша салыстырмалы өсім (75 000−11 000)/11 000×100 ≈ 581.8%, жуықтап 582% болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Бітімгерлік көлемінің өзгеруі",
+          "learningObjective": "Тарихи деректегі екі санды салыстырып, абсолют өсімді есептеу.",
+          "officialSection": "ХХ ғасырдың екінші жартысындағы әлем"
+        },
+        {
+          "id": "world-history-v10-08",
+          "subjectId": "world-history",
+          "topicId": "world-history-v10-peacekeeping",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1989–1994 жылдары Қауіпсіздік Кеңесі қанша жаңа бітімгерлік операцияға рұқсат берді?",
+          "answers": [
+            "20",
+            "8",
+            "12",
+            "35"
+          ],
+          "correctIndex": 0,
+          "explanation": "1989–1994 жылдар аралығында Қауіпсіздік Кеңесі 20 жаңа бітімгерлік операцияға рұқсат берді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "UN Peacekeeping, Our history",
+            "url": "https://peacekeeping.un.org/en/our-history"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "1989–1994 жылдар аралығында Қауіпсіздік Кеңесі 20 жаңа бітімгерлік операцияға рұқсат берді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Қырғи қабақ соғыстан кейінгі операциялар",
+          "learningObjective": "1989–1994 жылдардағы миссиялар санын ресми хронологиядан табу.",
+          "officialSection": "ХХ ғасырдың екінші жартысындағы әлем"
+        }
+      ]
+    },
+    {
+      "id": "world-history-v10-europe",
+      "title": "НАТО және Еуропадағы өзгерістер",
+      "questions": [
+        {
+          "id": "world-history-v10-09",
+          "subjectId": "world-history",
+          "topicId": "world-history-v10-europe",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Грекия мен Түркия НАТО-ға қай жылы қосылды?",
+          "answers": [
+            "1949 жылы",
+            "1952 жылы",
+            "1955 жылы",
+            "1982 жылы"
+          ],
+          "correctIndex": 1,
+          "explanation": "Грекия мен Түркия 1952 жылы НАТО-ға қосылды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NATO, How each country became a NATO member",
+            "url": "https://www.nato.int/en/about-us/organization/nato-member-countries"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Грекия мен Түркия 1952 жылы НАТО-ға қосылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Грекия мен Түркияның НАТО-ға қосылуы",
+          "learningObjective": "Қырғи қабақ соғыс кезеңіндегі НАТО кеңеюінің жылын анықтау.",
+          "officialSection": "ХХ ғасырдың екінші жартысындағы әлем"
+        },
+        {
+          "id": "world-history-v10-10",
+          "subjectId": "world-history",
+          "topicId": "world-history-v10-europe",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "НАТО дерегіне сәйкес, Германия Федеративтік Республикасы 1955 жылғы 6 мамырда қандай мәртебеге ие болды?",
+          "answers": [
+            "Ұйымның 12-негізін қалаушы мүшесі болды",
+            "Еуропалық Одаққа мүше болды",
+            "Варшава шарты ұйымын құрды",
+            "НАТО-ның 15-мүшесі болды"
+          ],
+          "correctIndex": 3,
+          "explanation": "Германия Федеративтік Республикасы 1955 жылғы 6 мамырда НАТО-ның 15-мүшесі болды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NATO, How each country became a NATO member",
+            "url": "https://www.nato.int/en/about-us/organization/nato-member-countries"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Германия Федеративтік Республикасы 1955 жылғы 6 мамырда НАТО-ның 15-мүшесі болды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Батыс Германияның НАТО-ға қосылуы",
+          "learningObjective": "Мүшелік күнін және оның ұйым ішіндегі ретін дерекпен сәйкестендіру.",
+          "officialSection": "ХХ ғасырдың екінші жартысындағы әлем"
+        },
+        {
+          "id": "world-history-v10-11",
+          "subjectId": "world-history",
+          "topicId": "world-history-v10-europe",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1999 жылы НАТО-ға қосылған алғашқы бұрынғы Варшава шарты елдерінің қатарын таңдаңыз.",
+          "answers": [
+            "Австрия, Швеция және Финляндия",
+            "Грекия, Түркия және Италия",
+            "Чехия, Венгрия және Польша",
+            "Испания, Португалия және Франция"
+          ],
+          "correctIndex": 2,
+          "explanation": "Чехия, Венгрия және Польша 1999 жылы НАТО-ға қосылған алғашқы бұрынғы Варшава шарты мүшелері болды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NATO, How each country became a NATO member",
+            "url": "https://www.nato.int/en/about-us/organization/nato-member-countries"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Чехия, Венгрия және Польша 1999 жылы НАТО-ға қосылған алғашқы бұрынғы Варшава шарты мүшелері болды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "1999 жылғы НАТО кеңеюі",
+          "learningObjective": "Алғашқы кеңею толқынына енген мемлекеттерді ресми дерекпен анықтау.",
+          "officialSection": "ХХ ғасырдың екінші жартысындағы әлем"
+        },
+        {
+          "id": "world-history-v10-12",
+          "subjectId": "world-history",
+          "topicId": "world-history-v10-europe",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Испания НАТО-ға қай жылы қосылды?",
+          "answers": [
+            "1982 жылы",
+            "1952 жылы",
+            "1955 жылы",
+            "1999 жылы"
+          ],
+          "correctIndex": 0,
+          "explanation": "Испания 1982 жылы НАТО-ға қосылды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NATO, How each country became a NATO member",
+            "url": "https://www.nato.int/en/about-us/organization/nato-member-countries"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Испания 1982 жылы НАТО-ға қосылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Испанияның НАТО-ға қосылуы",
+          "learningObjective": "Испанияның Солтүстік Атлантика одағына қосылған жылын белгілеу.",
+          "officialSection": "ХХ ғасырдың екінші жартысындағы әлем"
+        },
+        {
+          "id": "world-history-v10-13",
+          "subjectId": "world-history",
+          "topicId": "world-history-v10-europe",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Рим шарттарының қол қойылған күні мен ЕЭҚ және Еуратомның жұмысын бастаған күнін дұрыс ажырататын нұсқаны көрсетіңіз.",
+          "answers": [
+            "1 қаңтар 1957 — қол қойылды; 25 наурыз 1958 — жұмысын бастады",
+            "18 сәуір 1951 — қол қойылды; 1 қаңтар 1952 — жұмысын бастады",
+            "9 мамыр 1950 — қол қойылды; 1 шілде 1967 — жұмысын бастады",
+            "25 наурыз 1957 — қол қойылды; 1 қаңтар 1958 — жұмысын бастады"
+          ],
+          "correctIndex": 3,
+          "explanation": "Рим шарттарына 1957 жылғы 25 наурызда қол қойылды; олар құрған ЕЭҚ пен Еуратом 1958 жылғы 1 қаңтарда жұмысын бастады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "European Union, 1945–59: Peace in Europe and the beginnings of cooperation",
+            "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59_en"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Рим шарттарына 1957 жылғы 25 наурызда қол қойылды; олар құрған ЕЭҚ пен Еуратом 1958 жылғы 1 қаңтарда жұмысын бастады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Рим шарттарының хронологиясы",
+          "learningObjective": "Құжатқа қол қою мен оның негізіндегі ұйымдардың іске қосылу уақытын ажырату.",
+          "officialSection": "ХХ ғасырдың екінші жартысындағы әлем"
+        },
+        {
+          "id": "world-history-v10-14",
+          "subjectId": "world-history",
+          "topicId": "world-history-v10-europe",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Еуропалық парламенттік ассамблеяның алғашқы отырысы 1958 жылғы 19 наурызда қай қалада өтті?",
+          "answers": [
+            "Брюссельде",
+            "Страсбургте",
+            "Римде",
+            "Парижде"
+          ],
+          "correctIndex": 1,
+          "explanation": "Еуропалық парламенттік ассамблеяның алғашқы отырысы 1958 жылғы 19 наурызда Францияның Страсбург қаласында өтті.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "European Union, 1945–59: Peace in Europe and the beginnings of cooperation",
+            "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59_en"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Еуропалық парламенттік ассамблеяның алғашқы отырысы 1958 жылғы 19 наурызда Францияның Страсбург қаласында өтті."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Еуропалық парламенттік ассамблея",
+          "learningObjective": "Еуропалық парламенттің ізашары алғаш жиналған қаланы тану.",
+          "officialSection": "ХХ ғасырдың екінші жартысындағы әлем"
+        },
+        {
+          "id": "world-history-v10-15",
+          "subjectId": "world-history",
+          "topicId": "world-history-v10-europe",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Соғыстан кейін Еуропада қару-жарақ өндірісін бір мемлекеттің жеке бақылауынан алыстатуға бағытталған алғашқы интеграциялық қадамның тетігі қандай болды?",
+          "answers": [
+            "Көмір мен болат өндірісін алты елге ортақ басқаруға беру",
+            "Ортақ валютаны бірден айналымға енгізу",
+            "Барлық шекараны дереу алып тастау",
+            "Біртұтас еуропалық әскер құру"
+          ],
+          "correctIndex": 0,
+          "explanation": "Көмір мен болатты бірлесіп басқару бір елдің осы маңызды өндірістерді өзгелерге қарсы қару жасауға пайдалану мүмкіндігін шектеуге арналған.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "European Union, 1945–59: Peace in Europe and the beginnings of cooperation",
+            "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59_en"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Көмір мен болатты бірлесіп басқару бір елдің осы маңызды өндірістерді өзгелерге қарсы қару жасауға пайдалану мүмкіндігін шектеуге арналған."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Еуропалық көмір және болат бірлестігі",
+          "learningObjective": "Еуропалық интеграцияның бастапқы тетігінің тарихи мақсатын талдау.",
+          "officialSection": "ХХ ғасырдың екінші жартысындағы әлем"
+        },
+        {
+          "id": "world-history-v10-16",
+          "subjectId": "world-history",
+          "topicId": "world-history-v10-europe",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "ЕО-ның ресми хронологиясы бойынша Берлин қабырғасын 1961 жылғы тамызда кім тұрғызды?",
+          "answers": [
+            "Батыс Германия үкіметі",
+            "НАТО хатшылығы",
+            "Шығыс Германияның коммунистік үкіметі",
+            "Еуропалық көмір және болат бірлестігі"
+          ],
+          "correctIndex": 2,
+          "explanation": "Берлин қабырғасын 1961 жылғы тамызда Шығыс Германияның коммунистік үкіметі тұрғызды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "European Union, 1960–69: The Swinging Sixties",
+            "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1960-69_en"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Берлин қабырғасын 1961 жылғы тамызда Шығыс Германияның коммунистік үкіметі тұрғызды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Берлин қабырғасының салынуы",
+          "learningObjective": "Қырғи қабақ соғыстағы бөліністің нақты саяси субъектісін анықтау.",
+          "officialSection": "ХХ ғасырдың екінші жартысындағы әлем"
+        }
+      ]
+    },
+    {
+      "id": "world-history-v10-space",
+      "title": "Ғарыш дәуірі",
+      "questions": [
+        {
+          "id": "world-history-v10-17",
+          "subjectId": "world-history",
+          "topicId": "world-history-v10-space",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "NASA хронологиясында «Спутник-1» қай күні ұшырылғаны көрсетілген?",
+          "answers": [
+            "1957 жылғы 4 қазанда",
+            "1957 жылғы 3 қарашада",
+            "1958 жылғы 31 қаңтарда",
+            "1961 жылғы 12 сәуірде"
+          ],
+          "correctIndex": 0,
+          "explanation": "КСРО «Спутник-1»-ді 1957 жылғы 4 қазанда ұшырды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NASA, Chronology of Sputnik/Vanguard/Explorer Events 1957–58",
+            "url": "https://www.nasa.gov/history/sputnik/chronology.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "КСРО «Спутник-1»-ді 1957 жылғы 4 қазанда ұшырды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "«Спутник-1» ұшырылымы",
+          "learningObjective": "Алғашқы жасанды жер серігінің ұшырылған күнін NASA дерегімен анықтау.",
+          "officialSection": "ХХ ғасыр – ХХІ ғасырдың басындағы мәдениет пен ғылым"
+        },
+        {
+          "id": "world-history-v10-18",
+          "subjectId": "world-history",
+          "topicId": "world-history-v10-space",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "NASA хронологиясындағы «Спутник-2» туралы қай тұжырым дұрыс?",
+          "answers": [
+            "Ол 1958 жылғы 31 қаңтарда АҚШ-та ұшырылды",
+            "Ол 1957 жылғы 4 қазанда Айға қонды",
+            "Ол 1969 жылғы 16 шілдеде экипажсыз ұшырылды",
+            "Ол 1957 жылғы 3 қарашада Лайка итімен ұшырылды"
+          ],
+          "correctIndex": 3,
+          "explanation": "КСРО «Спутник-2»-ні 1957 жылғы 3 қарашада бортында Лайка итімен ұшырды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NASA, Chronology of Sputnik/Vanguard/Explorer Events 1957–58",
+            "url": "https://www.nasa.gov/history/sputnik/chronology.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "КСРО «Спутник-2»-ні 1957 жылғы 3 қарашада бортында Лайка итімен ұшырды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "«Спутник-2» және Лайка",
+          "learningObjective": "Ғарыш жарысының ерте кезеңіндегі аппарат, күн және жолаушыны байланыстыру.",
+          "officialSection": "ХХ ғасыр – ХХІ ғасырдың басындағы мәдениет пен ғылым"
+        },
+        {
+          "id": "world-history-v10-19",
+          "subjectId": "world-history",
+          "topicId": "world-history-v10-space",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Аполлон-11» Айға сапарын бастау үшін Жерден қай күні ұшты?",
+          "answers": [
+            "1968 жылғы 24 желтоқсанда",
+            "1969 жылғы 16 шілдеде",
+            "1969 жылғы 20 шілдеде",
+            "1972 жылғы 7 желтоқсанда"
+          ],
+          "correctIndex": 1,
+          "explanation": "NASA миссия шолуы ұшырылым күнін 1969 жылғы 16 шілде деп береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NASA, Apollo 11 Mission Overview",
+            "url": "https://www.nasa.gov/missions/apollo/apollo-11-mission-overview/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "NASA миссия шолуы ұшырылым күнін 1969 жылғы 16 шілде деп береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "«Аполлон-11» ұшырылымы",
+          "learningObjective": "Айға ұшқан миссияның ұшырылу күнін қону күнінен ажырату.",
+          "officialSection": "ХХ ғасыр – ХХІ ғасырдың басындағы мәдениет пен ғылым"
+        },
+        {
+          "id": "world-history-v10-20",
+          "subjectId": "world-history",
+          "topicId": "world-history-v10-space",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "NASA «Аполлон-11»-дің негізгі мақсатын қосымша ғылыми міндеттерден қалай ажыратады?",
+          "answers": [
+            "Ай орбитасында ғана экипажсыз зертхана қалдыру",
+            "Марсқа адам жіберіп, кері қайтару",
+            "Экипажды Айға қондырып, Жерге қайтару",
+            "Жер орбитасында тұрақты станция салу"
+          ],
+          "correctIndex": 2,
+          "explanation": "NASA негізгі мақсат ретінде экипажды Айға қондырып, оны Жерге қайтаруды атайды; тәжірибелер мен камера орналастыру қосымша міндеттерге жатады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NASA, Apollo 11 Mission Overview",
+            "url": "https://www.nasa.gov/missions/apollo/apollo-11-mission-overview/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "NASA негізгі мақсат ретінде экипажды Айға қондырып, оны Жерге қайтаруды атайды; тәжірибелер мен камера орналастыру қосымша міндеттерге жатады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "«Аполлон-11» миссиясының мақсаты",
+          "learningObjective": "Миссияның негізгі мақсатын қосымша ғылыми міндеттерінен ажыратып оқу.",
+          "officialSection": "ХХ ғасыр – ХХІ ғасырдың басындағы мәдениет пен ғылым"
+        }
+      ]
     }
   ]
 }
