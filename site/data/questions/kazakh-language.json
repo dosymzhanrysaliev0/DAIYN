@@ -7001,6 +7001,752 @@
           }
         }
       ]
+    },
+    {
+      "id": "kazakh-language-v10-orthography",
+      "title": "Орфографиялық норма — 10-нұсқа",
+      "questions": [
+        {
+          "id": "kazakh-language-v10-01",
+          "subjectId": "kazakh-language",
+          "topicId": "kazakh-language-v10-orthography",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жол бойындағы ... ел аралап, көрген жерлері жайында күнделік жүргізді. Бос орынға дұрыс сөзді қой.",
+          "answers": [
+            "саяхатшылық",
+            "саяхаттау",
+            "саяхатшы",
+            "автосаяхатшы"
+          ],
+          "correctIndex": 2,
+          "explanation": "Саяхатшы — Emle.kz сөздігіндегі саяхаттаушы адамды атайтын тұлға.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, Орфографиялық сөздік: саяхатшы",
+            "url": "https://emle.kz/kz/search?keyWord=%D1%81%D0%B0%D1%8F%D1%85%D0%B0%D1%82%D1%88%D1%8B"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«саяхатшы» сөзінің жазылымы Emle.kz орфографиялық сөздігінің іздеу нәтижесімен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Сөздік жазылымы: саяхатшы",
+          "learningObjective": "Emle.kz орфографиялық сөздігін пайдаланып, сөздің нормативті жазылымын анықтау.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма"
+        },
+        {
+          "id": "kazakh-language-v10-02",
+          "subjectId": "kazakh-language",
+          "topicId": "kazakh-language-v10-orthography",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Аспан мен жер түйісетіндей көрінетін шетті білдіретін сөздің дұрыс жазылуын таңда.",
+          "answers": [
+            "көкжиек",
+            "көк жиегі",
+            "көкжиік",
+            "көкжиеқ"
+          ],
+          "correctIndex": 0,
+          "explanation": "Көкжиек — орфографиялық сөздікте бірге жазылатын негізгі тұлға.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, Орфографиялық сөздік: көкжиек",
+            "url": "https://emle.kz/kz/search?keyWord=%D0%BA%D3%A9%D0%BA%D0%B6%D0%B8%D0%B5%D0%BA"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«көкжиек» сөзінің жазылымы Emle.kz орфографиялық сөздігінің іздеу нәтижесімен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Сөздік жазылымы: көкжиек",
+          "learningObjective": "Emle.kz орфографиялық сөздігін пайдаланып, сөздің нормативті жазылымын анықтау.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма"
+        },
+        {
+          "id": "kazakh-language-v10-03",
+          "subjectId": "kazakh-language",
+          "topicId": "kazakh-language-v10-orthography",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жауапты болу қасиетін білдіретін сөздің сөздіктегі жазылымын таңда.",
+          "answers": [
+            "жауапкерчилик",
+            "жауапкершіллік",
+            "жауапкерщілік",
+            "жауапкершілік"
+          ],
+          "correctIndex": 3,
+          "explanation": "Жауапкершілік — орфографиялық сөздіктегі нормативті жазылым.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, Орфографиялық сөздік: жауапкершілік",
+            "url": "https://emle.kz/kz/search?keyWord=%D0%B6%D0%B0%D1%83%D0%B0%D0%BF%D0%BA%D0%B5%D1%80%D1%88%D1%96%D0%BB%D1%96%D0%BA"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«жауапкершілік» сөзінің жазылымы Emle.kz орфографиялық сөздігінің іздеу нәтижесімен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Сөздік жазылымы: жауапкершілік",
+          "learningObjective": "Emle.kz орфографиялық сөздігін пайдаланып, сөздің нормативті жазылымын анықтау.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма"
+        },
+        {
+          "id": "kazakh-language-v10-04",
+          "subjectId": "kazakh-language",
+          "topicId": "kazakh-language-v10-orthography",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ел егемендігін білдіретін ұғымның дұрыс емлесін көрсет.",
+          "answers": [
+            "тәуелсіздіқ",
+            "тәуелсіздік",
+            "тәуелсізділік",
+            "тәуелсиздік"
+          ],
+          "correctIndex": 1,
+          "explanation": "Тәуелсіздік — орфографиялық сөздікте осы түрде беріледі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, Орфографиялық сөздік: тәуелсіздік",
+            "url": "https://emle.kz/kz/search?keyWord=%D1%82%D3%99%D1%83%D0%B5%D0%BB%D1%81%D1%96%D0%B7%D0%B4%D1%96%D0%BA"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«тәуелсіздік» сөзінің жазылымы Emle.kz орфографиялық сөздігінің іздеу нәтижесімен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Сөздік жазылымы: тәуелсіздік",
+          "learningObjective": "Emle.kz орфографиялық сөздігін пайдаланып, сөздің нормативті жазылымын анықтау.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма"
+        },
+        {
+          "id": "kazakh-language-v10-05",
+          "subjectId": "kazakh-language",
+          "topicId": "kazakh-language-v10-orthography",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Дәрігер қоғамдық ... туралы баяндама жасады. Бос орынға дұрыс сөзді қой.",
+          "answers": [
+            "денсаулыққ",
+            "ден саулық",
+            "денсаулык",
+            "денсаулық"
+          ],
+          "correctIndex": 3,
+          "explanation": "Денсаулық — Emle.kz орфографиялық дерегіндегі дұрыс жазылым.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, Орфографиялық сөздік: денсаулық",
+            "url": "https://emle.kz/kz/search?keyWord=%D0%B4%D0%B5%D0%BD%D1%81%D0%B0%D1%83%D0%BB%D1%8B%D2%9B"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«денсаулық» сөзінің жазылымы Emle.kz орфографиялық сөздігінің іздеу нәтижесімен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Сөздік жазылымы: денсаулық",
+          "learningObjective": "Emle.kz орфографиялық сөздігін пайдаланып, сөздің нормативті жазылымын анықтау.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма"
+        },
+        {
+          "id": "kazakh-language-v10-06",
+          "subjectId": "kazakh-language",
+          "topicId": "kazakh-language-v10-orthography",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Өнім шығаратын ұйымның атауын сөздікке сай таңда.",
+          "answers": [
+            "кәсіп орны",
+            "кәсіпорынн",
+            "кәсіпорын",
+            "кәсіпорынь"
+          ],
+          "correctIndex": 2,
+          "explanation": "Кәсіпорын — Emle.kz орфографиялық дерегінде біріккен жазылымда берілген.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, Орфографиялық сөздік: кәсіпорын",
+            "url": "https://emle.kz/kz/search?keyWord=%D0%BA%D3%99%D1%81%D1%96%D0%BF%D0%BE%D1%80%D1%8B%D0%BD"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«кәсіпорын» сөзінің жазылымы Emle.kz орфографиялық сөздігінің іздеу нәтижесімен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Сөздік жазылымы: кәсіпорын",
+          "learningObjective": "Emle.kz орфографиялық сөздігін пайдаланып, сөздің нормативті жазылымын анықтау.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма"
+        },
+        {
+          "id": "kazakh-language-v10-07",
+          "subjectId": "kazakh-language",
+          "topicId": "kazakh-language-v10-orthography",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Биология мен физика кіретін ғылым саласының атауын дұрыс жазылған нұсқадан таңда.",
+          "answers": [
+            "жаратыластану",
+            "жаратылыстану",
+            "жаратылыс тану",
+            "жаратылыстанұ"
+          ],
+          "correctIndex": 1,
+          "explanation": "Жаратылыстану — орфографиялық сөздіктегі нормативті тұлға.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, Орфографиялық сөздік: жаратылыстану",
+            "url": "https://emle.kz/kz/search?keyWord=%D0%B6%D0%B0%D1%80%D0%B0%D1%82%D1%8B%D0%BB%D1%8B%D1%81%D1%82%D0%B0%D0%BD%D1%83"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«жаратылыстану» сөзінің жазылымы Emle.kz орфографиялық сөздігінің іздеу нәтижесімен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Сөздік жазылымы: жаратылыстану",
+          "learningObjective": "Emle.kz орфографиялық сөздігін пайдаланып, сөздің нормативті жазылымын анықтау.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма"
+        },
+        {
+          "id": "kazakh-language-v10-08",
+          "subjectId": "kazakh-language",
+          "topicId": "kazakh-language-v10-orthography",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Мұздатылған тәттінің атауын дұрыс жазылған қатардан белгіле.",
+          "answers": [
+            "балмұздақ",
+            "балмұздаққ",
+            "бал мұздақ",
+            "балмұздак"
+          ],
+          "correctIndex": 0,
+          "explanation": "Балмұздақ — орфографиялық сөздікке сай бірге жазылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, Орфографиялық сөздік: балмұздақ",
+            "url": "https://emle.kz/kz/search?keyWord=%D0%B1%D0%B0%D0%BB%D0%BC%D2%B1%D0%B7%D0%B4%D0%B0%D2%9B"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«балмұздақ» сөзінің жазылымы Emle.kz орфографиялық сөздігінің іздеу нәтижесімен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Сөздік жазылымы: балмұздақ",
+          "learningObjective": "Emle.kz орфографиялық сөздігін пайдаланып, сөздің нормативті жазылымын анықтау.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма"
+        },
+        {
+          "id": "kazakh-language-v10-09",
+          "subjectId": "kazakh-language",
+          "topicId": "kazakh-language-v10-orthography",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қардан жасалған мүсінді атайтын сөздің емлесін тап.",
+          "answers": [
+            "ақ қала",
+            "аққала",
+            "аққалла",
+            "аққалаа"
+          ],
+          "correctIndex": 1,
+          "explanation": "Аққала — орфографиялық сөздікте бірге жазылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, Орфографиялық сөздік: аққала",
+            "url": "https://emle.kz/kz/search?keyWord=%D0%B0%D2%9B%D2%9B%D0%B0%D0%BB%D0%B0"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«аққала» сөзінің жазылымы Emle.kz орфографиялық сөздігінің іздеу нәтижесімен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Сөздік жазылымы: аққала",
+          "learningObjective": "Emle.kz орфографиялық сөздігін пайдаланып, сөздің нормативті жазылымын анықтау.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма"
+        },
+        {
+          "id": "kazakh-language-v10-10",
+          "subjectId": "kazakh-language",
+          "topicId": "kazakh-language-v10-orthography",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қолмен жасалатын бұйымдар саласының атауын дұрыс көрсет.",
+          "answers": [
+            "қол өнер",
+            "қолөннер",
+            "қолөнерр",
+            "қолөнер"
+          ],
+          "correctIndex": 3,
+          "explanation": "Қолөнер — Emle.kz орфографиялық дерегінде бірге жазылатын сөз.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, Орфографиялық сөздік: қолөнер",
+            "url": "https://emle.kz/kz/search?keyWord=%D2%9B%D0%BE%D0%BB%D3%A9%D0%BD%D0%B5%D1%80"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«қолөнер» сөзінің жазылымы Emle.kz орфографиялық сөздігінің іздеу нәтижесімен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Сөздік жазылымы: қолөнер",
+          "learningObjective": "Emle.kz орфографиялық сөздігін пайдаланып, сөздің нормативті жазылымын анықтау.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма"
+        },
+        {
+          "id": "kazakh-language-v10-11",
+          "subjectId": "kazakh-language",
+          "topicId": "kazakh-language-v10-orthography",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Күн сайын қайталанатын істі сипаттайтын сын есімнің дұрыс жазылуын таңда.",
+          "answers": [
+            "күнделикті",
+            "күнделіктігі",
+            "күнделікті",
+            "күнделікте"
+          ],
+          "correctIndex": 2,
+          "explanation": "Күнделікті — орфографиялық сөздікте осы түрде берілген.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, Орфографиялық сөздік: күнделікті",
+            "url": "https://emle.kz/kz/search?keyWord=%D0%BA%D2%AF%D0%BD%D0%B4%D0%B5%D0%BB%D1%96%D0%BA%D1%82%D1%96"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«күнделікті» сөзінің жазылымы Emle.kz орфографиялық сөздігінің іздеу нәтижесімен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Сөздік жазылымы: күнделікті",
+          "learningObjective": "Emle.kz орфографиялық сөздігін пайдаланып, сөздің нормативті жазылымын анықтау.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма"
+        },
+        {
+          "id": "kazakh-language-v10-12",
+          "subjectId": "kazakh-language",
+          "topicId": "kazakh-language-v10-orthography",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қонақты жақсы қарсы алатын үйді сипаттайтын сын есімді дұрыс жазылған нұсқадан белгіле.",
+          "answers": [
+            "қонақжай",
+            "қонақ жай",
+            "қонақжаи",
+            "қонақжайй"
+          ],
+          "correctIndex": 0,
+          "explanation": "Қонақжай — орфографиялық сөздікке сай бірге жазылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, Орфографиялық сөздік: қонақжай",
+            "url": "https://emle.kz/kz/search?keyWord=%D2%9B%D0%BE%D0%BD%D0%B0%D2%9B%D0%B6%D0%B0%D0%B9"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«қонақжай» сөзінің жазылымы Emle.kz орфографиялық сөздігінің іздеу нәтижесімен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Сөздік жазылымы: қонақжай",
+          "learningObjective": "Emle.kz орфографиялық сөздігін пайдаланып, сөздің нормативті жазылымын анықтау.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма"
+        },
+        {
+          "id": "kazakh-language-v10-13",
+          "subjectId": "kazakh-language",
+          "topicId": "kazakh-language-v10-orthography",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Оқырманға кітап беретін мекеменің атауы қалай жазылады?",
+          "answers": [
+            "кітап хана",
+            "кітапханна",
+            "кітапқана",
+            "кітапхана"
+          ],
+          "correctIndex": 3,
+          "explanation": "Кітапхана — орфографиялық сөздіктегі біріккен жазылым.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, Орфографиялық сөздік: кітапхана",
+            "url": "https://emle.kz/kz/search?keyWord=%D0%BA%D1%96%D1%82%D0%B0%D0%BF%D1%85%D0%B0%D0%BD%D0%B0"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«кітапхана» сөзінің жазылымы Emle.kz орфографиялық сөздігінің іздеу нәтижесімен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Сөздік жазылымы: кітапхана",
+          "learningObjective": "Emle.kz орфографиялық сөздігін пайдаланып, сөздің нормативті жазылымын анықтау.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма"
+        },
+        {
+          "id": "kazakh-language-v10-14",
+          "subjectId": "kazakh-language",
+          "topicId": "kazakh-language-v10-orthography",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Пойызда вагонға бекітілген қызметкердің атауын дұрыс таңда.",
+          "answers": [
+            "жол серік",
+            "жолсерік",
+            "жолссерік",
+            "жолсәрік"
+          ],
+          "correctIndex": 1,
+          "explanation": "Жолсерік — орфографиялық сөздікте бірге жазылатын атау.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, Орфографиялық сөздік: жолсерік",
+            "url": "https://emle.kz/kz/search?keyWord=%D0%B6%D0%BE%D0%BB%D1%81%D0%B5%D1%80%D1%96%D0%BA"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«жолсерік» сөзінің жазылымы Emle.kz орфографиялық сөздігінің іздеу нәтижесімен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Сөздік жазылымы: жолсерік",
+          "learningObjective": "Emle.kz орфографиялық сөздігін пайдаланып, сөздің нормативті жазылымын анықтау.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма"
+        },
+        {
+          "id": "kazakh-language-v10-15",
+          "subjectId": "kazakh-language",
+          "topicId": "kazakh-language-v10-orthography",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сары гүлдері мол өсімдіктің атауын Emle.kz дерегіне сай көрсет.",
+          "answers": [
+            "күнбағыс",
+            "күн бағыс",
+            "күнбағыш",
+            "күнбағысс"
+          ],
+          "correctIndex": 0,
+          "explanation": "Күнбағыс — орфографиялық сөздіктегі дұрыс тұлға.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, Орфографиялық сөздік: күнбағыс",
+            "url": "https://emle.kz/kz/search?keyWord=%D0%BA%D2%AF%D0%BD%D0%B1%D0%B0%D2%93%D1%8B%D1%81"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«күнбағыс» сөзінің жазылымы Emle.kz орфографиялық сөздігінің іздеу нәтижесімен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Сөздік жазылымы: күнбағыс",
+          "learningObjective": "Emle.kz орфографиялық сөздігін пайдаланып, сөздің нормативті жазылымын анықтау.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма"
+        },
+        {
+          "id": "kazakh-language-v10-16",
+          "subjectId": "kazakh-language",
+          "topicId": "kazakh-language-v10-orthography",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Emle.kz базасында көкөніс атауы қай түрде берілген?",
+          "answers": [
+            "көкөніс",
+            "көгөніз",
+            "көгөніс",
+            "көкгеніс"
+          ],
+          "correctIndex": 2,
+          "explanation": "Emle.kz іздеу нәтижесі көгөніс тұлғасын ұсынады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, Орфографиялық сөздік: көгөніс",
+            "url": "https://emle.kz/kz/search?keyWord=%D0%BA%D3%A9%D0%BA%D3%A9%D0%BD%D1%96%D1%81"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«көгөніс» сөзінің жазылымы Emle.kz орфографиялық сөздігінің іздеу нәтижесімен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Сөздік жазылымы: көгөніс",
+          "learningObjective": "Emle.kz орфографиялық сөздігін пайдаланып, сөздің нормативті жазылымын анықтау.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма"
+        },
+        {
+          "id": "kazakh-language-v10-17",
+          "subjectId": "kazakh-language",
+          "topicId": "kazakh-language-v10-orthography",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай қатардағы төрт сөздің жазылымы түгел Emle.kz орфографиялық сөздігіне сай?",
+          "answers": [
+            "таңертеңгі; бүгінгі; әл-ауқат; бүгінгі-ертеңгі",
+            "таңертенгі; бүгінгі; әл-ауқат; бүгінгі-ертеңгі",
+            "таңертеңгі; бүгүнгі; әл ауқат; бүгінгі-ертеңгі",
+            "таңертеңгі; бүгінгігі; әл-ауқат; бүгінгі ертеңгі"
+          ],
+          "correctIndex": 0,
+          "explanation": "Сөздікке сай нұсқалар: таңертеңгі, бүгінгі, әл-ауқат және бүгінгі-ертеңгі; қатары осы төрт жазылымды бірге дұрыс береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, Орфографиялық сөздік: таңертеңгі (https://emle.kz/kz/search?keyWord=%D1%82%D0%B0%D2%A3%D0%B5%D1%80%D1%82%D0%B5%D2%A3%D0%B3%D1%96); бүгінгі (https://emle.kz/kz/search?keyWord=%D0%B1%D2%AF%D0%B3%D1%96%D0%BD%D0%B3%D1%96); әл-ауқат (https://emle.kz/kz/search?keyWord=%D3%99%D0%BB-%D0%B0%D1%83%D2%9B%D0%B0%D1%82); бүгінгі-ертеңгі (https://emle.kz/kz/search?keyWord=%D0%B1%D2%AF%D0%B3%D1%96%D0%BD%D0%B3%D1%96-%D0%B5%D1%80%D1%82%D0%B5%D2%A3%D0%B3%D1%96)",
+            "url": "https://emle.kz/kz/search?keyWord=%D1%82%D0%B0%D2%A3%D0%B5%D1%80%D1%82%D0%B5%D2%A3%D0%B3%D1%96"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Emle.kz іздеу нәтижелері таңертеңгі, бүгінгі, әл-ауқат және бүгінгі-ертеңгі тұлғаларын осы нормативті жазылымдармен береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Сөздік жазылымы: таңертеңгі",
+          "learningObjective": "Emle.kz орфографиялық сөздігін пайдаланып, сөздің нормативті жазылымын анықтау.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма"
+        },
+        {
+          "id": "kazakh-language-v10-18",
+          "subjectId": "kazakh-language",
+          "topicId": "kazakh-language-v10-orthography",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай қатарда дефиспен жазылатын екі тұлға мен бірге жазылатын екі тұлғаның емлесі түгел дұрыс?",
+          "answers": [
+            "әл ауқат; бүгінгі-ертеңгі; кітапхана; күнбағыс",
+            "әл-ауқат; бүгінгі ертеңгі; кітап хана; күнбағыс",
+            "әлауақат; бүгінгі-ертеңгі; кітапхана; күн бағұс",
+            "әл-ауқат; бүгінгі-ертеңгі; кітапхана; күнбағыс"
+          ],
+          "correctIndex": 3,
+          "explanation": "Әл-ауқат пен бүгінгі-ертеңгі дефиспен жазылады; кітапхана мен күнбағыс бірге жазылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, Орфографиялық сөздік: әл-ауқат (https://emle.kz/kz/search?keyWord=%D3%99%D0%BB-%D0%B0%D1%83%D2%9B%D0%B0%D1%82); бүгінгі-ертеңгі (https://emle.kz/kz/search?keyWord=%D0%B1%D2%AF%D0%B3%D1%96%D0%BD%D0%B3%D1%96-%D0%B5%D1%80%D1%82%D0%B5%D2%A3%D0%B3%D1%96); кітапхана (https://emle.kz/kz/search?keyWord=%D0%BA%D1%96%D1%82%D0%B0%D0%BF%D1%85%D0%B0%D0%BD%D0%B0); күнбағыс (https://emle.kz/kz/search?keyWord=%D0%BA%D2%AF%D0%BD%D0%B1%D0%B0%D2%93%D1%8B%D1%81)",
+            "url": "https://emle.kz/kz/search?keyWord=%D3%99%D0%BB-%D0%B0%D1%83%D2%9B%D0%B0%D1%82"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Emle.kz іздеу нәтижелері әл-ауқат және бүгінгі-ертеңгі тұлғаларын дефиспен, кітапхана және күнбағысты бірге жазылатын сөздер ретінде көрсетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Сөздік жазылымы: бүгінгі",
+          "learningObjective": "Emle.kz орфографиялық сөздігін пайдаланып, сөздің нормативті жазылымын анықтау.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма"
+        },
+        {
+          "id": "kazakh-language-v10-19",
+          "subjectId": "kazakh-language",
+          "topicId": "kazakh-language-v10-orthography",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Emle.kz емлесіне сай жазылған сөйлемді таңда.",
+          "answers": [
+            "Күнделкті жоспарға таңертеңгі жиналысты енгіздік.",
+            "Күнделікті жоспарға таңертеңгі жиналысты енгіздік.",
+            "Күнделікті жоспарға таңертенгі жиналысты енгіздік.",
+            "Күнделікті жоспарға таңертеңгігі жиналысты енгіздік."
+          ],
+          "correctIndex": 1,
+          "explanation": "Күнделікті және таңертеңгі сөздері Emle.kz сөздігіндегі нормативті тұлғалармен бірдей жазылған.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, Орфографиялық сөздік: күнделікті (https://emle.kz/kz/search?keyWord=%D0%BA%D2%AF%D0%BD%D0%B4%D0%B5%D0%BB%D1%96%D0%BA%D1%82%D1%96); таңертеңгі (https://emle.kz/kz/search?keyWord=%D1%82%D0%B0%D2%A3%D0%B5%D1%80%D1%82%D0%B5%D2%A3%D0%B3%D1%96)",
+            "url": "https://emle.kz/kz/search?keyWord=%D0%BA%D2%AF%D0%BD%D0%B4%D0%B5%D0%BB%D1%96%D0%BA%D1%82%D1%96"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Emle.kz іздеу нәтижелері күнделікті және таңертеңгі тұлғаларын осы нормативті жазылымдармен береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Сөздік жазылымы: әл-ауқат",
+          "learningObjective": "Emle.kz орфографиялық сөздігін пайдаланып, сөздің нормативті жазылымын анықтау.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма"
+        },
+        {
+          "id": "kazakh-language-v10-20",
+          "subjectId": "kazakh-language",
+          "topicId": "kazakh-language-v10-orthography",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай қатарда барлық біріккен сөз дұрыс жазылып, дефиспен жазылатын сөз бөлек дұрыс көрсетілген?",
+          "answers": [
+            "балмұздақ; қонақжай; жолсерік; әл ауқат",
+            "бал мұздақ; қонақжай; жолсерік; әл-ауқат",
+            "балмұздақ; қонақжай; жолсерік; әл-ауқат",
+            "балмұздақ; қонақ жай; жолсерік; әл-ауқат"
+          ],
+          "correctIndex": 2,
+          "explanation": "Балмұздақ, қонақжай және жолсерік бірге жазылады; әл-ауқат дефис арқылы жазылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, Орфографиялық сөздік: балмұздақ (https://emle.kz/kz/search?keyWord=%D0%B1%D0%B0%D0%BB%D0%BC%D2%B1%D0%B7%D0%B4%D0%B0%D2%9B); қонақжай (https://emle.kz/kz/search?keyWord=%D2%9B%D0%BE%D0%BD%D0%B0%D2%9B%D0%B6%D0%B0%D0%B9); жолсерік (https://emle.kz/kz/search?keyWord=%D0%B6%D0%BE%D0%BB%D1%81%D0%B5%D1%80%D1%96%D0%BA); әл-ауқат (https://emle.kz/kz/search?keyWord=%D3%99%D0%BB-%D0%B0%D1%83%D2%9B%D0%B0%D1%82)",
+            "url": "https://emle.kz/kz/search?keyWord=%D0%B1%D0%B0%D0%BB%D0%BC%D2%B1%D0%B7%D0%B4%D0%B0%D2%9B"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Emle.kz іздеу нәтижелері балмұздақ, қонақжай, жолсерік және әл-ауқат сөздерінің осы бірге/дефис арқылы жазылатын нұсқаларын береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Сөздік жазылымы: бүгінгі-ертеңгі",
+          "learningObjective": "Emle.kz орфографиялық сөздігін пайдаланып, сөздің нормативті жазылымын анықтау.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма"
+        }
+      ]
     }
   ]
 }
