@@ -7049,6 +7049,752 @@
           }
         }
       ]
+    },
+    {
+      "id": "russian-literature-v10-life-and-work",
+      "title": "01 · Климат и природа; Семья; Ценности: дружба и любовь; Кем я хочу стать?; Жизнь и творчество; Культура одежды; Мир фантазии; Мы выбираем спорт; Каникулы и отдых",
+      "questions": [
+        {
+          "id": "russian-literature-v10-01",
+          "subjectId": "russian-literature",
+          "topicId": "russian-literature-v10-life-and-work",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "В каком городе родился М. Ю. Лермонтов в 1814 году?",
+          "answers": [
+            "В Туле",
+            "В Орле",
+            "В Москве",
+            "В Петербурге"
+          ],
+          "correctIndex": 2,
+          "explanation": "Русская виртуальная библиотека указывает Москву местом рождения Лермонтова.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Русская виртуальная библиотека, М. Ю. Лермонтов: об авторе",
+            "url": "https://rvb.ru/19vek/lermontov/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Михаил Юрьевич Лермонтов родился в Москве в 1814 году."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Биография Лермонтова",
+          "learningObjective": "Соотнести биографические сведения о писателе с местом рождения.",
+          "officialSection": "01 · Климат и природа; Семья; Ценности: дружба и любовь; Кем я хочу стать?; Жизнь и творчество; Культура одежды; Мир фантазии; Мы выбираем спорт; Каникулы и отдых"
+        },
+        {
+          "id": "russian-literature-v10-02",
+          "subjectId": "russian-literature",
+          "topicId": "russian-literature-v10-life-and-work",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Кто взял на себя воспитание Лермонтова после смерти его матери?",
+          "answers": [
+            "Е. А. Арсеньева, его бабушка",
+            "М. Ю. Лермонтов, его отец",
+            "Директор Благородного пансиона",
+            "Преподаватель Царскосельского лицея"
+          ],
+          "correctIndex": 0,
+          "explanation": "После смерти матери воспитанием будущего поэта занималась его бабушка Е. А. Арсеньева.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Русская виртуальная библиотека, М. Ю. Лермонтов: об авторе",
+            "url": "https://rvb.ru/19vek/lermontov/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "После смерти матери воспитание Лермонтова взяла на себя бабушка Е. А. Арсеньева."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Семья Лермонтова",
+          "learningObjective": "Определить по биографическому источнику, кто воспитывал Лермонтова после смерти матери.",
+          "officialSection": "01 · Климат и природа; Семья; Ценности: дружба и любовь; Кем я хочу стать?; Жизнь и творчество; Культура одежды; Мир фантазии; Мы выбираем спорт; Каникулы и отдых"
+        },
+        {
+          "id": "russian-literature-v10-03",
+          "subjectId": "russian-literature",
+          "topicId": "russian-literature-v10-life-and-work",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "В какое учебное заведение Лермонтов поступил в Петербурге в ноябре 1832 года?",
+          "answers": [
+            "В Петербургскую академию художеств",
+            "В Царскосельский лицей",
+            "В университет на филологический факультет",
+            "В Школу гвардейских подпрапорщиков и кавалерийских юнкеров"
+          ],
+          "correctIndex": 3,
+          "explanation": "После переезда в Петербург Лермонтов в ноябре 1832 года поступил в указанную военную школу.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Русская виртуальная библиотека, М. Ю. Лермонтов: об авторе",
+            "url": "https://rvb.ru/19vek/lermontov/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "В ноябре 1832 года Лермонтов поступил в Школу гвардейских подпрапорщиков и кавалерийских юнкеров."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Петербургский период Лермонтова",
+          "learningObjective": "Связать этап биографии Лермонтова с его учебным заведением.",
+          "officialSection": "01 · Климат и природа; Семья; Ценности: дружба и любовь; Кем я хочу стать?; Жизнь и творчество; Культура одежды; Мир фантазии; Мы выбираем спорт; Каникулы и отдых"
+        },
+        {
+          "id": "russian-literature-v10-04",
+          "subjectId": "russian-literature",
+          "topicId": "russian-literature-v10-life-and-work",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Какое произведение стало первым печатным выступлением Лермонтова под собственной подписью?",
+          "answers": [
+            "«Вадим»",
+            "«Хаджи Абрек»",
+            "«Маскарад»",
+            "«Боярин Орша»"
+          ],
+          "correctIndex": 1,
+          "explanation": "РВБ называет поэму «Хаджи Абрек» первым выступлением Лермонтова в печати за его подписью.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Русская виртуальная библиотека, М. Ю. Лермонтов: об авторе",
+            "url": "https://rvb.ru/19vek/lermontov/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "В 1835 году вышла поэма «Хаджи Абрек» — первое печатное выступление Лермонтова под его подписью."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Первая публикация Лермонтова",
+          "learningObjective": "Определить произведение по истории его первой публикации.",
+          "officialSection": "01 · Климат и природа; Семья; Ценности: дружба и любовь; Кем я хочу стать?; Жизнь и творчество; Культура одежды; Мир фантазии; Мы выбираем спорт; Каникулы и отдых"
+        },
+        {
+          "id": "russian-literature-v10-05",
+          "subjectId": "russian-literature",
+          "topicId": "russian-literature-v10-life-and-work",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Как называется незавершённый роман Лермонтова, связанный с пугачёвским бунтом?",
+          "answers": [
+            "«Демон»",
+            "«Мцыри»",
+            "«Княгиня Лиговская»",
+            "«Вадим»"
+          ],
+          "correctIndex": 3,
+          "explanation": "Справка РВБ описывает «Вадима» как незаконченный роман из времени пугачёвского бунта.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Русская виртуальная библиотека, М. Ю. Лермонтов: об авторе",
+            "url": "https://rvb.ru/19vek/lermontov/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Вадим» — незаконченный роман Лермонтова из времени пугачёвского бунта."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Роман «Вадим»",
+          "learningObjective": "Сопоставить название незаконченного романа Лермонтова с историческим контекстом.",
+          "officialSection": "01 · Климат и природа; Семья; Ценности: дружба и любовь; Кем я хочу стать?; Жизнь и творчество; Культура одежды; Мир фантазии; Мы выбираем спорт; Каникулы и отдых"
+        },
+        {
+          "id": "russian-literature-v10-06",
+          "subjectId": "russian-literature",
+          "topicId": "russian-literature-v10-life-and-work",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Кем был отец Достоевского, согласно биографической справке РВБ?",
+          "answers": [
+            "Учителем Царскосельского лицея",
+            "Офицером инженерного департамента",
+            "Врачом Мариинской больницы для бедных",
+            "Издателем журнала «Современник»"
+          ],
+          "correctIndex": 2,
+          "explanation": "Отец Достоевского был врачом Мариинской больницы для бедных в Москве.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Русская виртуальная библиотека, Ф. М. Достоевский: об авторе",
+            "url": "https://rvb.ru/dostoevski/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Достоевский родился в семье лекаря Мариинской больницы для бедных."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Семья Достоевского",
+          "learningObjective": "Извлечь из биографического источника сведения о семье писателя.",
+          "officialSection": "01 · Климат и природа; Семья; Ценности: дружба и любовь; Кем я хочу стать?; Жизнь и творчество; Культура одежды; Мир фантазии; Мы выбираем спорт; Каникулы и отдых"
+        },
+        {
+          "id": "russian-literature-v10-07",
+          "subjectId": "russian-literature",
+          "topicId": "russian-literature-v10-life-and-work",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Какова была первая опубликованная литературная работа Достоевского?",
+          "answers": [
+            "Роман «Бедные люди»",
+            "Перевод повести Бальзака «Евгения Гранде»",
+            "Повесть «Двойник»",
+            "Рецензия на книгу Тургенева"
+          ],
+          "correctIndex": 1,
+          "explanation": "РВБ указывает, что первой опубликованной литературной работой Достоевского стал перевод повести Бальзака.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Русская виртуальная библиотека, Ф. М. Достоевский: об авторе",
+            "url": "https://rvb.ru/dostoevski/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Первой опубликованной литературной работой Достоевского был перевод повести О. де Бальзака «Евгения Гранде»."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Первая публикация Достоевского",
+          "learningObjective": "Различить ранний перевод и оригинальные произведения писателя.",
+          "officialSection": "01 · Климат и природа; Семья; Ценности: дружба и любовь; Кем я хочу стать?; Жизнь и творчество; Культура одежды; Мир фантазии; Мы выбираем спорт; Каникулы и отдых"
+        },
+        {
+          "id": "russian-literature-v10-08",
+          "subjectId": "russian-literature",
+          "topicId": "russian-literature-v10-life-and-work",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "В каком городе родился Ф. М. Достоевский?",
+          "answers": [
+            "В Москве",
+            "В Омске",
+            "В Тобольске",
+            "В Петербурге"
+          ],
+          "correctIndex": 0,
+          "explanation": "Биографическая справка РВБ указывает местом рождения Достоевского Москву.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Русская виртуальная библиотека, Ф. М. Достоевский: об авторе",
+            "url": "https://rvb.ru/dostoevski/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Фёдор Михайлович Достоевский родился в Москве в 1821 году."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Биография Достоевского",
+          "learningObjective": "Извлечь место рождения писателя из биографической справки.",
+          "officialSection": "01 · Климат и природа; Семья; Ценности: дружба и любовь; Кем я хочу стать?; Жизнь и творчество; Культура одежды; Мир фантазии; Мы выбираем спорт; Каникулы и отдых"
+        },
+        {
+          "id": "russian-literature-v10-09",
+          "subjectId": "russian-literature",
+          "topicId": "russian-literature-v10-life-and-work",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "В каком городе родился И. С. Тургенев?",
+          "answers": [
+            "В Москве",
+            "В Орле",
+            "В Казани",
+            "В Туле"
+          ],
+          "correctIndex": 1,
+          "explanation": "РВБ указывает Орёл как место рождения Тургенева.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Русская виртуальная библиотека, И. С. Тургенев: об авторе",
+            "url": "https://rvb.ru/turgenev/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Иван Сергеевич Тургенев родился в Орле в 1818 году."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Биография Тургенева",
+          "learningObjective": "Определить место рождения автора по справочной биографии.",
+          "officialSection": "01 · Климат и природа; Семья; Ценности: дружба и любовь; Кем я хочу стать?; Жизнь и творчество; Культура одежды; Мир фантазии; Мы выбираем спорт; Каникулы и отдых"
+        },
+        {
+          "id": "russian-literature-v10-10",
+          "subjectId": "russian-literature",
+          "topicId": "russian-literature-v10-life-and-work",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "В какой университет Тургенев поступил в 1833 году?",
+          "answers": [
+            "В Казанский университет",
+            "В Киевский университет",
+            "В Петербургский университет",
+            "В Московский университет"
+          ],
+          "correctIndex": 3,
+          "explanation": "В 1833 году Тургенев поступил в Московский университет, а позднее перевёлся в Петербургский.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Русская виртуальная библиотека, И. С. Тургенев: об авторе",
+            "url": "https://rvb.ru/turgenev/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тургенев поступил в Московский университет в 1833 году."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Учёба Тургенева",
+          "learningObjective": "Установить начальный этап университетского образования писателя.",
+          "officialSection": "01 · Климат и природа; Семья; Ценности: дружба и любовь; Кем я хочу стать?; Жизнь и творчество; Культура одежды; Мир фантазии; Мы выбираем спорт; Каникулы и отдых"
+        },
+        {
+          "id": "russian-literature-v10-11",
+          "subjectId": "russian-literature",
+          "topicId": "russian-literature-v10-life-and-work",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "На какое отделение Тургенев перевёлся в Петербургском университете и когда окончил обучение?",
+          "answers": [
+            "На медицинский факультет; в 1838 году",
+            "На историческое отделение; в 1833 году",
+            "На словесное отделение философского факультета; в 1836 году",
+            "На юридический факультет; в 1842 году"
+          ],
+          "correctIndex": 2,
+          "explanation": "РВБ сообщает о переводе на словесное отделение философского факультета и окончании университета в 1836 году.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Русская виртуальная библиотека, И. С. Тургенев: об авторе",
+            "url": "https://rvb.ru/turgenev/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тургенев перевёлся на словесное отделение философского факультета Петербургского университета и окончил его в 1836 году."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Университетское образование Тургенева",
+          "learningObjective": "Связать факультет Тургенева с годом завершения обучения.",
+          "officialSection": "01 · Климат и природа; Семья; Ценности: дружба и любовь; Кем я хочу стать?; Жизнь и творчество; Культура одежды; Мир фантазии; Мы выбираем спорт; Каникулы и отдых"
+        },
+        {
+          "id": "russian-literature-v10-12",
+          "subjectId": "russian-literature",
+          "topicId": "russian-literature-v10-life-and-work",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Какое произведение Достоевского РВБ называет первым романом писателя?",
+          "answers": [
+            "«Бедные люди»",
+            "«Двойник»",
+            "«Белые ночи»",
+            "«Униженные и оскорблённые»"
+          ],
+          "correctIndex": 0,
+          "explanation": "РВБ называет «Бедных людей» первым романом Достоевского и датирует его 1845 годом.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Русская виртуальная библиотека, Ф. М. Достоевский: об авторе",
+            "url": "https://rvb.ru/dostoevski/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Первый роман Достоевского — «Бедные люди» (1845)."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Первый роман Достоевского",
+          "learningObjective": "Определить первое крупное прозаическое произведение по хронологии.",
+          "officialSection": "01 · Климат и природа; Семья; Ценности: дружба и любовь; Кем я хочу стать?; Жизнь и творчество; Культура одежды; Мир фантазии; Мы выбираем спорт; Каникулы и отдых"
+        },
+        {
+          "id": "russian-literature-v10-13",
+          "subjectId": "russian-literature",
+          "topicId": "russian-literature-v10-life-and-work",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Какое произведение Достоевского критик назвал «петербургской поэмой»?",
+          "answers": [
+            "«Бедные люди»",
+            "«Белые ночи»",
+            "«Хозяйка»",
+            "«Двойник»"
+          ],
+          "correctIndex": 3,
+          "explanation": "РВБ обозначает «Двойника» как «петербургскую поэму»; произведение появилось в 1846 году.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Русская виртуальная библиотека, Ф. М. Достоевский: об авторе",
+            "url": "https://rvb.ru/dostoevski/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Двойник» Достоевского (1846) назван в справке «петербургской поэмой»."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "«Двойник» Достоевского",
+          "learningObjective": "Соотнести литературное определение с произведением Достоевского.",
+          "officialSection": "01 · Климат и природа; Семья; Ценности: дружба и любовь; Кем я хочу стать?; Жизнь и творчество; Культура одежды; Мир фантазии; Мы выбираем спорт; Каникулы и отдых"
+        },
+        {
+          "id": "russian-literature-v10-14",
+          "subjectId": "russian-literature",
+          "topicId": "russian-literature-v10-life-and-work",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "О чём была рецензия, ставшая первой увидевшей свет работой Тургенева?",
+          "answers": [
+            "О романе «Бедные люди»",
+            "О книге А. Н. Муравьёва «Путешествие по святым местам русским»",
+            "О поэме «Параша»",
+            "О сборнике «Записки охотника»"
+          ],
+          "correctIndex": 1,
+          "explanation": "Первая опубликованная работа Тургенева в 1836 году была рецензией на книгу Муравьёва с таким названием.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Русская виртуальная библиотека, И. С. Тургенев: об авторе",
+            "url": "https://rvb.ru/turgenev/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Первая опубликованная работа Тургенева (1836) — рецензия на книгу «Путешествие по святым местам русским»."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Первая публикация Тургенева",
+          "learningObjective": "Определить книгу, на которую Тургенев написал первую опубликованную рецензию.",
+          "officialSection": "01 · Климат и природа; Семья; Ценности: дружба и любовь; Кем я хочу стать?; Жизнь и творчество; Культура одежды; Мир фантазии; Мы выбираем спорт; Каникулы и отдых"
+        },
+        {
+          "id": "russian-literature-v10-15",
+          "subjectId": "russian-literature",
+          "topicId": "russian-literature-v10-life-and-work",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "В каком журнале в 1838 году появились первые стихи Тургенева?",
+          "answers": [
+            "В «Современнике»",
+            "В «Саде»",
+            "В «Отечественных записках»",
+            "В «Москвитянине»"
+          ],
+          "correctIndex": 0,
+          "explanation": "РВБ сообщает, что первые стихи Тургенева были опубликованы в «Современнике» в 1838 году.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Русская виртуальная библиотека, И. С. Тургенев: об авторе",
+            "url": "https://rvb.ru/turgenev/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Первые стихи Тургенева появились в журнале «Современник» в 1838 году."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Первые стихи Тургенева",
+          "learningObjective": "Связать первую публикацию стихов Тургенева с журналом и годом.",
+          "officialSection": "01 · Климат и природа; Семья; Ценности: дружба и любовь; Кем я хочу стать?; Жизнь и творчество; Культура одежды; Мир фантазии; Мы выбираем спорт; Каникулы и отдых"
+        },
+        {
+          "id": "russian-literature-v10-16",
+          "subjectId": "russian-literature",
+          "topicId": "russian-literature-v10-life-and-work",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Сколько стихотворений и поэм Лермонтов создал в 1828–1832 годах, согласно справке РВБ?",
+          "answers": [
+            "Около 30 стихотворений и 6 поэм",
+            "16 стихотворений и свыше 300 поэм",
+            "Свыше 300 стихотворений и 16 поэм",
+            "Свыше 100 стихотворений и 3 поэмы"
+          ],
+          "correctIndex": 2,
+          "explanation": "Биографическая справка РВБ приводит для этого периода свыше 300 стихотворений и 16 поэм.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Русская виртуальная библиотека, М. Ю. Лермонтов: об авторе",
+            "url": "https://rvb.ru/19vek/lermontov/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "В 1828–1832 годах Лермонтов создал свыше 300 стихотворений и 16 поэм."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Раннее творчество Лермонтова",
+          "learningObjective": "Интерпретировать количественные сведения о раннем творческом периоде.",
+          "officialSection": "01 · Климат и природа; Семья; Ценности: дружба и любовь; Кем я хочу стать?; Жизнь и творчество; Культура одежды; Мир фантазии; Мы выбираем спорт; Каникулы и отдых"
+        },
+        {
+          "id": "russian-literature-v10-17",
+          "subjectId": "russian-literature",
+          "topicId": "russian-literature-v10-life-and-work",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Какое произведение Лермонтов трижды безуспешно подавал в драматическую цензуру в 1835–1836 годах?",
+          "answers": [
+            "«Маскарад»",
+            "«Вадим»",
+            "«Хаджи Абрек»",
+            "«Боярин Орша»"
+          ],
+          "correctIndex": 0,
+          "explanation": "В справке РВБ отмечено, что Лермонтов трижды подавал стихотворную драму «Маскарад» в драматическую цензуру.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Русская виртуальная библиотека, М. Ю. Лермонтов: об авторе",
+            "url": "https://rvb.ru/19vek/lermontov/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "В 1835–1836 годах Лермонтов трижды безуспешно подавал в драматическую цензуру стихотворную драму «Маскарад»."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Драма «Маскарад»",
+          "learningObjective": "Соотнести произведение Лермонтова с его историей публикации и цензурного рассмотрения.",
+          "officialSection": "01 · Климат и природа; Семья; Ценности: дружба и любовь; Кем я хочу стать?; Жизнь и творчество; Культура одежды; Мир фантазии; Мы выбираем спорт; Каникулы и отдых"
+        },
+        {
+          "id": "russian-literature-v10-18",
+          "subjectId": "russian-literature",
+          "topicId": "russian-literature-v10-life-and-work",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Какое сочетание фактов точно описывает чтение Ф. М. Достоевского в Омском остроге?",
+          "answers": [
+            "Разрешались художественные журналы, а Евангелие было запрещено.",
+            "Разрешалось читать только письма; книги были обязательны.",
+            "Любые книги разрешались, кроме Евангелия.",
+            "Книги и журналы были запрещены; разрешённым чтением оставалось Евангелие."
+          ],
+          "correctIndex": 3,
+          "explanation": "Биографическая справка РВБ указывает, что книги и журналы были запрещены, а единственной разрешённой книгой было Евангелие.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Русская виртуальная библиотека, Ф. М. Достоевский: об авторе",
+            "url": "https://rvb.ru/dostoevski/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "RVB сообщает, что в Омском остроге Достоевскому запрещали книги и журналы, разрешая читать Евангелие."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Достоевский в Омском остроге",
+          "learningObjective": "Связать условия каторги с единственной разрешённой книгой.",
+          "officialSection": "01 · Климат и природа; Семья; Ценности: дружба и любовь; Кем я хочу стать?; Жизнь и творчество; Культура одежды; Мир фантазии; Мы выбираем спорт; Каникулы и отдых"
+        },
+        {
+          "id": "russian-literature-v10-19",
+          "subjectId": "russian-literature",
+          "topicId": "russian-literature-v10-life-and-work",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Какое стихотворное произведение Тургенева вышло в 1843 году и было высоко оценено Белинским?",
+          "answers": [
+            "«Разговор»",
+            "«Параша»",
+            "«Андрей»",
+            "«Помещик»"
+          ],
+          "correctIndex": 1,
+          "explanation": "РВБ отмечает выход поэмы «Параша» в 1843 году и высокую оценку Белинского.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Русская виртуальная библиотека, И. С. Тургенев: об авторе",
+            "url": "https://rvb.ru/turgenev/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Поэма Тургенева «Параша» вышла в 1843 году и была высоко оценена Белинским."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Поэма «Параша»",
+          "learningObjective": "Связать произведение Тургенева с годом публикации и откликом критика.",
+          "officialSection": "01 · Климат и природа; Семья; Ценности: дружба и любовь; Кем я хочу стать?; Жизнь и творчество; Культура одежды; Мир фантазии; Мы выбираем спорт; Каникулы и отдых"
+        },
+        {
+          "id": "russian-literature-v10-20",
+          "subjectId": "russian-literature",
+          "topicId": "russian-literature-v10-life-and-work",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "Какое учебное заведение Достоевский окончил в 1843 году до короткой службы в инженерном департаменте?",
+          "answers": [
+            "Благородный пансион при Московском университете",
+            "Петербургский университет, словесное отделение",
+            "Петербургское военно-инженерное училище",
+            "Школу гвардейских подпрапорщиков"
+          ],
+          "correctIndex": 2,
+          "explanation": "РВБ связывает окончание военно-инженерного училища в 1843 году с последующей службой Достоевского в инженерном департаменте.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Русская виртуальная библиотека, Ф. М. Достоевский: об авторе",
+            "url": "https://rvb.ru/dostoevski/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Достоевский окончил Петербургское военно-инженерное училище в 1843 году, затем служил в инженерном департаменте."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Образование Достоевского",
+          "learningObjective": "Связать образование писателя с его первой службой.",
+          "officialSection": "01 · Климат и природа; Семья; Ценности: дружба и любовь; Кем я хочу стать?; Жизнь и творчество; Культура одежды; Мир фантазии; Мы выбираем спорт; Каникулы и отдых"
+        }
+      ]
     }
   ]
 }
