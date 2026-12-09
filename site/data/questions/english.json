@@ -7049,6 +7049,758 @@
           "officialSection": "Synthesis and analysis"
         }
       ]
+    },
+    {
+      "id": "english-v10-morphology",
+      "title": "Morphology",
+      "questions": [
+        {
+          "id": "english-v10-01",
+          "subjectId": "english",
+          "topicId": "english-v10-morphology",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Choose the best completion: There isn’t ___ water left in the bottle.",
+          "answers": [
+            "many",
+            "a few",
+            "much",
+            "an"
+          ],
+          "correctIndex": 2,
+          "explanation": "Water is uncountable in this meaning, so much fits the negative sentence.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge Dictionary, English Grammar Today: nouns: countable and uncountable",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/countable-and-uncountable-nouns"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Water is uncountable here; much is the appropriate quantifier in a negative clause."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Uncountable nouns",
+          "learningObjective": "Apply and explain the rule for Uncountable nouns.",
+          "officialSection": "Morphology"
+        },
+        {
+          "id": "english-v10-02",
+          "subjectId": "english",
+          "topicId": "english-v10-morphology",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "The report contains three ___ about the survey’s final cost.",
+          "answers": [
+            "pieces of information",
+            "informations",
+            "information",
+            "piece informations"
+          ],
+          "correctIndex": 0,
+          "explanation": "Information is uncountable; a piece of information is a countable unit.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge Dictionary, English Grammar Today: nouns: countable and uncountable",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/countable-and-uncountable-nouns"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Information is uncountable; three pieces of information is the standard countable phrase."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Countable units for uncountable nouns",
+          "learningObjective": "Apply and explain the rule for Countable units for uncountable nouns.",
+          "officialSection": "Morphology"
+        },
+        {
+          "id": "english-v10-03",
+          "subjectId": "english",
+          "topicId": "english-v10-morphology",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Which noun is uncountable in its ordinary meaning?",
+          "answers": [
+            "bottle",
+            "notebook",
+            "coin",
+            "rice"
+          ],
+          "correctIndex": 3,
+          "explanation": "Rice is ordinarily treated as an uncountable noun.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge Dictionary, English Grammar Today: nouns: countable and uncountable",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/countable-and-uncountable-nouns"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Rice is used as an uncountable noun in its ordinary food meaning."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Countable and uncountable nouns",
+          "learningObjective": "Apply and explain the rule for Countable and uncountable nouns.",
+          "officialSection": "Morphology"
+        },
+        {
+          "id": "english-v10-04",
+          "subjectId": "english",
+          "topicId": "english-v10-morphology",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "There are ___ chairs left in the studio.",
+          "answers": [
+            "much",
+            "many",
+            "a little",
+            "an"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chairs are plural countable nouns, so many is appropriate.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge Dictionary, English Grammar Today: nouns: countable and uncountable",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/countable-and-uncountable-nouns"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Chairs are countable plural nouns; many is the matching quantifier."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Quantifiers with countable nouns",
+          "learningObjective": "Apply and explain the rule for Quantifiers with countable nouns.",
+          "officialSection": "Morphology"
+        },
+        {
+          "id": "english-v10-05",
+          "subjectId": "english",
+          "topicId": "english-v10-morphology",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Yesterday, Mina ___ the plant labels by hand.",
+          "answers": [
+            "copies",
+            "copying",
+            "has copied",
+            "copied"
+          ],
+          "correctIndex": 3,
+          "explanation": "The finished event is marked by yesterday, so the past simple copied is used.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge Dictionary, English Grammar Today: past simple",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/past-simple-i-worked"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "For a regular verb, copy becomes copied in the past simple; yesterday marks finished past time."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Past simple: regular verbs",
+          "learningObjective": "Apply and explain the rule for Past simple: regular verbs.",
+          "officialSection": "Morphology"
+        },
+        {
+          "id": "english-v10-06",
+          "subjectId": "english",
+          "topicId": "english-v10-morphology",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "We ___ home before the heavy rain started.",
+          "answers": [
+            "come",
+            "have come",
+            "came",
+            "coming"
+          ],
+          "correctIndex": 2,
+          "explanation": "Came is the past simple form of come and matches the completed past event.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge Dictionary, English Grammar Today: past simple",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/past-simple-i-worked"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Came is the past simple form of come in a completed past-time narrative."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Past simple: irregular verbs",
+          "learningObjective": "Apply and explain the rule for Past simple: irregular verbs.",
+          "officialSection": "Morphology"
+        },
+        {
+          "id": "english-v10-07",
+          "subjectId": "english",
+          "topicId": "english-v10-morphology",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "___ the visitors see the lighthouse on Tuesday?",
+          "answers": [
+            "Do",
+            "Did",
+            "Have",
+            "Were"
+          ],
+          "correctIndex": 1,
+          "explanation": "Past simple questions use did followed by the base form of the main verb.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge Dictionary, English Grammar Today: past simple",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/past-simple-i-worked"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "A past simple question is formed with did plus the base form see."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Past simple questions",
+          "learningObjective": "Apply and explain the rule for Past simple questions.",
+          "officialSection": "Morphology"
+        },
+        {
+          "id": "english-v10-08",
+          "subjectId": "english",
+          "topicId": "english-v10-morphology",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "The team ___ any messages during the hike.",
+          "answers": [
+            "didn’t receive",
+            "hasn’t received",
+            "doesn’t receive",
+            "wasn’t received"
+          ],
+          "correctIndex": 0,
+          "explanation": "The sentence describes a completed hike in the past, so the past simple negative is used.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge Dictionary, English Grammar Today: past simple",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/past-simple-i-worked"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The past simple negative is did not/didn’t plus the base verb receive."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Past simple negatives",
+          "learningObjective": "Apply and explain the rule for Past simple negatives.",
+          "officialSection": "Morphology"
+        },
+        {
+          "id": "english-v10-09",
+          "subjectId": "english",
+          "topicId": "english-v10-morphology",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "I have lived in this district ___ 2021.",
+          "answers": [
+            "for",
+            "since",
+            "from",
+            "during"
+          ],
+          "correctIndex": 1,
+          "explanation": "Since introduces the starting point of a period continuing to the present.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge Dictionary, English Grammar Today: present perfect simple",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Since is used with a starting point such as 2021 in this present-perfect sentence."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Present perfect with since",
+          "learningObjective": "Apply and explain the rule for Present perfect with since.",
+          "officialSection": "Morphology"
+        },
+        {
+          "id": "english-v10-10",
+          "subjectId": "english",
+          "topicId": "english-v10-morphology",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Have you ever ___ a live orchestra?",
+          "answers": [
+            "hear",
+            "hears",
+            "hearing",
+            "heard"
+          ],
+          "correctIndex": 3,
+          "explanation": "The present perfect auxiliary have is followed by the past participle heard.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge Dictionary, English Grammar Today: present perfect simple",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Have is followed by the past participle heard in the present perfect."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Present perfect: past participles",
+          "learningObjective": "Apply and explain the rule for Present perfect: past participles.",
+          "officialSection": "Morphology"
+        },
+        {
+          "id": "english-v10-11",
+          "subjectId": "english",
+          "topicId": "english-v10-morphology",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "They have worked on the bridge ___ six months.",
+          "answers": [
+            "since",
+            "in",
+            "for",
+            "by"
+          ],
+          "correctIndex": 2,
+          "explanation": "For introduces the duration, six months.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge Dictionary, English Grammar Today: present perfect simple",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "For is used before a duration such as six months."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Present perfect with for",
+          "learningObjective": "Apply and explain the rule for Present perfect with for.",
+          "officialSection": "Morphology"
+        },
+        {
+          "id": "english-v10-12",
+          "subjectId": "english",
+          "topicId": "english-v10-morphology",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Ravi hasn’t answered the invitation ___.",
+          "answers": [
+            "yet",
+            "still",
+            "ever",
+            "since"
+          ],
+          "correctIndex": 0,
+          "explanation": "Yet is commonly used in negative present-perfect clauses for an expected event not completed so far.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge Dictionary, English Grammar Today: present perfect simple",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Yet is used in a negative present-perfect clause for an event not completed up to now."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Present perfect with yet",
+          "learningObjective": "Apply and explain the rule for Present perfect with yet.",
+          "officialSection": "Morphology"
+        },
+        {
+          "id": "english-v10-16",
+          "subjectId": "english",
+          "topicId": "english-v10-morphology",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "The research group ___ its first field report in 2022.",
+          "answers": [
+            "has published",
+            "has publish",
+            "publish",
+            "published"
+          ],
+          "correctIndex": 3,
+          "explanation": "In 2022 is a finished past-time reference, so the past simple is appropriate.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge Dictionary, English Grammar Today: past simple",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/past-simple-i-worked"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "A finished time such as in 2022 takes the past simple published, not the present perfect."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Past simple and finished time",
+          "learningObjective": "Apply and explain the rule for Past simple and finished time.",
+          "officialSection": "Morphology"
+        },
+        {
+          "id": "english-v10-19",
+          "subjectId": "english",
+          "topicId": "english-v10-morphology",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Which sentence correctly uses the past simple for a finished date and the present perfect for a period continuing to now?",
+          "answers": [
+            "The curator has opened the gallery in 2020; it welcomed visitors ever since.",
+            "The curator opened the gallery in 2020; it has welcomed visitors ever since.",
+            "The curator opened the gallery in 2020; it welcomed visitors ever since.",
+            "The curator opens the gallery in 2020; it has welcomed visitors ever since."
+          ],
+          "correctIndex": 1,
+          "explanation": "The finished date in 2020 takes past simple opened; the period from then until the present takes present perfect has welcomed.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge Dictionary, English Grammar Today: past simple",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/past-simple-i-worked"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Cambridge describes past simple for a finished past time and present perfect for a continuing or present-relevant period."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Past simple with a finished date",
+          "learningObjective": "Apply and explain the rule for Past simple with a finished date.",
+          "officialSection": "Morphology"
+        },
+        {
+          "id": "english-v10-20",
+          "subjectId": "english",
+          "topicId": "english-v10-morphology",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Choose the sentence that uses a plural countable noun and an uncountable noun with appropriate quantifiers.",
+          "answers": [
+            "We have a few chairs and a little advice for the visitors.",
+            "We have much chairs and a few advice for the visitors.",
+            "We have a little chairs and many advice for the visitors.",
+            "We have a piece chairs and an advice for the visitors."
+          ],
+          "correctIndex": 0,
+          "explanation": "Chairs are plural countable, so a few is appropriate; advice is uncountable, so a little is appropriate.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge Dictionary, English Grammar Today: nouns: countable and uncountable",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/countable-and-uncountable-nouns"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Cambridge classifies chair as countable and advice as uncountable; few is used with plural count nouns and little with uncountable nouns."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Countable units for uncountable nouns",
+          "learningObjective": "Apply and explain the rule for Countable units for uncountable nouns.",
+          "officialSection": "Morphology"
+        }
+      ]
+    },
+    {
+      "id": "english-v10-syntax",
+      "title": "Syntax",
+      "questions": [
+        {
+          "id": "english-v10-13",
+          "subjectId": "english",
+          "topicId": "english-v10-syntax",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "If ice ___, it turns into water.",
+          "answers": [
+            "will melt",
+            "melted",
+            "melts",
+            "would melt"
+          ],
+          "correctIndex": 2,
+          "explanation": "A general result uses the present simple in both parts of a zero conditional.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge Dictionary, English Grammar Today: conditionals: if",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals-if"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The zero conditional uses present simple in both clauses for a general result."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Zero conditional",
+          "learningObjective": "Apply and explain the rule for Zero conditional.",
+          "officialSection": "Syntax"
+        },
+        {
+          "id": "english-v10-14",
+          "subjectId": "english",
+          "topicId": "english-v10-syntax",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "If the train arrives on time, we ___ the opening talk.",
+          "answers": [
+            "will catch",
+            "catch",
+            "would catch",
+            "caught"
+          ],
+          "correctIndex": 0,
+          "explanation": "The first conditional uses a present form in the if-clause and will in the result clause.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge Dictionary, English Grammar Today: conditionals: if",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals-if"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "A first conditional uses present simple in the if-clause and will in the result clause."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "First conditional",
+          "learningObjective": "Apply and explain the rule for First conditional.",
+          "officialSection": "Syntax"
+        },
+        {
+          "id": "english-v10-15",
+          "subjectId": "english",
+          "topicId": "english-v10-syntax",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "If our library had more space, it ___ a reading room upstairs.",
+          "answers": [
+            "will add",
+            "adds",
+            "added",
+            "would add"
+          ],
+          "correctIndex": 3,
+          "explanation": "The second conditional uses would plus the base form for an imagined present situation.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge Dictionary, English Grammar Today: conditionals: if",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals-if"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The second conditional uses would plus the base verb for an imagined present situation."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Second conditional",
+          "learningObjective": "Apply and explain the rule for Second conditional.",
+          "officialSection": "Syntax"
+        },
+        {
+          "id": "english-v10-17",
+          "subjectId": "english",
+          "topicId": "english-v10-syntax",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Complete both clauses with the standard first conditional: If you ___ the file tonight, I ___ it tomorrow.",
+          "answers": [
+            "will send; review",
+            "send; will review",
+            "sent; would review",
+            "would send; will review"
+          ],
+          "correctIndex": 1,
+          "explanation": "In a standard first conditional, the if-clause uses the present simple (send), while the result clause uses will plus the base verb (will review).",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge Dictionary, English Grammar Today: conditionals: if",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals-if"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The Cambridge first-conditional pattern uses present simple in the if-clause and will plus the base verb in the result clause."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "First conditional: if-clause",
+          "learningObjective": "Apply and explain the rule for First conditional: if-clause.",
+          "officialSection": "Syntax"
+        },
+        {
+          "id": "english-v10-18",
+          "subjectId": "english",
+          "topicId": "english-v10-syntax",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Complete both clauses with the standard second conditional: If Jamil ___ closer to campus, he ___ to class.",
+          "answers": [
+            "lives; will walk",
+            "would live; walked",
+            "lived; would walk",
+            "had lived; would have walked"
+          ],
+          "correctIndex": 2,
+          "explanation": "The second conditional describes an imagined present situation: past simple lived in the if-clause and would walk in the result clause.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Cambridge Dictionary, English Grammar Today: conditionals: if",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals-if"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The Cambridge second-conditional pattern uses past simple in the if-clause and would plus the base verb in the result clause."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Second conditional: if-clause",
+          "learningObjective": "Apply and explain the rule for Second conditional: if-clause.",
+          "officialSection": "Syntax"
+        }
+      ]
     }
   ]
 }
