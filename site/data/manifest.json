@@ -2222,7 +2222,7 @@
       "name": "Орыс әдебиеті",
       "icon": "Л",
       "mandatory": false,
-      "questionCount": 163,
+      "questionCount": 183,
       "approvedQuestionCount": 0,
       "file": "./questions/russian-literature.json",
       "topics": [
@@ -2375,6 +2375,11 @@
           "id": "variant-eight-section-3",
           "title": "Н. В. Гоголь: «Ночь перед Рождеством»",
           "questionCount": 20
+        },
+        {
+          "id": "paustovsky-telegram",
+          "title": "К. Г. Паустовский: «Телеграмма»",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -2396,7 +2401,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 163
+      "availableQuestionCount": 183
     }
   ],
   "combos": [
