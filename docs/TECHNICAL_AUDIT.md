@@ -14,6 +14,7 @@
 - Chrome браузер регрессиясы 150 preview нұсқасын, test reload/таймерін, 320/390/768/1440 px public layout-ты және finish dialog-тың focus/Tab/Escape әрекеттерін тексереді.
 - Кітапхананың тарихи дерекқоры 200 оқиғадан тұрады; екі пәнге 100-ден бөлініп, іздеу/ғасыр сүзгісі, флеш-карта және 10 сұрақтық жаттау тесті browser regression-пен тексерілді.
 - Толық ҰБТ конфигі 2026-12-06 бақылау күніне және 2026 formatYear мәніне сәйкестендірілді. 120/140/240 және Rule 18 synthetic full-exam тесті unit test-пен өтеді.
+- LEVEL 6 қауіпсіздік reviewінде XSS/import/storage/public-private isolation бойынша high-confidence vulnerability табылмады. Бұл автоматты review құқық, мазмұн және толық WCAG аудиторын алмастырмайды.
 
 ## Preview және public режимдері
 

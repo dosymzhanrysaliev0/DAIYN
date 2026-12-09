@@ -8,6 +8,7 @@
 - LEVEL 2 тарихи дерекқоры қосылды: Қазақстан тарихы — 100 оқиға, дүниежүзі тарихы — 100 оқиға. Іздеу, ғасыр сүзгісі, флеш-карта және жаттау тесті static-first браузерде жұмыс істейді.
 - LEVEL 3 blueprint 2026 күйіне сәйкестендірілді. 120/140/240 генератор, профильдік комбинациялар, таймер және көпжауап/сәйкестендіру Rule 18 логикасы код пен unit test-пен бар; 0 approved қорына байланысты толық режим әлі блокталған.
 - LEVEL 5 кітапхана кеңейтілді: пәндік конспектілер, формула/деректер кестелері, ағылшын тілінің Present tense кестесі және тақырыптық флеш-карталар қосылды.
+- LEVEL 6 audit: 38 unit test және Chrome browser regression, public/private build isolation және read-only security review өтті. High-confidence security vulnerability табылмады.
 - Public build тек approved жазбаларды көшіріп, қазір unapproved сұрақтардың 16 JSON файлын да қамтымайды. `npm run check:build` тексерісі approved source ID/status-тарын public output-пен салыстырады; browser regression сұрақ JSON endpoint-терін қарайды.
 - Source Preview және loopback Private Preview checked практикаға қол жеткізе алады; public build approved-only болып қалады.
 - Прогресс IndexedDB-де сақталады; localStorage — mirror/fallback. Бұрынғы IDB жазбасы ескі mirror-ден басым болуы және fallback/reset жолдары unit test арқылы қамтылады.
