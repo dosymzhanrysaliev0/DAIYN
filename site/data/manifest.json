@@ -555,7 +555,7 @@
       "name": "Математика",
       "icon": "∑",
       "mandatory": false,
-      "questionCount": 163,
+      "questionCount": 183,
       "approvedQuestionCount": 0,
       "file": "./questions/mathematics.json",
       "topics": [
@@ -693,6 +693,11 @@
           "id": "variant-eight-section-5",
           "title": "Теңсіздіктер жүйесі",
           "questionCount": 5
+        },
+        {
+          "id": "variant-nine-section-8",
+          "title": "Шеңбер геометриясы",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -714,7 +719,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 163
+      "availableQuestionCount": 183
     },
     {
       "id": "physics",

@@ -6165,6 +6165,752 @@
           "officialSection": "Теңсіздіктер жүйесі"
         }
       ]
+    },
+    {
+      "id": "variant-nine-section-8",
+      "title": "Шеңбер геометриясы",
+      "questions": [
+        {
+          "id": "mathematics-v9-01",
+          "subjectId": "mathematics",
+          "topicId": "variant-nine-section-8",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "O — шеңбердің центрі. Шеңбердің кіші AB доғасы 74°. Осы доғаға тірелген ∠AOB неше градус?",
+          "answers": [
+            "37°",
+            "74°",
+            "106°",
+            "148°"
+          ],
+          "correctIndex": 1,
+          "explanation": "Центрлік бұрыштың градус өлшемі өзі керетін кіші доғаның өлшеміне тең.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Australian Mathematical Sciences Institute (AMSI), Circle Geometry · Angles at the centre",
+            "url": "https://amsi.org.au/teacher_modules/Circle_Geometry.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Центрлік бұрыштың градус өлшемі өзі керетін кіші доғаның өлшеміне тең."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Центрлік бұрыш",
+          "learningObjective": "«Центрлік бұрыш» тақырыбындағы геометриялық қасиетті есеп шығаруда қолдану.",
+          "officialSection": "Планиметрия"
+        },
+        {
+          "id": "mathematics-v9-02",
+          "subjectId": "mathematics",
+          "topicId": "variant-nine-section-8",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "AB — шеңбер диаметрі. C — шеңбердің A және B-дан өзге нүктесі. ∠ACB қандай?",
+          "answers": [
+            "90°",
+            "45°",
+            "60°",
+            "180°"
+          ],
+          "correctIndex": 0,
+          "explanation": "Диаметрдің ұштарына тірелген іштей сызылған бұрыш жарты шеңбердің 180° доғасының жартысына тең.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Australian Mathematical Sciences Institute (AMSI), Circle Geometry · Angle in a semicircle",
+            "url": "https://amsi.org.au/teacher_modules/Circle_Geometry.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Диаметрдің ұштарына тірелген іштей сызылған бұрыш жарты шеңбердің 180° доғасының жартысына тең."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Диаметрге тірелген бұрыш",
+          "learningObjective": "«Диаметрге тірелген бұрыш» тақырыбындағы геометриялық қасиетті есеп шығаруда қолдану.",
+          "officialSection": "Планиметрия"
+        },
+        {
+          "id": "mathematics-v9-03",
+          "subjectId": "mathematics",
+          "topicId": "variant-nine-section-8",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "ABCD төртбұрышы шеңберге іштей сызылған. ∠B = 107° болса, ∠D неше градус?",
+          "answers": [
+            "83°",
+            "107°",
+            "53°",
+            "73°"
+          ],
+          "correctIndex": 3,
+          "explanation": "Іштей сызылған төртбұрыштың қарама-қарсы бұрыштарының қосындысы 180°. ∠D = 180° − 107° = 73°.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Australian Mathematical Sciences Institute (AMSI), Circle Geometry · Opposite angles of a cyclic quadrilateral",
+            "url": "https://amsi.org.au/teacher_modules/Circle_Geometry.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Іштей сызылған төртбұрыштың қарама-қарсы бұрыштарының қосындысы 180°. ∠D = 180° − 107° = 73°."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Іштей сызылған төртбұрыш",
+          "learningObjective": "«Іштей сызылған төртбұрыш» тақырыбындағы геометриялық қасиетті есеп шығаруда қолдану.",
+          "officialSection": "Планиметрия"
+        },
+        {
+          "id": "mathematics-v9-04",
+          "subjectId": "mathematics",
+          "topicId": "variant-nine-section-8",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "O — шеңбер центрі. ℓ түзуі шеңберге T нүктесінде жанасады. OT мен ℓ түзулерінің арасындағы бұрыш қанша?",
+          "answers": [
+            "30°",
+            "60°",
+            "90°",
+            "45°"
+          ],
+          "correctIndex": 2,
+          "explanation": "Жанасу нүктесіне жүргізілген радиус жанама түзуге перпендикуляр.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Australian Mathematical Sciences Institute (AMSI), Circle Geometry · The radius and tangent",
+            "url": "https://amsi.org.au/teacher_modules/Circle_Geometry.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жанасу нүктесіне жүргізілген радиус жанама түзуге перпендикуляр."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Жанасу нүктесі",
+          "learningObjective": "«Жанасу нүктесі» тақырыбындағы геометриялық қасиетті есеп шығаруда қолдану.",
+          "officialSection": "Планиметрия"
+        },
+        {
+          "id": "mathematics-v9-05",
+          "subjectId": "mathematics",
+          "topicId": "variant-nine-section-8",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Шеңберден тыс P нүктесінен A және B нүктелеріне жанамалар жүргізілген. PA = 3x − 1, PB = 2x + 6. x нешеге тең?",
+          "answers": [
+            "7",
+            "5",
+            "6",
+            "8"
+          ],
+          "correctIndex": 0,
+          "explanation": "Бір сыртқы нүктеден жүргізілген жанама кесінділері тең. 3x − 1 = 2x + 6 теңдеуінен x = 7.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Australian Mathematical Sciences Institute (AMSI), Circle Geometry · Tangents from an external point",
+            "url": "https://amsi.org.au/teacher_modules/Circle_Geometry.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бір сыртқы нүктеден жүргізілген жанама кесінділері тең. 3x − 1 = 2x + 6 теңдеуінен x = 7."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Бір нүктеден жүргізілген жанамалар",
+          "learningObjective": "«Бір нүктеден жүргізілген жанамалар» тақырыбындағы геометриялық қасиетті есеп шығаруда қолдану.",
+          "officialSection": "Планиметрия"
+        },
+        {
+          "id": "mathematics-v9-06",
+          "subjectId": "mathematics",
+          "topicId": "variant-nine-section-8",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "O центрінен AB хордасына түсірілген перпендикулярдың табаны M. AM = 6,5 см. AB ұзындығын тап.",
+          "answers": [
+            "6,5 см",
+            "12 см",
+            "19,5 см",
+            "13 см"
+          ],
+          "correctIndex": 3,
+          "explanation": "Шеңбер центрінен хордаға түсірілген перпендикуляр хорданы қақ бөледі. AB = 2 · AM = 13 см.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Australian Mathematical Sciences Institute (AMSI), Circle Geometry · The perpendicular bisector of a chord",
+            "url": "https://amsi.org.au/teacher_modules/Circle_Geometry.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Шеңбер центрінен хордаға түсірілген перпендикуляр хорданы қақ бөледі. AB = 2 · AM = 13 см."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Центрден хордаға түсірілген перпендикуляр",
+          "learningObjective": "«Центрден хордаға түсірілген перпендикуляр» тақырыбындағы геометриялық қасиетті есеп шығаруда қолдану.",
+          "officialSection": "Планиметрия"
+        },
+        {
+          "id": "mathematics-v9-07",
+          "subjectId": "mathematics",
+          "topicId": "variant-nine-section-8",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Радиустары 11 см және 4 см екі шеңбер сырттай жанасады. Центрлерінің арақашықтығы қандай?",
+          "answers": [
+            "7 см",
+            "11 см",
+            "15 см",
+            "19 см"
+          ],
+          "correctIndex": 2,
+          "explanation": "Сырттай жанасқан екі шеңбердің центрлері мен жанасу нүктесі бір түзуде жатады. Жанасу нүктесі олардың арасында, сондықтан арақашықтық 11 + 4 = 15 см.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Australian Mathematical Sciences Institute (AMSI), Circle Geometry · Common tangents and touching circles",
+            "url": "https://amsi.org.au/teacher_modules/Circle_Geometry.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Сырттай жанасқан екі шеңбердің центрлері мен жанасу нүктесі бір түзуде жатады. Жанасу нүктесі олардың арасында, сондықтан арақашықтық 11 + 4 = 15 см."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Шеңберлердің сырттай жанасуы",
+          "learningObjective": "«Шеңберлердің сырттай жанасуы» тақырыбындағы геометриялық қасиетті есеп шығаруда қолдану.",
+          "officialSection": "Планиметрия"
+        },
+        {
+          "id": "mathematics-v9-08",
+          "subjectId": "mathematics",
+          "topicId": "variant-nine-section-8",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "C және D нүктелері шеңбердің бір AB доғасында жатыр және оның ұштарымен беттеспейді. ∠ACB = 38° болса, ∠ADB-ны тап.",
+          "answers": [
+            "76°",
+            "38°",
+            "142°",
+            "52°"
+          ],
+          "correctIndex": 1,
+          "explanation": "Бұл бұрыштар C мен D жатпайтын бір AB доғасына тіреледі, сондықтан олардың өлшемдері бірдей.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Australian Mathematical Sciences Institute (AMSI), Circle Geometry · Angles in the same segment",
+            "url": "https://amsi.org.au/teacher_modules/Circle_Geometry.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бұл бұрыштар C мен D жатпайтын бір AB доғасына тіреледі, сондықтан олардың өлшемдері бірдей."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Екі бөлек іштей сызылған бұрыш",
+          "learningObjective": "«Екі бөлек іштей сызылған бұрыш» тақырыбындағы геометриялық қасиетті есеп шығаруда қолдану.",
+          "officialSection": "Планиметрия"
+        },
+        {
+          "id": "mathematics-v9-09",
+          "subjectId": "mathematics",
+          "topicId": "variant-nine-section-8",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "T және A — шеңбер нүктелері. TA кіші доғасы 116°. T нүктесіндегі жанама мен TA хордасы арасындағы сүйір бұрыш қанша?",
+          "answers": [
+            "64°",
+            "116°",
+            "58°",
+            "32°"
+          ],
+          "correctIndex": 2,
+          "explanation": "Жанама мен хорда арасындағы сүйір бұрыш сол хорда керетін кіші доғаның жартысына тең, яғни 58°.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Australian Mathematical Sciences Institute (AMSI), Circle Geometry · The alternate segment theorem",
+            "url": "https://amsi.org.au/teacher_modules/Circle_Geometry.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жанама мен хорда арасындағы сүйір бұрыш сол хорда керетін кіші доғаның жартысына тең, яғни 58°."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Жанама мен хорданың арасындағы бұрыш",
+          "learningObjective": "«Жанама мен хорданың арасындағы бұрыш» тақырыбындағы геометриялық қасиетті есеп шығаруда қолдану.",
+          "officialSection": "Планиметрия"
+        },
+        {
+          "id": "mathematics-v9-10",
+          "subjectId": "mathematics",
+          "topicId": "variant-nine-section-8",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Радиустары 12 см және 5 см екі шеңбер іштей жанасады. Олардың центрлері қанша қашықтықта?",
+          "answers": [
+            "7 см",
+            "5 см",
+            "12 см",
+            "17 см"
+          ],
+          "correctIndex": 0,
+          "explanation": "Іштей жанасуда екі центрден жанасу нүктесіне дейінгі радиустар бір түзудің бойында бір бағытта орналасады. Центрлердің арасы 12 − 5 = 7 см.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Australian Mathematical Sciences Institute (AMSI), Circle Geometry · Common tangents and touching circles",
+            "url": "https://amsi.org.au/teacher_modules/Circle_Geometry.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Іштей жанасуда екі центрден жанасу нүктесіне дейінгі радиустар бір түзудің бойында бір бағытта орналасады. Центрлердің арасы 12 − 5 = 7 см."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Іштей жанасатын шеңберлер",
+          "learningObjective": "«Іштей жанасатын шеңберлер» тақырыбындағы геометриялық қасиетті есеп шығаруда қолдану.",
+          "officialSection": "Планиметрия"
+        },
+        {
+          "id": "mathematics-v9-11",
+          "subjectId": "mathematics",
+          "topicId": "variant-nine-section-8",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Радиусы 13 см шеңбердегі AB хордасының ұзындығы 24 см. Центрден AB-ға дейінгі қашықтық қанша?",
+          "answers": [
+            "7 см",
+            "12 см",
+            "10 см",
+            "5 см"
+          ],
+          "correctIndex": 3,
+          "explanation": "Центрден хордаға түсірілген перпендикуляр оны 12 см-ден бөледі. Пифагор теоремасы бойынша қашықтық √(13² − 12²) = 5 см.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Australian Mathematical Sciences Institute (AMSI), Circle Geometry · The perpendicular bisector of a chord",
+            "url": "https://amsi.org.au/teacher_modules/Circle_Geometry.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Центрден хордаға түсірілген перпендикуляр оны 12 см-ден бөледі. Пифагор теоремасы бойынша қашықтық √(13² − 12²) = 5 см."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Хорда және центрдің арасы",
+          "learningObjective": "«Хорда және центрдің арасы» тақырыбындағы геометриялық қасиетті есеп шығаруда қолдану.",
+          "officialSection": "Планиметрия"
+        },
+        {
+          "id": "mathematics-v9-12",
+          "subjectId": "mathematics",
+          "topicId": "variant-nine-section-8",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "AB және CD хордалары P нүктесінде қиылысады. AP = 3 см, PB = 12 см, CP = 4 см. PD-ны тап.",
+          "answers": [
+            "6 см",
+            "9 см",
+            "8 см",
+            "12 см"
+          ],
+          "correctIndex": 1,
+          "explanation": "Қиылысқан хордалар үшін AP · PB = CP · PD. Сондықтан PD = 36/4 = 9 см.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Australian Mathematical Sciences Institute (AMSI), Circle Geometry · Intersecting chords",
+            "url": "https://amsi.org.au/teacher_modules/Circle_Geometry.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қиылысқан хордалар үшін AP · PB = CP · PD. Сондықтан PD = 36/4 = 9 см."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Іште қиылысқан екі хорда",
+          "learningObjective": "«Іште қиылысқан екі хорда» тақырыбындағы геометриялық қасиетті есеп шығаруда қолдану.",
+          "officialSection": "Планиметрия"
+        },
+        {
+          "id": "mathematics-v9-13",
+          "subjectId": "mathematics",
+          "topicId": "variant-nine-section-8",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "O центрі мен шеңберден тыс P нүктесінің арасы 25 см. Радиус 7 см, ал PT — жанама кесінді. PT ұзындығы қандай?",
+          "answers": [
+            "18 см",
+            "23 см",
+            "24 см",
+            "32 см"
+          ],
+          "correctIndex": 2,
+          "explanation": "OT радиусы PT жанамасына перпендикуляр. PT = √(25² − 7²) = √576 = 24 см.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Australian Mathematical Sciences Institute (AMSI), Circle Geometry · The radius and tangent",
+            "url": "https://amsi.org.au/teacher_modules/Circle_Geometry.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "OT радиусы PT жанамасына перпендикуляр. PT = √(25² − 7²) = √576 = 24 см."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Сыртқы нүктедегі жанама ұзындығы",
+          "learningObjective": "«Сыртқы нүктедегі жанама ұзындығы» тақырыбындағы геометриялық қасиетті есеп шығаруда қолдану.",
+          "officialSection": "Планиметрия"
+        },
+        {
+          "id": "mathematics-v9-14",
+          "subjectId": "mathematics",
+          "topicId": "variant-nine-section-8",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "P нүктесінен P–A–B және P–C–D ретімен екі қиюшы жүргізілген. PA = 4 см, AB = 11 см, PC = 5 см. CD-ны тап.",
+          "answers": [
+            "12 см",
+            "10 см",
+            "5 см",
+            "7 см"
+          ],
+          "correctIndex": 3,
+          "explanation": "PB = 4 + 11 = 15 см. PA · PB = PC · PD болғандықтан PD = 4 · 15/5 = 12 см. Ішкі CD бөлігі 12 − 5 = 7 см.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Australian Mathematical Sciences Institute (AMSI), Circle Geometry · Intersecting secants",
+            "url": "https://amsi.org.au/teacher_modules/Circle_Geometry.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "PB = 4 + 11 = 15 см. PA · PB = PC · PD болғандықтан PD = 4 · 15/5 = 12 см. Ішкі CD бөлігі 12 − 5 = 7 см."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Сыртқы нүктеден жүргізілген қиюшылар",
+          "learningObjective": "«Сыртқы нүктеден жүргізілген қиюшылар» тақырыбындағы геометриялық қасиетті есеп шығаруда қолдану.",
+          "officialSection": "Планиметрия"
+        },
+        {
+          "id": "mathematics-v9-15",
+          "subjectId": "mathematics",
+          "topicId": "variant-nine-section-8",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Шеңберге іштей сызылған төртбұрыштың екі қарама-қарсы бұрышы 4:5 қатынасында. Кіші бұрышты тап.",
+          "answers": [
+            "72°",
+            "80°",
+            "90°",
+            "100°"
+          ],
+          "correctIndex": 1,
+          "explanation": "Бұрыштарды 4x және 5x десек, 9x = 180°, сондықтан кішісі 4 · 20° = 80°.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Australian Mathematical Sciences Institute (AMSI), Circle Geometry · Opposite angles of a cyclic quadrilateral",
+            "url": "https://amsi.org.au/teacher_modules/Circle_Geometry.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бұрыштарды 4x және 5x десек, 9x = 180°, сондықтан кішісі 4 · 20° = 80°."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Қарама-қарсы бұрыштар қатынасы",
+          "learningObjective": "«Қарама-қарсы бұрыштар қатынасы» тақырыбындағы геометриялық қасиетті есеп шығаруда қолдану.",
+          "officialSection": "Планиметрия"
+        },
+        {
+          "id": "mathematics-v9-16",
+          "subjectId": "mathematics",
+          "topicId": "variant-nine-section-8",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "P сыртқы нүктесінен A және B-ға жанамалар жүргізілген. O — шеңбер центрі. Кіші ∠AOB = 136° болса, ∠APB нешеге тең?",
+          "answers": [
+            "44°",
+            "68°",
+            "46°",
+            "136°"
+          ],
+          "correctIndex": 0,
+          "explanation": "OAPB төртбұрышындағы A және B бұрыштары тік. Сондықтан P бұрышы 360° − 90° − 90° − 136° = 44°.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Australian Mathematical Sciences Institute (AMSI), Circle Geometry · Tangents from an external point",
+            "url": "https://amsi.org.au/teacher_modules/Circle_Geometry.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "OAPB төртбұрышындағы A және B бұрыштары тік. Сондықтан P бұрышы 360° − 90° − 90° − 136° = 44°."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Екі жанаманың арасындағы бұрыш",
+          "learningObjective": "«Екі жанаманың арасындағы бұрыш» тақырыбындағы геометриялық қасиетті есеп шығаруда қолдану.",
+          "officialSection": "Планиметрия"
+        },
+        {
+          "id": "mathematics-v9-17",
+          "subjectId": "mathematics",
+          "topicId": "variant-nine-section-8",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "AB және CD хордалары шеңбердің ішінде P нүктесінде қиылысады. Кіші AC және BD доғалары тиісінше 74° және 48°. ∠APC-ны тап.",
+          "answers": [
+            "13°",
+            "74°",
+            "122°",
+            "61°"
+          ],
+          "correctIndex": 3,
+          "explanation": "Қиылысатын хордалар арасындағы ішкі бұрыш үшін қарама-қарсы екі доғаның өлшемдерін қосып, екіге бөлеміз: (74° + 48°)/2 = 61°.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Huntington Union Free School District, Geometry of the Circle, теорема 13.13",
+            "url": "https://www.hufsd.edu/assets/pdfs/academics/geometry_text/Chapter13.pdf#page=61"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қиылысатын хордалар арасындағы ішкі бұрыш үшін қарама-қарсы екі доғаның өлшемдерін қосып, екіге бөлеміз: (74° + 48°)/2 = 61°."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Екі хорданың арасындағы ішкі бұрыш",
+          "learningObjective": "«Екі хорданың арасындағы ішкі бұрыш» тақырыбындағы геометриялық қасиетті есеп шығаруда қолдану.",
+          "officialSection": "Планиметрия"
+        },
+        {
+          "id": "mathematics-v9-18",
+          "subjectId": "mathematics",
+          "topicId": "variant-nine-section-8",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "P сыртқы нүктесінен PT жанамасы және P–A–B қиюшысы жүргізілген. PT = 12 см, AB = 7 см. PA-ны тап.",
+          "answers": [
+            "8 см",
+            "9 см",
+            "12 см",
+            "16 см"
+          ],
+          "correctIndex": 1,
+          "explanation": "PA = x десек, PB = x + 7. Жанама мен қиюшы теоремасынан x(x + 7) = 144. (x − 9)(x + 16) = 0. Кесінді ұзындығына тек x = 9 жарайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Australian Mathematical Sciences Institute (AMSI), Circle Geometry · The square on a tangent",
+            "url": "https://amsi.org.au/teacher_modules/Circle_Geometry.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "PA = x десек, PB = x + 7. Жанама мен қиюшы теоремасынан x(x + 7) = 144. (x − 9)(x + 16) = 0. Кесінді ұзындығына тек x = 9 жарайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Жанама мен қиюшының қатынасы",
+          "learningObjective": "«Жанама мен қиюшының қатынасы» тақырыбындағы геометриялық қасиетті есеп шығаруда қолдану.",
+          "officialSection": "Планиметрия"
+        },
+        {
+          "id": "mathematics-v9-19",
+          "subjectId": "mathematics",
+          "topicId": "variant-nine-section-8",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Центрлері 17 см қашықтықта жатқан екі шеңбердің радиустары 7 см және 8 см. Ортақ ішкі жанаманың екі жанасу нүктесі арасындағы кесіндісін тап.",
+          "answers": [
+            "8 см",
+            "15 см",
+            "16 см",
+            "4 см"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ортақ ішкі жанаманың екі жағындағы центрлердің жанамаға перпендикуляр бағыттағы айырмасы 7 + 8 = 15 см. Центрлерді қосатын 17 см кесінді гипотенуза, демек жанама бойындағы арақашықтық √(17² − 15²) = 8 см.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Australian Mathematical Sciences Institute (AMSI), Circle Geometry · Common tangents and touching circles",
+            "url": "https://amsi.org.au/teacher_modules/Circle_Geometry.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ортақ ішкі жанаманың екі жағындағы центрлердің жанамаға перпендикуляр бағыттағы айырмасы 7 + 8 = 15 см. Центрлерді қосатын 17 см кесінді гипотенуза, демек жанама бойындағы арақашықтық √(17² − 15²) = 8 см."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Ортақ ішкі жанама кесіндісі",
+          "learningObjective": "«Ортақ ішкі жанама кесіндісі» тақырыбындағы геометриялық қасиетті есеп шығаруда қолдану.",
+          "officialSection": "Планиметрия"
+        },
+        {
+          "id": "mathematics-v9-20",
+          "subjectId": "mathematics",
+          "topicId": "variant-nine-section-8",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Шеңберде AB хордасы мен CD диаметрі P нүктесінде қиылысады. AP = 3 см, PB = 7 см, CP = 3 см. Шеңбер радиусын тап.",
+          "answers": [
+            "7 см",
+            "10 см",
+            "5 см",
+            "3 см"
+          ],
+          "correctIndex": 2,
+          "explanation": "AP · PB = CP · PD, сондықтан PD = (3 · 7)/3 = 7 см. CD = CP + PD = 10 см, радиус 5 см.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Australian Mathematical Sciences Institute (AMSI), Circle Geometry · Intersecting chords",
+            "url": "https://amsi.org.au/teacher_modules/Circle_Geometry.html"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "AP · PB = CP · PD, сондықтан PD = (3 · 7)/3 = 7 см. CD = CP + PD = 10 см, радиус 5 см."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Хорда бөліктерінен радиусты табу",
+          "learningObjective": "«Хорда бөліктерінен радиусты табу» тақырыбындағы геометриялық қасиетті есеп шығаруда қолдану.",
+          "officialSection": "Планиметрия"
+        }
+      ]
     }
   ]
 }
