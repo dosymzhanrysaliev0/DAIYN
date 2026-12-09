@@ -6255,6 +6255,752 @@
           "officialSection": "Лексикалық норма"
         }
       ]
+    },
+    {
+      "id": "orthoepic-norm",
+      "title": "Орфоэпиялық норма",
+      "questions": [
+        {
+          "id": "kazakh-language-v9-01",
+          "subjectId": "kazakh-language",
+          "topicId": "orthoepic-norm",
+          "difficulty": "easy",
+          "prompt": "Орфоэпия қай дағдыны реттейді?",
+          "answers": [
+            "Сөзді қатесіз жазу",
+            "Сөйлемге тыныс белгісін қою",
+            "Сөзді әдеби нормаға сай айту",
+            "Сөзді құрамына қарай талдау"
+          ],
+          "correctIndex": 2,
+          "explanation": "Орфоэпия әдеби тілдегі дұрыс айтылымды реттейді, ал дұрыс жазылуды орфография қарастырады.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Рәбиға Сыздық, «Сөз сазы» · Орфоэпиялық ережелер",
+            "url": "https://old.emle.kz/articles/8"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Айтылым нормасы",
+          "learningObjective": "Айтылым нормасы ережесін айтылым мен жазылымды ажырату үшін қолдану",
+          "officialSection": "Орфографиялық және орфоэпиялық норма",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Орфоэпия әдеби тілдегі дұрыс айтылымды реттейді, ал дұрыс жазылуды орфография қарастырады."
+          }
+        },
+        {
+          "id": "kazakh-language-v9-02",
+          "subjectId": "kazakh-language",
+          "topicId": "orthoepic-norm",
+          "difficulty": "easy",
+          "prompt": "«Жаңа қап» бір ырғақпен айтылды. «Қап» сөзінің басындағы қ дыбысы қай дыбысқа жуықтайды?",
+          "answers": [
+            "ғ",
+            "г",
+            "к",
+            "х"
+          ],
+          "correctIndex": 0,
+          "explanation": "Дауыстыға аяқталған «жаңа» сөзімен бір ырғақта келген кейінгі қ дыбысы ұяңдап, ғ болып айтылады.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Рәбиға Сыздық, «Сөз сазы» · § 1",
+            "url": "https://old.emle.kz/articles/8"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Кейінгі қатаңның ұяңдауы",
+          "learningObjective": "Кейінгі қатаңның ұяңдауы ережесін айтылым мен жазылымды ажырату үшін қолдану",
+          "officialSection": "Орфографиялық және орфоэпиялық норма",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Дауыстыға аяқталған «жаңа» сөзімен бір ырғақта келген кейінгі қ дыбысы ұяңдап, ғ болып айтылады."
+          }
+        },
+        {
+          "id": "kazakh-language-v9-03",
+          "subjectId": "kazakh-language",
+          "topicId": "orthoepic-norm",
+          "difficulty": "easy",
+          "prompt": "«Қап әкелді» тіркесін бір ырғақпен айтқанда, «қап» сөзінің соңғы дауыссызы қалай естіледі?",
+          "answers": [
+            "п",
+            "м",
+            "в",
+            "б"
+          ],
+          "correctIndex": 3,
+          "explanation": "Кейінгі «әкелді» дауыстыдан басталады, сондықтан бір ырғақта «қап» сөзінің соңғы п дыбысы б болып естіледі.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Рәбиға Сыздық, «Сөз сазы» · § 3",
+            "url": "https://old.emle.kz/articles/8"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Алдыңғы қатаңның ұяңдауы",
+          "learningObjective": "Алдыңғы қатаңның ұяңдауы ережесін айтылым мен жазылымды ажырату үшін қолдану",
+          "officialSection": "Орфографиялық және орфоэпиялық норма",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Кейінгі «әкелді» дауыстыдан басталады, сондықтан бір ырғақта «қап» сөзінің соңғы п дыбысы б болып естіледі."
+          }
+        },
+        {
+          "id": "kazakh-language-v9-04",
+          "subjectId": "kazakh-language",
+          "topicId": "orthoepic-norm",
+          "difficulty": "easy",
+          "prompt": "«Он бес» деген санды бір ырғақпен айтқанда, «он» сөзінің соңғы дауыссызы қалай естіледі?",
+          "answers": [
+            "ң",
+            "м",
+            "л",
+            "н"
+          ],
+          "correctIndex": 1,
+          "explanation": "Еріндік б дыбысының алдында н дыбысы бір ырғақта м болып айтылады. Емледе «он бес» деп жазылады.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Рәбиға Сыздық, «Сөз сазы» · § 7",
+            "url": "https://old.emle.kz/articles/8"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Мұрын жолды дыбыстар",
+          "learningObjective": "Мұрын жолды дыбыстар ережесін айтылым мен жазылымды ажырату үшін қолдану",
+          "officialSection": "Орфографиялық және орфоэпиялық норма",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Еріндік б дыбысының алдында н дыбысы бір ырғақта м болып айтылады. Емледе «он бес» деп жазылады."
+          }
+        },
+        {
+          "id": "kazakh-language-v9-05",
+          "subjectId": "kazakh-language",
+          "topicId": "orthoepic-norm",
+          "difficulty": "easy",
+          "prompt": "«Тез жазды» бір ырғақпен айтылғанда, екі сөз түйіскендегі з мен ж қалай естіледі?",
+          "answers": [
+            "жж",
+            "зж",
+            "шш",
+            "сш"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ырғақтас сөздердің шекарасында з-дан кейін ж келсе, з кейінгі дыбысқа ұқсап, екеуі жж болып айтылады.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Рәбиға Сыздық, «Сөз сазы» · § 4",
+            "url": "https://old.emle.kz/articles/8"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Ызың дауыссыздардың ықпалы",
+          "learningObjective": "Ызың дауыссыздардың ықпалы ережесін айтылым мен жазылымды ажырату үшін қолдану",
+          "officialSection": "Орфографиялық және орфоэпиялық норма",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ырғақтас сөздердің шекарасында з-дан кейін ж келсе, з кейінгі дыбысқа ұқсап, екеуі жж болып айтылады."
+          }
+        },
+        {
+          "id": "kazakh-language-v9-06",
+          "subjectId": "kazakh-language",
+          "topicId": "orthoepic-norm",
+          "difficulty": "easy",
+          "prompt": "«Шай» сөзі қосымшасыз жеке тұр. Оның айтылуы қандай?",
+          "answers": [
+            "[шай]",
+            "[шей]",
+            "[шәй]",
+            "[сәй]"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ш мен й дыбыстары арасында тұрған а сәл жіңішке естіледі. Сөздің емлесі — «шай».",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Рәбиға Сыздық, «Сөз сазы» · § 12",
+            "url": "https://old.emle.kz/articles/9"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Жуан және жіңішке айтылым",
+          "learningObjective": "Жуан және жіңішке айтылым ережесін айтылым мен жазылымды ажырату үшін қолдану",
+          "officialSection": "Орфографиялық және орфоэпиялық норма",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ш мен й дыбыстары арасында тұрған а сәл жіңішке естіледі. Сөздің емлесі — «шай»."
+          }
+        },
+        {
+          "id": "kazakh-language-v9-07",
+          "subjectId": "kazakh-language",
+          "topicId": "orthoepic-norm",
+          "difficulty": "easy",
+          "prompt": "«Күліп» сөзіндегі і дыбысына бірінші буындағы ү қалай әсер етеді?",
+          "answers": [
+            "І дыбысы ұ-ға жуық естіледі",
+            "І дыбысы ү-ге жуық естіледі",
+            "І дыбысы ә-ге жуық естіледі",
+            "І дыбысы толық түсіп қалады"
+          ],
+          "correctIndex": 1,
+          "explanation": "Бірінші буынның ү дыбысы келесі буындағы і дыбысын еріндік ү-ге жуықтатады. Емледе і сақталады.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Рәбиға Сыздық, «Сөз сазы» · § 10",
+            "url": "https://old.emle.kz/articles/9"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Ерін үндестігі",
+          "learningObjective": "Ерін үндестігі ережесін айтылым мен жазылымды ажырату үшін қолдану",
+          "officialSection": "Орфографиялық және орфоэпиялық норма",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бірінші буынның ү дыбысы келесі буындағы і дыбысын еріндік ү-ге жуықтатады. Емледе і сақталады."
+          }
+        },
+        {
+          "id": "kazakh-language-v9-08",
+          "subjectId": "kazakh-language",
+          "topicId": "orthoepic-norm",
+          "difficulty": "easy",
+          "prompt": "«Педагог» сөзі жеке айтылғанда, соңғы г дыбысы қалай естіледі?",
+          "answers": [
+            "қ",
+            "г",
+            "ғ",
+            "к"
+          ],
+          "correctIndex": 3,
+          "explanation": "Бұл кірме сөздің соңындағы жазылатын г дыбысы жеке айтылғанда қатаң к болып естіледі.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Рәбиға Сыздық, «Сөз сазы» · § 9",
+            "url": "https://old.emle.kz/articles/8"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Кірме сөздің соңғы дауыссызы",
+          "learningObjective": "Кірме сөздің соңғы дауыссызы ережесін айтылым мен жазылымды ажырату үшін қолдану",
+          "officialSection": "Орфографиялық және орфоэпиялық норма",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бұл кірме сөздің соңындағы жазылатын г дыбысы жеке айтылғанда қатаң к болып естіледі."
+          }
+        },
+        {
+          "id": "kazakh-language-v9-09",
+          "subjectId": "kazakh-language",
+          "topicId": "orthoepic-norm",
+          "difficulty": "easy",
+          "prompt": "«Ерін» сөзіне бірінші жақ тәуелдік жалғауы жалғанғанда, қай тұлға дұрыс жазылады?",
+          "answers": [
+            "ерінім",
+            "ернім",
+            "ерінм",
+            "ернем"
+          ],
+          "correctIndex": 1,
+          "explanation": "«Ерін» сөзі тәуелденгенде екінші буындағы і түседі. Бұл өзгеріс айтылымда да, жазылымда да сақталады.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Рәбиға Сыздық, «Сөз сазы» · § 13",
+            "url": "https://old.emle.kz/articles/9"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Қысаң дауыстының түсірілуі",
+          "learningObjective": "Қысаң дауыстының түсірілуі ережесін айтылым мен жазылымды ажырату үшін қолдану",
+          "officialSection": "Орфографиялық және орфоэпиялық норма",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Ерін» сөзі тәуелденгенде екінші буындағы і түседі. Бұл өзгеріс айтылымда да, жазылымда да сақталады."
+          }
+        },
+        {
+          "id": "kazakh-language-v9-10",
+          "subjectId": "kazakh-language",
+          "topicId": "orthoepic-norm",
+          "difficulty": "easy",
+          "prompt": "«Сен / кел» дегенде қиғаш сызық кідірісті және бөлек ырғақтық топты білдіреді. Бірінші сөздің соңында қай дыбыс сақталады?",
+          "answers": [
+            "ң",
+            "м",
+            "л",
+            "н"
+          ],
+          "correctIndex": 3,
+          "explanation": "Н мен к қатар тұрғанымен, кідірістің екі жағында бөлек топқа жатады. Сондықтан бірінші сөздегі н сақталады.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Рәбиға Сыздық, «Сөз сазы» · § 6",
+            "url": "https://old.emle.kz/articles/8"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Ырғақтық топ шекарасы",
+          "learningObjective": "Ырғақтық топ шекарасы ережесін айтылым мен жазылымды ажырату үшін қолдану",
+          "officialSection": "Орфографиялық және орфоэпиялық норма",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Н мен к қатар тұрғанымен, кідірістің екі жағында бөлек топқа жатады. Сондықтан бірінші сөздегі н сақталады."
+          }
+        },
+        {
+          "id": "kazakh-language-v9-11",
+          "subjectId": "kazakh-language",
+          "topicId": "orthoepic-norm",
+          "difficulty": "medium",
+          "prompt": "Диктор «жас жігіт» деген тіркесті бір ырғақпен айтты. Сөздер түйіскенде қандай екі дауыссыз естіледі?",
+          "answers": [
+            "сж",
+            "сш",
+            "шш",
+            "жж"
+          ],
+          "correctIndex": 2,
+          "explanation": "Бір ырғақта с дыбысынан кейін ж келсе, екеуі де ш дыбысына жуық айтылады.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Рәбиға Сыздық, «Сөз сазы» · § 4",
+            "url": "https://old.emle.kz/articles/8"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Ызың дауыссыздардың ықпалы",
+          "learningObjective": "Ызың дауыссыздардың ықпалы ережесін айтылым мен жазылымды ажырату үшін қолдану",
+          "officialSection": "Орфографиялық және орфоэпиялық норма",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бір ырғақта с дыбысынан кейін ж келсе, екеуі де ш дыбысына жуық айтылады."
+          }
+        },
+        {
+          "id": "kazakh-language-v9-12",
+          "subjectId": "kazakh-language",
+          "topicId": "orthoepic-norm",
+          "difficulty": "medium",
+          "prompt": "«Жазып берді» бір ырғақпен айтылғанда, қай бөлікте дыбыс өзгереді?",
+          "answers": [
+            "«Берді» сөзінің басындағы б п-ға жуықтайды",
+            "«Жазып» сөзінің соңындағы п б-ға жуықтайды",
+            "«Берді» сөзінің басындағы б м-ға жуықтайды",
+            "«Жазып» сөзінің соңындағы п ф-ға жуықтайды"
+          ],
+          "correctIndex": 0,
+          "explanation": "Тіркестің бірінші сыңары қатаң п-ға аяқталатындықтан, екінші сыңардың б дыбысы бір ырғақта п-ға жуықтайды.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Рәбиға Сыздық, «Сөз сазы» · § 8",
+            "url": "https://old.emle.kz/articles/8"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Кейінгі ұяңның қатаңдануы",
+          "learningObjective": "Кейінгі ұяңның қатаңдануы ережесін айтылым мен жазылымды ажырату үшін қолдану",
+          "officialSection": "Орфографиялық және орфоэпиялық норма",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тіркестің бірінші сыңары қатаң п-ға аяқталатындықтан, екінші сыңардың б дыбысы бір ырғақта п-ға жуықтайды."
+          }
+        },
+        {
+          "id": "kazakh-language-v9-13",
+          "subjectId": "kazakh-language",
+          "topicId": "orthoepic-norm",
+          "difficulty": "medium",
+          "prompt": "«Өнер» сөзінің екінші буынындағы е туралы айтылым мен емлені қатар сипаттайтын жауапты тап.",
+          "answers": [
+            "Айтылымда ү-ге жуықтайды, жазылымда ө жазылады",
+            "Айтылымда ы-ға жуықтайды, жазылымда е сақталады",
+            "Айтылымда түсіп қалады, жазылымда е сақталады",
+            "Айтылымда ө-ге жуықтайды, жазылымда е сақталады"
+          ],
+          "correctIndex": 3,
+          "explanation": "Ашық алғашқы буындағы ө екінші буындағы е-ні еріндік ө-ге жуықтатады. Бұл реңк емлеге көшірілмейді.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Рәбиға Сыздық, «Сөз сазы» · § 10",
+            "url": "https://old.emle.kz/articles/9"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Ерін үндестігі",
+          "learningObjective": "Ерін үндестігі ережесін айтылым мен жазылымды ажырату үшін қолдану",
+          "officialSection": "Орфографиялық және орфоэпиялық норма",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ашық алғашқы буындағы ө екінші буындағы е-ні еріндік ө-ге жуықтатады. Бұл реңк емлеге көшірілмейді."
+          }
+        },
+        {
+          "id": "kazakh-language-v9-14",
+          "subjectId": "kazakh-language",
+          "topicId": "orthoepic-norm",
+          "difficulty": "medium",
+          "prompt": "Диктор прозалық мәтіндегі «топырақ» сөзін анық оқиды. Ортаңғы буындағы ы-ны қалай айту дұрыс?",
+          "answers": [
+            "Толық түсіріп, сөзді екі буынға қысқарту",
+            "Ы орнына екпінді а айту",
+            "Көмескі естілсе де, сақтап айту",
+            "Ы орнына анық і айту"
+          ],
+          "correctIndex": 2,
+          "explanation": "Үш буынды «топырақ» сөзінің ортаңғы қысаң дауыстысы әлсіз естілуі мүмкін. Прозада оны сақтап айтқан дұрыс.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Рәбиға Сыздық, «Сөз сазы» · § 14",
+            "url": "https://old.emle.kz/articles/9"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Қысаң дауыстының сақталуы",
+          "learningObjective": "Қысаң дауыстының сақталуы ережесін айтылым мен жазылымды ажырату үшін қолдану",
+          "officialSection": "Орфографиялық және орфоэпиялық норма",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Үш буынды «топырақ» сөзінің ортаңғы қысаң дауыстысы әлсіз естілуі мүмкін. Прозада оны сақтап айтқан дұрыс."
+          }
+        },
+        {
+          "id": "kazakh-language-v9-15",
+          "subjectId": "kazakh-language",
+          "topicId": "orthoepic-norm",
+          "difficulty": "medium",
+          "prompt": "Оқушы «Мектептен кейін [клупқа] барамын» деген сөйлемді естіді. Орын атауы жалғауымен бірге қалай жазылады?",
+          "answers": [
+            "клубқа",
+            "клупқа",
+            "клубға",
+            "клупға"
+          ],
+          "correctIndex": 0,
+          "explanation": "«Клуб» түбірінде б әрпі сақталады. Сөз соңындағы дыбыс қатаң п болып естілетіндіктен, бағытты білдіретін жалғау -қа болып жалғанады.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Рәбиға Сыздық, «Сөз сазы» · § 9",
+            "url": "https://old.emle.kz/articles/8"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Кірме сөздің емлесі",
+          "learningObjective": "Кірме сөздің емлесі ережесін айтылым мен жазылымды ажырату үшін қолдану",
+          "officialSection": "Орфографиялық және орфоэпиялық норма",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Клуб» түбірінде б әрпі сақталады. Сөз соңындағы дыбыс қатаң п болып естілетіндіктен, бағытты білдіретін жалғау -қа болып жалғанады."
+          }
+        },
+        {
+          "id": "kazakh-language-v9-16",
+          "subjectId": "kazakh-language",
+          "topicId": "orthoepic-norm",
+          "difficulty": "medium",
+          "prompt": "«Жай» сөзіне -сыз жалғанып, «Жолда өзімді … сезіндім» делінді. Айтылым мен емлеге сай тұлға қайсы?",
+          "answers": [
+            "жәйсіз",
+            "жайсыз",
+            "жәйсыз",
+            "жайсіз"
+          ],
+          "correctIndex": 1,
+          "explanation": "Қосымшасыз «жай» жіңішке естілуі мүмкін. -сыз жалғанғанда сөз тұтас жуан айтылып, «жайсыз» деп жазылады.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Рәбиға Сыздық, «Сөз сазы» · § 12",
+            "url": "https://old.emle.kz/articles/9"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Қосымшаның жуан жалғануы",
+          "learningObjective": "Қосымшаның жуан жалғануы ережесін айтылым мен жазылымды ажырату үшін қолдану",
+          "officialSection": "Орфографиялық және орфоэпиялық норма",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қосымшасыз «жай» жіңішке естілуі мүмкін. -сыз жалғанғанда сөз тұтас жуан айтылып, «жайсыз» деп жазылады."
+          }
+        },
+        {
+          "id": "kazakh-language-v9-17",
+          "subjectId": "kazakh-language",
+          "topicId": "orthoepic-norm",
+          "difficulty": "hard",
+          "prompt": "«Қашанғы» сөзі мен бір ырғақтық «аман келді» тіркесін салыстыр. Екі шекарадағы н және кейінгі дауыссыз қалай айтылады?",
+          "answers": [
+            "«Қашанғы»: [ңғ]. «Аман келді»: [ңг]",
+            "«Қашанғы»: [нғ]. «Аман келді»: [ңк]",
+            "«Қашанғы»: [ңғ]. «Аман келді»: [нк]",
+            "«Қашанғы»: [ңқ]. «Аман келді»: [ңг]"
+          ],
+          "correctIndex": 0,
+          "explanation": "Екеуінде де н дыбысы ң болып айтылады. «Қашанғы» сөзінде ғ сақталады, ал бір ырғақтық «аман келді» тіркесінде кейінгі к ұяңдап г болады.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Рәбиға Сыздық, «Сөз сазы» · § 6",
+            "url": "https://old.emle.kz/articles/8"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Екі бағыттағы үндесу",
+          "learningObjective": "Екі бағыттағы үндесу ережесін айтылым мен жазылымды ажырату үшін қолдану",
+          "officialSection": "Орфографиялық және орфоэпиялық норма",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Екеуінде де н дыбысы ң болып айтылады. «Қашанғы» сөзінде ғ сақталады, ал бір ырғақтық «аман келді» тіркесінде кейінгі к ұяңдап г болады."
+          }
+        },
+        {
+          "id": "kazakh-language-v9-18",
+          "subjectId": "kazakh-language",
+          "topicId": "orthoepic-norm",
+          "difficulty": "hard",
+          "prompt": "«Қап алдым» тіркесін бір ырғақта айтқанда және «менің қабым» дегенде б естіледі. Осы екі орынды емлеге сай жазған қатарды таңда.",
+          "answers": [
+            "қаб алдым · менің қабым",
+            "қап алдым · менің қапым",
+            "қаб алдым · менің қапым",
+            "қап алдым · менің қабым"
+          ],
+          "correctIndex": 3,
+          "explanation": "Бірінші мысалда сөз аралығындағы ұяңдау жазылмайды. Екінші мысалда түбірге дауыстыдан басталған тәуелдік жалғауы жалғанып, ұяңдау емледе де көрінеді.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, «Қазақ грамматикасы» · «Дауыссыздар мен дауыстылардың үндесуі»",
+            "url": "https://emle.kz/kz/rule?id=88"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Түбір мен сөз шекарасы",
+          "learningObjective": "Түбір мен сөз шекарасы ережесін айтылым мен жазылымды ажырату үшін қолдану",
+          "officialSection": "Орфографиялық және орфоэпиялық норма",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бірінші мысалда сөз аралығындағы ұяңдау жазылмайды. Екінші мысалда түбірге дауыстыдан басталған тәуелдік жалғауы жалғанып, ұяңдау емледе де көрінеді."
+          }
+        },
+        {
+          "id": "kazakh-language-v9-19",
+          "subjectId": "kazakh-language",
+          "topicId": "orthoepic-norm",
+          "difficulty": "hard",
+          "prompt": "«Он бес» және «жазып берді» бір-бірден ырғақтық топ құрап тұр. Өзгерістің бағытын қай қатар дұрыс түсіндіреді?",
+          "answers": [
+            "Екі тіркесте де алдыңғы дыбыс кейінгі дыбысқа әсер етеді.",
+            "«Он бес»: кейінгі б алдыңғы н-ға әсер етеді. «Жазып берді»: алдыңғы п кейінгі б-ға әсер етеді.",
+            "Екі тіркесте де кейінгі дыбыс алдыңғы дыбысқа әсер етеді.",
+            "«Он бес»: алдыңғы н кейінгі б-ға әсер етеді. «Жазып берді»: кейінгі б алдыңғы п-ға әсер етеді."
+          ],
+          "correctIndex": 1,
+          "explanation": "Алғашқы тіркесте б дыбысы н-ді м-ге жақындатады. Екінші тіркесте п дыбысы б-ны қатаң п-ға жақындатады.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Рәбиға Сыздық, «Сөз сазы» · §§ 7–8",
+            "url": "https://old.emle.kz/articles/8"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Үндесудің бағыты",
+          "learningObjective": "Үндесудің бағыты ережесін айтылым мен жазылымды ажырату үшін қолдану",
+          "officialSection": "Орфографиялық және орфоэпиялық норма",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Алғашқы тіркесте б дыбысы н-ді м-ге жақындатады. Екінші тіркесте п дыбысы б-ны қатаң п-ға жақындатады."
+          }
+        },
+        {
+          "id": "kazakh-language-v9-20",
+          "subjectId": "kazakh-language",
+          "topicId": "orthoepic-norm",
+          "difficulty": "hard",
+          "prompt": "«Ауылдың көркі» және «ұстаның көрігі» тіркестерінде тәуелденген тұлғалар неге әртүрлі?",
+          "answers": [
+            "Көркемдік мәнінде і сақталып, к ұяңдайды. Ұста жабдығы мәнінде і түсіп, к сақталады.",
+            "Екі мағынада да і түсіп, к сақталады.",
+            "Көркемдік мәнінде і түсіп, к сақталады. Ұста жабдығы мәнінде і сақталып, к ұяңдайды.",
+            "Екі мағынада да і сақталып, к ұяңдайды."
+          ],
+          "correctIndex": 2,
+          "explanation": "«Көрік» сөзінің мағынасы тәуелдену үлгісін ажыратады. Әсемдік мағынасында «көркі», ал ұстаның құралын білдіргенде «көрігі» болады.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Рәбиға Сыздық, «Сөз сазы» · § 13",
+            "url": "https://old.emle.kz/articles/9"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 9,
+          "subtopic": "Мағынаға қарай тәуелдеу",
+          "learningObjective": "Мағынаға қарай тәуелдеу ережесін айтылым мен жазылымды ажырату үшін қолдану",
+          "officialSection": "Орфографиялық және орфоэпиялық норма",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Көрік» сөзінің мағынасы тәуелдену үлгісін ажыратады. Әсемдік мағынасында «көркі», ал ұстаның құралын білдіргенде «көрігі» болады."
+          }
+        }
+      ]
     }
   ]
 }

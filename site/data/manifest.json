@@ -1774,7 +1774,7 @@
       "name": "Қазақ тілі",
       "icon": "Қ",
       "mandatory": false,
-      "questionCount": 163,
+      "questionCount": 183,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakh-language.json",
       "topics": [
@@ -1887,6 +1887,11 @@
           "id": "variant-eight-section-2",
           "title": "Лексика және сөздің қолданысы",
           "questionCount": 20
+        },
+        {
+          "id": "orthoepic-norm",
+          "title": "Орфоэпиялық норма",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -1908,7 +1913,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 163
+      "availableQuestionCount": 183
     },
     {
       "id": "kazakh-literature",
