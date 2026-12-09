@@ -615,7 +615,7 @@
       "name": "Математика",
       "icon": "∑",
       "mandatory": false,
-      "questionCount": 183,
+      "questionCount": 203,
       "approvedQuestionCount": 0,
       "file": "./questions/mathematics.json",
       "topics": [
@@ -758,6 +758,16 @@
           "id": "variant-nine-section-8",
           "title": "Шеңбер геометриясы",
           "questionCount": 20
+        },
+        {
+          "id": "v10-arithmetic-and-recursion",
+          "title": "Арифметикалық және рекурсиялық тізбектер",
+          "questionCount": 12
+        },
+        {
+          "id": "v10-geometric-series",
+          "title": "Геометриялық прогрессия және қосынды",
+          "questionCount": 8
         }
       ],
       "approvedBreakdown": {
@@ -779,7 +789,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 183
+      "availableQuestionCount": 203
     },
     {
       "id": "physics",

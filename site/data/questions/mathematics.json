@@ -6911,6 +6911,758 @@
           "officialSection": "Планиметрия"
         }
       ]
+    },
+    {
+      "id": "v10-arithmetic-and-recursion",
+      "title": "Арифметикалық және рекурсиялық тізбектер",
+      "questions": [
+        {
+          "id": "mathematics-v10-01",
+          "subjectId": "mathematics",
+          "topicId": "v10-arithmetic-and-recursion",
+          "difficulty": "easy",
+          "prompt": "aₙ = 2n² − 3n формуласымен берілген тізбектің төртінші мүшесін тап.",
+          "answers": [
+            "20",
+            "8",
+            "24",
+            "29"
+          ],
+          "correctIndex": 0,
+          "explanation": "n = 4 болғанда 2 × 16 − 12 = 20.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Precalculus 2e · 11.1 Sequences and Their Notations",
+            "url": "https://openstax.org/books/precalculus-2e/pages/11-1-sequences-and-their-notations"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Нөмірді формулаға қою",
+          "learningObjective": "Нөмірді формулаға қою бойынша тізбектің берілген қасиеттерін қолдану",
+          "officialSection": "Тізбектер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "n = 4 болғанда 2 × 16 − 12 = 20."
+          }
+        },
+        {
+          "id": "mathematics-v10-02",
+          "subjectId": "mathematics",
+          "topicId": "v10-arithmetic-and-recursion",
+          "difficulty": "easy",
+          "prompt": "u₁ = 2, uₙ₊₁ = 2uₙ + 1. u₄ мәнін тап.",
+          "answers": [
+            "11",
+            "15",
+            "31",
+            "23"
+          ],
+          "correctIndex": 3,
+          "explanation": "Мүшелер 2, 5, 11, 23 ретімен алынады.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Precalculus 2e · 11.1 Sequences and Their Notations",
+            "url": "https://openstax.org/books/precalculus-2e/pages/11-1-sequences-and-their-notations"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Сызықтық рекурсия",
+          "learningObjective": "Сызықтық рекурсия бойынша тізбектің берілген қасиеттерін қолдану",
+          "officialSection": "Тізбектер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Мүшелер 2, 5, 11, 23 ретімен алынады."
+          }
+        },
+        {
+          "id": "mathematics-v10-03",
+          "subjectId": "mathematics",
+          "topicId": "v10-arithmetic-and-recursion",
+          "difficulty": "easy",
+          "prompt": "bₙ = (−1)ⁿ·(n + 2) тізбегінің бесінші мүшесі неге тең?",
+          "answers": [
+            "7",
+            "−5",
+            "−7",
+            "−6"
+          ],
+          "correctIndex": 2,
+          "explanation": "Бес тақ сан болғандықтан (−1)⁵ = −1. Сондықтан b₅ = −(5 + 2) = −7.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Precalculus 2e · 11.1 Sequences and Their Notations",
+            "url": "https://openstax.org/books/precalculus-2e/pages/11-1-sequences-and-their-notations"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Таңба кезектесуі",
+          "learningObjective": "Таңба кезектесуі бойынша тізбектің берілген қасиеттерін қолдану",
+          "officialSection": "Тізбектер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бес тақ сан болғандықтан (−1)⁵ = −1. Сондықтан b₅ = −(5 + 2) = −7."
+          }
+        },
+        {
+          "id": "mathematics-v10-04",
+          "subjectId": "mathematics",
+          "topicId": "v10-arithmetic-and-recursion",
+          "difficulty": "easy",
+          "prompt": "Арифметикалық прогрессияда a₄ = 5, a₁₀ = 23. Айырымы қандай?",
+          "answers": [
+            "2",
+            "3",
+            "4",
+            "6"
+          ],
+          "correctIndex": 1,
+          "explanation": "Төртінші мүшеден оныншыға дейін алты қадам бар. Айырым (23 − 5) ÷ 6 = 3.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Precalculus 2e · 11.2 Arithmetic Sequences",
+            "url": "https://openstax.org/books/precalculus-2e/pages/11-2-arithmetic-sequences"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Айырымды екі мүшеден табу",
+          "learningObjective": "Айырымды екі мүшеден табу бойынша тізбектің берілген қасиеттерін қолдану",
+          "officialSection": "Тізбектер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Төртінші мүшеден оныншыға дейін алты қадам бар. Айырым (23 − 5) ÷ 6 = 3."
+          }
+        },
+        {
+          "id": "mathematics-v10-05",
+          "subjectId": "mathematics",
+          "topicId": "v10-arithmetic-and-recursion",
+          "difficulty": "easy",
+          "prompt": "11, x, 27 сандары осы ретпен арифметикалық прогрессияның қатар тұрған үш мүшесі. x-ті тап.",
+          "answers": [
+            "16",
+            "18",
+            "19",
+            "20"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ортаңғы мүше шеткі екі мүшенің ортасына тең: (11 + 27) ÷ 2 = 19.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Precalculus 2e · 11.2 Arithmetic Sequences",
+            "url": "https://openstax.org/books/precalculus-2e/pages/11-2-arithmetic-sequences"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Ортаңғы мүше",
+          "learningObjective": "Ортаңғы мүше бойынша тізбектің берілген қасиеттерін қолдану",
+          "officialSection": "Тізбектер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ортаңғы мүше шеткі екі мүшенің ортасына тең: (11 + 27) ÷ 2 = 19."
+          }
+        },
+        {
+          "id": "mathematics-v10-06",
+          "subjectId": "mathematics",
+          "topicId": "v10-arithmetic-and-recursion",
+          "difficulty": "easy",
+          "prompt": "Арифметикалық прогрессияның кез келген мүшесі алдыңғысынан 4-ке кем. Айырымын тап.",
+          "answers": [
+            "−4",
+            "4",
+            "0",
+            "1/4"
+          ],
+          "correctIndex": 0,
+          "explanation": "Айырым кейінгі мүшеден алдыңғы мүшені азайту арқылы табылады. Ол −4-ке тең.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Precalculus 2e · 11.2 Arithmetic Sequences",
+            "url": "https://openstax.org/books/precalculus-2e/pages/11-2-arithmetic-sequences"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Өсу және кему",
+          "learningObjective": "Өсу және кему бойынша тізбектің берілген қасиеттерін қолдану",
+          "officialSection": "Тізбектер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Айырым кейінгі мүшеден алдыңғы мүшені азайту арқылы табылады. Ол −4-ке тең."
+          }
+        },
+        {
+          "id": "mathematics-v10-10",
+          "subjectId": "mathematics",
+          "topicId": "v10-arithmetic-and-recursion",
+          "difficulty": "easy",
+          "prompt": "aₙ = 4n − 9. Бұл тізбекте 43 саны нешінші орында тұр?",
+          "answers": [
+            "11-орында",
+            "12-орында",
+            "14-орында",
+            "13-орында"
+          ],
+          "correctIndex": 3,
+          "explanation": "4n − 9 = 43 теңдеуінен 4n = 52, сондықтан n = 13.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Precalculus 2e · 11.1 Sequences and Their Notations",
+            "url": "https://openstax.org/books/precalculus-2e/pages/11-1-sequences-and-their-notations"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Мүшенің реттік нөмірі",
+          "learningObjective": "Мүшенің реттік нөмірі бойынша тізбектің берілген қасиеттерін қолдану",
+          "officialSection": "Тізбектер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "4n − 9 = 43 теңдеуінен 4n = 52, сондықтан n = 13."
+          }
+        },
+        {
+          "id": "mathematics-v10-11",
+          "subjectId": "mathematics",
+          "topicId": "v10-arithmetic-and-recursion",
+          "difficulty": "medium",
+          "prompt": "aₙ = n(n + 1) тізбегінде aₙ₊₁ − aₙ өрнегін ықшамда.",
+          "answers": [
+            "2n",
+            "2n + 2",
+            "n + 1",
+            "n + 2"
+          ],
+          "correctIndex": 1,
+          "explanation": "Айырым (n + 1)(n + 2) − n(n + 1) = 2(n + 1).",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Precalculus 2e · 11.1 Sequences and Their Notations",
+            "url": "https://openstax.org/books/precalculus-2e/pages/11-1-sequences-and-their-notations"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Көршілес айырмалар",
+          "learningObjective": "Көршілес айырмалар бойынша тізбектің берілген қасиеттерін қолдану",
+          "officialSection": "Тізбектер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Айырым (n + 1)(n + 2) − n(n + 1) = 2(n + 1)."
+          }
+        },
+        {
+          "id": "mathematics-v10-13",
+          "subjectId": "mathematics",
+          "topicId": "v10-arithmetic-and-recursion",
+          "difficulty": "medium",
+          "prompt": "aₙ = 3n − 7 арифметикалық прогрессиясында a₆ + a₇ + a₈ + a₉ қосындысын тап.",
+          "answers": [
+            "62",
+            "56",
+            "60",
+            "68"
+          ],
+          "correctIndex": 0,
+          "explanation": "a₆ = 11, a₇ = 14, a₈ = 17, a₉ = 20. Төртеуінің қосындысы 62.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Precalculus 2e · 11.4 Series and Their Notations",
+            "url": "https://openstax.org/books/precalculus-2e/pages/11-4-series-and-their-notations"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Қатардың бөлігін қосу",
+          "learningObjective": "Қатардың бөлігін қосу бойынша тізбектің берілген қасиеттерін қолдану",
+          "officialSection": "Тізбектер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "a₆ = 11, a₇ = 14, a₈ = 17, a₉ = 20. Төртеуінің қосындысы 62."
+          }
+        },
+        {
+          "id": "mathematics-v10-16",
+          "subjectId": "mathematics",
+          "topicId": "v10-arithmetic-and-recursion",
+          "difficulty": "medium",
+          "prompt": "Арифметикалық прогрессияның алғашқы төрт мүшесінің қосындысы 22, ал келесі төрт мүшесінің қосындысы 70. Прогрессияның айырымы қандай?",
+          "answers": [
+            "2",
+            "4",
+            "12",
+            "3"
+          ],
+          "correctIndex": 3,
+          "explanation": "Әр кейінгі мүше сәйкес алғашқы мүшеден 4d-ға артық. Төрт жұп үшін айырма 16d = 70 − 22 = 48, яғни d = 3.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Precalculus 2e · 11.4 Series and Their Notations",
+            "url": "https://openstax.org/books/precalculus-2e/pages/11-4-series-and-their-notations"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Қосындылардан айырым",
+          "learningObjective": "Қосындылардан айырым бойынша тізбектің берілген қасиеттерін қолдану",
+          "officialSection": "Тізбектер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Әр кейінгі мүше сәйкес алғашқы мүшеден 4d-ға артық. Төрт жұп үшін айырма 16d = 70 − 22 = 48, яғни d = 3."
+          }
+        },
+        {
+          "id": "mathematics-v10-17",
+          "subjectId": "mathematics",
+          "topicId": "v10-arithmetic-and-recursion",
+          "difficulty": "hard",
+          "prompt": "u₁ = 3, uₙ₊₁ = 2uₙ − 1. uₙ-нің тікелей формуласын тап.",
+          "answers": [
+            "uₙ = 3·2ⁿ⁻¹",
+            "uₙ = 2ⁿ + 1",
+            "uₙ = 2ⁿ + 2",
+            "uₙ = 3n"
+          ],
+          "correctIndex": 1,
+          "explanation": "vₙ = uₙ − 1 десек, v₁ = 2 және vₙ₊₁ = 2vₙ. Сондықтан vₙ = 2ⁿ, ал uₙ = 2ⁿ + 1.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Precalculus 2e · 11.3 Geometric Sequences",
+            "url": "https://openstax.org/books/precalculus-2e/pages/11-3-geometric-sequences"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Түрленген рекурсия",
+          "learningObjective": "Түрленген рекурсия бойынша тізбектің берілген қасиеттерін қолдану",
+          "officialSection": "Тізбектер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "vₙ = uₙ − 1 десек, v₁ = 2 және vₙ₊₁ = 2vₙ. Сондықтан vₙ = 2ⁿ, ал uₙ = 2ⁿ + 1."
+          }
+        },
+        {
+          "id": "mathematics-v10-19",
+          "subjectId": "mathematics",
+          "topicId": "v10-arithmetic-and-recursion",
+          "difficulty": "hard",
+          "prompt": "aₙ = 5n − 47, n = 1, 2, … . Тізбектің барлық теріс мүшелерінің қосындысы қандай?",
+          "answers": [
+            "−200",
+            "−189",
+            "−198",
+            "−216"
+          ],
+          "correctIndex": 2,
+          "explanation": "5n < 47 болса, n ≤ 9. Бірінші теріс мүше −42, соңғысы −2. Қосынды 9 × (−42 − 2) ÷ 2 = −198.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Precalculus 2e · 11.4 Series and Their Notations",
+            "url": "https://openstax.org/books/precalculus-2e/pages/11-4-series-and-their-notations"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Теріс мүшелер қосындысы",
+          "learningObjective": "Теріс мүшелер қосындысы бойынша тізбектің берілген қасиеттерін қолдану",
+          "officialSection": "Тізбектер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "5n < 47 болса, n ≤ 9. Бірінші теріс мүше −42, соңғысы −2. Қосынды 9 × (−42 − 2) ÷ 2 = −198."
+          }
+        }
+      ]
+    },
+    {
+      "id": "v10-geometric-series",
+      "title": "Геометриялық прогрессия және қосынды",
+      "questions": [
+        {
+          "id": "mathematics-v10-07",
+          "subjectId": "mathematics",
+          "topicId": "v10-geometric-series",
+          "difficulty": "easy",
+          "prompt": "81, −27, 9, … геометриялық прогрессиясының еселігі қандай?",
+          "answers": [
+            "1/3",
+            "−3",
+            "3",
+            "−1/3"
+          ],
+          "correctIndex": 3,
+          "explanation": "Екінші мүшені біріншіге бөлеміз: −27 ÷ 81 = −1/3.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Precalculus 2e · 11.3 Geometric Sequences",
+            "url": "https://openstax.org/books/precalculus-2e/pages/11-3-geometric-sequences"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Геометриялық еселік",
+          "learningObjective": "Геометриялық еселік бойынша тізбектің берілген қасиеттерін қолдану",
+          "officialSection": "Тізбектер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Екінші мүшені біріншіге бөлеміз: −27 ÷ 81 = −1/3."
+          }
+        },
+        {
+          "id": "mathematics-v10-08",
+          "subjectId": "mathematics",
+          "topicId": "v10-geometric-series",
+          "difficulty": "easy",
+          "prompt": "Геометриялық прогрессияда b₃ = 36 және q = −3. b₁ мәнін тап.",
+          "answers": [
+            "−4",
+            "4",
+            "12",
+            "−12"
+          ],
+          "correctIndex": 1,
+          "explanation": "b₃ = b₁q² = 9b₁. Демек, b₁ = 36 ÷ 9 = 4.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Precalculus 2e · 11.3 Geometric Sequences",
+            "url": "https://openstax.org/books/precalculus-2e/pages/11-3-geometric-sequences"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Бірінші мүшені қалпына келтіру",
+          "learningObjective": "Бірінші мүшені қалпына келтіру бойынша тізбектің берілген қасиеттерін қолдану",
+          "officialSection": "Тізбектер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "b₃ = b₁q² = 9b₁. Демек, b₁ = 36 ÷ 9 = 4."
+          }
+        },
+        {
+          "id": "mathematics-v10-09",
+          "subjectId": "mathematics",
+          "topicId": "v10-geometric-series",
+          "difficulty": "easy",
+          "prompt": "Қай қатарда әр келесі мүше бірдей санға көбейту арқылы алынады?",
+          "answers": [
+            "5, 10, 20, 40",
+            "5, 10, 15, 20",
+            "5, 10, 21, 42",
+            "5, 10, 20, 35"
+          ],
+          "correctIndex": 0,
+          "explanation": "Бірінші қатардың көршілес мүшелерінің қатынасы тұрақты және 2-ге тең.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Precalculus 2e · 11.3 Geometric Sequences",
+            "url": "https://openstax.org/books/precalculus-2e/pages/11-3-geometric-sequences"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Геометриялық прогрессияны тану",
+          "learningObjective": "Геометриялық прогрессияны тану бойынша тізбектің берілген қасиеттерін қолдану",
+          "officialSection": "Тізбектер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бірінші қатардың көршілес мүшелерінің қатынасы тұрақты және 2-ге тең."
+          }
+        },
+        {
+          "id": "mathematics-v10-12",
+          "subjectId": "mathematics",
+          "topicId": "v10-geometric-series",
+          "difficulty": "medium",
+          "prompt": "Геометриялық прогрессияда b₂ = 6 және b₄ = 54 екені белгілі. q-дың қандай мәндері мүмкін?",
+          "answers": [
+            "Тек 3",
+            "Тек −3",
+            "−3 немесе 3",
+            "−9 немесе 9"
+          ],
+          "correctIndex": 2,
+          "explanation": "b₄/b₂ = q² = 9, сондықтан q = −3 немесе q = 3. Екі жағдайда да бірінші мүшені табуға болады.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Precalculus 2e · 11.3 Geometric Sequences",
+            "url": "https://openstax.org/books/precalculus-2e/pages/11-3-geometric-sequences"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Таңбаны деректен табу",
+          "learningObjective": "Таңбаны деректен табу бойынша тізбектің берілген қасиеттерін қолдану",
+          "officialSection": "Тізбектер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "b₄/b₂ = q² = 9, сондықтан q = −3 немесе q = 3. Екі жағдайда да бірінші мүшені табуға болады."
+          }
+        },
+        {
+          "id": "mathematics-v10-14",
+          "subjectId": "mathematics",
+          "topicId": "v10-geometric-series",
+          "difficulty": "medium",
+          "prompt": "16, −8, 4, −2, … геометриялық қатарының қосындысын тап.",
+          "answers": [
+            "8",
+            "24",
+            "32/3",
+            "32"
+          ],
+          "correctIndex": 2,
+          "explanation": "Еселігі −1/2, модулі 1-ден кіші. Қосынды 16 ÷ (1 + 1/2) = 32/3.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Precalculus 2e · 11.4 Series and Their Notations",
+            "url": "https://openstax.org/books/precalculus-2e/pages/11-4-series-and-their-notations"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Шексіз қосынды",
+          "learningObjective": "Шексіз қосынды бойынша тізбектің берілген қасиеттерін қолдану",
+          "officialSection": "Тізбектер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Еселігі −1/2, модулі 1-ден кіші. Қосынды 16 ÷ (1 + 1/2) = 32/3."
+          }
+        },
+        {
+          "id": "mathematics-v10-15",
+          "subjectId": "mathematics",
+          "topicId": "v10-geometric-series",
+          "difficulty": "medium",
+          "prompt": "b₁ = 3, q = 2 болатын геометриялық прогрессияда b₄ + b₅ + b₆ неге тең?",
+          "answers": [
+            "96",
+            "168",
+            "144",
+            "189"
+          ],
+          "correctIndex": 1,
+          "explanation": "Төртінші, бесінші және алтыншы мүшелері 24, 48, 96. Олардың қосындысы 168.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Precalculus 2e · 11.4 Series and Their Notations",
+            "url": "https://openstax.org/books/precalculus-2e/pages/11-4-series-and-their-notations"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Бөлік қосындысы",
+          "learningObjective": "Бөлік қосындысы бойынша тізбектің берілген қасиеттерін қолдану",
+          "officialSection": "Тізбектер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Төртінші, бесінші және алтыншы мүшелері 24, 48, 96. Олардың қосындысы 168."
+          }
+        },
+        {
+          "id": "mathematics-v10-18",
+          "subjectId": "mathematics",
+          "topicId": "v10-geometric-series",
+          "difficulty": "hard",
+          "prompt": "Оң еселікті шексіз геометриялық қатардың қосындысы 30, алғашқы екі мүшесінің қосындысы 25,2. Еселік қандай?",
+          "answers": [
+            "0,16",
+            "0,6",
+            "0,8",
+            "0,4"
+          ],
+          "correctIndex": 3,
+          "explanation": "Екінші мүшеден кейінгі қалдық толық қосындының q² бөлігі. Сондықтан 30q² = 30 − 25,2 = 4,8, ал оң q = 0,4.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Precalculus 2e · 11.4 Series and Their Notations",
+            "url": "https://openstax.org/books/precalculus-2e/pages/11-4-series-and-their-notations"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Шексіз қатардың параметрі",
+          "learningObjective": "Шексіз қатардың параметрі бойынша тізбектің берілген қасиеттерін қолдану",
+          "officialSection": "Тізбектер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Екінші мүшеден кейінгі қалдық толық қосындының q² бөлігі. Сондықтан 30q² = 30 − 25,2 = 4,8, ал оң q = 0,4."
+          }
+        },
+        {
+          "id": "mathematics-v10-20",
+          "subjectId": "mathematics",
+          "topicId": "v10-geometric-series",
+          "difficulty": "hard",
+          "prompt": "Оң мүшелі геометриялық прогрессияда b₂b₆ = 81 және b₄ + b₅ = 27. b₇ мәнін тап.",
+          "answers": [
+            "72",
+            "36",
+            "54",
+            "81"
+          ],
+          "correctIndex": 0,
+          "explanation": "b₂b₆ = b₄², сондықтан b₄ = 9. b₅ = 18, q = 2, демек b₇ = 18 × 2² = 72.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Precalculus 2e · 11.3 Geometric Sequences",
+            "url": "https://openstax.org/books/precalculus-2e/pages/11-3-geometric-sequences"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Ішкі мүшелерді біріктіру",
+          "learningObjective": "Ішкі мүшелерді біріктіру бойынша тізбектің берілген қасиеттерін қолдану",
+          "officialSection": "Тізбектер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "b₂b₆ = b₄², сондықтан b₄ = 9. b₅ = 18, q = 2, демек b₇ = 18 × 2² = 72."
+          }
+        }
+      ]
     }
   ]
 }
