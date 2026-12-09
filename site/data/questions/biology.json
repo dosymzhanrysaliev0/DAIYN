@@ -6827,6 +6827,764 @@
           "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
         }
       ]
+    },
+    {
+      "id": "variant-ten-section-1",
+      "title": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+      "questions": [
+        {
+          "id": "biology-v10-01",
+          "subjectId": "biology",
+          "topicId": "variant-ten-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Суда еритін гидрофильді лиганд жасушаға тікелей өте алмаса, ол әдетте қай құрылымға байланысады?",
+          "answers": [
+            "Рибосомаға",
+            "ДНҚ-ға",
+            "Жасуша бетіндегі рецепторға",
+            "Лизосоманың ішіне"
+          ],
+          "correctIndex": 2,
+          "explanation": "Гидрофильді лиганд мембранадан өте алмайды, сондықтан жасуша бетінің рецепторымен байланысады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 9-тарау мазмұны",
+            "url": "https://openstax.org/books/biology-2e/pages/9-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Суда еритін гидрофильді лигандтар мембранадан өтпей, жасуша бетінің рецепторларына байланысады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Гидрофильді лигандтың рецепторы",
+          "learningObjective": "Жасушаішілік және жасуша бетіндегі рецепторларды ажырату.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v10-02",
+          "subjectId": "biology",
+          "topicId": "variant-ten-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Гормон қан арқылы алыс орналасқан нысана-жасушаларға жеткізілсе, бұл жасушалық сигнал берудің қай түрі?",
+          "answers": [
+            "Эндокриндік",
+            "Аутокриндік",
+            "Паракриндік",
+            "Тікелей жасушааралық"
+          ],
+          "correctIndex": 0,
+          "explanation": "Эндокриндік сигналдар қан ағынымен алыс нысанаға жеткізіледі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 9-тарау мазмұны",
+            "url": "https://openstax.org/books/biology-2e/pages/9-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Эндокриндік сигналдар гормондарды қан ағынымен алыс нысана-жасушаларға жеткізеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Эндокриндік сигнал",
+          "learningObjective": "Сигнал беру түрлерін әсер ету қашықтығы мен жеткізілу жолына қарай жіктеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v10-03",
+          "subjectId": "biology",
+          "topicId": "variant-ten-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жасуша ішіндегі сигналды тасымалдайтын шағын, нәруыз емес молекула қайсы?",
+          "answers": [
+            "Коллаген",
+            "Гемоглобин",
+            "Крахмал",
+            "cAMP"
+          ],
+          "correctIndex": 3,
+          "explanation": "cAMP — жасуша ішіндегі сигналды жеткізе алатын екінші хабаршы молекула.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 9-тарау мазмұны",
+            "url": "https://openstax.org/books/biology-2e/pages/9-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "cAMP — жасуша ішіндегі сигналды тасымалдауға қатысатын нәруыз емес екінші хабаршы."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Екінші хабаршылар",
+          "learningObjective": "Жасуша сигналын берудегі екінші хабаршы молекуланың рөлін тану.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v10-04",
+          "subjectId": "biology",
+          "topicId": "variant-ten-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Лиганд байланысқанда белгілі иондардың мембранадан өтуіне арналған саңылау түзетін рецептор қайсы?",
+          "answers": [
+            "Ішкі рецептор",
+            "Иондық арнамен байланысқан рецептор",
+            "Гольджи аппараты",
+            "Рибосомалық рецептор"
+          ],
+          "correctIndex": 1,
+          "explanation": "Лиганд байланысқан иондық арна рецепторы мембрана арқылы белгілі иондардың өтуіне мүмкіндік береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 9-тарау мазмұны",
+            "url": "https://openstax.org/books/biology-2e/pages/9-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Лигандпен байланысқан иондық арна рецепторы мембранада белгілі иондар өтетін саңылау түзеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Иондық арналы рецептор",
+          "learningObjective": "Рецепторлардың сигналды мембрана арқылы жеткізу тәсілдерін салыстыру.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v10-05",
+          "subjectId": "biology",
+          "topicId": "variant-ten-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Пируваттың ацетил-КоА-ға айналуы кезінде төмендегі өнімдердің қайсысы түзіледі?",
+          "answers": [
+            "Оттек",
+            "Глюкоза",
+            "Сүт қышқылы",
+            "NADH"
+          ],
+          "correctIndex": 3,
+          "explanation": "Пируват тотығуында NAD⁺ электрон қабылдап, NADH түзеді; сонымен бірге CO₂ бөлініп, ацетил тобы КоА-ға қосылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 7.3-бөлім",
+            "url": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Пируват ацетил-КоА-ға айналғанда NAD⁺ тотықсызданып NADH түзеді және CO₂ бөлінеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Пируваттың тотығуы",
+          "learningObjective": "Пируваттың ацетил-КоА-ға айналу өнімдерін сипаттау.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        },
+        {
+          "id": "biology-v10-06",
+          "subjectId": "biology",
+          "topicId": "variant-ten-section-1",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Цитрат циклінде ацетил тобы қосылып, алты көміртекті цитрат түзетін төрт көміртекті қосылыс қайсы?",
+          "answers": [
+            "Пируват",
+            "Лактат",
+            "Оксалоацетат",
+            "Глюкоза"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ацетил-КоА-дан келген екі көміртекті топ оксалоацетатпен қосылып, цитрат түзеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 7.3-бөлім",
+            "url": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Цитрат циклінің басында ацетил тобы оксалоацетатпен қосылып цитрат түзеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Цитрат циклінің бастапқы қосылысы",
+          "learningObjective": "Цитрат цикліндегі ацетил-КоА мен оксалоацетаттың байланысын түсіндіру.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта"
+        }
+      ]
+    },
+    {
+      "id": "variant-ten-section-2",
+      "title": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму",
+      "questions": [
+        {
+          "id": "biology-v10-11",
+          "subjectId": "biology",
+          "topicId": "variant-ten-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "X хромосомада орналасып, Y хромосомада баламасы жоқ ген бойынша ер адамның жасушасында неше аллель болады?",
+          "answers": [
+            "Екі",
+            "Бір",
+            "Үш",
+            "Төрт"
+          ],
+          "correctIndex": 1,
+          "explanation": "Мұндай X-тіркес ген бойынша ер адамда X хромосомасындағы жалғыз аллель болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 12-тарау мазмұны",
+            "url": "https://openstax.org/books/biology-2e/pages/12-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Y хромосомада баламасы жоқ X-тіркес ген ер адамда бір аллельмен беріледі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "X-тіркес гендер",
+          "learningObjective": "Жыныс хромосомаларына тіркескен геннің аллель санын анықтау.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v10-12",
+          "subjectId": "biology",
+          "topicId": "variant-ten-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Толымсыз доминанттылықта гетерозиготаның фенотипі қандай болады?",
+          "answers": [
+            "Екі гомозиготалы фенотиптің аралық түрі",
+            "Тек рецессивті фенотип",
+            "Тек доминантты гомозиготаның фенотипі",
+            "Екі белгінің бір мезгілде толық көрінуі"
+          ],
+          "correctIndex": 0,
+          "explanation": "Толымсыз доминанттылық кезінде гетерозиготаның белгісі екі гомозиготаның фенотипі арасында болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 12-тарау мазмұны",
+            "url": "https://openstax.org/books/biology-2e/pages/12-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Толымсыз доминанттылықта гетерозиготаның фенотипі гомозиготалы фенотиптердің арасында болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Толымсыз доминанттылық",
+          "learningObjective": "Аллельдердің толымсыз доминанттылықтағы фенотиптік көрінісін түсіндіру.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v10-13",
+          "subjectId": "biology",
+          "topicId": "variant-ten-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Гомологты хромосомалар арасында ДНҚ бөліктері алмасқанда қандай құбылыс жүреді?",
+          "answers": [
+            "Трансляция",
+            "Рекомбинация",
+            "Осмос",
+            "Фагоцитоз"
+          ],
+          "correctIndex": 1,
+          "explanation": "Мейоздағы рекомбинация аналық және аталық аллельдердің жаңа үйлесімдерін түзе алады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 12-тарау мазмұны",
+            "url": "https://openstax.org/books/biology-2e/pages/12-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Рекомбинация гомологты хромосомалардағы генетикалық материалды алмастырып, аллельдердің жаңа үйлесімдерін туғызады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Хромосомалық рекомбинация",
+          "learningObjective": "Мейоздағы рекомбинацияның генетикалық өзгергіштікке үлесін анықтау.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v10-14",
+          "subjectId": "biology",
+          "topicId": "variant-ten-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір хромосомада бір-біріне жақын орналасқан екі геннің аллельдері ұрпаққа қалай берілуге бейім?",
+          "answers": [
+            "Әрқашан бөлек беріледі",
+            "Тек аналық ағзадан беріледі",
+            "Мутация болмаса берілмейді",
+            "Көбіне бірге беріледі"
+          ],
+          "correctIndex": 3,
+          "explanation": "Бір хромосомада жақын орналасқан гендер бірге тұқым қуалауға бейім, бірақ рекомбинация оларды ажырата алады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 12-тарау мазмұны",
+            "url": "https://openstax.org/books/biology-2e/pages/12-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бір хромосомада жақын орналасқан гендер көбіне бірге тұқым қуалайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Тіркес гендер",
+          "learningObjective": "Гендердің хромосомадағы арақашықтығын тұқым қуалау ықтималдығымен байланыстыру.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v10-15",
+          "subjectId": "biology",
+          "topicId": "variant-ten-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Кездейсоқтық салдарынан кейбір даралардың көбірек ұрпақ қалдыруынан аллель жиілігі өзгерсе, бұл қандай үдеріс?",
+          "answers": [
+            "Бағыттаушы сұрыпталу",
+            "Ген ағыны",
+            "Генетикалық дрейф",
+            "Мейоз"
+          ],
+          "correctIndex": 2,
+          "explanation": "Генетикалық дрейф — ұрпақ қалдырудағы кездейсоқ айырмашылықтардың популяция аллель жиілігін өзгертуі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 19-тарау мазмұны",
+            "url": "https://openstax.org/books/biology-2e/pages/19-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Генетикалық дрейф ұрпақ қалдырудағы кездейсоқ айырмашылықтардан туындайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Генетикалық дрейф",
+          "learningObjective": "Кездейсоқ аллель жиілігі өзгерісін табиғи сұрыпталудан ажырату.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v10-16",
+          "subjectId": "biology",
+          "topicId": "variant-ten-section-2",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Орташа фенотипі бар даралар басым сақталып, шеткі фенотиптер азайса, сұрыпталудың қай түрі жүреді?",
+          "answers": [
+            "Тұрақтандырушы сұрыпталу",
+            "Бағыттаушы сұрыпталу",
+            "Диверсификациялаушы сұрыпталу",
+            "Жыныстық сұрыпталу"
+          ],
+          "correctIndex": 0,
+          "explanation": "Тұрақтандырушы сұрыпталу ортаға ұқсас фенотиптерді қолдап, популяция өзгергіштігін азайтады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 19-тарау мазмұны",
+            "url": "https://openstax.org/books/biology-2e/pages/19-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тұрақтандырушы сұрыпталу орташаға ұқсас фенотиптерді сақтап, популяция өзгергіштігін азайтады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Тұрақтандырушы сұрыпталу",
+          "learningObjective": "Фенотиптерге әсер ету үлгісін сұрыпталу түрімен сәйкестендіру.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v10-17",
+          "subjectId": "biology",
+          "topicId": "variant-ten-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Популяцияда ұрпақтан ұрпаққа аллель жиіліктері өзгергені байқалды. Харди–Вайнберг қағидасына қатысты қандай қорытынды дұрыс?",
+          "answers": [
+            "Популяция міндетті түрде мутациясыз",
+            "Аллель жиілігі өзгерсе де популяция тепе-теңдікте",
+            "Бұл дерек тек даралардың жасын көрсетеді",
+            "Популяция тепе-теңдікте емес, эволюциялық өзгеріс жүріп жатыр"
+          ],
+          "correctIndex": 3,
+          "explanation": "Аллель жиілігінің ұрпақтар арасында өзгеруі популяцияның Харди–Вайнберг тепе-теңдігінде емес екенін және эволюцияланатынын көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 19-тарау мазмұны",
+            "url": "https://openstax.org/books/biology-2e/pages/19-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Аллель жиілігінің ұрпақтан ұрпаққа өзгеруі Харди–Вайнберг тепе-теңдігінің бұзылғанын білдіреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Аллель жиілігі және популяция эволюциясы",
+          "learningObjective": "Ұрпақтардағы аллель жиілігін салыстырып, популяцияның эволюциялық күйін бағалау.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v10-18",
+          "subjectId": "biology",
+          "topicId": "variant-ten-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Орта жағдайының әсерінен пайда болған, бірақ генетикалық жолмен берілмейтін фенотип айырмасы табиғи сұрыпталудың тікелей нысанасы бола ала ма?",
+          "answers": [
+            "Иә, кез келген фенотип айырмасы тұқым қуалайды",
+            "Жоқ, ұрпаққа берілетін генетикалық айырма қажет",
+            "Иә, себебі орта әсері міндетті түрде мутация жасайды",
+            "Жоқ, табиғи сұрыпталу ген жиілігіне әсер етпейді"
+          ],
+          "correctIndex": 1,
+          "explanation": "Тұқымға берілмейтін орта әсерінен болған айырма келесі ұрпаққа өтпейді; сұрыпталу тұқым қуалайтын генетикалық айырмаларға әсер етеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 19-тарау мазмұны",
+            "url": "https://openstax.org/books/biology-2e/pages/19-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тек генетикалық негізі бар, ұрпаққа берілетін айырмашылықтар табиғи сұрыпталудың нысанасы бола алады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Тұқым қуалайтын өзгергіштік және сұрыпталу",
+          "learningObjective": "Фенотип айырмасының тұқым қуалауын табиғи сұрыпталуға қажетті шартпен байланыстыру.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        },
+        {
+          "id": "biology-v10-19",
+          "subjectId": "biology",
+          "topicId": "variant-ten-section-2",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сирек кездесетін фенотип иелері жиірек тірі қалып, ұрпақ қалдырса, сол фенотиптің жиілігі артатын сұрыпталу түрі қайсы?",
+          "answers": [
+            "Теріс жиілікке тәуелді сұрыпталу",
+            "Оң жиілікке тәуелді сұрыпталу",
+            "Тұрақтандырушы сұрыпталу",
+            "Бағыттаушы сұрыпталу"
+          ],
+          "correctIndex": 0,
+          "explanation": "Теріс жиілікке тәуелді сұрыпталуда сирек фенотип артықшылыққа ие болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 19-тарау мазмұны",
+            "url": "https://openstax.org/books/biology-2e/pages/19-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Теріс жиілікке тәуелді сұрыпталу сирек фенотиптерге артықшылық береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Жиілікке тәуелді сұрыпталу",
+          "learningObjective": "Сирек фенотиптің басымдығын жиілікке тәуелді сұрыпталу түрімен түсіндіру.",
+          "officialSection": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму"
+        }
+      ]
+    },
+    {
+      "id": "variant-ten-section-3",
+      "title": "Қолданбалы кіріктірілген ғылымдар",
+      "questions": [
+        {
+          "id": "biology-v10-07",
+          "subjectId": "biology",
+          "topicId": "variant-ten-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "ПТР әдісінің негізгі мақсаты қандай?",
+          "answers": [
+            "Нәруыздарды жасушада ыдырату",
+            "Хромосомаларды микроскоппен санау",
+            "ДНҚ-ның таңдалған бөлігін көбейту",
+            "Жасуша мембранасын бояу"
+          ],
+          "correctIndex": 2,
+          "explanation": "ПТР зерттеуге қажет ДНҚ-ның белгілі бір бөлігін көп мөлшерде көбейте алады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 17-тарау мазмұны",
+            "url": "https://openstax.org/books/biology-2e/pages/17-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "ПТР қысқа ДНҚ немесе РНҚ тізбектерін амплификациялай алады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "ПТР арқылы ДНҚ амплификациясы",
+          "learningObjective": "Молекулалық биология әдістерінің қолданылу мақсатын анықтау.",
+          "officialSection": "Қолданбалы кіріктірілген ғылымдар"
+        },
+        {
+          "id": "biology-v10-08",
+          "subjectId": "biology",
+          "topicId": "variant-ten-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Гель-электрофорез ДНҚ фрагменттерін ең алдымен қандай қасиеті бойынша ажыратады?",
+          "answers": [
+            "Өлшемі бойынша",
+            "Жасушадағы қызметі бойынша",
+            "Жасалған уақыты бойынша",
+            "Нуклеотид атауларының әліпби реті бойынша"
+          ],
+          "correctIndex": 0,
+          "explanation": "Гель-электрофорезде фрагменттер өлшеміне қарай бөлінеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 17-тарау мазмұны",
+            "url": "https://openstax.org/books/biology-2e/pages/17-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Гель-электрофорез ДНҚ фрагменттерін өлшемі бойынша бөледі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Гель-электрофорездегі бөліну",
+          "learningObjective": "ДНҚ фрагменттерін зертханалық әдіспен ажырату қағидасын түсіндіру.",
+          "officialSection": "Қолданбалы кіріктірілген ғылымдар"
+        },
+        {
+          "id": "biology-v10-09",
+          "subjectId": "biology",
+          "topicId": "variant-ten-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Басқа түрден алынған ДНҚ-сы бар ағза қалай аталады?",
+          "answers": [
+            "Гаплоидты ағза",
+            "Сапрофит ағза",
+            "Гомозиготалы ағза",
+            "Трансгенді ағза"
+          ],
+          "correctIndex": 3,
+          "explanation": "Трансгенді ағзада әдетте басқа түрден алынған ДНҚ болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 17-тарау мазмұны",
+            "url": "https://openstax.org/books/biology-2e/pages/17-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Трансгенді ағзаның ДНҚ-сында басқа түрден енгізілген генетикалық материал болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Трансгенді ағзалар",
+          "learningObjective": "Генетикалық инженерияда трансгенді ағзаның анықтамасын қолдану.",
+          "officialSection": "Қолданбалы кіріктірілген ғылымдар"
+        },
+        {
+          "id": "biology-v10-10",
+          "subjectId": "biology",
+          "topicId": "variant-ten-section-3",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Генетикалық картадағы гендер арақашықтығын жуық бағалауға қандай дерек қолданылады?",
+          "answers": [
+            "Жасуша көлемі",
+            "Рекомбинация жиілігі",
+            "Ағза массасы",
+            "Ферменттің түсі"
+          ],
+          "correctIndex": 1,
+          "explanation": "Генетикалық карта гендер мен маркерлер арасындағы рекомбинация жиілігі арқылы қашықтықты бағалайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 17-тарау мазмұны",
+            "url": "https://openstax.org/books/biology-2e/pages/17-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Генетикалық карта гендер арасындағы арақашықтықты рекомбинация жиілігіне сүйеніп бағалайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Генетикалық карталау",
+          "learningObjective": "Рекомбинация жиілігін генетикалық картада қолдану.",
+          "officialSection": "Қолданбалы кіріктірілген ғылымдар"
+        },
+        {
+          "id": "biology-v10-20",
+          "subjectId": "biology",
+          "topicId": "variant-ten-section-3",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Генетикалық карта жасағанда екі ген арасында рекомбинация жиілігі 15%, ал басқа жұпта 3% болса, картада қай жұпты алысырақ деп күту орынды?",
+          "answers": [
+            "3% рекомбинациясы бар жұпты",
+            "Екеуін де бірдей, жиілік ескерілмейді",
+            "15% рекомбинациясы бар жұпты",
+            "Жиілік гендердің орналасуына қатысы жоқ"
+          ],
+          "correctIndex": 2,
+          "explanation": "Рекомбинация жиілігі жоғары жұптың генетикалық картадағы арақашықтығы әдетте үлкенірек деп бағаланады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 17-тарау мазмұны",
+            "url": "https://openstax.org/books/biology-2e/pages/17-chapter-summary"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Генетикалық картадағы гендер арақашықтығын рекомбинация жиілігіне сүйеніп бағалайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Рекомбинация жиілігімен карта жасау",
+          "learningObjective": "Рекомбинация жиілігін салыстырып гендердің картадағы салыстырмалы арақашықтығын бағалау.",
+          "officialSection": "Қолданбалы кіріктірілген ғылымдар"
+        }
+      ]
     }
   ]
 }
