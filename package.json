@@ -9,6 +9,7 @@
     "admin": "node scripts/admin.mjs",
     "validate": "node scripts/validate.mjs",
     "coverage": "node scripts/coverage-report.mjs",
+    "audit:similarity": "node scripts/semantic-candidates.mjs",
     "test": "node --test test/core.test.js",
     "test:browser": "node test/browser.mjs",
     "build": "node scripts/build.mjs",
