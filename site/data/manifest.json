@@ -1588,7 +1588,7 @@
       "name": "Ағылшын тілі",
       "icon": "A",
       "mandatory": false,
-      "questionCount": 163,
+      "questionCount": 183,
       "approvedQuestionCount": 0,
       "file": "./questions/english.json",
       "topics": [
@@ -1736,6 +1736,16 @@
           "id": "variant-eight-section-4",
           "title": "Modal meanings in context",
           "questionCount": 4
+        },
+        {
+          "id": "variant-nine-verb-patterns",
+          "title": "Infinitives and -ing complements",
+          "questionCount": 16
+        },
+        {
+          "id": "variant-nine-pattern-meaning",
+          "title": "Verb patterns and differences in meaning",
+          "questionCount": 4
         }
       ],
       "approvedBreakdown": {
@@ -1757,7 +1767,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 163
+      "availableQuestionCount": 183
     },
     {
       "id": "kazakh-language",
