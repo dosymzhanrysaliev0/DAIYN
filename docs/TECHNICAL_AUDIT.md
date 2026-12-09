@@ -13,6 +13,7 @@
 - Прогресс IndexedDB-де қалады; localStorage тек сақтық mirror/fallback. Бұрынғы IndexedDB мәні ескі mirror мәнінен басым; бұл басымдық пен IDB unavailable fallback unit test-пен қамтылған.
 - Chrome браузер регрессиясы 150 preview нұсқасын, test reload/таймерін, 320/390/768/1440 px public layout-ты және finish dialog-тың focus/Tab/Escape әрекеттерін тексереді.
 - Кітапхананың тарихи дерекқоры 200 оқиғадан тұрады; екі пәнге 100-ден бөлініп, іздеу/ғасыр сүзгісі, флеш-карта және 10 сұрақтық жаттау тесті browser regression-пен тексерілді.
+- Толық ҰБТ конфигі 2026-12-06 бақылау күніне және 2026 formatYear мәніне сәйкестендірілді. 120/140/240 және Rule 18 synthetic full-exam тесті unit test-пен өтеді.
 
 ## Preview және public режимдері
 

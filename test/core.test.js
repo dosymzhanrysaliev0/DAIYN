@@ -209,6 +209,8 @@ test("ten local practice variants each require 20 unique questions and the 10/6/
 test("full exam builder assembles a 120 question, 140 point combo", async () => {
   const manifest = await json("site/data/manifest.json");
   const config = await json("site/data/exam-config.json");
+  assert.equal(config.formatYear, 2026);
+  assert.equal(config.checkedOn, "2026-12-06");
   const pair = config.profileCombos[0];
   const ids = [...config.mandatorySubjectIds, ...pair];
   const selectedSubjects = manifest.subjects.filter((subject) => ids.includes(subject.id));

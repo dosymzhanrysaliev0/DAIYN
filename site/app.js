@@ -1,5 +1,5 @@
 import { prepareTestQuestions, prepareFullExamQuestions, preparePracticeQuestions, isValidPracticeSelection, scoreTest, findDuplicatePrompts, validateQuestion, resolvePracticeMode, getWeakTopics, scheduleSpacedReview } from "./core.js?v=10";
-import { clearSavedProgress, exportSavedProgress, importSavedProgress, loadSavedProgress, normalizeProgress, saveSavedProgress } from "./progress-store.js?v=4";
+import { clearSavedProgress, exportSavedProgress, importSavedProgress, loadSavedProgress, normalizeProgress, saveSavedProgress } from "./progress-store.js?v=5";
 
 const app = document.querySelector("#app");
 const questionCache = new Map();
