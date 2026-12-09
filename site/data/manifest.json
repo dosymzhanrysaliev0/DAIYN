@@ -183,7 +183,7 @@
       "name": "Оқу сауаттылығы",
       "icon": "¶",
       "mandatory": true,
-      "questionCount": 183,
+      "questionCount": 203,
       "approvedQuestionCount": 0,
       "file": "./questions/reading-literacy.json",
       "topics": [
@@ -401,6 +401,36 @@
           "id": "text-v9-wooden-whistle",
           "title": "Ағаш ысқырықтың үні",
           "questionCount": 5
+        },
+        {
+          "id": "text-v10-seed-sleeves",
+          "title": "Тұқым салынған қалта",
+          "questionCount": 2
+        },
+        {
+          "id": "text-v10-bench-booking",
+          "title": "Ауладағы үстел",
+          "questionCount": 2
+        },
+        {
+          "id": "text-v10-paper-fold",
+          "title": "Қағаз көпір",
+          "questionCount": 3
+        },
+        {
+          "id": "text-v10-courier-door",
+          "title": "Кітап жеткізетін есік",
+          "questionCount": 3
+        },
+        {
+          "id": "text-v10-park-inventory",
+          "title": "Көлеңкедегі орындықтар",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v10-postcard-storage",
+          "title": "Теріс басылған ашықхат",
+          "questionCount": 5
         }
       ],
       "approvedBreakdown": {
@@ -422,7 +452,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 183
+      "availableQuestionCount": 203
     },
     {
       "id": "kazakhstan-history",
