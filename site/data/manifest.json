@@ -933,7 +933,7 @@
       "name": "География",
       "icon": "◎",
       "mandatory": false,
-      "questionCount": 163,
+      "questionCount": 183,
       "approvedQuestionCount": 0,
       "file": "./questions/geography.json",
       "topics": [
@@ -1026,6 +1026,11 @@
           "id": "variant-eight-water-ecology",
           "title": "Су ресурстары және геоэкология",
           "questionCount": 8
+        },
+        {
+          "id": "variant-nine-remote-sensing",
+          "title": "Жерді қашықтан зерделеу",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -1047,7 +1052,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 163
+      "availableQuestionCount": 183
     },
     {
       "id": "biology",

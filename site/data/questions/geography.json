@@ -6111,6 +6111,752 @@
           "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
         }
       ]
+    },
+    {
+      "id": "variant-nine-remote-sensing",
+      "title": "Жерді қашықтан зерделеу",
+      "questions": [
+        {
+          "id": "geography-v9-01",
+          "subjectId": "geography",
+          "topicId": "variant-nine-remote-sensing",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай әрекет Жер бетін қашықтан зерделеуге жатады?",
+          "answers": [
+            "Далада топырақ сынамасын күрекпен алу.",
+            "Өзеннің тереңдігін өлшеу таяғымен тексеру.",
+            "Ауыл тұрғындарынан сауалнама алу.",
+            "Жерсерік суреті арқылы егістіктің шекарасын анықтау."
+          ],
+          "correctIndex": 3,
+          "explanation": "Жерсерік сенсоры жер бетінен келген сәулені қашықтан тіркейді. Зерттеуші өлшейтін жер бетіне тікелей бармайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NASA Earth Observatory, Remote Sensing · Белсенді және пассивті сенсорлар",
+            "url": "https://science.nasa.gov/earth/earth-observatory/remote-sensing/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жерсерік сенсоры жер бетінен келген сәулені қашықтан тіркейді. Зерттеуші өлшейтін жер бетіне тікелей бармайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Қашықтан бақылау",
+          "learningObjective": "«Қашықтан бақылау» тақырыбындағы жерсеріктік деректі талдау.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v9-02",
+          "subjectId": "geography",
+          "topicId": "variant-nine-remote-sensing",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Белсенді радардың пассивті оптикалық сенсордан басты айырмасы қандай?",
+          "answers": [
+            "Тек күн шағылысын өлшейді.",
+            "Өзі сигнал жіберіп, кері қайтқан бөлігін өлшейді.",
+            "Сырттан ешқандай сигнал қабылдамайды.",
+            "Тек жанасқан кезде дерек жазады."
+          ],
+          "correctIndex": 1,
+          "explanation": "Белсенді радар өз радиосигналын жібереді, содан кейін жер бетінен қайтқан бөлігін өлшейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NASA Earth Observatory, Remote Sensing · Белсенді және пассивті сенсорлар",
+            "url": "https://science.nasa.gov/earth/earth-observatory/remote-sensing/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Белсенді радар өз радиосигналын жібереді, содан кейін жер бетінен қайтқан бөлігін өлшейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Белсенді сенсор",
+          "learningObjective": "«Белсенді сенсор» тақырыбындағы жерсеріктік деректі талдау.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v9-03",
+          "subjectId": "geography",
+          "topicId": "variant-nine-remote-sensing",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Күннен түскен сәуленің жер бетінен шағылған көрінетін бөлігін өлшейтін құрал қай түрге жатады?",
+          "answers": [
+            "Белсенді радиолокаторға",
+            "Радиосигнал таратқышқа",
+            "Пассивті оптикалық сенсорға",
+            "Белсенді лазерлік биіктік өлшеуішке"
+          ],
+          "correctIndex": 2,
+          "explanation": "Көрінетін күн сәулесін өлшейтін құрал өзі сәуле шығармайды. Ол сыртқы көзден келген шағылысты тіркейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NASA Earth Observatory, Remote Sensing · Белсенді және пассивті сенсорлар",
+            "url": "https://science.nasa.gov/earth/earth-observatory/remote-sensing/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Көрінетін күн сәулесін өлшейтін құрал өзі сәуле шығармайды. Ол сыртқы көзден келген шағылысты тіркейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Күн жарығына сүйенетін бақылау",
+          "learningObjective": "«Күн жарығына сүйенетін бақылау» тақырыбындағы жерсеріктік деректі талдау.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v9-04",
+          "subjectId": "geography",
+          "topicId": "variant-nine-remote-sensing",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі суретте бір жер көрсетілген. Бірінің пикселі жерде 10 м × 10 м, екіншісінікі 30 м × 30 м аумақты қамтиды. Қай сурет кішірек нысандарды егжей-тегжейлі көрсетуге бейім?",
+          "answers": [
+            "10 м × 10 м пиксельді сурет.",
+            "30 м × 30 м пиксельді сурет.",
+            "Пиксельдерінің өлшемі әртүрлі болса да, екеуі міндетті түрде бірдей көрсетеді.",
+            "Суреттердің көлемі бірдей болса, ешқайсысы ұсақ нысанды көрсете алмайды."
+          ],
+          "correctIndex": 0,
+          "explanation": "Пикселі жерде кішірек аумақты қамтитын суреттің кеңістіктік айырымдылығы жоғарырақ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Natural Resources Canada, Spatial Resolution, Pixel Size, and Scale",
+            "url": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/spatial-resolution-pixel-size-scale"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Пикселі жерде кішірек аумақты қамтитын суреттің кеңістіктік айырымдылығы жоғарырақ."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Кеңістіктік айырымдылық",
+          "learningObjective": "«Кеңістіктік айырымдылық» тақырыбындағы жерсеріктік деректі талдау.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v9-05",
+          "subjectId": "geography",
+          "topicId": "variant-nine-remote-sensing",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жерсерік бір аумақты әр 5 күнде, екіншісі әр 16 күнде түсіре алады. Қайсысының бақылау аралығы қысқа?",
+          "answers": [
+            "Әр 16 күнде түсіретін жерсеріктің.",
+            "Әр 5 күнде түсіретін жерсеріктің.",
+            "Екеуінің бақылау аралығы бірдей.",
+            "Оны пиксель өлшемін білмей салыстыруға болмайды."
+          ],
+          "correctIndex": 1,
+          "explanation": "Уақыттық айырымдылық сол жерді қайта бақылау аралығына байланысты. 5 күн 16 күннен қысқа.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Natural Resources Canada, Temporal Resolution",
+            "url": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/temporal-resolution"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Уақыттық айырымдылық сол жерді қайта бақылау аралығына байланысты. 5 күн 16 күннен қысқа."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Уақыттық айырымдылық",
+          "learningObjective": "«Уақыттық айырымдылық» тақырыбындағы жерсеріктік деректі талдау.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v9-06",
+          "subjectId": "geography",
+          "topicId": "variant-nine-remote-sensing",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Су басқан аумақты қалың бұлт жауып тұр. Бұлт астындағы жерді бақылауға қай сурет қолайлырақ?",
+          "answers": [
+            "Көрінетін диапазонда ғана алынған оптикалық сурет.",
+            "Бұлт түсірілген кәдімгі фотосуреттің үлкейтілген көшірмесі.",
+            "Бұлт үстінен түсірілген көрінетін диапазондағы түрлі түсті бейне.",
+            "Sentinel-1 радиолокациялық суреті."
+          ],
+          "correctIndex": 3,
+          "explanation": "Sentinel-1 радарының микротолқындары бұлттан өте алады. Көрінетін сәулеге сүйенетін суретте қалың бұлт жер бетін бүркейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ESA, Sentinel-1: seeing through clouds",
+            "url": "https://www.esa.int/media/sentinel-1-seeing-through-clouds"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Sentinel-1 радарының микротолқындары бұлттан өте алады. Көрінетін сәулеге сүйенетін суретте қалың бұлт жер бетін бүркейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Бұлтты күндегі бақылау",
+          "learningObjective": "«Бұлтты күндегі бақылау» тақырыбындағы жерсеріктік деректі талдау.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v9-07",
+          "subjectId": "geography",
+          "topicId": "variant-nine-remote-sensing",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір жердің жақын инфрақызыл мен қызыл диапазондағы мәндері не себепті екі бөлек арнада беріледі?",
+          "answers": [
+            "Себебі әр арна сәуленің өз толқын ұзындығы аралығын өлшейді.",
+            "Себебі әр арна міндетті түрде басқа елді түсіреді.",
+            "Себебі бір арна тек биіктікті, екіншісі тек жердің жасын өлшейді.",
+            "Себебі екі арна бір пиксельдің көлемін әртүрлі бірлікпен жазады."
+          ],
+          "correctIndex": 0,
+          "explanation": "Спектрлік арна электромагниттік спектрдің белгілі бір бөлігіне сәйкес келеді. Қызыл мен жақын инфрақызыл бөлек аралықтарда жатады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Natural Resources Canada, Spectral Resolution",
+            "url": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/spectral-resolution"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Спектрлік арна электромагниттік спектрдің белгілі бір бөлігіне сәйкес келеді. Қызыл мен жақын инфрақызыл бөлек аралықтарда жатады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Спектрлік арна",
+          "learningObjective": "«Спектрлік арна» тақырыбындағы жерсеріктік деректі талдау.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v9-08",
+          "subjectId": "geography",
+          "topicId": "variant-nine-remote-sensing",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Landsat 8 OLI сенсорында қызыл диапазонға қай арна сәйкес келеді?",
+          "answers": [
+            "3-арна",
+            "5-арна",
+            "4-арна",
+            "10-арна"
+          ],
+          "correctIndex": 2,
+          "explanation": "USGS кестесінде Landsat 8-дің 4-арнасы қызыл, 5-арнасы жақын инфрақызыл, 3-арнасы жасыл диапазонға сәйкес.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS, Landsat жолақтары: Landsat 8 OLI және TIRS кестесі",
+            "url": "https://www.usgs.gov/faqs/what-are-band-designations-landsat-satellites"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "USGS кестесінде Landsat 8-дің 4-арнасы қызыл, 5-арнасы жақын инфрақызыл, 3-арнасы жасыл диапазонға сәйкес."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Landsat 8 қызыл арнасы",
+          "learningObjective": "«Landsat 8 қызыл арнасы» тақырыбындағы жерсеріктік деректі талдау.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v9-09",
+          "subjectId": "geography",
+          "topicId": "variant-nine-remote-sensing",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жерге қатысты өлшемі 20 м × 20 м квадрат пиксель қандай ауданды қамтиды?",
+          "answers": [
+            "40 м²",
+            "200 м²",
+            "400 м²",
+            "4 000 м²"
+          ],
+          "correctIndex": 2,
+          "explanation": "Квадрат пиксельдің екі қабырғасын көбейтеміз: 20 × 20 = 400 м².",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Natural Resources Canada, Spatial Resolution, Pixel Size, and Scale",
+            "url": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/spatial-resolution-pixel-size-scale"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Квадрат пиксельдің екі қабырғасын көбейтеміз: 20 × 20 = 400 м²."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Пиксель ауданы",
+          "learningObjective": "«Пиксель ауданы» тақырыбындағы жерсеріктік деректі талдау.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v9-10",
+          "subjectId": "geography",
+          "topicId": "variant-nine-remote-sensing",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Landsat сапа қабаты бірнеше пиксельді «бұлт көлеңкесі» деп белгіледі. Ашық жердің өсімдігін талдауда бұл пиксельдермен не істеген дұрыс?",
+          "answers": [
+            "Оларды сапа белгілері бойынша талдаудан алып тастау.",
+            "Оларды автоматты түрде құрғақ топырақ деп санау.",
+            "Оларды тек ең тығыз өсімдік ретінде есептеу.",
+            "Бұлт көлеңкесі бар барлық пиксельді су айдыны деп белгілеу."
+          ],
+          "correctIndex": 0,
+          "explanation": "Бұлт көлеңкесі жердің оптикалық шағылысуын бұрмалайды. Сапа қабаты осындай мәндерді бөлек іріктеп тастауға мүмкіндік береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS, Landsat Collection 2 Quality Assessment Bands · QA_PIXEL",
+            "url": "https://www.usgs.gov/landsat-missions/landsat-collection-2-quality-assessment-bands"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бұлт көлеңкесі жердің оптикалық шағылысуын бұрмалайды. Сапа қабаты осындай мәндерді бөлек іріктеп тастауға мүмкіндік береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Бұлт көлеңкесін белгілеу",
+          "learningObjective": "«Бұлт көлеңкесін белгілеу» тақырыбындағы жерсеріктік деректі талдау.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v9-11",
+          "subjectId": "geography",
+          "topicId": "variant-nine-remote-sensing",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "30 метрлік растрдың бір пикселіне егістіктің шеті де, оны бойлай өтетін 5 м енді жол да түсті. Осы жағдайда не байқалуы мүмкін?",
+          "answers": [
+            "Пиксель екі санға автоматты бөлініп, жолдың ені дәл жазылады.",
+            "Бір пиксель мәнінде өсімдік пен жолдың шағылысуы араласады.",
+            "Жолдың ені 30 метрден аз болғандықтан, оның сәулесі сенсорға жетпейді.",
+            "Пиксель міндетті түрде екі нысанға да жеке координат береді."
+          ],
+          "correctIndex": 1,
+          "explanation": "Сенсор бір ұяшық қамтитын аумақтағы сәулені біріктіріп өлшейді. Сондықтан кіші жол мен егістіктің үлестері бір мәнге ықпал етуі мүмкін.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Natural Resources Canada, Spatial Resolution, Pixel Size, and Scale",
+            "url": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/spatial-resolution-pixel-size-scale"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Сенсор бір ұяшық қамтитын аумақтағы сәулені біріктіріп өлшейді. Сондықтан кіші жол мен егістіктің үлестері бір мәнге ықпал етуі мүмкін."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Аралас пиксель",
+          "learningObjective": "«Аралас пиксель» тақырыбындағы жерсеріктік деректі талдау.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v9-12",
+          "subjectId": "geography",
+          "topicId": "variant-nine-remote-sensing",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Landsat 8 суретінен NDVI есептеу үшін қай екі арна керек?",
+          "answers": [
+            "4-арна мен 3-арна",
+            "6-арна мен 5-арна",
+            "10-арна мен 11-арна",
+            "5-арна мен 4-арна"
+          ],
+          "correctIndex": 3,
+          "explanation": "NDVI жақын инфрақызыл (5-арна) және қызыл (4-арна) шағылысу мәндеріне сүйенеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NASA Earth Observatory, Measuring Vegetation (NDVI & EVI); Landsat 8 арналарының USGS кестесі: https://www.usgs.gov/faqs/what-are-band-designations-landsat-satellites",
+            "url": "https://science.nasa.gov/earth/earth-observatory/measuring-vegetation-ndvi-evi/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "NDVI жақын инфрақызыл (5-арна) және қызыл (4-арна) шағылысу мәндеріне сүйенеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Өсімдік индексіне қажет арналар",
+          "learningObjective": "«Өсімдік индексіне қажет арналар» тақырыбындағы жерсеріктік деректі талдау.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v9-13",
+          "subjectId": "geography",
+          "topicId": "variant-nine-remote-sensing",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Пиксельдің жақын инфрақызыл шағылысуы 0,52, қызыл шағылысуы 0,13. NDVI = (NIR − Red)/(NIR + Red) болса, нәтижесі қандай?",
+          "answers": [
+            "0,60",
+            "0,39",
+            "0,65",
+            "0,80"
+          ],
+          "correctIndex": 0,
+          "explanation": "Алымы 0,52 − 0,13 = 0,39. Бөлімі 0,52 + 0,13 = 0,65. 0,39/0,65 = 0,60.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NASA Earth Observatory, Measuring Vegetation (NDVI & EVI); Landsat 8 арналарының USGS кестесі: https://www.usgs.gov/faqs/what-are-band-designations-landsat-satellites",
+            "url": "https://science.nasa.gov/earth/earth-observatory/measuring-vegetation-ndvi-evi/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Алымы 0,52 − 0,13 = 0,39. Бөлімі 0,52 + 0,13 = 0,65. 0,39/0,65 = 0,60."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Өсімдік индексін есептеу",
+          "learningObjective": "«Өсімдік индексін есептеу» тақырыбындағы жерсеріктік деректі талдау.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v9-14",
+          "subjectId": "geography",
+          "topicId": "variant-nine-remote-sensing",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір егістіктің бір жылы көктемде, келесі жылы күзде алынған NDVI деректері салыстырылды. Күзгі мән төмен шықты. Жер жамылғысы жайлы сенімді қорытындыға қай қадам дұрыс?",
+          "answers": [
+            "Екі мәннен айырманы алып, оны бірден құрылысқа берілген аудан деу.",
+            "Картадағы аумақ бірдей болғандықтан, барлық төмендеуді біржола жоғалу деп қабылдау.",
+            "Бір маусымдағы ұқсас мерзімдерден сапасы тексерілген суреттерді салыстыру.",
+            "Көктемгі деректі елемей, күзгі бір суреттен өзгерудің жылын анықтау."
+          ],
+          "correctIndex": 2,
+          "explanation": "Өсімдік белсенділігі маусымға сай өзгереді. Ұқсас мерзімдер мен жарамды пиксельдер маусым әсерін өзгерістен ажыратуға көмектеседі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NASA, Understanding Phenology with Remote Sensing",
+            "url": "https://appliedsciences.nasa.gov/sites/default/files/2020-10/Q%26ADocSession3.pdf#page=9"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Өсімдік белсенділігі маусымға сай өзгереді. Ұқсас мерзімдер мен жарамды пиксельдер маусым әсерін өзгерістен ажыратуға көмектеседі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Ауыспалы маусымның ықпалы",
+          "learningObjective": "«Ауыспалы маусымның ықпалы» тақырыбындағы жерсеріктік деректі талдау.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v9-15",
+          "subjectId": "geography",
+          "topicId": "variant-nine-remote-sensing",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жерсерік бір аумақты 1, 6 және 11 мамырда түсірген. 6 мамырда бұлт барлық нысанды жауып тұр. Егер талдауға тек бұлтсыз кадрлар жараса, екі жарамды бақылаудың арасы қанша күн?",
+          "answers": [
+            "5 күн",
+            "10 күн",
+            "6 күн",
+            "11 күн"
+          ],
+          "correctIndex": 1,
+          "explanation": "Қатардағы 6 мамыр суреті жарамсыз. Қалған екі жарамды күн — 1 және 11 мамыр, арасы 10 күн.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Natural Resources Canada, Temporal Resolution; USGS, Landsat Collection 2 Quality Assessment Bands: https://www.usgs.gov/landsat-missions/landsat-collection-2-quality-assessment-bands",
+            "url": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/temporal-resolution"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қатардағы 6 мамыр суреті жарамсыз. Қалған екі жарамды күн — 1 және 11 мамыр, арасы 10 күн."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Қайта түсіру мен жарамды бақылау",
+          "learningObjective": "«Қайта түсіру мен жарамды бақылау» тақырыбындағы жерсеріктік деректі талдау.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v9-16",
+          "subjectId": "geography",
+          "topicId": "variant-nine-remote-sensing",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Компьютер жерсерік суретіндегі аумақтарды орман және ормансыз деп жіктеді. Картаның дәлдігін бағалау үшін қандай үлгілерді таңдау керек?",
+          "answers": [
+            "Модель үйретілген нүктелердің өзін ғана.",
+            "Тек картадағы ең үлкен орман аумағынан алынған нүктелерді.",
+            "Кеңістіктегі орны белгіленбеген сурет қиындыларын.",
+            "Жіктеуді үйретуге қолданылмаған, жер жамылғысы тәуелсіз тексерілген нүктелерді."
+          ],
+          "correctIndex": 3,
+          "explanation": "Тәуелсіз бақылау аумақтары жіктеушінің жаңа жерде қаншалықты дұрыс жұмыс істейтінін көрсетеді. Үйретуге қолданылған нүктелерді қайта пайдалану дәлдікті асыра бағалауы мүмкін.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS және USFS, Pixel by Pixel · Жер жамылғысы жіктемесін тәуелсіз бақылау",
+            "url": "https://www.usgs.gov/special-topics/lcmap/science/pixel-pixel-how-usgs-us-forest-service-checked-work-a-computerized"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тәуелсіз бақылау аумақтары жіктеушінің жаңа жерде қаншалықты дұрыс жұмыс істейтінін көрсетеді. Үйретуге қолданылған нүктелерді қайта пайдалану дәлдікті асыра бағалауы мүмкін."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Карта қателігін бөлек тексеру",
+          "learningObjective": "«Карта қателігін бөлек тексеру» тақырыбындағы жерсеріктік деректі талдау.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v9-17",
+          "subjectId": "geography",
+          "topicId": "variant-nine-remote-sensing",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Өлшемі 30 м × 30 м болатын растрда екі күнде де жарамды 200 ортақ пиксель бар. Осы ортақ аумақта су деп танылған пиксельдер саны 46-дан 64-ке өсті. Су ауданы қаншаға артты?",
+          "answers": [
+            "0,162 га",
+            "16,2 га",
+            "5,76 га",
+            "1,62 га"
+          ],
+          "correctIndex": 3,
+          "explanation": "Ортақ аумақ бойынша өсім 64 − 46 = 18 пиксель. 18 × 900 = 16 200 м², яғни 1,62 га.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Natural Resources Canada, Spatial Resolution, Pixel Size, and Scale",
+            "url": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/spatial-resolution-pixel-size-scale"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ортақ аумақ бойынша өсім 64 − 46 = 18 пиксель. 18 × 900 = 16 200 м², яғни 1,62 га."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Ортақ жарамды аумақтағы өзгеріс",
+          "learningObjective": "«Ортақ жарамды аумақтағы өзгеріс» тақырыбындағы жерсеріктік деректі талдау.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v9-18",
+          "subjectId": "geography",
+          "topicId": "variant-nine-remote-sensing",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бірінші суретте орманға жататын 30 жарамды пиксель және ормансыз 30 жарамды пиксель бар. Екінші суретте ормандық 42 және ормансыз 78 жарамды пиксель анықталды. Суреттердің бұлтсыз бөліктері бірдей аумақты қамтымайды. Нені айтуға болады?",
+          "answers": [
+            "Орман пикселі 12-ге артты, сондықтан бүкіл аумақтың орманы дәл 12 пиксельге көбейді.",
+            "Жарамды бөліктегі үлес 50%-дан 35%-ға азайған. Бүкіл аумақтағы нақты өзгерісті бұл сандармен анықтау мүмкін емес.",
+            "Үлес екі суретте де 50%, себебі әрқайсысында ормансыз пиксель бар.",
+            "Екінші суретте жарамды пиксель көп, сондықтан орман үлесі міндетті түрде артқан."
+          ],
+          "correctIndex": 1,
+          "explanation": "30/60 = 50%, 42/120 = 35%. Аумақтардың жарамды бөліктері сәйкес келмесе, бұл үлес айырмасын бүкіл аумақтың өзгерісі деп түсіндіруге болмайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "USGS, Landsat Collection 2 Quality Assessment Bands · QA_PIXEL",
+            "url": "https://www.usgs.gov/landsat-missions/landsat-collection-2-quality-assessment-bands"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "30/60 = 50%, 42/120 = 35%. Аумақтардың жарамды бөліктері сәйкес келмесе, бұл үлес айырмасын бүкіл аумақтың өзгерісі деп түсіндіруге болмайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Жарамды пиксельдер саны әртүрлі",
+          "learningObjective": "«Жарамды пиксельдер саны әртүрлі» тақырыбындағы жерсеріктік деректі талдау.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v9-19",
+          "subjectId": "geography",
+          "topicId": "variant-nine-remote-sensing",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "А пикселінің (NIR, Red) мәндері (0,48; 0,16), B пикселінікі (0,54; 0,27). NDVI = (NIR − Red)/(NIR + Red). Қай қорытынды дұрыс?",
+          "answers": [
+            "А пикселінің NDVI-і жоғары, өйткені арналардың нормаланған айырмасы үлкен.",
+            "B пикселінің NDVI-і жоғары, өйткені оның NIR мәні үлкен.",
+            "NDVI екеуінде тең, өйткені екі пиксельде де NIR қызылдан жоғары.",
+            "Қызыл мәні үлкен B пикселінде NDVI міндетті түрде жоғары."
+          ],
+          "correctIndex": 0,
+          "explanation": "А үшін 0,32/0,64 = 0,50. B үшін 0,27/0,81 ≈ 0,33. Бір NIR мәнінің үлкен болуы NDVI нәтижесін анықтамайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NASA Earth Observatory, Measuring Vegetation (NDVI & EVI); Landsat 8 арналарының USGS кестесі: https://www.usgs.gov/faqs/what-are-band-designations-landsat-satellites",
+            "url": "https://science.nasa.gov/earth/earth-observatory/measuring-vegetation-ndvi-evi/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "А үшін 0,32/0,64 = 0,50. B үшін 0,27/0,81 ≈ 0,33. Бір NIR мәнінің үлкен болуы NDVI нәтижесін анықтамайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Шағылысу мен индексті салыстыру",
+          "learningObjective": "«Шағылысу мен индексті салыстыру» тақырыбындағы жерсеріктік деректі талдау.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v9-20",
+          "subjectId": "geography",
+          "topicId": "variant-nine-remote-sensing",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Су тасқынынан кейін түсірілген радиолокациялық суретте қараңғы жолақ байқалды. Ол бұрынғы суретте жоқ. Жолақты жаңа су басқан аумақ деп белгілемес бұрын қандай тексеру орынды?",
+          "answers": [
+            "Қараңғы жолақтың бар болуы өздігінен жеткілікті болғандықтан, бірден су деп белгілеу.",
+            "Қараңғы бөліктің бәрін бұрыннан бар өзен ретінде белгілеу.",
+            "Оқиғаға жақын уақыттағы тәуелсіз бақылауды қолданып, жолақты тұрақты су және басқа әлсіз шағылысатын нысандармен салыстыру.",
+            "Бұрынғы деректі алып тастап, аумақты тек түсіне қарап белгілеу."
+          ],
+          "correctIndex": 2,
+          "explanation": "Радарда тегіс су қараңғы көрінуі мүмкін, бірақ әлсіз кері шағылысудың басқа себептері де бар. Бұрынғы сурет пен тәуелсіз бақылау ықтимал су басуды нақтылайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NASA, Get to Know SAR; ESA EO4Society, Flood Mapping with SAR: https://eo4society.esa.int/wp-content/uploads/2025/11/BD4EO_Dask_Flood_Mapping.pdf#page=23",
+            "url": "https://science.nasa.gov/mission/nisar/get-to-know-sar/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Радарда тегіс су қараңғы көрінуі мүмкін, бірақ әлсіз кері шағылысудың басқа себептері де бар. Бұрынғы сурет пен тәуелсіз бақылау ықтимал су басуды нақтылайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Екі дерекпен су айдынын тексеру",
+          "learningObjective": "«Екі дерекпен су айдынын тексеру» тақырыбындағы жерсеріктік деректі талдау.",
+          "officialSection": "Картография және геоинформатика"
+        }
+      ]
     }
   ]
 }
