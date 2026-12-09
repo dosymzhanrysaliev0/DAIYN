@@ -726,7 +726,7 @@
       "name": "Физика",
       "icon": "ƒ",
       "mandatory": false,
-      "questionCount": 163,
+      "questionCount": 183,
       "approvedQuestionCount": 0,
       "file": "./questions/physics.json",
       "topics": [
@@ -799,6 +799,11 @@
           "id": "variant-eight-wave-optics",
           "title": "Толқындық оптика",
           "questionCount": 11
+        },
+        {
+          "id": "variant-nine-fluid-mechanics",
+          "title": "Сұйықтар мен газдардың механикасы",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -820,7 +825,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 163
+      "availableQuestionCount": 183
     },
     {
       "id": "informatics",

@@ -6087,6 +6087,752 @@
           "officialSection": "Оптика"
         }
       ]
+    },
+    {
+      "id": "variant-nine-fluid-mechanics",
+      "title": "Сұйықтар мен газдардың механикасы",
+      "questions": [
+        {
+          "id": "physics-v9-01",
+          "subjectId": "physics",
+          "topicId": "variant-nine-fluid-mechanics",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ыдыста массасы 1,68 кг, көлемі 0,002 м³ сұйық бар. Сұйықтың тығыздығы қанша?",
+          "answers": [
+            "840 кг/м³",
+            "3,36 кг/м³",
+            "336 кг/м³",
+            "1 190 кг/м³"
+          ],
+          "correctIndex": 0,
+          "explanation": "Тығыздық ρ = m/V = 1,68/0,002 = 840 кг/м³.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, University Physics Volume 1 · § 14.1. Тығыздық және тыныш сұйықтағы қысым",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тығыздық ρ = m/V = 1,68/0,002 = 840 кг/м³."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Тығыздықты көлемнен табу",
+          "learningObjective": "«Тығыздықты көлемнен табу» тақырыбында сұйықтар механикасының қағидасын қолдану.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v9-02",
+          "subjectId": "physics",
+          "topicId": "variant-nine-fluid-mechanics",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жазық бетке перпендикуляр әсер ететін күш 75 Н, жанасу ауданы 0,025 м². Қысым қанша?",
+          "answers": [
+            "1 875 Па",
+            "750 Па",
+            "3 000 Па",
+            "30 000 Па"
+          ],
+          "correctIndex": 2,
+          "explanation": "Қысым p = F/S = 75/0,025 = 3 000 Па.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, University Physics Volume 1 · § 14.1. Тығыздық және тыныш сұйықтағы қысым",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қысым p = F/S = 75/0,025 = 3 000 Па."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Жазық бетке түсетін қысым",
+          "learningObjective": "«Жазық бетке түсетін қысым» тақырыбында сұйықтар механикасының қағидасын қолдану.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v9-03",
+          "subjectId": "physics",
+          "topicId": "variant-nine-fluid-mechanics",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Суы тыныш құтының бір ұшы кең, екінші ұшы тар. Бірдей тереңдіктегі екі нүктенің қысымы туралы не айтуға болады?",
+          "answers": [
+            "Кең ұштағы қысым әрқашан үлкен.",
+            "Қысымдар тең.",
+            "Тар ұштағы қысым әрқашан үлкен.",
+            "Қысым тек қабырғаға жақын нүктеде болады."
+          ],
+          "correctIndex": 1,
+          "explanation": "Біртекті тыныш сұйықтың бір тереңдігінде қысым бірдей. Ыдыстың жергілікті ені бұл нәтижені өзгертпейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, University Physics Volume 1 · § 14.1. Тығыздық және тыныш сұйықтағы қысым",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Біртекті тыныш сұйықтың бір тереңдігінде қысым бірдей. Ыдыстың жергілікті ені бұл нәтижені өзгертпейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Бір сұйықтағы бірдей тереңдік",
+          "learningObjective": "«Бір сұйықтағы бірдей тереңдік» тақырыбында сұйықтар механикасының қағидасын қолдану.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v9-04",
+          "subjectId": "physics",
+          "topicId": "variant-nine-fluid-mechanics",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ашық ыдыстағы су бетінен 0,35 м төмен нүктеде атмосфералық қысымнан артық қысым қанша? ρ = 1 000 кг/м³, g = 10 м/с².",
+          "answers": [
+            "0,35 кПа",
+            "35 кПа",
+            "103,5 кПа",
+            "3,5 кПа"
+          ],
+          "correctIndex": 3,
+          "explanation": "Судың артық қысымы ρgh = 1 000 · 10 · 0,35 = 3 500 Па немесе 3,5 кПа.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, University Physics Volume 1 · § 14.1. Тығыздық және тыныш сұйықтағы қысым",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Судың артық қысымы ρgh = 1 000 · 10 · 0,35 = 3 500 Па немесе 3,5 кПа."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Артық гидростатикалық қысым",
+          "learningObjective": "«Артық гидростатикалық қысым» тақырыбында сұйықтар механикасының қағидасын қолдану.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v9-05",
+          "subjectId": "physics",
+          "topicId": "variant-nine-fluid-mechanics",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жабық ыдыстағы тыныш сұйыққа поршень арқылы қосымша қысым түсірілді. Паскаль заңы бойынша бұл қысым өсімі қалай беріледі?",
+          "answers": [
+            "Тек поршень астындағы нүктелерге беріледі.",
+            "Сұйықтың барлық нүктесіне бірдей беріледі.",
+            "Тек ыдыс түбіне жетеді.",
+            "Түбіне жақындаған сайын азаяды."
+          ],
+          "correctIndex": 1,
+          "explanation": "Қосымша қысымның өзгерісі тұйық сұйықтың барлық жеріне беріледі. Нүктелердің бастапқы гидростатикалық қысымы әртүрлі болуы мүмкін.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, University Physics Volume 1 · § 14.3. Паскаль заңы және гидравлика",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қосымша қысымның өзгерісі тұйық сұйықтың барлық жеріне беріледі. Нүктелердің бастапқы гидростатикалық қысымы әртүрлі болуы мүмкін."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Паскаль заңының тұжырымы",
+          "learningObjective": "«Паскаль заңының тұжырымы» тақырыбында сұйықтар механикасының қағидасын қолдану.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v9-06",
+          "subjectId": "physics",
+          "topicId": "variant-nine-fluid-mechanics",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Суға толық батырылған тасқа сұйық тарапынан әсер ететін Архимед күші қай бағытта?",
+          "answers": [
+            "Тік жоғары",
+            "Тік төмен",
+            "Тек ағыс бағытымен",
+            "Дененің центрінен жан-жаққа бірдей"
+          ],
+          "correctIndex": 0,
+          "explanation": "Дененің астыңғы бөлігіндегі қысым жоғарғы бөлігіндегіден көп. Сұйық күштерінің қорытқысы жоғары бағытталады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, University Physics Volume 1 · § 14.4. Архимед заңы және қалқып жүру",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Дененің астыңғы бөлігіндегі қысым жоғарғы бөлігіндегіден көп. Сұйық күштерінің қорытқысы жоғары бағытталады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Көтеруші күштің бағыты",
+          "learningObjective": "«Көтеруші күштің бағыты» тақырыбында сұйықтар механикасының қағидасын қолдану.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v9-07",
+          "subjectId": "physics",
+          "topicId": "variant-nine-fluid-mechanics",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Суға бір материалдан жасалған екі дене толық батырылды. Екіншісінің көлемі біріншісінен екі есе үлкен. Көтеруші күштер қалай салысады?",
+          "answers": [
+            "Екі күш тең.",
+            "Біріншісіне әсер ететін күш екі есе үлкен.",
+            "Екіншісіне әсер ететін күш төрт есе үлкен.",
+            "Екіншісіне әсер ететін күш екі есе үлкен."
+          ],
+          "correctIndex": 3,
+          "explanation": "Fₐ = ρgV. Сұйық пен g бірдей болғанда толық батырылған денеге әсер ететін көтеруші күш оның көлеміне тура пропорционал.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, University Physics Volume 1 · § 14.4. Архимед заңы және қалқып жүру",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Fₐ = ρgV. Сұйық пен g бірдей болғанда толық батырылған денеге әсер ететін көтеруші күш оның көлеміне тура пропорционал."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Көтеруші күш пен батырылған көлем",
+          "learningObjective": "«Көтеруші күш пен батырылған көлем» тақырыбында сұйықтар механикасының қағидасын қолдану.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v9-08",
+          "subjectId": "physics",
+          "topicId": "variant-nine-fluid-mechanics",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сығылмайтын сұйық тармақталмаған құбырда орныққан ағыспен ағады. Тар бөлікке өткенде оның орташа жылдамдығы қалай өзгереді?",
+          "answers": [
+            "Кемиді.",
+            "Өзгермейді.",
+            "Артады.",
+            "Нөлге түседі."
+          ],
+          "correctIndex": 2,
+          "explanation": "Көлемдік шығын Q = Sv тұрақты. Қима ауданы азайса, орташа жылдамдық өседі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, University Physics Volume 1 · § 14.5. Көлемдік шығын және үздіксіздік теңдеуі",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Көлемдік шығын Q = Sv тұрақты. Қима ауданы азайса, орташа жылдамдық өседі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Құбырдың тар бөлігіндегі ағыс",
+          "learningObjective": "«Құбырдың тар бөлігіндегі ағыс» тақырыбында сұйықтар механикасының қағидасын қолдану.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v9-09",
+          "subjectId": "physics",
+          "topicId": "variant-nine-fluid-mechanics",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Құбырдан 15 секундта 0,06 м³ су өтеді. Орташа көлемдік шығын қандай?",
+          "answers": [
+            "0,009 м³/с",
+            "0,04 м³/с",
+            "0,004 м³/с",
+            "0,9 м³/с"
+          ],
+          "correctIndex": 2,
+          "explanation": "Көлемдік шығын Q = V/t = 0,06/15 = 0,004 м³/с.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, University Physics Volume 1 · § 14.5. Көлемдік шығын және үздіксіздік теңдеуі",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Көлемдік шығын Q = V/t = 0,06/15 = 0,004 м³/с."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Көлемдік шығын",
+          "learningObjective": "«Көлемдік шығын» тақырыбында сұйықтар механикасының қағидасын қолдану.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v9-10",
+          "subjectId": "physics",
+          "topicId": "variant-nine-fluid-mechanics",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Атмосфераға ашық қатынас ыдыстарға біртекті су құйылды. Капиллярлық әсер елеусіз. Су тыныштыққа келгенде оның еркін беттері қалай орналасады?",
+          "answers": [
+            "Кең тармақта биігірек орналасады.",
+            "Бір горизонталь деңгейде орналасады.",
+            "Тар тармақта биігірек орналасады.",
+            "Алғашқы құю ретіне қарай екі деңгейде қалады."
+          ],
+          "correctIndex": 1,
+          "explanation": "Екі еркін беттегі сыртқы қысым бірдей. Түбі тұтас ыдыста бірдей горизонталь деңгейдегі қысымдар теңескенде еркін беттер де бір деңгейге келеді. Бұл есепте капиллярлық әсер еленбейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, University Physics Volume 1 · § 14.1. Тығыздық және тыныш сұйықтағы қысым",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Екі еркін беттегі сыртқы қысым бірдей. Түбі тұтас ыдыста бірдей горизонталь деңгейдегі қысымдар теңескенде еркін беттер де бір деңгейге келеді. Бұл есепте капиллярлық әсер еленбейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Қатынас ыдыстардағы бірдей сұйық",
+          "learningObjective": "«Қатынас ыдыстардағы бірдей сұйық» тақырыбында сұйықтар механикасының қағидасын қолдану.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v9-11",
+          "subjectId": "physics",
+          "topicId": "variant-nine-fluid-mechanics",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Су бетіне 98 кПа атмосфералық қысым түседі. Беттен 2,4 м төмендегі судың абсолют қысымы қандай? ρ = 1 000 кг/м³, g = 10 м/с².",
+          "answers": [
+            "122 кПа",
+            "24 кПа",
+            "98 кПа",
+            "74 кПа"
+          ],
+          "correctIndex": 0,
+          "explanation": "Су бағаны 24 кПа қосады. Абсолют қысым 98 + 24 = 122 кПа.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, University Physics Volume 1 · § 14.1. Тығыздық және тыныш сұйықтағы қысым",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Су бағаны 24 кПа қосады. Абсолют қысым 98 + 24 = 122 кПа."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Абсолют қысым",
+          "learningObjective": "«Абсолют қысым» тақырыбында сұйықтар механикасының қағидасын қолдану.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v9-12",
+          "subjectId": "physics",
+          "topicId": "variant-nine-fluid-mechanics",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Идеал гидравликалық престің поршень аудандары 12 см² және 84 см². Кіші поршеньге 45 Н күш түссе, үлкен поршеньдегі күш қанша?",
+          "answers": [
+            "135 Н",
+            "540 Н",
+            "6,43 Н",
+            "315 Н"
+          ],
+          "correctIndex": 3,
+          "explanation": "Қосымша қысым екі поршеньде бірдей. Үлкен поршеньнің ауданы 84/12 = 7 есе үлкен, сондықтан күші 45 · 7 = 315 Н.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, University Physics Volume 1 · § 14.3. Паскаль заңы және гидравлика",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қосымша қысым екі поршеньде бірдей. Үлкен поршеньнің ауданы 84/12 = 7 есе үлкен, сондықтан күші 45 · 7 = 315 Н."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Гидравликалық поршеньдегі күш",
+          "learningObjective": "«Гидравликалық поршеньдегі күш» тақырыбында сұйықтар механикасының қағидасын қолдану.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v9-13",
+          "subjectId": "physics",
+          "topicId": "variant-nine-fluid-mechanics",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тығыздығы 720 кг/м³ біртекті ағаш кесегі тығыздығы 1 000 кг/м³ суда еркін қалқып тұр. Көлемінің қанша пайызы су астында?",
+          "answers": [
+            "28%",
+            "64%",
+            "82%",
+            "72%"
+          ],
+          "correctIndex": 3,
+          "explanation": "Қалқығанда ρсуgVбатқан = ρағашgVтолық. Батқан үлес 720/1 000 = 0,72 немесе 72%.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, University Physics Volume 1 · § 14.4. Архимед заңы және қалқып жүру",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қалқығанда ρсуgVбатқан = ρағашgVтолық. Батқан үлес 720/1 000 = 0,72 немесе 72%."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Қалқыған дененің суға батқан үлесі",
+          "learningObjective": "«Қалқыған дененің суға батқан үлесі» тақырыбында сұйықтар механикасының қағидасын қолдану.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v9-14",
+          "subjectId": "physics",
+          "topicId": "variant-nine-fluid-mechanics",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Дөңгелек құбыр кең бөлігінің диаметрі 6 см, тар бөлігінікі 3 см. Кең бөліктегі орташа жылдамдық 0,8 м/с. Ағыс орныққан болса, сығылмайтын сұйықтың тар бөліктегі жылдамдығын тап.",
+          "answers": [
+            "3,2 м/с",
+            "1,6 м/с",
+            "0,4 м/с",
+            "0,2 м/с"
+          ],
+          "correctIndex": 0,
+          "explanation": "Қима ауданы диаметрдің квадратына пропорционал. Кең және тар аудандардың қатынасы 4, сондықтан тар бөліктегі жылдамдық 4 · 0,8 = 3,2 м/с.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, University Physics Volume 1 · § 14.5. Көлемдік шығын және үздіксіздік теңдеуі",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қима ауданы диаметрдің квадратына пропорционал. Кең және тар аудандардың қатынасы 4, сондықтан тар бөліктегі жылдамдық 4 · 0,8 = 3,2 м/с."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Қиманың диаметрі мен ағыс",
+          "learningObjective": "«Қиманың диаметрі мен ағыс» тақырыбында сұйықтар механикасының қағидасын қолдану.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v9-15",
+          "subjectId": "physics",
+          "topicId": "variant-nine-fluid-mechanics",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Кең, үсті ашық су ыдысының бүйіріндегі өте шағын тесік су бетінен 0,8 м төмен. Үйкелісті және су бетінің қозғалысын елеме. g = 10 м/с² болғанда тесіктен шыққан судың жылдамдығы қанша?",
+          "answers": [
+            "2 м/с",
+            "8 м/с",
+            "4 м/с",
+            "16 м/с"
+          ],
+          "correctIndex": 2,
+          "explanation": "Торричелли формуласымен v = √(2gh) = √(2 · 10 · 0,8) = 4 м/с.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, University Physics Volume 1 · § 14.6. Бернулли теңдеуі және Торричелли формуласы",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Торричелли формуласымен v = √(2gh) = √(2 · 10 · 0,8) = 4 м/с."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Тесіктен ағу жылдамдығы",
+          "learningObjective": "«Тесіктен ағу жылдамдығы» тақырыбында сұйықтар механикасының қағидасын қолдану.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v9-16",
+          "subjectId": "physics",
+          "topicId": "variant-nine-fluid-mechanics",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Горизонталь құбырдағы үйкеліссіз су ағынының жылдамдығы бір нүктеде 1 м/с, екіншісінде 3 м/с. ρ = 1 000 кг/м³ болса, бірінші нүктенің қысымы екіншісінен қанша артық?",
+          "answers": [
+            "2 кПа",
+            "4 кПа",
+            "8 кПа",
+            "9 кПа"
+          ],
+          "correctIndex": 1,
+          "explanation": "Бір деңгейдегі Бернулли теңдеуінен p₁ − p₂ = ρ(v₂² − v₁²)/2 = 1 000(9 − 1)/2 = 4 000 Па.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, University Physics Volume 1 · § 14.6. Бернулли теңдеуі және Торричелли формуласы",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бір деңгейдегі Бернулли теңдеуінен p₁ − p₂ = ρ(v₂² − v₁²)/2 = 1 000(9 − 1)/2 = 4 000 Па."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Горизонталь құбырдағы қысым айырмасы",
+          "learningObjective": "«Горизонталь құбырдағы қысым айырмасы» тақырыбында сұйықтар механикасының қағидасын қолдану.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v9-17",
+          "subjectId": "physics",
+          "topicId": "variant-nine-fluid-mechanics",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ашық ыдыста 20 см майдың астында 35 см су тұр. Майдың тығыздығы 800 кг/м³, судың тығыздығы 1 000 кг/м³, g = 10 м/с². Түбіндегі атмосфералықтан артық қысым қанша?",
+          "answers": [
+            "5,1 кПа",
+            "3,5 кПа",
+            "1,6 кПа",
+            "5,5 кПа"
+          ],
+          "correctIndex": 0,
+          "explanation": "Май қабаты 800 · 10 · 0,20 = 1 600 Па, су қабаты 1 000 · 10 · 0,35 = 3 500 Па қосады. Қосындысы 5 100 Па.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, University Physics Volume 1 · § 14.1. Тығыздық және тыныш сұйықтағы қысым",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Май қабаты 800 · 10 · 0,20 = 1 600 Па, су қабаты 1 000 · 10 · 0,35 = 3 500 Па қосады. Қосындысы 5 100 Па."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Екі қабатты сұйықтағы қысым",
+          "learningObjective": "«Екі қабатты сұйықтағы қысым» тақырыбында сұйықтар механикасының қағидасын қолдану.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v9-18",
+          "subjectId": "physics",
+          "topicId": "variant-nine-fluid-mechanics",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тығыздығы 900 кг/м³ біртекті дене май мен судың шекарасында толық батып, тепе-тең тұр. Майдың тығыздығы 750 кг/м³, судікі 1 000 кг/м³. Дененің көлемінің қанша пайызы су ішінде?",
+          "answers": [
+            "40%",
+            "15%",
+            "90%",
+            "60%"
+          ],
+          "correctIndex": 3,
+          "explanation": "Судағы көлем үлесі x болса, бірлік көлемге ығысқан сұйықтың орташа тығыздығы 1 000x + 750(1 − x). Ол 900-ге тең: x = (900 − 750)/(1 000 − 750) = 0,6.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, University Physics Volume 1 · § 14.4. Архимед заңы және қалқып жүру",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Судағы көлем үлесі x болса, бірлік көлемге ығысқан сұйықтың орташа тығыздығы 1 000x + 750(1 − x). Ол 900-ге тең: x = (900 − 750)/(1 000 − 750) = 0,6."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Екі сұйық шекарасындағы дене",
+          "learningObjective": "«Екі сұйық шекарасындағы дене» тақырыбында сұйықтар механикасының қағидасын қолдану.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v9-19",
+          "subjectId": "physics",
+          "topicId": "variant-nine-fluid-mechanics",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Идеал престің кіші поршені 16 см төмен түскенде үлкен поршені 2 см жоғарылады. Сұйық сығылмайды. Үлкен поршеньге 960 Н жүк әсер етсе, үйкеліс пен поршень салмақтарын елемегенде кіші поршеньді қандай күш теңестіреді?",
+          "answers": [
+            "60 Н",
+            "240 Н",
+            "120 Н",
+            "7 680 Н"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ығысқан көлемдер тең: Sкіші · 16 = Sүлкен · 2, сондықтан Sүлкен/Sкіші = 8. Паскаль заңымен кіші поршеньдегі күш 960/8 = 120 Н.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, University Physics Volume 1 · § 14.3. Паскаль заңы және гидравлика",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ығысқан көлемдер тең: Sкіші · 16 = Sүлкен · 2, сондықтан Sүлкен/Sкіші = 8. Паскаль заңымен кіші поршеньдегі күш 960/8 = 120 Н."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Поршеньнің күші мен жүрісі",
+          "learningObjective": "«Поршеньнің күші мен жүрісі» тақырыбында сұйықтар механикасының қағидасын қолдану.",
+          "officialSection": "Механика"
+        },
+        {
+          "id": "physics-v9-20",
+          "subjectId": "physics",
+          "topicId": "variant-nine-fluid-mechanics",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Үйкеліссіз орныққан тармақталмаған құбырда су төменгі нүктеде 2 м/с жылдамдықпен ағады. Одан 3 м жоғары тұрған, қима ауданы екі есе кіші екінші нүктенің абсолют қысымы 100 кПа. ρ = 1 000 кг/м³, g = 10 м/с². Төменгі нүктенің абсолют қысымы қанша?",
+          "answers": [
+            "130 кПа",
+            "136 кПа",
+            "124 кПа",
+            "106 кПа"
+          ],
+          "correctIndex": 1,
+          "explanation": "Аудан екі есе кішірейгенде жылдамдық 4 м/с болады. Бернулли теңдеуі бойынша төменгі қысымға ρgh = 30 кПа және ρ(4² − 2²)/2 = 6 кПа қосылады. Нәтиже 136 кПа.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax, University Physics Volume 1 · § 14.6. Бернулли теңдеуі және Торричелли формуласы",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Аудан екі есе кішірейгенде жылдамдық 4 м/с болады. Бернулли теңдеуі бойынша төменгі қысымға ρgh = 30 кПа және ρ(4² − 2²)/2 = 6 кПа қосылады. Нәтиже 136 кПа."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Екі биіктіктегі ағыс пен қысым",
+          "learningObjective": "«Екі биіктіктегі ағыс пен қысым» тақырыбында сұйықтар механикасының қағидасын қолдану.",
+          "officialSection": "Механика"
+        }
+      ]
     }
   ]
 }
