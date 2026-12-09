@@ -168,8 +168,19 @@ export async function loadSavedProgress() {
   try {
     const saved = await idbRead();
     if (saved) {
-      try { localStorage.setItem(LEGACY_KEY, JSON.stringify(saved)); } catch { /* Synchronous mirror is optional. */ }
-      return saved;
+      let mirrorGoal = null;
+      try {
+        const mirrorText = localStorage.getItem(LEGACY_KEY);
+        if (mirrorText) {
+          const mirror = JSON.parse(mirrorText);
+          if (Number.isInteger(mirror?.dailyGoalMinutes)
+            && mirror.dailyGoalMinutes >= 10 && mirror.dailyGoalMinutes <= 240
+            && mirror.dailyGoalMinutes % 5 === 0) mirrorGoal = mirror.dailyGoalMinutes;
+        }
+      } catch { /* Invalid or unavailable mirror is optional. */ }
+      const merged = mirrorGoal === null ? saved : { ...saved, dailyGoalMinutes: mirrorGoal };
+      try { localStorage.setItem(LEGACY_KEY, JSON.stringify(merged)); } catch { /* Synchronous mirror is optional. */ }
+      return merged;
     }
     const legacyText = localStorage.getItem(LEGACY_KEY);
     if (legacyText) {

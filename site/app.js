@@ -12,6 +12,7 @@ let subjectById = new Map();
 let practiceVariantsBySubject = new Map();
 let localDevelopment = false;
 let modalTrigger = null;
+let historyEvents = [];
 
 const materials = [
   { id: "math", subject: "Математикалық сауаттылық", title: "Пайыз бен пропорция", tag: "Қысқа конспект", icon: "%", time: "5 мин", intro: "Пайызды табу, бөлікті есептеу және күнделікті есептерге қолдану.", sections: ["1% дегеніміз — санның жүзден бір бөлігі. Мысалы, 800-дің 1%-ы: 800 ÷ 100 = 8.", "Санның p%-ын табу: санды p-ға көбейтіп, 100-ге бөл. 800-дің 15%-ы: 800 × 15 ÷ 100 = 120.", "Жеңілдіктен кейінгі баға = бастапқы баға − жеңілдік сомасы. Баға 20% арзандаса, жаңа баға бастапқының 80%-ы болады."], check: "Өзіңді тексер: 2 000 ₸-нің 10%-ы қанша?" },
@@ -43,7 +44,7 @@ const tables = {
 };
 
 const store = { attempts: [], checks: {}, tasks: [], minutesByDate: {}, readMaterials: [], reports: [], reviewItems: [], dailyGoalMinutes: 30, activeTest: null, latestResult: null };
-const state = { view: "home", testMode: "combo", comboIndex: 0, singleSubject: "math-literacy", practiceVariant: 1, libraryTab: "books", tableId: "history", scheduleWeekOffset: 0, readerId: null, activeTest: null, finishConfirm: false, timer: null, loadingTest: false, saveError: false, resumeAvailable: false, importInput: null, reportQuestionId: null, reportDraftText: "", progressMetric: "score", selectedProgressDate: "" };
+const state = { view: "home", testMode: "combo", comboIndex: 0, singleSubject: "math-literacy", practiceVariant: 1, libraryTab: "books", tableId: "history", scheduleWeekOffset: 0, readerId: null, activeTest: null, finishConfirm: false, timer: null, loadingTest: false, saveError: false, resumeAvailable: false, importInput: null, reportQuestionId: null, reportDraftText: "", progressMetric: "score", selectedProgressDate: "", historyRegion: "kazakhstan", historyQuery: "", historyCentury: "all", historyIndex: 0, historyFlashRevealed: false, historyTestIndex: 0, historyTestScore: 0, historyTestAnswered: false };
 let saveQueue = Promise.resolve(true);
 
 function saveStore() {
@@ -381,8 +382,45 @@ function reportDialogView() {
 function libraryView() {
   if (state.readerId) return readerView();
   return `${pageHeading("ТЕГІН КІТАПХАНА", "Қайталауға керек материал бір жерде.", "Қысқа авторлық конспектілер мен есте сақтауды тексеретін кестелер. Материалдарды өзіңе ыңғайлы ретпен аш.")}
-    <div class="tabs" role="tablist" aria-label="Кітапхана бөлімі"><button class="tab-button ${state.libraryTab === "books" ? "active" : ""}" data-action="library-tab" data-tab="books">Оқу кітапшалары</button><button class="tab-button ${state.libraryTab === "tables" ? "active" : ""}" data-action="library-tab" data-tab="tables">Кестелер</button><button class="tab-button ${state.libraryTab === "links" ? "active" : ""}" data-action="library-tab" data-tab="links">Ресми дереккөздер</button></div>
-    ${state.libraryTab === "books" ? `<div class="library-grid">${materials.map((book)=>`<article class="book-card"><span class="book-cover">${book.icon}</span><div class="eyebrow">${book.tag} · ${book.time}</div><h3>${book.title}</h3><p>${book.intro}</p><button class="button button-quiet button-small" data-action="read-material" data-id="${book.id}">${store.readMaterials.includes(book.id) ? "Қайталап оқу" : "Оқи бастау"}</button></article>`).join("")}</div><div class="notice"><span>ⓘ</span><span>Бұл — авторлық қысқа конспектілер. Толық оқулық немесе ҰТО-ның тапсырма жинағы емес.</span></div>` : state.libraryTab === "tables" ? tablesView() : officialLinksView()}`;
+    <div class="tabs" role="tablist" aria-label="Кітапхана бөлімі"><button class="tab-button ${state.libraryTab === "books" ? "active" : ""}" data-action="library-tab" data-tab="books">Оқу кітапшалары</button><button class="tab-button ${state.libraryTab === "tables" ? "active" : ""}" data-action="library-tab" data-tab="tables">Кестелер</button><button class="tab-button ${state.libraryTab === "history" ? "active" : ""}" data-action="library-tab" data-tab="history">Тарих оқиғалары</button><button class="tab-button ${state.libraryTab === "links" ? "active" : ""}" data-action="library-tab" data-tab="links">Ресми дереккөздер</button></div>
+    ${state.libraryTab === "books" ? `<div class="library-grid">${materials.map((book)=>`<article class="book-card"><span class="book-cover">${book.icon}</span><div class="eyebrow">${book.tag} · ${book.time}</div><h3>${book.title}</h3><p>${book.intro}</p><button class="button button-quiet button-small" data-action="read-material" data-id="${book.id}">${store.readMaterials.includes(book.id) ? "Қайталап оқу" : "Оқи бастау"}</button></article>`).join("")}</div><div class="notice"><span>ⓘ</span><span>Бұл — авторлық қысқа конспектілер. Толық оқулық немесе ҰТО-ның тапсырма жинағы емес.</span></div>` : state.libraryTab === "tables" ? tablesView() : state.libraryTab === "history" ? historyLibraryView() : officialLinksView()}`;
+}
+
+function historyLibraryView() {
+  const regionEvents = historyEvents.filter((event) => event.region === state.historyRegion);
+  const centuries = [...new Set(regionEvents.map((event) => event.century))].sort((left, right) => left - right);
+  const query = state.historyQuery.trim().toLowerCase();
+  const filtered = regionEvents.filter((event) => (state.historyCentury === "all" || event.century === Number(state.historyCentury))
+    && (!query || `${event.title} ${event.explanation} ${event.year}`.toLowerCase().includes(query)));
+  const current = filtered[state.historyIndex % Math.max(1, filtered.length)];
+  const testEvents = filtered.slice(0, 10);
+  const testEvent = testEvents[state.historyTestIndex % Math.max(1, testEvents.length)];
+  const options = testEvent ? [...new Set([testEvent.year, testEvent.year - 10, testEvent.year + 10, testEvent.year + 25])]
+    .sort((left, right) => left - right) : [];
+  const flashCard = current ? `<article class="history-flashcard ${state.historyFlashRevealed ? "revealed" : ""}">
+      <span class="eyebrow">${current.century}-ғасыр · ${current.year} жыл</span>
+      <h3>${escapeHtml(current.title)}</h3>
+      ${state.historyFlashRevealed ? `<p>${escapeHtml(current.explanation)}</p><a class="source-link" href="${escapeHtml(current.sourceUrl || "#")}" ${current.sourceUrl ? 'target="_blank" rel="noopener noreferrer"' : ""}>Дерек: ${escapeHtml(current.source)}</a>` : '<p class="muted">Жауабын есте сақтап, картаны аш.</p>'}
+      <div class="history-card-actions"><button class="button button-primary button-small" data-action="history-flash-reveal">${state.historyFlashRevealed ? "Жауап ашылды" : "Жауабын ашу"}</button><button class="button button-quiet button-small" data-action="history-flash-next">Келесі карта</button></div>
+    </article>` : '<section class="card card-pad"><p class="muted">Іздеу шарттарына сай тарихи оқиға табылмады.</p></section>';
+  const test = testEvent ? `<section class="card card-pad history-test">
+      <div class="eyebrow">ЖАТТАУ ТЕСТІ · ${Math.min(state.historyTestIndex + 1, testEvents.length)}/${testEvents.length}</div>
+      <h3>${escapeHtml(testEvent.title)}</h3>
+      <div class="answer-list">${options.map((year) => `<button class="answer-choice" type="button" data-action="history-test-answer" data-year="${year}" ${state.historyTestAnswered ? "disabled" : ""}><span class="answer-key">Ж</span>${year} жыл</button>`).join("")}</div>
+      ${state.historyTestAnswered ? `<p class="history-test-result" aria-live="polite">Дұрыс жауап: <strong>${testEvent.year} жыл</strong>. Ұпай: ${state.historyTestScore}/${testEvents.length}</p><button class="button button-quiet button-small" data-action="history-test-next">Келесі сұрақ</button>` : ""}
+    </section>` : '<section class="card card-pad"><p class="muted">Тестке кемінде бір оқиға таңда.</p></section>';
+  const cards = filtered.slice(0, 30).map((event) => `<article class="history-event-card"><div><span class="eyebrow">${event.century}-ғасыр · ${event.year} жыл</span><h3>${escapeHtml(event.title)}</h3><p>${escapeHtml(event.explanation)}</p></div>${event.sourceUrl ? `<a class="source-link" href="${escapeHtml(event.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(event.source)}</a>` : `<small>${escapeHtml(event.source)}</small>`}</article>`).join("");
+  return `<section class="history-library">
+    <div class="history-toolbar">
+      <div class="choice-grid">${["kazakhstan","world"].map((region) => `<button class="subject-choice ${state.historyRegion === region ? "selected" : ""}" data-action="history-region" data-region="${region}" aria-pressed="${state.historyRegion === region}">${region === "kazakhstan" ? "Қазақстан тарихы" : "Дүниежүзі тарихы"}</button>`).join("")}</div>
+      <label class="field-label">Іздеу<input type="search" data-action="history-search" value="${escapeHtml(state.historyQuery)}" placeholder="Оқиға, жыл немесе түсінік"></label>
+      <label class="field-label">Ғасыр<select data-action="history-century"><option value="all">Барлығы</option>${centuries.map((century) => `<option value="${century}" ${state.historyCentury === String(century) ? "selected" : ""}>${century}-ғасыр</option>`).join("")}</select></label>
+    </div>
+    <div class="notice"><span>ⓘ</span><span>${filtered.length} тарихи оқиға көрсетілді. Дереккөздер оқиғаны әрі қарай тексеруге арналған; сайт деректері ресми ҰБТ жауап кілті емес.</span></div>
+    <div class="history-learning-grid">${flashCard}${test}</div>
+    <div class="section-row"><div><div class="eyebrow">ТАРИХИ ОҚИҒАЛАР</div><h2>${state.historyRegion === "kazakhstan" ? "Қазақстан" : "Дүниежүзі"} · күндер мен деректер</h2></div></div>
+    <div class="history-event-list">${cards || '<p class="muted">Оқиға табылмады.</p>'}</div>
+  </section>`;
 }
 
 function readerView() {
@@ -599,9 +637,9 @@ async function restorePracticeVariant(test) {
 
 async function bootstrap() {
   try {
-    const [manifestResponse, configResponse] = await Promise.all([fetch("./data/manifest.json"), fetch("./data/exam-config.json")]);
-    if (!manifestResponse.ok || !configResponse.ok) throw new Error("Сайт дерегін жүктеу мүмкін болмады.");
-    [manifest, examConfig] = await Promise.all([manifestResponse.json(), configResponse.json()]);
+    const [manifestResponse, configResponse, historyResponse] = await Promise.all([fetch("./data/manifest.json"), fetch("./data/exam-config.json"), fetch("./data/history-events.json")]);
+    if (!manifestResponse.ok || !configResponse.ok || !historyResponse.ok) throw new Error("Сайт дерегін жүктеу мүмкін болмады.");
+    [manifest, examConfig, historyEvents] = await Promise.all([manifestResponse.json(), configResponse.json(), historyResponse.json()]);
     subjects = manifest.subjects;
     mandatorySubjectIds = manifest.mandatorySubjectIds;
     comboPairs = manifest.combos;
@@ -751,6 +789,24 @@ document.addEventListener("click", (event) => {
   if (action === "import-progress") { document.querySelector("#progress-import")?.click(); return; }
   if (action === "clear-progress") { if (window.confirm("Осы құрылғыдағы тест нәтижелері, жоспар және жауаптар өшірілсін бе? Экспорт жасамаған болсаң, оларды кейін қайтару мүмкін емес.")) void clearProgress(); return; }
   if (action === "library-tab") { state.libraryTab = button.dataset.tab; state.readerId = null; render(); return; }
+  if (action === "history-region") { state.historyRegion = button.dataset.region; state.historyIndex = 0; state.historyTestIndex = 0; state.historyTestScore = 0; state.historyTestAnswered = false; state.historyFlashRevealed = false; render(); return; }
+  if (action === "history-flash-reveal") { state.historyFlashRevealed = true; render(); return; }
+  if (action === "history-flash-next") { state.historyIndex += 1; state.historyFlashRevealed = false; render(); return; }
+  if (action === "history-test-answer") {
+    const regionEvents = historyEvents.filter((event) => event.region === state.historyRegion);
+    const query = state.historyQuery.trim().toLowerCase();
+    const filtered = regionEvents.filter((event) => (state.historyCentury === "all" || event.century === Number(state.historyCentury))
+      && (!query || `${event.title} ${event.explanation} ${event.year}`.toLowerCase().includes(query)));
+    const testEvents = filtered.slice(0, 10);
+    const event = testEvents[state.historyTestIndex % Math.max(1, testEvents.length)];
+    if (event && !state.historyTestAnswered) {
+      if (Number(button.dataset.year) === event.year) state.historyTestScore += 1;
+      state.historyTestAnswered = true;
+      render();
+    }
+    return;
+  }
+  if (action === "history-test-next") { state.historyTestIndex += 1; state.historyTestAnswered = false; render(); return; }
   if (action === "read-material") { state.readerId = button.dataset.id; render(); window.scrollTo({top:0,behavior:"smooth"}); return; }
   if (action === "close-reader") { state.readerId = null; render(); window.scrollTo({top:0,behavior:"smooth"}); return; }
   if (action === "mark-read") { const book=materials.find((item)=>item.id===button.dataset.id);if(book&&!store.readMaterials.includes(book.id)){store.readMaterials.push(book.id);saveStore();render();notify("Қайталағаның белгіленді. Жақсы жұмыс!");}return; }
@@ -843,7 +899,31 @@ document.addEventListener("submit", async (event) => {
   if (saved) notify("Оқу тапсырмасы кестеге сақталды.");
 });
 
+document.addEventListener("input", (event) => {
+  if (event.target.matches('[data-action="history-search"]')) {
+    state.historyQuery = event.target.value;
+    state.historyIndex = 0;
+    state.historyTestIndex = 0;
+    state.historyTestScore = 0;
+    state.historyTestAnswered = false;
+    render();
+    requestAnimationFrame(() => {
+      const search = document.querySelector('[data-action="history-search"]');
+      if (search) { search.focus({ preventScroll: true }); search.setSelectionRange(search.value.length, search.value.length); }
+    });
+  }
+});
+
 document.addEventListener("change", async (event) => {
+  if (event.target.matches('[data-action="history-century"]')) {
+    state.historyCentury = event.target.value;
+    state.historyIndex = 0;
+    state.historyTestIndex = 0;
+    state.historyTestScore = 0;
+    state.historyTestAnswered = false;
+    render();
+    return;
+  }
   if (event.target.matches('[data-action="match-answer"]')) {
     const test = state.activeTest;
     if (!test) return;

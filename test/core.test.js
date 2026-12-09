@@ -285,6 +285,22 @@ test("source-verified status records the exact check without inventing a human r
   assert.ok(validateQuestion({ ...question, sourceVerification: undefined }, "s", new Set(["t"])).some((message) => message.includes("source-verified мәртебесіне")));
 });
 
+test("history library contains 100 dated events for each history subject", async () => {
+  const events = await json("site/data/history-events.json");
+  assert.equal(events.length, 200);
+  assert.equal(events.filter((event) => event.region === "kazakhstan").length, 100);
+  assert.equal(events.filter((event) => event.region === "world").length, 100);
+  assert.equal(new Set(events.map((event) => event.id)).size, 200);
+  for (const event of events) {
+    assert.ok(Number.isInteger(event.year));
+    assert.ok(event.year >= 100 && event.year <= 2026);
+    assert.equal(event.century, Math.floor((event.year - 1) / 100) + 1);
+    assert.ok(typeof event.title === "string" && event.title.length > 0);
+    assert.ok(typeof event.explanation === "string" && event.explanation.length > 0);
+    assert.ok(typeof event.source === "string" && event.source.length > 0);
+  }
+});
+
 test("all manifest question banks validate and preserve their real review statuses", async () => {
   const manifest = await json("site/data/manifest.json");
   let count = 0;
@@ -556,6 +572,51 @@ test("existing IndexedDB progress wins over an older localStorage mirror", async
     const loaded = await loadSavedProgress();
     assert.deepEqual(loaded.tasks, currentProgress.tasks);
     assert.deepEqual(JSON.parse(mirror.get("daiyn-ubt-progress-v1")).tasks, currentProgress.tasks);
+  } finally {
+    if (originalIndexedDB) Object.defineProperty(globalThis, "indexedDB", originalIndexedDB);
+    else delete globalThis.indexedDB;
+    if (originalLocalStorage) Object.defineProperty(globalThis, "localStorage", originalLocalStorage);
+    else delete globalThis.localStorage;
+  }
+});
+
+test("new localStorage daily goal wins while IndexedDB supplies the remaining progress", async () => {
+  const originalIndexedDB = Object.getOwnPropertyDescriptor(globalThis, "indexedDB");
+  const originalLocalStorage = Object.getOwnPropertyDescriptor(globalThis, "localStorage");
+  const mirror = new Map([["daiyn-ubt-progress-v1", JSON.stringify({ dailyGoalMinutes: 45, tasks: [] })]]);
+  const currentProgress = { dailyGoalMinutes: 30, tasks: [{ id: "current-task", date: "2026-12-07", subject: "Жаңа", minutes: 20, done: true }] };
+  const indexedDB = {
+    open() {
+      const request = {};
+      queueMicrotask(() => {
+        request.result = {
+          objectStoreNames: { contains: () => true },
+          transaction: () => ({
+            objectStore: () => ({
+              get: () => {
+                const read = {};
+                queueMicrotask(() => { read.result = { id: "student-state", value: currentProgress }; read.onsuccess(); });
+                return read;
+              },
+            }),
+          }),
+          close() {},
+        };
+        request.onsuccess();
+      });
+      return request;
+    },
+  };
+  Object.defineProperty(globalThis, "indexedDB", { configurable: true, value: indexedDB });
+  Object.defineProperty(globalThis, "localStorage", { configurable: true, value: {
+    getItem: (key) => mirror.get(key) ?? null,
+    setItem: (key, value) => mirror.set(key, String(value)),
+    removeItem: (key) => mirror.delete(key),
+  } });
+  try {
+    const loaded = await loadSavedProgress();
+    assert.equal(loaded.dailyGoalMinutes, 45);
+    assert.deepEqual(loaded.tasks, currentProgress.tasks);
   } finally {
     if (originalIndexedDB) Object.defineProperty(globalThis, "indexedDB", originalIndexedDB);
     else delete globalThis.indexedDB;

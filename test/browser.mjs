@@ -245,6 +245,18 @@ try {
   await waitForElement(".review-queue-card");
   assert.equal(await evaluate("document.querySelector('#progress-daily-goal').value"), "45", "daily goal persists after reload");
   assert.ok(await count(".review-queue-item") > 0, "mistake collection persists after reload");
+  await click('[data-view="library"]');
+  await waitForElement('[data-action="library-tab"][data-tab="history"]');
+  await click('[data-action="library-tab"][data-tab="history"]');
+  await waitForElement(".history-library");
+  assert.equal(await count(".history-event-card"), 30, "history library shows searchable event cards");
+  await click('[data-action="history-region"][data-region="world"]');
+  await waitForElement(".history-flashcard");
+  await click('[data-action="history-flash-reveal"]');
+  assert.ok(await count(".history-flashcard.revealed") === 1, "history flashcard reveals its explanation");
+  await evaluate("document.querySelector('[data-action=\"history-search\"]').value='олимп'; document.querySelector('[data-action=\"history-search\"]').dispatchEvent(new Event('input',{bubbles:true}))");
+  await waitForElement(".history-event-card");
+  assert.ok(await count(".history-event-card") > 0, "history search filters real event data");
   for (const viewport of [{ width: 320, height: 568 }, { width: 390, height: 844 }, { width: 768, height: 1024 }, { width: 1440, height: 900 }]) {
     await call("Emulation.setDeviceMetricsOverride", { width: viewport.width, height: viewport.height, deviceScaleFactor: 1, mobile: viewport.width < 821 });
     await call("Page.navigate", { url: preview + "/?view=progress" });

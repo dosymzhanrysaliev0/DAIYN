@@ -1,6 +1,6 @@
 const CACHE_PREFIX = "daiyn-ubt-";
-const CACHE_NAME = `${CACHE_PREFIX}shell-v24`;
-const SHELL = ["./", "./index.html", "./styles.css?v=8", "./theme.js?v=1", "./subject-guide.css", "./file-open.js", "./app.js?v=17", "./core.js?v=10", "./progress-store.js?v=4", "./data/manifest.json", "./data/exam-config.json", "./data/subject-specifications.json", "./privacy.html", "./404.html", "./manifest.webmanifest", "./favicon.svg"];
+const CACHE_NAME = `${CACHE_PREFIX}shell-v25`;
+const SHELL = ["./", "./index.html", "./styles.css?v=9", "./theme.js?v=1", "./subject-guide.css", "./file-open.js", "./app.js?v=18", "./core.js?v=10", "./progress-store.js?v=4", "./data/manifest.json", "./data/exam-config.json", "./data/subject-specifications.json", "./data/history-events.json", "./privacy.html", "./404.html", "./manifest.webmanifest", "./favicon.svg"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE_NAME).then(async (cache) => {
