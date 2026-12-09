@@ -459,7 +459,7 @@
       "name": "Қазақстан тарихы",
       "icon": "⌁",
       "mandatory": true,
-      "questionCount": 184,
+      "questionCount": 204,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakhstan-history.json",
       "topics": [
@@ -577,6 +577,16 @@
           "id": "variant-nine-education",
           "title": "Қазақстандағы ағарту, ғылым және баспа ісі",
           "questionCount": 20
+        },
+        {
+          "id": "v10-turksib-industry",
+          "title": "Түрксіб және индустрияландыру",
+          "questionCount": 10
+        },
+        {
+          "id": "v10-collectivization-records",
+          "title": "Ұжымдастыру және ашаршылық жөніндегі құжаттар",
+          "questionCount": 10
         }
       ],
       "approvedBreakdown": {
@@ -598,7 +608,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 184
+      "availableQuestionCount": 204
     },
     {
       "id": "mathematics",

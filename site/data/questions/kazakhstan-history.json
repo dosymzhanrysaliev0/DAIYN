@@ -6928,6 +6928,758 @@
           "officialSection": "Жаңа заман"
         }
       ]
+    },
+    {
+      "id": "v10-turksib-industry",
+      "title": "Түрксіб және индустрияландыру",
+      "questions": [
+        {
+          "id": "kazakhstan-history-v10-01",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v10-turksib-industry",
+          "difficulty": "easy",
+          "prompt": "«Түрксіб» қысқарған атауы қай теміржолды білдіреді?",
+          "answers": [
+            "Түркістан–Самара теміржолын",
+            "Түркістан–Сырдария теміржолын",
+            "Түркістан–Сібір теміржолын",
+            "Семей–Сарыарқа теміржолын"
+          ],
+          "correctIndex": 2,
+          "explanation": "Түрксіб — Түркістан–Сібір теміржол магистралінің қысқарған атауы.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "ҚР Президенті Архиві · Ақпараттық-әдістемелік бюллетень №1 (9), 2010 · Түрксіб тарихы",
+            "url": "https://archive.president.kz/upload/iblock/dbc/2010_1.pdf#page=86"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Магистральдың атауы",
+          "learningObjective": "Магистральдың атауы бойынша тарихи дерек пен оның дәлелдейтін тұжырымын байланыстыру",
+          "officialSection": "Қазақстан ХХ ғасырдың бірінші жартысында",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Түрксіб — Түркістан–Сібір теміржол магистралінің қысқарған атауы."
+          }
+        },
+        {
+          "id": "kazakhstan-history-v10-02",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v10-turksib-industry",
+          "difficulty": "easy",
+          "prompt": "Архив бюллетеніне сәйкес Түрксіб құрылысының солтүстік бөлігі қай қаладан басталды?",
+          "answers": [
+            "Семей",
+            "Орынбор",
+            "Верный",
+            "Петропавл"
+          ],
+          "correctIndex": 0,
+          "explanation": "Солтүстік жақтағы құрылыс 1927 жылы Семейден басталды.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "ҚР Президенті Архиві · Ақпараттық-әдістемелік бюллетень №1 (9), 2010 · Түрксіб тарихы",
+            "url": "https://archive.president.kz/upload/iblock/dbc/2010_1.pdf#page=86"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Құрылыстың басталуы",
+          "learningObjective": "Құрылыстың басталуы бойынша тарихи дерек пен оның дәлелдейтін тұжырымын байланыстыру",
+          "officialSection": "Қазақстан ХХ ғасырдың бірінші жартысында",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Солтүстік жақтағы құрылыс 1927 жылы Семейден басталды."
+          }
+        },
+        {
+          "id": "kazakhstan-history-v10-03",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v10-turksib-industry",
+          "difficulty": "easy",
+          "prompt": "1930 жылдың көктемінде Түрксібтің оңтүстік және солтүстік бағыттары қай станцияда түйісті?",
+          "answers": [
+            "Достық",
+            "Айнабұлақ",
+            "Арыс",
+            "Қандыағаш"
+          ],
+          "correctIndex": 1,
+          "explanation": "Президент Архивінің бюллетені екі бағыттың Айнабұлақта қосылғанын көрсетеді.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "ҚР Президенті Архиві · Ақпараттық-әдістемелік бюллетень №1 (9), 2010 · Түрксіб тарихы",
+            "url": "https://archive.president.kz/upload/iblock/dbc/2010_1.pdf#page=86"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Екі желінің түйісуі",
+          "learningObjective": "Екі желінің түйісуі бойынша тарихи дерек пен оның дәлелдейтін тұжырымын байланыстыру",
+          "officialSection": "Қазақстан ХХ ғасырдың бірінші жартысында",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Президент Архивінің бюллетені екі бағыттың Айнабұлақта қосылғанын көрсетеді."
+          }
+        },
+        {
+          "id": "kazakhstan-history-v10-04",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v10-turksib-industry",
+          "difficulty": "easy",
+          "prompt": "Түрксіб қай жылы тұрақты пайдалануға берілді?",
+          "answers": [
+            "1926 жылы",
+            "1929 жылы",
+            "1936 жылы",
+            "1931 жылы"
+          ],
+          "correctIndex": 3,
+          "explanation": "Бюллетеньде тұрақты пайдаланудың 1931 жылғы 1 қаңтарда басталғаны көрсетілген.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "ҚР Президенті Архиві · Ақпараттық-әдістемелік бюллетень №1 (9), 2010 · Түрксіб тарихы",
+            "url": "https://archive.president.kz/upload/iblock/dbc/2010_1.pdf#page=86"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Пайдалануға берілу",
+          "learningObjective": "Пайдалануға берілу бойынша тарихи дерек пен оның дәлелдейтін тұжырымын байланыстыру",
+          "officialSection": "Қазақстан ХХ ғасырдың бірінші жартысында",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бюллетеньде тұрақты пайдаланудың 1931 жылғы 1 қаңтарда басталғаны көрсетілген."
+          }
+        },
+        {
+          "id": "kazakhstan-history-v10-05",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v10-turksib-industry",
+          "difficulty": "easy",
+          "prompt": "Түрксіб құрылысына жәрдемдесу комитетіне кім жетекшілік етті?",
+          "answers": [
+            "Тұрар Рысқұлов",
+            "Филипп Голощекин",
+            "Ораз Жандосов",
+            "Мағжан Жұмабаев"
+          ],
+          "correctIndex": 0,
+          "explanation": "Архив бюллетенінде жәрдемдесу комитетінің жетекшісі ретінде Тұрар Рысқұлов аталады.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "ҚР Президенті Архиві · Ақпараттық-әдістемелік бюллетень №1 (9), 2010 · Түрксіб тарихы",
+            "url": "https://archive.president.kz/upload/iblock/dbc/2010_1.pdf#page=86"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Жәрдемдесу комитеті",
+          "learningObjective": "Жәрдемдесу комитеті бойынша тарихи дерек пен оның дәлелдейтін тұжырымын байланыстыру",
+          "officialSection": "Қазақстан ХХ ғасырдың бірінші жартысында",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Архив бюллетенінде жәрдемдесу комитетінің жетекшісі ретінде Тұрар Рысқұлов аталады."
+          }
+        },
+        {
+          "id": "kazakhstan-history-v10-06",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v10-turksib-industry",
+          "difficulty": "easy",
+          "prompt": "Мұхамеджан Тынышбаев Түрксіб құрылысына қандай кәсіби білігімен үлес қосты?",
+          "answers": [
+            "Баспа редакторы ретінде",
+            "Медицина қызметкері ретінде",
+            "Теміржол инженері ретінде",
+            "Шахта геологі ретінде"
+          ],
+          "correctIndex": 2,
+          "explanation": "Тынышбаев теміржол саласында инженер болып жұмыс істеген және осы білігімен Түрксіб құрылысына қатысқан.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан тарихы порталы · Мұхамеджан Тынышбаевтың инженерлік қызметі",
+            "url": "https://e-history.kz/kz/calendar/show/26414"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Инженерлік қызмет",
+          "learningObjective": "Инженерлік қызмет бойынша тарихи дерек пен оның дәлелдейтін тұжырымын байланыстыру",
+          "officialSection": "Қазақстан ХХ ғасырдың бірінші жартысында",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тынышбаев теміржол саласында инженер болып жұмыс істеген және осы білігімен Түрксіб құрылысына қатысқан."
+          }
+        },
+        {
+          "id": "kazakhstan-history-v10-11",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v10-turksib-industry",
+          "difficulty": "medium",
+          "prompt": "Индустрияландыру кезіндегі кәсіпорын мен бағыт дұрыс берілген жұпты тап.",
+          "answers": [
+            "Балқаш кәсіпорны — мақта тоқу",
+            "Ембі кәсіпшілігі — қорғасын қорыту",
+            "Жезқазған кәсіпорны — жібек иіру",
+            "Шымкент зауыты — қорғасын өндірісі"
+          ],
+          "correctIndex": 3,
+          "explanation": "Оқу құралында Шымкент қорғасын зауытының құрылысы осы кезеңдегі кәсіпорындар қатарында аталады.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан тарихы · 9-сыныпқа арналған әдістемелік құрал, индустрияландыру",
+            "url": "https://e-history.kz/storage/upload/library_kk_files/iblock/897/897d4185f1de3d32dfcd8dbf57f0089f.pdf#page=52"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Өндіріс пен өнім",
+          "learningObjective": "Өндіріс пен өнім бойынша тарихи дерек пен оның дәлелдейтін тұжырымын байланыстыру",
+          "officialSection": "Қазақстан ХХ ғасырдың бірінші жартысында",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Оқу құралында Шымкент қорғасын зауытының құрылысы осы кезеңдегі кәсіпорындар қатарында аталады."
+          }
+        },
+        {
+          "id": "kazakhstan-history-v10-12",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v10-turksib-industry",
+          "difficulty": "medium",
+          "prompt": "Архив бюллетені Түрксібтің құрылыс жүріп жатқан өңірлерге қандай ұзақ мерзімді әсерін көрсетеді?",
+          "answers": [
+            "Жаңа елді мекендер қалыптасып, теміржол мамандары даярланды",
+            "Теміржол жұмысы тек шетелдік мамандарға берілді",
+            "Жол бойындағы барлық елді мекеннің халқы көшірілді",
+            "Теміржол салынса да жаңа жұмысшы кенттері пайда болған жоқ"
+          ],
+          "correctIndex": 0,
+          "explanation": "Бюллетеньде теміржол маңында жұмысшы кенттері қалыптасқаны және жергілікті мамандар даярланғаны көрсетілген.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "ҚР Президенті Архиві · 2016 жылғы №2 бюллетень, «Памятные даты»",
+            "url": "https://archive.president.kz/upload/iblock/814/2016_2.pdf#page=77"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Теміржол және маман даярлау",
+          "learningObjective": "Теміржол және маман даярлау бойынша тарихи дерек пен оның дәлелдейтін тұжырымын байланыстыру",
+          "officialSection": "Қазақстан ХХ ғасырдың бірінші жартысында",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бюллетеньде теміржол маңында жұмысшы кенттері қалыптасқаны және жергілікті мамандар даярланғаны көрсетілген."
+          }
+        },
+        {
+          "id": "kazakhstan-history-v10-16",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v10-turksib-industry",
+          "difficulty": "medium",
+          "prompt": "Түрксібке қатысты оқиғалар ертеден кейінге қарай қалай орналасады?",
+          "answers": [
+            "Семейден құрылыс басталды → Айнабұлақта желілер түйісті → жол тұрақты пайдалануға берілді",
+            "Айнабұлақта желілер түйісті → Семейден құрылыс басталды → жол тұрақты пайдалануға берілді",
+            "Жол тұрақты пайдалануға берілді → Айнабұлақта желілер түйісті → Семейден құрылыс басталды",
+            "Семейден құрылыс басталды → жол тұрақты пайдалануға берілді → Айнабұлақта желілер түйісті"
+          ],
+          "correctIndex": 0,
+          "explanation": "Солтүстіктегі жұмыс 1927 жылы басталды. Желілер 1930 жылы түйісіп, тұрақты пайдалану 1931 жылы басталды.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "ҚР Президенті Архиві · Ақпараттық-әдістемелік бюллетень №1 (9), 2010 · Түрксіб тарихы",
+            "url": "https://archive.president.kz/upload/iblock/dbc/2010_1.pdf#page=86"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Құрылыс кезеңдері",
+          "learningObjective": "Құрылыс кезеңдері бойынша тарихи дерек пен оның дәлелдейтін тұжырымын байланыстыру",
+          "officialSection": "Қазақстан ХХ ғасырдың бірінші жартысында",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Солтүстіктегі жұмыс 1927 жылы басталды. Желілер 1930 жылы түйісіп, тұрақты пайдалану 1931 жылы басталды."
+          }
+        },
+        {
+          "id": "kazakhstan-history-v10-17",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v10-turksib-industry",
+          "difficulty": "hard",
+          "prompt": "Бір құжат 1930 жылы Түрксіб жолының екі бөлігі қосылғанын, екіншісі 1931 жылы тұрақты пайдаланылғанын көрсетеді. Неге бұл деректер бір-біріне қайшы келмейді?",
+          "answers": [
+            "Бірі құрылыс кезеңін, екіншісі тұрақты пайдалану басталғанын тіркейді",
+            "Екі құжат та бір оқиғаны сипаттайды, сондықтан біреуінің жылы міндетті түрде қате",
+            "Теміржол екі оқиғадан кейін де пайдалануға жарамсыз болған",
+            "1930 және 1931 жылдар бір күннің әр күнтізбедегі жазылуы"
+          ],
+          "correctIndex": 0,
+          "explanation": "Желілерді физикалық жағынан жалғау мен жолды тұрақты пайдалану — бөлек кезеңдер.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "ҚР Президенті Архиві · Ақпараттық-әдістемелік бюллетень №1 (9), 2010 · Түрксіб тарихы",
+            "url": "https://archive.president.kz/upload/iblock/dbc/2010_1.pdf#page=86"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Құрылыс пен пайдалануды ажырату",
+          "learningObjective": "Құрылыс пен пайдалануды ажырату бойынша тарихи дерек пен оның дәлелдейтін тұжырымын байланыстыру",
+          "officialSection": "Қазақстан ХХ ғасырдың бірінші жартысында",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Желілерді физикалық жағынан жалғау мен жолды тұрақты пайдалану — бөлек кезеңдер."
+          }
+        }
+      ]
+    },
+    {
+      "id": "v10-collectivization-records",
+      "title": "Ұжымдастыру және ашаршылық жөніндегі құжаттар",
+      "questions": [
+        {
+          "id": "kazakhstan-history-v10-07",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v10-collectivization-records",
+          "difficulty": "easy",
+          "prompt": "Ірі бай шаруашылықтарын тәркілеу туралы декрет қай жылы қабылданды?",
+          "answers": [
+            "1920 жылы",
+            "1935 жылы",
+            "1940 жылы",
+            "1928 жылы"
+          ],
+          "correctIndex": 3,
+          "explanation": "Орталық атқару комитеті мен Халық комиссарлары кеңесінің декреті 1928 жылғы 27 тамызда қабылданды.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан тарихы порталы · 1928 жылғы 27 тамыздағы тәркілеу декретінің хронологиясы",
+            "url": "https://e-history.kz/storage/upload/library_kk_files/iblock/af6/af6fe856662d12133f9cb6354153449c.pdf#page=10"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Тәркілеу туралы құжат",
+          "learningObjective": "Тәркілеу туралы құжат бойынша тарихи дерек пен оның дәлелдейтін тұжырымын байланыстыру",
+          "officialSection": "Қазақстан ХХ ғасырдың бірінші жартысында",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Орталық атқару комитеті мен Халық комиссарлары кеңесінің декреті 1928 жылғы 27 тамызда қабылданды."
+          }
+        },
+        {
+          "id": "kazakhstan-history-v10-08",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v10-collectivization-records",
+          "difficulty": "easy",
+          "prompt": "Ұжымдастыру кезінде жеке шаруашылықтар қандай ұйымға біріктірілді?",
+          "answers": [
+            "Теміржол басқармасына",
+            "Ұжымшарға",
+            "Тұтынушылар дүкеніне",
+            "Облыстық мұражайға"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ұжымдастыру шаруаларды ұжымдық шаруашылықтарға, яғни ұжымшарларға біріктіруді көздеді.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан тарихы порталы · Ұжымдастыру мен отырықшыландыру",
+            "url": "https://e-history.kz/media/scorm/305/374/text/text.htm"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Тәркілеу мен ұжымдастыру",
+          "learningObjective": "Тәркілеу мен ұжымдастыру бойынша тарихи дерек пен оның дәлелдейтін тұжырымын байланыстыру",
+          "officialSection": "Қазақстан ХХ ғасырдың бірінші жартысында",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ұжымдастыру шаруаларды ұжымдық шаруашылықтарға, яғни ұжымшарларға біріктіруді көздеді."
+          }
+        },
+        {
+          "id": "kazakhstan-history-v10-09",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v10-collectivization-records",
+          "difficulty": "easy",
+          "prompt": "Президент Архивінің тізімінде «Бесеудің хаты» кімге жолданған деп көрсетілген?",
+          "answers": [
+            "Иосиф Сталинге",
+            "Михаил Калининге",
+            "Филипп Голощекинге",
+            "Левон Мирзоянға"
+          ],
+          "correctIndex": 2,
+          "explanation": "1932 жылғы шілдедегі хат Қазақ өлкелік комитетінің хатшысы Филипп Голощекинге жолданған.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "ҚР Президенті Архиві · «Ашаршылық ақиқаты архив құжаттарында»",
+            "url": "https://archive.president.kz/virtual/asharshyly-a-i-aty-arkhiv-zhattarynda/"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Архив құжатының адресаты",
+          "learningObjective": "Архив құжатының адресаты бойынша тарихи дерек пен оның дәлелдейтін тұжырымын байланыстыру",
+          "officialSection": "Қазақстан ХХ ғасырдың бірінші жартысында",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "1932 жылғы шілдедегі хат Қазақ өлкелік комитетінің хатшысы Филипп Голощекинге жолданған."
+          }
+        },
+        {
+          "id": "kazakhstan-history-v10-10",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v10-collectivization-records",
+          "difficulty": "easy",
+          "prompt": "«Бесеудің хаты» қай жылы жазылған?",
+          "answers": [
+            "1928 жылы",
+            "1932 жылы",
+            "1930 жылы",
+            "1936 жылы"
+          ],
+          "correctIndex": 1,
+          "explanation": "Президент Архиві бес автордың хатын 1932 жылдың шілдесіне жатқызады.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "ҚР Президенті Архиві · «Ашаршылық ақиқаты архив құжаттарында»",
+            "url": "https://archive.president.kz/virtual/asharshyly-a-i-aty-arkhiv-zhattarynda/"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Архив дерегінің уақыты",
+          "learningObjective": "Архив дерегінің уақыты бойынша тарихи дерек пен оның дәлелдейтін тұжырымын байланыстыру",
+          "officialSection": "Қазақстан ХХ ғасырдың бірінші жартысында",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Президент Архиві бес автордың хатын 1932 жылдың шілдесіне жатқызады."
+          }
+        },
+        {
+          "id": "kazakhstan-history-v10-13",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v10-collectivization-records",
+          "difficulty": "medium",
+          "prompt": "Отырықшыландыру мен ұжымдастырудың айырмасын дұрыс көрсет.",
+          "answers": [
+            "Біріншісі ұжымға біріктіруді, екіншісі үнемі көшіп-қонуды білдіреді",
+            "Біріншісі тұрақты қонысқа көшіруді, екіншісі шаруашылықтарды ұжымға біріктіруді білдіреді",
+            "Біріншісі теміржол салуды, екіншісі қала тұрғындарын санауды білдіреді",
+            "Екеуі де тек мемлекеттік кәсіпорындарға кенші алуды білдіреді"
+          ],
+          "correctIndex": 1,
+          "explanation": "Отырықшыландыру шаруашылықтың қоныстану үлгісіне, ал ұжымдастыру оның ұйымдасу түріне қатысты болды.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан тарихы порталы · Ұжымдастыру мен отырықшыландыру",
+            "url": "https://e-history.kz/media/scorm/305/374/text/text.htm"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Ұғымдарды ажырату",
+          "learningObjective": "Ұғымдарды ажырату бойынша тарихи дерек пен оның дәлелдейтін тұжырымын байланыстыру",
+          "officialSection": "Қазақстан ХХ ғасырдың бірінші жартысында",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Отырықшыландыру шаруашылықтың қоныстану үлгісіне, ал ұжымдастыру оның ұйымдасу түріне қатысты болды."
+          }
+        },
+        {
+          "id": "kazakhstan-history-v10-14",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v10-collectivization-records",
+          "difficulty": "medium",
+          "prompt": "Н. Дүйсенбиновтың 1932 жылғы хаты мен Қызыл Крест ұйымдарының 1933 жылғы баяндамасы қалай ерекшеленеді?",
+          "answers": [
+            "Екеуін де бір ауыл тұрғыны бір күнде жазған",
+            "Хат індетке қарсы топ құру жөніндегі есеп, баяндама мұражайдың ашылуы туралы",
+            "Екі құжат та Түрксібті пайдалануға беру туралы",
+            "Хат ауыл тұрғынының жергілікті жағдай туралы хабарын, баяндама Ақтөбе облысындағы көмек шараларын береді"
+          ],
+          "correctIndex": 3,
+          "explanation": "Архивте Дүйсенбиновтың Калининге өз ауылының ахуалын жазған хаты және Ақтөбе облысында атқарылған көмек туралы Рысқұловқа жолданған бөлек баяндама сақталған.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "ҚР Президенті Архиві · «Ашаршылық ақиқаты архив құжаттарында»",
+            "url": "https://archive.president.kz/virtual/asharshyly-a-i-aty-arkhiv-zhattarynda/"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Жеке куәлік пен әкімшілік есеп",
+          "learningObjective": "Бір жылдағы екі құжаттың авторын, адресатын және мәселесін ажырату",
+          "officialSection": "Қазақстан ХХ ғасырдың бірінші жартысында",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Архивте Дүйсенбиновтың Калининге өз ауылының ахуалын жазған хаты және Ақтөбе облысында атқарылған көмек туралы Рысқұловқа жолданған бөлек баяндама сақталған."
+          }
+        },
+        {
+          "id": "kazakhstan-history-v10-15",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v10-collectivization-records",
+          "difficulty": "medium",
+          "prompt": "1933 жылғы 13 қаңтардағы Қызыл Крест және Қызыл Жарты ай ұйымдары есебі қандай шараларды құжаттайды?",
+          "answers": [
+            "Айнабұлақта теміржол бағыттарын түйістіруді",
+            "Семейде теміржол құрылысын бастау туралы шешімді",
+            "Ақтөбе облысында індетке қарсы топтар мен тамақтандыру орындарын ашуды",
+            "Мемлекеттік мұражайда көрме ашуды"
+          ],
+          "correctIndex": 2,
+          "explanation": "Рысқұловқа жолданған баяндама Ақтөбе өңіріндегі індетке қарсы және тамақтандыру шараларын сипаттайды.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "ҚР Президенті Архиві · «Ашаршылық ақиқаты архив құжаттарында»",
+            "url": "https://archive.president.kz/virtual/asharshyly-a-i-aty-arkhiv-zhattarynda/"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Құжат пен мәселе",
+          "learningObjective": "Құжат пен мәселе бойынша тарихи дерек пен оның дәлелдейтін тұжырымын байланыстыру",
+          "officialSection": "Қазақстан ХХ ғасырдың бірінші жартысында",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Рысқұловқа жолданған баяндама Ақтөбе өңіріндегі індетке қарсы және тамақтандыру шараларын сипаттайды."
+          }
+        },
+        {
+          "id": "kazakhstan-history-v10-18",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v10-collectivization-records",
+          "difficulty": "hard",
+          "prompt": "1932 жылғы хат жергілікті ашаршылықты сипаттайды. 1936 жылы жасалған кестеде республика халқының бірнеше жылдағы саны берілген. Екеуін қатар қолдану қандай мүмкіндік береді?",
+          "answers": [
+            "Бір хаттан бүкіл республикадағы нақты өлім санын есептеуге",
+            "Халық кестесінен әр ауыл тұрғынының жеке тағдырын білуге",
+            "Хаттың жарияланған күніне қарап барлық аудандағы дағдарыстың аяқталғанын анықтауға",
+            "Жергілікті куәлікті кеңірек демографиялық өзгеріспен салыстыруға"
+          ],
+          "correctIndex": 3,
+          "explanation": "Хат белгілі бір жердегі жағдайды, кесте республика көлеміндегі өзгерісті көрсетеді. Кестедегі жалпы өзгеріс өлім, көші-қон және басқа үрдістерді жеке-жеке есептемейді.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "ҚР Президенті Архиві · «Ашаршылық ақиқаты архив құжаттарында»",
+            "url": "https://archive.president.kz/virtual/asharshyly-a-i-aty-arkhiv-zhattarynda/"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Тарихи деректің шегі",
+          "learningObjective": "Тарихи деректің шегі бойынша тарихи дерек пен оның дәлелдейтін тұжырымын байланыстыру",
+          "officialSection": "Қазақстан ХХ ғасырдың бірінші жартысында",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Хат белгілі бір жердегі жағдайды, кесте республика көлеміндегі өзгерісті көрсетеді. Кестедегі жалпы өзгеріс өлім, көші-қон және басқа үрдістерді жеке-жеке есептемейді."
+          }
+        },
+        {
+          "id": "kazakhstan-history-v10-19",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v10-collectivization-records",
+          "difficulty": "hard",
+          "prompt": "1932 жылғы «Бесеудің хаты» және 1933 жылғы қаңтардағы Ақтөбе жөніндегі есеп әртүрлі қандай дерек береді?",
+          "answers": [
+            "Бірі Айнабұлақтағы салтанатты, екіншісі Семейдегі теміржол құрылысын сипаттайды",
+            "Бірі дағдарыс жайында хат авторларының бағасын, екіншісі өңірде атқарылған көмек шараларын көрсетеді",
+            "Екеуі де бір облыстағы бірдей шараның бір уақытта жасалғанын дәлелдейді",
+            "Екеуі де бүкіл республикадағы өлімнің дәл санын береді"
+          ],
+          "correctIndex": 1,
+          "explanation": "Хат азық-түлік жетіспеуі мен шаруашылықтағы қиындықтарды талқылайды. Есеп белгілі облыстағы тамақтандыру мен індетке қарсы шараларды тіркейді.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "ҚР Президенті Архиві · «Ашаршылық ақиқаты архив құжаттарында»",
+            "url": "https://archive.president.kz/virtual/asharshyly-a-i-aty-arkhiv-zhattarynda/"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Дереккөздерді қатар оқу",
+          "learningObjective": "Дереккөздерді қатар оқу бойынша тарихи дерек пен оның дәлелдейтін тұжырымын байланыстыру",
+          "officialSection": "Қазақстан ХХ ғасырдың бірінші жартысында",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Хат азық-түлік жетіспеуі мен шаруашылықтағы қиындықтарды талқылайды. Есеп белгілі облыстағы тамақтандыру мен індетке қарсы шараларды тіркейді."
+          }
+        },
+        {
+          "id": "kazakhstan-history-v10-20",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v10-collectivization-records",
+          "difficulty": "hard",
+          "prompt": "Архивте 1932 жылғы 17 наурызда Оңтүстік Қазақстаннан көшкен шаруашылықтар туралы директива бар. Бұл деректен қандай тұжырымды тікелей жасауға болады?",
+          "answers": [
+            "Көшкен шаруашылықтардың барлығы бірдей бағытпен жүрген",
+            "Өңірдегі көші-қонның барлық себептері толық тіркелген",
+            "Көшіп кеткен шаруашылықтар мәселесі өлкелік комитеттің ресми құжатына енген",
+            "Көшкендердің бәрі сол жылы туған ауылына қайтқан"
+          ],
+          "correctIndex": 2,
+          "explanation": "Құжаттың атауы көші-қон мәселесінің әкімшілік деңгейде қаралғанын растайды. Ол барлық көштің бағытын не кейінгі нәтижесін өздігінен дәлелдемейді.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "ҚР Президенті Архиві · «Ашаршылық ақиқаты архив құжаттарында»",
+            "url": "https://archive.president.kz/virtual/asharshyly-a-i-aty-arkhiv-zhattarynda/"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Құжаттық қорытынды",
+          "learningObjective": "Құжаттық қорытынды бойынша тарихи дерек пен оның дәлелдейтін тұжырымын байланыстыру",
+          "officialSection": "Қазақстан ХХ ғасырдың бірінші жартысында",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Құжаттың атауы көші-қон мәселесінің әкімшілік деңгейде қаралғанын растайды. Ол барлық көштің бағытын не кейінгі нәтижесін өздігінен дәлелдемейді."
+          }
+        }
+      ]
     }
   ]
 }
