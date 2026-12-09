@@ -6881,6 +6881,764 @@
           "officialSection": "Іс жүргізу құқығының негіздері"
         }
       ]
+    },
+    {
+      "id": "law-v10-constitutional-foundations",
+      "title": "Конституциялық құрылыс және мемлекет",
+      "questions": [
+        {
+          "id": "law-v10-01",
+          "subjectId": "law",
+          "topicId": "law-v10-constitutional-foundations",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстан Республикасының Конституциясында елорда деп қай қала белгіленген?",
+          "answers": [
+            "Алматы",
+            "Шымкент",
+            "Астана",
+            "Қарағанды"
+          ],
+          "correctIndex": 2,
+          "explanation": "Конституцияның 2-бабында Қазақстанның елордасы Астана қаласы деп көрсетілген.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Конституцияның 2-бабында Қазақстанның елордасы Астана қаласы деп көрсетілген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Елорда мәртебесі",
+          "learningObjective": "Конституциялық нормадан Қазақстан Республикасының елордасын анықтау.",
+          "officialSection": "Мемлекет және құқық"
+        },
+        {
+          "id": "law-v10-02",
+          "subjectId": "law",
+          "topicId": "law-v10-constitutional-foundations",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстан Республикасының ұлттық ақша бірлігі қандай?",
+          "answers": [
+            "Теңге",
+            "Рубль",
+            "Сом",
+            "Манат"
+          ],
+          "correctIndex": 0,
+          "explanation": "Конституцияның 2-бабында ұлттық ақша бірлігі теңге деп бекітілген.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Конституцияның 2-бабында ұлттық ақша бірлігі теңге деп бекітілген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Ұлттық валюта",
+          "learningObjective": "Конституциялық мәтіндегі ақша бірлігін тану.",
+          "officialSection": "Мемлекет және құқық"
+        },
+        {
+          "id": "law-v10-03",
+          "subjectId": "law",
+          "topicId": "law-v10-constitutional-foundations",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстан Республикасының басқару үлгісі Конституцияда қалай белгіленген?",
+          "answers": [
+            "Парламенттік монархия",
+            "Федеративтік республика",
+            "Конституциялық монархия",
+            "Президенттік республика"
+          ],
+          "correctIndex": 3,
+          "explanation": "Конституцияның 2-бабы Қазақстанды президенттік республика ретінде анықтайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Конституцияның 2-бабы Қазақстанды президенттік республика ретінде анықтайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Мемлекеттік басқару үлгісі",
+          "learningObjective": "Мемлекеттік құрылым мен басқару үлгісін ажыратып, соңғысын анықтау.",
+          "officialSection": "Мемлекет және құқық"
+        },
+        {
+          "id": "law-v10-04",
+          "subjectId": "law",
+          "topicId": "law-v10-constitutional-foundations",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстанның әкімшілік-аумақтық құрылысы қандай актіде айқындалады?",
+          "answers": [
+            "Үкімет қаулысында ғана",
+            "Конституциялық заңда",
+            "Жергілікті мәслихат шешімінде ғана",
+            "Халықаралық шартта"
+          ],
+          "correctIndex": 1,
+          "explanation": "2-бапта әкімшілік-аумақтық құрылысты конституциялық заң айқындайтыны жазылған.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "2-бапта әкімшілік-аумақтық құрылысты конституциялық заң айқындайтыны жазылған."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Әкімшілік-аумақтық құрылыс",
+          "learningObjective": "Мемлекеттің аумақтық құрылысын белгілейтін құқықтық акт түрін анықтау.",
+          "officialSection": "Мемлекет және құқық"
+        },
+        {
+          "id": "law-v10-05",
+          "subjectId": "law",
+          "topicId": "law-v10-constitutional-foundations",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Конституция бойынша Қазақстанда қандай саяси қағида танылады?",
+          "answers": [
+            "Мемлекеттік бір ғана идеология",
+            "Саяси партияларға толық тыйым салу",
+            "Қоғамдық бірлестіктердің заң алдында әртүрлі болуы",
+            "Идеологиялық және саяси әралуандық"
+          ],
+          "correctIndex": 3,
+          "explanation": "6-бапта идеологиялық және саяси әралуандық танылатыны, қоғамдық бірлестіктердің заң алдында тең екені көрсетілген.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "6-бапта идеологиялық және саяси әралуандық танылатыны, қоғамдық бірлестіктердің заң алдында тең екені көрсетілген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Идеологиялық және саяси әралуандық",
+          "learningObjective": "Қоғамдық-саяси өмірдің конституциялық қағидасын тану.",
+          "officialSection": "Мемлекет және құқық"
+        },
+        {
+          "id": "law-v10-06",
+          "subjectId": "law",
+          "topicId": "law-v10-constitutional-foundations",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Конституция дін мен мемлекеттің арақатынасын қалай белгілейді?",
+          "answers": [
+            "Дін мемлекеттік басқарудың міндетті бөлігі",
+            "Мемлекет бір дінді міндетті деп белгілейді",
+            "Дін мемлекеттен бөлек",
+            "Діни ұйымдар заңға бағынбайды"
+          ],
+          "correctIndex": 2,
+          "explanation": "7-баптың бірінші тармағы діннің мемлекеттен бөлек екенін бекітеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "7-баптың бірінші тармағы діннің мемлекеттен бөлек екенін бекітеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Зайырлылық қағидасы",
+          "learningObjective": "Дін мен мемлекеттің конституциялық арақатынасын анықтау.",
+          "officialSection": "Жария құқық"
+        },
+        {
+          "id": "law-v10-07",
+          "subjectId": "law",
+          "topicId": "law-v10-constitutional-foundations",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстандағы жер, су, өсімдіктер мен жануарлар дүниесі және өзге табиғи ресурстар Конституцияда кімге тиесілі деп көрсетілген?",
+          "answers": [
+            "Тек жергілікті әкімдікке",
+            "Халыққа",
+            "Тек жеке меншік иелеріне",
+            "Шетелдік инвесторларға"
+          ],
+          "correctIndex": 1,
+          "explanation": "8-бап табиғи ресурстарды халыққа тиесілі деп бекітеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "8-бап табиғи ресурстарды халыққа тиесілі деп бекітеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Табиғи ресурстарға меншік",
+          "learningObjective": "Табиғи ресурстардың конституциялық меншік иесін анықтау.",
+          "officialSection": "Жеке құқық"
+        },
+        {
+          "id": "law-v10-08",
+          "subjectId": "law",
+          "topicId": "law-v10-constitutional-foundations",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Конституция бойынша мемлекеттік органның ішінде саяси партия ұйымын құруға бола ма?",
+          "answers": [
+            "Жоқ, оған жол берілмейді",
+            "Иә, міндетті түрде құрылады",
+            "Тек халықаралық ұйым рұқсат етсе болады",
+            "Оны тек жергілікті тұрғындар құра алады"
+          ],
+          "correctIndex": 0,
+          "explanation": "Конституцияның 6-бабы мемлекеттік органда саяси партия ұйымын құруға жол бермейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Конституцияның 6-бабы мемлекеттік органда саяси партия ұйымын құруға жол бермейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Мемлекеттік органдар мен саяси партиялар",
+          "learningObjective": "Мемлекеттік органда партия ұйымын құруға қатысты конституциялық шектеуді анықтау.",
+          "officialSection": "Жария құқық"
+        }
+      ]
+    },
+    {
+      "id": "law-v10-rights-and-institutions",
+      "title": "Құқықтар және халықаралық қатынастар",
+      "questions": [
+        {
+          "id": "law-v10-09",
+          "subjectId": "law",
+          "topicId": "law-v10-rights-and-institutions",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстан азаматын шет мемлекетке беру мәселесінде Конституция қандай жалпы ереже белгілейді?",
+          "answers": [
+            "Азамат кез келген өтініш бойынша беріледі",
+            "Халықаралық шартта өзгеше көзделмесе, азамат шет мемлекетке берілмейді",
+            "Азаматты тек жергілікті әкімдік шетелге береді",
+            "Азаматтыққа қарамастан, беру әрдайым міндетті"
+          ],
+          "correctIndex": 1,
+          "explanation": "14-бап азаматты шет мемлекетке бермеудің жалпы қағидасын бекітіп, халықаралық шарттағы өзгеше ережені ескереді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "14-бап азаматты шет мемлекетке бермеудің жалпы қағидасын бекітіп, халықаралық шарттағы өзгеше ережені ескереді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Азаматты шет мемлекетке беру",
+          "learningObjective": "Экстрадицияға қатысты конституциялық қағиданы халықаралық шарт ерекшелігімен бірге түсіндіру.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v10-10",
+          "subjectId": "law",
+          "topicId": "law-v10-rights-and-institutions",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстан Республикасы өз азаматтарын ел аумағынан тыс жерде қорғауды қалай қамтамасыз етеді?",
+          "answers": [
+            "Қорғау міндеті жоқ",
+            "Тек азамат өтініш жасаса ғана шетелде өкілдік ашады",
+            "Азаматтықты автоматты түрде тоқтатады",
+            "Заңға сәйкес қорғауға кепілдік береді"
+          ],
+          "correctIndex": 3,
+          "explanation": "14-бап Қазақстан Республикасының азаматтарын шетелде заңға сәйкес қорғауға кепілдік беретінін белгілейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "14-бап Қазақстан Республикасының азаматтарын шетелде заңға сәйкес қорғауға кепілдік беретінін белгілейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Шетелдегі азаматтарды қорғау",
+          "learningObjective": "Шетелде жүрген азаматқа қатысты мемлекеттің конституциялық міндетін анықтау.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v10-11",
+          "subjectId": "law",
+          "topicId": "law-v10-rights-and-institutions",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Конституцияның 3-бабында мемлекеттің стратегиялық бағыты ретінде қай салалар тобы аталған?",
+          "answers": [
+            "Тек шикізат экспортын арттыру",
+            "Бір ғана қаланың өнеркәсібін дамыту",
+            "Адам капиталын, білімді, ғылымды және инновацияны дамыту",
+            "Тек сыртқы сауданы шектеу"
+          ],
+          "correctIndex": 2,
+          "explanation": "3-бап адам капиталын, білімді, ғылымды және инновацияны дамытуды мемлекеттік қызметтің стратегиялық бағыты деп таниды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "3-бап адам капиталын, білімді, ғылымды және инновацияны дамытуды мемлекеттік қызметтің стратегиялық бағыты деп таниды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Адам капиталы және білім",
+          "learningObjective": "Мемлекеттік стратегиялық бағыттарды конституциялық мәтіннен жинақтау.",
+          "officialSection": "Мемлекет және құқық"
+        },
+        {
+          "id": "law-v10-12",
+          "subjectId": "law",
+          "topicId": "law-v10-rights-and-institutions",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Конституцияның 6-бабына сай саяси партия мен кәсіптік одақты кімдердің қаржыландыруына жол берілмейді?",
+          "answers": [
+            "Шетелдік заңды тұлғалардың, шетел азаматтары мен азаматтығы жоқ адамдардың, шетелдік қатысуы бар ұйымдардың, шет мемлекеттер мен халықаралық ұйымдардың",
+            "Тек Қазақстан азаматтарының",
+            "Қазақстандағы жеке кәсіпкерлердің",
+            "Қазақстанның мемлекеттік органдарының"
+          ],
+          "correctIndex": 0,
+          "explanation": "Конституцияның 6-бабы шетелдік заңды тұлғалардың, шетел азаматтары мен азаматтығы жоқ адамдардың, шетелдік қатысуы бар заңды тұлғалардың, шет мемлекеттер мен халықаралық ұйымдардың саяси партиялар мен кәсіптік одақтарды қаржыландыруына жол бермейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Конституцияның 6-бабы шетелдік заңды тұлғалардың, шетел азаматтары мен азаматтығы жоқ адамдардың, шетелдік қатысуы бар заңды тұлғалардың, шет мемлекеттер мен халықаралық ұйымдардың саяси партиялар мен кәсіптік одақтарды қаржыландыруына жол бермейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Қоғамдық ұйымдарды қаржыландыру",
+          "learningObjective": "Саяси партиялар мен кәсіптік одақтарға қатысты тыйым салынған қаржы көздерін белгілеу.",
+          "officialSection": "Жария құқық"
+        },
+        {
+          "id": "law-v10-13",
+          "subjectId": "law",
+          "topicId": "law-v10-rights-and-institutions",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Коммерциялық емес ұйым шетелдік көзден қаражат немесе актив алса, Конституция қандай ақпаратқа қатысты ашықтықты талап етеді?",
+          "answers": [
+            "Тек ұйым мүшелерінің жеке деректерін жариялауды",
+            "Барлық халықаралық шарттарды тоқтатуды",
+            "Ұйымды мемлекеттік органға айналдыруды",
+            "Ақша қаражатының қозғалысы мен активтері туралы ақпаратты заңға сай қолжетімді етуді"
+          ],
+          "correctIndex": 3,
+          "explanation": "6-бапта мұндай ақша қозғалысы мен активтер туралы ақпарат заңға сәйкес ашық әрі қолжетімді болуы тиіс деп көрсетілген.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "6-бапта мұндай ақша қозғалысы мен активтер туралы ақпарат заңға сәйкес ашық әрі қолжетімді болуы тиіс деп көрсетілген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Коммерциялық емес ұйымның ашықтығы",
+          "learningObjective": "Шетелдік көздерден алынған қаражат туралы ашықтық талабын түсіндіру.",
+          "officialSection": "Жария құқық"
+        },
+        {
+          "id": "law-v10-14",
+          "subjectId": "law",
+          "topicId": "law-v10-rights-and-institutions",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстан Республикасының азаматтығы, оны беру негізіне қарамастан, Конституцияда қалай сипатталған?",
+          "answers": [
+            "Аймақтарға қарай әртүрлі",
+            "Біртұтас және тең",
+            "Тек туған жеріне байланысты",
+            "Уақытша мәртебе"
+          ],
+          "correctIndex": 1,
+          "explanation": "Конституцияның 13-бабы бойынша Қазақстан Республикасының азаматтығы берілу негізіне қарамастан біртұтас және тең.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Конституцияның 13-бабы бойынша Қазақстан Республикасының азаматтығы берілу негізіне қарамастан біртұтас және тең."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Азаматтықтың біртұтастығы мен теңдігі",
+          "learningObjective": "Азаматтықтың құқықтық сипатын берілу негізімен шатастырмай анықтау.",
+          "officialSection": "Жария құқық"
+        },
+        {
+          "id": "law-v10-15",
+          "subjectId": "law",
+          "topicId": "law-v10-rights-and-institutions",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Конституцияда Қазақстанның сыртқы саясаты халықаралық дауды шешудің қай тәсіліне бағдарланған?",
+          "answers": [
+            "Дауды бейбіт жолмен шешуге және өзге мемлекеттердің ішкі ісіне араласпауға",
+            "Қарулы күш қолдануға",
+            "Басқа мемлекеттің заңдарын біржақты қолдануға",
+            "Дипломатиялық қатынасты міндетті түрде үзуге"
+          ],
+          "correctIndex": 0,
+          "explanation": "10-бап бейбітшілік пен ынтымақтастықты, ішкі іске араласпауды және халықаралық дауды бейбіт шешуді көздейтін сыртқы саясатты сипаттайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "10-бап бейбітшілік пен ынтымақтастықты, ішкі іске араласпауды және халықаралық дауды бейбіт шешуді көздейтін сыртқы саясатты сипаттайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Бейбіт сыртқы саясат",
+          "learningObjective": "Сыртқы саясат қағидаларын халықаралық дауды шешу тұрғысынан тану.",
+          "officialSection": "Халықаралық құқық"
+        },
+        {
+          "id": "law-v10-16",
+          "subjectId": "law",
+          "topicId": "law-v10-rights-and-institutions",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстанның кәмелетке толған азаматы басқа мемлекеттің азаматтығын алған жағдайда, Конституцияда қандай салдар көзделген?",
+          "answers": [
+            "Қазақстан мен басқа елдің қос азаматтығы автоматты танылады",
+            "Мәселе тек жергілікті әкімнің шешімімен анықталады",
+            "Қазақстан азаматтығын тоқтатуға негіз болады және қос азаматтыққа жол берілмейді",
+            "Қазақстан азаматтығы өзгеріссіз қалып, өзге азаматтық есепке алынбайды"
+          ],
+          "correctIndex": 2,
+          "explanation": "Конституцияның 13-бабы бойынша Қазақстан азаматының өзге ел азаматтығы болуы Қазақстан азаматтығын тоқтатуға негіз болады; қос немесе көп азаматтыққа жол берілмейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Конституцияның 13-бабы бойынша Қазақстан азаматының өзге ел азаматтығы болуы Қазақстан азаматтығын тоқтатуға негіз болады; қос немесе көп азаматтыққа жол берілмейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Бір азаматтық қағидасы",
+          "learningObjective": "Өзге ел азаматтығын алудың конституциялық салдарын құқықтық жағдайға қолдану.",
+          "officialSection": "Жария құқық"
+        }
+      ]
+    },
+    {
+      "id": "law-v10-constitutional-cases",
+      "title": "Конституциялық нормаларды жағдайға қолдану",
+      "questions": [
+        {
+          "id": "law-v10-17",
+          "subjectId": "law",
+          "topicId": "law-v10-constitutional-cases",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Конституциялық заңға сүйенген жаңа арнаулы режим қаржы саласын немесе «қарқынды дамитын қала» мәртебесін қамтымақ. Конституция бойынша мұндай режим қандай мүмкіндікке ие болуы мүмкін?",
+          "answers": [
+            "Мемлекеттік басқару мен сот жүйесінің жұмыс істеу ерекшеліктерін белгілеуге",
+            "Тек мемлекеттік әнұран мәтінін өзгертуге",
+            "Конституцияның бүкіл елде қолданылуын тоқтатуға",
+            "Азаматтардың негізгі құқықтарын жоюға"
+          ],
+          "correctIndex": 0,
+          "explanation": "5-баптың 6-тармағы мұндай арнайы режимді конституциялық заңдармен белгілеуге және оның мемлекеттік басқару мен сот жүйесінің жұмысындағы ерекшеліктерді көздеуіне мүмкіндік береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "5-баптың 6-тармағы мұндай арнайы режимді конституциялық заңдармен белгілеуге және оның мемлекеттік басқару мен сот жүйесінің жұмысындағы ерекшеліктерді көздеуіне мүмкіндік береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Арнаулы құқықтық режим",
+          "learningObjective": "Арнаулы режимнің заңдық негізі мен қамтуы мүмкін салаларын жағдайға қолданып анықтау.",
+          "officialSection": "Құқық бойынша контекстік тапсырмалар"
+        },
+        {
+          "id": "law-v10-18",
+          "subjectId": "law",
+          "topicId": "law-v10-constitutional-cases",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстанда жүрген азаматтығы жоқ адам азаматтарға берілген құқыққа сүйенгісі келеді. Конституция бойынша ол мұндай құқықты қай жағдайда пайдалана алады?",
+          "answers": [
+            "Ешбір жағдайда пайдалана алмайды",
+            "Тек әкімнің ауызша рұқсатымен",
+            "Тек Қазақстан азаматтығын алғаннан кейін",
+            "Конституцияда, заңдарда немесе халықаралық шарттарда көзделген жағдайда"
+          ],
+          "correctIndex": 3,
+          "explanation": "15-бапта шетел азаматтары мен азаматтығы жоқ адамдардың азаматтарға белгіленген құқықтар мен бостандықтарды Конституцияда, заңдарда және халықаралық шарттарда көзделген жағдайда пайдалана алатыны жазылған.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "15-бапта шетел азаматтары мен азаматтығы жоқ адамдардың азаматтарға белгіленген құқықтар мен бостандықтарды Конституцияда, заңдарда және халықаралық шарттарда көзделген жағдайда пайдалана алатыны жазылған."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Шетелдіктер мен азаматтығы жоқ адамдардың құқықтары",
+          "learningObjective": "Азамат емес адамның конституциялық құқықтарға қол жеткізу шартын заң нормасына қолданып түсіндіру.",
+          "officialSection": "Құқық бойынша контекстік тапсырмалар"
+        },
+        {
+          "id": "law-v10-19",
+          "subjectId": "law",
+          "topicId": "law-v10-constitutional-cases",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Мемлекеттік орган қызметкерінің заңсыз әрекеті адамға зиян келтірді. Конституцияда кімнен зиянды өтетуді талап ету құқығы қарастырылған?",
+          "answers": [
+            "Тек қызметкердің әріптестерінен",
+            "Мемлекеттен",
+            "Тек халықаралық ұйымнан",
+            "Зиянды өтеу құқығы жоқ"
+          ],
+          "correctIndex": 1,
+          "explanation": "15-бап әр адамға мемлекеттік органның немесе оның лауазымды адамының заңсыз әрекетінен келген зиянды мемлекеттен өтетіп алуға құқық береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "15-бап әр адамға мемлекеттік органның немесе оның лауазымды адамының заңсыз әрекетінен келген зиянды мемлекеттен өтетіп алуға құқық береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Мемлекеттік органның заңсыз әрекетінен келген зиян",
+          "learningObjective": "Конституциялық жауаптылық нормасын нақты жағдайға қолданып, талап қойылатын субъектіні анықтау.",
+          "officialSection": "Іс жүргізу құқығының негіздері"
+        },
+        {
+          "id": "law-v10-20",
+          "subjectId": "law",
+          "topicId": "law-v10-constitutional-cases",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Конституциялық өзгеріс жобасы Қазақстанның президенттік басқару үлгісін басқа үлгіге ауыстыруды ұсынды. 2-баптағы қай ереже бұл ұсынысқа тікелей қатысты?",
+          "answers": [
+            "Әкімшілік-аумақтық құрылыс тек Үкімет қаулысымен өзгертіледі",
+            "Ұлттық валюта халықаралық ұйыммен бекітіледі",
+            "Басқару үлгісі Конституцияда өзгермейтін сипаттардың бірі ретінде аталған",
+            "Елорда мәртебесі облыс мәслихатымен анықталады"
+          ],
+          "correctIndex": 2,
+          "explanation": "2-бап Егемендікпен, Тәуелсіздікпен, унитарлықпен және аумақтық тұтастықпен бірге басқару үлгісінің өзгермейтінін белгілейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ақорда, Қазақстан Республикасының Конституциясы",
+            "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "2-бап Егемендікпен, Тәуелсіздікпен, унитарлықпен және аумақтық тұтастықпен бірге басқару үлгісінің өзгермейтінін белгілейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Басқару үлгісінің өзгермейтіндігі",
+          "learningObjective": "Конституциялық норманы басқару үлгісін өзгерту жөніндегі ұсынысқа қолдану.",
+          "officialSection": "Құқық бойынша контекстік тапсырмалар"
+        }
+      ]
     }
   ]
 }
