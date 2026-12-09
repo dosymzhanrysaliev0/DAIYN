@@ -6827,6 +6827,758 @@
           "officialSection": "Компьютерлік жүйелер"
         }
       ]
+    },
+    {
+      "id": "v10-number-bases",
+      "title": "Санау жүйелеріндегі амалдар",
+      "questions": [
+        {
+          "id": "informatics-v10-01",
+          "subjectId": "informatics",
+          "topicId": "v10-number-bases",
+          "difficulty": "easy",
+          "prompt": "101000₂ санындағы сол жақтағы 1 цифрының салмағы қандай?",
+          "answers": [
+            "8",
+            "16",
+            "32",
+            "64"
+          ],
+          "correctIndex": 2,
+          "explanation": "Сол жақ разряд 2⁵, яғни 32.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Contemporary Mathematics · 4.3 Converting with Base Systems",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/4-3-converting-with-base-systems"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Екілік разряд",
+          "learningObjective": "Екілік разряд бойынша ережені қолданып, нәтижені тексеру",
+          "officialSection": "Ақпараттық процестер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Сол жақ разряд 2⁵, яғни 32."
+          }
+        },
+        {
+          "id": "informatics-v10-02",
+          "subjectId": "informatics",
+          "topicId": "v10-number-bases",
+          "difficulty": "easy",
+          "prompt": "Он алтылық жүйеде E цифры ондық қандай мәнге тең?",
+          "answers": [
+            "12",
+            "14",
+            "15",
+            "16"
+          ],
+          "correctIndex": 1,
+          "explanation": "A-дан бастап мәндер 10, 11, 12, 13, 14, 15 болып өседі.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Contemporary Mathematics · 4.3 Converting with Base Systems",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/4-3-converting-with-base-systems"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Он алтылық цифр",
+          "learningObjective": "Он алтылық цифр бойынша ережені қолданып, нәтижені тексеру",
+          "officialSection": "Ақпараттық процестер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "A-дан бастап мәндер 10, 11, 12, 13, 14, 15 болып өседі."
+          }
+        },
+        {
+          "id": "informatics-v10-03",
+          "subjectId": "informatics",
+          "topicId": "v10-number-bases",
+          "difficulty": "easy",
+          "prompt": "Қай жазылым сегіздік санау жүйесінде жарамсыз?",
+          "answers": [
+            "615₈",
+            "407₈",
+            "263₈",
+            "719₈"
+          ],
+          "correctIndex": 3,
+          "explanation": "Сегіздік жүйеде 0–7 цифрлары қолданылады. 9 бұл жүйеге кірмейді.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Contemporary Mathematics · 4.3 Converting with Base Systems",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/4-3-converting-with-base-systems"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Жарамды цифрлар",
+          "learningObjective": "Жарамды цифрлар бойынша ережені қолданып, нәтижені тексеру",
+          "officialSection": "Ақпараттық процестер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Сегіздік жүйеде 0–7 цифрлары қолданылады. 9 бұл жүйеге кірмейді."
+          }
+        },
+        {
+          "id": "informatics-v10-04",
+          "subjectId": "informatics",
+          "topicId": "v10-number-bases",
+          "difficulty": "easy",
+          "prompt": "56₈ санын ондық санау жүйесіне ауыстыр.",
+          "answers": [
+            "46",
+            "41",
+            "54",
+            "56"
+          ],
+          "correctIndex": 0,
+          "explanation": "5 × 8 + 6 = 46.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Contemporary Mathematics · 4.3 Converting with Base Systems",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/4-3-converting-with-base-systems"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Сегіздік санның мәні",
+          "learningObjective": "Сегіздік санның мәні бойынша ережені қолданып, нәтижені тексеру",
+          "officialSection": "Ақпараттық процестер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "5 × 8 + 6 = 46."
+          }
+        },
+        {
+          "id": "informatics-v10-05",
+          "subjectId": "informatics",
+          "topicId": "v10-number-bases",
+          "difficulty": "easy",
+          "prompt": "0011 1100 екілік бит тізбегі он алтылық жүйеде қалай жазылады?",
+          "answers": [
+            "3C₁₆",
+            "3A₁₆",
+            "C3₁₆",
+            "1C₁₆"
+          ],
+          "correctIndex": 0,
+          "explanation": "Төрт биттен топтаймыз. 0011 тобы 3, 1100 тобы C.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Contemporary Mathematics · 4.3 Converting with Base Systems",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/4-3-converting-with-base-systems"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Екілік және он алтылық жүйе",
+          "learningObjective": "Екілік және он алтылық жүйе бойынша ережені қолданып, нәтижені тексеру",
+          "officialSection": "Ақпараттық процестер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Төрт биттен топтаймыз. 0011 тобы 3, 1100 тобы C."
+          }
+        },
+        {
+          "id": "informatics-v10-06",
+          "subjectId": "informatics",
+          "topicId": "v10-number-bases",
+          "difficulty": "easy",
+          "prompt": "22 ондық санының екілік жазылымы қандай?",
+          "answers": [
+            "11010₂",
+            "10101₂",
+            "10110₂",
+            "10010₂"
+          ],
+          "correctIndex": 2,
+          "explanation": "22 = 16 + 4 + 2, сондықтан сәйкес разрядтар 1 болады.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Contemporary Mathematics · 4.3 Converting with Base Systems",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/4-3-converting-with-base-systems"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Ондықтан екілікке көшу",
+          "learningObjective": "Ондықтан екілікке көшу бойынша ережені қолданып, нәтижені тексеру",
+          "officialSection": "Ақпараттық процестер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "22 = 16 + 4 + 2, сондықтан сәйкес разрядтар 1 болады."
+          }
+        },
+        {
+          "id": "informatics-v10-11",
+          "subjectId": "informatics",
+          "topicId": "v10-number-bases",
+          "difficulty": "medium",
+          "prompt": "10111₂ + 1101₂ қосындысын екілік жүйеде жаз.",
+          "answers": [
+            "100010₂",
+            "100100₂",
+            "101000₂",
+            "11100₂"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ондық жүйеде 23 + 13 = 36. 36 = 32 + 4, сондықтан нәтиже 100100₂.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Contemporary Mathematics · 4.4 Addition and Subtraction in Base Systems",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/4-4-addition-and-subtraction-in-base-systems"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Екілік қосу",
+          "learningObjective": "Екілік қосу бойынша ережені қолданып, нәтижені тексеру",
+          "officialSection": "Ақпараттық процестер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ондық жүйеде 23 + 13 = 36. 36 = 32 + 4, сондықтан нәтиже 100100₂."
+          }
+        },
+        {
+          "id": "informatics-v10-12",
+          "subjectId": "informatics",
+          "topicId": "v10-number-bases",
+          "difficulty": "medium",
+          "prompt": "73₈ − 26₈ айырмасы сегіздік жүйеде қандай?",
+          "answers": [
+            "47₈",
+            "55₈",
+            "35₈",
+            "45₈"
+          ],
+          "correctIndex": 3,
+          "explanation": "73₈ = 59, 26₈ = 22. Айырмасы 37, ал 37 = 4 × 8 + 5.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Contemporary Mathematics · 4.4 Addition and Subtraction in Base Systems",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/4-4-addition-and-subtraction-in-base-systems"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Сегіздік азайту",
+          "learningObjective": "Сегіздік азайту бойынша ережені қолданып, нәтижені тексеру",
+          "officialSection": "Ақпараттық процестер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "73₈ = 59, 26₈ = 22. Айырмасы 37, ал 37 = 4 × 8 + 5."
+          }
+        },
+        {
+          "id": "informatics-v10-13",
+          "subjectId": "informatics",
+          "topicId": "v10-number-bases",
+          "difficulty": "medium",
+          "prompt": "Қай сан қалған үшеуінен үлкен?",
+          "answers": [
+            "2D₁₆",
+            "54₈",
+            "101011₂",
+            "42₁₀"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ондық мәндері тиісінше 45, 44, 43 және 42.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Contemporary Mathematics · 4.3 Converting with Base Systems",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/4-3-converting-with-base-systems"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Әртүрлі негіздерді салыстыру",
+          "learningObjective": "Әртүрлі негіздерді салыстыру бойынша ережені қолданып, нәтижені тексеру",
+          "officialSection": "Ақпараттық процестер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ондық мәндері тиісінше 45, 44, 43 және 42."
+          }
+        },
+        {
+          "id": "informatics-v10-17",
+          "subjectId": "informatics",
+          "topicId": "v10-number-bases",
+          "difficulty": "hard",
+          "prompt": "231ₓ жазылымының ондық мәні 66-ға тең. Цифрлары жарамды болатын x негізін тап.",
+          "answers": [
+            "4",
+            "6",
+            "7",
+            "5"
+          ],
+          "correctIndex": 3,
+          "explanation": "2x² + 3x + 1 = 66. x > 3 болатын бүтін негіздерде сол жақ өседі. x = 5 кезінде 50 + 15 + 1 = 66.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Contemporary Mathematics · 4.3 Converting with Base Systems",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/4-3-converting-with-base-systems"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Белгісіз негіз",
+          "learningObjective": "Белгісіз негіз бойынша ережені қолданып, нәтижені тексеру",
+          "officialSection": "Ақпараттық процестер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "2x² + 3x + 1 = 66. x > 3 болатын бүтін негіздерде сол жақ өседі. x = 5 кезінде 50 + 15 + 1 = 66."
+          }
+        },
+        {
+          "id": "informatics-v10-18",
+          "subjectId": "informatics",
+          "topicId": "v10-number-bases",
+          "difficulty": "hard",
+          "prompt": "101101₂ + 17₈ − 1A₁₆ өрнегінің мәнін он алтылық жүйеде жаз.",
+          "answers": [
+            "18₁₆",
+            "22₁₆",
+            "1C₁₆",
+            "24₁₆"
+          ],
+          "correctIndex": 1,
+          "explanation": "Мүшелер ондық жүйеде 45, 15 және 26. Нәтиже 34 = 2 × 16 + 2.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Contemporary Mathematics · 4.4 Addition and Subtraction in Base Systems",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/4-4-addition-and-subtraction-in-base-systems"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Екілік өрнекті он алтылықта беру",
+          "learningObjective": "Екілік өрнекті он алтылықта беру бойынша ережені қолданып, нәтижені тексеру",
+          "officialSection": "Ақпараттық процестер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Мүшелер ондық жүйеде 45, 15 және 26. Нәтиже 34 = 2 × 16 + 2."
+          }
+        }
+      ]
+    },
+    {
+      "id": "v10-boolean-circuits",
+      "title": "Логикалық қақпалар мен ақиқат кестелері",
+      "questions": [
+        {
+          "id": "informatics-v10-07",
+          "subjectId": "informatics",
+          "topicId": "v10-boolean-circuits",
+          "difficulty": "easy",
+          "prompt": "NOT қақпасының кірісіне 0 түссе, шығысы қандай?",
+          "answers": [
+            "0",
+            "1",
+            "2",
+            "Кіріспен бірдей"
+          ],
+          "correctIndex": 1,
+          "explanation": "NOT екілік мәнді терістейді, сондықтан 0 шығыста 1 болады.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "All About Circuits · Digital Signals and Gates",
+            "url": "https://www.allaboutcircuits.com/textbook/digital/chpt-3/digital-signals-gates/"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Терістеу",
+          "learningObjective": "Терістеу бойынша ережені қолданып, нәтижені тексеру",
+          "officialSection": "Ақпараттық процестер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "NOT екілік мәнді терістейді, сондықтан 0 шығыста 1 болады."
+          }
+        },
+        {
+          "id": "informatics-v10-08",
+          "subjectId": "informatics",
+          "topicId": "v10-boolean-circuits",
+          "difficulty": "easy",
+          "prompt": "Екі кірісті OR қақпасының шығысы қай жұп үшін 0 болады?",
+          "answers": [
+            "(0, 1)",
+            "(1, 0)",
+            "(1, 1)",
+            "(0, 0)"
+          ],
+          "correctIndex": 3,
+          "explanation": "OR кемінде бір кіріс 1 болса, шығыста 1 береді.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "All About Circuits · Electronics Textbook · Logic Gates",
+            "url": "https://www.allaboutcircuits.com/textbook/digital/chpt-3/multiple-input-gates/"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Дизъюнкция",
+          "learningObjective": "Дизъюнкция бойынша ережені қолданып, нәтижені тексеру",
+          "officialSection": "Ақпараттық процестер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "OR кемінде бір кіріс 1 болса, шығыста 1 береді."
+          }
+        },
+        {
+          "id": "informatics-v10-09",
+          "subjectId": "informatics",
+          "topicId": "v10-boolean-circuits",
+          "difficulty": "easy",
+          "prompt": "XOR қақпасына (1, 1) берілді. Шығысы қандай?",
+          "answers": [
+            "1",
+            "2",
+            "0",
+            "Кірістердің ретін білмей анықталмайды"
+          ],
+          "correctIndex": 2,
+          "explanation": "XOR екі кіріс әртүрлі болғанда ғана 1 береді.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "All About Circuits · Electronics Textbook · Logic Gates",
+            "url": "https://www.allaboutcircuits.com/textbook/digital/chpt-3/multiple-input-gates/"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Шығысты анықтау",
+          "learningObjective": "Шығысты анықтау бойынша ережені қолданып, нәтижені тексеру",
+          "officialSection": "Ақпараттық процестер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "XOR екі кіріс әртүрлі болғанда ғана 1 береді."
+          }
+        },
+        {
+          "id": "informatics-v10-10",
+          "subjectId": "informatics",
+          "topicId": "v10-boolean-circuits",
+          "difficulty": "easy",
+          "prompt": "NAND қақпасы қай амалдар тізбегінен тұрады?",
+          "answers": [
+            "Алдымен AND, содан кейін нәтижеге NOT",
+            "Алдымен OR, содан кейін нәтижеге NOT",
+            "Алдымен NOT, содан кейін нәтижеге XOR",
+            "Алдымен XOR, содан кейін нәтижеге NOT"
+          ],
+          "correctIndex": 0,
+          "explanation": "NAND — AND амалының терістелген нәтижесі.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "All About Circuits · Electronics Textbook · Logic Gates",
+            "url": "https://www.allaboutcircuits.com/textbook/digital/chpt-3/multiple-input-gates/"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Терістелген конъюнкция",
+          "learningObjective": "Терістелген конъюнкция бойынша ережені қолданып, нәтижені тексеру",
+          "officialSection": "Ақпараттық процестер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "NAND — AND амалының терістелген нәтижесі."
+          }
+        },
+        {
+          "id": "informatics-v10-14",
+          "subjectId": "informatics",
+          "topicId": "v10-boolean-circuits",
+          "difficulty": "medium",
+          "prompt": "Төрт өзара тәуелсіз екілік кірісі бар схеманың толық ақиқат кестесінде неше жол бар? Баған атаулары саналмайды.",
+          "answers": [
+            "4",
+            "8",
+            "16",
+            "32"
+          ],
+          "correctIndex": 2,
+          "explanation": "Әр кірістің екі күйі бар. Барлық комбинация саны 2⁴ = 16.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "All About Circuits · Digital Signals and Gates",
+            "url": "https://www.allaboutcircuits.com/textbook/digital/chpt-3/digital-signals-gates/"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Ақиқат кестесінің жолдары",
+          "learningObjective": "Ақиқат кестесінің жолдары бойынша ережені қолданып, нәтижені тексеру",
+          "officialSection": "Ақпараттық процестер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Әр кірістің екі күйі бар. Барлық комбинация саны 2⁴ = 16."
+          }
+        },
+        {
+          "id": "informatics-v10-15",
+          "subjectId": "informatics",
+          "topicId": "v10-boolean-circuits",
+          "difficulty": "medium",
+          "prompt": "NOT (A OR B) өрнегіне барлық кірісте тең өрнекті таңда.",
+          "answers": [
+            "(NOT A) OR (NOT B)",
+            "A AND B",
+            "(NOT A) AND B",
+            "(NOT A) AND (NOT B)"
+          ],
+          "correctIndex": 3,
+          "explanation": "Де Морган заңы бойынша OR терістелгенде екі кіріс жеке терістеліп, AND арқылы бірігеді.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Contemporary Mathematics · 2.6 De Morgan’s Laws",
+            "url": "https://openstax.org/books/contemporary-mathematics/pages/2-6-de-morgans-laws"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Де Морган заңы",
+          "learningObjective": "Де Морган заңы бойынша ережені қолданып, нәтижені тексеру",
+          "officialSection": "Ақпараттық процестер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Де Морган заңы бойынша OR терістелгенде екі кіріс жеке терістеліп, AND арқылы бірігеді."
+          }
+        },
+        {
+          "id": "informatics-v10-16",
+          "subjectId": "informatics",
+          "topicId": "v10-boolean-circuits",
+          "difficulty": "medium",
+          "prompt": "A = 0, B = 1, C = 1. Алдымен A OR B, кейін сол нәтиже мен C үшін NAND орындалса, шығыста қандай мән шығады?",
+          "answers": [
+            "1",
+            "0",
+            "2",
+            "C кірісінің мәні жетіспейді"
+          ],
+          "correctIndex": 1,
+          "explanation": "A OR B = 1. NAND(1, 1) = NOT(1 AND 1) = 0.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "All About Circuits · Electronics Textbook · Logic Gates",
+            "url": "https://www.allaboutcircuits.com/textbook/digital/chpt-3/multiple-input-gates/"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Екі қақпаның тізбегі",
+          "learningObjective": "Екі қақпаның тізбегі бойынша ережені қолданып, нәтижені тексеру",
+          "officialSection": "Ақпараттық процестер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "A OR B = 1. NAND(1, 1) = NOT(1 AND 1) = 0."
+          }
+        },
+        {
+          "id": "informatics-v10-19",
+          "subjectId": "informatics",
+          "topicId": "v10-boolean-circuits",
+          "difficulty": "hard",
+          "prompt": "(A XOR B) AND (NOT C) схемасы үшін A, B, C кірістерінің сегіз мүмкін күйінің нешеуінде шығыс 1 болады?",
+          "answers": [
+            "2",
+            "1",
+            "3",
+            "4"
+          ],
+          "correctIndex": 0,
+          "explanation": "A мен B әртүрлі болуы керек. Мұндай екі жұп бар, олардың әрқайсысы үшін C тек 0 болады.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "All About Circuits · Electronics Textbook · Logic Gates",
+            "url": "https://www.allaboutcircuits.com/textbook/digital/chpt-3/multiple-input-gates/"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Құрама схеманың ақиқат кестесі",
+          "learningObjective": "Құрама схеманың ақиқат кестесі бойынша ережені қолданып, нәтижені тексеру",
+          "officialSection": "Ақпараттық процестер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "A мен B әртүрлі болуы керек. Мұндай екі жұп бар, олардың әрқайсысы үшін C тек 0 болады."
+          }
+        },
+        {
+          "id": "informatics-v10-20",
+          "subjectId": "informatics",
+          "topicId": "v10-boolean-circuits",
+          "difficulty": "hard",
+          "prompt": "N = NAND(A, B), P = NAND(A, N), Q = NAND(B, N). NAND(P, Q) қай қақпаға тең?",
+          "answers": [
+            "OR",
+            "AND",
+            "XOR",
+            "XNOR"
+          ],
+          "correctIndex": 2,
+          "explanation": "(0,0), (0,1), (1,0), (1,1) кірістері үшін шығыс 0, 1, 1, 0. Бұл XOR кестесі.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "All About Circuits · Electronics Textbook · Logic Gates",
+            "url": "https://www.allaboutcircuits.com/textbook/digital/chpt-3/multiple-input-gates/"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "NAND арқылы XOR тану",
+          "learningObjective": "NAND арқылы XOR тану бойынша ережені қолданып, нәтижені тексеру",
+          "officialSection": "Ақпараттық процестер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "(0,0), (0,1), (1,0), (1,1) кірістері үшін шығыс 0, 1, 1, 0. Бұл XOR кестесі."
+          }
+        }
+      ]
     }
   ]
 }

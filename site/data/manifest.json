@@ -912,7 +912,7 @@
       "name": "Информатика",
       "icon": "01",
       "mandatory": false,
-      "questionCount": 183,
+      "questionCount": 203,
       "approvedQuestionCount": 0,
       "file": "./questions/informatics.json",
       "topics": [
@@ -985,6 +985,16 @@
           "id": "variant-nine-computer-networks",
           "title": "Компьютерлік желілер",
           "questionCount": 20
+        },
+        {
+          "id": "v10-number-bases",
+          "title": "Санау жүйелеріндегі амалдар",
+          "questionCount": 11
+        },
+        {
+          "id": "v10-boolean-circuits",
+          "title": "Логикалық қақпалар мен ақиқат кестелері",
+          "questionCount": 9
         }
       ],
       "approvedBreakdown": {
@@ -1006,7 +1016,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 183
+      "availableQuestionCount": 203
     },
     {
       "id": "geography",
