@@ -6135,6 +6135,752 @@
           "officialSection": "Химия және қоршаған орта"
         }
       ]
+    },
+    {
+      "id": "variant-nine-oxygen-organic",
+      "title": "Оттекті органикалық қосылыстар",
+      "questions": [
+        {
+          "id": "chemistry-v9-01",
+          "subjectId": "chemistry",
+          "topicId": "variant-nine-oxygen-organic",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Спирт молекуласына тән гидроксил тобын көрсет.",
+          "answers": [
+            "–OH",
+            "–CHO",
+            "–COOH",
+            "–COO–"
+          ],
+          "correctIndex": 0,
+          "explanation": "Спиртте гидроксил тобы –OH көміртек атомымен ковалентті байланысқан.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Chemistry 2e, § 20.2. Спирттер және жай эфирлер",
+            "url": "https://openstax.org/books/chemistry-2e/pages/20-2-alcohols-and-ethers"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Спиртте гидроксил тобы –OH көміртек атомымен ковалентті байланысқан."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Гидроксил тобы",
+          "learningObjective": "«Гидроксил тобы» тақырыбында оттекті қосылыстардың құрылысы мен қасиеттерін қолдану.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v9-02",
+          "subjectId": "chemistry",
+          "topicId": "variant-nine-oxygen-organic",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай құрылым жай эфирлердің функционалдық тобын көрсетеді? R және R′ — көмірсутек топтары.",
+          "answers": [
+            "R–C(=O)–OH",
+            "R–C(=O)–R′",
+            "R–O–R′",
+            "R–OH"
+          ],
+          "correctIndex": 2,
+          "explanation": "Жай эфирдегі оттек екі көмірсутек тобымен дара байланыс түзеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Chemistry 2e, § 20.2. Спирттер және жай эфирлер",
+            "url": "https://openstax.org/books/chemistry-2e/pages/20-2-alcohols-and-ethers"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жай эфирдегі оттек екі көмірсутек тобымен дара байланыс түзеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Жай эфирдің құрылысы",
+          "learningObjective": "«Жай эфирдің құрылысы» тақырыбында оттекті қосылыстардың құрылысы мен қасиеттерін қолдану.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v9-03",
+          "subjectId": "chemistry",
+          "topicId": "variant-nine-oxygen-organic",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "CH₃CH₂CHO қандай қосылыстар класына жатады?",
+          "answers": [
+            "Кетондарға",
+            "Альдегидтерге",
+            "Жай эфирлерге",
+            "Карбон қышқылдарына"
+          ],
+          "correctIndex": 1,
+          "explanation": "Шеткі –CHO тобындағы карбонил көміртегі сутекпен байланысқан. Бұл — альдегидтің белгісі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Chemistry 2e, § 20.3. Альдегидтер, кетондар, карбон қышқылдары және күрделі эфирлер",
+            "url": "https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Шеткі –CHO тобындағы карбонил көміртегі сутекпен байланысқан. Бұл — альдегидтің белгісі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Альдегид тобын тану",
+          "learningObjective": "«Альдегид тобын тану» тақырыбында оттекті қосылыстардың құрылысы мен қасиеттерін қолдану.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v9-04",
+          "subjectId": "chemistry",
+          "topicId": "variant-nine-oxygen-organic",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай құрылымда карбонил көміртегі екі көмірсутек тобымен байланысқан?",
+          "answers": [
+            "CH₃CH₂CH₂CHO",
+            "CH₃CH₂COOH",
+            "CH₃CH₂OCH₂CH₃",
+            "CH₃C(=O)CH₂CH₃"
+          ],
+          "correctIndex": 3,
+          "explanation": "Кетонда C=O тобы екі көмірсутек тобының ортасында тұрады. Бұл формулада оның екі жағы метил және этил топтары.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Chemistry 2e, § 20.3. Альдегидтер, кетондар, карбон қышқылдары және күрделі эфирлер",
+            "url": "https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Кетонда C=O тобы екі көмірсутек тобының ортасында тұрады. Бұл формулада оның екі жағы метил және этил топтары."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Кетон тобын тану",
+          "learningObjective": "«Кетон тобын тану» тақырыбында оттекті қосылыстардың құрылысы мен қасиеттерін қолдану.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v9-05",
+          "subjectId": "chemistry",
+          "topicId": "variant-nine-oxygen-organic",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Карбон қышқылының функционалдық тобы қайсысы?",
+          "answers": [
+            "–O–",
+            "–CHO",
+            "–C(=O)OH",
+            "–CH₂OH"
+          ],
+          "correctIndex": 2,
+          "explanation": "Карбоксил тобында бір көміртек атомына C=O және –OH бөліктері байланысқан.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Chemistry 2e, § 20.3. Альдегидтер, кетондар, карбон қышқылдары және күрделі эфирлер",
+            "url": "https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Карбоксил тобында бір көміртек атомына C=O және –OH бөліктері байланысқан."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Карбоксил тобы",
+          "learningObjective": "«Карбоксил тобы» тақырыбында оттекті қосылыстардың құрылысы мен қасиеттерін қолдану.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v9-06",
+          "subjectId": "chemistry",
+          "topicId": "variant-nine-oxygen-organic",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Төмендегі формулалардың қайсысы күрделі эфирге жатады?",
+          "answers": [
+            "HCOOCH₂CH₃",
+            "CH₃CH₂COOH",
+            "CH₃CH₂OCH₃",
+            "CH₃C(=O)CH₃"
+          ],
+          "correctIndex": 0,
+          "explanation": "HCOOCH₂CH₃ құрамында –C(=O)–O–C бөлігі бар. Қышқылдағы –OH сутегінің орнында этил тобы тұр.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Chemistry 2e, § 20.3. Альдегидтер, кетондар, карбон қышқылдары және күрделі эфирлер",
+            "url": "https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "HCOOCH₂CH₃ құрамында –C(=O)–O–C бөлігі бар. Қышқылдағы –OH сутегінің орнында этил тобы тұр."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Күрделі эфирді табу",
+          "learningObjective": "«Күрделі эфирді табу» тақырыбында оттекті қосылыстардың құрылысы мен қасиеттерін қолдану.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v9-07",
+          "subjectId": "chemistry",
+          "topicId": "variant-nine-oxygen-organic",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "HOCH₂CH₂OH молекуласында спирттік гидроксил тобы нешеу?",
+          "answers": [
+            "1",
+            "3",
+            "4",
+            "2"
+          ],
+          "correctIndex": 3,
+          "explanation": "Екі шеткі көміртектің әрқайсысында бір –OH тобы бар. Сондықтан бұл екіатомды спирт.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Chemistry 2e, § 20.2. Спирттер және жай эфирлер",
+            "url": "https://openstax.org/books/chemistry-2e/pages/20-2-alcohols-and-ethers"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Екі шеткі көміртектің әрқайсысында бір –OH тобы бар. Сондықтан бұл екіатомды спирт."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Екі гидроксил тобы",
+          "learningObjective": "«Екі гидроксил тобы» тақырыбында оттекті қосылыстардың құрылысы мен қасиеттерін қолдану.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v9-08",
+          "subjectId": "chemistry",
+          "topicId": "variant-nine-oxygen-organic",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "CH₃CH₂CH(OH)CH₃ қосылысының жүйелік атауы қандай?",
+          "answers": [
+            "Бутан-1-ол",
+            "Бутан-2-ол",
+            "Пропан-2-ол",
+            "2-метилпропан-1-ол"
+          ],
+          "correctIndex": 1,
+          "explanation": "Тізбек төрт көміртектен тұрады. –OH тобына жақын ұшынан санасақ, ол екінші көміртекте орналасады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Chemistry 2e, § 20.2. Спирттер және жай эфирлер",
+            "url": "https://openstax.org/books/chemistry-2e/pages/20-2-alcohols-and-ethers"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тізбек төрт көміртектен тұрады. –OH тобына жақын ұшынан санасақ, ол екінші көміртекте орналасады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Спиртті атау",
+          "learningObjective": "«Спиртті атау» тақырыбында оттекті қосылыстардың құрылысы мен қасиеттерін қолдану.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v9-09",
+          "subjectId": "chemistry",
+          "topicId": "variant-nine-oxygen-organic",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "CH₃CH₂CH₂CHO қосылысының жүйелік атауы қандай?",
+          "answers": [
+            "Бутанон",
+            "Бутаналь",
+            "Пропаналь",
+            "Бутан қышқылы"
+          ],
+          "correctIndex": 1,
+          "explanation": "–CHO тобының көміртегін қоса есептегенде төрт көміртек бар. Шеткі карбонил сутекпен байланысқандықтан, атауы бутаналь.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Chemistry 2e, § 20.3. Альдегидтер, кетондар, карбон қышқылдары және күрделі эфирлер",
+            "url": "https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "–CHO тобының көміртегін қоса есептегенде төрт көміртек бар. Шеткі карбонил сутекпен байланысқандықтан, атауы бутаналь."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Альдегидті атау",
+          "learningObjective": "«Альдегидті атау» тақырыбында оттекті қосылыстардың құрылысы мен қасиеттерін қолдану.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v9-10",
+          "subjectId": "chemistry",
+          "topicId": "variant-nine-oxygen-organic",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Метан қышқылында карбоксил көміртегіне қандай бөлшек жалғанады?",
+          "answers": [
+            "Метил тобы",
+            "Этил тобы",
+            "Тағы бір карбоксил тобы",
+            "Сутек атомы"
+          ],
+          "correctIndex": 3,
+          "explanation": "Метан қышқылы HCOOH түрінде жазылады. Карбоксил тобының көміртегіне сутек атомы жалғанған.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Chemistry 2e, § 20.3. Альдегидтер, кетондар, карбон қышқылдары және күрделі эфирлер",
+            "url": "https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Метан қышқылы HCOOH түрінде жазылады. Карбоксил тобының көміртегіне сутек атомы жалғанған."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Метан қышқылының құрылымы",
+          "learningObjective": "«Метан қышқылының құрылымы» тақырыбында оттекті қосылыстардың құрылысы мен қасиеттерін қолдану.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v9-11",
+          "subjectId": "chemistry",
+          "topicId": "variant-nine-oxygen-organic",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2-метилпропан-1-олды альдегид сатысында тоқтатып тотықтырғанда қай қосылыс түзіледі?",
+          "answers": [
+            "2-метилпропаналь",
+            "Бутаналь",
+            "2-метилпропан қышқылы",
+            "Бутан-2-он"
+          ],
+          "correctIndex": 0,
+          "explanation": "Біріншілік спирттің –CH₂OH тобы –CHO тобына дейін тотығады. Көміртек қаңқасы өзгермейді, сондықтан метил тармағы 2-орында қалады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Organic Chemistry, § 17.7. Спирттердің тотығуы",
+            "url": "https://openstax.org/books/organic-chemistry/pages/17-7-oxidation-of-alcohols"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Біріншілік спирттің –CH₂OH тобы –CHO тобына дейін тотығады. Көміртек қаңқасы өзгермейді, сондықтан метил тармағы 2-орында қалады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Біріншілік спирттің тотығуы",
+          "learningObjective": "«Біріншілік спирттің тотығуы» тақырыбында оттекті қосылыстардың құрылысы мен қасиеттерін қолдану.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v9-12",
+          "subjectId": "chemistry",
+          "topicId": "variant-nine-oxygen-organic",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Пентан-3-олдың спирттік тобын тотықтырғанда қай карбонилді қосылыс түзіледі?",
+          "answers": [
+            "Пентаналь",
+            "Пентан қышқылы",
+            "Пентан-3-он",
+            "Пентан-2-он"
+          ],
+          "correctIndex": 2,
+          "explanation": "–OH орналасқан үшінші көміртек екі басқа көміртекпен байланысқан. Екіншілік спирт сол көміртекте C=O тобы бар кетон береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Organic Chemistry, § 17.7. Спирттердің тотығуы",
+            "url": "https://openstax.org/books/organic-chemistry/pages/17-7-oxidation-of-alcohols"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "–OH орналасқан үшінші көміртек екі басқа көміртекпен байланысқан. Екіншілік спирт сол көміртекте C=O тобы бар кетон береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Екіншілік спирттің тотығуы",
+          "learningObjective": "«Екіншілік спирттің тотығуы» тақырыбында оттекті қосылыстардың құрылысы мен қасиеттерін қолдану.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v9-13",
+          "subjectId": "chemistry",
+          "topicId": "variant-nine-oxygen-organic",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Пропан қышқылы натрий гидроксидімен толық бейтараптанғанда қандай тұз түзіледі?",
+          "answers": [
+            "Натрий этаноаты",
+            "Натрий метаноаты",
+            "Натрий карбонаты",
+            "Натрий пропаноаты"
+          ],
+          "correctIndex": 3,
+          "explanation": "CH₃CH₂COOH карбоксил тобындағы протонды береді. Қалған пропаноат анионы Na⁺ ионымен тұз түзеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Chemistry 2e, § 20.3. Альдегидтер, кетондар, карбон қышқылдары және күрделі эфирлер",
+            "url": "https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "CH₃CH₂COOH карбоксил тобындағы протонды береді. Қалған пропаноат анионы Na⁺ ионымен тұз түзеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Карбон қышқылының бейтараптануы",
+          "learningObjective": "«Карбон қышқылының бейтараптануы» тақырыбында оттекті қосылыстардың құрылысы мен қасиеттерін қолдану.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v9-14",
+          "subjectId": "chemistry",
+          "topicId": "variant-nine-oxygen-organic",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Метан қышқылы мен пропан-1-ол беретін күрделі эфирдің жүйелік атауы қандай?",
+          "answers": [
+            "Метил пропаноат",
+            "Пропил метаноат",
+            "Этил этаноат",
+            "Пропил этаноат"
+          ],
+          "correctIndex": 1,
+          "explanation": "Күрделі эфир атауындағы «пропил» спирттен, ал «метаноат» метан қышқылынан шығады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Chemistry 2e, § 20.3. Альдегидтер, кетондар, карбон қышқылдары және күрделі эфирлер",
+            "url": "https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Күрделі эфир атауындағы «пропил» спирттен, ал «метаноат» метан қышқылынан шығады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Этерификация өнімін оқу",
+          "learningObjective": "«Этерификация өнімін оқу» тақырыбында оттекті қосылыстардың құрылысы мен қасиеттерін қолдану.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v9-15",
+          "subjectId": "chemistry",
+          "topicId": "variant-nine-oxygen-organic",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "CH₃CH₂CH₂OH пен CH₃OCH₂CH₃ бірдей C₃H₈O формуласымен беріледі. Олардың айырмашылығы қандай?",
+          "answers": [
+            "Екеуі де бір спирттің екі жазылуы.",
+            "Біріншісі альдегид, екіншісі кетон.",
+            "Біріншісі спирт, екіншісі жай эфир.",
+            "Екеуі де бір эфирдің екі кеңістіктік күйі."
+          ],
+          "correctIndex": 2,
+          "explanation": "Бірінші қосылыста –OH, екіншісінде екі көміртек тобының арасындағы –O– бар. Байланысу реті әртүрлі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Chemistry 2e, § 20.2. Спирттер және жай эфирлер",
+            "url": "https://openstax.org/books/chemistry-2e/pages/20-2-alcohols-and-ethers"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бірінші қосылыста –OH, екіншісінде екі көміртек тобының арасындағы –O– бар. Байланысу реті әртүрлі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Функционалдық изомерия",
+          "learningObjective": "«Функционалдық изомерия» тақырыбында оттекті қосылыстардың құрылысы мен қасиеттерін қолдану.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v9-16",
+          "subjectId": "chemistry",
+          "topicId": "variant-nine-oxygen-organic",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бутил этаноаты қышқыл ортада гидролизденгенде қандай органикалық өнімдер алынады? Мұндағы бутил тобының формуласы –CH₂CH₂CH₂CH₃.",
+          "answers": [
+            "Этан қышқылы және бутан-1-ол",
+            "Бутан қышқылы және этанол",
+            "Этаналь және бутан қышқылы",
+            "Метан қышқылы және пентан-1-ол"
+          ],
+          "correctIndex": 0,
+          "explanation": "Спирттік бутил бөлігі бутан-1-олға айналады. Этаноаттың карбонилді бөлігі этан қышқылын береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Organic Chemistry, § 21.6. Күрделі эфирлердің гидролизі",
+            "url": "https://openstax.org/books/organic-chemistry/pages/21-6-chemistry-of-esters"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Спирттік бутил бөлігі бутан-1-олға айналады. Этаноаттың карбонилді бөлігі этан қышқылын береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Күрделі эфирдің гидролизі",
+          "learningObjective": "«Күрделі эфирдің гидролизі» тақырыбында оттекті қосылыстардың құрылысы мен қасиеттерін қолдану.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v9-17",
+          "subjectId": "chemistry",
+          "topicId": "variant-nine-oxygen-organic",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Құрамы C₅H₁₀O₂ күрделі эфир гидролизденгенде этанол түзілетіні анықталды. Эфирдің ықшам құрылымдық формуласы қандай?",
+          "answers": [
+            "CH₃CH₂COOCH₂CH₃",
+            "CH₃COOCH₂CH₂CH₃",
+            "CH₃CH₂CH₂COOCH₃",
+            "HCOOCH₂CH₂CH₂CH₃"
+          ],
+          "correctIndex": 0,
+          "explanation": "Этанол спирт бөлігінің екі көміртегі барын көрсетеді. Қалған үш көміртек қышқыл бөлігіне тиесілі, сондықтан қосылыс — этил пропаноаты.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Organic Chemistry, § 21.6. Күрделі эфирлердің гидролизі",
+            "url": "https://openstax.org/books/organic-chemistry/pages/21-6-chemistry-of-esters"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Этанол спирт бөлігінің екі көміртегі барын көрсетеді. Қалған үш көміртек қышқыл бөлігіне тиесілі, сондықтан қосылыс — этил пропаноаты."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Күрделі эфирдің формуласын шығару",
+          "learningObjective": "«Күрделі эфирдің формуласын шығару» тақырыбында оттекті қосылыстардың құрылысы мен қасиеттерін қолдану.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v9-18",
+          "subjectId": "chemistry",
+          "topicId": "variant-nine-oxygen-organic",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "A мен B екеуі де C₄H₁₀O формулалы тармақталмаған спирт. Бірінші тотығу сатысында A альдегид, B кетон береді. Қай жұп сәйкес келеді?",
+          "answers": [
+            "A — бутан-2-ол, B — бутан-1-ол.",
+            "A — бутан-1-ол, B — 2-метилпропан-2-ол.",
+            "A — бутан-2-ол, B — 2-метилпропан-1-ол.",
+            "A — бутан-1-ол, B — бутан-2-ол."
+          ],
+          "correctIndex": 3,
+          "explanation": "Тармақталмаған біріншілік бутан-1-олдың шеткі көміртегі альдегидке айналады. Бутан-2-олдың екіншілік көміртегі кетон түзеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Organic Chemistry, § 17.7. Спирттердің тотығуы",
+            "url": "https://openstax.org/books/organic-chemistry/pages/17-7-oxidation-of-alcohols"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тармақталмаған біріншілік бутан-1-олдың шеткі көміртегі альдегидке айналады. Бутан-2-олдың екіншілік көміртегі кетон түзеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Тотығу өнімдерін салыстыру",
+          "learningObjective": "«Тотығу өнімдерін салыстыру» тақырыбында оттекті қосылыстардың құрылысы мен қасиеттерін қолдану.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v9-19",
+          "subjectId": "chemistry",
+          "topicId": "variant-nine-oxygen-organic",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір моль қышқыл мен бір моль спирт бір моль эфир түзеді. 0,42 моль этан қышқылы мен 0,35 моль этанол әрекеттесті. Шектеуші реагент бойынша есептелген теориялық шығымның 80%-ы алынса, этил этаноатының зат мөлшері қанша?",
+          "answers": [
+            "0,35 моль",
+            "0,336 моль",
+            "0,28 моль",
+            "0,616 моль"
+          ],
+          "correctIndex": 2,
+          "explanation": "Стехиометрия 1:1. Этанол мөлшері аз болғандықтан теориялық шек — 0,35 моль эфир. Нақты алынғаны 0,35 × 0,80 = 0,28 моль.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Chemistry 2e, § 20.3. Альдегидтер, кетондар, карбон қышқылдары және күрделі эфирлер",
+            "url": "https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Стехиометрия 1:1. Этанол мөлшері аз болғандықтан теориялық шек — 0,35 моль эфир. Нақты алынғаны 0,35 × 0,80 = 0,28 моль."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Этерификацияның заттық балансы",
+          "learningObjective": "«Этерификацияның заттық балансы» тақырыбында оттекті қосылыстардың құрылысы мен қасиеттерін қолдану.",
+          "officialSection": "Химия және қоршаған орта"
+        },
+        {
+          "id": "chemistry-v9-20",
+          "subjectId": "chemistry",
+          "topicId": "variant-nine-oxygen-organic",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Молекулалық формуласы C₄H₈O₂ болатын қаныққан, сақинасыз күрделі эфирлер қарастырылды. Көміртек бөліктері тармақталмаған, ал спирттен шыққан бөлік оттекке шеткі көміртегі арқылы жалғанады. Неше түрлі құрылыс бар?",
+          "answers": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "correctIndex": 1,
+          "explanation": "Қышқыл мен спирт жақтары бойынша көміртектер 1+3, 2+2, 3+1 болып бөлінеді. Сәйкес тармақталмаған эфирлер — пропил метаноат, этил этаноат, метил пропаноат.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · Chemistry 2e, § 20.3. Альдегидтер, кетондар, карбон қышқылдары және күрделі эфирлер",
+            "url": "https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қышқыл мен спирт жақтары бойынша көміртектер 1+3, 2+2, 3+1 болып бөлінеді. Сәйкес тармақталмаған эфирлер — пропил метаноат, этил этаноат, метил пропаноат."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 9,
+          "subtopic": "Тармақталмаған күрделі эфирлерді санау",
+          "learningObjective": "«Тармақталмаған күрделі эфирлерді санау» тақырыбында оттекті қосылыстардың құрылысы мен қасиеттерін қолдану.",
+          "officialSection": "Химия және қоршаған орта"
+        }
+      ]
     }
   ]
 }
