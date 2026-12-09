@@ -796,7 +796,7 @@
       "name": "Физика",
       "icon": "ƒ",
       "mandatory": false,
-      "questionCount": 183,
+      "questionCount": 203,
       "approvedQuestionCount": 0,
       "file": "./questions/physics.json",
       "topics": [
@@ -874,6 +874,16 @@
           "id": "variant-nine-fluid-mechanics",
           "title": "Сұйықтар мен газдардың механикасы",
           "questionCount": 20
+        },
+        {
+          "id": "v10-mechanical-oscillations",
+          "title": "Механикалық тербелістер",
+          "questionCount": 11
+        },
+        {
+          "id": "v10-wave-motion",
+          "title": "Толқындық қозғалыс және дыбыс",
+          "questionCount": 9
         }
       ],
       "approvedBreakdown": {
@@ -895,7 +905,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 183
+      "availableQuestionCount": 203
     },
     {
       "id": "informatics",

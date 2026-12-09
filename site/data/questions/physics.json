@@ -6833,6 +6833,758 @@
           "officialSection": "Механика"
         }
       ]
+    },
+    {
+      "id": "v10-mechanical-oscillations",
+      "title": "Механикалық тербелістер",
+      "questions": [
+        {
+          "id": "physics-v10-01",
+          "subjectId": "physics",
+          "topicId": "v10-mechanical-oscillations",
+          "difficulty": "easy",
+          "prompt": "Серіппедегі дене 9 секундта 15 толық тербеліс жасады. Бір тербелістің периоды қандай?",
+          "answers": [
+            "0,6 с",
+            "1,5 с",
+            "1,67 с",
+            "6 с"
+          ],
+          "correctIndex": 0,
+          "explanation": "Период — бір толық тербелістің уақыты. T = 9 ÷ 15 = 0,6 с.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · University Physics Volume 1 · 15.1 Simple Harmonic Motion",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Тербеліс периоды",
+          "learningObjective": "Тербеліс периоды бойынша физикалық модельді есеп шартына қолдану",
+          "officialSection": "Электромагниттік тербелістер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Период — бір толық тербелістің уақыты. T = 9 ÷ 15 = 0,6 с."
+          }
+        },
+        {
+          "id": "physics-v10-02",
+          "subjectId": "physics",
+          "topicId": "v10-mechanical-oscillations",
+          "difficulty": "easy",
+          "prompt": "Дененің ығысуы x = 0,075 cos(6πt) м заңымен өзгереді. Тербеліс амплитудасы неше сантиметр?",
+          "answers": [
+            "0,075 см",
+            "7,5 см",
+            "6 см",
+            "75 см"
+          ],
+          "correctIndex": 1,
+          "explanation": "Косинустың алдындағы 0,075 м — амплитуда. Метрді сантиметрге ауыстырсақ, 7,5 см.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · University Physics Volume 1 · 15.1 Simple Harmonic Motion",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Амплитуданы оқу",
+          "learningObjective": "Амплитуданы оқу бойынша физикалық модельді есеп шартына қолдану",
+          "officialSection": "Электромагниттік тербелістер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Косинустың алдындағы 0,075 м — амплитуда. Метрді сантиметрге ауыстырсақ, 7,5 см."
+          }
+        },
+        {
+          "id": "physics-v10-03",
+          "subjectId": "physics",
+          "topicId": "v10-mechanical-oscillations",
+          "difficulty": "easy",
+          "prompt": "Жүк 2,5 Гц жиілікпен тербеледі. Оның бұрыштық жиілігі қандай?",
+          "answers": [
+            "2,5π рад/с",
+            "π рад/с",
+            "2,5 рад/с",
+            "5π рад/с"
+          ],
+          "correctIndex": 3,
+          "explanation": "Бұрыштық жиілік ω = 2πf = 2π × 2,5 = 5π рад/с.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · University Physics Volume 1 · 15.1 Simple Harmonic Motion",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Жиілік және бұрыштық жиілік",
+          "learningObjective": "Жиілік және бұрыштық жиілік бойынша физикалық модельді есеп шартына қолдану",
+          "officialSection": "Электромагниттік тербелістер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бұрыштық жиілік ω = 2πf = 2π × 2,5 = 5π рад/с."
+          }
+        },
+        {
+          "id": "physics-v10-04",
+          "subjectId": "physics",
+          "topicId": "v10-mechanical-oscillations",
+          "difficulty": "easy",
+          "prompt": "Гармоникалық тербелетін дене тепе-теңдік нүктесінен оң жақта тұр. Үдеуі қай жаққа бағытталған?",
+          "answers": [
+            "Оң жаққа, ығысу бағытымен",
+            "Тек жоғары қарай",
+            "Сол жаққа, тепе-теңдікке қарай",
+            "Үдеу міндетті түрде нөл"
+          ],
+          "correctIndex": 2,
+          "explanation": "Гармоникалық тербелісте a = −ω²x. Оң ығысу кезінде үдеу теріс бағытта болады.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · University Physics Volume 1 · 15.1 Simple Harmonic Motion",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Үдеудің бағыты",
+          "learningObjective": "Үдеудің бағыты бойынша физикалық модельді есеп шартына қолдану",
+          "officialSection": "Электромагниттік тербелістер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Гармоникалық тербелісте a = −ω²x. Оң ығысу кезінде үдеу теріс бағытта болады."
+          }
+        },
+        {
+          "id": "physics-v10-05",
+          "subjectId": "physics",
+          "topicId": "v10-mechanical-oscillations",
+          "difficulty": "easy",
+          "prompt": "Кіші бұрышпен тербелетін идеал маятниктің жүгі екі есе ауыр жүкпен ауыстырылды. Ұзындығы мен жергілікті g өзгермесе, период қалай өзгереді?",
+          "answers": [
+            "Екі есе өседі",
+            "Өзгермейді",
+            "Екі есе азаяды",
+            "Төрт есе өседі"
+          ],
+          "correctIndex": 1,
+          "explanation": "Кіші тербелістің периоды T = 2π√(L/g). Бұл өрнекке масса кірмейді.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · University Physics Volume 1 · 15.4 Pendulums",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/15-4-pendulums"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Математикалық маятник",
+          "learningObjective": "Математикалық маятник бойынша физикалық модельді есеп шартына қолдану",
+          "officialSection": "Электромагниттік тербелістер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Кіші тербелістің периоды T = 2π√(L/g). Бұл өрнекке масса кірмейді."
+          }
+        },
+        {
+          "id": "physics-v10-06",
+          "subjectId": "physics",
+          "topicId": "v10-mechanical-oscillations",
+          "difficulty": "easy",
+          "prompt": "Үйкеліссіз серіппелі тербелісте жүк тепе-теңдіктен өткенде қай шама ең үлкен болады?",
+          "answers": [
+            "Жүктің кинетикалық энергиясы",
+            "Ығысудың модулі",
+            "Серпімді потенциалдық энергия",
+            "Үдеудің модулі"
+          ],
+          "correctIndex": 0,
+          "explanation": "Тепе-теңдікте ығысу нөл, ал жылдамдықтың модулі ең үлкен. Сондықтан кинетикалық энергия ең үлкен.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · University Physics Volume 1 · 15.2 Energy in Simple Harmonic Motion",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/15-2-energy-in-simple-harmonic-motion"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Энергияның түрленуі",
+          "learningObjective": "Энергияның түрленуі бойынша физикалық модельді есеп шартына қолдану",
+          "officialSection": "Электромагниттік тербелістер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тепе-теңдікте ығысу нөл, ал жылдамдықтың модулі ең үлкен. Сондықтан кинетикалық энергия ең үлкен."
+          }
+        },
+        {
+          "id": "physics-v10-11",
+          "subjectId": "physics",
+          "topicId": "v10-mechanical-oscillations",
+          "difficulty": "medium",
+          "prompt": "x = 0,04 cos(5t) м теңдеуімен тербелетін дененің үдеу амплитудасы қандай?",
+          "answers": [
+            "0,2 м/с²",
+            "0,04 м/с²",
+            "1 м/с²",
+            "25 м/с²"
+          ],
+          "correctIndex": 2,
+          "explanation": "Үдеу амплитудасы ω²A = 5² × 0,04 = 1 м/с².",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · University Physics Volume 1 · 15.1 Simple Harmonic Motion",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Үдеудің амплитудасы",
+          "learningObjective": "Үдеудің амплитудасы бойынша физикалық модельді есеп шартына қолдану",
+          "officialSection": "Электромагниттік тербелістер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Үдеу амплитудасы ω²A = 5² × 0,04 = 1 м/с²."
+          }
+        },
+        {
+          "id": "physics-v10-12",
+          "subjectId": "physics",
+          "topicId": "v10-mechanical-oscillations",
+          "difficulty": "medium",
+          "prompt": "Серіппенің қатаңдығын төрт есе арттырып, жүктің массасын сол қалпында қалдырды. Жаңа период бастапқы периодтың қандай бөлігі?",
+          "answers": [
+            "1/4",
+            "2",
+            "4",
+            "1/2"
+          ],
+          "correctIndex": 3,
+          "explanation": "Период қатаңдықтың квадрат түбіріне кері пропорционал, сондықтан 1/√4 = 1/2.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · University Physics Volume 1 · 15.1 Simple Harmonic Motion",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Серпімділік өзгергенде",
+          "learningObjective": "Серпімділік өзгергенде бойынша физикалық модельді есеп шартына қолдану",
+          "officialSection": "Электромагниттік тербелістер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Период қатаңдықтың квадрат түбіріне кері пропорционал, сондықтан 1/√4 = 1/2."
+          }
+        },
+        {
+          "id": "physics-v10-13",
+          "subjectId": "physics",
+          "topicId": "v10-mechanical-oscillations",
+          "difficulty": "medium",
+          "prompt": "Үйкеліссіз серіппелі тербелісте жүк тепе-теңдіктен амплитуданың жартысына тең қашықтықта тұр. Кинетикалық энергия толық энергияның қандай бөлігі?",
+          "answers": [
+            "1/4",
+            "1/2",
+            "1",
+            "3/4"
+          ],
+          "correctIndex": 3,
+          "explanation": "Серпімді энергия ығысудың квадратына пропорционал. x = A/2 кезінде оның үлесі 1/4, қалған 3/4 — кинетикалық энергия.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · University Physics Volume 1 · 15.2 Energy in Simple Harmonic Motion",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/15-2-energy-in-simple-harmonic-motion"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Ығысудан энергия үлесін табу",
+          "learningObjective": "Ығысудан энергия үлесін табу бойынша физикалық модельді есеп шартына қолдану",
+          "officialSection": "Электромагниттік тербелістер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Серпімді энергия ығысудың квадратына пропорционал. x = A/2 кезінде оның үлесі 1/4, қалған 3/4 — кинетикалық энергия."
+          }
+        },
+        {
+          "id": "physics-v10-17",
+          "subjectId": "physics",
+          "topicId": "v10-mechanical-oscillations",
+          "difficulty": "hard",
+          "prompt": "x = A cos(2πt/T), A > 0. t = 5T/8 мезетінде ығысу, жылдамдық және үдеу таңбалары қандай?",
+          "answers": [
+            "x < 0, v < 0, a > 0",
+            "x > 0, v > 0, a < 0",
+            "x > 0, v < 0, a > 0",
+            "x < 0, v > 0, a > 0"
+          ],
+          "correctIndex": 3,
+          "explanation": "5π/4 фазада косинус та, синус та теріс. v = −Aω sin(ωt) оң, a = −ω²x та оң.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · University Physics Volume 1 · 15.1 Simple Harmonic Motion",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Тербеліс фазасы",
+          "learningObjective": "Тербеліс фазасы бойынша физикалық модельді есеп шартына қолдану",
+          "officialSection": "Электромагниттік тербелістер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "5π/4 фазада косинус та, синус та теріс. v = −Aω sin(ωt) оң, a = −ω²x та оң."
+          }
+        },
+        {
+          "id": "physics-v10-18",
+          "subjectId": "physics",
+          "topicId": "v10-mechanical-oscillations",
+          "difficulty": "hard",
+          "prompt": "Маятникті бастапқы орыннан еркін түсу үдеуі төрт есе кіші орынға ауыстырды. Жіп ұзындығын 25%-ға азайтты. Кіші бұрыштағы жаңа және бастапқы периодтардың қатынасы қандай?",
+          "answers": [
+            "√3",
+            "3",
+            "√(3/4)",
+            "1/√3"
+          ],
+          "correctIndex": 0,
+          "explanation": "Жаңа ұзындық 0,75L, жаңа үдеу 0,25g. Периодтар қатынасы √(0,75/0,25) = √3.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · University Physics Volume 1 · 15.4 Pendulums",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/15-4-pendulums"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Маятник периодтарының қатынасы",
+          "learningObjective": "Маятник периодтарының қатынасы бойынша физикалық модельді есеп шартына қолдану",
+          "officialSection": "Электромагниттік тербелістер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жаңа ұзындық 0,75L, жаңа үдеу 0,25g. Периодтар қатынасы √(0,75/0,25) = √3."
+          }
+        }
+      ]
+    },
+    {
+      "id": "v10-wave-motion",
+      "title": "Толқындық қозғалыс және дыбыс",
+      "questions": [
+        {
+          "id": "physics-v10-07",
+          "subjectId": "physics",
+          "topicId": "v10-wave-motion",
+          "difficulty": "easy",
+          "prompt": "Толқынның таралу жылдамдығы 18 м/с, жиілігі 6 Гц. Толқын ұзындығын тап.",
+          "answers": [
+            "0,33 м",
+            "12 м",
+            "3 м",
+            "108 м"
+          ],
+          "correctIndex": 2,
+          "explanation": "Толқын ұзындығы λ = v/f = 18 ÷ 6 = 3 м.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · University Physics Volume 1 · 16.2 Mathematics of Waves",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/16-2-mathematics-of-waves"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Толқын ұзындығы",
+          "learningObjective": "Толқын ұзындығы бойынша физикалық модельді есеп шартына қолдану",
+          "officialSection": "Электромагниттік толқындар",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Толқын ұзындығы λ = v/f = 18 ÷ 6 = 3 м."
+          }
+        },
+        {
+          "id": "physics-v10-08",
+          "subjectId": "physics",
+          "topicId": "v10-wave-motion",
+          "difficulty": "easy",
+          "prompt": "Ауадағы дыбыс толқыны өткенде ауа бөлшектері қай бағытта тербеледі?",
+          "answers": [
+            "Толқын таралатын бағытқа перпендикуляр",
+            "Тек тігінен төмен қарай",
+            "Тербеліссіз толқынмен бірге ілгері жылжиды",
+            "Толқын таралатын бағытқа параллель"
+          ],
+          "correctIndex": 3,
+          "explanation": "Ауада дыбыс бойлық толқын түрінде тарайды. Бөлшектер қысылу мен сиреудің таралу бағыты бойымен тербеледі.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · University Physics Volume 1 · 17.1 Sound Waves",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/17-1-sound-waves"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Дыбыс және орта",
+          "learningObjective": "Дыбыс және орта бойынша физикалық модельді есеп шартына қолдану",
+          "officialSection": "Электромагниттік толқындар",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ауада дыбыс бойлық толқын түрінде тарайды. Бөлшектер қысылу мен сиреудің таралу бағыты бойымен тербеледі."
+          }
+        },
+        {
+          "id": "physics-v10-09",
+          "subjectId": "physics",
+          "topicId": "v10-wave-motion",
+          "difficulty": "easy",
+          "prompt": "Тұрғын толқынның түйіні деп қандай нүктені айтады?",
+          "answers": [
+            "Тербеліс амплитудасы нөлге тең нүктені",
+            "Ығысу амплитудасы ең үлкен нүктені",
+            "Толқын таралу жылдамдығы ең үлкен нүктені",
+            "Жиілік үнемі өзгеріп тұратын нүктені"
+          ],
+          "correctIndex": 0,
+          "explanation": "Қарсы бағыттағы толқындар түйінде бірін-бірі жояды. Ол нүктеде ығысу болмайды.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · University Physics Volume 1 · 16.6 Standing Waves and Resonance",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Тұрғын толқынның түйіні",
+          "learningObjective": "Тұрғын толқынның түйіні бойынша физикалық модельді есеп шартына қолдану",
+          "officialSection": "Электромагниттік толқындар",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қарсы бағыттағы толқындар түйінде бірін-бірі жояды. Ол нүктеде ығысу болмайды."
+          }
+        },
+        {
+          "id": "physics-v10-10",
+          "subjectId": "physics",
+          "topicId": "v10-wave-motion",
+          "difficulty": "easy",
+          "prompt": "Дыбыс көзі бір орында тұр, тыңдаушы оған жақындайды. Тыңдаушы қабылдайтын жиілік көз шығаратын жиілікпен салыстырғанда қандай?",
+          "answers": [
+            "Төмен",
+            "Жоғары",
+            "Әрқашан тең",
+            "Нөл"
+          ],
+          "correctIndex": 1,
+          "explanation": "Көзге жақындаған тыңдаушы уақыт бірлігінде көбірек толқын шебін кездестіреді, сондықтан жиілік артады.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · University Physics Volume 1 · 17.7 The Doppler Effect",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Доплер құбылысы",
+          "learningObjective": "Доплер құбылысы бойынша физикалық модельді есеп шартына қолдану",
+          "officialSection": "Электромагниттік толқындар",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Көзге жақындаған тыңдаушы уақыт бірлігінде көбірек толқын шебін кездестіреді, сондықтан жиілік артады."
+          }
+        },
+        {
+          "id": "physics-v10-14",
+          "subjectId": "physics",
+          "topicId": "v10-wave-motion",
+          "difficulty": "medium",
+          "prompt": "Дыбыс көзінің жанындағы адам жаңғырықты 0,50 с өткенде естіді. Дыбыс жылдамдығы 340 м/с болса, шағылдыратын қабырға қанша қашықтықта?",
+          "answers": [
+            "170 м",
+            "340 м",
+            "85 м",
+            "680 м"
+          ],
+          "correctIndex": 2,
+          "explanation": "Дыбыс қабырғаға барып, кері қайтты. Бір бағыттағы жол 340 × 0,50 ÷ 2 = 85 м.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · University Physics Volume 1 · 17.1 Sound Waves",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/17-1-sound-waves"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Эхо уақыты",
+          "learningObjective": "Эхо уақыты бойынша физикалық модельді есеп шартына қолдану",
+          "officialSection": "Электромагниттік толқындар",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Дыбыс қабырғаға барып, кері қайтты. Бір бағыттағы жол 340 × 0,50 ÷ 2 = 85 м."
+          }
+        },
+        {
+          "id": "physics-v10-15",
+          "subjectId": "physics",
+          "topicId": "v10-wave-motion",
+          "difficulty": "medium",
+          "prompt": "Екі ұшы бекітілген ішектің ұзындығы 1,2 м. Толқынның ішек бойымен таралу жылдамдығы 96 м/с. Екінші гармониканың жиілігі қандай?",
+          "answers": [
+            "80 Гц",
+            "40 Гц",
+            "120 Гц",
+            "160 Гц"
+          ],
+          "correctIndex": 0,
+          "explanation": "Екінші гармоникада ішек ұзындығына толық бір толқын сыяды. f₂ = 96 ÷ 1,2 = 80 Гц.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · University Physics Volume 1 · 16.6 Standing Waves and Resonance",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Ішектегі гармоника",
+          "learningObjective": "Ішектегі гармоника бойынша физикалық модельді есеп шартына қолдану",
+          "officialSection": "Электромагниттік толқындар",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Екінші гармоникада ішек ұзындығына толық бір толқын сыяды. f₂ = 96 ÷ 1,2 = 80 Гц."
+          }
+        },
+        {
+          "id": "physics-v10-16",
+          "subjectId": "physics",
+          "topicId": "v10-wave-motion",
+          "difficulty": "medium",
+          "prompt": "Нүктелік дыбыс көзі барлық бағытта бірдей таратады. Жұтылуды ескермегенде, көзден үш есе алыс нүктеде интенсивтілік бастапқының қандай бөлігі болады?",
+          "answers": [
+            "1/3",
+            "1/9",
+            "1/6",
+            "1/27"
+          ],
+          "correctIndex": 1,
+          "explanation": "Бірдей қуат қабыршақтың 4πr² ауданына таралады, сондықтан қашықтық үш есе артқанда интенсивтілік тоғыз есе кемиді.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · University Physics Volume 1 · 16.4 Energy and Power of a Wave",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/16-4-energy-and-power-of-a-wave"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Интенсивтілік және қашықтық",
+          "learningObjective": "Интенсивтілік және қашықтық бойынша физикалық модельді есеп шартына қолдану",
+          "officialSection": "Электромагниттік толқындар",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бірдей қуат қабыршақтың 4πr² ауданына таралады, сондықтан қашықтық үш есе артқанда интенсивтілік тоғыз есе кемиді."
+          }
+        },
+        {
+          "id": "physics-v10-19",
+          "subjectId": "physics",
+          "topicId": "v10-wave-motion",
+          "difficulty": "hard",
+          "prompt": "Бір ұшы жабық идеал түтіктің негізгі жиілігі 170 Гц. Дыбыс жылдамдығы 340 м/с. Түтіктің ұзындығы мен негізгі жиіліктен кейінгі ең төмен резонанстық жиілікті тап.",
+          "answers": [
+            "1,00 м · 340 Гц",
+            "0,50 м · 510 Гц",
+            "0,50 м · 340 Гц",
+            "1,00 м · 510 Гц"
+          ],
+          "correctIndex": 1,
+          "explanation": "Бір ұшы жабық түтікте L = v/(4f₁) = 0,50 м. Тек тақ гармоникалар бар, келесі резонанс 3f₁ = 510 Гц.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · University Physics Volume 1 · 17.4 Normal Modes of a Standing Sound Wave",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/17-4-normal-modes-of-a-standing-sound-wave"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Құбырдағы резонанс",
+          "learningObjective": "Құбырдағы резонанс бойынша физикалық модельді есеп шартына қолдану",
+          "officialSection": "Электромагниттік толқындар",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бір ұшы жабық түтікте L = v/(4f₁) = 0,50 м. Тек тақ гармоникалар бар, келесі резонанс 3f₁ = 510 Гц."
+          }
+        },
+        {
+          "id": "physics-v10-20",
+          "subjectId": "physics",
+          "topicId": "v10-wave-motion",
+          "difficulty": "hard",
+          "prompt": "Тыңдаушы тыныш тұр. Дыбыс көзі одан 20 м/с жылдамдықпен алыстап, 720 Гц дыбыс шығарады. Ауада дыбыс жылдамдығы 340 м/с. Тыңдаушы қандай жиілікті қабылдайды?",
+          "answers": [
+            "720 Гц",
+            "760 Гц",
+            "680 Гц",
+            "765 Гц"
+          ],
+          "correctIndex": 2,
+          "explanation": "Алыстаған көздің артында толқын ұзындығы артады. Қабылданған жиілік 720 × 340 ÷ (340 + 20) = 680 Гц.",
+          "reviewStatus": "source-verified",
+          "questionType": "single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax · University Physics Volume 1 · 17.7 The Doppler Effect",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect"
+          },
+          "license": "unresolved",
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "practiceVariant": 10,
+          "subtopic": "Қозғалатын дыбыс көзі",
+          "learningObjective": "Қозғалатын дыбыс көзі бойынша физикалық модельді есеп шартына қолдану",
+          "officialSection": "Электромагниттік толқындар",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Алыстаған көздің артында толқын ұзындығы артады. Қабылданған жиілік 720 × 340 ÷ (340 + 20) = 680 Гц."
+          }
+        }
+      ]
     }
   ]
 }
