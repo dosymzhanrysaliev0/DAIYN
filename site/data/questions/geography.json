@@ -6857,6 +6857,752 @@
           "officialSection": "Картография және геоинформатика"
         }
       ]
+    },
+    {
+      "id": "variant-ten-remote-sensing-history",
+      "title": "Қашықтан зерделеудің теориясы мен тарихы",
+      "questions": [
+        {
+          "id": "geography-v10-01",
+          "subjectId": "geography",
+          "topicId": "variant-ten-remote-sensing-history",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1840-жылдары Жер бетін жоғарыдан түсіріп, топографиялық карта жасауға қандай тәсіл қолданылған?",
+          "answers": [
+            "Суасты қайықтарына камера орнату",
+            "Жерсерікке радар орналастыру",
+            "Камераларды байланған әуе шарларына бекіту",
+            "Лазерді жерден Айға бағыттау"
+          ],
+          "correctIndex": 2,
+          "explanation": "Әуе шарларына бекітілген камералардан алынған көріністер топографиялық карта жасауға пайдаланылды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NASA Earth Observatory, Remote Sensing",
+            "url": "https://science.nasa.gov/earth/earth-observatory/remote-sensing/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "1840-жылдары жер бетін жоғарыдан суретке түсіру үшін байланған әуе шарларындағы камералар қолданылып, топографиялық карта жасауға қызмет етті."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Аэрофототүсірілім тарихы",
+          "learningObjective": "Қашықтан бақылау тарихындағы ерте аэрофототүсірілім тәсілін анықтау.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v10-02",
+          "subjectId": "geography",
+          "topicId": "variant-ten-remote-sensing-history",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Remote sensing» атауын АҚШ-та 1950-жылдары алғаш қолдана бастаған тұлға кім?",
+          "answers": [
+            "Эвелин Прюитт",
+            "Мэри Тарп",
+            "Юнис Ньютон Фут",
+            "Рэйчел Карсон"
+          ],
+          "correctIndex": 0,
+          "explanation": "NASA дерегінде бұл атауды АҚШ Әскери-теңіз зерттеу басқармасының Эвелин Прюитті 1950-жылдары енгізгені көрсетілген.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NASA Earth Observatory, Remote Sensing",
+            "url": "https://science.nasa.gov/earth/earth-observatory/remote-sensing/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "NASA дерегінде «remote sensing» атауын АҚШ-та 1950-жылдары Әскери-теңіз зерттеу басқармасында қызмет еткен Эвелин Прюитт алғаш қолданғаны баяндалады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Терминнің қалыптасуы",
+          "learningObjective": "Қашықтан зерделеу атауының қалыптасу тарихындағы тұлғаны тану.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v10-03",
+          "subjectId": "geography",
+          "topicId": "variant-ten-remote-sensing-history",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "NASA түсіндірмесіндегі көрінетін жарықтың жуық толқын ұзындығы қай аралыққа кіреді?",
+          "answers": [
+            "0,04–0,07 мкм",
+            "4–7 мкм",
+            "40–70 мкм",
+            "0,4–0,7 мкм"
+          ],
+          "correctIndex": 3,
+          "explanation": "Көрінетін спектр аймағы шамамен 0,4 пен 0,7 микрометр аралығында.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NASA Earth Observatory, Remote Sensing",
+            "url": "https://science.nasa.gov/earth/earth-observatory/remote-sensing/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Көрінетін спектрдің жуық аралығы 0,4–0,7 микрометр, яғни 400–700 нанометр деп беріледі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Электромагниттік спектр",
+          "learningObjective": "Көрінетін сәуленің жуық толқын ұзындығын анықтау.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v10-04",
+          "subjectId": "geography",
+          "topicId": "variant-ten-remote-sensing-history",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "NASA материалында инфрақызыл аймақтың жуық толқын ұзындығы қалай көрсетілген?",
+          "answers": [
+            "0,07–0,1 мкм",
+            "0,7–100 мкм",
+            "100–1000 мкм",
+            "1–100 м"
+          ],
+          "correctIndex": 1,
+          "explanation": "Материалда инфрақызыл сәулелену шамамен 0,7-ден 100 микрометрге дейін қамтитыны айтылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NASA Earth Observatory, Remote Sensing",
+            "url": "https://science.nasa.gov/earth/earth-observatory/remote-sensing/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "NASA материалында инфрақызыл аймақтың толқын ұзындығы шамамен 0,7–100 микрометр деп көрсетілген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Электромагниттік спектр",
+          "learningObjective": "Инфрақызыл сәуленің берілген жуық диапазонын білу.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v10-05",
+          "subjectId": "geography",
+          "topicId": "variant-ten-remote-sensing-history",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Атмосферадағы «жұтылу жолағы» қандай құбылысты білдіреді?",
+          "answers": [
+            "Барлық сәуленің ғарышқа кері шағылуын",
+            "Бұлттардың көрінетін жарықты ғана шығаруы",
+            "Жерсеріктің суретті бірнеше пиксельге бөлуін",
+            "Атмосфераның белгілі толқын ұзындықтарындағы сәулені сіңіруін"
+          ],
+          "correctIndex": 3,
+          "explanation": "Атмосфералық газдар электромагниттік спектрдің белгілі толқын ұзындықтарын жұтады; осындай аралықтар жұтылу жолағы деп аталады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NASA Earth Observatory, Remote Sensing",
+            "url": "https://science.nasa.gov/earth/earth-observatory/remote-sensing/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Су буы, көмірқышқыл газы және озон сияқты газдар спектрдің белгілі аралықтарын жұтады; ол аралықтар жұтылу жолақтары болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Атмосфера және сәуле",
+          "learningObjective": "Атмосфералық жұтылу жолағының мағынасын түсіндіру.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v10-06",
+          "subjectId": "geography",
+          "topicId": "variant-ten-remote-sensing-history",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қашықтан бақылаудағы атмосфералық «терезе» дегеніміз не?",
+          "answers": [
+            "Жерсерікке орнатылған камераның шыны бөлігі",
+            "Сәулені атмосфера толық жұтатын аймақ",
+            "Сәуле атмосферадан салыстырмалы еркін өтетін толқын ұзындығы аралығы",
+            "Суреттегі бұлтсыз пиксельдер жиыны"
+          ],
+          "correctIndex": 2,
+          "explanation": "Атмосфера сәулені жақсы өткізетін спектр аралықтары жер бетіне дейінгі бақылауға мүмкіндік береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NASA Earth Observatory, Remote Sensing",
+            "url": "https://science.nasa.gov/earth/earth-observatory/remote-sensing/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Атмосфералық терезелер деп сәуле атмосферадан өтіп, жер бетіне жете алатын спектр аралықтарын атайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Атмосфера және сәуле",
+          "learningObjective": "Атмосфералық терезенің бақылаудағы қызметін анықтау.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v10-07",
+          "subjectId": "geography",
+          "topicId": "variant-ten-remote-sensing-history",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Дене температурасы жоғарылағанда одан шығатын сәуленің ең күшті бөлігі қандай өзгеріске ұшырайды?",
+          "answers": [
+            "Ұзын толқындарға қарай жылжиды",
+            "Қысқа толқындарға қарай жылжиды",
+            "Көрінетін жарыққа міндетті түрде ауысады",
+            "Толқын ұзындығына тәуелсіз қалады"
+          ],
+          "correctIndex": 1,
+          "explanation": "Температура көтерілген сайын шығарылатын сәуленің ең жоғары нүктесі қысқа толқын ұзындығына ығысады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NASA Earth Observatory, Remote Sensing",
+            "url": "https://science.nasa.gov/earth/earth-observatory/remote-sensing/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Дене қызған сайын шығарылатын сәуленің ең жоғары энергиялы бөлігі қысқарақ толқын ұзындығына ауысады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Жылулық сәулелену",
+          "learningObjective": "Температура мен шығарылатын сәуленің толқын ұзындығы арасындағы байланысты қолдану.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v10-08",
+          "subjectId": "geography",
+          "topicId": "variant-ten-remote-sensing-history",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "8-биттік кескінде бір арнадағы пиксель жарықтығы неше түрлі сандық мәнмен беріле алады?",
+          "answers": [
+            "256",
+            "8",
+            "128",
+            "512"
+          ],
+          "correctIndex": 0,
+          "explanation": "Сегіз биттік мән 0-ден 255-ке дейінгі сандарды қамтып, барлығы 256 сұр реңкті кодтайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NASA Earth Observatory, Remote Sensing",
+            "url": "https://science.nasa.gov/earth/earth-observatory/remote-sensing/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "8 битпен 0–255 аралығындағы 256 жарықтық деңгейі беріледі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Сандық кескін",
+          "learningObjective": "8-биттік кескіннің жарықтық деңгейлерінің санын есептеу.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v10-09",
+          "subjectId": "geography",
+          "topicId": "variant-ten-remote-sensing-history",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "TIROS-1 миссиясы жерсеріктік бақылаудың қандай мүмкіндігін алғаш дәлелдеді?",
+          "answers": [
+            "Мұхит түбін толық картаға түсіруді",
+            "Жердің ауа райын ғарыштан бақылауды",
+            "Жердің ішкі құрылымын суретке түсіруді",
+            "Әр елдің шекарасын автоматты анықтауды"
+          ],
+          "correctIndex": 1,
+          "explanation": "TIROS-1 жерсеріктердің Жердегі ауа райы үлгілерін бақылай алатынын көрсетті.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NASA Earth Observatory, Remote Sensing",
+            "url": "https://science.nasa.gov/earth/earth-observatory/remote-sensing/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "1960 жылы ұшырылған TIROS-1 жерсеріктердің Жердің ауа райы үлгілерін бақылай алатынын көрсетті."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Жерді бақылау тарихы",
+          "learningObjective": "TIROS-1 миссиясының қашықтан бақылау тарихындағы үлесін тану.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v10-10",
+          "subjectId": "geography",
+          "topicId": "variant-ten-remote-sensing-history",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бақыланатын нысанды жарықтандыру үшін өзінің электромагниттік энергиясын өзі шығаратын аспап қай түрге жатады?",
+          "answers": [
+            "Пассивті сенсор",
+            "Оптикалық сүзгі",
+            "Тек спектрометр",
+            "Белсенді сенсор"
+          ],
+          "correctIndex": 3,
+          "explanation": "Белсенді аспап бақылау нысанына өз энергия импульсін жіберіп, кері шашыраған сигналды тіркейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NASA Earth Observatory, Remote Sensing",
+            "url": "https://science.nasa.gov/earth/earth-observatory/remote-sensing/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Белсенді қашықтан бақылау аспабы нысанды жарықтандыруға өз электромагниттік энергиясын шығарады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Белсенді сенсорлар",
+          "learningObjective": "Сенсорды энергия көзіне қарай жіктеу.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v10-11",
+          "subjectId": "geography",
+          "topicId": "variant-ten-remote-sensing-history",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жалған түсті жерсеріктік кескінде түс нені білдіреді?",
+          "answers": [
+            "Тек нысаннан көзге көрінетін табиғи түсін",
+            "Картадағы биіктіктердің міндетті бояуын",
+            "Спектрлік арналардың дисплей түстеріне берілген тағайындауын",
+            "Жерсерік тікелей түсірген RGB фотосуретін"
+          ],
+          "correctIndex": 2,
+          "explanation": "Жалған түсті кескін әр спектр арнасын дисплейдегі қызыл, жасыл немесе көк түспен көрсету арқылы құралады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NASA Earth Observatory, Remote Sensing",
+            "url": "https://science.nasa.gov/earth/earth-observatory/remote-sensing/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жалған түсті кескінде спектрлік арналар дисплейдің қызыл, жасыл және көк арналарына тағайындалады, сондықтан көрсетілген түс нысанның табиғи түсі болмауы мүмкін."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Жалған түсті кескін",
+          "learningObjective": "Жалған түсті кескіннің түстері қалай қалыптасатынын түсіндіру.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v10-12",
+          "subjectId": "geography",
+          "topicId": "variant-ten-remote-sensing-history",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Құм мен өсімдік бір толқын ұзындығында ұқсас, ал басқа диапазонда әртүрлі энергия шағылдырса, бірнеше спектрлік арна не үшін пайдалы?",
+          "answers": [
+            "Материалдарды шағылдыру ерекшеліктері бойынша ажыратуға",
+            "Барлық пиксельге бірдей түс беруге",
+            "Атмосфералық жұтылуды жоюға",
+            "Кескіндегі кеңістіктік өлшемді өзгертуге"
+          ],
+          "correctIndex": 0,
+          "explanation": "Әртүрлі материалдардың әр толқын ұзындығындағы шағылысуы бөлек болуы оларды көпспектрлі дерекпен ажыратуға көмектеседі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NASA Earth Observatory, Remote Sensing",
+            "url": "https://science.nasa.gov/earth/earth-observatory/remote-sensing/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Құм мен өсімдік кейбір толқын ұзындықтарында энергияны әртүрлі шағылдырады немесе жұтады; бірнеше арнадағы айырмалар жер жамылғысын жіктеуге негіз болады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Көпспектрлі бақылау",
+          "learningObjective": "Әртүрлі толқындардағы шағылысу айырмасын нысан жіктеуде пайдалану.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v10-13",
+          "subjectId": "geography",
+          "topicId": "variant-ten-remote-sensing-history",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ауа райы радары бұлт пен жауын-шашынға қатысты сигналды қалай тіркей алады?",
+          "answers": [
+            "Жер бетінің инфрақызыл түсін тікелей өлшеу арқылы",
+            "Желдің дыбысын спутникке жіберу арқылы",
+            "Бұлттың барлық сәулені тоқтатуын бақылау арқылы",
+            "Сұйық су мен мұз бөлшектерінен кері шашыраған сәулені өлшеу арқылы"
+          ],
+          "correctIndex": 3,
+          "explanation": "Метеорологиялық радарлар бұлт пен жауын-шашындағы сұйық және мұз бөлшектерінен кері шашыраған сәулені тіркеуге бапталады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NASA Earth Observatory, Remote Sensing",
+            "url": "https://science.nasa.gov/earth/earth-observatory/remote-sensing/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "NASA мәтінінде ауа райы радарлары сұйық және мұз бөлшектерінен кері шашыраған микротолқын сигналдарын тіркейтіні түсіндіріледі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Ауа райы радары",
+          "learningObjective": "Радарлық кері шашыраудың жауын-шашын бақылаудағы рөлін түсіндіру.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v10-14",
+          "subjectId": "geography",
+          "topicId": "variant-ten-remote-sensing-history",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Мұхит үстіндегі желдің жылдамдығы мен бағытын бағалауға арнайы жасалған шашырауөлшегіш қандай сигналды пайдаланады?",
+          "answers": [
+            "Көрінетін жарықтағы көлеңкені",
+            "Микротолқындағы кері шашырауды",
+            "Жер сілкінісінің дыбысын",
+            "Жер бетінің магнит өрісін"
+          ],
+          "correctIndex": 1,
+          "explanation": "Шашырауөлшегіш — мұхит бетінен кері шашыраған микротолқынды өлшейтін радар; өлшемдерден жел туралы карта жасауға болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NASA Earth Observatory, Remote Sensing",
+            "url": "https://science.nasa.gov/earth/earth-observatory/remote-sensing/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жоғары жиілікті микротолқынды радар болып табылатын шашырауөлшегіш мұхит бетінен кері шашырауды өлшеп, жел жылдамдығы мен бағытын бағалауға мүмкіндік береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Шашырауөлшегіш",
+          "learningObjective": "Мұхит үстіндегі желді бағалауда шашырауөлшегіштің сигналын анықтау.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v10-15",
+          "subjectId": "geography",
+          "topicId": "variant-ten-remote-sensing-history",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Лидар атмосферадағы аэрозольдер мен бұлттардың тік профилін қандай дерекке сүйеніп анықтай алады?",
+          "answers": [
+            "Лазер импульсінің кері шағылған не шашыраған жарығына",
+            "Жердің көлеңкесінің ұзындығына",
+            "Мұхиттың тұздылық өлшеміне",
+            "Жерсеріктің айналу жылдамдығына"
+          ],
+          "correctIndex": 0,
+          "explanation": "Лидар лазер импульсін жіберіп, атмосфера бөлшектерінен кері қайтқан жарықты өлшейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NASA Earth Observatory, Remote Sensing",
+            "url": "https://science.nasa.gov/earth/earth-observatory/remote-sensing/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Лидар лазерлік жарық импульсінің кері шағылуы мен шашырауын тіркеп, аэрозольдер, бұлттар және басқа атмосфера құрамдастарының профилін анықтай алады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Лидар",
+          "learningObjective": "Лидар сигналы мен атмосфералық профильдің байланысын сипаттау.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v10-16",
+          "subjectId": "geography",
+          "topicId": "variant-ten-remote-sensing-history",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "NASA Landsat бағдарламасының басталуына негіз болған 1972 жылғы аппарат қалай аталды?",
+          "answers": [
+            "TIROS-1",
+            "Seasat",
+            "Earth Resources Technology Satellite 1, кейін Landsat 1 аталған",
+            "HCMM"
+          ],
+          "correctIndex": 2,
+          "explanation": "Landsat қатары 1972 жылы Earth Resources Technology Satellite 1 ұшырылғанда басталып, ол кейін Landsat 1 деп аталды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NASA Earth Observatory, Remote Sensing",
+            "url": "https://science.nasa.gov/earth/earth-observatory/remote-sensing/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "NASA Landsat сериясын 1972 жылы Earth Resources Technology Satellite 1 ұшырылымынан бастады; кейін бұл аппарат Landsat 1 деп аталды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Landsat тарихы",
+          "learningObjective": "Landsat сериясының басталуындағы алғашқы аппаратты анықтау.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v10-17",
+          "subjectId": "geography",
+          "topicId": "variant-ten-remote-sensing-history",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Радар жіберген импульстің нысаннан қайтып келуіне 20 микросекунд кетті. Сәуле жылдамдығын 300 000 км/с деп алсақ, нысанға дейінгі бір бағытты қашықтық қанша?",
+          "answers": [
+            "3 км",
+            "1,5 км",
+            "6 км",
+            "12 км"
+          ],
+          "correctIndex": 0,
+          "explanation": "Импульс екі бағытқа жүреді: 300 000 км/с × 0,000020 с = 6 км толық жол, оның жартысы — 3 км.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NASA Earth Observatory, Remote Sensing",
+            "url": "https://science.nasa.gov/earth/earth-observatory/remote-sensing/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Радар қашықтығы сәуленің жарық жылдамдығымен өткен уақыты арқылы анықталады; өлшенген уақыт барып-қайту уақыты болғандықтан, жолдың жартысы нысанға дейінгі қашықтыққа тең."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Радарлық қашықтық",
+          "learningObjective": "Радар импульсінің екіжақты жүру уақытынан нысанға дейінгі қашықтықты табу.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v10-18",
+          "subjectId": "geography",
+          "topicId": "variant-ten-remote-sensing-history",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Landsat 7 ETM+ дерегіндегі 40 000 бірдей жарамды пиксельдің әрқайсысы 15 м × 15 м аумақты көрсетеді. Олардың жиынтық ауданы қанша?",
+          "answers": [
+            "0,9 км²",
+            "90 км²",
+            "900 км²",
+            "9 км²"
+          ],
+          "correctIndex": 3,
+          "explanation": "Бір пиксель 225 м², ал 40 000 пиксель 9 000 000 м² немесе 9 км² аумақты құрайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NASA Earth Observatory, Remote Sensing",
+            "url": "https://science.nasa.gov/earth/earth-observatory/remote-sensing/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Landsat 7 ETM+ үшін 15 м айырымдылық әр пиксельге 225 м² сәйкес келеді; 40 000 пиксельдің ауданы 9 000 000 м², яғни 9 км²."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Пиксельдерден аудан есептеу",
+          "learningObjective": "Пиксель өлшемі мен саны арқылы кескін қамтыған жалпы ауданды есептеу.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v10-19",
+          "subjectId": "geography",
+          "topicId": "variant-ten-remote-sensing-history",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жер бетінен шағылған сигнал атмосфера арқылы сенсорға жетуі керек. NASA сипаттаған атмосфералық өткізуге сүйенсек, қай диапазон қолайлырақ?",
+          "answers": [
+            "Алыс инфрақызыл, өйткені ол атмосферада толық өтеді",
+            "Микротолқын, өйткені оның көп бөлігі атмосферадан еркінірек өтеді",
+            "Рентген, өйткені атмосфера оны күшейтеді",
+            "Гамма сәуле, өйткені ол жер бетінен ғана шағылады"
+          ],
+          "correctIndex": 1,
+          "explanation": "NASA мәтіні микротолқындардың басым бөлігі атмосферадан өтетінін, ал алыс инфрақызылдың атмосферада жұтылатынын салыстырады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NASA Earth Observatory, Remote Sensing",
+            "url": "https://science.nasa.gov/earth/earth-observatory/remote-sensing/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Микротолқын сәулесінің көп бөлігі атмосферадан кедергісіз өтеді, ал атмосфера алыс инфрақызыл сәулені жұтады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Атмосфералық өткізу",
+          "learningObjective": "Атмосфераның өткізу қасиеті бойынша бақылау диапазонын таңдау.",
+          "officialSection": "Картография және геоинформатика"
+        },
+        {
+          "id": "geography-v10-20",
+          "subjectId": "geography",
+          "topicId": "variant-ten-remote-sensing-history",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Құрал механикалық не электрондық сканерлеу арқылы екі өлшемді пиксельдер массивін құрып, бірнеше толқын жолағындағы сәуле қарқындылығын өлшейді. Қай құралдың сипаттамасы осыған сай?",
+          "answers": [
+            "Бір арналы спектрометр",
+            "Радиолокациялық таратқыш",
+            "Көпспектрлі бейнелеу радиометрі",
+            "Лазерлік альтиметр"
+          ],
+          "correctIndex": 2,
+          "explanation": "Сканерлейтін радиометр екі өлшемді пиксельдік бейне жасайды; бірнеше толқын жолағындағы қарқындылықты өлшейтін түрі көпспектрлі радиометр болады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "NASA Earth Observatory, Remote Sensing",
+            "url": "https://science.nasa.gov/earth/earth-observatory/remote-sensing/"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-09",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "NASA радиометрді сәуле қарқындылығын өлшейтін құрал деп, сканерлейтін радиометрді екі өлшемді пиксель бейнесін жасайтын құрал деп, ал бірнеше толқын жолағын өлшейтінін көпспектрлі радиометр деп сипаттайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-09",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 10,
+          "subtopic": "Спектрді өлшеу",
+          "learningObjective": "Сәуленің спектрлік құрамын талдайтын аспапты таңдау.",
+          "officialSection": "Картография және геоинформатика"
+        }
+      ]
     }
   ]
 }
