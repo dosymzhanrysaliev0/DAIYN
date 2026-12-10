@@ -1,4 +1,4 @@
-import { prepareTestQuestions, prepareFullExamQuestions, preparePracticeQuestions, isValidPracticeSelection, scoreTest, findDuplicatePrompts, validateQuestion, resolvePracticeMode, getWeakTopics, scheduleSpacedReview } from "./core.js?v=10";
+import { prepareTestQuestions, prepareFullExamQuestions, preparePracticeQuestions, isValidPracticeSelection, scoreTest, findDuplicatePrompts, validateQuestion, resolvePracticeMode, getWeakTopics, scheduleSpacedReview, validateExamConfiguration } from "./core.js?v=10";
 import { clearSavedProgress, exportSavedProgress, importSavedProgress, loadSavedProgress, normalizeProgress, saveSavedProgress } from "./progress-store.js?v=5";
 
 const app = document.querySelector("#app");
@@ -130,7 +130,7 @@ function homeView() {
     <div class="section-row"><div><div class="eyebrow">ӨЗІҢЕ ЫҢҒАЙЛЫСЫН ТАҢДА</div><h2>Қалай дайындалғың келеді?</h2></div><button class="section-link" data-view="tests">Барлық тест түрі</button></div>
     <div class="mode-grid"><button class="mode-card combo" data-action="choose-combo"><span class="mode-icon">✳</span><span class="mode-copy"><strong>Комбо тест</strong><small>Үш міндетті пән мен екі бейіндік пәннен қысқа демо.</small></span><span class="mode-arrow" aria-hidden="true">+</span></button><button class="mode-card single" data-action="choose-single"><span class="mode-icon">◉</span><span class="mode-copy"><strong>Жеке пән</strong><small>Бір пәнге назар аударып, біліміңді тексер.</small></span><span class="mode-arrow" aria-hidden="true">+</span></button></div>
     <div class="stats-row"><div class="stat-card"><span class="stat-icon">▤</span><span class="stat-copy"><small>Аяқтаған тест</small><strong>${attempts}</strong></span></div><div class="stat-card"><span class="stat-icon coral">◎</span><span class="stat-copy"><small>Ең жоғары ұпай үлесі</small><strong>${best === null ? "—" : `${best}%`}</strong></span></div><div class="stat-card"><span class="stat-icon blue">✓</span><span class="stat-copy"><small>Дұрыс жауап</small><strong>${totalAnswers}</strong></span></div></div>
-    <div class="section-row"><div><div class="eyebrow">ҰБТ ҚҰРЫЛЫМЫ · 2026</div><h2>Ресми форматтан хабардар бол</h2></div></div>
+    <div class="section-row"><div><div class="eyebrow">ҰТО ЖАРИЯЛАҒАН АҒЫМДАҒЫ ҚҰРЫЛЫМ</div><h2>Ресми форматтан хабардар бол</h2></div></div>
     <div class="two-column"><section class="format-card"><div class="eyebrow">ҰТО ЖАРИЯЛАҒАН АҚПАРАТ</div><h2>ҰБТ-ның қолданыстағы құрылымы</h2><div class="format-metrics">${metric("5", "пән")}${metric("120", "тапсырма")}${metric("140", "ең жоғары балл")}${metric("240", "минут")}</div><small class="source-note">Бұл сайттағы тесттер оқу үлгісі, ресми сынақ емес. <a href="https://testcenter.kz/?page_id=23360" target="_blank" rel="noopener noreferrer">ҰТО бетін ашу</a></small></section><section class="card recent-card"><div class="eyebrow">СОҢҒЫ НӘТИЖЕ</div>${latest ? `<div class="recent-empty"><span class="empty-icon">✓</span><strong>${escapeHtml(latest.title)}</strong><p>${formatDate(latest.date, { day: "numeric", month: "long" })} · ${latest.correct}/${latest.total} дұрыс · ${accuracy(latest)}% ұпай үлесі</p><button class="button button-quiet button-small" data-action="show-latest-result">Нәтижені талдау</button></div>` : `<div class="recent-empty"><span class="empty-icon">✦</span><strong>Алғашқы қадамыңды жаса</strong><p>Бір тест тапсырсаң, нәтижең осы жерде сақталады.</p><button class="button button-quiet button-small" data-view="tests">Тестті таңдау</button></div>`}</section></div>
     <div class="section-row"><div><div class="eyebrow">ТЕГІН МАТЕРИАЛДАР</div><h2>Оқу мен қайталауды бірге жаса</h2></div><button class="section-link" data-view="library">Кітапхана</button></div>
     ${testNotice()}`;
@@ -259,7 +259,7 @@ function updateTimer() {
     if (node) node.textContent = formatTime(remaining);
     document.querySelector(".timer-pill")?.classList.toggle("urgent", remaining <= 60);
   }
-  if (remaining <= 0) finishTest();
+  if (remaining <= 0) void finishTest();
 }
 function isAnswered(value) {
   if (value === undefined || value === null) return false;
@@ -320,7 +320,7 @@ function takingView() {
     ${state.finishConfirm ? `<div class="finish-overlay"><section class="finish-dialog" role="dialog" aria-modal="true" aria-labelledby="finish-title"><div class="eyebrow">ТЕСТТІ АЯҚТАУ</div><h2 id="finish-title">Нәтижені есептейік пе?</h2><p>${formatTime(Math.ceil((test.endsAt-Date.now())/1000))} уақыт қалды. Жауапсыз ${unanswered} сұрақ бар. Жауапсыз сұрақтар 0 балл болады.</p><div><button class="button button-quiet" data-action="keep-testing">Тестке қайту</button><button class="button button-danger" data-action="confirm-finish">Қорытындылау</button></div></section></div>` : ""}`;
 }
 
-function finishTest() {
+async function finishTest() {
   const test = state.activeTest;
   if (!test || test.finished) return;
   clearInterval(state.timer); state.timer = null;
@@ -342,7 +342,8 @@ function finishTest() {
   updateReviewQueue(test);
   store.latestResult = test;
   store.activeTest = null;
-  void saveStore(); state.finishConfirm = false; state.view = "results"; render();
+  await saveStore();
+  state.finishConfirm = false; state.view = "results"; render();
 }
 
 function updateReviewQueue(test) {
@@ -668,8 +669,6 @@ async function bootstrap() {
     if (!manifestResponse.ok || !configResponse.ok || !historyResponse.ok) throw new Error("Сайт дерегін жүктеу мүмкін болмады.");
     [manifest, examConfig, historyEvents] = await Promise.all([manifestResponse.json(), configResponse.json(), historyResponse.json()]);
     subjects = manifest.subjects;
-    mandatorySubjectIds = manifest.mandatorySubjectIds;
-    comboPairs = manifest.combos;
     subjectById = new Map(subjects.map((subject) => [subject.id, subject]));
     const configuredMandatoryIds = Array.isArray(examConfig.mandatorySubjectIds)
       ? examConfig.mandatorySubjectIds
@@ -677,7 +676,14 @@ async function bootstrap() {
         ? examConfig.mandatory.map((item) => item.subjectId)
         : mandatorySubjectIds;
     examConfig = { ...examConfig, mandatorySubjectIds: configuredMandatoryIds.filter((id) => subjectById.has(id)) };
-    if (!examConfig.mandatorySubjectIds.length) examConfig.mandatorySubjectIds = [...mandatorySubjectIds];
+    if (!examConfig.mandatorySubjectIds.length) examConfig.mandatorySubjectIds = [...manifest.mandatorySubjectIds];
+    const configErrors = validateExamConfiguration(examConfig, subjects);
+    if (configErrors.length) throw new Error(`ҰБТ жоспары жарамсыз: ${configErrors.join(" ")}`);
+    if (JSON.stringify(manifest.combos) !== JSON.stringify(examConfig.profileCombos)) {
+      throw new Error("Пәндер тізіміндегі бейіндік комбинациялар ҰТО жоспарымен сәйкес емес.");
+    }
+    mandatorySubjectIds = examConfig.mandatorySubjectIds;
+    comboPairs = examConfig.profileCombos;
     localDevelopment = resolvePracticeMode(manifest) === "development";
     const readiness = localDevelopment ? "checked" : "approved";
     practiceVariantsBySubject = new Map(subjects.map((subject) => [subject.id, subject.practice?.[readiness] || []]));
@@ -781,7 +787,7 @@ document.addEventListener("click", (event) => {
   if (action === "clear-answer") { delete state.activeTest.answers[state.activeTest.index]; persistActiveTest(); render(); return; }
   if (action === "finish-now") { rememberModalTrigger(button); state.finishConfirm = true; render(); return; }
   if (action === "keep-testing") { state.finishConfirm = false; render(); restoreModalFocus(); return; }
-  if (action === "confirm-finish") { finishTest(); return; }
+  if (action === "confirm-finish") { void finishTest(); return; }
   if (action === "retry-test") { void retryTest(); return; }
   if (action === "retry-missed") { startMissedReview(); return; }
   if (action === "review-due") { startMissedReview("due"); return; }

@@ -24,6 +24,86 @@ async function freePort() {
   return port;
 }
 
+function syntheticFullExam(manifest, config, profileSubjectIds) {
+  const subjectIds = [...config.mandatorySubjectIds, ...profileSubjectIds];
+  const subjects = new Map(manifest.subjects.map((subject) => [subject.id, subject]));
+  const questions = [];
+  for (const subjectId of subjectIds) {
+    const subject = subjects.get(subjectId);
+    const plan = config.subjectBlueprints[subjectId] || config.profileSubject;
+    const difficultyPool = Object.entries(plan.difficulty).flatMap(([level, amount]) => Array(amount).fill(level));
+    const remainingTypes = { ...plan.questionTypes };
+    let number = 0;
+    const add = (questionType, contextId) => {
+      const id = `fixture-${subjectId}-${String(++number).padStart(2, "0")}`;
+      const question = {
+        id,
+        subjectId,
+        subject: subject.name,
+        topicId: "fixture-topic",
+        topicTitle: "Синтетикалық браузер сынағы",
+        difficulty: difficultyPool.shift(),
+        questionType,
+        prompt: `Синтетикалық емтихан сынағы · ${subject.name} · ${number}`,
+        maxPoints: plan.pointValues?.[questionType] || (["matching", "multiple-select"].includes(questionType) ? 2 : 1),
+        explanation: "Бұл — браузерлік регрессияға арналған уақытша синтетикалық fixture.",
+      };
+      if (["single-choice", "context-single-choice", "multiple-select"].includes(questionType)) {
+        question.answers = ["Дұрыс жауап", "Қате жауап 1", "Қате жауап 2", "Қате жауап 3"];
+      }
+      if (["single-choice", "context-single-choice"].includes(questionType)) question.correctIndex = 0;
+      if (questionType === "context-single-choice") {
+        question.contextId = contextId;
+        question.context = `Уақытша ортақ мәнмәтін: ${contextId}.`;
+      }
+      if (questionType === "multiple-select") {
+        question.correctIndices = [0, 1];
+        question.scoringRule = "ntc-rule-18-2024";
+      }
+      if (questionType === "matching") {
+        question.pairs = [
+          { leftId: `${id}-l1`, left: "Бірінші", rightId: `${id}-r1`, right: "А" },
+          { leftId: `${id}-l2`, left: "Екінші", rightId: `${id}-r2`, right: "Ә" },
+        ];
+        question.matchOptions = [
+          { id: `${id}-r1`, text: "А" },
+          { id: `${id}-r2`, text: "Ә" },
+        ];
+      }
+      questions.push(question);
+    };
+    for (const [groupIndex, group] of (plan.contextGroups || []).entries()) {
+      remainingTypes[group.questionType] -= group.size * group.sets;
+      for (let set = 0; set < group.sets; set += 1) {
+        const contextId = `${subjectId}-fixture-context-${groupIndex + 1}-${set + 1}`;
+        for (let index = 0; index < group.size; index += 1) add(group.questionType, contextId);
+      }
+    }
+    for (const [questionType, amount] of Object.entries(remainingTypes)) {
+      for (let index = 0; index < amount; index += 1) add(questionType);
+    }
+    assert.equal(difficultyPool.length, 0, `${subjectId} fixture uses all difficulty slots`);
+  }
+  assert.equal(questions.length, 120);
+  assert.equal(questions.reduce((sum, question) => sum + question.maxPoints, 0), 140);
+  const firstQuestionBySubject = Object.fromEntries(subjectIds.map((id) => [
+    id,
+    questions.findIndex((question) => question.subjectId === id),
+  ]));
+  const now = Date.now();
+  return {
+    mode: "full-exam",
+    title: `Синтетикалық ҰБТ UI сынағы · ${profileSubjectIds.join(" + ")}`,
+    startedAt: now,
+    endsAt: now + config.durationSeconds * 1000,
+    profileSubjectIds,
+    questions,
+    answers: {},
+    lastBySubject: firstQuestionBySubject,
+    index: 0,
+  };
+}
+
 const chromiumCandidates = [
   process.env.CHROMIUM,
   "chromium",
@@ -115,10 +195,19 @@ try {
   await waitForElement(mode);
   await click(mode);
   const manifest = JSON.parse(await readFile("dist-preview/data/manifest.json", "utf8"));
+  const examConfig = JSON.parse(await readFile("dist-preview/data/exam-config.json", "utf8"));
   assert.equal(manifest.privatePreview, true);
   assert.equal(manifest.buildMode, "private-preview");
   assert.equal(await count(selector("single-choice")), 16);
   assert.equal(banks.length, 0, "subject banks are loaded only when needed");
+  await click(selector("test-mode") + '[data-mode="combo"]');
+  assert.equal(await count(selector("combo-choice")), examConfig.profileCombos.length);
+  for (let index = 0; index < examConfig.profileCombos.length; index += 1) {
+    await click(selector("combo-choice") + `[data-index="${index}"]`);
+    assert.equal(await count(selector("combo-choice") + '[aria-pressed="true"]'), 1);
+    assert.equal(await count(selector("start-full-exam") + ":enabled"), 0, "Private Preview cannot bypass approved-only full-exam access");
+  }
+  await click(mode);
   let verified = 0;
   for (const subject of manifest.subjects) {
     const card = selector("single-choice") + `[data-subject="${subject.id}"]`;
@@ -184,6 +273,7 @@ try {
       assert.equal(await count(selector("go-question")), 20);
       await click(selector("finish-now"));
       await click(selector("confirm-finish"));
+      await waitForElement(".result-hero");
       await click('[data-view="tests"]');
       await click(mode);
       verified += 1;
@@ -261,6 +351,78 @@ try {
   await waitForElement('[data-action="topic-flash-reveal"]');
   await click('[data-action="topic-flash-reveal"]');
   assert.ok(await count(".history-flashcard.revealed") === 1, "topic flashcards reveal their answers");
+
+  await call("Page.navigate", { url: preview + "/?view=tests" });
+  await waitForElement(mode);
+  const fullExamFixture = syntheticFullExam(manifest, examConfig, examConfig.profileCombos[0]);
+  const savedProgress = {
+    schemaVersion: 3,
+    attempts: [],
+    checks: {},
+    tasks: [],
+    minutesByDate: {},
+    readMaterials: [],
+    reports: [],
+    reviewItems: [],
+    dailyGoalMinutes: 30,
+    activeTest: fullExamFixture,
+    latestResult: null,
+  };
+  await evaluate(`new Promise((resolve, reject) => {
+    const request = indexedDB.open("daiyn-ubt-progress", 1);
+    request.onupgradeneeded = () => {
+      if (!request.result.objectStoreNames.contains("records")) request.result.createObjectStore("records", { keyPath: "id" });
+    };
+    request.onerror = () => reject(request.error);
+    request.onsuccess = () => {
+      const db = request.result;
+      const transaction = db.transaction("records", "readwrite");
+      transaction.objectStore("records").put({ id: "student-state", value: ${JSON.stringify(savedProgress)} });
+      transaction.oncomplete = () => { db.close(); resolve(true); };
+      transaction.onerror = () => { db.close(); reject(transaction.error); };
+    };
+  })`);
+  await call("Page.reload");
+  await waitForElement(prompt);
+  assert.ok((await value(".question-number")).includes("Сұрақ 1 / 120"));
+  assert.equal(await count(selector("go-question")), 120, "full-exam fixture renders the complete question map");
+  assert.equal(await count('[data-action="go-subject"]'), 5, "students can jump between all five subjects");
+  const initialPrompt = await value(prompt);
+  const initialTimer = await value("#timer-value");
+  await click(selector("answer") + '[data-index="0"]');
+  await waitFor(() => evaluate("JSON.parse(localStorage.getItem('daiyn-ubt-progress-v1')).activeTest.answers[0]===0"), "full exam answer autosave");
+  const multipleIndex = fullExamFixture.questions.findIndex((question) => question.questionType === "multiple-select");
+  const matchingIndex = fullExamFixture.questions.findIndex((question) => question.questionType === "matching");
+  assert.ok(multipleIndex >= 0 && matchingIndex >= 0, "profile fixtures contain both NTC multi-answer formats");
+  await click(`${selector("go-question")}[data-index="${multipleIndex}"]`);
+  assert.match(await value(".question-number"), /Бірнеше жауап/);
+  await click(selector("answer") + '[data-index="0"]');
+  await click(selector("answer") + '[data-index="1"]');
+  assert.equal(await count(selector("answer") + '[aria-pressed="true"]'), 2);
+  await click(`${selector("go-question")}[data-index="${matchingIndex}"]`);
+  assert.match(await value(".question-number"), /Сәйкестік/);
+  await evaluate("const select=document.querySelector('.matching-row select'); select.value=select.options[1].value; select.dispatchEvent(new Event('change',{bubbles:true})); true");
+  await waitFor(() => evaluate(`Object.keys(JSON.parse(localStorage.getItem('daiyn-ubt-progress-v1')).activeTest.answers[${matchingIndex}]||{}).length===1`), "matching answer autosave");
+  await delay(1100);
+  await call("Page.reload");
+  await waitForElement(prompt);
+  await click(`${selector("go-question")}[data-index="0"]`);
+  assert.equal(await value(prompt), initialPrompt, "full exam returns to the saved question map");
+  assert.equal(await count(selector("answer") + '[aria-pressed="true"]'), 1, "single-choice response survives reload");
+  await click(`${selector("go-question")}[data-index="${multipleIndex}"]`);
+  assert.equal(await count(selector("answer") + '[aria-pressed="true"]'), 2, "multiple-select responses survive reload");
+  await click(`${selector("go-question")}[data-index="${matchingIndex}"]`);
+  assert.equal(await count(".matching-row select"), 2, "matching rows are restored after reload");
+  assert.notEqual(await evaluate("document.querySelector('.matching-row select').value"), "", "matching response survives reload");
+  assert.ok(await value("#timer-value") < initialTimer, "full exam timer continues after reload");
+  await click(selector("go-subject") + '[data-subject="physics"]');
+  assert.match(await value(".question-subject"), /Физика/);
+  await click(selector("finish-now"));
+  await click(selector("confirm-finish"));
+  await waitForElement(".result-hero");
+  assert.ok((await value(".result-copy p")).includes("4/140 оқу ұпайы"));
+  assert.equal(await count(".review-item"), 120, "full exam result reviews all 120 fixture questions");
+
   for (const viewport of [{ width: 320, height: 568 }, { width: 390, height: 844 }, { width: 768, height: 1024 }, { width: 1440, height: 900 }]) {
     await call("Emulation.setDeviceMetricsOverride", { width: viewport.width, height: viewport.height, deviceScaleFactor: 1, mobile: viewport.width < 821 });
     await call("Page.navigate", { url: preview + "/?view=progress" });
@@ -293,7 +455,7 @@ try {
     assert.equal(status, subject.approvedQuestionCount ? 200 : 404, `${subject.id} public JSON route`);
   }
   assert.deepEqual(errors, []);
-  console.log(`Browser checks passed: 16 subject cards, ${verified} completed variants, reload/timer, mobile width and public status gate.`);
+  console.log(`Browser checks passed: 16 subject cards, ${verified} completed variants, 12 combo choices, synthetic 120-question resume/timer/scoring, mobile width and public status gate.`);
 } finally {
   ws?.close();
   for (const child of children.reverse()) {

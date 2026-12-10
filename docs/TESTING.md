@@ -2,7 +2,7 @@
 
 ## Локал командалар
 
-- npm test — таңдау, бағалау, Rule 18 жағдайлары, пул квоталары, сапа тексеруі, сақтау импорты және fallback unit test-тері.
+- npm test — таңдау, бағалау, Rule 18 жағдайлары, барлық 12 профиль жұбының 120/140 жоспары, конфигурация/контекст квотасы, сапа тексеруі, сақтау импорты және fallback unit test-тері.
 - npm run lint және npm run typecheck — JS синтаксисі мен базалық HTML тексерістері; толық static analyzer немесе TypeScript тексергіш емес.
 - npm run validate — 16 пән банкі, спецификация, 2026 blueprint, қайталану, мәртебелер және мазмұн есебі.
 - npm run coverage — docs/SUBJECT_COVERAGE.md есебін нақты банк пен спецификациядан жаңарту.
@@ -14,7 +14,7 @@
 
 ## Автотест нәтижесі
 
-2026-12-09 күні қайта іске қосылды: **38 Node unit test өтті**; lint 53 JavaScript модулі мен 3 HTML құжатын тексерді; typecheck, question validation, coverage, public/private build және 18 беттік check:build өтті. Chrome regression барлық 16 пәнді және Private Preview-дегі 160 checked нұсқаны бастау/аяқтау/қайта тапсыруды растады. Жеке оқу ағыны, тарих кітапханасының 200 оқиғасы, іздеу/ғасыр сүзгісі, флеш-карта және жаттау тесті тексерілді. 320/390/768/1440 px ені тексерілді. Review жинағының 100 жазбалық шегі unit test-пен қамтылған. Public build-тің 16 сұрақ JSON маршруты да тексеріліп, 0 approved болғандықтан файлдардың жоқтығы расталды. Қорда 3250 сұрақ жазбасы бар: 3200 `source-verified`, 50 `draft`, 0 approved. Автоматты сынақ мазмұн сапасы мен құқықты мақұлдамайды.
+2026-12-10 күні қайта іске қосылды: **38 Node unit test өтті**; lint 53 JavaScript модулі мен 3 HTML құжатын тексерді; typecheck, сұрақ валидациясы, public/private build және 18 беттік check:build өтті. Chrome regression барлық 16 пәнді және Private Preview-дегі 160 checked нұсқаны бастау/аяқтау/қайта тапсыруды растады. 12 пән жұбының әрқайсысы 120/140 синтетикалық generator fixture-мен тексерілді. 120 сұрақтық уақытша синтетикалық full-exam UI fixture таймер, бір/көпжауап, сәйкестік, пән ауыстыру, IDB autosave/reload және 140 ұпайлық нәтиже ағынын тексерді; бұл fixture сұрақ банкіне кірмейді, мақұлданған мазмұн емес. Public build-тің 16 сұрақ JSON маршруты тексеріліп, 0 approved болғандықтан файлдардың жоқтығы расталды. Қорда 3250 сұрақ жазбасы бар: 3200 `source-verified`, 50 `draft`, 0 approved. Автоматты сынақ мазмұн сапасы мен құқықты мақұлдамайды.
 
 ## Браузер тексеріс матрицасы
 
@@ -22,6 +22,7 @@
 | --- | --- | --- |
 | Public build және пән карточкалары | Барлық 16 пән көрінеді; мақұлданбаған сұрақ пайдаланылмайды | PASS: карточкалар көрінеді; 0 approved болғандықтан public subject practice және combo disabled, сұрақ JSON файлдары жоқ |
 | Private Preview практикасы | Әр дайын нұсқа 20 бірегей сұрақпен жұмыс істейді | PASS: 160 checked нұсқа Chrome regression арқылы орындалып, қайта тапсырылды |
+| Толық ҰБТ форматы | Барлық 12 combo, 120 сұрақ/140 ұпай generator және интерфейс ағыны | PASS: 12 generator unit fixture; browser lifecycle тек уақытша синтетикалық fixture-мен. Нақты тесті бастау BLOCKED: 0 approved, 0 matching/multiple-select source-verified; Private Preview де approval-ды айналып өтпейді |
 | Responsive 320/390/768/1440 px | Негізгі бетте көлденең overflow жоқ | PASS: Chrome public artifact smoke |
 | Аяқтау диалогы | Focus, Tab циклі, Escape, opener-ге focus қайтуы | PASS: Chrome regression; толық WCAG 2.2 AA аудиті емес |
 | Пернетақта/экран оқу құралы | Көрінетін focus, логикалық реттілік, нәтиже хабарламасы | PARTIAL: dialog keyboard regression бар; screen-reader/толық WCAG audit қалды |
@@ -46,4 +47,4 @@
 
 `npm run build`, `npm run check:build`, `npm run build:private-preview` және `npm run test:browser` командаларын ретімен орында. Node 24 және Chromium/Chrome керек; тест PATH пен macOS стандартты орнын өзі іздейді, басқа бинарь үшін `CHROMIUM=/path/to/chrome` бер. Серверлер тек loopback мекенжайына байланысады.
 
-Тексеріс барлық 16 пән карточкасын ашады; Private Preview-дегі 160 checked нұсқаны бастау/аяқтау/қайта орындауды және әр нұсқадағы 20 бірегей сұрақты тексереді. Бұған қоса нақты нәтиже негізіндегі статистика, әлсіз тақырып ұсынысын кестеге қосу, орындалған оқу минуттарын есептеу, retry жинағы мен spacing күйін reload-дан сақтау, күндік мақсат және 14 күндік интерактивті график тексеріледі. 320/390/768/1440 px өлшемдерінде progress, schedule және public test бетіндегі overflow тексеріледі. Dialog focus/Tab/Escape, public режимдегі disabled mode және approved-only JSON қақпасы қамтылған. Толық ҰБТ мазмұны жоқ кезде генератор synthetic fixture арқылы ғана тексеріледі.
+Тексеріс барлық 16 пән карточкасын ашады; Private Preview-дегі 160 checked нұсқаны бастау/аяқтау/қайта орындауды және әр нұсқадағы 20 бірегей сұрақты тексереді. Бұған қоса нақты нәтиже негізіндегі статистика, әлсіз тақырып ұсынысын кестеге қосу, орындалған оқу минуттарын есептеу, retry жинағы мен spacing күйін reload-дан сақтау, күндік мақсат және 14 күндік интерактивті график тексеріледі. Толық форматқа 12 профиль комбинациясы, уақытша 120 сұрақ fixture, пән ауыстыру, single/multiple/matching жауаптары, IndexedDB autosave және timer reload қалпына келуі қамтылған. Бұл UI сынағы production-тағы толық режимді ашпайды: full exam үшін нақты сұрақтар әлі expert-approved болуы шарт. 320/390/768/1440 px өлшемдерінде progress, schedule және public test бетіндегі overflow тексеріледі. Dialog focus/Tab/Escape, public/private disabled күйі және approved-only JSON қақпасы қамтылған.

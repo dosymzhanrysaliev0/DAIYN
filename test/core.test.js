@@ -4,7 +4,7 @@ import { readFile } from "node:fs/promises";
 import { runInNewContext } from "node:vm";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { aggregateTopicPerformance, difficultyQuotas, findDuplicatePrompts, findAnswerPositionImbalances, getPracticeVariantCounts, getWeakTopics, gradeQuestion, isValidPracticeSelection, prepareFullExamQuestions, preparePracticeQuestions, prepareSubjectQuestions, prepareTestQuestions, resolvePracticeMode, scheduleSpacedReview, scoreTest, shuffle, validateQuestion } from "../site/core.js";
+import { aggregateTopicPerformance, difficultyQuotas, findDuplicatePrompts, findAnswerPositionImbalances, getPracticeVariantCounts, getWeakTopics, gradeQuestion, isValidPracticeSelection, prepareFullExamQuestions, preparePracticeQuestions, prepareSubjectQuestions, prepareTestQuestions, resolvePracticeMode, scheduleSpacedReview, scoreTest, shuffle, validateExamConfiguration, validateQuestion } from "../site/core.js";
 import { importSavedProgress, loadSavedProgress, normalizeProgress, saveSavedProgress } from "../site/progress-store.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -211,18 +211,53 @@ test("full exam builder assembles a 120 question, 140 point combo", async () => 
   const config = await json("site/data/exam-config.json");
   assert.equal(config.formatYear, 2026);
   assert.equal(config.checkedOn, "2026-12-06");
+  assert.equal(config.formatPageCheckedOn, "2026-12-10");
+  assert.match(config.applicantNoticeSource, /^https:\/\/testcenter\.kz\//);
+  assert.equal(config.scoringRuleCheckedOn, "2026-12-10");
+  assert.deepEqual(validateExamConfiguration(config, manifest.subjects), []);
+  assert.deepEqual(config.profileCombos, manifest.combos);
+  assert.equal(config.profileCombos.length, 12);
+  assert.deepEqual(config.subjectBlueprints["reading-literacy"].questionTypes, { "context-single-choice": 10 });
+  assert.equal(config.subjectBlueprints["reading-literacy"].contextGroups.reduce((sum, group) => sum + group.size * group.sets, 0), 10);
+
+  for (const pair of config.profileCombos) {
+    const ids = [...config.mandatorySubjectIds, ...pair];
+    const banks = Object.fromEntries(ids.map((id) => {
+      const subject = manifest.subjects.find((item) => item.id === id);
+      return [id, syntheticApprovedBank(subject, config.subjectBlueprints[id] || config.profileSubject)];
+    }));
+    const questions = prepareFullExamQuestions(manifest.subjects, banks, config, pair, () => 0.37);
+    assert.equal(questions.length, 120, pair.join("+"));
+    assert.equal(questions.reduce((sum, question) => sum + question.maxPoints, 0), 140, pair.join("+"));
+    assert.equal(new Set(questions.map((question) => question.id)).size, 120, pair.join("+"));
+    for (const id of ids) {
+      const plan = config.subjectBlueprints[id] || config.profileSubject;
+      const selected = questions.filter((question) => question.subjectId === id);
+      assert.equal(selected.length, plan.questionCount, `${pair.join("+")}: ${id} count`);
+      assert.deepEqual(Object.fromEntries(Object.keys(plan.difficulty).map((level) => [
+        level,
+        selected.filter((question) => question.difficulty === level).length,
+      ])), plan.difficulty, `${pair.join("+")}: ${id} difficulty`);
+      for (const [type, count] of Object.entries(plan.questionTypes)) {
+        assert.equal(selected.filter((question) => question.questionType === type).length, count, `${pair.join("+")}: ${id} ${type}`);
+      }
+    }
+    assert.equal(scoreTest(questions, {}).maxPoints, 140);
+  }
   const pair = config.profileCombos[0];
   const ids = [...config.mandatorySubjectIds, ...pair];
-  const selectedSubjects = manifest.subjects.filter((subject) => ids.includes(subject.id));
   const banks = Object.fromEntries(ids.map((id) => {
     const subject = manifest.subjects.find((item) => item.id === id);
     return [id, syntheticApprovedBank(subject, config.subjectBlueprints[id] || config.profileSubject)];
   }));
-  const questions = prepareFullExamQuestions(manifest.subjects, banks, config, pair, () => 0.37);
-  assert.equal(questions.length, 120);
-  assert.equal(questions.reduce((sum, question) => sum + question.maxPoints, 0), 140);
-  assert.equal(new Set(questions.map((question) => question.id)).size, 120);
-  assert.throws(() => prepareFullExamQuestions(selectedSubjects, banks, config, ["physics", "mathematics"]), /ресми тізімнен/);
+  const unapproved = structuredClone(banks);
+  for (const bank of Object.values(unapproved)) {
+    for (const topic of bank.topics) for (const question of topic.questions) question.reviewStatus = "source-verified";
+  }
+  assert.throws(() => prepareFullExamQuestions(manifest.subjects, unapproved, config, pair), /мақұлданған сұрақ керек/);
+  assert.throws(() => prepareFullExamQuestions(manifest.subjects, banks, config, ["physics", "mathematics"]), /ресми тізімнен/);
+  assert.ok(validateExamConfiguration({ ...config, maxPoints: 141 }, manifest.subjects).some((error) => error.includes("140 балл")));
+  assert.ok(validateExamConfiguration({ ...config, profileCombos: [...config.profileCombos, config.profileCombos[0]] }, manifest.subjects).some((error) => error.includes("қайталанады")));
 });
 
 test("matching awards points by matched pair", () => {

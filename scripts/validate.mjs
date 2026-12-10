@@ -50,6 +50,16 @@ function breakdown(questions) {
 }
 
 if (specificationIndex.checkedOn !== blueprint.checkedOn) errors.push("Specification source dates do not match the exam blueprint check date.");
+if (!/^\d{4}-\d{2}-\d{2}$/.test(blueprint.formatPageCheckedOn || "")
+  || blueprint.formatPageCheckedOn < blueprint.checkedOn) {
+  errors.push("Official exam format page needs a current, dated verification separate from the subject specification set.");
+}
+try {
+  const noticeSource = new URL(blueprint.applicantNoticeSource);
+  if (noticeSource.protocol !== "https:" || noticeSource.hostname !== "testcenter.kz") {
+    errors.push("The current applicant format notice must link to the official HTTPS NTC site.");
+  }
+} catch { errors.push("The current applicant format notice needs an official source URL."); }
 if (manifest.subjects.length !== 16) errors.push(`Expected 16 subject banks; found ${manifest.subjects.length}.`);
 if (specificationIds.size !== manifestIds.size || [...manifestIds].some((id) => !specificationIds.has(id))) errors.push("Official specification index must contain exactly one entry for each manifest subject.");
 for (const specification of specificationIndex.subjects) {
@@ -123,6 +133,7 @@ if (JSON.stringify(manifest.mandatorySubjectIds) !== JSON.stringify(blueprint.ma
 if (blueprint.totalQuestions !== 120 || blueprint.maxPoints !== 140 || blueprint.durationSeconds !== 14400) errors.push("Official exam blueprint totals must remain 120 questions, 140 points and 240 minutes.");
 if (blueprint.partialScoringStatus !== "verified-against-current-rule-18") errors.push("Current profile scoring reference has not been verified.");
 if (!blueprint.formatSource || !blueprint.scoringRuleSource || !/^\d{4}-\d{2}-\d{2}$/.test(blueprint.checkedOn || "")) errors.push("Exam blueprint needs dated primary sources.");
+if (!/^\d{4}-\d{2}-\d{2}$/.test(blueprint.scoringRuleCheckedOn || "")) errors.push("Rule 18 scoring reference needs a separate verification date.");
 const mandatoryQuestionCount = blueprint.mandatory.reduce((sum, subject) => sum + subject.questions, 0);
 const mandatoryPoints = blueprint.mandatory.reduce((sum, subject) => sum + subject.maxPoints, 0);
 if (mandatoryQuestionCount !== 40 || mandatoryPoints !== 40) errors.push("Mandatory subject allocations must total 40 questions and 40 points.");

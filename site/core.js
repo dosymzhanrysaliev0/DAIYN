@@ -444,9 +444,93 @@ export function isValidPracticeSelection(subject, bank, questions, options = {})
   return Object.keys(expected).every((level) => counts[level] === expected[level]);
 }
 
+export function validateExamConfiguration(examConfig, subjects) {
+  const errors = [];
+  const subjectIds = new Set((subjects || []).map((subject) => typeof subject === "string" ? subject : subject?.id).filter(Boolean));
+  if (examConfig?.totalQuestions !== 120) errors.push("ҰБТ толық үлгісі 120 тапсырма болуы керек.");
+  if (examConfig?.maxPoints !== 140) errors.push("ҰБТ толық үлгісі 140 балл болуы керек.");
+  if (examConfig?.durationSeconds !== 14_400) errors.push("ҰБТ толық үлгісінің уақыты 240 минут болуы керек.");
+
+  const mandatoryIds = examConfig?.mandatorySubjectIds;
+  if (!Array.isArray(mandatoryIds) || mandatoryIds.length !== 3 || new Set(mandatoryIds).size !== 3
+    || mandatoryIds.some((id) => !subjectIds.has(id))) {
+    errors.push("ҰБТ үлгісінде үш жарамды міндетті пән болуы керек.");
+  }
+  const profileCombos = examConfig?.profileCombos;
+  if (!Array.isArray(profileCombos) || profileCombos.length === 0) {
+    errors.push("Бейіндік пән комбинациялары көрсетілмеген.");
+  } else {
+    const seenCombos = new Set();
+    for (const pair of profileCombos) {
+      if (!Array.isArray(pair) || pair.length !== 2 || pair[0] === pair[1]
+        || pair.some((id) => !subjectIds.has(id))
+        || mandatoryIds?.some((id) => pair.includes(id))) {
+        errors.push("Бейіндік пән жұбы жарамсыз.");
+        continue;
+      }
+      const key = pair.join(":");
+      if (seenCombos.has(key)) errors.push(`Бейіндік пән жұбы қайталанады: ${pair.join(" + ")}.`);
+      seenCombos.add(key);
+    }
+  }
+
+  const validatePlan = (subjectId, plan) => {
+    if (!plan || !Number.isInteger(plan.questionCount) || plan.questionCount < 1
+      || !Number.isInteger(plan.maxPoints) || plan.maxPoints < 1) {
+      errors.push(`${subjectId}: пән жоспарының сұрақ/ұпай шегі жарамсыз.`);
+      return;
+    }
+    if (Number.isInteger(plan.minPoints) && (plan.minPoints < 0 || plan.minPoints > plan.maxPoints)) {
+      errors.push(`${subjectId}: ең төменгі балл шегі жарамсыз.`);
+    }
+    const difficultyTotal = Object.values(plan.difficulty || {}).reduce((sum, amount) => sum + amount, 0);
+    const typeEntries = Object.entries(plan.questionTypes || {});
+    const questionTotal = typeEntries.reduce((sum, [, amount]) => sum + amount, 0);
+    if (difficultyTotal !== plan.questionCount) errors.push(`${subjectId}: күрделілік квотасы ${plan.questionCount} тапсырмаға сәйкес емес.`);
+    if (questionTotal !== plan.questionCount || typeEntries.some(([, amount]) => !Number.isInteger(amount) || amount < 0)) {
+      errors.push(`${subjectId}: тапсырма түрлерінің квотасы ${plan.questionCount} тапсырмаға сәйкес емес.`);
+    }
+    const pointTotal = typeEntries.reduce((sum, [type, amount]) => {
+      const defaultPoints = type === "matching" || type === "multiple-select" ? 2 : 1;
+      const points = plan.pointValues?.[type] ?? defaultPoints;
+      return sum + (Number.isInteger(points) && points > 0 ? amount * points : 0);
+    }, 0);
+    if (pointTotal !== plan.maxPoints) errors.push(`${subjectId}: ең жоғары ұпай тапсырма түрлерінің қосындысына сәйкес емес.`);
+
+    const groupedTypes = new Map();
+    for (const group of plan.contextGroups || []) {
+      if (!typeEntries.some(([type]) => type === group.questionType)
+        || !Number.isInteger(group.size) || group.size < 1
+        || !Number.isInteger(group.sets) || group.sets < 1) {
+        errors.push(`${subjectId}: контекст тобының жоспары жарамсыз.`);
+        continue;
+      }
+      groupedTypes.set(group.questionType, (groupedTypes.get(group.questionType) || 0) + group.size * group.sets);
+    }
+    for (const [type, count] of groupedTypes) {
+      if (count !== (plan.questionTypes[type] || 0)) {
+        errors.push(`${subjectId}: ${type} контекст топтары квотаға сәйкес емес.`);
+      }
+    }
+  };
+
+  const plans = examConfig?.subjectBlueprints || {};
+  for (const id of mandatoryIds || []) validatePlan(id, plans[id]);
+  validatePlan("бейіндік пәндер", examConfig?.profileSubject);
+
+  const plannedQuestions = mandatoryIds?.reduce((sum, id) => sum + (plans[id]?.questionCount || 0), 0)
+    + 2 * (examConfig?.profileSubject?.questionCount || 0);
+  const plannedPoints = mandatoryIds?.reduce((sum, id) => sum + (plans[id]?.maxPoints || 0), 0)
+    + 2 * (examConfig?.profileSubject?.maxPoints || 0);
+  if (plannedQuestions !== examConfig?.totalQuestions) errors.push("Пән жоспарларының сұрақ саны 120-ға тең емес.");
+  if (plannedPoints !== examConfig?.maxPoints) errors.push("Пән жоспарларының ұпай саны 140-қа тең емес.");
+  return errors;
+}
+
 export function prepareFullExamQuestions(subjects, banksBySubject, examConfig, profileSubjectIds, random = Math.random) {
   if (!Array.isArray(profileSubjectIds) || profileSubjectIds.length !== 2) throw new RangeError("ҰБТ үлгісіне екі бейіндік пән қажет.");
-  const unknownCombo = !examConfig.profileCombos.some((pair) => pair[0] === profileSubjectIds[0] && pair[1] === profileSubjectIds[1]);
+  const unknownCombo = !Array.isArray(examConfig?.profileCombos)
+    || !examConfig.profileCombos.some((pair) => pair[0] === profileSubjectIds[0] && pair[1] === profileSubjectIds[1]);
   if (unknownCombo) throw new RangeError("Бұл бейіндік пән жұбы ресми тізімнен табылмады.");
   const subjectIds = [...examConfig.mandatorySubjectIds, ...profileSubjectIds];
   const subjectById = new Map(subjects.map((subject) => [subject.id, subject]));
