@@ -9,6 +9,7 @@ const MAX_IMPORT_BYTES = 5_000_000;
 const MAX_TASKS = 200;
 const MAX_REVIEW_ITEMS = 100;
 const REPORT_ERROR_TYPES = new Set(["answer-key", "question-wording", "answer-options", "explanation", "other"]);
+let lastSaveRevision = 0;
 
 export function emptyProgress() {
   return { schemaVersion: 3, attempts: [], checks: {}, tasks: [], minutesByDate: {}, readMaterials: [], reports: [], reviewItems: [], dailyGoalMinutes: 30, activeTest: null, latestResult: null };
@@ -131,6 +132,36 @@ function requestResult(request) {
   });
 }
 
+function validRevision(value) { return Number.isSafeInteger(value) && value > 0; }
+
+function nextSaveRevision() {
+  let mirrorRevision = 0;
+  try {
+    const mirror = JSON.parse(localStorage.getItem(LEGACY_KEY) || "null");
+    if (validRevision(mirror?._savedAt)) mirrorRevision = mirror._savedAt;
+  } catch { /* The IndexedDB write remains available if the mirror cannot be read. */ }
+  lastSaveRevision = Math.max(Date.now(), lastSaveRevision + 1, mirrorRevision + 1);
+  return lastSaveRevision;
+}
+
+function readMirror() {
+  try {
+    const text = localStorage.getItem(LEGACY_KEY);
+    if (!text) return null;
+    const value = JSON.parse(text);
+    return {
+      progress: cleanProgress(value),
+      revision: validRevision(value?._savedAt) ? value._savedAt : 0,
+    };
+  } catch { return null; }
+}
+
+function writeMirror(value, revision = 0) {
+  const record = cleanProgress(value);
+  if (validRevision(revision)) record._savedAt = revision;
+  localStorage.setItem(LEGACY_KEY, JSON.stringify(record));
+}
+
 function openDatabase() {
   return new Promise((resolve, reject) => {
     if (!globalThis.indexedDB) return reject(new Error("IndexedDB unavailable"));
@@ -149,17 +180,24 @@ async function idbRead() {
   try {
     const tx = db.transaction(STORE_NAME, "readonly");
     const record = await requestResult(tx.objectStore(STORE_NAME).get(STATE_KEY));
-    return record?.value ? cleanProgress(record.value) : null;
+    return record?.value ? {
+      progress: cleanProgress(record.value),
+      revision: validRevision(record.revision) ? record.revision : 0,
+    } : null;
   } finally { db.close(); }
 }
 
-async function idbWrite(value) {
+async function idbWrite(value, revision) {
   const db = await openDatabase();
   try {
     const tx = db.transaction(STORE_NAME, "readwrite");
-    const request = tx.objectStore(STORE_NAME).put({ id: STATE_KEY, value: cleanProgress(value) });
-    await requestResult(request);
-    await new Promise((resolve, reject) => { tx.oncomplete = resolve; tx.onerror = () => reject(tx.error); tx.onabort = () => reject(tx.error); });
+    const committed = new Promise((resolve, reject) => {
+      tx.oncomplete = resolve;
+      tx.onerror = () => reject(tx.error || new Error("IndexedDB transaction failed"));
+      tx.onabort = () => reject(tx.error || new Error("IndexedDB transaction aborted"));
+    });
+    const request = tx.objectStore(STORE_NAME).put({ id: STATE_KEY, value: cleanProgress(value), revision });
+    await Promise.all([requestResult(request), committed]);
     return true;
   } finally { db.close(); }
 }
@@ -167,42 +205,43 @@ async function idbWrite(value) {
 export async function loadSavedProgress() {
   try {
     const saved = await idbRead();
+    const mirror = readMirror();
     if (saved) {
-      let mirrorGoal = null;
-      try {
-        const mirrorText = localStorage.getItem(LEGACY_KEY);
-        if (mirrorText) {
-          const mirror = JSON.parse(mirrorText);
-          if (Number.isInteger(mirror?.dailyGoalMinutes)
-            && mirror.dailyGoalMinutes >= 10 && mirror.dailyGoalMinutes <= 240
-            && mirror.dailyGoalMinutes % 5 === 0) mirrorGoal = mirror.dailyGoalMinutes;
-        }
-      } catch { /* Invalid or unavailable mirror is optional. */ }
-      const merged = mirrorGoal === null ? saved : { ...saved, dailyGoalMinutes: mirrorGoal };
-      try { localStorage.setItem(LEGACY_KEY, JSON.stringify(merged)); } catch { /* Synchronous mirror is optional. */ }
+      if (mirror?.revision && mirror.revision > saved.revision) {
+        try { await idbWrite(mirror.progress, mirror.revision); } catch { /* The newer local mirror remains the recovery copy. */ }
+        return mirror.progress;
+      }
+      const mirrorGoal = mirror?.revision === 0 ? mirror.progress.dailyGoalMinutes : null;
+      const hasNewLegacyGoal = mirrorGoal !== null && mirrorGoal !== saved.progress.dailyGoalMinutes;
+      const merged = hasNewLegacyGoal ? { ...saved.progress, dailyGoalMinutes: mirrorGoal } : saved.progress;
+      if (hasNewLegacyGoal) {
+        const revision = nextSaveRevision();
+        try { writeMirror(merged, revision); } catch { /* The IndexedDB record remains available if the mirror is unavailable. */ }
+        try { await idbWrite(merged, revision); } catch { /* The newer local mirror remains the recovery copy. */ }
+      } else {
+        try { writeMirror(merged, saved.revision); } catch { /* Synchronous mirror is optional. */ }
+      }
       return merged;
     }
-    const legacyText = localStorage.getItem(LEGACY_KEY);
-    if (legacyText) {
-      const migrated = cleanProgress(JSON.parse(legacyText));
-      await idbWrite(migrated);
-      return migrated;
+    if (mirror) {
+      const revision = mirror.revision || nextSaveRevision();
+      try { await idbWrite(mirror.progress, revision); } catch { /* The local mirror remains readable if migration fails. */ }
+      try { writeMirror(mirror.progress, revision); } catch { /* Synchronous mirror is optional. */ }
+      return mirror.progress;
     }
     return emptyProgress();
   } catch {
-    try {
-      const text = localStorage.getItem(LEGACY_KEY);
-      return text ? cleanProgress(JSON.parse(text)) : emptyProgress();
-    } catch { return emptyProgress(); }
+    return readMirror()?.progress || emptyProgress();
   }
 }
 
 export async function saveSavedProgress(value) {
   const safe = cleanProgress(value);
-  try { localStorage.setItem(LEGACY_KEY, JSON.stringify(safe)); } catch { /* Synchronous mirror is optional. */ }
-  try { return await idbWrite(safe); }
+  const revision = nextSaveRevision();
+  try { writeMirror(safe, revision); } catch { /* Synchronous mirror is optional. */ }
+  try { return await idbWrite(safe, revision); }
   catch {
-    try { localStorage.setItem(LEGACY_KEY, JSON.stringify(safe)); return true; }
+    try { writeMirror(safe, revision); return true; }
     catch { return false; }
   }
 }

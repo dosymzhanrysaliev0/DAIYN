@@ -179,6 +179,43 @@ try {
   const count = (name) => evaluate(`document.querySelectorAll(${JSON.stringify(name)}).length`);
   const value = (name) => evaluate(`document.querySelector(${JSON.stringify(name)})?.textContent`);
   const waitForElement = (name) => waitFor(() => count(name), name);
+  const readIndexedDBRecord = () => evaluate(`new Promise((resolve, reject) => {
+    const opening = indexedDB.open("daiyn-ubt-progress", 1);
+    opening.onerror = () => reject(opening.error);
+    opening.onsuccess = () => {
+      const db = opening.result;
+      const request = db.transaction("records", "readonly").objectStore("records").get("student-state");
+      request.onsuccess = () => { resolve(request.result || null); db.close(); };
+      request.onerror = () => { reject(request.error); db.close(); };
+    };
+  })`);
+  const readIndexedDBProgress = async () => (await readIndexedDBRecord())?.value || null;
+  const writeIndexedDBRecord = (record) => evaluate(`new Promise((resolve, reject) => {
+    const opening = indexedDB.open("daiyn-ubt-progress", 1);
+    opening.onerror = () => reject(opening.error);
+    opening.onsuccess = () => {
+      const db = opening.result;
+      const tx = db.transaction("records", "readwrite");
+      tx.objectStore("records").put(${JSON.stringify(record)});
+      tx.oncomplete = () => { db.close(); resolve(true); };
+      tx.onerror = () => { db.close(); reject(tx.error); };
+      tx.onabort = () => { db.close(); reject(tx.error); };
+    };
+  })`);
+  const readStorageSummary = async () => {
+    const [record, mirror] = await Promise.all([
+      readIndexedDBRecord(),
+      evaluate(`(() => {
+        const value = JSON.parse(localStorage.getItem("daiyn-ubt-progress-v1") || "null");
+        return { goal: value?.dailyGoalMinutes, revision: value?._savedAt, activeTest: Boolean(value?.activeTest), reviewItems: value?.reviewItems?.length };
+      })()`),
+    ]);
+    return {
+      mirror,
+      saved: { goal: record?.value?.dailyGoalMinutes, revision: record?.revision, activeTest: Boolean(record?.value?.activeTest), reviewItems: record?.value?.reviewItems?.length },
+    };
+  };
+  const waitForSavedProgress = (check, label) => waitFor(async () => check(await readIndexedDBProgress()), label);
   async function click(name) {
     assert.equal(await evaluate(`(() => {
       const node = document.querySelector(${JSON.stringify(name)});
@@ -296,6 +333,7 @@ try {
   assert.equal(await count('[data-action="progress-metric"][data-metric="minutes"][aria-pressed="true"]'), 1);
   await evaluate("document.querySelector('#progress-daily-goal').value='45'; document.querySelector('[data-daily-goal-form] button').click(); true");
   await waitFor(() => evaluate("JSON.parse(localStorage.getItem('daiyn-ubt-progress-v1')||'{}').dailyGoalMinutes===45"), "daily goal save");
+  await waitForSavedProgress((progress) => progress?.dailyGoalMinutes === 45, "daily goal IndexedDB commit");
   const topicPlan = await evaluate(`(() => { const button=document.querySelector('[data-action="plan-topic"]'); return {label:button.closest('.recommendation-card').querySelector('strong').textContent}; })()`);
   await click("[data-action='plan-topic']");
   await waitForElement("#add-task-form");
@@ -304,6 +342,7 @@ try {
   await click('[data-action="toggle-task"]');
   const minutesAfterTask = await evaluate(`JSON.parse(localStorage.getItem('daiyn-ubt-progress-v1')).minutesByDate['${progressDate}']||0`);
   assert.equal(minutesAfterTask - minutesBeforeTask, 15, "completed recommendation updates recorded study minutes");
+  await waitForSavedProgress((progress) => (progress?.minutesByDate?.[progressDate] || 0) >= minutesAfterTask, "completed task IndexedDB commit");
   await click('[data-view="progress"]');
   await waitForElement(".review-queue-card");
   await click('[data-action="review-all"]');
@@ -321,6 +360,10 @@ try {
   await click(selector("finish-now"));
   await click(selector("confirm-finish"));
   await waitForElement(".result-hero");
+  await waitForSavedProgress((progress) => progress?.activeTest === null
+    && progress.latestResult?.mode === "review"
+    && progress.reviewItems.some((item) => item.id === reviewQuestion.id && item.repetitions === 1 && item.intervalDays === 3),
+  "review result IndexedDB commit");
   await click('[data-view="progress"]');
   await waitForElement(".review-queue-card");
   const spacedState = await evaluate(`JSON.parse(localStorage.getItem('daiyn-ubt-progress-v1')).reviewItems.find((item)=>item.id===${JSON.stringify(reviewQuestion.id)})`);
@@ -329,12 +372,38 @@ try {
   await click('[data-view="home"]');
   await waitForElement("#today-progress-label");
   assert.match(await value("#today-progress-label"), /\d+ \/ 45 мин/, "home progress updates after returning from another view");
+  const mirror = await evaluate(`JSON.parse(localStorage.getItem("daiyn-ubt-progress-v1"))`);
+  const staleProgress = await readIndexedDBProgress();
+  staleProgress.dailyGoalMinutes = 30;
+  staleProgress.activeTest = staleProgress.latestResult;
+  staleProgress.reviewItems = [];
+  const staleRevision = Math.max(Date.now() + 1000, mirror._savedAt + 1);
+  await evaluate(`(() => {
+    const value = JSON.parse(localStorage.getItem("daiyn-ubt-progress-v1"));
+    value._savedAt = ${staleRevision};
+    localStorage.setItem("daiyn-ubt-progress-v1", JSON.stringify(value));
+  })()`);
+  await writeIndexedDBRecord({ id: "student-state", value: staleProgress, revision: staleRevision - 1 });
   await call("Page.reload");
-  await waitForElement("#today-progress-label");
+  await waitForElement(mode)
+    .catch(async (error) => { throw new Error(`${error.message}; app ${await evaluate("document.querySelector('#app')?.innerText")}; browser ${errors.join("; ")}`); });
   await click('[data-view="progress"]');
-  await waitForElement(".review-queue-card");
-  assert.equal(await evaluate("document.querySelector('#progress-daily-goal').value"), "45", "daily goal persists after reload");
+  await waitForElement(".review-queue-card")
+    .catch(async (error) => {
+      const ui = await evaluate(`({
+        url: location.href,
+        title: document.querySelector("#app")?.innerText.slice(-500),
+        progressButtons: document.querySelectorAll('[data-view="progress"]').length,
+        activeNav: document.querySelector(".mobile-nav .active")?.dataset.view,
+      })`);
+      throw new Error(`${error.message}; storage ${JSON.stringify(await readStorageSummary())}; ui ${JSON.stringify(ui)}`);
+    });
+  assert.equal(await evaluate("document.querySelector('#progress-daily-goal').value"), "45", `daily goal persists after reload: ${JSON.stringify(await readStorageSummary())}`);
   assert.ok(await count(".review-queue-item") > 0, "mistake collection persists after reload");
+  await waitForSavedProgress((progress) => progress.dailyGoalMinutes === 45
+    && progress.activeTest === null
+    && progress.reviewItems.length > 0,
+  "newer local mirror recovers interrupted IndexedDB write");
   await click('[data-view="library"]');
   await waitForElement('[data-action="library-tab"][data-tab="history"]');
   await click('[data-action="library-tab"][data-tab="history"]');
@@ -368,20 +437,9 @@ try {
     activeTest: fullExamFixture,
     latestResult: null,
   };
-  await evaluate(`new Promise((resolve, reject) => {
-    const request = indexedDB.open("daiyn-ubt-progress", 1);
-    request.onupgradeneeded = () => {
-      if (!request.result.objectStoreNames.contains("records")) request.result.createObjectStore("records", { keyPath: "id" });
-    };
-    request.onerror = () => reject(request.error);
-    request.onsuccess = () => {
-      const db = request.result;
-      const transaction = db.transaction("records", "readwrite");
-      transaction.objectStore("records").put({ id: "student-state", value: ${JSON.stringify(savedProgress)} });
-      transaction.oncomplete = () => { db.close(); resolve(true); };
-      transaction.onerror = () => { db.close(); reject(transaction.error); };
-    };
-  })`);
+  const fixtureRevision = Date.now() + 1000;
+  await evaluate(`localStorage.setItem("daiyn-ubt-progress-v1", JSON.stringify({ ...${JSON.stringify(savedProgress)}, _savedAt: ${fixtureRevision} }))`);
+  await writeIndexedDBRecord({ id: "student-state", value: savedProgress, revision: fixtureRevision });
   await call("Page.reload");
   await waitForElement(prompt);
   assert.ok((await value(".question-number")).includes("Сұрақ 1 / 120"));
