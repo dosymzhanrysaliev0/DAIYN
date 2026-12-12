@@ -7139,15 +7139,15 @@
           "subjectId": "physics",
           "topicId": "v10-mechanical-oscillations",
           "difficulty": "medium",
-          "prompt": "Үйкеліссіз серіппелі тербелісте жүк тепе-теңдіктен амплитуданың жартысына тең қашықтықта тұр. Кинетикалық энергия толық энергияның қандай бөлігі?",
+          "prompt": "Үйкеліссіз серіппелі жүйеде жүк t = 0 мезетінде тепе-теңдік нүктесінен оң бағытта өтті. A > 0 және ω > 0 болса, оның ығысу теңдеуі қандай?",
           "answers": [
-            "1/4",
-            "1/2",
-            "1",
-            "3/4"
+            "x = A cos(ωt)",
+            "x = −A cos(ωt)",
+            "x = −A sin(ωt)",
+            "x = A sin(ωt)"
           ],
           "correctIndex": 3,
-          "explanation": "Серпімді энергия ығысудың квадратына пропорционал. x = A/2 кезінде оның үлесі 1/4, қалған 3/4 — кинетикалық энергия.",
+          "explanation": "Синус нөлден басталады, ал x = A sin(ωt) үшін бастапқы жылдамдық v(0) = Aω > 0. Теріс синус кері бағытты, косинус тепе-теңдіктен басқа бастапқы орынды береді.",
           "reviewStatus": "source-verified",
           "questionType": "single-choice",
           "language": "kk",
@@ -7155,20 +7155,20 @@
           "author": "DAIYN",
           "source": {
             "type": "original",
-            "reference": "OpenStax · University Physics Volume 1 · 15.2 Energy in Simple Harmonic Motion",
-            "url": "https://openstax.org/books/university-physics-volume-1/pages/15-2-energy-in-simple-harmonic-motion"
+            "reference": "OpenStax University Physics Volume 1, 15.1 Simple Harmonic Motion",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion"
           },
           "license": "unresolved",
-          "version": 1,
-          "updatedAt": "2026-12-09",
+          "version": 2,
+          "updatedAt": "2026-12-12",
           "practiceVariant": 10,
-          "subtopic": "Ығысудан энергия үлесін табу",
-          "learningObjective": "Ығысудан энергия үлесін табу бойынша физикалық модельді есеп шартына қолдану",
+          "subtopic": "Бастапқы шарттан тербеліс фазасын таңдау",
+          "learningObjective": "Бастапқы координата мен жылдамдықтың бағытына сай ығысу теңдеуін таңдау",
           "officialSection": "Электромагниттік тербелістер",
           "sourceVerification": {
-            "checkedAt": "2026-12-09",
-            "method": "model-assisted-source-comparison",
-            "checkedClaim": "Серпімді энергия ығысудың квадратына пропорционал. x = A/2 кезінде оның үлесі 1/4, қалған 3/4 — кинетикалық энергия."
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Синус нөлден басталады, ал x = A sin(ωt) үшін бастапқы жылдамдық v(0) = Aω > 0. Теріс синус кері бағытты, косинус тепе-теңдіктен басқа бастапқы орынды береді."
           }
         },
         {
