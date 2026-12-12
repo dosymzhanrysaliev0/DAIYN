@@ -30,3 +30,9 @@
 - The Phase 2 build is static-first and has no runtime API, account, database or paid service. Do not deploy, create an arbitrary GitHub destination, or publish content without a configured private repository and the user's explicit release request.
 - `docs/SUBJECT_COVERAGE.md` is generated from official section lists and live bank counts with `npm run coverage`; regenerate it after changing question data or specifications.
 - The GitHub Actions workflow is a scaffold only until the user configures a private Git remote. Never add deploy steps to the quality workflow.
+
+## Master Goal 6.0
+
+- Resume from [CHECKPOINT](docs/CHECKPOINT.md). Confirm the current branch, worktree, last commit and uncommitted changes before editing. Use [MASTER_PLAN](docs/MASTER_PLAN.md) for scope and [TASK_QUEUE](docs/TASK_QUEUE.md) for the next available item.
+- Update CHECKPOINT before and after each small task with its level, previous verified commit, changes, tests, remaining work and the next action. Update ROADMAP and CHANGELOG when the project state changes. Commit tested increments locally.
+- Preserve guest access and existing progress. Account screens can be local prototypes. A real auth provider, a database and device sync each await the owner's approval. Public deployment and GitHub pushes also require separate approval. Do not force push or merge to main.
