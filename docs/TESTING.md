@@ -7,7 +7,9 @@
 - npm run validate — 16 пән банкі, спецификация, 2026 blueprint, қайталану, мәртебелер және мазмұн есебі.
 - npm run coverage — docs/SUBJECT_COVERAGE.md есебін нақты банк пен спецификациядан жаңарту.
 - npm run build — site/ ішінен статикалық жинақ және 18 беттің метадерегі.
+- npm run build:dev — жергілікті әзірлеу жинағын `dist-dev/` бумасына жазады.
 - npm run check:build — canonical URL, sitemap, robots, JSON-LD және CSS файлын тексереді; public question JSON ішінде тек approved жазба қалатынын және мақұлданған жазбасы жоқ пәннің банк файлы болмайтынын тексереді.
+- npm run check:build -- --previews — үш жинақ жасалғанда режимдерді, банк оқшаулауын және preview беттеріндегі noindex баптауын салыстырады.
 - npm run dev немесе npm run preview — тек жергілікті loopback сервері.
 - npm run build:private-preview және npm run preview:private — noindex Private Preview құрып/loopback-та ашады.
 - npm run test:browser — PATH пен macOS-тағы стандартты орындардан Chromium/Chrome тауып, public/private режимдерін тексереді.

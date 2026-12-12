@@ -37,6 +37,7 @@ jobs:
           npm run coverage
           git diff --exit-code -- docs/SUBJECT_COVERAGE.md
           npm run build
-          npm run check:build
+          npm run build:dev
           npm run build:private-preview
+          npm run check:build -- --previews
           CHROMIUM=google-chrome CHROMIUM_OUTER_SANDBOX=1 BROWSER_DEBUG=1 npm run test:browser

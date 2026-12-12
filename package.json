@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Static-first free ҰБТ study demo",
   "scripts": {
-    "dev": "node scripts/build.mjs --source-preview && node scripts/serve.mjs dist",
+    "dev": "npm run build:dev && node scripts/serve.mjs dist-dev",
     "admin": "node scripts/admin.mjs",
     "validate": "node scripts/validate.mjs",
     "coverage": "node scripts/coverage-report.mjs",
@@ -15,6 +15,7 @@
     "test:browser": "node test/browser.mjs",
     "build": "node scripts/build.mjs",
     "check:build": "node scripts/check-build.mjs",
+    "build:dev": "node scripts/build.mjs --source-preview",
     "build:private-preview": "node scripts/build.mjs --private-preview",
     "preview:private": "node scripts/serve.mjs dist-preview",
     "preview": "node scripts/serve.mjs dist",

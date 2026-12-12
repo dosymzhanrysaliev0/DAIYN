@@ -85,6 +85,33 @@ for (const subject of manifest.subjects) {
 }
 const guideCss = await stat(path.join(dist, "subject-guide.css")).catch(() => null);
 if (!guideCss?.isFile()) errors.push("Subject guide stylesheet is missing from the build.");
+if (process.argv.includes("--previews")) {
+  for (const [folder, mode] of [["dist-dev", "source-preview"], ["dist-preview", "private-preview"]]) {
+    const readPreview = (file) => readFile(path.join(root, folder, file), "utf8");
+    const previewManifest = JSON.parse(await readPreview("data/manifest.json"));
+    if (previewManifest.buildMode !== mode || previewManifest.privatePreview !== (mode === "private-preview")) {
+      errors.push(`${folder}: unexpected build mode.`);
+    }
+    if (!/^Disallow: \/$/m.test(await readPreview("robots.txt")) || !(await readPreview("_headers")).includes("X-Robots-Tag: noindex, nofollow")) {
+      errors.push(`${folder}: preview indexing restrictions are missing.`);
+    }
+    for (const file of pages.map(([file]) => file)) {
+      if (!(await readPreview(file)).includes('name="robots" content="noindex, nofollow"')) errors.push(`${folder}/${file}: noindex meta is missing.`);
+    }
+    for (const subject of manifest.subjects) {
+      const previewBank = JSON.parse(await readPreview(`data/${subject.file}`));
+      if (previewBank.topics.flatMap((topic) => topic.questions).length !== subject.questionCount) {
+        errors.push(`${folder}/${subject.id}: preview bank is incomplete.`);
+      }
+      if (mode === "source-preview") {
+        const readiness = previewManifest.subjects.find(({ id }) => id === subject.id)?.fullExam?.ready;
+        if (readiness !== builtManifest.subjects.find(({ id }) => id === subject.id)?.fullExam?.ready) {
+          errors.push(`${folder}/${subject.id}: source-preview bypasses approved-only full exam readiness.`);
+        }
+      }
+    }
+  }
+}
 if (errors.length) {
   console.error(`Build checks failed (${errors.length}):\n- ${errors.join("\n- ")}`);
   process.exitCode = 1;
