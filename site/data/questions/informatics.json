@@ -7579,6 +7579,723 @@
           }
         }
       ]
+    },
+    {
+      "id": "full-preview-informatics-formats",
+      "title": "Python деректер құрылымдары мен алгоритмдері",
+      "questions": [
+        {
+          "id": "full-preview-informatics-formats-multi-1",
+          "subjectId": "informatics",
+          "topicId": "full-preview-informatics-formats",
+          "difficulty": "easy",
+          "prompt": "A = [18, 4, 21, 9] тізімі үшін мәні 21 шығатын өрнектерді таңда.",
+          "answers": [
+            "A[1]",
+            "A[-1]",
+            "A[2]",
+            "A[-2]",
+            "A[1:3]",
+            "A[0] + A[1]"
+          ],
+          "correctIndices": [
+            2,
+            3
+          ],
+          "scoringRule": "ntc-rule-18-2024",
+          "explanation": "Нөлден санағанда 21 санының индексі 2, соңынан санағанда −2.",
+          "reviewStatus": "source-verified",
+          "questionType": "multiple-select",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "Python Tutorial §3, Lists and numeric operations",
+            "url": "https://docs.python.org/3/tutorial/introduction.html"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Тізім индекстері",
+          "learningObjective": "Оң және теріс индекстерді бір тізімде қолдану.",
+          "officialSection": "Компьютерлік ойлау",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Нөлден санағанда 21 санының индексі 2, соңынан санағанда −2."
+          }
+        },
+        {
+          "id": "full-preview-informatics-formats-multi-2",
+          "subjectId": "informatics",
+          "topicId": "full-preview-informatics-formats",
+          "difficulty": "easy",
+          "prompt": "D = {\"мамыр\": 5, \"қазан\": 10} сөздігі туралы дұрыс тұжырымдарды таңда.",
+          "answers": [
+            "D[\"қазан\"] мәні 10",
+            "D.get(\"сәуір\", 4) мәні 4",
+            "\"сәуір\" in D мәні True",
+            "len(D) мәні 15",
+            "D.get(\"сәуір\", 4) сөздікке \"сәуір\" кілтін қосады",
+            "list(D.values()) тізімінің ұзындығы 10"
+          ],
+          "correctIndices": [
+            0,
+            1
+          ],
+          "scoringRule": "ntc-rule-18-2024",
+          "explanation": "D[\"қазан\"] тиісті 10 мәнін береді. Жоқ кілтке get әдісі 4 әдепкі мәнін қайтарады және сөздікке өзгеріс енгізбейді.",
+          "reviewStatus": "source-verified",
+          "questionType": "multiple-select",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "Python Tutorial §5, Data Structures",
+            "url": "https://docs.python.org/3/tutorial/datastructures.html"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Сөздік әдістері",
+          "learningObjective": "Кілт, мән және әдепкі мән ұғымдарын ажырату.",
+          "officialSection": "Компьютерлік ойлау",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "D[\"қазан\"] тиісті 10 мәнін береді. Жоқ кілтке get әдісі 4 әдепкі мәнін қайтарады және сөздікке өзгеріс енгізбейді."
+          }
+        },
+        {
+          "id": "full-preview-informatics-formats-multi-3",
+          "subjectId": "informatics",
+          "topicId": "full-preview-informatics-formats",
+          "difficulty": "medium",
+          "prompt": "A = [3, 8, 2, 5, 11]. Қай өрнектер [11, 5, 2] нәтижесін береді?",
+          "answers": [
+            "A[-3:]",
+            "A[:3][::-1]",
+            "list(reversed(A[2:]))",
+            "A[::-1][:3]",
+            "A[4:2:-1]",
+            "A[-2:][::-1]"
+          ],
+          "correctIndices": [
+            2,
+            3
+          ],
+          "scoringRule": "ntc-rule-18-2024",
+          "explanation": "A[2:] мәні [2, 5, 11], оны кері аударса [11, 5, 2]. Толық тізімді кері аударып, алғашқы үш элементті алу да дәл осы нәтижені береді.",
+          "reviewStatus": "source-verified",
+          "questionType": "multiple-select",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "Python documentation, Built-in types",
+            "url": "https://docs.python.org/3/library/stdtypes.html"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Кесінді және кері реттілік",
+          "learningObjective": "Кесіндідегі шекаралар мен теріс қадамды түсіндіру.",
+          "officialSection": "Компьютерлік ойлау",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "A[2:] мәні [2, 5, 11], оны кері аударса [11, 5, 2]. Толық тізімді кері аударып, алғашқы үш элементті алу да дәл осы нәтижені береді."
+          }
+        },
+        {
+          "id": "full-preview-informatics-formats-multi-4",
+          "subjectId": "informatics",
+          "topicId": "full-preview-informatics-formats",
+          "difficulty": "medium",
+          "prompt": "P = {1, 2, 5}, Q = {2, 4, 5}. Дұрыс теңдіктерді таңда.",
+          "answers": [
+            "P & Q == {2, 5}",
+            "P - Q == {4}",
+            "P | Q == {1, 2, 5}",
+            "P ^ Q == {1, 4}",
+            "Q - P == {4}",
+            "P & Q == {1, 4}"
+          ],
+          "correctIndices": [
+            0,
+            3,
+            4
+          ],
+          "scoringRule": "ntc-rule-18-2024",
+          "explanation": "Ортақ элементтер 2 мен 5. Тек бір жиында кездесетіндері 1 мен 4, ал Q жиынында ғана кездесетіні 4.",
+          "reviewStatus": "source-verified",
+          "questionType": "multiple-select",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "Python Tutorial §5, Data Structures",
+            "url": "https://docs.python.org/3/tutorial/datastructures.html"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Жиын амалдары",
+          "learningObjective": "Қиылысу, айырма және симметриялық айырманы есептеу.",
+          "officialSection": "Компьютерлік ойлау",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ортақ элементтер 2 мен 5. Тек бір жиында кездесетіндері 1 мен 4, ал Q жиынында ғана кездесетіні 4."
+          }
+        },
+        {
+          "id": "full-preview-informatics-formats-multi-5",
+          "subjectId": "informatics",
+          "topicId": "full-preview-informatics-formats",
+          "difficulty": "hard",
+          "prompt": "n = 0 және m = 18. Қай Python өрнектері қате тудырмай True қайтарады?",
+          "answers": [
+            "m % 4 == 0 and n == 0",
+            "n != 0 and m // n > 2",
+            "n == 0 or m // n > 2",
+            "m % 4 == 2 and m // 4 == 4",
+            "n == 0 and m // n > 2",
+            "m // 4 == 5"
+          ],
+          "correctIndices": [
+            2,
+            3
+          ],
+          "scoringRule": "ntc-rule-18-2024",
+          "explanation": "or амалының алғашқы шарты рас, сондықтан нөлге бөлу орындалмайды. Сондай-ақ 18 қалдықпен бөлінгенде қалдық 2, ал бүтін бөлінді 4.",
+          "reviewStatus": "source-verified",
+          "questionType": "multiple-select",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "Python documentation, Built-in types",
+            "url": "https://docs.python.org/3/library/stdtypes.html"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Шарт, модуль және қысқа тұйықталу",
+          "learningObjective": "Шарттың орындалу жолын және өрнектің қысқа тұйықталуын тексеру.",
+          "officialSection": "Компьютерлік ойлау",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "or амалының алғашқы шарты рас, сондықтан нөлге бөлу орындалмайды. Сондай-ақ 18 қалдықпен бөлінгенде қалдық 2, ал бүтін бөлінді 4."
+          }
+        },
+        {
+          "id": "full-preview-informatics-formats-match-1",
+          "subjectId": "informatics",
+          "topicId": "full-preview-informatics-formats",
+          "difficulty": "easy",
+          "prompt": "Әр әрекетке тиісті Python тізім әдісін сәйкестендір.",
+          "pairs": [
+            {
+              "leftId": "item-1",
+              "rightId": "option-1",
+              "left": "Соңына бір элемент қосу",
+              "right": "append(x)"
+            },
+            {
+              "leftId": "item-2",
+              "rightId": "option-3",
+              "left": "Берілген индекстегі элементті алып, оны қайтару",
+              "right": "pop(i)"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "option-1",
+              "text": "append(x)"
+            },
+            {
+              "id": "option-2",
+              "text": "sort()"
+            },
+            {
+              "id": "option-3",
+              "text": "pop(i)"
+            },
+            {
+              "id": "option-4",
+              "text": "count(x)"
+            }
+          ],
+          "scoringRule": "matching-each-pair",
+          "explanation": "append(x) соңына қосады, pop(i) берілген индекстегі элементті өшіріп, оны қайтарады.",
+          "reviewStatus": "source-verified",
+          "questionType": "matching",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "Python Tutorial §5, Data Structures",
+            "url": "https://docs.python.org/3/tutorial/datastructures.html"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Тізім әдістері",
+          "learningObjective": "Элементті қосу және индекспен жою әдістерін ажырату.",
+          "officialSection": "Компьютерлік ойлау",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "append(x) соңына қосады, pop(i) берілген индекстегі элементті өшіріп, оны қайтарады."
+          }
+        },
+        {
+          "id": "full-preview-informatics-formats-match-2",
+          "subjectId": "informatics",
+          "topicId": "full-preview-informatics-formats",
+          "difficulty": "easy",
+          "prompt": "A — сандар тізімі. Әр өрнекке оның нәтижесінің сипаттамасын таңда.",
+          "pairs": [
+            {
+              "leftId": "item-1",
+              "rightId": "option-4",
+              "left": "sorted(A)",
+              "right": "Өсу ретімен орналасқан жаңа тізім"
+            },
+            {
+              "leftId": "item-2",
+              "rightId": "option-2",
+              "left": "sum(A)",
+              "right": "Элементтердің қосындысы"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "option-1",
+              "text": "Элементтердің арифметикалық ортасы"
+            },
+            {
+              "id": "option-2",
+              "text": "Элементтердің қосындысы"
+            },
+            {
+              "id": "option-3",
+              "text": "Бастапқы тізімнің ұзындығы"
+            },
+            {
+              "id": "option-4",
+              "text": "Өсу ретімен орналасқан жаңа тізім"
+            }
+          ],
+          "scoringRule": "matching-each-pair",
+          "explanation": "sorted(A) әдепкіде өсу ретімен реттелген жаңа тізім береді. sum(A) сандардың қосындысын есептейді.",
+          "reviewStatus": "source-verified",
+          "questionType": "matching",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "Python documentation, Built-in functions",
+            "url": "https://docs.python.org/3/library/functions.html"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Функция және әдіс",
+          "learningObjective": "Сандарды қосатын немесе өсу ретімен орналастыратын құралды тану.",
+          "officialSection": "Компьютерлік ойлау",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "sorted(A) әдепкіде өсу ретімен реттелген жаңа тізім береді. sum(A) сандардың қосындысын есептейді."
+          }
+        },
+        {
+          "id": "full-preview-informatics-formats-match-3",
+          "subjectId": "informatics",
+          "topicId": "full-preview-informatics-formats",
+          "difficulty": "medium",
+          "prompt": "Әр өрнекті ол құратын тізіммен сәйкестендір.",
+          "pairs": [
+            {
+              "leftId": "item-1",
+              "rightId": "option-3",
+              "left": "list(range(2, 10, 3))",
+              "right": "[2, 5, 8]"
+            },
+            {
+              "leftId": "item-2",
+              "rightId": "option-1",
+              "left": "list(range(10, 2, -3))",
+              "right": "[10, 7, 4]"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "option-1",
+              "text": "[10, 7, 4]"
+            },
+            {
+              "id": "option-2",
+              "text": "[2, 5, 8, 10]"
+            },
+            {
+              "id": "option-3",
+              "text": "[2, 5, 8]"
+            },
+            {
+              "id": "option-4",
+              "text": "[10, 7, 4, 2]"
+            }
+          ],
+          "scoringRule": "matching-each-pair",
+          "explanation": "range бастапқы мәннен қадам бойынша ілгерілейді және соңғы шекараны қоспайды. Бірінші тізім [2, 5, 8], екінші тізім [10, 7, 4].",
+          "reviewStatus": "source-verified",
+          "questionType": "matching",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "Python Tutorial §4, More Control Flow Tools",
+            "url": "https://docs.python.org/3/tutorial/controlflow.html"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "range қадамы мен бағыты",
+          "learningObjective": "range аргументтерінен оң және теріс қадамды анықтау.",
+          "officialSection": "Компьютерлік ойлау",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "range бастапқы мәннен қадам бойынша ілгерілейді және соңғы шекараны қоспайды. Бірінші тізім [2, 5, 8], екінші тізім [10, 7, 4]."
+          }
+        },
+        {
+          "id": "full-preview-informatics-formats-match-4",
+          "subjectId": "informatics",
+          "topicId": "full-preview-informatics-formats",
+          "difficulty": "medium",
+          "prompt": "Әр Python өрнегін оның сандық мәнімен сәйкестендір.",
+          "pairs": [
+            {
+              "leftId": "item-1",
+              "rightId": "option-3",
+              "left": "len([2, 3] * 4)",
+              "right": "8"
+            },
+            {
+              "leftId": "item-2",
+              "rightId": "option-1",
+              "left": "len([[2, 3]] * 4)",
+              "right": "4"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "option-1",
+              "text": "4"
+            },
+            {
+              "id": "option-2",
+              "text": "6"
+            },
+            {
+              "id": "option-3",
+              "text": "8"
+            },
+            {
+              "id": "option-4",
+              "text": "2"
+            }
+          ],
+          "scoringRule": "matching-each-pair",
+          "explanation": "Бірінші тізімде екі сан төрт рет қайталанады, ұзындығы 8. Екінші тізімде бір ішкі тізім төрт рет қайталанады, сыртқы ұзындығы 4.",
+          "reviewStatus": "source-verified",
+          "questionType": "matching",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "Python documentation, Built-in types",
+            "url": "https://docs.python.org/3/library/stdtypes.html"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Теңдік, қайталау және ұзындық",
+          "learningObjective": "Тізімді көбейту мен ішкі тізімді санаудың айырмасын түсіндіру.",
+          "officialSection": "Компьютерлік ойлау",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бірінші тізімде екі сан төрт рет қайталанады, ұзындығы 8. Екінші тізімде бір ішкі тізім төрт рет қайталанады, сыртқы ұзындығы 4."
+          }
+        },
+        {
+          "id": "full-preview-informatics-formats-match-5",
+          "subjectId": "informatics",
+          "topicId": "full-preview-informatics-formats",
+          "difficulty": "hard",
+          "prompt": "A = [(2, \"b\"), (1, \"a\"), (2, \"a\"), (1, \"c\")]. Әр өрнекті нәтиженің алғашқы элементімен сәйкестендір.",
+          "pairs": [
+            {
+              "leftId": "item-1",
+              "rightId": "option-2",
+              "left": "sorted(A, key=lambda x: (x[0], x[1]))",
+              "right": "(1, \"a\")"
+            },
+            {
+              "leftId": "item-2",
+              "rightId": "option-4",
+              "left": "sorted(A, key=lambda x: (-x[0], x[1]))",
+              "right": "(2, \"a\")"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "option-1",
+              "text": "(1, \"c\")"
+            },
+            {
+              "id": "option-2",
+              "text": "(1, \"a\")"
+            },
+            {
+              "id": "option-3",
+              "text": "(2, \"b\")"
+            },
+            {
+              "id": "option-4",
+              "text": "(2, \"a\")"
+            }
+          ],
+          "scoringRule": "matching-each-pair",
+          "explanation": "Бірінші кілтте сан өсу ретімен, екіншісінде бастапқы сан кему ретімен жүреді. Тең сандарда \"a\" бірінші орналасады.",
+          "reviewStatus": "source-verified",
+          "questionType": "matching",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "Python documentation, Built-in functions",
+            "url": "https://docs.python.org/3/library/functions.html"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Реттеу кілттері",
+          "learningObjective": "Кортеж құрамдастары бойынша реттеуді және тең мәндер ретін есептеу.",
+          "officialSection": "Компьютерлік ойлау",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бірінші кілтте сан өсу ретімен, екіншісінде бастапқы сан кему ретімен жүреді. Тең сандарда \"a\" бірінші орналасады."
+          }
+        },
+        {
+          "id": "full-preview-informatics-formats-context-1",
+          "subjectId": "informatics",
+          "topicId": "full-preview-informatics-formats",
+          "difficulty": "easy",
+          "prompt": "visits[-1] өрнегінің мәні қандай?",
+          "answers": [
+            "7",
+            "12",
+            "21",
+            "15"
+          ],
+          "correctIndex": 2,
+          "contextId": "full-preview-informatics-formats-case",
+          "context": "Мектеп үйірмесі Python тілінде 5 күннің келуші санын өңдейді. Күн ретімен visits = [12, 7, 15, 7, 21] деп жазылған. Бірінші күннің индексі — 0. Қарбалас күнде кемінде 12 келуші болады. Әр тапсырма бастапқы тізіммен жеке орындалады.",
+          "explanation": "−1 индексі тізімнің соңғы элементі 21-ді береді.",
+          "reviewStatus": "source-verified",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "Python Tutorial §3, Lists and numeric operations",
+            "url": "https://docs.python.org/3/tutorial/introduction.html"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Алғашқы және соңғы элемент",
+          "learningObjective": "Тізімдегі соңғы мәнді теріс индекспен алу.",
+          "officialSection": "Компьютерлік ойлау",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "−1 индексі тізімнің соңғы элементі 21-ді береді."
+          }
+        },
+        {
+          "id": "full-preview-informatics-formats-context-2",
+          "subjectId": "informatics",
+          "topicId": "full-preview-informatics-formats",
+          "difficulty": "easy",
+          "prompt": "visits.count(7) нені қайтарады?",
+          "answers": [
+            "2",
+            "1",
+            "3",
+            "5"
+          ],
+          "correctIndex": 0,
+          "contextId": "full-preview-informatics-formats-case",
+          "context": "Мектеп үйірмесі Python тілінде 5 күннің келуші санын өңдейді. Күн ретімен visits = [12, 7, 15, 7, 21] деп жазылған. Бірінші күннің индексі — 0. Қарбалас күнде кемінде 12 келуші болады. Әр тапсырма бастапқы тізіммен жеке орындалады.",
+          "explanation": "7 мәні екі жерде, индекстері 1 және 3 болған күндерде кездеседі.",
+          "reviewStatus": "source-verified",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "Python Tutorial §5, Data Structures",
+            "url": "https://docs.python.org/3/tutorial/datastructures.html"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Тізімдегі мән жиілігі",
+          "learningObjective": "count әдісімен мәннің неше рет кездесетінін анықтау.",
+          "officialSection": "Компьютерлік ойлау",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "7 мәні екі жерде, индекстері 1 және 3 болған күндерде кездеседі."
+          }
+        },
+        {
+          "id": "full-preview-informatics-formats-context-3",
+          "subjectId": "informatics",
+          "topicId": "full-preview-informatics-formats",
+          "difficulty": "medium",
+          "prompt": "[n for n in visits if n >= 12] нәтижесі қандай?",
+          "answers": [
+            "[21, 15, 12]",
+            "[12, 15, 21]",
+            "[15, 21]",
+            "[7, 7, 12]"
+          ],
+          "correctIndex": 1,
+          "contextId": "full-preview-informatics-formats-case",
+          "context": "Мектеп үйірмесі Python тілінде 5 күннің келуші санын өңдейді. Күн ретімен visits = [12, 7, 15, 7, 21] деп жазылған. Бірінші күннің индексі — 0. Қарбалас күнде кемінде 12 келуші болады. Әр тапсырма бастапқы тізіммен жеке орындалады.",
+          "explanation": "Шартқа 12, 15, 21 сәйкес келеді. Тізімдік өрнек олардың ретін сақтайды.",
+          "reviewStatus": "source-verified",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "Python Tutorial §5, Data Structures",
+            "url": "https://docs.python.org/3/tutorial/datastructures.html"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Шартпен іріктеу",
+          "learningObjective": "Тізімдік өрнекпен деректі бастапқы ретте сүзу.",
+          "officialSection": "Компьютерлік ойлау",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Шартқа 12, 15, 21 сәйкес келеді. Тізімдік өрнек олардың ретін сақтайды."
+          }
+        },
+        {
+          "id": "full-preview-informatics-formats-context-4",
+          "subjectId": "informatics",
+          "topicId": "full-preview-informatics-formats",
+          "difficulty": "medium",
+          "prompt": "[i for i, n in enumerate(visits) if n >= 12] нәтижесі қандай?",
+          "answers": [
+            "[1, 3, 5]",
+            "[0, 2, 4, 5]",
+            "[12, 15, 21]",
+            "[0, 2, 4]"
+          ],
+          "correctIndex": 3,
+          "contextId": "full-preview-informatics-formats-case",
+          "context": "Мектеп үйірмесі Python тілінде 5 күннің келуші санын өңдейді. Күн ретімен visits = [12, 7, 15, 7, 21] деп жазылған. Бірінші күннің индексі — 0. Қарбалас күнде кемінде 12 келуші болады. Әр тапсырма бастапқы тізіммен жеке орындалады.",
+          "explanation": "enumerate әдепкіде 0-ден санайды. 12, 15 және 21 мәндерінің индекстері 0, 2 және 4.",
+          "reviewStatus": "source-verified",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "Python documentation, Built-in functions",
+            "url": "https://docs.python.org/3/library/functions.html"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Индекс пен мәнді қатар іріктеу",
+          "learningObjective": "enumerate көмегімен шартқа сай мәндердің индекстерін табу.",
+          "officialSection": "Компьютерлік ойлау",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "enumerate әдепкіде 0-ден санайды. 12, 15 және 21 мәндерінің индекстері 0, 2 және 4."
+          }
+        },
+        {
+          "id": "full-preview-informatics-formats-context-5",
+          "subjectId": "informatics",
+          "topicId": "full-preview-informatics-formats",
+          "difficulty": "hard",
+          "prompt": "sum([visits[i] - visits[i-1] for i in range(1, len(visits)) if visits[i] > visits[i-1]]) нәтижесі қандай?",
+          "answers": [
+            "9",
+            "14",
+            "22",
+            "31"
+          ],
+          "correctIndex": 2,
+          "contextId": "full-preview-informatics-formats-case",
+          "context": "Мектеп үйірмесі Python тілінде 5 күннің келуші санын өңдейді. Күн ретімен visits = [12, 7, 15, 7, 21] деп жазылған. Бірінші күннің индексі — 0. Қарбалас күнде кемінде 12 келуші болады. Әр тапсырма бастапқы тізіммен жеке орындалады.",
+          "explanation": "Өсу 7-ден 15-ке және 7-ден 21-ге ауысқанда болады. Өсімдер 8 және 14; қосындысы 22.",
+          "reviewStatus": "source-verified",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "Python Tutorial §5, Data Structures",
+            "url": "https://docs.python.org/3/tutorial/datastructures.html"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Көршілес күндерді салыстыру",
+          "learningObjective": "range, индекстеу және сүзгі арқылы оң өзгерістерді қосу.",
+          "officialSection": "Компьютерлік ойлау",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Өсу 7-ден 15-ке және 7-ден 21-ге ауысқанда болады. Өсімдер 8 және 14; қосындысы 22."
+          }
+        }
+      ]
     }
   ]
 }

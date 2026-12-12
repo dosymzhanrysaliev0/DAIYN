@@ -7585,6 +7585,724 @@
           "officialSection": "Қолданбалы кіріктірілген ғылымдар"
         }
       ]
+    },
+    {
+      "id": "full-preview-biology-formats",
+      "title": "Өсімдік ұлпалары және экожүйедегі байланыстар",
+      "questions": [
+        {
+          "id": "full-preview-biology-formats-multi-1",
+          "subjectId": "biology",
+          "topicId": "full-preview-biology-formats",
+          "difficulty": "easy",
+          "prompt": "Гүлді өсімдіктің өркен жүйесіне кіретін мүшелерді таңда.",
+          "answers": [
+            "Негізгі тамыр",
+            "Жапырақ",
+            "Жанама тамыр",
+            "Сабақ",
+            "Гүл",
+            "Тамыр оймақшасы"
+          ],
+          "correctIndices": [
+            1,
+            3,
+            4
+          ],
+          "scoringRule": "ntc-rule-18-2024",
+          "explanation": "Жапырақ, сабақ және гүл — өркен жүйесінің мүшелері. Негізгі және жанама тамыр, тамыр оймақшасы тамыр жүйесіне жатады.",
+          "reviewStatus": "source-verified",
+          "questionType": "multiple-select",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, §30.1 The Plant Body",
+            "url": "https://openstax.org/books/biology-2e/pages/30-1-the-plant-body"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Өсімдіктің мүшелер жүйесі",
+          "learningObjective": "Тамыр және өркен жүйелерінің мүшелерін анықтау.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жапырақ, сабақ және гүл — өркен жүйесінің мүшелері. Негізгі және жанама тамыр, тамыр оймақшасы тамыр жүйесіне жатады."
+          }
+        },
+        {
+          "id": "full-preview-biology-formats-multi-2",
+          "subjectId": "biology",
+          "topicId": "full-preview-biology-formats",
+          "difficulty": "easy",
+          "prompt": "Өсімдіктің өткізгіш ұлпалары туралы дұрыс тұжырымдарды таңда.",
+          "answers": [
+            "Ксилема су мен еріген минералдарды тасымалдайды",
+            "Флоэмада фотосинтез өнімдері тасымалданады",
+            "Ксилеманың негізгі жүгі — жапырақта түзілген сахароза",
+            "Ксилема тек гүлде болады",
+            "Флоэма тек тамырдан жапыраққа тасымалдайды",
+            "Екі ұлпа да зат тасымалына қатыспайды"
+          ],
+          "correctIndices": [
+            0,
+            1
+          ],
+          "scoringRule": "ntc-rule-18-2024",
+          "explanation": "Ксилема су мен минералдардың қозғалысына қатысады. Флоэма органикалық өнімдерді түзілетін не жиналатын жерінен қажет мүшеге жеткізеді.",
+          "reviewStatus": "source-verified",
+          "questionType": "multiple-select",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, §30.5 Transport of Water and Solutes in Plants",
+            "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Ксилема және флоэма",
+          "learningObjective": "Өткізгіш ұлпалардың тасымалдайтын заттарын ажырату.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ксилема су мен минералдардың қозғалысына қатысады. Флоэма органикалық өнімдерді түзілетін не жиналатын жерінен қажет мүшеге жеткізеді."
+          }
+        },
+        {
+          "id": "full-preview-biology-formats-multi-3",
+          "subjectId": "biology",
+          "topicId": "full-preview-biology-formats",
+          "difficulty": "medium",
+          "prompt": "Қорек пен мекен орны шектеулі популяция өсуі туралы дұрыс тұжырымдарды таңда.",
+          "answers": [
+            "Логистикалық модельде популяция ортаның сыйымдылығына жақындайды",
+            "Тұрақты шектеулі ортада популяция шексіз экспоненциалды өседі",
+            "Ресурстар тапшы болса, өсу баяулауы мүмкін",
+            "Ортаның сыйымдылығы алғашқы даралар санына ғана тәуелді",
+            "Экспоненциалды модельге ортаның сыйымдылығы міндетті түрде кіреді",
+            "Сыйымдылық кез келген орта үшін бір ғана тұрақты сан"
+          ],
+          "correctIndices": [
+            0,
+            2
+          ],
+          "scoringRule": "ntc-rule-18-2024",
+          "explanation": "Логистикалық модельде ресурс шектеулі болғандықтан өсу қарқыны сыйымдылыққа таяғанда азаяды.",
+          "reviewStatus": "source-verified",
+          "questionType": "multiple-select",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, §45.3 Environmental Limits to Population Growth",
+            "url": "https://openstax.org/books/biology-2e/pages/45-3-environmental-limits-to-population-growth"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Популяция өсімінің шектері",
+          "learningObjective": "Ресурс қоры және ортаның сыйымдылығы модельдерін ажырату.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Логистикалық модельде ресурс шектеулі болғандықтан өсу қарқыны сыйымдылыққа таяғанда азаяды."
+          }
+        },
+        {
+          "id": "full-preview-biology-formats-multi-4",
+          "subjectId": "biology",
+          "topicId": "full-preview-biology-formats",
+          "difficulty": "medium",
+          "prompt": "Қай тұжырымдар ағзалардың өзара қатынасын дұрыс сипаттайды?",
+          "answers": [
+            "Мутуализм екі түрге де пайда әкеледі",
+            "Комменсализмде екі түр де зиян шегеді",
+            "Бәсекеде ортақ шектеулі ресурсты пайдалану екі жаққа да шығын әкелуі мүмкін",
+            "Жыртқыштықта жыртқыш пен жемтік әрдайым пайда көреді",
+            "Комменсализмде бір түрге пайда, екінші түрге елеулі әсер болмауы мүмкін",
+            "Бәсеке бір түрдің ішінде жүре алмайды"
+          ],
+          "correctIndices": [
+            0,
+            2,
+            4
+          ],
+          "scoringRule": "ntc-rule-18-2024",
+          "explanation": "Мутуализмде екі жақ ұтады. Тапшы ресурс үшін бәсеке екі жаққа салмақ түсіреді. Комменсализмде бір жақ ұтады, екіншісіне елеулі пайда не зиян тимейді.",
+          "reviewStatus": "source-verified",
+          "questionType": "multiple-select",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, §45.6 Community Ecology",
+            "url": "https://openstax.org/books/biology-2e/pages/45-6-community-ecology"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Түраралық қатынастар",
+          "learningObjective": "Дараларға пайдасы мен шығынына қарап экологиялық байланысты анықтау.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Мутуализмде екі жақ ұтады. Тапшы ресурс үшін бәсеке екі жаққа салмақ түсіреді. Комменсализмде бір жақ ұтады, екіншісіне елеулі пайда не зиян тимейді."
+          }
+        },
+        {
+          "id": "full-preview-biology-formats-multi-5",
+          "subjectId": "biology",
+          "topicId": "full-preview-biology-formats",
+          "difficulty": "hard",
+          "prompt": "Басқа жағдайлар өзгермей, жапырақ саңылаулары ашық қалғанда, қай жеке өзгерістер әдетте транспирацияны күшейтеді?",
+          "answers": [
+            "Ауаның салыстырмалы ылғалы артады",
+            "Ауаның салыстырмалы ылғалы төмендейді",
+            "Жапырақ айналасындағы ылғалды ауаны жел таратады",
+            "Жапырақтың температурасы ауа температурасымен бірге төмендейді",
+            "Жел бәсеңдеп, жапырақ маңында ылғал ауа жиналады",
+            "Жапырақтың ашық булану беті кішірейеді"
+          ],
+          "correctIndices": [
+            1,
+            2
+          ],
+          "scoringRule": "ntc-rule-18-2024",
+          "explanation": "Құрғақ ауа жапырақ пен орта арасындағы су буы айырмасын ұлғайтады. Жел жапыраққа жиналған ылғалды ауаны әкетеді, бұл белгілі шарттарда булануды тездетеді.",
+          "reviewStatus": "source-verified",
+          "questionType": "multiple-select",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, §30.5 Transport of Water and Solutes in Plants",
+            "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Транспирацияны салыстыру",
+          "learningObjective": "Сыртқы жағдайлардың су булануына әсерін жеке факторлар бойынша бағалау.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Құрғақ ауа жапырақ пен орта арасындағы су буы айырмасын ұлғайтады. Жел жапыраққа жиналған ылғалды ауаны әкетеді, бұл белгілі шарттарда булануды тездетеді."
+          }
+        },
+        {
+          "id": "full-preview-biology-formats-match-1",
+          "subjectId": "biology",
+          "topicId": "full-preview-biology-formats",
+          "difficulty": "easy",
+          "prompt": "Ұлпа топтарын негізгі қызметімен сәйкестендір.",
+          "pairs": [
+            {
+              "leftId": "item-1",
+              "rightId": "option-4",
+              "left": "Жабын ұлпа",
+              "right": "Өсімдік мүшесінің беткі қорғанышы"
+            },
+            {
+              "leftId": "item-2",
+              "rightId": "option-2",
+              "left": "Өткізгіш ұлпа",
+              "right": "Су мен органикалық заттардың алысқа тасымалы"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "option-1",
+              "text": "Гүлдегі тозаңдануды қамтамасыз ету"
+            },
+            {
+              "id": "option-2",
+              "text": "Су мен органикалық заттардың алысқа тасымалы"
+            },
+            {
+              "id": "option-3",
+              "text": "Буындардың жиырылуы"
+            },
+            {
+              "id": "option-4",
+              "text": "Өсімдік мүшесінің беткі қорғанышы"
+            }
+          ],
+          "scoringRule": "matching-each-pair",
+          "explanation": "Жабын ұлпа мүшені сыртынан қорғайды. Өткізгіш ұлпа суды және органикалық заттарды тасымалдайтын ксилема мен флоэмадан тұрады.",
+          "reviewStatus": "source-verified",
+          "questionType": "matching",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, §30.1 The Plant Body",
+            "url": "https://openstax.org/books/biology-2e/pages/30-1-the-plant-body"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Өсімдік ұлпасының қызметі",
+          "learningObjective": "Жабын және өткізгіш ұлпалардың рөлін ажырату.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жабын ұлпа мүшені сыртынан қорғайды. Өткізгіш ұлпа суды және органикалық заттарды тасымалдайтын ксилема мен флоэмадан тұрады."
+          }
+        },
+        {
+          "id": "full-preview-biology-formats-match-2",
+          "subjectId": "biology",
+          "topicId": "full-preview-biology-formats",
+          "difficulty": "easy",
+          "prompt": "Әр ағзаны экожүйедегі қоректену рөлімен сәйкестендір.",
+          "pairs": [
+            {
+              "leftId": "item-1",
+              "rightId": "option-2",
+              "left": "Жарықта органикалық қосылыс түзетін балдыр",
+              "right": "Күн энергиясын пайдаланатын өндіруші"
+            },
+            {
+              "leftId": "item-2",
+              "rightId": "option-1",
+              "left": "Жапырақ пен бидай дәнін жейтін жануар",
+              "right": "Өсімдікқоректі бірінші реттік тұтынушы"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "option-1",
+              "text": "Өсімдікқоректі бірінші реттік тұтынушы"
+            },
+            {
+              "id": "option-2",
+              "text": "Күн энергиясын пайдаланатын өндіруші"
+            },
+            {
+              "id": "option-3",
+              "text": "Тек өлі қалдықтарды ыдыратушы"
+            },
+            {
+              "id": "option-4",
+              "text": "Тек жыртқыштармен қоректенетін тұтынушы"
+            }
+          ],
+          "scoringRule": "matching-each-pair",
+          "explanation": "Балдыр жарықты пайдаланып органикалық зат түзетін өндіруші, өсімдікпен қоректенетін жануар бірінші реттік тұтынушы.",
+          "reviewStatus": "source-verified",
+          "questionType": "matching",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, §46.2 Energy Flow through Ecosystems",
+            "url": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Энергия көздері",
+          "learningObjective": "Дайын органикалық затты пайдалануды және өндіруші қызметін анықтау.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Балдыр жарықты пайдаланып органикалық зат түзетін өндіруші, өсімдікпен қоректенетін жануар бірінші реттік тұтынушы."
+          }
+        },
+        {
+          "id": "full-preview-biology-formats-match-3",
+          "subjectId": "biology",
+          "topicId": "full-preview-biology-formats",
+          "difficulty": "medium",
+          "prompt": "Модельдерді N санының уақытқа тәуелді графигінің сипатына сәйкестендір.",
+          "pairs": [
+            {
+              "leftId": "item-1",
+              "rightId": "option-3",
+              "left": "Тұрақты оң өсу коэффициенті бар экспоненциалды өсу",
+              "right": "J пішінінде үдей өседі"
+            },
+            {
+              "leftId": "item-2",
+              "rightId": "option-4",
+              "left": "Сыйымдылықтың оннан бірінен басталатын логистикалық өсу",
+              "right": "S пішінінде өсіп, сыйымдылыққа жақындайды"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "option-1",
+              "text": "Түзу сызықпен тұрақты азаяды"
+            },
+            {
+              "id": "option-2",
+              "text": "Алғашқы мәнінде өзгермейді"
+            },
+            {
+              "id": "option-3",
+              "text": "J пішінінде үдей өседі"
+            },
+            {
+              "id": "option-4",
+              "text": "S пішінінде өсіп, сыйымдылыққа жақындайды"
+            }
+          ],
+          "scoringRule": "matching-each-pair",
+          "explanation": "Экспоненциалды өсудің графигі J тәрізді. Логистикалық қисықтың өсуі сыйымдылыққа жақындағанда баяулайды және жеткілікті шағын бастапқы популяцияда S пішінін береді.",
+          "reviewStatus": "source-verified",
+          "questionType": "matching",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, §45.3 Environmental Limits to Population Growth",
+            "url": "https://openstax.org/books/biology-2e/pages/45-3-environmental-limits-to-population-growth"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Өсу сызықтары",
+          "learningObjective": "Экспоненциалды және логистикалық өсу графиктерін тану.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Экспоненциалды өсудің графигі J тәрізді. Логистикалық қисықтың өсуі сыйымдылыққа жақындағанда баяулайды және жеткілікті шағын бастапқы популяцияда S пішінін береді."
+          }
+        },
+        {
+          "id": "full-preview-biology-formats-match-4",
+          "subjectId": "biology",
+          "topicId": "full-preview-biology-formats",
+          "difficulty": "medium",
+          "prompt": "Шарттарды флоэмадағы қанттың бағытымен сәйкестендір.",
+          "pairs": [
+            {
+              "leftId": "item-1",
+              "rightId": "option-2",
+              "left": "Жазда жетілген жапырақ қант түзеді, жас жеміс өсіп жатыр",
+              "right": "Жетілген жапырақтан жас жеміске"
+            },
+            {
+              "leftId": "item-2",
+              "rightId": "option-4",
+              "left": "Көктемде қордағы қант жұмсалады, одан жаңа өркен өсіп жатыр",
+              "right": "Қор жинаған мүшеден жаңа өркенге"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "option-1",
+              "text": "Жас жемістен жетілген жапыраққа"
+            },
+            {
+              "id": "option-2",
+              "text": "Жетілген жапырақтан жас жеміске"
+            },
+            {
+              "id": "option-3",
+              "text": "Жаңа өркеннен қор жинаған мүшеге"
+            },
+            {
+              "id": "option-4",
+              "text": "Қор жинаған мүшеден жаңа өркенге"
+            }
+          ],
+          "scoringRule": "matching-each-pair",
+          "explanation": "Қант көзі оны өндіретін немесе қордан беретін мүше. Қабылдаушы белсенді өсетін мүше болғандықтан, бағыт жазда жапырақтан жеміске, көктемде қордан өркенге қарай.",
+          "reviewStatus": "source-verified",
+          "questionType": "matching",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, §30.5 Transport of Water and Solutes in Plants",
+            "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Қантты тасымалдау бағыты",
+          "learningObjective": "Өсімдік мүшелерін қант көзі және қабылдаушы ретінде түсіндіру.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қант көзі оны өндіретін немесе қордан беретін мүше. Қабылдаушы белсенді өсетін мүше болғандықтан, бағыт жазда жапырақтан жеміске, көктемде қордан өркенге қарай."
+          }
+        },
+        {
+          "id": "full-preview-biology-formats-match-5",
+          "subjectId": "biology",
+          "topicId": "full-preview-biology-formats",
+          "difficulty": "hard",
+          "prompt": "Қатар тұрған әр деңгей келесіге өз энергиясының 15%-ын береді деп ал. 4 000 кДж/м² өндірушілер қорынан тиісті энергияны сәйкестендір.",
+          "pairs": [
+            {
+              "leftId": "item-1",
+              "rightId": "option-1",
+              "left": "Бірінші реттік тұтынушы деңгейі",
+              "right": "600 кДж/м²"
+            },
+            {
+              "leftId": "item-2",
+              "rightId": "option-2",
+              "left": "Екінші реттік тұтынушы деңгейі",
+              "right": "90 кДж/м²"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "option-1",
+              "text": "600 кДж/м²"
+            },
+            {
+              "id": "option-2",
+              "text": "90 кДж/м²"
+            },
+            {
+              "id": "option-3",
+              "text": "400 кДж/м²"
+            },
+            {
+              "id": "option-4",
+              "text": "60 кДж/м²"
+            }
+          ],
+          "scoringRule": "matching-each-pair",
+          "explanation": "Бірінші өту 4 000×0,15 = 600, екінші өту 600×0,15 = 90 кДж/м² береді.",
+          "reviewStatus": "source-verified",
+          "questionType": "matching",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, §46.2 Energy Flow through Ecosystems",
+            "url": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Бір және екі деңгейдегі энергия берілуі",
+          "learningObjective": "Өнімділік есебінде бір не екі трофикалық өтудегі үлесті ажырату.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бірінші өту 4 000×0,15 = 600, екінші өту 600×0,15 = 90 кДж/м² береді."
+          }
+        },
+        {
+          "id": "full-preview-biology-formats-context-1",
+          "subjectId": "biology",
+          "topicId": "full-preview-biology-formats",
+          "difficulty": "easy",
+          "prompt": "Тізбектегі өндіруші қайсысы?",
+          "answers": [
+            "Шегіртке",
+            "Шөп",
+            "Сарыбас жылан",
+            "Бақа"
+          ],
+          "correctIndex": 1,
+          "contextId": "full-preview-biology-formats-case",
+          "context": "Шалғынның шартты қоректік тізбегі: шөп → шегіртке → бақа → сарыбас жылан. Жебелер қоректену кезінде энергияның берілу бағытын көрсетеді. Бір маусымға есептелген өнімділік осы төрт деңгейде ретімен 9 000, 1 080, 135 және 16,2 кДж/м² болды. Көрші телімде шегірткелер мен тұқымқор қоңыздар бірге мекендейді, ал бақалар шегірткелерді де, қоңыздарды да жей алады. Сандар — осы тапсырмаға арналған шартты өлшемдер.",
+          "explanation": "Шөп жарықтың энергиясын пайдаланып органикалық зат түзетін өндіруші.",
+          "reviewStatus": "source-verified",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, §46.2 Energy Flow through Ecosystems",
+            "url": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Продуцент пен консумент",
+          "learningObjective": "Мәнмәтіндегі өндірушіні анықтау.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Шөп жарықтың энергиясын пайдаланып органикалық зат түзетін өндіруші."
+          }
+        },
+        {
+          "id": "full-preview-biology-formats-context-2",
+          "subjectId": "biology",
+          "topicId": "full-preview-biology-formats",
+          "difficulty": "easy",
+          "prompt": "Бақаның берілген тізбектегі рөлі қандай?",
+          "answers": [
+            "Екінші реттік тұтынушы",
+            "Бірінші реттік тұтынушы",
+            "Үшінші реттік тұтынушы",
+            "Өндіруші"
+          ],
+          "correctIndex": 0,
+          "contextId": "full-preview-biology-formats-case",
+          "context": "Шалғынның шартты қоректік тізбегі: шөп → шегіртке → бақа → сарыбас жылан. Жебелер қоректену кезінде энергияның берілу бағытын көрсетеді. Бір маусымға есептелген өнімділік осы төрт деңгейде ретімен 9 000, 1 080, 135 және 16,2 кДж/м² болды. Көрші телімде шегірткелер мен тұқымқор қоңыздар бірге мекендейді, ал бақалар шегірткелерді де, қоңыздарды да жей алады. Сандар — осы тапсырмаға арналған шартты өлшемдер.",
+          "explanation": "Бақа шөппен қоректенетін шегірткені жейді, сондықтан екінші реттік тұтынушы.",
+          "reviewStatus": "source-verified",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, §46.2 Energy Flow through Ecosystems",
+            "url": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Трофикалық орын",
+          "learningObjective": "Тізбектегі екінші реттік тұтынушыны анықтау.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бақа шөппен қоректенетін шегірткені жейді, сондықтан екінші реттік тұтынушы."
+          }
+        },
+        {
+          "id": "full-preview-biology-formats-context-3",
+          "subjectId": "biology",
+          "topicId": "full-preview-biology-formats",
+          "difficulty": "medium",
+          "prompt": "Шегірткеден бақа деңгейіне берілген энергия үлесі қандай?",
+          "answers": [
+            "10%",
+            "8%",
+            "12%",
+            "12,5%"
+          ],
+          "correctIndex": 3,
+          "contextId": "full-preview-biology-formats-case",
+          "context": "Шалғынның шартты қоректік тізбегі: шөп → шегіртке → бақа → сарыбас жылан. Жебелер қоректену кезінде энергияның берілу бағытын көрсетеді. Бір маусымға есептелген өнімділік осы төрт деңгейде ретімен 9 000, 1 080, 135 және 16,2 кДж/м² болды. Көрші телімде шегірткелер мен тұқымқор қоңыздар бірге мекендейді, ал бақалар шегірткелерді де, қоңыздарды да жей алады. Сандар — осы тапсырмаға арналған шартты өлшемдер.",
+          "explanation": "135/1 080 × 100% = 12,5%.",
+          "reviewStatus": "source-verified",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, §46.2 Energy Flow through Ecosystems",
+            "url": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Энергия тиімділігі",
+          "learningObjective": "Көршілес деңгейлердің өнімділігі арқылы берілу үлесін есептеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "135/1 080 × 100% = 12,5%."
+          }
+        },
+        {
+          "id": "full-preview-biology-formats-context-4",
+          "subjectId": "biology",
+          "topicId": "full-preview-biology-formats",
+          "difficulty": "medium",
+          "prompt": "Көрші телімге қоңыз қатынасын қосқанда қай жебе пайда болады?",
+          "answers": [
+            "Бақа → қоңыз",
+            "Сарыбас жылан → қоңыз",
+            "Қоңыз → бақа",
+            "Шегіртке → қоңыз"
+          ],
+          "correctIndex": 2,
+          "contextId": "full-preview-biology-formats-case",
+          "context": "Шалғынның шартты қоректік тізбегі: шөп → шегіртке → бақа → сарыбас жылан. Жебелер қоректену кезінде энергияның берілу бағытын көрсетеді. Бір маусымға есептелген өнімділік осы төрт деңгейде ретімен 9 000, 1 080, 135 және 16,2 кДж/м² болды. Көрші телімде шегірткелер мен тұқымқор қоңыздар бірге мекендейді, ал бақалар шегірткелерді де, қоңыздарды да жей алады. Сандар — осы тапсырмаға арналған шартты өлшемдер.",
+          "explanation": "Энергия жебесі қоректен қоректенушіге бағытталады. Бақа қоңызды жейтіндіктен, қоңыз → бақа қосылады.",
+          "reviewStatus": "source-verified",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, §46.2 Energy Flow through Ecosystems",
+            "url": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Қоректік тор",
+          "learningObjective": "Бір тұтынушыға бірнеше байланыс қосылғанда тордың қалай кеңейетінін түсіндіру.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Энергия жебесі қоректен қоректенушіге бағытталады. Бақа қоңызды жейтіндіктен, қоңыз → бақа қосылады."
+          }
+        },
+        {
+          "id": "full-preview-biology-formats-context-5",
+          "subjectId": "biology",
+          "topicId": "full-preview-biology-formats",
+          "difficulty": "hard",
+          "prompt": "Шөп деңгейінен сарыбас жылан деңгейіне осы тізбекпен жеткен жалпы энергия үлесі қанша?",
+          "answers": [
+            "1,8%",
+            "0,18%",
+            "0,018%",
+            "18%"
+          ],
+          "correctIndex": 1,
+          "contextId": "full-preview-biology-formats-case",
+          "context": "Шалғынның шартты қоректік тізбегі: шөп → шегіртке → бақа → сарыбас жылан. Жебелер қоректену кезінде энергияның берілу бағытын көрсетеді. Бір маусымға есептелген өнімділік осы төрт деңгейде ретімен 9 000, 1 080, 135 және 16,2 кДж/м² болды. Көрші телімде шегірткелер мен тұқымқор қоңыздар бірге мекендейді, ал бақалар шегірткелерді де, қоңыздарды да жей алады. Сандар — осы тапсырмаға арналған шартты өлшемдер.",
+          "explanation": "16,2/9 000 × 100% = 0,18%. Бұл үш өтудің жинақталған үлесі.",
+          "reviewStatus": "source-verified",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, §46.2 Energy Flow through Ecosystems",
+            "url": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Бірнеше трофикалық деңгейдегі энергия",
+          "learningObjective": "Өндірушілер мен үшінші реттік тұтынушылар арасындағы жалпы берілу үлесін есептеу.",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "16,2/9 000 × 100% = 0,18%. Бұл үш өтудің жинақталған үлесі."
+          }
+        }
+      ]
     }
   ]
 }

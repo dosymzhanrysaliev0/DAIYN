@@ -615,7 +615,7 @@
       "name": "Математика",
       "icon": "∑",
       "mandatory": false,
-      "questionCount": 203,
+      "questionCount": 218,
       "approvedQuestionCount": 0,
       "file": "./questions/mathematics.json",
       "topics": [
@@ -768,6 +768,11 @@
           "id": "v10-geometric-series",
           "title": "Геометриялық прогрессия және қосынды",
           "questionCount": 8
+        },
+        {
+          "id": "full-preview-mathematics-formats",
+          "title": "Функцияларды талдау және уақыт бойынша өзгеріс",
+          "questionCount": 15
         }
       ],
       "approvedBreakdown": {
@@ -789,14 +794,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 203
+      "availableQuestionCount": 218
     },
     {
       "id": "physics",
       "name": "Физика",
       "icon": "ƒ",
       "mandatory": false,
-      "questionCount": 203,
+      "questionCount": 218,
       "approvedQuestionCount": 0,
       "file": "./questions/physics.json",
       "topics": [
@@ -884,6 +889,11 @@
           "id": "v10-wave-motion",
           "title": "Толқындық қозғалыс және дыбыс",
           "questionCount": 9
+        },
+        {
+          "id": "full-preview-physics-formats",
+          "title": "Жарықтың таралуы және оптикалық кескіндер",
+          "questionCount": 15
         }
       ],
       "approvedBreakdown": {
@@ -905,14 +915,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 203
+      "availableQuestionCount": 218
     },
     {
       "id": "informatics",
       "name": "Информатика",
       "icon": "01",
       "mandatory": false,
-      "questionCount": 203,
+      "questionCount": 218,
       "approvedQuestionCount": 0,
       "file": "./questions/informatics.json",
       "topics": [
@@ -995,6 +1005,11 @@
           "id": "v10-boolean-circuits",
           "title": "Логикалық қақпалар мен ақиқат кестелері",
           "questionCount": 9
+        },
+        {
+          "id": "full-preview-informatics-formats",
+          "title": "Python деректер құрылымдары мен алгоритмдері",
+          "questionCount": 15
         }
       ],
       "approvedBreakdown": {
@@ -1016,14 +1031,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 203
+      "availableQuestionCount": 218
     },
     {
       "id": "geography",
       "name": "География",
       "icon": "◎",
       "mandatory": false,
-      "questionCount": 203,
+      "questionCount": 218,
       "approvedQuestionCount": 0,
       "file": "./questions/geography.json",
       "topics": [
@@ -1126,6 +1141,11 @@
           "id": "variant-ten-remote-sensing-history",
           "title": "Қашықтан зерделеудің теориясы мен тарихы",
           "questionCount": 20
+        },
+        {
+          "id": "full-preview-geography-formats",
+          "title": "Картаны оқу және су жинау алаптары",
+          "questionCount": 15
         }
       ],
       "approvedBreakdown": {
@@ -1147,14 +1167,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 203
+      "availableQuestionCount": 218
     },
     {
       "id": "biology",
       "name": "Биология",
       "icon": "◉",
       "mandatory": false,
-      "questionCount": 203,
+      "questionCount": 218,
       "approvedQuestionCount": 0,
       "file": "./questions/biology.json",
       "topics": [
@@ -1242,6 +1262,11 @@
           "id": "variant-ten-section-3",
           "title": "Қолданбалы кіріктірілген ғылымдар",
           "questionCount": 5
+        },
+        {
+          "id": "full-preview-biology-formats",
+          "title": "Өсімдік ұлпалары және экожүйедегі байланыстар",
+          "questionCount": 15
         }
       ],
       "approvedBreakdown": {
@@ -1263,14 +1288,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 203
+      "availableQuestionCount": 218
     },
     {
       "id": "chemistry",
       "name": "Химия",
       "icon": "⚗",
       "mandatory": false,
-      "questionCount": 203,
+      "questionCount": 218,
       "approvedQuestionCount": 0,
       "file": "./questions/chemistry.json",
       "topics": [
@@ -1413,6 +1438,11 @@
           "id": "variant-ten-section-6",
           "title": "Есептер",
           "questionCount": 3
+        },
+        {
+          "id": "full-preview-chemistry-formats",
+          "title": "Молекулалық қасиеттер және идеал газ",
+          "questionCount": 15
         }
       ],
       "approvedBreakdown": {
@@ -1434,14 +1464,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 203
+      "availableQuestionCount": 218
     },
     {
       "id": "world-history",
       "name": "Дүниежүзі тарихы",
       "icon": "⌛",
       "mandatory": false,
-      "questionCount": 203,
+      "questionCount": 218,
       "approvedQuestionCount": 0,
       "file": "./questions/world-history.json",
       "topics": [
@@ -1564,6 +1594,11 @@
           "id": "world-history-v10-space",
           "title": "Ғарыш дәуірі",
           "questionCount": 4
+        },
+        {
+          "id": "world-history-full-exam-diplomacy",
+          "title": "Соғыстан кейінгі дипломатия және Ұлттар Лигасы",
+          "questionCount": 15
         }
       ],
       "approvedBreakdown": {
@@ -1585,14 +1620,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 203
+      "availableQuestionCount": 218
     },
     {
       "id": "law",
       "name": "Құқық негіздері",
       "icon": "§",
       "mandatory": false,
-      "questionCount": 203,
+      "questionCount": 218,
       "approvedQuestionCount": 0,
       "file": "./questions/law.json",
       "topics": [
@@ -1725,6 +1760,11 @@
           "id": "law-v10-constitutional-cases",
           "title": "Конституциялық нормаларды жағдайға қолдану",
           "questionCount": 4
+        },
+        {
+          "id": "law-full-exam-environment",
+          "title": "Экологиялық құқық және ақпаратқа қол жеткізу",
+          "questionCount": 15
         }
       ],
       "approvedBreakdown": {
@@ -1746,14 +1786,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 203
+      "availableQuestionCount": 218
     },
     {
       "id": "english",
       "name": "Ағылшын тілі",
       "icon": "A",
       "mandatory": false,
-      "questionCount": 203,
+      "questionCount": 213,
       "approvedQuestionCount": 0,
       "file": "./questions/english.json",
       "topics": [
@@ -1921,6 +1961,11 @@
           "id": "english-v10-syntax",
           "title": "Syntax",
           "questionCount": 5
+        },
+        {
+          "id": "english-full-exam-grammar",
+          "title": "Grammar in context: multiple choices and matching",
+          "questionCount": 10
         }
       ],
       "approvedBreakdown": {
@@ -1942,14 +1987,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 203
+      "availableQuestionCount": 213
     },
     {
       "id": "kazakh-language",
       "name": "Қазақ тілі",
       "icon": "Қ",
       "mandatory": false,
-      "questionCount": 203,
+      "questionCount": 213,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakh-language.json",
       "topics": [
@@ -2072,6 +2117,11 @@
           "id": "kazakh-language-v10-orthography",
           "title": "Орфографиялық норма — 10-нұсқа",
           "questionCount": 20
+        },
+        {
+          "id": "kazakh-language-full-exam-norms",
+          "title": "Қазақ тілінің емлесі, сөз қолданысы және тыныс белгілері",
+          "questionCount": 10
         }
       ],
       "approvedBreakdown": {
@@ -2093,14 +2143,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 203
+      "availableQuestionCount": 213
     },
     {
       "id": "kazakh-literature",
       "name": "Қазақ әдебиеті",
       "icon": "Ә",
       "mandatory": false,
-      "questionCount": 203,
+      "questionCount": 213,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakh-literature.json",
       "topics": [
@@ -2233,6 +2283,11 @@
           "id": "kazakh-literature-v10-first-half-20c",
           "title": "ХХ ғасырдың бірінші жартысындағы әдебиет — 10-нұсқа",
           "questionCount": 20
+        },
+        {
+          "id": "kazakh-literature-full-exam-analysis",
+          "title": "Абай шығармаларын талдау",
+          "questionCount": 10
         }
       ],
       "approvedBreakdown": {
@@ -2254,14 +2309,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 203
+      "availableQuestionCount": 213
     },
     {
       "id": "russian-language",
       "name": "Орыс тілі",
       "icon": "Я",
       "mandatory": false,
-      "questionCount": 203,
+      "questionCount": 213,
       "approvedQuestionCount": 0,
       "file": "./questions/russian-language.json",
       "topics": [
@@ -2384,6 +2439,11 @@
           "id": "russian-language-v10-orthography",
           "title": "Орфографические нормы — вариант 10",
           "questionCount": 20
+        },
+        {
+          "id": "russian-language-full-exam-norms",
+          "title": "Орфография и пунктуация в контексте",
+          "questionCount": 10
         }
       ],
       "approvedBreakdown": {
@@ -2405,14 +2465,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 203
+      "availableQuestionCount": 213
     },
     {
       "id": "russian-literature",
       "name": "Орыс әдебиеті",
       "icon": "Л",
       "mandatory": false,
-      "questionCount": 203,
+      "questionCount": 213,
       "approvedQuestionCount": 0,
       "file": "./questions/russian-literature.json",
       "topics": [
@@ -2575,6 +2635,11 @@
           "id": "russian-literature-v10-life-and-work",
           "title": "01 · Климат и природа; Семья; Ценности: дружба и любовь; Кем я хочу стать?; Жизнь и творчество; Культура одежды; Мир фантазии; Мы выбираем спорт; Каникулы и отдых",
           "questionCount": 20
+        },
+        {
+          "id": "russian-literature-full-exam-analysis",
+          "title": "Герои, композиция и речь",
+          "questionCount": 10
         }
       ],
       "approvedBreakdown": {
@@ -2596,7 +2661,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 203
+      "availableQuestionCount": 213
     }
   ],
   "combos": [

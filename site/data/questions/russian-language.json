@@ -7747,6 +7747,536 @@
           "officialSection": "Орфографические нормы"
         }
       ]
+    },
+    {
+      "id": "russian-language-full-exam-norms",
+      "title": "Орфография и пунктуация в контексте",
+      "questions": [
+        {
+          "id": "russian-language-full-exam-norms-01",
+          "subjectId": "russian-language",
+          "topicId": "russian-language-full-exam-norms",
+          "difficulty": "easy",
+          "questionType": "multiple-select",
+          "language": "ru",
+          "prompt": "Отметьте предложения, в которых наречие написано правильно.",
+          "answers": [
+            "Каждый сложил карту по своему.",
+            "Сосед поприветствовал нас по-дружески.",
+            "Продолжай заниматься попрежнему.",
+            "Ведущий говорил по-русски.",
+            "Мастер распределил материалы по-своему.",
+            "Оформим зал по новому."
+          ],
+          "correctIndices": [
+            1,
+            3,
+            4
+          ],
+          "explanation": "Наречия по-своему, по-русски и по-дружески пишутся через дефис. У каждого есть приставка по- и соответствующий суффикс.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "ntc-rule-18-2024",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, «Наречие», § 136–140",
+            "url": "https://gramota.ru/biblioteka/spravochniki/narechie"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Дефисное написание наречий с по-",
+          "learningObjective": "Применить правило к наречиям со значением образа действия.",
+          "officialSection": "Орфографические нормы",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Наречия по-своему, по-русски и по-дружески пишутся через дефис. У каждого есть приставка по- и соответствующий суффикс."
+          }
+        },
+        {
+          "id": "russian-language-full-exam-norms-02",
+          "subjectId": "russian-language",
+          "topicId": "russian-language-full-exam-norms",
+          "difficulty": "medium",
+          "questionType": "multiple-select",
+          "language": "ru",
+          "prompt": "В каких прилагательных дефис употреблён правильно?",
+          "answers": [
+            "гидро-электрическая станция",
+            "кисло-сладкий соус",
+            "обще-школьный праздник",
+            "англо-русский словарь",
+            "зимне-спортивный инвентарь",
+            "научно-популярная передача"
+          ],
+          "correctIndices": [
+            1,
+            3,
+            5
+          ],
+          "explanation": "В словах кисло-сладкий, англо-русский и научно-популярный основы называют равноправные признаки. Гидро-, обще- и сочетание зимних видов спорта в остальных данных словах не требуют дефиса.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "ntc-rule-18-2024",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, «Имена прилагательные», § 130",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/imena-prilagatelnye-2200"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Дефис в сложных прилагательных",
+          "learningObjective": "Распознать сочинительную связь в основе сложного прилагательного.",
+          "officialSection": "Орфографические нормы",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "В словах кисло-сладкий, англо-русский и научно-популярный основы называют равноправные признаки. Гидро-, обще- и сочетание зимних видов спорта в остальных данных словах не требуют дефиса."
+          }
+        },
+        {
+          "id": "russian-language-full-exam-norms-03",
+          "subjectId": "russian-language",
+          "topicId": "russian-language-full-exam-norms",
+          "difficulty": "medium",
+          "questionType": "multiple-select",
+          "language": "ru",
+          "prompt": "В каких предложениях выделенное скобками [ ] сочетание является вводным?",
+          "answers": [
+            "Проводник [думает] о расписании.",
+            "[По словам диспетчера], рейс задержат.",
+            "[Вероятно], мост уже открыли.",
+            "Пассажир [слышал] объявления.",
+            "Он [надеется] на хорошую погоду.",
+            "[К счастью], автобус ещё не ушёл."
+          ],
+          "correctIndices": [
+            1,
+            2,
+            5
+          ],
+          "explanation": "По словам диспетчера называет источник сведений, вероятно выражает степень уверенности, а к счастью — оценку события. В остальных предложениях выделенные элементы выполняют роль члена предложения.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "ntc-rule-18-2024",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, «Знаки препинания при вводных словах…»",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/znaki-prepinaniya-pri-vvodnykh-slovakh-sochetaniyakh-slov-i-predlozheniyakh"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Вводное слово и член предложения",
+          "learningObjective": "Отличить вводное значение вероятности или источника сведений от глагольного сказуемого.",
+          "officialSection": "Грамматические и пунктуационные нормы",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "По словам диспетчера называет источник сведений, вероятно выражает степень уверенности, а к счастью — оценку события. В остальных предложениях выделенные элементы выполняют роль члена предложения."
+          }
+        },
+        {
+          "id": "russian-language-full-exam-norms-04",
+          "subjectId": "russian-language",
+          "topicId": "russian-language-full-exam-norms",
+          "difficulty": "hard",
+          "questionType": "multiple-select",
+          "language": "ru",
+          "prompt": "В каких предложениях по правилу надо обособить заключённый в скобки [ ] оборот? Знаки препинания рядом с ним пропущены.",
+          "answers": [
+            "Рукопись [восстановленная реставратором] вернулась в архив.",
+            "На полке лежали [отправленные вчера] отчёты.",
+            "В зале поставили [собранный волонтёрами] стенд.",
+            "Мост [построенный у самого берега] пережил паводок.",
+            "Из папки вынули [подписанное директором] заявление.",
+            "Это [нарисованный мелом] круг."
+          ],
+          "correctIndices": [
+            0,
+            3
+          ],
+          "explanation": "Распространённые согласованные определения обособляются, когда стоят после определяемых существительных. Здесь это рукопись и мост. Прочие выделенные обороты нейтрально стоят перед существительным и поясняют, о каком предмете идёт речь.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "ntc-rule-18-2024",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, «Знаки препинания при обособленных согласованных определениях»",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/znaki-prepinaniya-pri-obosoblennykh-soglasovannykh-opredeleniyakh"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Обособление определения после определяемого слова",
+          "learningObjective": "Выбрать предложения с распространённым согласованным определением, требующим обособления.",
+          "officialSection": "Грамматические и пунктуационные нормы",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Распространённые согласованные определения обособляются, когда стоят после определяемых существительных. Здесь это рукопись и мост. Прочие выделенные обороты нейтрально стоят перед существительным и поясняют, о каком предмете идёт речь."
+          }
+        },
+        {
+          "id": "russian-language-full-exam-norms-05",
+          "subjectId": "russian-language",
+          "topicId": "russian-language-full-exam-norms",
+          "difficulty": "hard",
+          "questionType": "multiple-select",
+          "language": "ru",
+          "prompt": "В каких предложениях выделенная форма написана правильно?",
+          "answers": [
+            "Он повторил формулу [наизусть].",
+            "Мы встретились [вовремя] экскурсии.",
+            "Лектор начал выступление [вовремя].",
+            "Отключите звуковой сигнал [во время] спектакля.",
+            "Мы прочли письмо [в слух].",
+            "Бумагу согнули [по полам]."
+          ],
+          "correctIndices": [
+            0,
+            2,
+            3
+          ],
+          "explanation": "Наречия наизусть и вовремя пишутся слитно. В сочетании во время экскурсии есть существительное время с зависимым словом. Вслух и пополам пишутся слитно, а на вид отдельно.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "ntc-rule-18-2024",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, «Наречие», § 136–140",
+            "url": "https://gramota.ru/biblioteka/spravochniki/narechie"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Наречия и предложные сочетания",
+          "learningObjective": "Различить словарное слитное наречие и сочетание предлога с существительным по контексту.",
+          "officialSection": "Орфографические нормы",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Наречия наизусть и вовремя пишутся слитно. В сочетании во время экскурсии есть существительное время с зависимым словом. Вслух и пополам пишутся слитно, а на вид отдельно."
+          }
+        },
+        {
+          "id": "russian-language-full-exam-norms-06",
+          "subjectId": "russian-language",
+          "topicId": "russian-language-full-exam-norms",
+          "difficulty": "easy",
+          "questionType": "matching",
+          "language": "ru",
+          "prompt": "Соотнесите фрагмент с правильно записанным вариантом.",
+          "pairs": [
+            {
+              "leftId": "left-1",
+              "rightId": "right-1",
+              "left": "Условие: (обсудили)(бы) отчёт",
+              "right": "обсудили бы отчёт"
+            },
+            {
+              "leftId": "left-2",
+              "rightId": "right-3",
+              "left": "Просьба: (принеси)(ка) папку",
+              "right": "принеси-ка папку"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "right-1",
+              "text": "обсудили бы отчёт"
+            },
+            {
+              "id": "right-2",
+              "text": "обсудили-бы отчёт"
+            },
+            {
+              "id": "right-3",
+              "text": "принеси-ка папку"
+            },
+            {
+              "id": "right-4",
+              "text": "принеси ка папку"
+            }
+          ],
+          "explanation": "Частица бы пишется отдельно, а -ка после глагола повелительного наклонения — через дефис.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "matching-each-pair",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, «Сочетания с частицами», § 142–144",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/sochetaniya-s-chastitsami"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Раздельное и дефисное написание частиц",
+          "learningObjective": "Выбрать орфографию частицы по её составу и месту в предложении.",
+          "officialSection": "Орфографические нормы",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Частица бы пишется отдельно, а -ка после глагола повелительного наклонения — через дефис."
+          }
+        },
+        {
+          "id": "russian-language-full-exam-norms-07",
+          "subjectId": "russian-language",
+          "topicId": "russian-language-full-exam-norms",
+          "difficulty": "easy",
+          "questionType": "matching",
+          "language": "ru",
+          "prompt": "Соотнесите реплику со значением её вводного слова.",
+          "pairs": [
+            {
+              "leftId": "left-1",
+              "rightId": "right-1",
+              "left": "По-моему, фотография сделана утром.",
+              "right": "Источник мнения"
+            },
+            {
+              "leftId": "left-2",
+              "rightId": "right-3",
+              "left": "К сожалению, дата не сохранилась.",
+              "right": "Эмоциональная оценка"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "right-1",
+              "text": "Источник мнения"
+            },
+            {
+              "id": "right-2",
+              "text": "Последовательность доводов"
+            },
+            {
+              "id": "right-3",
+              "text": "Эмоциональная оценка"
+            },
+            {
+              "id": "right-4",
+              "text": "Призыв обратить внимание"
+            }
+          ],
+          "explanation": "По-моему отмечает, чьё мнение сообщается. К сожалению передаёт эмоциональную оценку говорящего.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "matching-each-pair",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, «Знаки препинания при вводных словах…»",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/znaki-prepinaniya-pri-vvodnykh-slovakh-sochetaniyakh-slov-i-predlozheniyakh"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Значения вводных слов",
+          "learningObjective": "Определить функцию вводного сочетания в короткой реплике.",
+          "officialSection": "Грамматические и пунктуационные нормы",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "По-моему отмечает, чьё мнение сообщается. К сожалению передаёт эмоциональную оценку говорящего."
+          }
+        },
+        {
+          "id": "russian-language-full-exam-norms-08",
+          "subjectId": "russian-language",
+          "topicId": "russian-language-full-exam-norms",
+          "difficulty": "medium",
+          "questionType": "matching",
+          "language": "ru",
+          "prompt": "Соотнесите предложение с оформлением пояснительной конструкции.",
+          "pairs": [
+            {
+              "leftId": "left-1",
+              "rightId": "right-1",
+              "left": "Нам нужен орнитолог, то есть специалист по птицам.",
+              "right": "Пояснение вводит союз «то есть»."
+            },
+            {
+              "leftId": "left-2",
+              "rightId": "right-3",
+              "left": "Тема беседы одна — будущее школьной библиотеки.",
+              "right": "Пояснение присоединяется бессоюзно с помощью тире."
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "right-1",
+              "text": "Пояснение вводит союз «то есть»."
+            },
+            {
+              "id": "right-2",
+              "text": "Уточнение сужает названное время."
+            },
+            {
+              "id": "right-3",
+              "text": "Пояснение присоединяется бессоюзно с помощью тире."
+            },
+            {
+              "id": "right-4",
+              "text": "Тире разделяет реплику и слова автора."
+            }
+          ],
+          "explanation": "Союз то есть вводит пояснительный член после запятой. При бессоюзном пояснении возможен знак, который разделяет обозначение и раскрывающий его член. В примере с темой это тире.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "matching-each-pair",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Учебник Грамоты, «Пояснительные конструкции»",
+            "url": "https://gramota.ru/uchebnik/pravila/poyasnitelnye-konstruktsii"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Пояснение и знак в простом предложении",
+          "learningObjective": "Узнать эквивалентное пояснение и его союз, не смешивая с уточнением места.",
+          "officialSection": "Грамматические и пунктуационные нормы",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Союз то есть вводит пояснительный член после запятой. При бессоюзном пояснении возможен знак, который разделяет обозначение и раскрывающий его член. В примере с темой это тире."
+          }
+        },
+        {
+          "id": "russian-language-full-exam-norms-09",
+          "subjectId": "russian-language",
+          "topicId": "russian-language-full-exam-norms",
+          "difficulty": "medium",
+          "questionType": "matching",
+          "language": "ru",
+          "prompt": "Соотнесите предложение с видом уточнения.",
+          "pairs": [
+            {
+              "leftId": "left-1",
+              "rightId": "right-1",
+              "left": "Завтра, поздним вечером, мы вернёмся домой.",
+              "right": "Уточнение времени"
+            },
+            {
+              "leftId": "left-2",
+              "rightId": "right-3",
+              "left": "Во дворе, у входа, уже ждали родители.",
+              "right": "Уточнение места"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "right-1",
+              "text": "Уточнение времени"
+            },
+            {
+              "id": "right-2",
+              "text": "Уточнение причины"
+            },
+            {
+              "id": "right-3",
+              "text": "Уточнение места"
+            },
+            {
+              "id": "right-4",
+              "text": "Уточнение цели"
+            }
+          ],
+          "explanation": "Поздним вечером сужает значение слова завтра, а у входа сужает указанное ранее место во дворе.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "matching-each-pair",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Учебник Грамоты, «Уточняющие члены предложения»",
+            "url": "https://gramota.ru/uchebnik/pravila/utochnyayushchie-chleny-predlozheniya"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Уточнение времени и места",
+          "learningObjective": "Найти, какую часть сообщения сужает обособленный фрагмент.",
+          "officialSection": "Грамматические и пунктуационные нормы",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Поздним вечером сужает значение слова завтра, а у входа сужает указанное ранее место во дворе."
+          }
+        },
+        {
+          "id": "russian-language-full-exam-norms-10",
+          "subjectId": "russian-language",
+          "topicId": "russian-language-full-exam-norms",
+          "difficulty": "hard",
+          "questionType": "matching",
+          "language": "ru",
+          "prompt": "Соотнесите предложение и объяснение постановки знаков.",
+          "pairs": [
+            {
+              "leftId": "left-1",
+              "rightId": "right-1",
+              "left": "Билеты, забронированные в понедельник, подорожали.",
+              "right": "Причастный оборот после определяемого слова обособлен."
+            },
+            {
+              "leftId": "left-2",
+              "rightId": "right-3",
+              "left": "Забронированные в понедельник билеты подорожали.",
+              "right": "Оборот перед определяемым словом не обособлен."
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "right-1",
+              "text": "Причастный оборот после определяемого слова обособлен."
+            },
+            {
+              "id": "right-2",
+              "text": "Запятые выделяют обращение."
+            },
+            {
+              "id": "right-3",
+              "text": "Оборот перед определяемым словом не обособлен."
+            },
+            {
+              "id": "right-4",
+              "text": "Запятые разделяют однородные сказуемые."
+            }
+          ],
+          "explanation": "В первом предложении определение следует за словом билеты и обособляется. Во втором то же определение стоит до слова билеты и не выражает дополнительного обстоятельственного смысла, поэтому запятых нет.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "matching-each-pair",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, «Знаки препинания при обособленных согласованных определениях»",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/znaki-prepinaniya-pri-obosoblennykh-soglasovannykh-opredeleniyakh"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Причастный оборот и обособление",
+          "learningObjective": "Сопоставить одну и ту же конструкцию до и после определяемого существительного.",
+          "officialSection": "Грамматические и пунктуационные нормы",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "В первом предложении определение следует за словом билеты и обособляется. Во втором то же определение стоит до слова билеты и не выражает дополнительного обстоятельственного смысла, поэтому запятых нет."
+          }
+        }
+      ]
     }
   ]
 }

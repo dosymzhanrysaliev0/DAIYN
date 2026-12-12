@@ -163,12 +163,12 @@ const checkedPositionGroups = [...positionGroups.values()].filter((size) => size
 for (const imbalance of findAnswerPositionImbalances(all)) warnings.push(`${imbalance.subjectId}/${imbalance.questionType}: ${imbalance.total} тексерілген тапсырмада дұрыс жауап орындарының таралуын қайта қара (${imbalance.counts.join("/")}; бір орынның үлесі ${(imbalance.maxShare * 100).toFixed(0)}%).`);
 if (!checkedPositionGroups) warnings.push("Дұрыс жауап позициялары әзірге бағаланбады: әр пән/тапсырма түрі үшін кемінде 20 автоматты тексерілген не адам қараған тапсырма қажет.");
 if (approved === 0) warnings.push("0 questions are expert-approved; official-format approved-pool modes remain unavailable.");
-if (approved < blueprint.totalQuestions) warnings.push(`Approved pool is ${approved}/${blueprint.totalQuestions}; no full-length exam can be offered yet.`);
+if (approved < blueprint.totalQuestions) warnings.push(`Approved pool is ${approved}/${blueprint.totalQuestions}; the public full-length exam remains unavailable.`);
 if (errors.length) {
   console.error(`Validation failed with ${errors.length} issue(s):\n- ${errors.join("\n- ")}`);
   process.exitCode = 1;
 } else {
   console.log(`Question data valid: ${manifest.subjects.length} subjects, ${total} questions, ${approved} approved.`);
-  console.log(`Official blueprint metadata valid: ${blueprint.totalQuestions} questions, ${blueprint.maxPoints} points, ${blueprint.durationSeconds / 60} minutes. Content remains incomplete.`);
+  console.log(`Official blueprint metadata valid: ${blueprint.totalQuestions} questions, ${blueprint.maxPoints} points, ${blueprint.durationSeconds / 60} minutes.`);
   for (const warning of warnings) console.warn(`CONTENT STATUS: ${warning}`);
 }

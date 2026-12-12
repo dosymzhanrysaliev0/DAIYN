@@ -7801,6 +7801,534 @@
           "officialSection": "Syntax"
         }
       ]
+    },
+    {
+      "id": "english-full-exam-grammar",
+      "title": "Grammar in context: multiple choices and matching",
+      "questions": [
+        {
+          "id": "english-full-exam-grammar-01",
+          "subjectId": "english",
+          "topicId": "english-full-exam-grammar",
+          "difficulty": "easy",
+          "questionType": "multiple-select",
+          "language": "en",
+          "prompt": "Which questions ask permission to do something?",
+          "answers": [
+            "May I check the timetable?",
+            "Must we sign both pages?",
+            "Did I leave my coat here?",
+            "Can I use the spare chair?",
+            "Will you be at home at six?",
+            "Could I close the window, please?"
+          ],
+          "correctIndices": [
+            0,
+            3,
+            5
+          ],
+          "explanation": "May I …?, Can I …? and Could I …? ask permission in these situations. The other options ask about obligation, past events or someone else’s availability.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "ntc-rule-18-2024",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "British Council, Modals: permission and obligation",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Permission",
+          "learningObjective": "Distinguish a polite request for permission from other modal functions.",
+          "officialSection": "Morphology",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "May I …?, Can I …? and Could I …? ask permission in these situations. The other options ask about obligation, past events or someone else’s availability."
+          }
+        },
+        {
+          "id": "english-full-exam-grammar-02",
+          "subjectId": "english",
+          "topicId": "english-full-exam-grammar",
+          "difficulty": "medium",
+          "questionType": "multiple-select",
+          "language": "en",
+          "prompt": "Which sentences use a relative word correctly?",
+          "answers": [
+            "We met the baker where made the cake.",
+            "That is the street where I learnt to cycle.",
+            "The hill who overlooks the village is covered in snow.",
+            "I know the woman whose dog found the key.",
+            "I found a spoon where was made of wood.",
+            "The girl which repaired the radio thanked us."
+          ],
+          "correctIndices": [
+            1,
+            3
+          ],
+          "explanation": "Where can introduce a clause about a place. Whose expresses possession. Who refers to people, and which refers here to a thing.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "ntc-rule-18-2024",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "British Council, Relative clauses: defining relative clauses",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/relative-clauses-defining-relative-clauses"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Defining relative clauses",
+          "learningObjective": "Choose a relative word by its grammatical role and antecedent.",
+          "officialSection": "Syntax",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Where can introduce a clause about a place. Whose expresses possession. Who refers to people, and which refers here to a thing."
+          }
+        },
+        {
+          "id": "english-full-exam-grammar-03",
+          "subjectId": "english",
+          "topicId": "english-full-exam-grammar",
+          "difficulty": "medium",
+          "questionType": "multiple-select",
+          "language": "en",
+          "prompt": "Select the sentences in the present-perfect passive.",
+          "answers": [
+            "Two volunteers have moved the cabinet.",
+            "The cabinet was moved yesterday.",
+            "Three bicycle tyres have been mended.",
+            "A new cabinet is being delivered.",
+            "The cabinet has been moved upstairs.",
+            "The cabinet will be moved tomorrow."
+          ],
+          "correctIndices": [
+            2,
+            4
+          ],
+          "explanation": "The correct forms use have or has + been + past participle, namely have been mended and has been moved. Other options use an active verb or a different tense.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "ntc-rule-18-2024",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "British Council, Passives",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Tense in the passive voice",
+          "learningObjective": "Identify the present-perfect passive in a set of different tenses and voices.",
+          "officialSection": "Syntax",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The correct forms use have or has + been + past participle, namely have been mended and has been moved. Other options use an active verb or a different tense."
+          }
+        },
+        {
+          "id": "english-full-exam-grammar-04",
+          "subjectId": "english",
+          "topicId": "english-full-exam-grammar",
+          "difficulty": "hard",
+          "questionType": "multiple-select",
+          "language": "en",
+          "prompt": "The speakers are imagining situations that are unreal or unlikely now. Which sentences use the standard second conditional?",
+          "answers": [
+            "If we had more space, we would choose a bigger table.",
+            "If the room is free tomorrow, we will use it.",
+            "If we lived on this island, we could visit the lighthouse more often.",
+            "If the kettle boils, the switch turns off.",
+            "If I know the answer, I’ll tell you.",
+            "If I knew her address, I would tell you."
+          ],
+          "correctIndices": [
+            0,
+            2,
+            5
+          ],
+          "explanation": "The second conditional uses a past simple form in the condition and would or could with a base verb in the result. This applies to had/would choose, lived/could visit and knew/would tell.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "ntc-rule-18-2024",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "British Council, Conditionals: zero, first and second",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-zero-first-second"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Possible and imagined situations",
+          "learningObjective": "Use the intended degree of likelihood to choose a conditional construction.",
+          "officialSection": "Syntax",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The second conditional uses a past simple form in the condition and would or could with a base verb in the result. This applies to had/would choose, lived/could visit and knew/would tell."
+          }
+        },
+        {
+          "id": "english-full-exam-grammar-05",
+          "subjectId": "english",
+          "topicId": "english-full-exam-grammar",
+          "difficulty": "hard",
+          "questionType": "multiple-select",
+          "language": "en",
+          "prompt": "Which sentences unambiguously put the event in bold brackets [ ] before a second past event?",
+          "answers": [
+            "The hall was dark because the caretaker [had switched off] the lights.",
+            "When we reached the hill, the doctor [was leaving] the village.",
+            "By the time the film began, all the guests [had taken] their seats.",
+            "When the mirror had broken, Lena [called] for help.",
+            "The boys [will find] the map before they go outside.",
+            "We [are packing] the boxes because the shop closes tonight."
+          ],
+          "correctIndices": [
+            0,
+            2
+          ],
+          "explanation": "In the two correct sentences, had + past participle marks the event already completed when the later action happens. The mirror sentence has its later event in brackets.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "ntc-rule-18-2024",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "British Council, Past perfect",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/past-perfect"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Earlier events in past narratives",
+          "learningObjective": "Use context to distinguish the earlier event from a later one.",
+          "officialSection": "Syntax",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "In the two correct sentences, had + past participle marks the event already completed when the later action happens. The mirror sentence has its later event in brackets."
+          }
+        },
+        {
+          "id": "english-full-exam-grammar-06",
+          "subjectId": "english",
+          "topicId": "english-full-exam-grammar",
+          "difficulty": "easy",
+          "questionType": "matching",
+          "language": "en",
+          "prompt": "Match each workshop sign with its meaning.",
+          "pairs": [
+            {
+              "leftId": "left-1",
+              "rightId": "right-1",
+              "left": "You mustn’t touch the glass.",
+              "right": "Touching it is prohibited."
+            },
+            {
+              "leftId": "left-2",
+              "rightId": "right-3",
+              "left": "You don’t have to take a brochure.",
+              "right": "Taking one is optional."
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "right-1",
+              "text": "Touching it is prohibited."
+            },
+            {
+              "id": "right-2",
+              "text": "Taking one is compulsory."
+            },
+            {
+              "id": "right-3",
+              "text": "Taking one is optional."
+            },
+            {
+              "id": "right-4",
+              "text": "Touching it is recommended."
+            }
+          ],
+          "explanation": "Mustn’t labels an action as prohibited. Don’t have to means the action is optional.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "matching-each-pair",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "British Council, Modals: permission and obligation",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Prohibition and necessity",
+          "learningObjective": "Match modal phrases with their meaning in a rule.",
+          "officialSection": "Morphology",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Mustn’t labels an action as prohibited. Don’t have to means the action is optional."
+          }
+        },
+        {
+          "id": "english-full-exam-grammar-07",
+          "subjectId": "english",
+          "topicId": "english-full-exam-grammar",
+          "difficulty": "easy",
+          "questionType": "matching",
+          "language": "en",
+          "prompt": "Match each report to its passive verb form.",
+          "pairs": [
+            {
+              "leftId": "left-1",
+              "rightId": "right-1",
+              "left": "The fence was repaired.",
+              "right": "Past simple passive"
+            },
+            {
+              "leftId": "left-2",
+              "rightId": "right-3",
+              "left": "The path will be reopened.",
+              "right": "Future simple passive"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "right-1",
+              "text": "Past simple passive"
+            },
+            {
+              "id": "right-2",
+              "text": "Present continuous passive"
+            },
+            {
+              "id": "right-3",
+              "text": "Future simple passive"
+            },
+            {
+              "id": "right-4",
+              "text": "Present perfect passive"
+            }
+          ],
+          "explanation": "Was repaired uses past simple passive. Will be reopened uses future simple passive.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "matching-each-pair",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "British Council, Passives",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Past and future passive",
+          "learningObjective": "Identify time reference from the auxiliary in a passive form.",
+          "officialSection": "Syntax",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Was repaired uses past simple passive. Will be reopened uses future simple passive."
+          }
+        },
+        {
+          "id": "english-full-exam-grammar-08",
+          "subjectId": "english",
+          "topicId": "english-full-exam-grammar",
+          "difficulty": "medium",
+          "questionType": "matching",
+          "language": "en",
+          "prompt": "Match each sentence to the word that fills the gap.",
+          "pairs": [
+            {
+              "leftId": "left-1",
+              "rightId": "right-1",
+              "left": "He is the classmate ___ drawing won the prize.",
+              "right": "whose"
+            },
+            {
+              "leftId": "left-2",
+              "rightId": "right-3",
+              "left": "This is the library ___ we first met.",
+              "right": "where"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "right-1",
+              "text": "whose"
+            },
+            {
+              "id": "right-2",
+              "text": "when"
+            },
+            {
+              "id": "right-3",
+              "text": "where"
+            },
+            {
+              "id": "right-4",
+              "text": "whom"
+            }
+          ],
+          "explanation": "Whose links the classmate to his or her own drawing. Where introduces a place in which the event occurred.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "matching-each-pair",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "British Council, Relative clauses: defining relative clauses",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/relative-clauses-defining-relative-clauses"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Relative pronouns and adverbs",
+          "learningObjective": "Match clauses with suitable relative words by syntactic function.",
+          "officialSection": "Syntax",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Whose links the classmate to his or her own drawing. Where introduces a place in which the event occurred."
+          }
+        },
+        {
+          "id": "english-full-exam-grammar-09",
+          "subjectId": "english",
+          "topicId": "english-full-exam-grammar",
+          "difficulty": "medium",
+          "questionType": "matching",
+          "language": "en",
+          "prompt": "Match each sentence to what it expresses.",
+          "pairs": [
+            {
+              "leftId": "left-1",
+              "rightId": "right-1",
+              "left": "If this alarm detects smoke, it gives a warning.",
+              "right": "A general way something works"
+            },
+            {
+              "leftId": "left-2",
+              "rightId": "right-3",
+              "left": "If the alarm sounds this afternoon, we’ll leave the hall.",
+              "right": "A possible future event and its consequence"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "right-1",
+              "text": "A general way something works"
+            },
+            {
+              "id": "right-2",
+              "text": "A hypothetical present situation"
+            },
+            {
+              "id": "right-3",
+              "text": "A possible future event and its consequence"
+            },
+            {
+              "id": "right-4",
+              "text": "A past action completed before another past action"
+            }
+          ],
+          "explanation": "The zero conditional expresses a general feature of this alarm. The first conditional expresses a realistic future consequence.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "matching-each-pair",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "British Council, Conditionals: zero, first and second",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-zero-first-second"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "General truths and future possibilities",
+          "learningObjective": "Match conditional sentences to their communicative function.",
+          "officialSection": "Syntax",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The zero conditional expresses a general feature of this alarm. The first conditional expresses a realistic future consequence."
+          }
+        },
+        {
+          "id": "english-full-exam-grammar-10",
+          "subjectId": "english",
+          "topicId": "english-full-exam-grammar",
+          "difficulty": "hard",
+          "questionType": "matching",
+          "language": "en",
+          "prompt": "Match each past report with the situation at the moment the speaker arrived.",
+          "pairs": [
+            {
+              "leftId": "left-1",
+              "rightId": "right-1",
+              "left": "When I reached the station, the engineers had finished the repair.",
+              "right": "The repair was already complete."
+            },
+            {
+              "leftId": "left-2",
+              "rightId": "right-3",
+              "left": "When I reached the studio, the technician hadn’t finished the recording.",
+              "right": "The recording was still incomplete."
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "right-1",
+              "text": "The repair was already complete."
+            },
+            {
+              "id": "right-2",
+              "text": "The repair started only after the arrival."
+            },
+            {
+              "id": "right-3",
+              "text": "The recording was still incomplete."
+            },
+            {
+              "id": "right-4",
+              "text": "The recording had already been completed."
+            }
+          ],
+          "explanation": "Had finished means the action occurred before the arrival. Had not finished means it was incomplete at that reference point.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "matching-each-pair",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "British Council, Past perfect",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/past-perfect"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Past perfect with affirmative and negative forms",
+          "learningObjective": "Infer whether an expected action was already complete at a reference time.",
+          "officialSection": "Syntax",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Had finished means the action occurred before the arrival. Had not finished means it was incomplete at that reference point."
+          }
+        }
+      ]
     }
   ]
 }

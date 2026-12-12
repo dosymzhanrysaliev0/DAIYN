@@ -7759,6 +7759,533 @@
           "officialSection": "ХХ ғасырдың бірінші жартысындағы әдебиет"
         }
       ]
+    },
+    {
+      "id": "kazakh-literature-full-exam-analysis",
+      "title": "Абай шығармаларын талдау",
+      "questions": [
+        {
+          "id": "kazakh-literature-full-exam-analysis-01",
+          "subjectId": "kazakh-literature",
+          "topicId": "kazakh-literature-full-exam-analysis",
+          "difficulty": "easy",
+          "language": "kk",
+          "questionType": "multiple-select",
+          "prompt": "«Ескендір» поэмасының қақпа алдындағы жұмбақ сый эпизодында болатын әрекеттерді таңда.",
+          "answers": [
+            "Күзетші түйіншек тастайды",
+            "Ескендір қалаға бірден кіреді",
+            "Аристотель көз сүйегін таразыға салады",
+            "Күзетші тәж тапсырады",
+            "Сүйекті шөкім топырақ басады",
+            "Ескендір көз сүйегін өз әскеріне сыйлайды"
+          ],
+          "correctIndices": [
+            0,
+            2,
+            4
+          ],
+          "explanation": "Күзетшінің түйіншегінен көз сүйегі шығады. Аристотель оны өлшеп, бір шөкім топырақтың оны басатынын көрсетеді.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "ntc-rule-18-2024",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "ҚазҰУ, Абай институтының зерттеу жинағы, «Ескендір» поэмасының талдауы",
+            "url": "https://abai.kaznu.kz/pdf/abai_kunanbayev1.pdf#page=140"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Оқиғаның шешімі",
+          "learningObjective": "Көркем мәтіннен нақты дәлел мен көркемдік қызметті ажырату.",
+          "officialSection": "ХІХ ғасыр әдебиеті",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Күзетшінің түйіншегінен көз сүйегі шығады. Аристотель оны өлшеп, бір шөкім топырақтың оны басатынын көрсетеді."
+          }
+        },
+        {
+          "id": "kazakh-literature-full-exam-analysis-02",
+          "subjectId": "kazakh-literature",
+          "topicId": "kazakh-literature-full-exam-analysis",
+          "difficulty": "medium",
+          "language": "kk",
+          "questionType": "multiple-select",
+          "prompt": "«Өлең — сөздің патшасы, сөз сарасы» өлеңінің бірінші шумағында жақсы өлең қандай қасиеттермен сипатталады?",
+          "answers": [
+            "Айтылуы тілге жеңіл",
+            "Шумақ саны міндетті түрде тақ",
+            "Ырғағы әдейі бұзылған",
+            "Тыңдаушының жүрегіне жылы тиеді",
+            "Барлық тармақ сұраулы",
+            "Сөздері тек көнерген сөздерден тұрады"
+          ],
+          "correctIndices": [
+            0,
+            3
+          ],
+          "explanation": "Бірінші шумақта тілге жеңілдік пен жүрекке жылы тию ақындық сөздің өлшемдері ретінде қатар аталады.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "ntc-rule-18-2024",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "ҚазҰУ, Абай институтының зерттеу жинағы, Абайдың ақындық сөзге қоятын талабы",
+            "url": "https://abai.kaznu.kz/pdf/abai_kunanbayev1.pdf#page=172"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Ақынның тілге талабы",
+          "learningObjective": "Көркем мәтіннен нақты дәлел мен көркемдік қызметті ажырату.",
+          "officialSection": "ХІХ ғасыр әдебиеті",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бірінші шумақта тілге жеңілдік пен жүрекке жылы тию ақындық сөздің өлшемдері ретінде қатар аталады."
+          }
+        },
+        {
+          "id": "kazakh-literature-full-exam-analysis-03",
+          "subjectId": "kazakh-literature",
+          "topicId": "kazakh-literature-full-exam-analysis",
+          "difficulty": "easy",
+          "language": "kk",
+          "questionType": "multiple-select",
+          "prompt": "«Сегіз аяқ» өлеңінің шумақ санына қатысты бақылау жасаған оқушы бір шумақты санады. Қай сан тармақ санына сәйкес келеді?",
+          "answers": [
+            "Алты",
+            "Төрт",
+            "Бес",
+            "Сегіз",
+            "Он",
+            "Тоғыз"
+          ],
+          "correctIndices": [
+            3
+          ],
+          "explanation": "Атаудағы «сегіз» әр шумақта сегіз тармақ бар екенін білдіреді.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "ntc-rule-18-2024",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "ҚазҰУ, Абай институтының зерттеу жинағы, «Сегіз аяқ» шумағының құрылысы",
+            "url": "https://abai.kaznu.kz/pdf/abai_kunanbayev1.pdf#page=194"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Шумақтан дерек табу",
+          "learningObjective": "Көркем мәтіннен нақты дәлел мен көркемдік қызметті ажырату.",
+          "officialSection": "ХІХ ғасыр әдебиеті",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Атаудағы «сегіз» әр шумақта сегіз тармақ бар екенін білдіреді."
+          }
+        },
+        {
+          "id": "kazakh-literature-full-exam-analysis-04",
+          "subjectId": "kazakh-literature",
+          "topicId": "kazakh-literature-full-exam-analysis",
+          "difficulty": "medium",
+          "language": "kk",
+          "questionType": "multiple-select",
+          "prompt": "«Мен жазбаймын өлеңді ермек үшін» өлеңінде ақын шығармашылық ниеті туралы қандай тұжырымдарды қолдайды?",
+          "answers": [
+            "Өлеңнің мақсаты тек уақыт өткізу",
+            "Ойлы оқырманға сөз арнау маңызды",
+            "Әр өлең міндетті түрде жорық жайлы болуға тиіс",
+            "Ақынның жазу себебі әзілге ғана тіреледі",
+            "Өлеңде мәнсіз қиял мен бос әңгімеден гөрі ой маңызды",
+            "Оқырманның өлеңді түсінуі қажетсіз"
+          ],
+          "correctIndices": [
+            1,
+            4
+          ],
+          "explanation": "Ақын ермек пен мағынасыз әңгімеден бас тартып, көкірегі сезімді, ойы орамды адамға үлгі ұсынатынын айтады.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "ntc-rule-18-2024",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Абай академиясы, «Мен жазбаймын өлеңді ермек үшін»",
+            "url": "https://abaiacademy.kz/kz/abaevedenie/abaj-lederini-tsindirmesi/men-zhazbajmyn-ledi-ermek-shin"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Өлеңнің көркемдік мақсаты",
+          "learningObjective": "Көркем мәтіннен нақты дәлел мен көркемдік қызметті ажырату.",
+          "officialSection": "ХІХ ғасыр әдебиеті",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ақын ермек пен мағынасыз әңгімеден бас тартып, көкірегі сезімді, ойы орамды адамға үлгі ұсынатынын айтады."
+          }
+        },
+        {
+          "id": "kazakh-literature-full-exam-analysis-05",
+          "subjectId": "kazakh-literature",
+          "topicId": "kazakh-literature-full-exam-analysis",
+          "difficulty": "hard",
+          "language": "kk",
+          "questionType": "multiple-select",
+          "prompt": "«Болыс болдым, мінеки» өлеңіндегі сатираның қалай жасалғанын көрсететін пайымдарды таңда.",
+          "answers": [
+            "Болыс өз әрекетін бірінші жақтан баяндайды",
+            "Өлең болысты ел қамын ойлаған мінсіз тұлға етіп көрсетеді",
+            "Айтушының өз сөзі оның мансапқа тәуелділігін ашады",
+            "Оқиғаны болыстың шешімімен келіскен бейтарап жылнамашы баяндайды",
+            "Кейіпкердің сөзін оның мінезін ашу үшін қолданады",
+            "Өлеңнің бар мазмұны табиғат көрінісіне құрылған"
+          ],
+          "correctIndices": [
+            0,
+            2,
+            4
+          ],
+          "explanation": "Сатира болыстың өз сөзінен шығады. Оның шығыны мен жоғары қызмет иелерінен қорқуы мінезін ашады.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "ntc-rule-18-2024",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Абай академиясы, «Болыс болдым, мінеки»",
+            "url": "https://abaiacademy.kz/kz/abaevedenie/abaj-lederini-tsindirmesi/bolys-boldym-mineki"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Бірінші жақтағы сатира",
+          "learningObjective": "Көркем мәтіннен нақты дәлел мен көркемдік қызметті ажырату.",
+          "officialSection": "ХІХ ғасыр әдебиеті",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Сатира болыстың өз сөзінен шығады. Оның шығыны мен жоғары қызмет иелерінен қорқуы мінезін ашады."
+          }
+        },
+        {
+          "id": "kazakh-literature-full-exam-analysis-06",
+          "subjectId": "kazakh-literature",
+          "topicId": "kazakh-literature-full-exam-analysis",
+          "difficulty": "easy",
+          "language": "kk",
+          "questionType": "matching",
+          "prompt": "«Ескендір» поэмасындағы екі кейіпкерді әрекеттерімен сәйкестендір.",
+          "pairs": [
+            {
+              "leftId": "row-1",
+              "left": "Қақпа күзетшісі",
+              "rightId": "choice-1",
+              "right": "Түйілген сыйды қақпадан береді"
+            },
+            {
+              "leftId": "row-2",
+              "left": "Аристотель",
+              "rightId": "choice-2",
+              "right": "Таразы арқылы сыйдың мәнін түсіндіреді"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "choice-1",
+              "text": "Түйілген сыйды қақпадан береді"
+            },
+            {
+              "id": "choice-2",
+              "text": "Таразы арқылы сыйдың мәнін түсіндіреді"
+            },
+            {
+              "id": "choice-3",
+              "text": "Әскер бастап қорғанға жетеді"
+            },
+            {
+              "id": "choice-4",
+              "text": "Тақ мұрагеріне Македонияны басқартады"
+            }
+          ],
+          "explanation": "Күзетші сыйды ұсынады, ал Аристотель сүйек пен топырақ арқылы оның мәнін көрсетеді.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "matching-each-pair",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "ҚазҰУ, Абай институтының зерттеу жинағы, «Ескендір» поэмасының талдауы",
+            "url": "https://abai.kaznu.kz/pdf/abai_kunanbayev1.pdf#page=140"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Кейіпкер әрекеттері",
+          "learningObjective": "Көркем мәтіннен нақты дәлел мен көркемдік қызметті ажырату.",
+          "officialSection": "ХІХ ғасыр әдебиеті",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Күзетші сыйды ұсынады, ал Аристотель сүйек пен топырақ арқылы оның мәнін көрсетеді."
+          }
+        },
+        {
+          "id": "kazakh-literature-full-exam-analysis-07",
+          "subjectId": "kazakh-literature",
+          "topicId": "kazakh-literature-full-exam-analysis",
+          "difficulty": "medium",
+          "language": "kk",
+          "questionType": "matching",
+          "prompt": "«Сегіз аяқтың» бір шумағындағы тармақ топтарын сол топтағы әр тармағының буын санымен сәйкестендір.",
+          "pairs": [
+            {
+              "leftId": "row-1",
+              "left": "1, 2, 4, 5-тармақтар",
+              "rightId": "choice-1",
+              "right": "Бес буын"
+            },
+            {
+              "leftId": "row-2",
+              "left": "3, 6, 7, 8-тармақтар",
+              "rightId": "choice-4",
+              "right": "Сегіз буын"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "choice-1",
+              "text": "Бес буын"
+            },
+            {
+              "id": "choice-2",
+              "text": "Алты буын"
+            },
+            {
+              "id": "choice-3",
+              "text": "Жеті буын"
+            },
+            {
+              "id": "choice-4",
+              "text": "Сегіз буын"
+            }
+          ],
+          "explanation": "Шумақ үлгісі бес буынды және сегіз буынды тармақтарды алмастырады. 1, 2, 4, 5 — бес, 3, 6, 7, 8 — сегіз буынды.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "matching-each-pair",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "ҚазҰУ, Абай институтының зерттеу жинағы, «Сегіз аяқ» шумағының құрылысы",
+            "url": "https://abai.kaznu.kz/pdf/abai_kunanbayev1.pdf#page=194"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Шумақтағы буын өлшемі",
+          "learningObjective": "Көркем мәтіннен нақты дәлел мен көркемдік қызметті ажырату.",
+          "officialSection": "ХІХ ғасыр әдебиеті",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Шумақ үлгісі бес буынды және сегіз буынды тармақтарды алмастырады. 1, 2, 4, 5 — бес, 3, 6, 7, 8 — сегіз буынды."
+          }
+        },
+        {
+          "id": "kazakh-literature-full-exam-analysis-08",
+          "subjectId": "kazakh-literature",
+          "topicId": "kazakh-literature-full-exam-analysis",
+          "difficulty": "medium",
+          "language": "kk",
+          "questionType": "matching",
+          "prompt": "Абайдың өлең жайлы толғауындағы бейнелерді олардың қызметімен сәйкестендір.",
+          "pairs": [
+            {
+              "leftId": "row-1",
+              "left": "Сөз патшасы бейнесі",
+              "rightId": "choice-1",
+              "right": "Өлеңнің сөз өнеріндегі жоғары орнын көрсету"
+            },
+            {
+              "leftId": "row-2",
+              "left": "Жүрекке жылылық бейнесі",
+              "rightId": "choice-2",
+              "right": "Өлеңнің сезімге әсерін жеткізу"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "choice-1",
+              "text": "Өлеңнің сөз өнеріндегі жоғары орнын көрсету"
+            },
+            {
+              "id": "choice-2",
+              "text": "Өлеңнің сезімге әсерін жеткізу"
+            },
+            {
+              "id": "choice-3",
+              "text": "Шығармадағы ауа температурасын білдіру"
+            },
+            {
+              "id": "choice-4",
+              "text": "Өлең жолындағы буын санын белгілеу"
+            }
+          ],
+          "explanation": "Өлеңнің «патша» аталуы оның орнын бейнелейді. Жүрекке жылы тию мәтіннің эмоциялық әсерін көрсетеді.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "matching-each-pair",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "ҚазҰУ, Абай институтының зерттеу жинағы, Абайдың ақындық сөзге қоятын талабы",
+            "url": "https://abai.kaznu.kz/pdf/abai_kunanbayev1.pdf#page=172"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Алғашқы шумақтың бейнелері",
+          "learningObjective": "Көркем мәтіннен нақты дәлел мен көркемдік қызметті ажырату.",
+          "officialSection": "ХІХ ғасыр әдебиеті",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Өлеңнің «патша» аталуы оның орнын бейнелейді. Жүрекке жылы тию мәтіннің эмоциялық әсерін көрсетеді."
+          }
+        },
+        {
+          "id": "kazakh-literature-full-exam-analysis-09",
+          "subjectId": "kazakh-literature",
+          "topicId": "kazakh-literature-full-exam-analysis",
+          "difficulty": "easy",
+          "language": "kk",
+          "questionType": "matching",
+          "prompt": "«Мен жазбаймын өлеңді ермек үшін» өлеңіндегі екі ұстанымды ақын көзқарасымен сәйкестендір.",
+          "pairs": [
+            {
+              "leftId": "row-1",
+              "left": "Жазуға себеп болатын мақсат",
+              "rightId": "choice-1",
+              "right": "Ойлы адамға үлгі беру"
+            },
+            {
+              "leftId": "row-2",
+              "left": "Ақын теріске шығаратын мақсат",
+              "rightId": "choice-2",
+              "right": "Тек көңіл көтеру"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "choice-1",
+              "text": "Ойлы адамға үлгі беру"
+            },
+            {
+              "id": "choice-2",
+              "text": "Тек көңіл көтеру"
+            },
+            {
+              "id": "choice-3",
+              "text": "Өткен оқиғаның күнін тіркеу"
+            },
+            {
+              "id": "choice-4",
+              "text": "Табиғат құбылысын өлшеу"
+            }
+          ],
+          "explanation": "Лирикалық тұлға ойлы оқырманға үлгі беруді көздейді. Өлеңді ермек деп қараудан бас тартады.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "matching-each-pair",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Абай академиясы, «Мен жазбаймын өлеңді ермек үшін»",
+            "url": "https://abaiacademy.kz/kz/abaevedenie/abaj-lederini-tsindirmesi/men-zhazbajmyn-ledi-ermek-shin"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Көркем сөз және оқырман",
+          "learningObjective": "Көркем мәтіннен нақты дәлел мен көркемдік қызметті ажырату.",
+          "officialSection": "ХІХ ғасыр әдебиеті",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Лирикалық тұлға ойлы оқырманға үлгі беруді көздейді. Өлеңді ермек деп қараудан бас тартады."
+          }
+        },
+        {
+          "id": "kazakh-literature-full-exam-analysis-10",
+          "subjectId": "kazakh-literature",
+          "topicId": "kazakh-literature-full-exam-analysis",
+          "difficulty": "hard",
+          "language": "kk",
+          "questionType": "matching",
+          "prompt": "«Қалың елім, қазағым, қайран жұртым» өлеңіндегі бейнелерді олардың көркемдік қызметімен сәйкестендір.",
+          "pairs": [
+            {
+              "leftId": "row-1",
+              "left": "Елге тіке үндеу",
+              "rightId": "choice-1",
+              "right": "Көпшілікке бағытталған қаратпа сөз"
+            },
+            {
+              "leftId": "row-2",
+              "left": "Бір ұрттың май, бір ұрттың қан болуы",
+              "rightId": "choice-2",
+              "right": "Қайшылықты жағдайды білдіретін қарама-қарсы бейнелер"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "choice-1",
+              "text": "Көпшілікке бағытталған қаратпа сөз"
+            },
+            {
+              "id": "choice-2",
+              "text": "Қайшылықты жағдайды білдіретін қарама-қарсы бейнелер"
+            },
+            {
+              "id": "choice-3",
+              "text": "Хронологияны көрсететін мезгілдік белгі"
+            },
+            {
+              "id": "choice-4",
+              "text": "Комикалық кейіпкердің портреттік кейпі"
+            }
+          ],
+          "explanation": "Ақын қауымға тікелей тіл қатады. Май мен қан бейнелерін беттестіріп, ел жағдайындағы қайшылықты көрсетеді.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "matching-each-pair",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Абай академиясы, «Қалың елім, қазағым, қайран жұртым»",
+            "url": "https://abaiacademy.kz/kz/abaevedenie/abaj-lederini-tsindirmesi/aly-elim-azaym-ajran-zhrtym"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Қаратпа сөз және қоғамдық сын",
+          "learningObjective": "Көркем мәтіннен нақты дәлел мен көркемдік қызметті ажырату.",
+          "officialSection": "ХІХ ғасыр әдебиеті",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ақын қауымға тікелей тіл қатады. Май мен қан бейнелерін беттестіріп, ел жағдайындағы қайшылықты көрсетеді."
+          }
+        }
+      ]
     }
   ]
 }

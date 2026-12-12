@@ -24,86 +24,6 @@ async function freePort() {
   return port;
 }
 
-function syntheticFullExam(manifest, config, profileSubjectIds) {
-  const subjectIds = [...config.mandatorySubjectIds, ...profileSubjectIds];
-  const subjects = new Map(manifest.subjects.map((subject) => [subject.id, subject]));
-  const questions = [];
-  for (const subjectId of subjectIds) {
-    const subject = subjects.get(subjectId);
-    const plan = config.subjectBlueprints[subjectId] || config.profileSubject;
-    const difficultyPool = Object.entries(plan.difficulty).flatMap(([level, amount]) => Array(amount).fill(level));
-    const remainingTypes = { ...plan.questionTypes };
-    let number = 0;
-    const add = (questionType, contextId) => {
-      const id = `fixture-${subjectId}-${String(++number).padStart(2, "0")}`;
-      const question = {
-        id,
-        subjectId,
-        subject: subject.name,
-        topicId: "fixture-topic",
-        topicTitle: "Синтетикалық браузер сынағы",
-        difficulty: difficultyPool.shift(),
-        questionType,
-        prompt: `Синтетикалық емтихан сынағы · ${subject.name} · ${number}`,
-        maxPoints: plan.pointValues?.[questionType] || (["matching", "multiple-select"].includes(questionType) ? 2 : 1),
-        explanation: "Бұл — браузерлік регрессияға арналған уақытша синтетикалық fixture.",
-      };
-      if (["single-choice", "context-single-choice", "multiple-select"].includes(questionType)) {
-        question.answers = ["Дұрыс жауап", "Қате жауап 1", "Қате жауап 2", "Қате жауап 3"];
-      }
-      if (["single-choice", "context-single-choice"].includes(questionType)) question.correctIndex = 0;
-      if (questionType === "context-single-choice") {
-        question.contextId = contextId;
-        question.context = `Уақытша ортақ мәнмәтін: ${contextId}.`;
-      }
-      if (questionType === "multiple-select") {
-        question.correctIndices = [0, 1];
-        question.scoringRule = "ntc-rule-18-2024";
-      }
-      if (questionType === "matching") {
-        question.pairs = [
-          { leftId: `${id}-l1`, left: "Бірінші", rightId: `${id}-r1`, right: "А" },
-          { leftId: `${id}-l2`, left: "Екінші", rightId: `${id}-r2`, right: "Ә" },
-        ];
-        question.matchOptions = [
-          { id: `${id}-r1`, text: "А" },
-          { id: `${id}-r2`, text: "Ә" },
-        ];
-      }
-      questions.push(question);
-    };
-    for (const [groupIndex, group] of (plan.contextGroups || []).entries()) {
-      remainingTypes[group.questionType] -= group.size * group.sets;
-      for (let set = 0; set < group.sets; set += 1) {
-        const contextId = `${subjectId}-fixture-context-${groupIndex + 1}-${set + 1}`;
-        for (let index = 0; index < group.size; index += 1) add(group.questionType, contextId);
-      }
-    }
-    for (const [questionType, amount] of Object.entries(remainingTypes)) {
-      for (let index = 0; index < amount; index += 1) add(questionType);
-    }
-    assert.equal(difficultyPool.length, 0, `${subjectId} fixture uses all difficulty slots`);
-  }
-  assert.equal(questions.length, 120);
-  assert.equal(questions.reduce((sum, question) => sum + question.maxPoints, 0), 140);
-  const firstQuestionBySubject = Object.fromEntries(subjectIds.map((id) => [
-    id,
-    questions.findIndex((question) => question.subjectId === id),
-  ]));
-  const now = Date.now();
-  return {
-    mode: "full-exam",
-    title: `Синтетикалық ҰБТ UI сынағы · ${profileSubjectIds.join(" + ")}`,
-    startedAt: now,
-    endsAt: now + config.durationSeconds * 1000,
-    profileSubjectIds,
-    questions,
-    answers: {},
-    lastBySubject: firstQuestionBySubject,
-    index: 0,
-  };
-}
-
 const chromiumCandidates = [
   process.env.CHROMIUM,
   "chromium",
@@ -242,7 +162,7 @@ try {
   for (let index = 0; index < examConfig.profileCombos.length; index += 1) {
     await click(selector("combo-choice") + `[data-index="${index}"]`);
     assert.equal(await count(selector("combo-choice") + '[aria-pressed="true"]'), 1);
-    assert.equal(await count(selector("start-full-exam") + ":enabled"), 0, "Private Preview cannot bypass approved-only full-exam access");
+    assert.equal(await count(selector("start-full-exam") + ":enabled"), 1, "Private Preview offers a complete checked exam for every combination");
   }
   await click(mode);
   let verified = 0;
@@ -423,63 +343,103 @@ try {
 
   await call("Page.navigate", { url: preview + "/?view=tests" });
   await waitForElement(mode);
-  const fullExamFixture = syntheticFullExam(manifest, examConfig, examConfig.profileCombos[0]);
-  const savedProgress = {
-    schemaVersion: 3,
-    attempts: [],
-    checks: {},
-    tasks: [],
-    minutesByDate: {},
-    readMaterials: [],
-    reports: [],
-    reviewItems: [],
-    dailyGoalMinutes: 30,
-    activeTest: fullExamFixture,
-    latestResult: null,
-  };
-  const fixtureRevision = Date.now() + 1000;
-  await evaluate(`localStorage.setItem("daiyn-ubt-progress-v1", JSON.stringify({ ...${JSON.stringify(savedProgress)}, _savedAt: ${fixtureRevision} }))`);
-  await writeIndexedDBRecord({ id: "student-state", value: savedProgress, revision: fixtureRevision });
-  await call("Page.reload");
+  await click(selector("start-full-exam"));
   await waitForElement(prompt);
-  assert.ok((await value(".question-number")).includes("Сұрақ 1 / 120"));
-  assert.equal(await count(selector("go-question")), 120, "full-exam fixture renders the complete question map");
-  assert.equal(await count('[data-action="go-subject"]'), 5, "students can jump between all five subjects");
+  assert.match(await value(".question-number"), /Сұрақ 1 \/ 120/);
+  assert.equal(await count(selector("go-question")), 120, "full exam renders the complete question map");
+  assert.equal(await count(selector("go-subject")), 5, "students can jump between all five subjects");
   const initialPrompt = await value(prompt);
   const initialTimer = await value("#timer-value");
-  await click(selector("answer") + '[data-index="0"]');
-  await waitFor(() => evaluate("JSON.parse(localStorage.getItem('daiyn-ubt-progress-v1')).activeTest.answers[0]===0"), "full exam answer autosave");
-  const multipleIndex = fullExamFixture.questions.findIndex((question) => question.questionType === "multiple-select");
-  const matchingIndex = fullExamFixture.questions.findIndex((question) => question.questionType === "matching");
-  assert.ok(multipleIndex >= 0 && matchingIndex >= 0, "profile fixtures contain both NTC multi-answer formats");
-  await click(`${selector("go-question")}[data-index="${multipleIndex}"]`);
-  assert.match(await value(".question-number"), /Бірнеше жауап/);
-  await click(selector("answer") + '[data-index="0"]');
-  await click(selector("answer") + '[data-index="1"]');
-  assert.equal(await count(selector("answer") + '[aria-pressed="true"]'), 2);
-  await click(`${selector("go-question")}[data-index="${matchingIndex}"]`);
+  await waitForSavedProgress((progress) => progress?.activeTest?.mode === "full-exam", "full exam session persisted");
+  const exam = (await readIndexedDBProgress()).activeTest;
+  assert.equal(exam.endsAt - exam.startedAt, examConfig.durationSeconds * 1000);
+  assert.equal(new Set(exam.questions.map((question) => question.id)).size, 120);
+  assert.ok(exam.questions.every((question) => ["source-verified", "approved"].includes(question.reviewStatus)));
+  assert.match(await value(".question-number"), /Дереккөзбен салыстырылған|Сарапшы мақұлдаған/);
+
+  const goTo = (index) => click(`${selector("go-question")}[data-index="${index}"]`);
+  const answer = (index) => click(`${selector("answer")}[data-index="${index}"]`);
+  const first = exam.questions[0];
+  await answer(first.correctIndex);
+  await click(selector("next"));
+  await click(selector("previous"));
+  assert.equal(await value(prompt), initialPrompt);
+  const contextIndex = exam.questions.findIndex((question) => question.contextId);
+  await goTo(contextIndex);
+  assert.match(await value(".question-context summary"), /1\/[235]/);
+  await click(selector("next"));
+  assert.match(await value(".question-context summary"), /2\/[235]/);
+
+  const multipleIndex = exam.questions.findIndex((question) => question.questionType === "multiple-select");
+  const matchingIndex = exam.questions.findIndex((question) => question.questionType === "matching");
+  assert.ok(multipleIndex >= 0 && matchingIndex >= 0);
+  await goTo(multipleIndex);
+  assert.match(await value(".question-number"), /бірнеше дұрыс жауап/);
+  assert.equal(await count(selector("answer")), 6);
+  const multiple = exam.questions[multipleIndex];
+  for (const index of multiple.correctIndices) await answer(index);
+  assert.equal(await count(selector("answer") + '[aria-pressed="true"]'), multiple.correctIndices.length);
+
+  await goTo(matchingIndex);
   assert.match(await value(".question-number"), /Сәйкестік/);
-  await evaluate("const select=document.querySelector('.matching-row select'); select.value=select.options[1].value; select.dispatchEvent(new Event('change',{bubbles:true})); true");
-  await waitFor(() => evaluate(`Object.keys(JSON.parse(localStorage.getItem('daiyn-ubt-progress-v1')).activeTest.answers[${matchingIndex}]||{}).length===1`), "matching answer autosave");
+  const matching = exam.questions[matchingIndex];
+  const [firstPair, secondPair] = matching.pairs;
+  const distractor = matching.matchOptions.find((choice) => !matching.pairs.some((pair) => pair.rightId === choice.id));
+  const setMatch = (leftId, optionId) => evaluate(`(() => {
+    const select = document.querySelector('.matching-row select[data-left="' + ${JSON.stringify(leftId)} + '"]');
+    select.value = ${JSON.stringify(optionId)};
+    select.dispatchEvent(new Event('change', { bubbles: true }));
+  })()`);
+  assert.equal(await count(".matching-row select option"), 10, "each row has four shared choices plus a blank");
+  await setMatch(firstPair.leftId, distractor.id);
+  await setMatch(secondPair.leftId, secondPair.rightId);
+  await waitForSavedProgress((progress) => progress?.activeTest?.answers[matchingIndex]?.[firstPair.leftId] === distractor.id, "matching distractor autosave");
+
   await delay(1100);
   await call("Page.reload");
   await waitForElement(prompt);
-  await click(`${selector("go-question")}[data-index="0"]`);
+  assert.equal(await evaluate("document.querySelector('.matching-row select').value"), distractor.id, "wrong matching selection survives reload");
+  await goTo(0);
   assert.equal(await value(prompt), initialPrompt, "full exam returns to the saved question map");
   assert.equal(await count(selector("answer") + '[aria-pressed="true"]'), 1, "single-choice response survives reload");
-  await click(`${selector("go-question")}[data-index="${multipleIndex}"]`);
-  assert.equal(await count(selector("answer") + '[aria-pressed="true"]'), 2, "multiple-select responses survive reload");
-  await click(`${selector("go-question")}[data-index="${matchingIndex}"]`);
-  assert.equal(await count(".matching-row select"), 2, "matching rows are restored after reload");
-  assert.notEqual(await evaluate("document.querySelector('.matching-row select').value"), "", "matching response survives reload");
+  await goTo(multipleIndex);
+  assert.equal(await count(selector("answer") + '[aria-pressed="true"]'), multiple.correctIndices.length, "multiple-select responses survive reload");
   assert.ok(await value("#timer-value") < initialTimer, "full exam timer continues after reload");
-  await click(selector("go-subject") + '[data-subject="physics"]');
-  assert.match(await value(".question-subject"), /Физика/);
+  for (const viewport of [{ width: 390, height: 844 }, { width: 1440, height: 900 }]) {
+    await call("Emulation.setDeviceMetricsOverride", { ...viewport, deviceScaleFactor: 1, mobile: viewport.width < 821 });
+    await goTo(matchingIndex);
+    const layout = await evaluate(`(() => {
+      const previous = document.querySelector('[data-action="previous"]').getBoundingClientRect();
+      const next = document.querySelector('[data-action="next"]').getBoundingClientRect();
+      return { overflow: document.documentElement.scrollWidth > innerWidth, sameRow: previous.top === next.top, equal: Math.abs(previous.width - next.width) < 1 };
+    })()`);
+    assert.deepEqual(layout, { overflow: false, sameRow: true, equal: true }, `matching test layout at ${viewport.width}px`);
+  }
+  await click(`${selector("go-subject")}[data-subject="${matching.subjectId}"]`);
+  assert.match(await value(".question-subject"), new RegExp(matching.subject));
   await click(selector("finish-now"));
   await click(selector("confirm-finish"));
   await waitForElement(".result-hero");
-  assert.ok((await value(".result-copy p")).includes("4/140 оқу ұпайы"));
-  assert.equal(await count(".review-item"), 120, "full exam result reviews all 120 fixture questions");
+  assert.match(await value(".result-copy p"), /4\/140 оқу ұпайы/);
+  assert.equal(await count(".review-item"), 120, "full exam result reviews all 120 live questions");
+  const review = `.review-item:nth-child(${matchingIndex + 1})`;
+  assert.match(await value(`${review} .eyebrow`), /1\/2/);
+  assert.ok((await value(`${review} p`)).includes(distractor.text), "results display the actual incorrect selected option");
+
+  await click('[data-view="tests"]');
+  await click(selector("start-full-exam"));
+  await waitForElement(prompt);
+  await waitForSavedProgress((progress) => progress?.activeTest?.mode === "full-exam", "new attempt saved");
+  const { value: progress, revision } = await readIndexedDBRecord();
+  progress.activeTest.endsAt = Date.now() - 1000;
+  const expiryRevision = revision + 1;
+  await writeIndexedDBRecord({ id: "student-state", value: progress, revision: expiryRevision });
+  await evaluate(`localStorage.setItem("daiyn-ubt-progress-v1", JSON.stringify({ ...${JSON.stringify(progress)}, _savedAt: ${expiryRevision} }))`);
+  await call("Page.reload");
+  await waitForElement(".result-hero");
+  assert.match(await value(".result-copy p"), /0\/140 оқу ұпайы/);
+  assert.match(await value(".result-copy p"), /120 жауапсыз/);
+  await waitForSavedProgress((current) => !current?.activeTest && current?.latestResult?.finished, "expired exam result persisted");
 
   for (const viewport of [{ width: 320, height: 568 }, { width: 390, height: 844 }, { width: 768, height: 1024 }, { width: 1440, height: 900 }]) {
     await call("Emulation.setDeviceMetricsOverride", { width: viewport.width, height: viewport.height, deviceScaleFactor: 1, mobile: viewport.width < 821 });
@@ -513,7 +473,7 @@ try {
     assert.equal(status, subject.approvedQuestionCount ? 200 : 404, `${subject.id} public JSON route`);
   }
   assert.deepEqual(errors, []);
-  console.log(`Browser checks passed: 16 subject cards, ${verified} completed variants, 12 combo choices, synthetic 120-question resume/timer/scoring, mobile width and public status gate.`);
+  console.log(`Browser checks passed: 16 subject cards, ${verified} completed variants, 12 combo choices, live 120-question resume/timer/scoring, mobile width and public status gate.`);
 } finally {
   ws?.close();
   for (const child of children.reverse()) {

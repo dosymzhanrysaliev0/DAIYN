@@ -7747,6 +7747,535 @@
           "officialSection": "Орфографиялық және орфоэпиялық норма"
         }
       ]
+    },
+    {
+      "id": "kazakh-language-full-exam-norms",
+      "title": "Қазақ тілінің емлесі, сөз қолданысы және тыныс белгілері",
+      "questions": [
+        {
+          "id": "kazakh-language-full-exam-norms-01",
+          "subjectId": "kazakh-language",
+          "topicId": "kazakh-language-full-exam-norms",
+          "difficulty": "easy",
+          "questionType": "multiple-select",
+          "language": "kk",
+          "prompt": "Қысқарған атауға қосымша дұрыс жалғанған нұсқаларды таңда.",
+          "answers": [
+            "БҰҰ-нің",
+            "АҚШ-қа",
+            "БҰҰ-ның",
+            "ЕОның",
+            "ЕО-ның",
+            "АҚШға"
+          ],
+          "correctIndices": [
+            1,
+            2,
+            4
+          ],
+          "explanation": "БҰҰ мен ЕО атауларында соңғы дауыстыға сәйкес -ның жалғанады. АҚШ атауына -қа жалғанады. Үш жағдайда да қосымша дефиспен бөлінеді.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "ntc-rule-18-2024",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, қазақ орфографиясының негізгі ережелері, § 43",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf#page=15"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Қысқарған атауға жалғау",
+          "learningObjective": "Тәуелдік және барыс септігі жалғауларын қысқарған атауға дефиспен дұрыс жалғау.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "БҰҰ мен ЕО атауларында соңғы дауыстыға сәйкес -ның жалғанады. АҚШ атауына -қа жалғанады. Үш жағдайда да қосымша дефиспен бөлінеді."
+          }
+        },
+        {
+          "id": "kazakh-language-full-exam-norms-02",
+          "subjectId": "kazakh-language",
+          "topicId": "kazakh-language-full-exam-norms",
+          "difficulty": "medium",
+          "questionType": "multiple-select",
+          "language": "kk",
+          "prompt": "Қаратпа сөз үтірмен дұрыс бөлінген сөйлемдерді белгіле.",
+          "answers": [
+            "Аяжан, мына кестеге бір қарашы.",
+            "Балалар дәптерлеріңді ашыңдар.",
+            "Бүгін, Марат ертерек келші.",
+            "Кәне, балалар, суретімізді аяқтайық.",
+            "Келесі жолы Айсұлу, сен баяндама жасашы.",
+            "Мына үлгіні Дәурен ертең әкелші."
+          ],
+          "correctIndices": [
+            0,
+            3
+          ],
+          "explanation": "Бірінші сөйлемде Аяжан сөйлемнің басындағы қаратпа сөз. Екінші дұрыс жауапта балалар деген қаратпа сөз сөйлем ортасында екі жағынан бөлінген. Өзге нұсқаларда үтір жетіспейді.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "ntc-rule-18-2024",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Р. Сыздық, «Қазақ тілінің анықтағышы», Үтір, § 1–2, 6",
+            "url": "https://emle.kz/kz/punctuation?id=10"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Қаратпа сөз",
+          "learningObjective": "Сөйлемдегі адресатты өзге мүшелерден ажыратып, үтірді тексеру.",
+          "officialSection": "Пунктуациялық норма",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бірінші сөйлемде Аяжан сөйлемнің басындағы қаратпа сөз. Екінші дұрыс жауапта балалар деген қаратпа сөз сөйлем ортасында екі жағынан бөлінген. Өзге нұсқаларда үтір жетіспейді."
+          }
+        },
+        {
+          "id": "kazakh-language-full-exam-norms-03",
+          "subjectId": "kazakh-language",
+          "topicId": "kazakh-language-full-exam-norms",
+          "difficulty": "medium",
+          "questionType": "multiple-select",
+          "language": "kk",
+          "prompt": "Айтылудағы дыбыс ықпалына қарамастан, түбірі жазуда дұрыс сақталған сөздерді таңда.",
+          "answers": [
+            "жұмышшы",
+            "түнге",
+            "сөшшең",
+            "жұмысшы",
+            "түңге",
+            "сөзшең"
+          ],
+          "correctIndices": [
+            1,
+            3,
+            5
+          ],
+          "explanation": "Жұмысшы, сөзшең және түнге сөздерінде түбірдің соңғы с, з, н әріптері тиісінше сақталады.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "ntc-rule-18-2024",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, қазақ орфографиясының негізгі ережелері, § 37–38",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf#page=14"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Түбір мен қосымша жігіндегі емле",
+          "learningObjective": "Айтылудағы дыбыс ықпалына қарамастан түбірдің сақталуын қолдану.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жұмысшы, сөзшең және түнге сөздерінде түбірдің соңғы с, з, н әріптері тиісінше сақталады."
+          }
+        },
+        {
+          "id": "kazakh-language-full-exam-norms-04",
+          "subjectId": "kazakh-language",
+          "topicId": "kazakh-language-full-exam-norms",
+          "difficulty": "hard",
+          "questionType": "multiple-select",
+          "language": "kk",
+          "prompt": "Қай нұсқаларда қос нүктеден кейінгі бөлік алдыңғы хабардың себебін түсіндіреді?",
+          "answers": [
+            "Маман үн қатты: «Сұрақтарың бар ма?»",
+            "Бұл жол жабық: көпір жөнделіп жатыр.",
+            "Жәшікте үш зат тұр: кітап, дәптер, қалам.",
+            "Мен бір нәрсені байқадым: бөлмеде бөтен адам бар.",
+            "Біз семинарға кешіктік: таңертең автобус жүрмей қалды.",
+            "Алаңда мына сыныптар жиналды: бесінші, алтыншы және жетінші."
+          ],
+          "correctIndices": [
+            1,
+            4
+          ],
+          "explanation": "Семинарға кешігудің себебі — автобус жүрмеуі, ал жолдың жабылу себебі — көпірдің жөнделуі. Бірінші дұрыс жауапта да, екінші дұрыс жауапта да кейінгі жай сөйлем алдыңғы ойдың себебін ашады.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "ntc-rule-18-2024",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Р. Сыздық, «Қазақ тілінің анықтағышы», Қос нүкте, § 1–3",
+            "url": "https://emle.kz/kz/punctuation?id=8"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Түсіндірмелі қатынастағы қос нүкте",
+          "learningObjective": "Салалас бөліктері арасындағы мағынаны талдап, қос нүктенің уәжін табу.",
+          "officialSection": "Пунктуациялық норма",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Семинарға кешігудің себебі — автобус жүрмеуі, ал жолдың жабылу себебі — көпірдің жөнделуі. Бірінші дұрыс жауапта да, екінші дұрыс жауапта да кейінгі жай сөйлем алдыңғы ойдың себебін ашады."
+          }
+        },
+        {
+          "id": "kazakh-language-full-exam-norms-05",
+          "subjectId": "kazakh-language",
+          "topicId": "kazakh-language-full-exam-norms",
+          "difficulty": "hard",
+          "questionType": "multiple-select",
+          "language": "kk",
+          "prompt": "Қалың жақшадағы [ ] сөз ауыспалы мағынада жұмсалған сөйлемдерді белгіле.",
+          "answers": [
+            "Ол күзде [жылы] шапан киді.",
+            "Ағасы оған [жылы] сөз айтты.",
+            "Қоймаға [ауыр] қорап жеткізілді.",
+            "Тілші жиында [өткір] сұрақ қойды.",
+            "Ауылға [ауыр] хабар жетті.",
+            "Аспаз [өткір] пышақты қынабына салды."
+          ],
+          "correctIndices": [
+            1,
+            3,
+            4
+          ],
+          "explanation": "Жылы сөздегі жылылық мейірімді қатынасты, өткір сұрақтағы өткірлік сұрақтың батылдығын, ауыр хабардағы ауырлық хабардың көңілге салмағын білдіреді.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "ntc-rule-18-2024",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Торайғыров университеті, «Қазіргі қазақ тілі лексикологиясы», 3-дәріс",
+            "url": "https://textbook.tou.edu.kz/books/189/3.html"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Сөздің ауыспалы мағынасы",
+          "learningObjective": "Тіркестегі сөздердің мағына ауысуын олардың заттық қолданысынан ажырату.",
+          "officialSection": "Лексикалық норма",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жылы сөздегі жылылық мейірімді қатынасты, өткір сұрақтағы өткірлік сұрақтың батылдығын, ауыр хабардағы ауырлық хабардың көңілге салмағын білдіреді."
+          }
+        },
+        {
+          "id": "kazakh-language-full-exam-norms-06",
+          "subjectId": "kazakh-language",
+          "topicId": "kazakh-language-full-exam-norms",
+          "difficulty": "easy",
+          "questionType": "matching",
+          "language": "kk",
+          "prompt": "Басылым атауының дұрыс жазылған тіркесін оның түріне сәйкестендір.",
+          "pairs": [
+            {
+              "leftId": "left-1",
+              "rightId": "right-1",
+              "left": "«Мектеп үні» атаулы газет",
+              "right": "«Мектеп үні» газеті"
+            },
+            {
+              "leftId": "left-2",
+              "rightId": "right-3",
+              "left": "«Жас қалам» атаулы журнал",
+              "right": "«Жас қалам» журналы"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "right-1",
+              "text": "«Мектеп үні» газеті"
+            },
+            {
+              "id": "right-2",
+              "text": "Мектеп үні «газеті»"
+            },
+            {
+              "id": "right-3",
+              "text": "«Жас қалам» журналы"
+            },
+            {
+              "id": "right-4",
+              "text": "«Жас қалам журналы»"
+            }
+          ],
+          "explanation": "Газет пен журналдың атауы тырнақшаға алынады, ал газет, журнал деген түр атауы тырнақшаның сыртында қалады.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "matching-each-pair",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Р. Сыздық, «Қазақ тілінің анықтағышы», Тырнақша, § 11",
+            "url": "https://emle.kz/kz/punctuation?id=3"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Басылым атауын тырнақшаға алу",
+          "learningObjective": "Жалқы атау мен басылым түрін бір тіркесте ажырату.",
+          "officialSection": "Пунктуациялық норма",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Газет пен журналдың атауы тырнақшаға алынады, ал газет, журнал деген түр атауы тырнақшаның сыртында қалады."
+          }
+        },
+        {
+          "id": "kazakh-language-full-exam-norms-07",
+          "subjectId": "kazakh-language",
+          "topicId": "kazakh-language-full-exam-norms",
+          "difficulty": "easy",
+          "questionType": "matching",
+          "language": "kk",
+          "prompt": "Сөз жұптарын мағыналық қатынасымен сәйкестендір.",
+          "pairs": [
+            {
+              "leftId": "left-1",
+              "rightId": "right-1",
+              "left": "Кең — тар",
+              "right": "Антонимдер"
+            },
+            {
+              "leftId": "left-2",
+              "rightId": "right-3",
+              "left": "Батыл — өжет",
+              "right": "Синонимдер"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "right-1",
+              "text": "Антонимдер"
+            },
+            {
+              "id": "right-2",
+              "text": "Омонимдер"
+            },
+            {
+              "id": "right-3",
+              "text": "Синонимдер"
+            },
+            {
+              "id": "right-4",
+              "text": "Дыбысқа еліктеуіш сөздер"
+            }
+          ],
+          "explanation": "Батыл мен өжет мағынасы жақын сөздер. Кең мен тар қарама-қарсы ұғымды білдіреді.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "matching-each-pair",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Торайғыров университеті, «Қазіргі қазақ тілі лексикологиясы», 5-дәріс",
+            "url": "https://textbook.tou.edu.kz/books/189/5.html"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Сөздердің мағыналық қатынасы",
+          "learningObjective": "Синонимдік жұпты антонимдік жұптан ажырату.",
+          "officialSection": "Лексикалық норма",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Батыл мен өжет мағынасы жақын сөздер. Кең мен тар қарама-қарсы ұғымды білдіреді."
+          }
+        },
+        {
+          "id": "kazakh-language-full-exam-norms-08",
+          "subjectId": "kazakh-language",
+          "topicId": "kazakh-language-full-exam-norms",
+          "difficulty": "medium",
+          "questionType": "matching",
+          "language": "kk",
+          "prompt": "Берілген сөйлем үзінділерінен шылауы дұрыс жазылған нұсқаларды сәйкестендір.",
+          "pairs": [
+            {
+              "leftId": "left-1",
+              "rightId": "right-1",
+              "left": "Бекзат та қосылғанын айт.",
+              "right": "Бекзат та келді."
+            },
+            {
+              "leftId": "left-2",
+              "rightId": "right-3",
+              "left": "Көрген жалғыз адамның Бекзат екенін айт.",
+              "right": "Бекзат-ақ көрді."
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "right-1",
+              "text": "Бекзат та келді."
+            },
+            {
+              "id": "right-2",
+              "text": "Бекзатта келді."
+            },
+            {
+              "id": "right-3",
+              "text": "Бекзат-ақ көрді."
+            },
+            {
+              "id": "right-4",
+              "text": "Бекзат ақ көрді."
+            }
+          ],
+          "explanation": "Қосымша мән үстейтін де жалғаулығы алдыңғы сөзден бөлек жазылады. Шектеу мәнін үстейтін -ақ демеулігі дефиспен жазылады.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "matching-each-pair",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz, қазақ орфографиясының негізгі ережелері, § 45",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf#page=16"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Демеулік шылауларды жазу",
+          "learningObjective": "Дефиспен және бөлек жазылатын шылаудың қолданылуын ажырату.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Қосымша мән үстейтін де жалғаулығы алдыңғы сөзден бөлек жазылады. Шектеу мәнін үстейтін -ақ демеулігі дефиспен жазылады."
+          }
+        },
+        {
+          "id": "kazakh-language-full-exam-norms-09",
+          "subjectId": "kazakh-language",
+          "topicId": "kazakh-language-full-exam-norms",
+          "difficulty": "medium",
+          "questionType": "matching",
+          "language": "kk",
+          "prompt": "Сөйлемдерді сызықшаның қызметімен сәйкестендір.",
+          "pairs": [
+            {
+              "leftId": "left-1",
+              "rightId": "right-1",
+              "left": "Қайсар — біздің топтың жетекшісі.",
+              "right": "Бастауыш пен есім баяндауыш арасы"
+            },
+            {
+              "leftId": "left-2",
+              "rightId": "right-3",
+              "left": "Қағаз, қарындаш, сызғыш — бәрі сөмкеде.",
+              "right": "Бірыңғай мүшелерден кейінгі жалпылауыш сөздің алды"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "right-1",
+              "text": "Бастауыш пен есім баяндауыш арасы"
+            },
+            {
+              "id": "right-2",
+              "text": "Екі төл сөздің арасы"
+            },
+            {
+              "id": "right-3",
+              "text": "Бірыңғай мүшелерден кейінгі жалпылауыш сөздің алды"
+            },
+            {
+              "id": "right-4",
+              "text": "Қаратпа сөзден кейін"
+            }
+          ],
+          "explanation": "Бірінші сызықша есім бастауыш пен есім баяндауыштың ортасында. Екіншісі санамаланған бірыңғай мүшелерден кейін келген жалпылауыш бәрі сөзіне дейін тұр.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "matching-each-pair",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Р. Сыздық, «Қазақ тілінің анықтағышы», Сызықша, § 1–2",
+            "url": "https://emle.kz/kz/punctuation?id=1"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Сызықшаның синтаксистік қызметі",
+          "learningObjective": "Сызықшаның бастауыш пен баяндауыш арасындағы және жалпылауыш сөз алдындағы қызметін ажырату.",
+          "officialSection": "Пунктуациялық норма",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бірінші сызықша есім бастауыш пен есім баяндауыштың ортасында. Екіншісі санамаланған бірыңғай мүшелерден кейін келген жалпылауыш бәрі сөзіне дейін тұр."
+          }
+        },
+        {
+          "id": "kazakh-language-full-exam-norms-10",
+          "subjectId": "kazakh-language",
+          "topicId": "kazakh-language-full-exam-norms",
+          "difficulty": "hard",
+          "questionType": "matching",
+          "language": "kk",
+          "prompt": "Сөйлемдегі үтірлерді олардың қызметімен сәйкестендір.",
+          "pairs": [
+            {
+              "leftId": "left-1",
+              "rightId": "right-1",
+              "left": "Бұл, шынында, ерекше жоба.",
+              "right": "Қыстырма сөзді екі жағынан бөлу"
+            },
+            {
+              "leftId": "left-2",
+              "rightId": "right-3",
+              "left": "Үстелге дәптер, түсті қағаз, сызғыш қойдым.",
+              "right": "Бірыңғай толықтауыштардың арасын бөлу"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "right-1",
+              "text": "Қыстырма сөзді екі жағынан бөлу"
+            },
+            {
+              "id": "right-2",
+              "text": "Қаратпа сөзді сөйлемнен бөлу"
+            },
+            {
+              "id": "right-3",
+              "text": "Бірыңғай толықтауыштардың арасын бөлу"
+            },
+            {
+              "id": "right-4",
+              "text": "Құрмалас сөйлемнің бөліктерін бөлу"
+            }
+          ],
+          "explanation": "Шынында деген қыстырма сөз сөйлем мүшелерімен грамматикалық байланыспайды, сондықтан екі жағынан бөлінген. Дәптер, түсті қағаз, сызғыш — қатар тұрған бірыңғай толықтауыштар.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "matching-each-pair",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "Р. Сыздық, «Қазақ тілінің анықтағышы», Үтір, § 1–2, 6",
+            "url": "https://emle.kz/kz/punctuation?id=10"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Қыстырма сөз және бірыңғай мүшелер",
+          "learningObjective": "Бірнеше үтірдің әр синтаксистік міндетін саралау.",
+          "officialSection": "Пунктуациялық норма",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Шынында деген қыстырма сөз сөйлем мүшелерімен грамматикалық байланыспайды, сондықтан екі жағынан бөлінген. Дәптер, түсті қағаз, сызғыш — қатар тұрған бірыңғай толықтауыштар."
+          }
+        }
+      ]
     }
   ]
 }

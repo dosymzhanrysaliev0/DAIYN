@@ -7795,6 +7795,533 @@
           "officialSection": "01 · Климат и природа; Семья; Ценности: дружба и любовь; Кем я хочу стать?; Жизнь и творчество; Культура одежды; Мир фантазии; Мы выбираем спорт; Каникулы и отдых"
         }
       ]
+    },
+    {
+      "id": "russian-literature-full-exam-analysis",
+      "title": "Герои, композиция и речь",
+      "questions": [
+        {
+          "id": "russian-literature-full-exam-analysis-01",
+          "subjectId": "russian-literature",
+          "topicId": "russian-literature-full-exam-analysis",
+          "difficulty": "easy",
+          "language": "ru",
+          "questionType": "multiple-select",
+          "prompt": "Какие изменения происходят с Тонким в рассказе Чехова после того, как он узнаёт чин Толстого?",
+          "answers": [
+            "Он начинает говорить почтительно",
+            "Он объявляет, что служит выше приятеля",
+            "Его поза становится подобострастной",
+            "Он продолжает говорить совершенно свободно",
+            "Он уходит, не узнав знакомого",
+            "Он отказывается от своего имени"
+          ],
+          "correctIndices": [
+            0,
+            2
+          ],
+          "explanation": "После известия о чине меняются и язык, и поведение Тонкого. Именно это превращение составляет комический контраст сцены.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "ntc-rule-18-2024",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "РВБ, А. П. Чехов, «Толстый и тонкий»",
+            "url": "https://rvb.ru/19vek/chekhov/pssp30/vol02/text/0149.html"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Признаки смены тона",
+          "learningObjective": "Соотнести эпизод, роль персонажа или приём с текстом произведения.",
+          "officialSection": "02 · В человеке всё должно быть прекрасно; Живой мир вокруг нас; Климат: погода и времена года; Чудеса света; Древние и современные цивилизации; Язык и общение; Герои и антигерои: реальность и выдуманные истории; Планеты и спутники; Человек и мир техники",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "После известия о чине меняются и язык, и поведение Тонкого. Именно это превращение составляет комический контраст сцены."
+          }
+        },
+        {
+          "id": "russian-literature-full-exam-analysis-02",
+          "subjectId": "russian-literature",
+          "topicId": "russian-literature-full-exam-analysis",
+          "difficulty": "medium",
+          "language": "ru",
+          "questionType": "multiple-select",
+          "prompt": "Какие события повести Гоголя происходят после того, как Башмачкин впервые приходит на службу в новой шинели?",
+          "answers": [
+            "Сослуживцы обращают на него внимание и собираются по этому случаю",
+            "Петрович впервые выносит заключение о старой шинели",
+            "Башмачкина грабят по дороге после вечернего визита",
+            "Герой начинает откладывать деньги на покупку",
+            "Начальник дарит герою свою шинель",
+            "Герой обращается к значительному лицу"
+          ],
+          "correctIndices": [
+            0,
+            2,
+            5
+          ],
+          "explanation": "За появлением новой шинели следуют поздравления, вечерний визит, кража и попытка добиться помощи у значительного лица.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "ntc-rule-18-2024",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "РВБ, Н. В. Гоголь, «Шинель»",
+            "url": "https://rvb.ru/gogol/01text/vol_03/01povesti/0046.htm"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Последствия приобретения шинели",
+          "learningObjective": "Соотнести эпизод, роль персонажа или приём с текстом произведения.",
+          "officialSection": "06 · Туризм; Экотуризм; Человек и Родина; Наука и этика; Планета Земля. Океаны; Литература и искусство; Тема социального неравенства в литературе; Развитие общества: экономика и сотрудничество; Значение труда в жизни человека и общества",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "За появлением новой шинели следуют поздравления, вечерний визит, кража и попытка добиться помощи у значительного лица."
+          }
+        },
+        {
+          "id": "russian-literature-full-exam-analysis-03",
+          "subjectId": "russian-literature",
+          "topicId": "russian-literature-full-exam-analysis",
+          "difficulty": "easy",
+          "language": "ru",
+          "questionType": "multiple-select",
+          "prompt": "Какие утверждения точно описывают условие Оксаны в повести «Ночь перед Рождеством»?",
+          "answers": [
+            "Она просит черевики, которые носит царица",
+            "Она поручает Солохе сшить свадебное платье",
+            "Она говорит об этом кузнецу Вакуле",
+            "Она просит просто любую пару обуви",
+            "Условие выдвигает Чуб",
+            "Она ставит условие после свадьбы"
+          ],
+          "correctIndices": [
+            0,
+            2
+          ],
+          "explanation": "Оксана обращается именно к Вакуле и требует не любые черевики, а те, которые носит царица.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "ntc-rule-18-2024",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "РВБ, Н. В. Гоголь, «Ночь перед Рождеством»",
+            "url": "https://rvb.ru/gogol/01text/vol_01/02_vechera/0008.htm"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Сюжетное условие",
+          "learningObjective": "Соотнести эпизод, роль персонажа или приём с текстом произведения.",
+          "officialSection": "03 · Путешествия и достопримечательности; Жара и холод: страна и образ жизни; Культура: характер и личность; Здоровый образ жизни: спорт и здоровое питание; Национальные традиции и праздники; Хобби и свободное время; Музыка в нашей жизни; День Победы: никто не забыт, ничто не забыто; Культура: молодёжь в современном мире",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Оксана обращается именно к Вакуле и требует не любые черевики, а те, которые носит царица."
+          }
+        },
+        {
+          "id": "russian-literature-full-exam-analysis-04",
+          "subjectId": "russian-literature",
+          "topicId": "russian-literature-full-exam-analysis",
+          "difficulty": "medium",
+          "language": "ru",
+          "questionType": "multiple-select",
+          "prompt": "Какие действия в рассказе «Телеграмма» непосредственно направлены на то, чтобы поддержать Катерину Петровну во время её болезни?",
+          "answers": [
+            "Тихон читает привезённую телеграмму",
+            "Настя устраивает выставку работ скульптора",
+            "Манюшка остаётся при больной",
+            "Скульптор пишет приглашение на выставку",
+            "Художники выступают на собрании",
+            "Настя читает в городе письмо матери"
+          ],
+          "correctIndices": [
+            0,
+            2
+          ],
+          "explanation": "В деревенской линии Манюшка ухаживает за больной, а Тихон пытается дать ей надежду, читая телеграмму о выезде дочери.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "ntc-rule-18-2024",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "К. Г. Паустовский, «Телеграмма», текст",
+            "url": "https://azbyka.ru/fiction/telegramma-paustovskij/"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Восприятие доброго поступка",
+          "learningObjective": "Соотнести эпизод, роль персонажа или приём с текстом произведения.",
+          "officialSection": "05 · Культура народов мира; Природные ресурсы планеты Земля; История и личность; Реальность и фантазия; Отцы и дети: диалог и конфликт поколений; Молодёжь и средства массовой информации; Мир един: глобализация; Знаменитые люди",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "В деревенской линии Манюшка ухаживает за больной, а Тихон пытается дать ей надежду, читая телеграмму о выезде дочери."
+          }
+        },
+        {
+          "id": "russian-literature-full-exam-analysis-05",
+          "subjectId": "russian-literature",
+          "topicId": "russian-literature-full-exam-analysis",
+          "difficulty": "hard",
+          "language": "ru",
+          "questionType": "multiple-select",
+          "prompt": "Какие признаки главы «Сержант гвардии» подтверждают, что Гринёв рассказывает о своей юности ретроспективно?",
+          "answers": [
+            "Он описывает своё детство от первого лица",
+            "Он воспроизводит события как протокол от имени суда",
+            "Он размышляет о взрослении уже после описываемых событий",
+            "В главе отсутствуют сведения о детстве",
+            "Историю целиком рассказывает его мать",
+            "Время рассказа совпадает с каждым описываемым эпизодом детства"
+          ],
+          "correctIndices": [
+            0,
+            2
+          ],
+          "explanation": "Взрослый Гринёв вспоминает детство и начало службы. Он говорит от первого лица и оценивает прожитое с временной дистанции.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "ntc-rule-18-2024",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "РВБ, А. С. Пушкин, «Капитанская дочка», гл. I",
+            "url": "https://rvb.ru/pushkin/01text/06prose/01prose/0869-01.htm"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Роль повествователя",
+          "learningObjective": "Соотнести эпизод, роль персонажа или приём с текстом произведения.",
+          "officialSection": "01 · Климат и природа; Семья; Ценности: дружба и любовь; Кем я хочу стать?; Жизнь и творчество; Культура одежды; Мир фантазии; Мы выбираем спорт; Каникулы и отдых",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Взрослый Гринёв вспоминает детство и начало службы. Он говорит от первого лица и оценивает прожитое с временной дистанции."
+          }
+        },
+        {
+          "id": "russian-literature-full-exam-analysis-06",
+          "subjectId": "russian-literature",
+          "topicId": "russian-literature-full-exam-analysis",
+          "difficulty": "easy",
+          "language": "ru",
+          "questionType": "matching",
+          "prompt": "Соотнесите персонажей «Шинели» с их постоянным занятием.",
+          "pairs": [
+            {
+              "leftId": "row-1",
+              "left": "Акакий Акакиевич",
+              "rightId": "choice-1",
+              "right": "Переписывает бумаги"
+            },
+            {
+              "leftId": "row-2",
+              "left": "Петрович",
+              "rightId": "choice-2",
+              "right": "Шьёт и чинит одежду"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "choice-1",
+              "text": "Переписывает бумаги"
+            },
+            {
+              "id": "choice-2",
+              "text": "Шьёт и чинит одежду"
+            },
+            {
+              "id": "choice-3",
+              "text": "Охраняет улицы как будочник"
+            },
+            {
+              "id": "choice-4",
+              "text": "Посылает работников развозить газеты"
+            }
+          ],
+          "explanation": "Башмачкин служит переписчиком. Петрович работает портным, к которому герой приносит старую шинель.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "matching-each-pair",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "РВБ, Н. В. Гоголь, «Шинель»",
+            "url": "https://rvb.ru/gogol/01text/vol_03/01povesti/0046.htm"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Герой и ремесло",
+          "learningObjective": "Соотнести эпизод, роль персонажа или приём с текстом произведения.",
+          "officialSection": "06 · Туризм; Экотуризм; Человек и Родина; Наука и этика; Планета Земля. Океаны; Литература и искусство; Тема социального неравенства в литературе; Развитие общества: экономика и сотрудничество; Значение труда в жизни человека и общества",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Башмачкин служит переписчиком. Петрович работает портным, к которому герой приносит старую шинель."
+          }
+        },
+        {
+          "id": "russian-literature-full-exam-analysis-07",
+          "subjectId": "russian-literature",
+          "topicId": "russian-literature-full-exam-analysis",
+          "difficulty": "medium",
+          "language": "ru",
+          "questionType": "matching",
+          "prompt": "Соотнесите персонажей «Ночи перед Рождеством» с их поступками.",
+          "pairs": [
+            {
+              "leftId": "row-1",
+              "left": "Вакула",
+              "rightId": "choice-1",
+              "right": "Отправляется за царскими черевичками"
+            },
+            {
+              "leftId": "row-2",
+              "left": "Чёрт",
+              "rightId": "choice-2",
+              "right": "Крадёт месяц с неба"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "choice-1",
+              "text": "Отправляется за царскими черевичками"
+            },
+            {
+              "id": "choice-2",
+              "text": "Крадёт месяц с неба"
+            },
+            {
+              "id": "choice-3",
+              "text": "Требует у кузнеца черевики"
+            },
+            {
+              "id": "choice-4",
+              "text": "Ходит к дьяку и возвращается домой к дочери"
+            }
+          ],
+          "explanation": "Похищение месяца совершает чёрт. Кузнец Вакула отправляется добывать черевики.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "matching-each-pair",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "РВБ, Н. В. Гоголь, «Ночь перед Рождеством»",
+            "url": "https://rvb.ru/gogol/01text/vol_01/02_vechera/0008.htm"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Персонаж и событие",
+          "learningObjective": "Соотнести эпизод, роль персонажа или приём с текстом произведения.",
+          "officialSection": "03 · Путешествия и достопримечательности; Жара и холод: страна и образ жизни; Культура: характер и личность; Здоровый образ жизни: спорт и здоровое питание; Национальные традиции и праздники; Хобби и свободное время; Музыка в нашей жизни; День Победы: никто не забыт, ничто не забыто; Культура: молодёжь в современном мире",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Похищение месяца совершает чёрт. Кузнец Вакула отправляется добывать черевики."
+          }
+        },
+        {
+          "id": "russian-literature-full-exam-analysis-08",
+          "subjectId": "russian-literature",
+          "topicId": "russian-literature-full-exam-analysis",
+          "difficulty": "medium",
+          "language": "ru",
+          "questionType": "matching",
+          "prompt": "Соотнесите два эпизода встречи в рассказе «Толстый и тонкий» с изменением отношений между героями.",
+          "pairs": [
+            {
+              "leftId": "row-1",
+              "left": "Встреча до разговора о чинах",
+              "rightId": "choice-1",
+              "right": "Дружеское узнавание бывших школьных товарищей"
+            },
+            {
+              "leftId": "row-2",
+              "left": "Тонкий узнаёт высокий чин собеседника",
+              "rightId": "choice-2",
+              "right": "Подчёркнутая почтительность Тонкого"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "choice-1",
+              "text": "Дружеское узнавание бывших школьных товарищей"
+            },
+            {
+              "id": "choice-2",
+              "text": "Подчёркнутая почтительность Тонкого"
+            },
+            {
+              "id": "choice-3",
+              "text": "Взаимно холодный официальный спор"
+            },
+            {
+              "id": "choice-4",
+              "text": "Первое знакомство двух незнакомых людей"
+            }
+          ],
+          "explanation": "Начало встречи напоминает дружеское общение. Узнав чин товарища, Тонкий начинает обращаться к нему подобострастно.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "matching-each-pair",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "РВБ, А. П. Чехов, «Толстый и тонкий»",
+            "url": "https://rvb.ru/19vek/chekhov/pssp30/vol02/text/0149.html"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Речевая характеристика",
+          "learningObjective": "Соотнести эпизод, роль персонажа или приём с текстом произведения.",
+          "officialSection": "02 · В человеке всё должно быть прекрасно; Живой мир вокруг нас; Климат: погода и времена года; Чудеса света; Древние и современные цивилизации; Язык и общение; Герои и антигерои: реальность и выдуманные истории; Планеты и спутники; Человек и мир техники",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Начало встречи напоминает дружеское общение. Узнав чин товарища, Тонкий начинает обращаться к нему подобострастно."
+          }
+        },
+        {
+          "id": "russian-literature-full-exam-analysis-09",
+          "subjectId": "russian-literature",
+          "topicId": "russian-literature-full-exam-analysis",
+          "difficulty": "easy",
+          "language": "ru",
+          "questionType": "matching",
+          "prompt": "Соотнесите героев «Телеграммы» с их действиями.",
+          "pairs": [
+            {
+              "leftId": "row-1",
+              "left": "Настя",
+              "rightId": "choice-1",
+              "right": "Хлопочет о выставке скульптора"
+            },
+            {
+              "leftId": "row-2",
+              "left": "Манюшка",
+              "rightId": "choice-2",
+              "right": "Помогает Катерине Петровне дома"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "choice-1",
+              "text": "Хлопочет о выставке скульптора"
+            },
+            {
+              "id": "choice-2",
+              "text": "Помогает Катерине Петровне дома"
+            },
+            {
+              "id": "choice-3",
+              "text": "Сообщает, что не дождалась дочери"
+            },
+            {
+              "id": "choice-4",
+              "text": "Читает Катерине Петровне привезённую телеграмму"
+            }
+          ],
+          "explanation": "Настя помогает скульптору в городе. Манюшка находится рядом с Катериной Петровной в деревне. Телеграмму читает Тихон.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "matching-each-pair",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "К. Г. Паустовский, «Телеграмма», текст",
+            "url": "https://azbyka.ru/fiction/telegramma-paustovskij/"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Персонажи и линия действия",
+          "learningObjective": "Соотнести эпизод, роль персонажа или приём с текстом произведения.",
+          "officialSection": "05 · Культура народов мира; Природные ресурсы планеты Земля; История и личность; Реальность и фантазия; Отцы и дети: диалог и конфликт поколений; Молодёжь и средства массовой информации; Мир един: глобализация; Знаменитые люди",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Настя помогает скульптору в городе. Манюшка находится рядом с Катериной Петровной в деревне. Телеграмму читает Тихон."
+          }
+        },
+        {
+          "id": "russian-literature-full-exam-analysis-10",
+          "subjectId": "russian-literature",
+          "topicId": "russian-literature-full-exam-analysis",
+          "difficulty": "hard",
+          "language": "ru",
+          "questionType": "matching",
+          "prompt": "Соотнесите решения в первой главе «Капитанской дочки» с их последствиями для Петра.",
+          "pairs": [
+            {
+              "leftId": "row-1",
+              "left": "Отец узнаёт о поведении Бопре",
+              "rightId": "choice-1",
+              "right": "Французского наставника выгоняют"
+            },
+            {
+              "leftId": "row-2",
+              "left": "Отец решает, где сын будет служить",
+              "rightId": "choice-2",
+              "right": "Петра отправляют в Оренбург"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "choice-1",
+              "text": "Французского наставника выгоняют"
+            },
+            {
+              "id": "choice-2",
+              "text": "Петра отправляют в Оренбург"
+            },
+            {
+              "id": "choice-3",
+              "text": "Савельича оставляют в Петербурге"
+            },
+            {
+              "id": "choice-4",
+              "text": "Пётр сразу получает самостоятельную должность учителя"
+            }
+          ],
+          "explanation": "История с Бопре заканчивается его увольнением. Выбор службы отцом определяет отъезд Петра в Оренбург вместо ожидаемого Петербурга.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "matching-each-pair",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "РВБ, А. С. Пушкин, «Капитанская дочка», гл. I",
+            "url": "https://rvb.ru/pushkin/01text/06prose/01prose/0869-01.htm"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Завязка и мотив воспитания",
+          "learningObjective": "Соотнести эпизод, роль персонажа или приём с текстом произведения.",
+          "officialSection": "01 · Климат и природа; Семья; Ценности: дружба и любовь; Кем я хочу стать?; Жизнь и творчество; Культура одежды; Мир фантазии; Мы выбираем спорт; Каникулы и отдых",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "История с Бопре заканчивается его увольнением. Выбор службы отцом определяет отъезд Петра в Оренбург вместо ожидаемого Петербурга."
+          }
+        }
+      ]
     }
   ]
 }

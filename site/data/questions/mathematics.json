@@ -7663,6 +7663,725 @@
           }
         }
       ]
+    },
+    {
+      "id": "full-preview-mathematics-formats",
+      "title": "Функцияларды талдау және уақыт бойынша өзгеріс",
+      "questions": [
+        {
+          "id": "full-preview-mathematics-formats-multi-1",
+          "subjectId": "mathematics",
+          "topicId": "full-preview-mathematics-formats",
+          "difficulty": "easy",
+          "prompt": "4ʸ = 64 теңдігі орындалатын y үшін дұрыс тұжырымдарды таңда.",
+          "answers": [
+            "y = 2",
+            "2ʸ = 8",
+            "y = log₄64",
+            "y = 64/4",
+            "log₆₄4 = y",
+            "y = 4"
+          ],
+          "correctIndices": [
+            1,
+            2
+          ],
+          "scoringRule": "ntc-rule-18-2024",
+          "explanation": "4³ = 64, демек y = 3 және y = log₄64. Сол мән үшін 2³ = 8.",
+          "reviewStatus": "source-verified",
+          "questionType": "multiple-select",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Precalculus 2e, Ch. 4 Key Equations",
+            "url": "https://openstax.org/books/precalculus-2e/pages/4-key-equations"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Көрсеткіштік теңдік",
+          "learningObjective": "Көрсеткіштік және логарифмдік түрлердің теңмәнділігін тану.",
+          "officialSection": "Теңдеулер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "4³ = 64, демек y = 3 және y = log₄64. Сол мән үшін 2³ = 8."
+          }
+        },
+        {
+          "id": "full-preview-mathematics-formats-multi-2",
+          "subjectId": "mathematics",
+          "topicId": "full-preview-mathematics-formats",
+          "difficulty": "easy",
+          "prompt": "f(x) = 5x³ − 7x + 2 үшін дұрыс тұжырымдарды таңда.",
+          "answers": [
+            "f′(0) = 2",
+            "f′(1) = 8",
+            "f′(x) = 15x² − 7",
+            "f′(x) = 15x² − 5",
+            "f′(0) = −7",
+            "f′(−1) = −8"
+          ],
+          "correctIndices": [
+            1,
+            2,
+            4
+          ],
+          "scoringRule": "ntc-rule-18-2024",
+          "explanation": "Тұрақтының туындысы нөл, сондықтан f′(x) = 15x² − 7, f′(0) = −7 және f′(1) = 8.",
+          "reviewStatus": "source-verified",
+          "questionType": "multiple-select",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 1, §3.3 Differentiation Rules",
+            "url": "https://openstax.org/books/calculus-volume-1/pages/3-3-differentiation-rules"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Қосындының туындысы",
+          "learningObjective": "Тұрақты мүшенің және дәреженің туындысын қолдану.",
+          "officialSection": "Математикалық модельдеу мен талдау",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тұрақтының туындысы нөл, сондықтан f′(x) = 15x² − 7, f′(0) = −7 және f′(1) = 8."
+          }
+        },
+        {
+          "id": "full-preview-mathematics-formats-multi-3",
+          "subjectId": "mathematics",
+          "topicId": "full-preview-mathematics-formats",
+          "difficulty": "medium",
+          "prompt": "f(x) = x² + 2x функциясының x = −2 нүктесіндегі жанамаға қатысты дұрыс тұжырымдарды таңда.",
+          "answers": [
+            "Жанама (0; 0) нүктесінен өтеді",
+            "Жанама көлбеулігі −2",
+            "Жанама y = −2x − 4 теңдеуімен беріледі",
+            "Жанама (−2; 2) нүктесінен өтеді",
+            "Жанама көлденең",
+            "Жанама x = −2 теңдеуімен беріледі"
+          ],
+          "correctIndices": [
+            1,
+            2
+          ],
+          "scoringRule": "ntc-rule-18-2024",
+          "explanation": "f(−2) = 0, f′(−2) = 2·(−2)+2 = −2, сондықтан y = −2(x+2) = −2x−4.",
+          "reviewStatus": "source-verified",
+          "questionType": "multiple-select",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 1, §3.3 Differentiation Rules",
+            "url": "https://openstax.org/books/calculus-volume-1/pages/3-3-differentiation-rules"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Жанаманың теңдеуі",
+          "learningObjective": "Функция мәнінен және туындыдан жанама теңдеуін табу.",
+          "officialSection": "Математикалық модельдеу мен талдау",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "f(−2) = 0, f′(−2) = 2·(−2)+2 = −2, сондықтан y = −2(x+2) = −2x−4."
+          }
+        },
+        {
+          "id": "full-preview-mathematics-formats-multi-4",
+          "subjectId": "mathematics",
+          "topicId": "full-preview-mathematics-formats",
+          "difficulty": "medium",
+          "prompt": "log₂(x − 1) + log₂(x − 3) = 3 теңдеуіне қатысты дұрыс тұжырымдарды таңда.",
+          "answers": [
+            "Анықталу шарты x > 1",
+            "Теңдеу (x−1)(x−3) = 8 түріне келеді",
+            "Жалғыз жарамды түбірі x = 5",
+            "x = −1 — жарамды түбір",
+            "Анықталу шарты x > 3",
+            "x = 4 — жарамды түбір"
+          ],
+          "correctIndices": [
+            1,
+            2,
+            4
+          ],
+          "scoringRule": "ntc-rule-18-2024",
+          "explanation": "Екі аргументтің оң болуы x > 3 шартын береді. Көбейтінді 8-ге тең, квадрат теңдеудің түбірлері −1 және 5, сондықтан тек 5 жарамды.",
+          "reviewStatus": "source-verified",
+          "questionType": "multiple-select",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Precalculus 2e, Ch. 4 Key Equations",
+            "url": "https://openstax.org/books/precalculus-2e/pages/4-key-equations"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Логарифмдік теңдеу облысы",
+          "learningObjective": "Логарифмдік есепте анықталу шарттары мен түбірді тексеру.",
+          "officialSection": "Теңдеулер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Екі аргументтің оң болуы x > 3 шартын береді. Көбейтінді 8-ге тең, квадрат теңдеудің түбірлері −1 және 5, сондықтан тек 5 жарамды."
+          }
+        },
+        {
+          "id": "full-preview-mathematics-formats-multi-5",
+          "subjectId": "mathematics",
+          "topicId": "full-preview-mathematics-formats",
+          "difficulty": "hard",
+          "prompt": "g(x) = x³ − 6x² + 9x + 4 функциясын [0; 5] кесіндісінде қарастыр. Дұрыс тұжырымдарды таңда.",
+          "answers": [
+            "Абсолют минимум тек x = 3 нүктесінде",
+            "Абсолют максимум x = 5 нүктесінде",
+            "Кесіндідегі ең кіші мән 0",
+            "Ең кіші мән 4 және ол екі нүктеде қабылданады",
+            "Ең үлкен мән 24",
+            "Сындық нүктелер x = 0 және x = 5"
+          ],
+          "correctIndices": [
+            1,
+            3,
+            4
+          ],
+          "scoringRule": "ntc-rule-18-2024",
+          "explanation": "g′(x) = 3(x−1)(x−3). Тексерілетін 0, 1, 3, 5 мәндерінде g тиісінше 4, 8, 4, 24 болады.",
+          "reviewStatus": "source-verified",
+          "questionType": "multiple-select",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 1, §4.3 Maxima and Minima",
+            "url": "https://openstax.org/books/calculus-volume-1/pages/4-3-maxima-and-minima"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Кесіндідегі абсолют экстремум",
+          "learningObjective": "Сындық нүктелер мен кесіндінің ұштарындағы мәндерді салыстыру.",
+          "officialSection": "Математикалық модельдеу мен талдау",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "g′(x) = 3(x−1)(x−3). Тексерілетін 0, 1, 3, 5 мәндерінде g тиісінше 4, 8, 4, 24 болады."
+          }
+        },
+        {
+          "id": "full-preview-mathematics-formats-match-1",
+          "subjectId": "mathematics",
+          "topicId": "full-preview-mathematics-formats",
+          "difficulty": "easy",
+          "prompt": "Әр функцияға сәйкес туындыны таңда.",
+          "pairs": [
+            {
+              "leftId": "item-1",
+              "rightId": "option-1",
+              "left": "6x²",
+              "right": "12x"
+            },
+            {
+              "leftId": "item-2",
+              "rightId": "option-2",
+              "left": "−2x⁵",
+              "right": "−10x⁴"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "option-1",
+              "text": "12x"
+            },
+            {
+              "id": "option-2",
+              "text": "−10x⁴"
+            },
+            {
+              "id": "option-3",
+              "text": "6x"
+            },
+            {
+              "id": "option-4",
+              "text": "−10x⁶"
+            }
+          ],
+          "scoringRule": "matching-each-pair",
+          "explanation": "Дәреже коэффициентке көбейеді әрі көрсеткіш бірге азаяды: (6x²)′ = 12x, (−2x⁵)′ = −10x⁴.",
+          "reviewStatus": "source-verified",
+          "questionType": "matching",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 1, §3.3 Differentiation Rules",
+            "url": "https://openstax.org/books/calculus-volume-1/pages/3-3-differentiation-rules"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Бірмүшенің туындысы",
+          "learningObjective": "Коэффициенті бар бірмүшенің туындысын табу.",
+          "officialSection": "Математикалық модельдеу мен талдау",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Дәреже коэффициентке көбейеді әрі көрсеткіш бірге азаяды: (6x²)′ = 12x, (−2x⁵)′ = −10x⁴."
+          }
+        },
+        {
+          "id": "full-preview-mathematics-formats-match-2",
+          "subjectId": "mathematics",
+          "topicId": "full-preview-mathematics-formats",
+          "difficulty": "easy",
+          "prompt": "Әр логарифмді мәнімен сәйкестендір.",
+          "pairs": [
+            {
+              "leftId": "item-1",
+              "rightId": "option-4",
+              "left": "log₃81",
+              "right": "4"
+            },
+            {
+              "leftId": "item-2",
+              "rightId": "option-2",
+              "left": "log₅(1/125)",
+              "right": "−3"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "option-1",
+              "text": "−2"
+            },
+            {
+              "id": "option-2",
+              "text": "−3"
+            },
+            {
+              "id": "option-3",
+              "text": "3"
+            },
+            {
+              "id": "option-4",
+              "text": "4"
+            }
+          ],
+          "scoringRule": "matching-each-pair",
+          "explanation": "3⁴ = 81, ал 5⁻³ = 1/125; логарифмдердің мәндері 4 және −3.",
+          "reviewStatus": "source-verified",
+          "questionType": "matching",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Precalculus 2e, Ch. 4 Key Equations",
+            "url": "https://openstax.org/books/precalculus-2e/pages/4-key-equations"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Логарифм анықтамасы",
+          "learningObjective": "Логарифмді тиісті дәрежеге айналдыру арқылы есептеу.",
+          "officialSection": "Теңдеулер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "3⁴ = 81, ал 5⁻³ = 1/125; логарифмдердің мәндері 4 және −3."
+          }
+        },
+        {
+          "id": "full-preview-mathematics-formats-match-3",
+          "subjectId": "mathematics",
+          "topicId": "full-preview-mathematics-formats",
+          "difficulty": "medium",
+          "prompt": "Көбейтінді түріндегі әр функцияның туындысын таңда.",
+          "pairs": [
+            {
+              "leftId": "item-1",
+              "rightId": "option-3",
+              "left": "x²(x−2)",
+              "right": "3x² − 4x"
+            },
+            {
+              "leftId": "item-2",
+              "rightId": "option-2",
+              "left": "(x−1)(x+1)",
+              "right": "2x"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "option-1",
+              "text": "3x² − 2x"
+            },
+            {
+              "id": "option-2",
+              "text": "2x"
+            },
+            {
+              "id": "option-3",
+              "text": "3x² − 4x"
+            },
+            {
+              "id": "option-4",
+              "text": "2x − 1"
+            }
+          ],
+          "scoringRule": "matching-each-pair",
+          "explanation": "x²(x−2) = x³−2x², туындысы 3x²−4x. Екінші өрнек x²−1, туындысы 2x.",
+          "reviewStatus": "source-verified",
+          "questionType": "matching",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 1, §3.3 Differentiation Rules",
+            "url": "https://openstax.org/books/calculus-volume-1/pages/3-3-differentiation-rules"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Көбейтінді туындысы",
+          "learningObjective": "Көбейтіндіні ашып немесе туынды ережесін қолданып өрнекті ықшамдау.",
+          "officialSection": "Математикалық модельдеу мен талдау",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "x²(x−2) = x³−2x², туындысы 3x²−4x. Екінші өрнек x²−1, туындысы 2x."
+          }
+        },
+        {
+          "id": "full-preview-mathematics-formats-match-4",
+          "subjectId": "mathematics",
+          "topicId": "full-preview-mathematics-formats",
+          "difficulty": "medium",
+          "prompt": "[1; 3] кесіндісінде әр функцияның орташа өзгеру қарқынын тап.",
+          "pairs": [
+            {
+              "leftId": "item-1",
+              "rightId": "option-3",
+              "left": "x² + x",
+              "right": "5"
+            },
+            {
+              "leftId": "item-2",
+              "rightId": "option-1",
+              "left": "x³ − x",
+              "right": "12"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "option-1",
+              "text": "12"
+            },
+            {
+              "id": "option-2",
+              "text": "4"
+            },
+            {
+              "id": "option-3",
+              "text": "5"
+            },
+            {
+              "id": "option-4",
+              "text": "13"
+            }
+          ],
+          "scoringRule": "matching-each-pair",
+          "explanation": "Бірінші функция үшін (12−2)/2 = 5, екіншісі үшін (24−0)/2 = 12.",
+          "reviewStatus": "source-verified",
+          "questionType": "matching",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 1, §3.4 Derivatives as Rates of Change",
+            "url": "https://openstax.org/books/calculus-volume-1/pages/3-4-derivatives-as-rates-of-change"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Екі функциядағы өзгеріс",
+          "learningObjective": "Квадраттық және кубтық функциялардың орташа өзгеру қарқынын салыстыру.",
+          "officialSection": "Математикалық модельдеу мен талдау",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бірінші функция үшін (12−2)/2 = 5, екіншісі үшін (24−0)/2 = 12."
+          }
+        },
+        {
+          "id": "full-preview-mathematics-formats-match-5",
+          "subjectId": "mathematics",
+          "topicId": "full-preview-mathematics-formats",
+          "difficulty": "hard",
+          "prompt": "Әр функцияны берілген кесіндідегі ең үлкен мәнімен сәйкестендір.",
+          "pairs": [
+            {
+              "leftId": "item-1",
+              "rightId": "option-2",
+              "left": "2x³ − 9x² + 12x, [0; 3]",
+              "right": "9"
+            },
+            {
+              "leftId": "item-2",
+              "rightId": "option-1",
+              "left": "x³ − 3x² + 1, [−1; 3]",
+              "right": "1"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "option-1",
+              "text": "1"
+            },
+            {
+              "id": "option-2",
+              "text": "9"
+            },
+            {
+              "id": "option-3",
+              "text": "5"
+            },
+            {
+              "id": "option-4",
+              "text": "−3"
+            }
+          ],
+          "scoringRule": "matching-each-pair",
+          "explanation": "Біріншінің 0, 1, 2, 3 нүктелеріндегі мәндері 0, 5, 4, 9. Екіншінің −1, 0, 2, 3 нүктелеріндегі мәндері −3, 1, −3, 1.",
+          "reviewStatus": "source-verified",
+          "questionType": "matching",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 1, §4.3 Maxima and Minima",
+            "url": "https://openstax.org/books/calculus-volume-1/pages/4-3-maxima-and-minima"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Кесіндідегі ең үлкен мән",
+          "learningObjective": "Шекара мен ішкі сындық нүктелерді тексеру.",
+          "officialSection": "Математикалық модельдеу мен талдау",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Біріншінің 0, 1, 2, 3 нүктелеріндегі мәндері 0, 5, 4, 9. Екіншінің −1, 0, 2, 3 нүктелеріндегі мәндері −3, 1, −3, 1."
+          }
+        },
+        {
+          "id": "full-preview-mathematics-formats-context-1",
+          "subjectId": "mathematics",
+          "topicId": "full-preview-mathematics-formats",
+          "difficulty": "easy",
+          "prompt": "Қозғалыс басталған сәтте роботтың координатасы қандай?",
+          "answers": [
+            "0 м",
+            "1 м",
+            "4 м",
+            "9 м"
+          ],
+          "correctIndex": 0,
+          "contextId": "full-preview-mathematics-formats-case",
+          "context": "Робот жолақ бойымен қозғалады. Бастапқы сызыққа қатысты координатасы s(t) = t³ − 6t² + 9t метр, мұнда t — қозғалыс басталғаннан кейінгі уақыт, 0 ≤ t ≤ 4 с. Оң бағыт жолақтың алға қарай бағыты деп алынады. Жылдамдық v(t) = s′(t), үдеу a(t) = v′(t).",
+          "explanation": "s(0) = 0; робот бастапқы сызықта тұр.",
+          "reviewStatus": "source-verified",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 1, §3.4 Derivatives as Rates of Change",
+            "url": "https://openstax.org/books/calculus-volume-1/pages/3-4-derivatives-as-rates-of-change"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Бастапқы координата",
+          "learningObjective": "Координата моделінің бастапқы мәнін есептеу.",
+          "officialSection": "Математикалық модельдеу мен талдау",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "s(0) = 0; робот бастапқы сызықта тұр."
+          }
+        },
+        {
+          "id": "full-preview-mathematics-formats-context-2",
+          "subjectId": "mathematics",
+          "topicId": "full-preview-mathematics-formats",
+          "difficulty": "easy",
+          "prompt": "Алғашқы төрт секундтағы орташа жылдамдық қандай?",
+          "answers": [
+            "0 м/с",
+            "4 м/с",
+            "1 м/с",
+            "9 м/с"
+          ],
+          "correctIndex": 2,
+          "contextId": "full-preview-mathematics-formats-case",
+          "context": "Робот жолақ бойымен қозғалады. Бастапқы сызыққа қатысты координатасы s(t) = t³ − 6t² + 9t метр, мұнда t — қозғалыс басталғаннан кейінгі уақыт, 0 ≤ t ≤ 4 с. Оң бағыт жолақтың алға қарай бағыты деп алынады. Жылдамдық v(t) = s′(t), үдеу a(t) = v′(t).",
+          "explanation": "s(4) = 64−96+36 = 4 м, s(0) = 0, сондықтан орташа жылдамдық (4−0)/4 = 1 м/с.",
+          "reviewStatus": "source-verified",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 1, §3.4 Derivatives as Rates of Change",
+            "url": "https://openstax.org/books/calculus-volume-1/pages/3-4-derivatives-as-rates-of-change"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Орташа жылдамдық",
+          "learningObjective": "Координата айырмасын уақыт аралығына бөлу.",
+          "officialSection": "Математикалық модельдеу мен талдау",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "s(4) = 64−96+36 = 4 м, s(0) = 0, сондықтан орташа жылдамдық (4−0)/4 = 1 м/с."
+          }
+        },
+        {
+          "id": "full-preview-mathematics-formats-context-3",
+          "subjectId": "mathematics",
+          "topicId": "full-preview-mathematics-formats",
+          "difficulty": "medium",
+          "prompt": "Робот қай екі мезетте тоқтайды?",
+          "answers": [
+            "0 с және 4 с",
+            "1 с және 3 с",
+            "1 с және 4 с",
+            "2 с және 3 с"
+          ],
+          "correctIndex": 1,
+          "contextId": "full-preview-mathematics-formats-case",
+          "context": "Робот жолақ бойымен қозғалады. Бастапқы сызыққа қатысты координатасы s(t) = t³ − 6t² + 9t метр, мұнда t — қозғалыс басталғаннан кейінгі уақыт, 0 ≤ t ≤ 4 с. Оң бағыт жолақтың алға қарай бағыты деп алынады. Жылдамдық v(t) = s′(t), үдеу a(t) = v′(t).",
+          "explanation": "v(t) = 3t²−12t+9 = 3(t−1)(t−3), екі түбір де уақыт аралығына тиесілі.",
+          "reviewStatus": "source-verified",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 1, §3.3 Differentiation Rules",
+            "url": "https://openstax.org/books/calculus-volume-1/pages/3-3-differentiation-rules"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Тоқтау мезеттері",
+          "learningObjective": "Туынды нөл болатын уақыттарды тауып, кесіндіге тиесілігін тексеру.",
+          "officialSection": "Математикалық модельдеу мен талдау",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "v(t) = 3t²−12t+9 = 3(t−1)(t−3), екі түбір де уақыт аралығына тиесілі."
+          }
+        },
+        {
+          "id": "full-preview-mathematics-formats-context-4",
+          "subjectId": "mathematics",
+          "topicId": "full-preview-mathematics-formats",
+          "difficulty": "medium",
+          "prompt": "t = 2 с мезетіндегі жылдамдық пен үдеу қандай?",
+          "answers": [
+            "v = 0 м/с, a = 0 м/с²",
+            "v = 3 м/с, a = −3 м/с²",
+            "v = 0 м/с, a = −3 м/с²",
+            "v = −3 м/с, a = 0 м/с²"
+          ],
+          "correctIndex": 3,
+          "contextId": "full-preview-mathematics-formats-case",
+          "context": "Робот жолақ бойымен қозғалады. Бастапқы сызыққа қатысты координатасы s(t) = t³ − 6t² + 9t метр, мұнда t — қозғалыс басталғаннан кейінгі уақыт, 0 ≤ t ≤ 4 с. Оң бағыт жолақтың алға қарай бағыты деп алынады. Жылдамдық v(t) = s′(t), үдеу a(t) = v′(t).",
+          "explanation": "v(2) = 12−24+9 = −3 м/с. a(t) = 6t−12, сондықтан a(2) = 0.",
+          "reviewStatus": "source-verified",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 1, §3.4 Derivatives as Rates of Change",
+            "url": "https://openstax.org/books/calculus-volume-1/pages/3-4-derivatives-as-rates-of-change"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Лездік жылдамдық пен үдеу",
+          "learningObjective": "Туындының екі ретін бір мезетте бағалау.",
+          "officialSection": "Математикалық модельдеу мен талдау",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "v(2) = 12−24+9 = −3 м/с. a(t) = 6t−12, сондықтан a(2) = 0."
+          }
+        },
+        {
+          "id": "full-preview-mathematics-formats-context-5",
+          "subjectId": "mathematics",
+          "topicId": "full-preview-mathematics-formats",
+          "difficulty": "hard",
+          "prompt": "Робот 0–4 с ішінде барлығы неше метр жол жүрді?",
+          "answers": [
+            "8 м",
+            "4 м",
+            "12 м",
+            "16 м"
+          ],
+          "correctIndex": 2,
+          "contextId": "full-preview-mathematics-formats-case",
+          "context": "Робот жолақ бойымен қозғалады. Бастапқы сызыққа қатысты координатасы s(t) = t³ − 6t² + 9t метр, мұнда t — қозғалыс басталғаннан кейінгі уақыт, 0 ≤ t ≤ 4 с. Оң бағыт жолақтың алға қарай бағыты деп алынады. Жылдамдық v(t) = s′(t), үдеу a(t) = v′(t).",
+          "explanation": "Жылдамдық 1 және 3 секундта таңбасын ауыстырады. s(0), s(1), s(3), s(4) мәндері 0, 4, 0, 4; толық жол 4+4+4 = 12 м.",
+          "reviewStatus": "source-verified",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 1, §3.4 Derivatives as Rates of Change",
+            "url": "https://openstax.org/books/calculus-volume-1/pages/3-4-derivatives-as-rates-of-change"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Бағыт ауысуы және толық жол",
+          "learningObjective": "Жылдамдық таңбасы бойынша қозғалыс бөліктерін ажырату.",
+          "officialSection": "Математикалық модельдеу мен талдау",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жылдамдық 1 және 3 секундта таңбасын ауыстырады. s(0), s(1), s(3), s(4) мәндері 0, 4, 0, 4; толық жол 4+4+4 = 12 м."
+          }
+        }
+      ]
     }
   ]
 }

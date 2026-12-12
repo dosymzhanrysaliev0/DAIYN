@@ -7585,6 +7585,725 @@
           }
         }
       ]
+    },
+    {
+      "id": "full-preview-physics-formats",
+      "title": "Жарықтың таралуы және оптикалық кескіндер",
+      "questions": [
+        {
+          "id": "full-preview-physics-formats-multi-1",
+          "subjectId": "physics",
+          "topicId": "full-preview-physics-formats",
+          "difficulty": "easy",
+          "prompt": "Вакуумнан сыну көрсеткіші 1,50 болатын ортаға өткен жарық туралы дұрыс тұжырымдарды таңда.",
+          "answers": [
+            "Жаңа жылдамдық 1,5c",
+            "Жаңа жылдамдық 2c/3",
+            "Жылдамдық азаяды",
+            "Жаңа жылдамдық c/3",
+            "Сыну көрсеткіші 2/3 болады",
+            "Жылдамдық жарықтың түсу бұрышына ғана тәуелді"
+          ],
+          "correctIndices": [
+            1,
+            2
+          ],
+          "scoringRule": "ntc-rule-18-2024",
+          "explanation": "Ортадағы жылдамдық v = c/n, яғни 1,50 үшін 2c/3 және ол вакуумдағы жылдамдықтан аз.",
+          "reviewStatus": "source-verified",
+          "questionType": "multiple-select",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax University Physics Volume 3, §1.3 Refraction",
+            "url": "https://openstax.org/books/university-physics-volume-3/pages/1-3-refraction"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Ортадағы жарық жылдамдығы",
+          "learningObjective": "Сыну көрсеткіші мен жарық жылдамдығының тәуелділігін қолдану.",
+          "officialSection": "Оптика",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ортадағы жылдамдық v = c/n, яғни 1,50 үшін 2c/3 және ол вакуумдағы жылдамдықтан аз."
+          }
+        },
+        {
+          "id": "full-preview-physics-formats-multi-2",
+          "subjectId": "physics",
+          "topicId": "full-preview-physics-formats",
+          "difficulty": "easy",
+          "prompt": "Қалыпты дисперсиялы шыны призмадан ақ жарық өткенде қай екі тұжырым дұрыс?",
+          "answers": [
+            "Түстерге сәйкес сыну көрсеткіштері әртүрлі",
+            "Барлық түстер бірдей бұрышқа ауытқиды",
+            "Ауаға шыққан жарықтың барлық түстері бір түске айналады",
+            "Күлгін сәуле қызыл сәулеге қарағанда көбірек ауытқиды",
+            "Призма қызыл және күлгін жарықты жұтады",
+            "Бөліну тек жарық күңгірт болғанда байқалады"
+          ],
+          "correctIndices": [
+            0,
+            3
+          ],
+          "scoringRule": "ntc-rule-18-2024",
+          "explanation": "Шынының сыну көрсеткіші толқын ұзындығымен өзгереді. Қалыпты дисперсияда күлгін сәулеге арналған көрсеткіш үлкенірек, сондықтан оның ауытқуы көбірек.",
+          "reviewStatus": "source-verified",
+          "questionType": "multiple-select",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax University Physics Volume 3, §1.5 Dispersion",
+            "url": "https://openstax.org/books/university-physics-volume-3/pages/1-5-dispersion"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Түстердің призмадан өтуі",
+          "learningObjective": "Дисперсияны сыну көрсеткішінің толқын ұзындығына тәуелділігімен байланыстыру.",
+          "officialSection": "Оптика",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Шынының сыну көрсеткіші толқын ұзындығымен өзгереді. Қалыпты дисперсияда күлгін сәулеге арналған көрсеткіш үлкенірек, сондықтан оның ауытқуы көбірек."
+          }
+        },
+        {
+          "id": "full-preview-physics-formats-multi-3",
+          "subjectId": "physics",
+          "topicId": "full-preview-physics-formats",
+          "difficulty": "medium",
+          "prompt": "Жарық n₁ = 1,60 ортадан n₂ = 1,20 ортаға бағытталады. Түсу бұрышы нормальдан өлшенеді. Дұрыс тұжырымдарды таңда.",
+          "answers": [
+            "Шекті бұрыштың синусы 0,75",
+            "40° кезінде толық ішкі шағылу болады",
+            "55° кезінде толық ішкі шағылу болады",
+            "Шекті бұрыш 36,9° шамасында",
+            "Орталардың орнын ауыстырса, сол шекті бұрыш сақталады",
+            "Шекті бұрыш 48,6° шамасында"
+          ],
+          "correctIndices": [
+            0,
+            2,
+            5
+          ],
+          "scoringRule": "ntc-rule-18-2024",
+          "explanation": "sin θc = 1,20/1,60 = 0,75, яғни θc ≈ 48,6°. 55° осы шектен асатындықтан толық шағылу болады.",
+          "reviewStatus": "source-verified",
+          "questionType": "multiple-select",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax University Physics Volume 3, §1.4 Total Internal Reflection",
+            "url": "https://openstax.org/books/university-physics-volume-3/pages/1-4-total-internal-reflection"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Жарықтың шекті түсу бұрышы",
+          "learningObjective": "Сыну көрсеткіштерінен шекті бұрыш пен толық шағылу шартын анықтау.",
+          "officialSection": "Оптика",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "sin θc = 1,20/1,60 = 0,75, яғни θc ≈ 48,6°. 55° осы шектен асатындықтан толық шағылу болады."
+          }
+        },
+        {
+          "id": "full-preview-physics-formats-multi-4",
+          "subjectId": "physics",
+          "topicId": "full-preview-physics-formats",
+          "difficulty": "medium",
+          "prompt": "Сызықтық поляризацияланған жарықтың бастапқы қарқындылығы I₀. Поляризатор осімен жасайтын бұрыш үшін дұрыс тұжырымдарды таңда.",
+          "answers": [
+            "30° кезінде I = I₀/4",
+            "90° кезінде I = 0",
+            "45° кезінде I = I₀/2",
+            "0° кезінде I = I₀/2",
+            "60° кезінде I = 3I₀/4",
+            "60° кезінде I = I₀/4"
+          ],
+          "correctIndices": [
+            1,
+            2,
+            5
+          ],
+          "scoringRule": "ntc-rule-18-2024",
+          "explanation": "Малюс заңы I = I₀cos²θ: 90° үшін 0, 45° үшін I₀/2, 60° үшін I₀/4.",
+          "reviewStatus": "source-verified",
+          "questionType": "multiple-select",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax University Physics Volume 3, §1.7 Polarization",
+            "url": "https://openstax.org/books/university-physics-volume-3/pages/1-7-polarization"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Екі поляризатор",
+          "learningObjective": "Малюс заңын поляризацияланған сәулеге қолдану.",
+          "officialSection": "Оптика",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Малюс заңы I = I₀cos²θ: 90° үшін 0, 45° үшін I₀/2, 60° үшін I₀/4."
+          }
+        },
+        {
+          "id": "full-preview-physics-formats-multi-5",
+          "subjectId": "physics",
+          "topicId": "full-preview-physics-formats",
+          "difficulty": "hard",
+          "prompt": "Дөңес айнаның фокус аралығы f = −18 см, ал нысан айнадан 9 см алдында. Дұрыс тұжырымдарды таңда.",
+          "answers": [
+            "Кескін айнадан 6 см артта",
+            "Кескін айнадан 18 см алдында",
+            "Кескіннің биіктігі нысан биіктігінің үштен екісіне тең",
+            "Кескін төңкерілген",
+            "Кескіннің үлкейтуі −2/3",
+            "Кескін жалған"
+          ],
+          "correctIndices": [
+            0,
+            2,
+            5
+          ],
+          "scoringRule": "ntc-rule-18-2024",
+          "explanation": "1/dᵢ = −1/18 − 1/9 = −1/6, сондықтан dᵢ = −6 см. m = −dᵢ/dₒ = 2/3; кескін тік, кішірейген және жалған.",
+          "reviewStatus": "source-verified",
+          "questionType": "multiple-select",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax University Physics Volume 3, §2.2 Spherical Mirrors",
+            "url": "https://openstax.org/books/university-physics-volume-3/pages/2-2-spherical-mirrors"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Дөңес айнадағы кескін",
+          "learningObjective": "Айна теңдеуіндегі аралық белгілерінен кескінді есептеу.",
+          "officialSection": "Оптика",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "1/dᵢ = −1/18 − 1/9 = −1/6, сондықтан dᵢ = −6 см. m = −dᵢ/dₒ = 2/3; кескін тік, кішірейген және жалған."
+          }
+        },
+        {
+          "id": "full-preview-physics-formats-match-1",
+          "subjectId": "physics",
+          "topicId": "full-preview-physics-formats",
+          "difficulty": "easy",
+          "prompt": "Әр сыну көрсеткішіне сол ортадағы жарық жылдамдығын сәйкестендір.",
+          "pairs": [
+            {
+              "leftId": "item-1",
+              "rightId": "option-2",
+              "left": "n = 1,25",
+              "right": "0,8c"
+            },
+            {
+              "leftId": "item-2",
+              "rightId": "option-1",
+              "left": "n = 2,00",
+              "right": "0,5c"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "option-1",
+              "text": "0,5c"
+            },
+            {
+              "id": "option-2",
+              "text": "0,8c"
+            },
+            {
+              "id": "option-3",
+              "text": "1,25c"
+            },
+            {
+              "id": "option-4",
+              "text": "0,4c"
+            }
+          ],
+          "scoringRule": "matching-each-pair",
+          "explanation": "v = c/n бойынша 1,25 үшін 0,8c, ал 2,00 үшін 0,5c.",
+          "reviewStatus": "source-verified",
+          "questionType": "matching",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax University Physics Volume 3, §1.3 Refraction",
+            "url": "https://openstax.org/books/university-physics-volume-3/pages/1-3-refraction"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Оптикалық орта",
+          "learningObjective": "Сыну көрсеткішінен жарық жылдамдығын есептеу.",
+          "officialSection": "Оптика",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "v = c/n бойынша 1,25 үшін 0,8c, ал 2,00 үшін 0,5c."
+          }
+        },
+        {
+          "id": "full-preview-physics-formats-match-2",
+          "subjectId": "physics",
+          "topicId": "full-preview-physics-formats",
+          "difficulty": "easy",
+          "prompt": "Қисықтық радиусының модулі 28 см болатын айналарды фокус аралығымен сәйкестендір.",
+          "pairs": [
+            {
+              "leftId": "item-1",
+              "rightId": "option-3",
+              "left": "Ойыс айна",
+              "right": "+14 см"
+            },
+            {
+              "leftId": "item-2",
+              "rightId": "option-2",
+              "left": "Дөңес айна",
+              "right": "−14 см"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "option-1",
+              "text": "+28 см"
+            },
+            {
+              "id": "option-2",
+              "text": "−14 см"
+            },
+            {
+              "id": "option-3",
+              "text": "+14 см"
+            },
+            {
+              "id": "option-4",
+              "text": "−28 см"
+            }
+          ],
+          "scoringRule": "matching-each-pair",
+          "explanation": "Фокус аралығының модулі R/2 = 14 см. Ойыс айнада таңбасы оң, дөңесте теріс.",
+          "reviewStatus": "source-verified",
+          "questionType": "matching",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax University Physics Volume 3, §2.2 Spherical Mirrors",
+            "url": "https://openstax.org/books/university-physics-volume-3/pages/2-2-spherical-mirrors"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Сфералық айнаның фокусы",
+          "learningObjective": "Айна түріне байланысты фокус аралығының таңбасын анықтау.",
+          "officialSection": "Оптика",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Фокус аралығының модулі R/2 = 14 см. Ойыс айнада таңбасы оң, дөңесте теріс."
+          }
+        },
+        {
+          "id": "full-preview-physics-formats-match-3",
+          "subjectId": "physics",
+          "topicId": "full-preview-physics-formats",
+          "difficulty": "medium",
+          "prompt": "Нормальға 30° бұрыш жасай түскен сәулені орта шекарасындағы нәтижемен сәйкестендір.",
+          "pairs": [
+            {
+              "leftId": "item-1",
+              "rightId": "option-4",
+              "left": "n₁ = 1,00 → n₂ = 1,50",
+              "right": "Сыну бұрышы 30°-тан кіші"
+            },
+            {
+              "leftId": "item-2",
+              "rightId": "option-2",
+              "left": "n₁ = 1,50 → n₂ = 1,00",
+              "right": "Сыну бұрышы 30°-тан үлкен"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "option-1",
+              "text": "Сыну бұрышы 30°"
+            },
+            {
+              "id": "option-2",
+              "text": "Сыну бұрышы 30°-тан үлкен"
+            },
+            {
+              "id": "option-3",
+              "text": "Толық ішкі шағылу"
+            },
+            {
+              "id": "option-4",
+              "text": "Сыну бұрышы 30°-тан кіші"
+            }
+          ],
+          "scoringRule": "matching-each-pair",
+          "explanation": "sin θ₂ = (n₁/n₂)·0,5. Бірінші жағдайда sin θ₂ = 1/3, екіншіде 0,75; сәйкес бұрыштар 30°-тан кіші және үлкен.",
+          "reviewStatus": "source-verified",
+          "questionType": "matching",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax University Physics Volume 3, §1.3 Refraction",
+            "url": "https://openstax.org/books/university-physics-volume-3/pages/1-3-refraction"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Сыну кезінде нормальға қатысты бағыт",
+          "learningObjective": "Снелл заңы арқылы сәуленің ауытқу бағытын анықтау.",
+          "officialSection": "Оптика",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "sin θ₂ = (n₁/n₂)·0,5. Бірінші жағдайда sin θ₂ = 1/3, екіншіде 0,75; сәйкес бұрыштар 30°-тан кіші және үлкен."
+          }
+        },
+        {
+          "id": "full-preview-physics-formats-match-4",
+          "subjectId": "physics",
+          "topicId": "full-preview-physics-formats",
+          "difficulty": "medium",
+          "prompt": "Жарық бастапқыда сызықтық поляризацияланған. Бұрыштарды сүзгіден өткен қарқындылық үлесімен сәйкестендір.",
+          "pairs": [
+            {
+              "leftId": "item-1",
+              "rightId": "option-2",
+              "left": "Осьпен 30° жасайды",
+              "right": "75%"
+            },
+            {
+              "leftId": "item-2",
+              "rightId": "option-3",
+              "left": "Осьпен 60° жасайды",
+              "right": "25%"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "option-1",
+              "text": "50%"
+            },
+            {
+              "id": "option-2",
+              "text": "75%"
+            },
+            {
+              "id": "option-3",
+              "text": "25%"
+            },
+            {
+              "id": "option-4",
+              "text": "0%"
+            }
+          ],
+          "scoringRule": "matching-each-pair",
+          "explanation": "cos²30° = 3/4 және cos²60° = 1/4.",
+          "reviewStatus": "source-verified",
+          "questionType": "matching",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax University Physics Volume 3, §1.7 Polarization",
+            "url": "https://openstax.org/books/university-physics-volume-3/pages/1-7-polarization"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Поляризатордан өтетін жарық үлесі",
+          "learningObjective": "Поляризация жазықтығы мен сүзгі осі арасындағы бұрыштан қарқындылық үлесін табу.",
+          "officialSection": "Оптика",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "cos²30° = 3/4 және cos²60° = 1/4."
+          }
+        },
+        {
+          "id": "full-preview-physics-formats-match-5",
+          "subjectId": "physics",
+          "topicId": "full-preview-physics-formats",
+          "difficulty": "hard",
+          "prompt": "Нысан аралығы dₒ және кескін аралығы dᵢ берілген. Әр оптикалық жүйеге фокус аралығын сәйкестендір.",
+          "pairs": [
+            {
+              "leftId": "item-1",
+              "rightId": "option-3",
+              "left": "dₒ = 30 см, dᵢ = 20 см",
+              "right": "+12 см"
+            },
+            {
+              "leftId": "item-2",
+              "rightId": "option-1",
+              "left": "dₒ = 20 см, dᵢ = −12 см",
+              "right": "−30 см"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "option-1",
+              "text": "−30 см"
+            },
+            {
+              "id": "option-2",
+              "text": "+24 см"
+            },
+            {
+              "id": "option-3",
+              "text": "+12 см"
+            },
+            {
+              "id": "option-4",
+              "text": "−12 см"
+            }
+          ],
+          "scoringRule": "matching-each-pair",
+          "explanation": "1/f = 1/dₒ + 1/dᵢ; бірінші жағдайда 1/f = 1/12, екіншісінде −1/30.",
+          "reviewStatus": "source-verified",
+          "questionType": "matching",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax University Physics Volume 3, §2.4 Thin Lenses",
+            "url": "https://openstax.org/books/university-physics-volume-3/pages/2-4-thin-lenses"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Линзаның фокус аралығын табу",
+          "learningObjective": "Нысан мен кескін аралықтарының таңбаларынан фокусты есептеу.",
+          "officialSection": "Оптика",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "1/f = 1/dₒ + 1/dᵢ; бірінші жағдайда 1/f = 1/12, екіншісінде −1/30."
+          }
+        },
+        {
+          "id": "full-preview-physics-formats-context-1",
+          "subjectId": "physics",
+          "topicId": "full-preview-physics-formats",
+          "difficulty": "easy",
+          "prompt": "Бастапқыда нысан линзаның қай аймағында орналасқан?",
+          "answers": [
+            "Линза мен фокус арасында",
+            "Қос фокустан алысырақ",
+            "Фокус пен қос фокус арасында",
+            "Қос фокуста"
+          ],
+          "correctIndex": 1,
+          "contextId": "full-preview-physics-formats-case",
+          "context": "Оптикалық орындықта фокус аралығы +12 см жұқа жинағыш линза, биіктігі 3 см тік жарықтандырылған нысан және жылжитын экран бар. Барлық аралық линзаның оптикалық орталығынан өлшенеді. Бастапқыда нысан линзадан 36 см қашықтықта. Тәжірибенің келесі қадамдарында нысан 24 см, 8 см немесе 16 см қашықтыққа жеке-жеке ауыстырылады. Жұқа линза жуықтауын қолдан.",
+          "explanation": "2f = 24 см. Бастапқы 36 см қашықтық қос фокустан үлкен.",
+          "reviewStatus": "source-verified",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax University Physics Volume 3, §2.4 Thin Lenses",
+            "url": "https://openstax.org/books/university-physics-volume-3/pages/2-4-thin-lenses"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Фокус аралығы мен қос фокус",
+          "learningObjective": "Нысан орнын линзаның қос фокусымен салыстыру.",
+          "officialSection": "Оптика",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "2f = 24 см. Бастапқы 36 см қашықтық қос фокустан үлкен."
+          }
+        },
+        {
+          "id": "full-preview-physics-formats-context-2",
+          "subjectId": "physics",
+          "topicId": "full-preview-physics-formats",
+          "difficulty": "easy",
+          "prompt": "Нысанды 24 см қашықтыққа қойғандағы кескіннің бағыты мен өлшемі қандай?",
+          "answers": [
+            "Тік әрі екі есе үлкен",
+            "Тік әрі бірдей өлшемде",
+            "Төңкерілген әрі кішірейген",
+            "Төңкерілген әрі бірдей өлшемде"
+          ],
+          "correctIndex": 3,
+          "contextId": "full-preview-physics-formats-case",
+          "context": "Оптикалық орындықта фокус аралығы +12 см жұқа жинағыш линза, биіктігі 3 см тік жарықтандырылған нысан және жылжитын экран бар. Барлық аралық линзаның оптикалық орталығынан өлшенеді. Бастапқыда нысан линзадан 36 см қашықтықта. Тәжірибенің келесі қадамдарында нысан 24 см, 8 см немесе 16 см қашықтыққа жеке-жеке ауыстырылады. Жұқа линза жуықтауын қолдан.",
+          "explanation": "dₒ = 2f = 24 см болса, dᵢ = 24 см және m = −1. Кескін төңкерілген, биіктігі нысанмен бірдей.",
+          "reviewStatus": "source-verified",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax University Physics Volume 3, §2.4 Thin Lenses",
+            "url": "https://openstax.org/books/university-physics-volume-3/pages/2-4-thin-lenses"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Кескіннің бағыты",
+          "learningObjective": "Қос фокустағы нысанға сәйкес кескінді сипаттау.",
+          "officialSection": "Оптика",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "dₒ = 2f = 24 см болса, dᵢ = 24 см және m = −1. Кескін төңкерілген, биіктігі нысанмен бірдей."
+          }
+        },
+        {
+          "id": "full-preview-physics-formats-context-3",
+          "subjectId": "physics",
+          "topicId": "full-preview-physics-formats",
+          "difficulty": "medium",
+          "prompt": "Бастапқы жағдайда анық кескін алу үшін экранды линзадан қанша қашықтыққа қою керек?",
+          "answers": [
+            "18 см",
+            "12 см",
+            "24 см",
+            "36 см"
+          ],
+          "correctIndex": 0,
+          "contextId": "full-preview-physics-formats-case",
+          "context": "Оптикалық орындықта фокус аралығы +12 см жұқа жинағыш линза, биіктігі 3 см тік жарықтандырылған нысан және жылжитын экран бар. Барлық аралық линзаның оптикалық орталығынан өлшенеді. Бастапқыда нысан линзадан 36 см қашықтықта. Тәжірибенің келесі қадамдарында нысан 24 см, 8 см немесе 16 см қашықтыққа жеке-жеке ауыстырылады. Жұқа линза жуықтауын қолдан.",
+          "explanation": "1/dᵢ = 1/12 − 1/36 = 1/18, сондықтан экран 18 см қашықтықта тұрады.",
+          "reviewStatus": "source-verified",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax University Physics Volume 3, §2.4 Thin Lenses",
+            "url": "https://openstax.org/books/university-physics-volume-3/pages/2-4-thin-lenses"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Бастапқы экран орны",
+          "learningObjective": "Жұқа линза теңдеуінен нақты кескін қашықтығын табу.",
+          "officialSection": "Оптика",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "1/dᵢ = 1/12 − 1/36 = 1/18, сондықтан экран 18 см қашықтықта тұрады."
+          }
+        },
+        {
+          "id": "full-preview-physics-formats-context-4",
+          "subjectId": "physics",
+          "topicId": "full-preview-physics-formats",
+          "difficulty": "medium",
+          "prompt": "Нысанды 8 см қашықтыққа қойған кезде қандай кескін пайда болады?",
+          "answers": [
+            "Линзадан 24 см әрі нақты кескін",
+            "Линзадан 8 см әрі нақты кескін",
+            "Нысан жағында 24 см қашықтықта жалған кескін",
+            "Нысан жағында 12 см қашықтықта нақты кескін"
+          ],
+          "correctIndex": 2,
+          "contextId": "full-preview-physics-formats-case",
+          "context": "Оптикалық орындықта фокус аралығы +12 см жұқа жинағыш линза, биіктігі 3 см тік жарықтандырылған нысан және жылжитын экран бар. Барлық аралық линзаның оптикалық орталығынан өлшенеді. Бастапқыда нысан линзадан 36 см қашықтықта. Тәжірибенің келесі қадамдарында нысан 24 см, 8 см немесе 16 см қашықтыққа жеке-жеке ауыстырылады. Жұқа линза жуықтауын қолдан.",
+          "explanation": "1/dᵢ = 1/12 − 1/8 = −1/24. Теріс аралық кескіннің нысан жағында екенін және экранда алынбайтынын білдіреді.",
+          "reviewStatus": "source-verified",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax University Physics Volume 3, §2.4 Thin Lenses",
+            "url": "https://openstax.org/books/university-physics-volume-3/pages/2-4-thin-lenses"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Фокус ішіндегі нысан",
+          "learningObjective": "Кескін аралығының таңбасын экран мүмкіндігімен байланыстыру.",
+          "officialSection": "Оптика",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "1/dᵢ = 1/12 − 1/8 = −1/24. Теріс аралық кескіннің нысан жағында екенін және экранда алынбайтынын білдіреді."
+          }
+        },
+        {
+          "id": "full-preview-physics-formats-context-5",
+          "subjectId": "physics",
+          "topicId": "full-preview-physics-formats",
+          "difficulty": "hard",
+          "prompt": "Нысан 16 см қашықтыққа қойылғанда экрандағы кескіннің биіктігінің модулі қандай?",
+          "answers": [
+            "1 см",
+            "9 см",
+            "6 см",
+            "12 см"
+          ],
+          "correctIndex": 1,
+          "contextId": "full-preview-physics-formats-case",
+          "context": "Оптикалық орындықта фокус аралығы +12 см жұқа жинағыш линза, биіктігі 3 см тік жарықтандырылған нысан және жылжитын экран бар. Барлық аралық линзаның оптикалық орталығынан өлшенеді. Бастапқыда нысан линзадан 36 см қашықтықта. Тәжірибенің келесі қадамдарында нысан 24 см, 8 см немесе 16 см қашықтыққа жеке-жеке ауыстырылады. Жұқа линза жуықтауын қолдан.",
+          "explanation": "1/dᵢ = 1/12 − 1/16 = 1/48, dᵢ = 48 см. |m| = 48/16 = 3 және кескін биіктігі 3·3 = 9 см.",
+          "reviewStatus": "source-verified",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax University Physics Volume 3, §2.4 Thin Lenses",
+            "url": "https://openstax.org/books/university-physics-volume-3/pages/2-4-thin-lenses"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Ұлғайту және кескін биіктігі",
+          "learningObjective": "Жаңа кескін аралығын және сызықтық үлкейтуді бір есепте табу.",
+          "officialSection": "Оптика",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "1/dᵢ = 1/12 − 1/16 = 1/48, dᵢ = 48 см. |m| = 48/16 = 3 және кескін биіктігі 3·3 = 9 см."
+          }
+        }
+      ]
     }
   ]
 }

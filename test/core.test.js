@@ -4,7 +4,7 @@ import { readFile } from "node:fs/promises";
 import { runInNewContext } from "node:vm";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { aggregateTopicPerformance, difficultyQuotas, findDuplicatePrompts, findAnswerPositionImbalances, getPracticeVariantCounts, getWeakTopics, gradeQuestion, isValidPracticeSelection, prepareFullExamQuestions, preparePracticeQuestions, prepareSubjectQuestions, prepareTestQuestions, resolvePracticeMode, scheduleSpacedReview, scoreTest, shuffle, validateExamConfiguration, validateQuestion } from "../site/core.js";
+import { aggregateTopicPerformance, difficultyQuotas, findDuplicatePrompts, findAnswerPositionImbalances, fullExamSubjectReadiness, getPracticeVariantCounts, getWeakTopics, gradeQuestion, isPrivateExamPreview, isValidPracticeSelection, prepareFullExamQuestions, preparePracticeQuestions, prepareSubjectQuestions, prepareTestQuestions, resolvePracticeMode, scheduleSpacedReview, scoreTest, shuffle, validateExamConfiguration, validateQuestion } from "../site/core.js";
 import { importSavedProgress, loadSavedProgress, normalizeProgress, saveSavedProgress } from "../site/progress-store.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -108,8 +108,8 @@ function syntheticApprovedBank(subject, plan) {
       reviewStatus: "approved", reviewerId: "reviewer-one", reviewNote: "Құрылымдық тест мысалы; пәндік мақұлдау емес.", reviewedAt: "2026-12-06", version: 1, updatedAt: "2026-12-06", license: "CC-BY-4.0",
     };
     if (contextId) { question.contextId = contextId; question.context = `Тестке арналған ${contextId} оқу мәтіні.`; }
-    if (questionType === "multiple-select") { question.correctIndices = [0, 1]; question.scoringRule = "ntc-rule-18-2024"; delete question.correctIndex; }
-    if (questionType === "matching") { question.pairs = [{ leftId: `${id}-l1`, left: "А", rightId: `${id}-r1`, right: "1" }, { leftId: `${id}-l2`, left: "Б", rightId: `${id}-r2`, right: "2" }]; question.scoringRule = "matching-each-pair"; delete question.answers; delete question.correctIndex; }
+    if (questionType === "multiple-select") { question.answers.push("Бесінші", "Алтыншы"); question.correctIndices = [0, 1]; question.scoringRule = "ntc-rule-18-2024"; delete question.correctIndex; }
+    if (questionType === "matching") { question.pairs = [{ leftId: `${id}-l1`, left: "А", rightId: `${id}-r1`, right: "1" }, { leftId: `${id}-l2`, left: "Б", rightId: `${id}-r2`, right: "2" }]; question.matchOptions = [1, 2, 3, 4].map((value) => ({ id: `${id}-r${value}`, text: String(value) })); question.scoringRule = "matching-each-pair"; delete question.answers; delete question.correctIndex; }
     questions.push(question);
   };
   for (const [groupIndex, groupPlan] of (plan.contextGroups || []).entries()) {
@@ -211,7 +211,7 @@ test("full exam builder assembles a 120 question, 140 point combo", async () => 
   const config = await json("site/data/exam-config.json");
   assert.equal(config.formatYear, 2026);
   assert.equal(config.checkedOn, "2026-12-06");
-  assert.equal(config.formatPageCheckedOn, "2026-12-10");
+  assert.equal(config.formatPageCheckedOn, "2026-12-12");
   assert.match(config.applicantNoticeSource, /^https:\/\/testcenter\.kz\//);
   assert.equal(config.scoringRuleCheckedOn, "2026-12-10");
   assert.deepEqual(validateExamConfiguration(config, manifest.subjects), []);
@@ -230,6 +230,7 @@ test("full exam builder assembles a 120 question, 140 point combo", async () => 
     assert.equal(questions.length, 120, pair.join("+"));
     assert.equal(questions.reduce((sum, question) => sum + question.maxPoints, 0), 140, pair.join("+"));
     assert.equal(new Set(questions.map((question) => question.id)).size, 120, pair.join("+"));
+    assert.deepEqual([...new Set(questions.map((question) => question.subjectId))], ids);
     for (const id of ids) {
       const plan = config.subjectBlueprints[id] || config.profileSubject;
       const selected = questions.filter((question) => question.subjectId === id);
@@ -240,6 +241,10 @@ test("full exam builder assembles a 120 question, 140 point combo", async () => 
       ])), plan.difficulty, `${pair.join("+")}: ${id} difficulty`);
       for (const [type, count] of Object.entries(plan.questionTypes)) {
         assert.equal(selected.filter((question) => question.questionType === type).length, count, `${pair.join("+")}: ${id} ${type}`);
+      }
+      for (const contextId of new Set(selected.map((question) => question.contextId).filter(Boolean))) {
+        const indices = selected.flatMap((question, index) => question.contextId === contextId ? [index] : []);
+        assert.equal(indices.at(-1) - indices[0] + 1, indices.length, `${id}: context remains contiguous`);
       }
     }
     assert.equal(scoreTest(questions, {}).maxPoints, 140);
@@ -255,9 +260,49 @@ test("full exam builder assembles a 120 question, 140 point combo", async () => 
     for (const topic of bank.topics) for (const question of topic.questions) question.reviewStatus = "source-verified";
   }
   assert.throws(() => prepareFullExamQuestions(manifest.subjects, unapproved, config, pair), /мақұлданған сұрақ керек/);
+  assert.equal(isPrivateExamPreview({ privatePreview: true, buildMode: "private-preview" }), true);
+  for (const buildMode of ["source-preview", "public", undefined]) assert.equal(isPrivateExamPreview({ privatePreview: true, buildMode }), false);
+  const checked = prepareFullExamQuestions(manifest.subjects, unapproved, config, pair, () => 0.37, { includeSourceVerified: true });
+  assert.equal(checked.length, 120);
+  assert.ok(checked.every((question) => question.reviewStatus === "source-verified"));
+  const multi = checked.find((question) => question.questionType === "multiple-select");
+  assert.deepEqual(multi.correctIndices.map((index) => multi.answers[index]).sort(), ["Бірінші", "Екінші"].sort());
+  const match = checked.find((question) => question.questionType === "matching");
+  assert.equal(match.matchOptions.length, 4);
+  const removed = Object.values(unapproved)[0].topics[0].questions[0];
+  for (const status of ["auto-validated", "draft", "reviewed", "rejected"]) {
+    removed.reviewStatus = status;
+    assert.throws(() => prepareFullExamQuestions(manifest.subjects, unapproved, config, pair, () => 0.37, { includeSourceVerified: true }), /сұрақ керек/);
+  }
   assert.throws(() => prepareFullExamQuestions(manifest.subjects, banks, config, ["physics", "mathematics"]), /ресми тізімнен/);
   assert.ok(validateExamConfiguration({ ...config, maxPoints: 141 }, manifest.subjects).some((error) => error.includes("140 балл")));
   assert.ok(validateExamConfiguration({ ...config, profileCombos: [...config.profileCombos, config.profileCombos[0]] }, manifest.subjects).some((error) => error.includes("қайталанады")));
+});
+
+test("full exam readiness requires feasible joint context and difficulty quotas", () => {
+  const subject = { id: "test-subject", name: "Сынақ пәні" };
+  const plan = {
+    questionCount: 4,
+    maxPoints: 4,
+    questionTypes: { "single-choice": 2, "context-single-choice": 2 },
+    contextGroups: [{ questionType: "context-single-choice", size: 2, sets: 1 }],
+    difficulty: { easy: 2, medium: 2, hard: 0 },
+  };
+  const sample = (id, difficulty, contextId) => ({
+    id, difficulty, contextId, context: contextId, topicId: "topic-one",
+    questionType: contextId ? "context-single-choice" : "single-choice",
+    reviewStatus: "source-verified", maxPoints: 1, answers: ["A", "B", "C", "D"], correctIndex: 0,
+  });
+  const questions = [
+    sample("a1", "easy", "a"), sample("a2", "easy", "a"),
+    sample("b1", "medium", "b"), sample("b2", "medium", "b"),
+    sample("c1", "easy"), sample("c2", "medium"),
+  ];
+  const bank = { topics: [{ id: "topic-one", title: "Үлгі тақырып", questions }] };
+  const options = { includeSourceVerified: true };
+  assert.equal(fullExamSubjectReadiness(subject, bank, plan, options).ready, false);
+  questions[1].difficulty = "medium";
+  assert.equal(fullExamSubjectReadiness(subject, bank, plan, options).ready, true);
 });
 
 test("matching awards points by matched pair", () => {
@@ -340,31 +385,35 @@ test("history library contains 100 dated events for each history subject", async
 
 test("all manifest question banks validate and preserve their real review statuses", async () => {
   const manifest = await json("site/data/manifest.json");
+  const config = await json("site/data/exam-config.json");
+  const banks = {};
   let count = 0;
   let drafts = 0;
   let sourceVerified = 0;
-  let allTenVariantsReady = true;
+  let practiceQuestions = 0;
   let mathBank;
   for (const subject of manifest.subjects) {
     const bank = await json(`site/data/${subject.file.replace(/^\.\//, "")}`);
+    banks[subject.id] = bank;
     const questions = bank.topics.flatMap((topic) => topic.questions);
     if (subject.id === "math-literacy") mathBank = bank;
     count += questions.length;
     drafts += questions.filter((question) => question.reviewStatus === "draft").length;
     sourceVerified += questions.filter((question) => question.reviewStatus === "source-verified").length;
+    practiceQuestions += questions.filter((question) => question.practiceVariant && question.reviewStatus === "source-verified").length;
     assert.equal(subject.questionCount, questions.length);
     assert.equal(subject.approvedQuestionCount, 0);
     const checkedVariants = getPracticeVariantCounts(bank, { includeDevelopmentContent: true });
-    const expectedVariants = [1, 2, 3, 4, 5, 6, 7, 8, 9];
-    if (questions.some((question) => question.practiceVariant === 10 && question.reviewStatus === "source-verified")) expectedVariants.push(10);
-    else allTenVariantsReady = false;
+    const expectedVariants = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
     assert.deepEqual(checkedVariants.filter((variant) => variant.ready).map((variant) => variant.variant), expectedVariants, subject.id);
     for (const question of questions) {
       assert.deepEqual(validateQuestion(question, subject.id, new Set(subject.topics.map((topic) => topic.id))), []);
       assert.ok(["draft", "auto-validated", "source-verified", "reviewed", "approved", "rejected"].includes(question.reviewStatus));
       if (question.reviewStatus === "source-verified") {
-        assert.equal(question.answers.length, 4);
-        assert.equal(new Set(question.answers.map((answer) => answer.trim().toLocaleLowerCase())).size, 4);
+        const options = question.questionType === "matching" ? question.matchOptions.map(({ text }) => text) : question.answers;
+        const expectedOptions = config.answerOptionCounts[question.questionType];
+        assert.equal(options.length, expectedOptions, question.id);
+        assert.equal(new Set(options.map((answer) => answer.trim().toLocaleLowerCase())).size, expectedOptions, question.id);
         assert.equal(question.source.type, "original");
       }
     }
@@ -372,9 +421,16 @@ test("all manifest question banks validate and preserve their real review status
   assert.equal(count, manifest.subjects.reduce((sum, subject) => sum + subject.questionCount, 0));
   assert.equal(drafts, 50);
   assert.equal(sourceVerified, count - drafts);
-  if (allTenVariantsReady) {
-    assert.equal(count, 3250);
-    assert.equal(sourceVerified, 3200);
+  assert.equal(practiceQuestions, 3200);
+  for (const combo of config.profileCombos) {
+    const exam = prepareFullExamQuestions(manifest.subjects, banks, config, combo, () => 0.43, { includeSourceVerified: true });
+    assert.equal(exam.length, 120, combo.join(" + "));
+    assert.equal(new Set(exam.map((question) => question.id)).size, 120);
+    assert.deepEqual(Object.fromEntries(Object.keys(config.answerOptionCounts).map((type) => [type, exam.filter((question) => question.questionType === type).length])), {
+      "single-choice": 70, "context-single-choice": 30, matching: 10, "multiple-select": 10,
+    });
+    assert.equal(exam.reduce((total, question) => total + question.maxPoints, 0), 140);
+    assert.throws(() => prepareFullExamQuestions(manifest.subjects, banks, config, combo), RangeError);
   }
   const mathQuestions = mathBank.topics.flatMap((topic) => topic.questions);
   const bySubtopic = (name) => mathQuestions.filter((question) => question.subtopic === name && question.reviewStatus === "source-verified");

@@ -7651,6 +7651,726 @@
           "officialSection": "Есептер"
         }
       ]
+    },
+    {
+      "id": "full-preview-chemistry-formats",
+      "title": "Молекулалық қасиеттер және идеал газ",
+      "questions": [
+        {
+          "id": "full-preview-chemistry-formats-multi-1",
+          "subjectId": "chemistry",
+          "topicId": "full-preview-chemistry-formats",
+          "difficulty": "easy",
+          "prompt": "Көмірқышқыл газының CO₂ молекуласы туралы дұрыс тұжырымдарды таңда.",
+          "answers": [
+            "Молекула сызықтық",
+            "Көміртек атомында үш жалғыз жұп бар",
+            "O–C–O бұрышы 180°",
+            "Молекуланың қорытқы диполь моменті нөлден өзгеше",
+            "C=O байланыстарының дипольдері қарама-қарсы бағытталған",
+            "Молекула үшбұрышты пирамида тәрізді"
+          ],
+          "correctIndices": [
+            0,
+            2,
+            4
+          ],
+          "scoringRule": "ntc-rule-18-2024",
+          "explanation": "CO₂ молекуласы сызықтық, O–C–O бұрышы 180°. C=O байланыстарының дипольдері қарама-қарсы және бір-бірін өтейді.",
+          "reviewStatus": "source-verified",
+          "questionType": "multiple-select",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, §7.6 Molecular Structure and Polarity",
+            "url": "https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Байланыс және молекула пішіні",
+          "learningObjective": "Молекула пішінінің полярлыққа әсерін анықтау.",
+          "officialSection": "Заттардың бөлшектері",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "CO₂ молекуласы сызықтық, O–C–O бұрышы 180°. C=O байланыстарының дипольдері қарама-қарсы және бір-бірін өтейді."
+          }
+        },
+        {
+          "id": "full-preview-chemistry-formats-multi-2",
+          "subjectId": "chemistry",
+          "topicId": "full-preview-chemistry-formats",
+          "difficulty": "easy",
+          "prompt": "Сахароза суда ерігенде орын алатын құбылыстарды таңда.",
+          "answers": [
+            "Еріткіш — сахароза",
+            "Сахароза молекулалары су арасында таралады",
+            "Әр сахароза молекуласы міндетті түрде иондарға ыдырайды",
+            "Біртекті ерітінді түзіледі",
+            "Су молекулалары сахарозаның атомдарын бөледі",
+            "Еріген сахароза сұйықтық түбіне тұнады"
+          ],
+          "correctIndices": [
+            1,
+            3
+          ],
+          "scoringRule": "ntc-rule-18-2024",
+          "explanation": "Суда сахароза молекулалары молекулалық құрылысын сақтап, біркелкі таралады. Су — еріткіш, сахароза — еріген зат.",
+          "reviewStatus": "source-verified",
+          "questionType": "multiple-select",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, §11.1 The Dissolution Process",
+            "url": "https://openstax.org/books/chemistry-2e/pages/11-1-the-dissolution-process"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Ковалентті заттың еруі",
+          "learningObjective": "Молекулалық затты суда еріткенде қандай бөлшек сақталатынын түсіндіру.",
+          "officialSection": "Заттардың бөлшектері",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Суда сахароза молекулалары молекулалық құрылысын сақтап, біркелкі таралады. Су — еріткіш, сахароза — еріген зат."
+          }
+        },
+        {
+          "id": "full-preview-chemistry-formats-multi-3",
+          "subjectId": "chemistry",
+          "topicId": "full-preview-chemistry-formats",
+          "difficulty": "medium",
+          "prompt": "Периодтық кестенің 1-тобындағы Li, Na және K туралы дұрыс тұжырымдарды таңда.",
+          "answers": [
+            "Li атомы K атомынан үлкен",
+            "K атомының радиусы Na атомынан үлкен",
+            "Үшеуінің де сыртқы қабатында бір электрон бар",
+            "Li-дің бірінші иондану энергиясы Na-дан кіші",
+            "Na-дың атом радиусы Li-ден кіші",
+            "K-дің бірінші иондану энергиясы Na-дан кіші"
+          ],
+          "correctIndices": [
+            1,
+            2,
+            5
+          ],
+          "scoringRule": "ntc-rule-18-2024",
+          "explanation": "Бір топта сыртқы электрондар саны бірдей. Қабаттар саны артуынан K радиусы Na-дан үлкен, ал сыртқы электронды алу энергиясы азаяды.",
+          "reviewStatus": "source-verified",
+          "questionType": "multiple-select",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, §6.5 Periodic Variations in Element Properties",
+            "url": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Периодтық заңдылықтар",
+          "learningObjective": "Бір топтағы атом радиусы мен иондану энергиясын салыстыру.",
+          "officialSection": "Заттардың бөлшектері",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бір топта сыртқы электрондар саны бірдей. Қабаттар саны артуынан K радиусы Na-дан үлкен, ал сыртқы электронды алу энергиясы азаяды."
+          }
+        },
+        {
+          "id": "full-preview-chemistry-formats-multi-4",
+          "subjectId": "chemistry",
+          "topicId": "full-preview-chemistry-formats",
+          "difficulty": "medium",
+          "prompt": "0,40 моль/л глюкоза ерітіндісінің 150 мл көлемін сумен 600 мл-ге дейін сұйылтты. Дұрыс тұжырымдарды таңда.",
+          "answers": [
+            "Соңғы концентрация 0,10 моль/л",
+            "Еріген глюкозаның зат мөлшері 0,060 моль",
+            "Соңғы концентрация 1,60 моль/л",
+            "Глюкозаның зат мөлшері төрт есе азайды",
+            "Концентрация бастапқының төрттен біріне түсті",
+            "Глюкозаның зат мөлшері 0,24 мольге артты"
+          ],
+          "correctIndices": [
+            0,
+            1,
+            4
+          ],
+          "scoringRule": "ntc-rule-18-2024",
+          "explanation": "Еріген зат мөлшері 0,40×0,150 = 0,060 моль сақталады. Соңғы концентрация 0,060/0,600 = 0,10 моль/л, яғни бастапқының төрттен бірі.",
+          "reviewStatus": "source-verified",
+          "questionType": "multiple-select",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, §3.3 Molarity",
+            "url": "https://openstax.org/books/chemistry-2e/pages/3-3-molarity"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Сұйылту және зат мөлшері",
+          "learningObjective": "Еріткіш қосудың көлемге, концентрацияға және зат мөлшеріне әсерін есептеу.",
+          "officialSection": "Есептер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Еріген зат мөлшері 0,40×0,150 = 0,060 моль сақталады. Соңғы концентрация 0,060/0,600 = 0,10 моль/л, яғни бастапқының төрттен бірі."
+          }
+        },
+        {
+          "id": "full-preview-chemistry-formats-multi-5",
+          "subjectId": "chemistry",
+          "topicId": "full-preview-chemistry-formats",
+          "difficulty": "hard",
+          "prompt": "Шартты процесте X → Y түрленуінің ΔH мәні +42 кДж, Y → Z түрленуінікі −65 кДж. Екі теңдеу бір мольге жазылған. Қай нәтижелер дұрыс?",
+          "answers": [
+            "X → Z: −23 кДж",
+            "Z → X: −23 кДж",
+            "2X → 2Z: −46 кДж",
+            "X → Z: +107 кДж",
+            "2Z → 2X: +46 кДж",
+            "Z → Y: −65 кДж"
+          ],
+          "correctIndices": [
+            0,
+            2,
+            4
+          ],
+          "scoringRule": "ntc-rule-18-2024",
+          "explanation": "X → Z үшін +42−65 = −23 кДж. Кері бағытта +23 кДж. Екі еселенген теңдеулердің мәндері тиісінше −46 және +46 кДж.",
+          "reviewStatus": "source-verified",
+          "questionType": "multiple-select",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, §5.3 Enthalpy",
+            "url": "https://openstax.org/books/chemistry-2e/pages/5-3-enthalpy"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Гесс заңы және кері реакция",
+          "learningObjective": "Кезеңдік энтальпияларды қосу, таңбасын өзгерту және коэффициентке көбейту.",
+          "officialSection": "Химиялық реакциялардың энергетикасы",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "X → Z үшін +42−65 = −23 кДж. Кері бағытта +23 кДж. Екі еселенген теңдеулердің мәндері тиісінше −46 және +46 кДж."
+          }
+        },
+        {
+          "id": "full-preview-chemistry-formats-match-1",
+          "subjectId": "chemistry",
+          "topicId": "full-preview-chemistry-formats",
+          "difficulty": "easy",
+          "prompt": "Тұрақты қысымдағы процестерді жылу алмасуымен сәйкестендір.",
+          "pairs": [
+            {
+              "leftId": "item-1",
+              "rightId": "option-2",
+              "left": "ΔH = +14 кДж",
+              "right": "Жүйе жылу сіңіреді"
+            },
+            {
+              "leftId": "item-2",
+              "rightId": "option-1",
+              "left": "ΔH = −35 кДж",
+              "right": "Жүйе жылу бөледі"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "option-1",
+              "text": "Жүйе жылу бөледі"
+            },
+            {
+              "id": "option-2",
+              "text": "Жүйе жылу сіңіреді"
+            },
+            {
+              "id": "option-3",
+              "text": "Жылу алмасу нөлге тең"
+            },
+            {
+              "id": "option-4",
+              "text": "Температура міндетті түрде нөлге түседі"
+            }
+          ],
+          "scoringRule": "matching-each-pair",
+          "explanation": "Оң ΔH — жүйенің жылу сіңіруі, ал теріс ΔH — жылу бөлуі.",
+          "reviewStatus": "source-verified",
+          "questionType": "matching",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, §5.3 Enthalpy",
+            "url": "https://openstax.org/books/chemistry-2e/pages/5-3-enthalpy"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Энтальпия таңбасы",
+          "learningObjective": "Эндотермиялық және экзотермиялық өзгерістерді ΔH таңбасынан тану.",
+          "officialSection": "Химиялық реакциялардың энергетикасы",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Оң ΔH — жүйенің жылу сіңіруі, ал теріс ΔH — жылу бөлуі."
+          }
+        },
+        {
+          "id": "full-preview-chemistry-formats-match-2",
+          "subjectId": "chemistry",
+          "topicId": "full-preview-chemistry-formats",
+          "difficulty": "easy",
+          "prompt": "Таза зат бөлшектерінің арасындағы берілгендер ішіндегі тән өзара әсерді таңда.",
+          "pairs": [
+            {
+              "leftId": "item-1",
+              "rightId": "option-1",
+              "left": "Су молекулалары H₂O",
+              "right": "Сутектік байланыс"
+            },
+            {
+              "leftId": "item-2",
+              "rightId": "option-4",
+              "left": "Неонның атомдары Ne",
+              "right": "Лондонның дисперсиялық күштері"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "option-1",
+              "text": "Сутектік байланыс"
+            },
+            {
+              "id": "option-2",
+              "text": "Иондық байланыс"
+            },
+            {
+              "id": "option-3",
+              "text": "Тек диполь–диполь тартылысы"
+            },
+            {
+              "id": "option-4",
+              "text": "Лондонның дисперсиялық күштері"
+            }
+          ],
+          "scoringRule": "matching-each-pair",
+          "explanation": "Су молекулалары арасында сутектік байланыс түзіледі. Полярсыз неон атомдары арасында Лондон дисперсиялық күштері әрекет етеді.",
+          "reviewStatus": "source-verified",
+          "questionType": "matching",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, §10.1 Intermolecular Forces",
+            "url": "https://openstax.org/books/chemistry-2e/pages/10-1-intermolecular-forces"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Айқын молекулааралық әрекеттесу",
+          "learningObjective": "Молекулаға тән сутектік байланысты және дисперсияны ажырату.",
+          "officialSection": "Заттардың бөлшектері",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Су молекулалары арасында сутектік байланыс түзіледі. Полярсыз неон атомдары арасында Лондон дисперсиялық күштері әрекет етеді."
+          }
+        },
+        {
+          "id": "full-preview-chemistry-formats-match-3",
+          "subjectId": "chemistry",
+          "topicId": "full-preview-chemistry-formats",
+          "difficulty": "medium",
+          "prompt": "Молекулаларды орталық атом айналасындағы геометриямен сәйкестендір.",
+          "pairs": [
+            {
+              "leftId": "item-1",
+              "rightId": "option-3",
+              "left": "CH₄",
+              "right": "Тетраэдрлік"
+            },
+            {
+              "leftId": "item-2",
+              "rightId": "option-2",
+              "left": "NH₃",
+              "right": "Үшбұрышты пирамида"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "option-1",
+              "text": "Сызықтық"
+            },
+            {
+              "id": "option-2",
+              "text": "Үшбұрышты пирамида"
+            },
+            {
+              "id": "option-3",
+              "text": "Тетраэдрлік"
+            },
+            {
+              "id": "option-4",
+              "text": "Жазық үшбұрышты"
+            }
+          ],
+          "scoringRule": "matching-each-pair",
+          "explanation": "CH₄ молекуласында төрт байланыс және жалғыз жұп жоқ, пішіні тетраэдрлік. NH₃ молекуласында үш байланыс пен бір жалғыз жұп, пішіні үшбұрышты пирамида.",
+          "reviewStatus": "source-verified",
+          "questionType": "matching",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, §7.6 Molecular Structure and Polarity",
+            "url": "https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Молекуланың пішіні",
+          "learningObjective": "Байланыс саны мен жалғыз жұптан молекула пішінін тану.",
+          "officialSection": "Заттардың бөлшектері",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "CH₄ молекуласында төрт байланыс және жалғыз жұп жоқ, пішіні тетраэдрлік. NH₃ молекуласында үш байланыс пен бір жалғыз жұп, пішіні үшбұрышты пирамида."
+          }
+        },
+        {
+          "id": "full-preview-chemistry-formats-match-4",
+          "subjectId": "chemistry",
+          "topicId": "full-preview-chemistry-formats",
+          "difficulty": "medium",
+          "prompt": "Ортадағы атомдардың бейтарап радиусы қалай өзгеретінін таңда.",
+          "pairs": [
+            {
+              "leftId": "item-1",
+              "rightId": "option-3",
+              "left": "Na → Mg → Al, бір период бойымен",
+              "right": "Радиус біртіндеп кішірейеді"
+            },
+            {
+              "leftId": "item-2",
+              "rightId": "option-2",
+              "left": "F → Cl → Br, бір топ бойымен",
+              "right": "Радиус біртіндеп ұлғаяды"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "option-1",
+              "text": "Радиус өзгермейді"
+            },
+            {
+              "id": "option-2",
+              "text": "Радиус біртіндеп ұлғаяды"
+            },
+            {
+              "id": "option-3",
+              "text": "Радиус біртіндеп кішірейеді"
+            },
+            {
+              "id": "option-4",
+              "text": "Радиус алдымен өсіп, кейін кемиді"
+            }
+          ],
+          "scoringRule": "matching-each-pair",
+          "explanation": "Период бойымен тиімді ядро зарядының артуы радиусты кішірейтеді. Топ бойымен жаңа электрондық қабаттар қосылып, радиус ұлғаяды.",
+          "reviewStatus": "source-verified",
+          "questionType": "matching",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, §6.5 Periodic Variations in Element Properties",
+            "url": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Периодта және топта өзгеру",
+          "learningObjective": "Атом радиусының негізгі бағыттар бойынша өзгерісін салыстыру.",
+          "officialSection": "Заттардың бөлшектері",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Период бойымен тиімді ядро зарядының артуы радиусты кішірейтеді. Топ бойымен жаңа электрондық қабаттар қосылып, радиус ұлғаяды."
+          }
+        },
+        {
+          "id": "full-preview-chemistry-formats-match-5",
+          "subjectId": "chemistry",
+          "topicId": "full-preview-chemistry-formats",
+          "difficulty": "hard",
+          "prompt": "Әр үлгіні таза сумен 200 мл соңғы көлемге дейін сұйылтты. Соңғы концентрацияларын сәйкестендір.",
+          "pairs": [
+            {
+              "leftId": "item-1",
+              "rightId": "option-1",
+              "left": "40 мл 0,75 моль/л ерітінді",
+              "right": "0,15 моль/л"
+            },
+            {
+              "leftId": "item-2",
+              "rightId": "option-2",
+              "left": "125 мл 0,32 моль/л ерітінді",
+              "right": "0,20 моль/л"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "option-1",
+              "text": "0,15 моль/л"
+            },
+            {
+              "id": "option-2",
+              "text": "0,20 моль/л"
+            },
+            {
+              "id": "option-3",
+              "text": "0,24 моль/л"
+            },
+            {
+              "id": "option-4",
+              "text": "0,60 моль/л"
+            }
+          ],
+          "scoringRule": "matching-each-pair",
+          "explanation": "Бірінші еріген зат 0,75×0,040 = 0,030 моль, екінші 0,32×0,125 = 0,040 моль. Әрқайсын 0,200 л-ге бөлгенде 0,15 және 0,20 моль/л шығады.",
+          "reviewStatus": "source-verified",
+          "questionType": "matching",
+          "language": "kk",
+          "maxPoints": 2,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, §3.3 Molarity",
+            "url": "https://openstax.org/books/chemistry-2e/pages/3-3-molarity"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Сұйылту коэффициенті",
+          "learningObjective": "Араластыру кезіндегі зат мөлшерінің сақталуын пайдалану.",
+          "officialSection": "Есептер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бірінші еріген зат 0,75×0,040 = 0,030 моль, екінші 0,32×0,125 = 0,040 моль. Әрқайсын 0,200 л-ге бөлгенде 0,15 және 0,20 моль/л шығады."
+          }
+        },
+        {
+          "id": "full-preview-chemistry-formats-context-1",
+          "subjectId": "chemistry",
+          "topicId": "full-preview-chemistry-formats",
+          "difficulty": "easy",
+          "prompt": "Бастапқы P₁ қысымын есептегенде теңдеуге қандай T₁ мәні қойылады?",
+          "answers": [
+            "27 К",
+            "573 К",
+            "300 К",
+            "0,30 К"
+          ],
+          "correctIndex": 2,
+          "contextId": "full-preview-chemistry-formats-case",
+          "context": "Идеал газ моделін оқитын топ ойша мына күйді зерттейді: көлемі 12,0 л ыдыста 0,50 моль таза аргон бар, бастапқы температурасы 300 К. Газ тұрақтысын R = 8,31 кПа·л/(моль·К) деп ал. Бастапқы күйдегі қысым, температура және көлем тиісінше P₁, T₁, V₁ деп белгіленген. Әр өзгерісті бастапқы күйден бөлек қарастыр.",
+          "explanation": "PV = nRT теңдеуінде абсолют температура кельвинмен алынады. Мәтінде T₁ = 300 К деп берілген.",
+          "reviewStatus": "source-verified",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, §9.2 Relating Pressure, Volume, Amount, and Temperature",
+            "url": "https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Шамалар мен өлшем бірліктері",
+          "learningObjective": "Идеал газ теңдеуінде абсолют температураның белгіленуін қолдану.",
+          "officialSection": "Есептер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "PV = nRT теңдеуінде абсолют температура кельвинмен алынады. Мәтінде T₁ = 300 К деп берілген."
+          }
+        },
+        {
+          "id": "full-preview-chemistry-formats-context-2",
+          "subjectId": "chemistry",
+          "topicId": "full-preview-chemistry-formats",
+          "difficulty": "easy",
+          "prompt": "Көлем 24,0 л-ге ұлғайып, температура мен аргон мөлшері сақталса, қысым не болады?",
+          "answers": [
+            "P₁/2",
+            "2P₁",
+            "4P₁",
+            "P₁"
+          ],
+          "correctIndex": 0,
+          "contextId": "full-preview-chemistry-formats-case",
+          "context": "Идеал газ моделін оқитын топ ойша мына күйді зерттейді: көлемі 12,0 л ыдыста 0,50 моль таза аргон бар, бастапқы температурасы 300 К. Газ тұрақтысын R = 8,31 кПа·л/(моль·К) деп ал. Бастапқы күйдегі қысым, температура және көлем тиісінше P₁, T₁, V₁ деп белгіленген. Әр өзгерісті бастапқы күйден бөлек қарастыр.",
+          "explanation": "Тұрақты n және T кезінде PV тұрақты. Көлем екі есе артса, қысым екі есе азаяды.",
+          "reviewStatus": "source-verified",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, §9.2 Relating Pressure, Volume, Amount, and Temperature",
+            "url": "https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Изотермалық өзгеріс",
+          "learningObjective": "Зат мөлшері мен температура тұрақты кезде қысымның көлемге тәуелділігін табу.",
+          "officialSection": "Есептер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тұрақты n және T кезінде PV тұрақты. Көлем екі есе артса, қысым екі есе азаяды."
+          }
+        },
+        {
+          "id": "full-preview-chemistry-formats-context-3",
+          "subjectId": "chemistry",
+          "topicId": "full-preview-chemistry-formats",
+          "difficulty": "medium",
+          "prompt": "Аргонның бастапқы қысымы қанша? Нәтижені бүтін кПа-ға дейін дөңгелекте.",
+          "answers": [
+            "52 кПа",
+            "69 кПа",
+            "208 кПа",
+            "104 кПа"
+          ],
+          "correctIndex": 3,
+          "contextId": "full-preview-chemistry-formats-case",
+          "context": "Идеал газ моделін оқитын топ ойша мына күйді зерттейді: көлемі 12,0 л ыдыста 0,50 моль таза аргон бар, бастапқы температурасы 300 К. Газ тұрақтысын R = 8,31 кПа·л/(моль·К) деп ал. Бастапқы күйдегі қысым, температура және көлем тиісінше P₁, T₁, V₁ деп белгіленген. Әр өзгерісті бастапқы күйден бөлек қарастыр.",
+          "explanation": "P₁ = 0,50×8,31×300/12,0 = 103,875 кПа, жуықтап 104 кПа.",
+          "reviewStatus": "source-verified",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, §9.2 Relating Pressure, Volume, Amount, and Temperature",
+            "url": "https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Бастапқы қысымды есептеу",
+          "learningObjective": "Идеал газ теңдеуінен қысымды кПа-мен есептеу.",
+          "officialSection": "Есептер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "P₁ = 0,50×8,31×300/12,0 = 103,875 кПа, жуықтап 104 кПа."
+          }
+        },
+        {
+          "id": "full-preview-chemistry-formats-context-4",
+          "subjectId": "chemistry",
+          "topicId": "full-preview-chemistry-formats",
+          "difficulty": "medium",
+          "prompt": "Көлем мен зат мөлшері тұрақты болса, температура 360 К-ге жеткендегі қысым қандай?",
+          "answers": [
+            "(5/6)P₁",
+            "1,20P₁",
+            "1,50P₁",
+            "2P₁"
+          ],
+          "correctIndex": 1,
+          "contextId": "full-preview-chemistry-formats-case",
+          "context": "Идеал газ моделін оқитын топ ойша мына күйді зерттейді: көлемі 12,0 л ыдыста 0,50 моль таза аргон бар, бастапқы температурасы 300 К. Газ тұрақтысын R = 8,31 кПа·л/(моль·К) деп ал. Бастапқы күйдегі қысым, температура және көлем тиісінше P₁, T₁, V₁ деп белгіленген. Әр өзгерісті бастапқы күйден бөлек қарастыр.",
+          "explanation": "Тұрақты n мен V кезінде P/T тұрақты. 360/300 = 1,20, сондықтан жаңа қысым 1,20P₁.",
+          "reviewStatus": "source-verified",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, §9.2 Relating Pressure, Volume, Amount, and Temperature",
+            "url": "https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Тұрақты көлемдегі температура мен қысым",
+          "learningObjective": "Абсолют температура өзгергенде қысымның еселік өзгерісін есептеу.",
+          "officialSection": "Есептер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тұрақты n мен V кезінде P/T тұрақты. 360/300 = 1,20, сондықтан жаңа қысым 1,20P₁."
+          }
+        },
+        {
+          "id": "full-preview-chemistry-formats-context-5",
+          "subjectId": "chemistry",
+          "topicId": "full-preview-chemistry-formats",
+          "difficulty": "hard",
+          "prompt": "Жаңа күйде аргонның мөлшері 0,75 моль, температурасы 240 К, сыйымдылығы 18,0 л ыдыста. P₂/P₁ қатынасы қанша?",
+          "answers": [
+            "0,80",
+            "1,00",
+            "1,20",
+            "1,50"
+          ],
+          "correctIndex": 0,
+          "contextId": "full-preview-chemistry-formats-case",
+          "context": "Идеал газ моделін оқитын топ ойша мына күйді зерттейді: көлемі 12,0 л ыдыста 0,50 моль таза аргон бар, бастапқы температурасы 300 К. Газ тұрақтысын R = 8,31 кПа·л/(моль·К) деп ал. Бастапқы күйдегі қысым, температура және көлем тиісінше P₁, T₁, V₁ деп белгіленген. Әр өзгерісті бастапқы күйден бөлек қарастыр.",
+          "explanation": "P₂/P₁ = (0,75/0,50)·(240/300)·(12,0/18,0) = 1,5×0,8×(2/3) = 0,80.",
+          "reviewStatus": "source-verified",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "maxPoints": 1,
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, §9.2 Relating Pressure, Volume, Amount, and Temperature",
+            "url": "https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "CC BY 4.0",
+          "subtopic": "Бірнеше айнымалының бір уақытта өзгеруі",
+          "learningObjective": "Зат мөлшері, көлем және температура өзгерістерінің қысымға біріккен әсерін есептеу.",
+          "officialSection": "Есептер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "P₂/P₁ = (0,75/0,50)·(240/300)·(12,0/18,0) = 1,5×0,8×(2/3) = 0,80."
+          }
+        }
+      ]
     }
   ]
 }

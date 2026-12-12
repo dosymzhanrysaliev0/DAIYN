@@ -33,28 +33,13 @@ export function prepareTestQuestions(subjects, subjectDataList, perSubject, rand
     if (bank.length < perSubject) {
       throw new RangeError(`${subject.name} пәнінде ${perSubject} сұрақ керек, базаға ${bank.length} ғана қосылған.`);
     }
-    for (const question of shuffle(bank, random).slice(0, perSubject)) {
-      if (question.questionType === "single-choice" || question.questionType === "context-single-choice") {
-        const answerOrder = shuffle(question.answers.map((text, originalIndex) => ({ text, originalIndex })), random);
-        picked.push({
-          ...question,
-          answers: answerOrder.map((answer) => answer.text),
-          correctIndex: answerOrder.findIndex((answer) => answer.originalIndex === question.correctIndex),
-        });
-      } else {
-        const copy = structuredClone(question);
-        if (copy.questionType === "matching") {
-          copy.matchOptions = shuffle(copy.pairs.map((pair) => ({ id: pair.rightId, text: pair.right })), random);
-        }
-        picked.push(copy);
-      }
-    }
+    picked.push(...shuffle(bank, random).slice(0, perSubject).map((question) => shuffleAnswers(question, random)));
   }
   return shuffle(picked, random);
 }
 
 export function gradeQuestion(question, response) {
-  if (response === undefined || response === null || (Array.isArray(response) && response.length === 0)) {
+  if (response === undefined || response === null || (typeof response === "object" && Object.keys(response).length === 0)) {
     return { status: "unanswered", points: 0, maxPoints: question.maxPoints ?? 1 };
   }
   const maxPoints = question.maxPoints ?? 1;
@@ -85,7 +70,7 @@ export function gradeQuestion(question, response) {
     const pairs = question.pairs || [];
     const matches = response && typeof response === "object" ? response : {};
     const matched = pairs.filter((pair) => matches[pair.leftId] === pair.rightId).length;
-    const points = pairs.length ? Math.round((matched / pairs.length) * maxPoints) : 0;
+    const points = Math.min(matched, maxPoints);
     return { status: points === maxPoints ? "correct" : points > 0 ? "partial" : "incorrect", points, maxPoints };
   }
   throw new TypeError(`Unsupported question type: ${question.questionType}`);
@@ -105,15 +90,6 @@ function allocateDifficultyTypeCells(candidates, difficultyCounts, typeCounts) {
   const activeTypes = Object.keys(typeCounts || {}).filter((type) => typeCounts[type] > 0);
   const total = activeLevels.reduce((sum, level) => sum + difficultyCounts[level], 0);
   if (!total) return { cells: {}, total: 0 };
-  if (!activeTypes.length) {
-    const cells = {};
-    for (const level of activeLevels) {
-      const count = candidates.filter((question) => question.difficulty === level).length;
-      if (count < difficultyCounts[level]) return null;
-      cells[level] = { __any: difficultyCounts[level] };
-    }
-    return { cells, total };
-  }
   if (activeTypes.reduce((sum, type) => sum + typeCounts[type], 0) !== total) return null;
 
   const source = 0;
@@ -202,11 +178,11 @@ function contextSets(candidates, questionType, size, random) {
     if (!grouped.has(question.contextId)) grouped.set(question.contextId, []);
     grouped.get(question.contextId).push(question);
   }
-  return shuffle([...grouped.values()].filter((group) => group.length === size && group.every((question) => question.context === group[0].context)), random)
-    .map((group) => shuffle(group, random));
+  return shuffle([...grouped.values()].filter((group) => group.length === size && group.every((question) => question.context === group[0].context)), random);
 }
 
 function chooseContextGroups(candidates, plan, difficultyCounts, typeCounts, random) {
+  const standalone = candidates.filter((question) => question.questionType !== "context-single-choice");
   const groups = (plan.contextGroups || []).map((item) => ({
     ...item,
     options: contextSets(candidates, item.questionType, item.size, random),
@@ -215,9 +191,8 @@ function chooseContextGroups(candidates, plan, difficultyCounts, typeCounts, ran
 
   function search(index, chosen, usedIds, remainingDifficulties, remainingTypes) {
     if (index === groups.length) {
-      const left = candidates.filter((question) => !usedIds.has(question.id));
-      const allocation = allocateDifficultyTypeCells(left, remainingDifficulties, remainingTypes);
-      return allocation ? { chosen, usedIds, allocation, remainingDifficulties, remainingTypes } : null;
+      const allocation = allocateDifficultyTypeCells(standalone, remainingDifficulties, remainingTypes);
+      return allocation ? { chosen, allocation, standalone } : null;
     }
     const groupPlan = groups[index];
     function pickSets(start, sets) {
@@ -235,7 +210,7 @@ function chooseContextGroups(candidates, plan, difficultyCounts, typeCounts, ran
           if (nextIds.has(question.id)) return null;
           nextIds.add(question.id);
         }
-        return search(index + 1, [...chosen, ...selected], nextIds, nextDifficulties, nextTypes);
+        return search(index + 1, [...chosen, ...sets], nextIds, nextDifficulties, nextTypes);
       }
       for (let optionIndex = start; optionIndex <= groupPlan.options.length - (groupPlan.sets - sets.length); optionIndex += 1) {
         const option = groupPlan.options[optionIndex];
@@ -250,7 +225,7 @@ function chooseContextGroups(candidates, plan, difficultyCounts, typeCounts, ran
   return search(0, [], new Set(), difficultyCounts, typeCounts || {});
 }
 
-function withSubjectDetails(subject, bank, random) {
+function withSubjectDetails(subject, bank) {
   const topicNames = new Map(bank.topics.map((topic) => [topic.id, topic.title]));
   return (bank.topics || []).flatMap((topic) => topic.questions.map((question) => ({
     ...question,
@@ -260,39 +235,64 @@ function withSubjectDetails(subject, bank, random) {
   })));
 }
 
-function shuffleAnswers(question, random) {
-  if (question.questionType !== "single-choice" && question.questionType !== "context-single-choice") return question;
-  const order = shuffle(question.answers.map((text, originalIndex) => ({ text, originalIndex })), random);
-  return { ...question, answers: order.map((answer) => answer.text), correctIndex: order.findIndex((answer) => answer.originalIndex === question.correctIndex) };
+export function getMatchingOptions(question) {
+  return question.matchOptions?.length ? question.matchOptions : [...new Map(question.pairs.map((pair) => [pair.rightId, { id: pair.rightId, text: pair.right }])).values()];
 }
 
-export function prepareSubjectQuestions(subject, bank, plan, random = Math.random) {
+function shuffleAnswers(question, random) {
+  if (question.questionType === "matching") {
+    return { ...question, matchOptions: shuffle(getMatchingOptions(question), random) };
+  }
+  const order = shuffle(question.answers.map((text, originalIndex) => ({ text, originalIndex })), random);
+  const answers = order.map((answer) => answer.text);
+  if (question.questionType === "multiple-select") {
+    const correctIndices = order.flatMap((answer, index) => question.correctIndices.includes(answer.originalIndex) ? [index] : []);
+    return { ...question, answers, correctIndices };
+  }
+  return { ...question, answers, correctIndex: order.findIndex((answer) => answer.originalIndex === question.correctIndex) };
+}
+
+export function prepareSubjectQuestions(subject, bank, plan, random = Math.random, { includeSourceVerified = false, answerOptionCounts = {} } = {}) {
   const count = plan.questionCount;
   const difficultyCounts = plan.difficulty || difficultyQuotas(count);
   const typeCounts = plan.questionTypes || {};
   if (Object.values(difficultyCounts).reduce((sum, value) => sum + value, 0) !== count) throw new RangeError("Difficulty quotas do not match question count.");
   if (Object.values(typeCounts).reduce((sum, value) => sum + value, 0) !== count) throw new RangeError("Question type quotas do not match question count.");
-  const all = withSubjectDetails(subject, bank, random);
-  const candidates = all.filter((question) => question.reviewStatus === "approved");
+  const eligible = eligiblePracticeStatuses(includeSourceVerified);
+  const all = withSubjectDetails(subject, bank);
+  const candidates = all.filter((question) => {
+    if (!eligible.has(question.reviewStatus)) return false;
+    const requiredOptions = answerOptionCounts[question.questionType];
+    if (requiredOptions === undefined) return true;
+    const options = question.questionType === "matching" ? getMatchingOptions(question) : question.answers;
+    return options?.length === requiredOptions;
+  });
   const grouped = chooseContextGroups(candidates, plan, difficultyCounts, typeCounts, random);
   if (!grouped) {
-    const available = candidates.length;
-    throw new RangeError(`${subject.name}: ${count} мақұлданған сұрақ керек; қазір ${available} бар немесе пән/қиындық/контекст үлгісі толық емес.`);
+    const status = includeSourceVerified ? "дереккөзі тексерілген немесе мақұлданған" : "мақұлданған";
+    throw new RangeError(`${subject.name}: ${count} ${status} сұрақ керек. Қордағы ${candidates.length} сұрақ тапсырма түрі, қиындық және мәнмәтін талаптарын бірге толтырмайды.`);
   }
-  const selected = [...grouped.chosen];
+  const standalone = [];
   for (const [difficulty, typeCells] of Object.entries(grouped.allocation.cells)) {
     for (const [questionType, amount] of Object.entries(typeCells)) {
-      const pool = candidates.filter((question) => !grouped.usedIds.has(question.id)
-        && question.difficulty === difficulty
-        && (questionType === "__any" || question.questionType === questionType));
-      selected.push(...balancedTopicSelection(pool, amount, random));
-      if (questionType !== "__any") for (const question of selected.slice(-amount)) grouped.usedIds.add(question.id);
+      const pool = grouped.standalone.filter((question) => question.difficulty === difficulty && question.questionType === questionType);
+      standalone.push(...balancedTopicSelection(pool, amount, random));
     }
   }
-  if (selected.length !== count || new Set(selected.map((question) => question.id)).size !== count) throw new RangeError(`${subject.name}: жоспарға сай бірегей сұрақ таңдалмады.`);
-  const questions = shuffle(selected, random).map((question) => shuffleAnswers(question, random));
+  const questions = shuffle([...grouped.chosen, ...standalone.map((question) => [question])], random).flat().map((question) => shuffleAnswers(question, random));
+  if (questions.length !== count || new Set(questions.map((question) => question.id)).size !== count) throw new RangeError(`${subject.name}: жоспарға сай бірегей сұрақ таңдалмады.`);
   if (Number.isInteger(plan.maxPoints) && questions.reduce((sum, question) => sum + question.maxPoints, 0) !== plan.maxPoints) throw new RangeError(`${subject.name}: таңдалған сұрақтардың ең жоғары ұпайы күтілген ${plan.maxPoints} ұпайға сәйкес емес.`);
   return questions;
+}
+
+export function fullExamSubjectReadiness(subject, bank, plan, options) {
+  try {
+    prepareSubjectQuestions(subject, bank, plan, () => 0.5, options);
+    return { ready: true };
+  } catch (error) {
+    if (!(error instanceof RangeError)) throw error;
+    return { ready: false, reason: error.message };
+  }
 }
 
 export const MAX_PRACTICE_VARIANT = 10;
@@ -359,6 +359,10 @@ export function resolvePracticeMode(manifest) {
   return "public";
 }
 
+export function isPrivateExamPreview(manifest) {
+  return manifest?.buildMode === "private-preview" && manifest.privatePreview === true;
+}
+
 const APPROVED_PRACTICE_STATUSES = new Set(["approved"]);
 const LOCAL_PRACTICE_STATUSES = new Set(["approved", "source-verified"]);
 
@@ -407,7 +411,7 @@ export function preparePracticeQuestions(subject, bank, questionCount, random = 
       throw new RangeError(`${subject.name}: бұл нұсқада ${amount} ${level} деңгейіндегі сұрақ болуы керек.`);
     }
   }
-  const candidates = withSubjectDetails(subject, { ...bank, topics }, random);
+  const candidates = withSubjectDetails(subject, { ...bank, topics });
   const selected = Number.isInteger(options.variant)
     ? candidates
     : Object.entries(required).flatMap(([level, amount]) =>
@@ -415,12 +419,7 @@ export function preparePracticeQuestions(subject, bank, questionCount, random = 
   if (selected.length !== 20 || !isValidPracticeSelection(subject, bank, selected, options)) {
     throw new RangeError(`${subject.name}: тестке 20 бірегей, талапқа сай сұрақ таңдалмады.`);
   }
-  return shuffle(selected, random).map((question) => {
-    if (question.questionType === "single-choice" || question.questionType === "context-single-choice") return shuffleAnswers(question, random);
-    const copy = structuredClone(question);
-    if (copy.questionType === "matching") copy.matchOptions = shuffle(copy.pairs.map((pair) => ({ id: pair.rightId, text: pair.right })), random);
-    return copy;
-  });
+  return shuffle(selected, random).map((question) => shuffleAnswers(question, random));
 }
 
 export function isValidPracticeSelection(subject, bank, questions, options = {}) {
@@ -450,6 +449,8 @@ export function validateExamConfiguration(examConfig, subjects) {
   if (examConfig?.totalQuestions !== 120) errors.push("ҰБТ толық үлгісі 120 тапсырма болуы керек.");
   if (examConfig?.maxPoints !== 140) errors.push("ҰБТ толық үлгісі 140 балл болуы керек.");
   if (examConfig?.durationSeconds !== 14_400) errors.push("ҰБТ толық үлгісінің уақыты 240 минут болуы керек.");
+  const optionCounts = examConfig?.answerOptionCounts;
+  if (optionCounts?.["single-choice"] !== 4 || optionCounts?.["context-single-choice"] !== 4 || optionCounts?.matching !== 4 || optionCounts?.["multiple-select"] !== 6) errors.push("ҰБТ тапсырмаларының жауап нұсқалары ресми пішімге сәйкес емес.");
 
   const mandatoryIds = examConfig?.mandatorySubjectIds;
   if (!Array.isArray(mandatoryIds) || mandatoryIds.length !== 3 || new Set(mandatoryIds).size !== 3
@@ -507,10 +508,8 @@ export function validateExamConfiguration(examConfig, subjects) {
       }
       groupedTypes.set(group.questionType, (groupedTypes.get(group.questionType) || 0) + group.size * group.sets);
     }
-    for (const [type, count] of groupedTypes) {
-      if (count !== (plan.questionTypes[type] || 0)) {
-        errors.push(`${subjectId}: ${type} контекст топтары квотаға сәйкес емес.`);
-      }
+    if ((groupedTypes.get("context-single-choice") || 0) !== (plan.questionTypes?.["context-single-choice"] || 0)) {
+      errors.push(`${subjectId}: контекст топтары квотаға сәйкес емес.`);
     }
   };
 
@@ -527,7 +526,7 @@ export function validateExamConfiguration(examConfig, subjects) {
   return errors;
 }
 
-export function prepareFullExamQuestions(subjects, banksBySubject, examConfig, profileSubjectIds, random = Math.random) {
+export function prepareFullExamQuestions(subjects, banksBySubject, examConfig, profileSubjectIds, random = Math.random, options = {}) {
   if (!Array.isArray(profileSubjectIds) || profileSubjectIds.length !== 2) throw new RangeError("ҰБТ үлгісіне екі бейіндік пән қажет.");
   const unknownCombo = !Array.isArray(examConfig?.profileCombos)
     || !examConfig.profileCombos.some((pair) => pair[0] === profileSubjectIds[0] && pair[1] === profileSubjectIds[1]);
@@ -540,12 +539,11 @@ export function prepareFullExamQuestions(subjects, banksBySubject, examConfig, p
     const bank = banksBySubject[id];
     const plan = examConfig.subjectBlueprints?.[id] || examConfig.profileSubject;
     if (!subject || !bank || !plan) throw new RangeError(`Толық тест жоспары табылмады: ${id}.`);
-    questions.push(...prepareSubjectQuestions(subject, bank, plan, random));
+    questions.push(...prepareSubjectQuestions(subject, bank, plan, random, { ...options, answerOptionCounts: examConfig.answerOptionCounts }));
   }
-  const shuffled = shuffle(questions, random);
-  const maxPoints = shuffled.reduce((sum, question) => sum + question.maxPoints, 0);
-  if (shuffled.length !== examConfig.totalQuestions || maxPoints !== examConfig.maxPoints) throw new RangeError("ҰБТ үлгісіндегі тесттің сұрақ/ұпай саны жоспарға сәйкес емес.");
-  return shuffled;
+  const maxPoints = questions.reduce((sum, question) => sum + question.maxPoints, 0);
+  if (questions.length !== examConfig.totalQuestions || maxPoints !== examConfig.maxPoints || new Set(questions.map((question) => question.id)).size !== questions.length) throw new RangeError("ҰБТ үлгісіндегі тесттің сұрақ/ұпай саны немесе сұрақтарының бірегейлігі жоспарға сәйкес емес.");
+  return questions;
 }
 
 export function scoreTest(questions, responses) {
@@ -664,23 +662,32 @@ export function validateQuestion(question, subjectId, topicIds) {
   if (question.questionType === "context-single-choice" && (typeof question.context !== "string" || !question.context.trim() || typeof question.contextId !== "string" || !question.contextId)) errors.push(`${question.id}: мәнмәтіндік тапсырмаға context пен contextId қажет`);
   if (!Number.isInteger(question.version) || question.version < 1) errors.push(`${question.id}: version жарамсыз`);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(question.updatedAt)) errors.push(`${question.id}: updatedAt YYYY-MM-DD болуы керек`);
-  if (question.questionType === "single-choice" || question.questionType === "context-single-choice") {
+  if (["single-choice", "context-single-choice", "multiple-select"].includes(question.questionType)) {
     if (!Array.isArray(question.answers) || question.answers.length < 2 || question.answers.length > 12 || question.answers.some((answer) => typeof answer !== "string" || !answer.trim() || answer.length > 1000)) errors.push(`${question.id}: 2–12 жарамды жауап нұсқасы керек`);
     if (Array.isArray(question.answers)) {
       const normalized = question.answers.filter((answer) => typeof answer === "string").map((answer) => answer.normalize("NFKC").trim().toLocaleLowerCase());
       if (new Set(normalized).size !== normalized.length) errors.push(`${question.id}: қайталанатын жауап нұсқаларын алып таста`);
     }
-    if (!Number.isInteger(question.correctIndex) || question.correctIndex < 0 || question.correctIndex >= (question.answers || []).length) errors.push(`${question.id}: дұрыс жауап индексі қате`);
+    if (question.questionType !== "multiple-select" && (!Number.isInteger(question.correctIndex) || question.correctIndex < 0 || question.correctIndex >= (question.answers || []).length)) errors.push(`${question.id}: дұрыс жауап индексі қате`);
   }
   if (question.questionType === "multiple-select" && (!Array.isArray(question.correctIndices) || question.correctIndices.length < 1 || question.correctIndices.length > 3 || new Set(question.correctIndices).size !== question.correctIndices.length)) errors.push(`${question.id}: correctIndices бір, екі не үш қайталанбайтын индекс болуы керек`);
   if (question.questionType === "matching" && (!Array.isArray(question.pairs) || question.pairs.length !== 2)) errors.push(`${question.id}: сәйкестік тапсырмасында дәл екі жұп болуы керек`);
   if (question.questionType === "multiple-select" && (!Array.isArray(question.answers) || !Array.isArray(question.correctIndices) || question.correctIndices.some((index) => !Number.isInteger(index) || index < 0 || index >= (question.answers || []).length))) errors.push(`${question.id}: дұрыс жауап индекстері қате`);
-  if (question.questionType === "multiple-select" && Array.isArray(question.answers)) {
-    const normalized = question.answers.filter((answer) => typeof answer === "string").map((answer) => answer.normalize("NFKC").trim().toLocaleLowerCase());
-    if (new Set(normalized).size !== normalized.length) errors.push(`${question.id}: қайталанатын жауап нұсқаларын алып таста`);
+  if (question.questionType === "matching" && Array.isArray(question.pairs)) {
+    const validId = (value) => typeof value === "string" && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(value) && value.length <= 120;
+    const validText = (value) => typeof value === "string" && value.trim() && value.length <= 1000;
+    if (question.pairs.some((pair) => !validId(pair?.leftId) || !validId(pair?.rightId) || !validText(pair?.left) || !validText(pair?.right))) errors.push(`${question.id}: сәйкестік жұбы толық емес`);
+    if (new Set(question.pairs.map((pair) => pair?.leftId)).size !== question.pairs.length) errors.push(`${question.id}: сәйкестіктің сол жақ ID-лері қайталанбайтын болуы керек`);
+    if (question.matchOptions !== undefined) {
+      const options = question.matchOptions;
+      if (!Array.isArray(options) || options.length !== 4 || options.some((option) => !validId(option?.id) || !validText(option?.text))) errors.push(`${question.id}: сәйкестіктің оң жағында төрт жарамды нұсқа қажет`);
+      else {
+        const optionById = new Map(options.map((option) => [option.id, option.text]));
+        const optionTexts = new Set(options.map((option) => option.text.normalize("NFKC").trim().toLocaleLowerCase()));
+        if (optionById.size !== 4 || optionTexts.size !== 4 || question.pairs.some((pair) => !pair || optionById.get(pair.rightId) !== pair.right)) errors.push(`${question.id}: сәйкестік жауаптары төрт бірегей нұсқамен сәйкес болуы керек`);
+      }
+    } else if (new Set(question.pairs.map((pair) => pair?.rightId)).size !== question.pairs.length) errors.push(`${question.id}: ортақ оң жауап қолданылса, сәйкестіктің нұсқаларын көрсету керек`);
   }
-  if (question.questionType === "matching" && Array.isArray(question.pairs) && question.pairs.some((pair) => !pair || !pair.leftId || !pair.rightId || !pair.left || !pair.right)) errors.push(`${question.id}: сәйкестік жұбы толық емес`);
-  if (question.questionType === "matching" && Array.isArray(question.pairs) && (new Set(question.pairs.map((pair) => pair?.leftId)).size !== question.pairs.length || new Set(question.pairs.map((pair) => pair?.rightId)).size !== question.pairs.length)) errors.push(`${question.id}: сәйкестік ID-лері қайталанбайтын болуы керек`);
   if ((question.questionType === "multiple-select" || question.questionType === "matching") && question.maxPoints !== 2) errors.push(`${question.id}: ҰБТ бейіндік көпжауапты/сәйкестік тапсырмасы 2 ұпай болуы керек`);
   if ((question.questionType === "single-choice" || question.questionType === "context-single-choice") && question.maxPoints !== 1) errors.push(`${question.id}: бір дұрыс жауабы бар тапсырма 1 ұпай болуы керек`);
   if (question.questionType === "multiple-select" && question.scoringRule !== "ntc-rule-18-2024") errors.push(`${question.id}: ҰТО Қағидасының 18-тармағына сай scoringRule қажет`);

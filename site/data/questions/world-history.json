@@ -7627,6 +7627,724 @@
           "officialSection": "ХХ ғасыр – ХХІ ғасырдың басындағы мәдениет пен ғылым"
         }
       ]
+    },
+    {
+      "id": "world-history-full-exam-diplomacy",
+      "title": "Соғыстан кейінгі дипломатия және Ұлттар Лигасы",
+      "questions": [
+        {
+          "id": "world-history-full-exam-diplomacy-01",
+          "subjectId": "world-history",
+          "topicId": "world-history-full-exam-diplomacy",
+          "difficulty": "easy",
+          "questionType": "multiple-select",
+          "language": "kk",
+          "prompt": "1921–1922 жылдардағы Вашингтон конференциясының негізгі мақсаттарын белгіле.",
+          "answers": [
+            "Теңіздегі қарулану жарысын тежеу",
+            "Біріккен Ұлттар Ұйымының Жарғысын қабылдау",
+            "Шығыс Азиядағы шиеленісті азайту",
+            "Дүниежүзілік еркін сауда аймағын құру",
+            "Жерорта теңізінде ортақ валюта енгізу",
+            "Германияның репарациялық төлемін қайта есептеу"
+          ],
+          "correctIndices": [
+            0,
+            2
+          ],
+          "explanation": "Келіссөздер теңіз қаруын шектеуге және Шығыс Азиядағы шиеленісті азайтуға бағытталды.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "ntc-rule-18-2024",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "АҚШ Мемлекеттік департаментінің тарих кеңсесі, The Washington Naval Conference, 1921–1922",
+            "url": "https://history.state.gov/milestones/1921-1936/naval-conference"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Вашингтон конференциясының күн тәртібі",
+          "learningObjective": "Екі бөлек келіссөз мақсатын анықтау.",
+          "officialSection": "Екі дүниежүзілік соғыстар арасындағы әлем",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Келіссөздер теңіз қаруын шектеуге және Шығыс Азиядағы шиеленісті азайтуға бағытталды."
+          }
+        },
+        {
+          "id": "world-history-full-exam-diplomacy-02",
+          "subjectId": "world-history",
+          "topicId": "world-history-full-exam-diplomacy",
+          "difficulty": "medium",
+          "questionType": "multiple-select",
+          "language": "kk",
+          "prompt": "Версаль шартының Германияға қатысты аумақтық ережелерін таңда.",
+          "answers": [
+            "Германия армиясы санының шектелуі",
+            "Данцигтің еркін қала мәртебесін алуы",
+            "Германияға Австрияның қосылуы",
+            "Францияның бүкіл Рейн аймағын бірден қосып алуы",
+            "Германияның теңіз асып жатқан иеліктерінен айырылуы",
+            "Германиядан репарация талап етілмеуі"
+          ],
+          "correctIndices": [
+            1,
+            4
+          ],
+          "explanation": "Германия шетелдегі иеліктерінің бәрінен айырылды, ал Данциг Ұлттар Лигасының қорғауындағы еркін қала болды. Армияға қатысты шектеу әскери сипатта.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "ntc-rule-18-2024",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "АҚШ Мемлекеттік департаментінің тарих кеңсесі, The Paris Peace Conference and the Treaty of Versailles",
+            "url": "https://history.state.gov/milestones/1914-1920/paris-peace"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Версаль шартындағы аумақтық ережелер",
+          "learningObjective": "Шарттағы екі аумақтық тетікті әскери шаралардан ажырату.",
+          "officialSection": "ХХ ғасырдың басындағы әлем. Бірінші дүниежүзілік соғыс: себептері мен салдары",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Германия шетелдегі иеліктерінің бәрінен айырылды, ал Данциг Ұлттар Лигасының қорғауындағы еркін қала болды. Армияға қатысты шектеу әскери сипатта."
+          }
+        },
+        {
+          "id": "world-history-full-exam-diplomacy-03",
+          "subjectId": "world-history",
+          "topicId": "world-history-full-exam-diplomacy",
+          "difficulty": "hard",
+          "questionType": "multiple-select",
+          "language": "kk",
+          "prompt": "Ұлттар Лигасы пактінің 12-бабы қатынастың үзілуіне әкелуі мүмкін дауды шешу үшін қандай жолдарды қарастырды?",
+          "answers": [
+            "Құпия жұмылдыру жариялау",
+            "Төрелікке беру",
+            "Жеңген жаққа аумақты міндетті түрде беру",
+            "Сот қарауына беру",
+            "Екі елдің барлық саудасын тоқтату",
+            "Кеңестің қарауына беру"
+          ],
+          "correctIndices": [
+            1,
+            3,
+            5
+          ],
+          "explanation": "12-бапта дауды төрелікке, сот қарауына не Кеңестің қарауына беру көрсетілді. Қалған тәсілдер бұл бапта дауды беретін жол ретінде аталмаған.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "ntc-rule-18-2024",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "БҰҰ-ның Женева кеңсесі, Ұлттар Лигасының пакті",
+            "url": "https://www.ungeneva.org/en/about/league-of-nations/covenant"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Ұлттар Лигасы пактіндегі даулар",
+          "learningObjective": "Пактінің 12-бабындағы дауды шешу жолдарын мәтіннің құрылымына қарай ажырату.",
+          "officialSection": "Екі дүниежүзілік соғыстар арасындағы әлем",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "12-бапта дауды төрелікке, сот қарауына не Кеңестің қарауына беру көрсетілді. Қалған тәсілдер бұл бапта дауды беретін жол ретінде аталмаған."
+          }
+        },
+        {
+          "id": "world-history-full-exam-diplomacy-04",
+          "subjectId": "world-history",
+          "topicId": "world-history-full-exam-diplomacy",
+          "difficulty": "medium",
+          "questionType": "multiple-select",
+          "language": "kk",
+          "prompt": "Ұлттар Лигасының Бас хатшысы қызметін атқарған тұлғаларды белгіле.",
+          "answers": [
+            "Шон Лестер",
+            "Вудро Вильсон",
+            "Аристид Бриан",
+            "Эрик Драммонд",
+            "Жозеф Авеноль",
+            "Корделл Халл"
+          ],
+          "correctIndices": [
+            0,
+            3,
+            4
+          ],
+          "explanation": "Эрик Драммонд, Жозеф Авеноль және Шон Лестер Ұлттар Лигасының Бас хатшылары болды.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "ntc-rule-18-2024",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "БҰҰ-ның Женева кеңсесі, Main Organs of the League of Nations",
+            "url": "https://www.ungeneva.org/en/about/league-of-nations/organs"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Бас хатшылар",
+          "learningObjective": "Тұлғаларды халықаралық ұйымдағы атқарған қызметіне қарай топтастыру.",
+          "officialSection": "Екі дүниежүзілік соғыстар арасындағы әлем",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Эрик Драммонд, Жозеф Авеноль және Шон Лестер Ұлттар Лигасының Бас хатшылары болды."
+          }
+        },
+        {
+          "id": "world-history-full-exam-diplomacy-05",
+          "subjectId": "world-history",
+          "topicId": "world-history-full-exam-diplomacy",
+          "difficulty": "easy",
+          "questionType": "multiple-select",
+          "language": "kk",
+          "prompt": "Ұлттар Лигасынан БҰҰ-ға өту кезінде жүзеге асқан өзгерістерді белгіле.",
+          "answers": [
+            "БҰҰ-ның 1946 жылы таратылуы",
+            "Женевадағы Ұлттар сарайының БҰҰ-ға берілуі",
+            "БҰҰ-ның барлық мекемесінің бірден Женеваға көшуі",
+            "Ұлттар Лигасының 1946 жылы таратылуы",
+            "Екі ұйымның бір мезетте 1920 жылы құрылуы",
+            "Лиганың Ұлттар сарайын сату арқылы өз қызметін жалғастыруы"
+          ],
+          "correctIndices": [
+            1,
+            3
+          ],
+          "explanation": "Ұлттар Лигасы 1946 жылы таратылды. Женевадағы Ұлттар сарайы БҰҰ-ға берілген мүлікке кірді.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "ntc-rule-18-2024",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "БҰҰ-ның Женева кеңсесі, Transition to the United Nations",
+            "url": "https://www.ungeneva.org/en/about/league-of-nations/transition"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Ұлттар Лигасынан БҰҰ-ға өту",
+          "learningObjective": "Ұйымның таратылуы мен материалдық мұрасының берілуін ажырату.",
+          "officialSection": "ХХ ғасырдың екінші жартысындағы әлем",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ұлттар Лигасы 1946 жылы таратылды. Женевадағы Ұлттар сарайы БҰҰ-ға берілген мүлікке кірді."
+          }
+        },
+        {
+          "id": "world-history-full-exam-diplomacy-06",
+          "subjectId": "world-history",
+          "topicId": "world-history-full-exam-diplomacy",
+          "difficulty": "easy",
+          "questionType": "matching",
+          "language": "kk",
+          "prompt": "Бес держава шарты бойынша елді негізгі әскери кемелерінің жиынтық тоннаж шегімен сәйкестендір.",
+          "pairs": [
+            {
+              "leftId": "left-1",
+              "rightId": "right-1",
+              "left": "Ұлыбритания",
+              "right": "500 000 тонна"
+            },
+            {
+              "leftId": "left-2",
+              "rightId": "right-3",
+              "left": "Жапония",
+              "right": "300 000 тонна"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "right-1",
+              "text": "500 000 тонна"
+            },
+            {
+              "id": "right-2",
+              "text": "175 000 тонна"
+            },
+            {
+              "id": "right-3",
+              "text": "300 000 тонна"
+            },
+            {
+              "id": "right-4",
+              "text": "250 000 тонна"
+            }
+          ],
+          "explanation": "Келісімде Ұлыбританияға 500 000 тонна, Жапонияға 300 000 тонна шек белгіленді.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "matching-each-pair",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "АҚШ Мемлекеттік департаментінің тарих кеңсесі, The Washington Naval Conference, 1921–1922",
+            "url": "https://history.state.gov/milestones/1921-1936/naval-conference"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Шамасы шектелген әскери флоттар",
+          "learningObjective": "Келісім бойынша екі елге белгіленген әскери кеме тоннажын сәйкестендіру.",
+          "officialSection": "Екі дүниежүзілік соғыстар арасындағы әлем",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Келісімде Ұлыбританияға 500 000 тонна, Жапонияға 300 000 тонна шек белгіленді."
+          }
+        },
+        {
+          "id": "world-history-full-exam-diplomacy-07",
+          "subjectId": "world-history",
+          "topicId": "world-history-full-exam-diplomacy",
+          "difficulty": "easy",
+          "questionType": "matching",
+          "language": "kk",
+          "prompt": "Ұлттар Лигасы пактінің баптарын мазмұнымен сәйкестендір.",
+          "pairs": [
+            {
+              "leftId": "left-1",
+              "rightId": "right-1",
+              "left": "7-бап",
+              "right": "Ұйымның орналасатын қаласы"
+            },
+            {
+              "leftId": "left-2",
+              "rightId": "right-3",
+              "left": "14-бап",
+              "right": "Тұрақты халықаралық соттың жобасы"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "right-1",
+              "text": "Ұйымның орналасатын қаласы"
+            },
+            {
+              "id": "right-2",
+              "text": "Дау туғанда ұстанылатын рәсімдер"
+            },
+            {
+              "id": "right-3",
+              "text": "Тұрақты халықаралық соттың жобасы"
+            },
+            {
+              "id": "right-4",
+              "text": "Қарулануды қысқарту мәселесі"
+            }
+          ],
+          "explanation": "7-бап ұйымның орны Женева екенін бекітті. 14-бапта тұрақты халықаралық сот құру жоспары айтылды.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "matching-each-pair",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "БҰҰ-ның Женева кеңсесі, Ұлттар Лигасының пакті",
+            "url": "https://www.ungeneva.org/en/about/league-of-nations/covenant"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Пактінің нөмірленген ережелері",
+          "learningObjective": "Халықаралық құжаттың белгілі бір бабын оның тақырыбымен байланыстыру.",
+          "officialSection": "Екі дүниежүзілік соғыстар арасындағы әлем",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "7-бап ұйымның орны Женева екенін бекітті. 14-бапта тұрақты халықаралық сот құру жоспары айтылды."
+          }
+        },
+        {
+          "id": "world-history-full-exam-diplomacy-08",
+          "subjectId": "world-history",
+          "topicId": "world-history-full-exam-diplomacy",
+          "difficulty": "medium",
+          "questionType": "matching",
+          "language": "kk",
+          "prompt": "Оқиғаларды жылдарымен сәйкестендір.",
+          "pairs": [
+            {
+              "leftId": "left-1",
+              "rightId": "right-1",
+              "left": "Германияның Ұлттар Лигасына кіруі",
+              "right": "1926 жыл"
+            },
+            {
+              "leftId": "left-2",
+              "rightId": "right-3",
+              "left": "Уолл-стрит биржасының күйреуі",
+              "right": "1929 жыл"
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "right-1",
+              "text": "1926 жыл"
+            },
+            {
+              "id": "right-2",
+              "text": "1923 жыл"
+            },
+            {
+              "id": "right-3",
+              "text": "1929 жыл"
+            },
+            {
+              "id": "right-4",
+              "text": "1931 жыл"
+            }
+          ],
+          "explanation": "Германия Ұлттар Лигасына 1926 жылы кірді. Уолл-стриттегі биржа күйреуі 1929 жылы болды.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "matching-each-pair",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "БҰҰ-ның Женева кеңсесі, The League at Work",
+            "url": "https://www.ungeneva.org/en/about/league-of-nations/at-work"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Германияның мүшелігі мен экономикалық дағдарыс",
+          "learningObjective": "Екі оқиғаның хронологиялық орнын ажырату.",
+          "officialSection": "Екі дүниежүзілік соғыстар арасындағы әлем",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Германия Ұлттар Лигасына 1926 жылы кірді. Уолл-стриттегі биржа күйреуі 1929 жылы болды."
+          }
+        },
+        {
+          "id": "world-history-full-exam-diplomacy-09",
+          "subjectId": "world-history",
+          "topicId": "world-history-full-exam-diplomacy",
+          "difficulty": "hard",
+          "questionType": "matching",
+          "language": "kk",
+          "prompt": "Екі теңіз конференциясын қорытындыларымен сәйкестендір.",
+          "pairs": [
+            {
+              "leftId": "left-1",
+              "rightId": "right-1",
+              "left": "Вашингтон, 1921–1922",
+              "right": "Кеме тоннажын шектейтін Бес держава шарты жасалды."
+            },
+            {
+              "leftId": "left-2",
+              "rightId": "right-3",
+              "left": "Женева, 1927",
+              "right": "Крейсерлерді шектеу жөнінде келісім жасалмады."
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "right-1",
+              "text": "Кеме тоннажын шектейтін Бес держава шарты жасалды."
+            },
+            {
+              "id": "right-2",
+              "text": "Барлық суасты кемелерін біржола жою туралы шарт жасалды."
+            },
+            {
+              "id": "right-3",
+              "text": "Крейсерлерді шектеу жөнінде келісім жасалмады."
+            },
+            {
+              "id": "right-4",
+              "text": "Ұлттар Лигасының негізгі құжаты қабылданды."
+            }
+          ],
+          "explanation": "Вашингтондағы Бес держава шарты негізгі соғыс кемелерін шектеді. 1927 жылы Женевадағы келіссөздер крейсерлер жөнінде жаңа келісімге жеткізбеді.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "matching-each-pair",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "АҚШ Мемлекеттік департаментінің тарих кеңсесі, The Geneva Naval Conference, 1927",
+            "url": "https://history.state.gov/milestones/1921-1936/geneva"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Әскери кемелер жөніндегі екі конференция",
+          "learningObjective": "Келісім жасаған және келісімге келе алмаған конференцияларды салыстыру.",
+          "officialSection": "Екі дүниежүзілік соғыстар арасындағы әлем",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Вашингтондағы Бес держава шарты негізгі соғыс кемелерін шектеді. 1927 жылы Женевадағы келіссөздер крейсерлер жөнінде жаңа келісімге жеткізбеді."
+          }
+        },
+        {
+          "id": "world-history-full-exam-diplomacy-10",
+          "subjectId": "world-history",
+          "topicId": "world-history-full-exam-diplomacy",
+          "difficulty": "medium",
+          "questionType": "matching",
+          "language": "kk",
+          "prompt": "Тараптарды Париж бейбіт конференциясына шақырылмау себептерімен сәйкестендір.",
+          "pairs": [
+            {
+              "leftId": "left-1",
+              "rightId": "right-1",
+              "left": "Ресейдің большевик үкіметі",
+              "right": "Одақтастар жаңа үкіметті танымады."
+            },
+            {
+              "leftId": "left-2",
+              "rightId": "right-3",
+              "left": "Германия",
+              "right": "Жеңілген Орталық держава болды."
+            }
+          ],
+          "matchOptions": [
+            {
+              "id": "right-1",
+              "text": "Одақтастар жаңа үкіметті танымады."
+            },
+            {
+              "id": "right-2",
+              "text": "Теңіз қаруы туралы келісімнен шықты."
+            },
+            {
+              "id": "right-3",
+              "text": "Жеңілген Орталық держава болды."
+            },
+            {
+              "id": "right-4",
+              "text": "Бейбіт келісімге дейін бейтараптық жариялады."
+            }
+          ],
+          "explanation": "Антанта жаңа большевик үкіметін танымады. Германия жеңілген Орталық державалардың қатарына кірді, олар келіссөзге қатыстырылмады.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 2,
+          "scoringRule": "matching-each-pair",
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "АҚШ Мемлекеттік департаментінің тарих кеңсесі, The Paris Peace Conference and the Treaty of Versailles",
+            "url": "https://history.state.gov/milestones/1914-1920/paris-peace"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Париж конференциясына қатысу",
+          "learningObjective": "Шеттетілген тараптарды олардың қатыстырылмау себептерімен байланыстыру.",
+          "officialSection": "ХХ ғасырдың басындағы әлем. Бірінші дүниежүзілік соғыс: себептері мен салдары",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Антанта жаңа большевик үкіметін танымады. Германия жеңілген Орталық державалардың қатарына кірді, олар келіссөзге қатыстырылмады."
+          }
+        },
+        {
+          "id": "world-history-full-exam-diplomacy-11",
+          "subjectId": "world-history",
+          "topicId": "world-history-full-exam-diplomacy",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Барлық мүше мемлекет тең негізде қай органға өкіл жіберді?",
+          "answers": [
+            "Кеңеске",
+            "Хатшылыққа",
+            "Ассамблеяға",
+            "Халықаралық сотқа"
+          ],
+          "correctIndex": 2,
+          "contextId": "world-history-full-exam-geneva-context",
+          "context": "Тарихи көрме Ұлттар Лигасының Женевадағы қызметін үш үстел арқылы таныстырады. Біріншісінде Ассамблеяда барлық мүше мемлекет тең негізде өкілдік еткені көрсетілген. Екіншісінде тұрақты және тұрақты емес мүшелері бар Кеңестің құрамы берілген. Үшіншісі күнделікті әкімшілік жұмысты атқарған Хатшылыққа арналған. Жеке тақтада Тұрақты халықаралық сот туралы мәлімет тұр. Сот Лигадан дербес жұмыс істеді, бірақ оның бюджеті Ассамблея қабылдайтын Лиганың жалпы бюджетіне кірді.",
+          "explanation": "Мәтін бойынша барлық мүше Ассамблеяда тең негізде өкілдік етті.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "БҰҰ-ның Женева кеңсесі, Main Organs of the League of Nations",
+            "url": "https://www.ungeneva.org/en/about/league-of-nations/organs"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Ассамблеядағы өкілдік",
+          "learningObjective": "Мәтіннен тең өкілдік қағидасы қолданылған органды табу.",
+          "officialSection": "Контекстік тапсырмалар",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Мәтін бойынша барлық мүше Ассамблеяда тең негізде өкілдік етті."
+          }
+        },
+        {
+          "id": "world-history-full-exam-diplomacy-12",
+          "subjectId": "world-history",
+          "topicId": "world-history-full-exam-diplomacy",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Күн сайын құжаттарды реттеп, отырыстарды дайындайтын қызметті қай орган атқарды?",
+          "answers": [
+            "Хатшылық",
+            "Ассамблея",
+            "Кеңес",
+            "Тұрақты халықаралық сот"
+          ],
+          "correctIndex": 0,
+          "contextId": "world-history-full-exam-geneva-context",
+          "context": "Тарихи көрме Ұлттар Лигасының Женевадағы қызметін үш үстел арқылы таныстырады. Біріншісінде Ассамблеяда барлық мүше мемлекет тең негізде өкілдік еткені көрсетілген. Екіншісінде тұрақты және тұрақты емес мүшелері бар Кеңестің құрамы берілген. Үшіншісі күнделікті әкімшілік жұмысты атқарған Хатшылыққа арналған. Жеке тақтада Тұрақты халықаралық сот туралы мәлімет тұр. Сот Лигадан дербес жұмыс істеді, бірақ оның бюджеті Ассамблея қабылдайтын Лиганың жалпы бюджетіне кірді.",
+          "explanation": "Хатшылық Женевадағы штабта күнделікті әкімшілік жұмысты атқарды.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "БҰҰ-ның Женева кеңсесі, Main Organs of the League of Nations",
+            "url": "https://www.ungeneva.org/en/about/league-of-nations/organs"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Хатшылық қызметі",
+          "learningObjective": "Басқару органы мен әкімшілік жұмысты ажырату.",
+          "officialSection": "Контекстік тапсырмалар",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Хатшылық Женевадағы штабта күнделікті әкімшілік жұмысты атқарды."
+          }
+        },
+        {
+          "id": "world-history-full-exam-diplomacy-13",
+          "subjectId": "world-history",
+          "topicId": "world-history-full-exam-diplomacy",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Көрмеде бірнеше елдің тұрақты, басқаларының тұрақты емес мүше болғанын көрсететін сызбаны қандай бөлімге қою керек?",
+          "answers": [
+            "«Бас хатшыны сайлау»",
+            "«Ассамблеяның тең өкілдігі»",
+            "«Соттың шешімдері»",
+            "«Кеңестің құрамы»"
+          ],
+          "correctIndex": 3,
+          "contextId": "world-history-full-exam-geneva-context",
+          "context": "Тарихи көрме Ұлттар Лигасының Женевадағы қызметін үш үстел арқылы таныстырады. Біріншісінде Ассамблеяда барлық мүше мемлекет тең негізде өкілдік еткені көрсетілген. Екіншісінде тұрақты және тұрақты емес мүшелері бар Кеңестің құрамы берілген. Үшіншісі күнделікті әкімшілік жұмысты атқарған Хатшылыққа арналған. Жеке тақтада Тұрақты халықаралық сот туралы мәлімет тұр. Сот Лигадан дербес жұмыс істеді, бірақ оның бюджеті Ассамблея қабылдайтын Лиганың жалпы бюджетіне кірді.",
+          "explanation": "Тұрақты және тұрақты емес мүшелерге бөліну Кеңеске тән.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "БҰҰ-ның Женева кеңсесі, Main Organs of the League of Nations",
+            "url": "https://www.ungeneva.org/en/about/league-of-nations/organs"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Кеңестің мүше түрлері",
+          "learningObjective": "Мәтіндегі органның құрамы бойынша оны анықтау.",
+          "officialSection": "Контекстік тапсырмалар",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тұрақты және тұрақты емес мүшелерге бөліну Кеңеске тән."
+          }
+        },
+        {
+          "id": "world-history-full-exam-diplomacy-14",
+          "subjectId": "world-history",
+          "topicId": "world-history-full-exam-diplomacy",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Тұрақты халықаралық соттың бюджеті жөнінде қандай тұжырым дәл?",
+          "answers": [
+            "Соттың бюджетін ешкім қарамады.",
+            "Сот дербес болды, бірақ оның қаржысы Лига бюджетіне кірді.",
+            "Сот Кеңестің тұрақты мүшелерінің жеке жарнасымен ғана қаржыланды.",
+            "Бюджетке кіруі соттың Хатшылық бөліміне айналғанын білдірді."
+          ],
+          "correctIndex": 1,
+          "contextId": "world-history-full-exam-geneva-context",
+          "context": "Тарихи көрме Ұлттар Лигасының Женевадағы қызметін үш үстел арқылы таныстырады. Біріншісінде Ассамблеяда барлық мүше мемлекет тең негізде өкілдік еткені көрсетілген. Екіншісінде тұрақты және тұрақты емес мүшелері бар Кеңестің құрамы берілген. Үшіншісі күнделікті әкімшілік жұмысты атқарған Хатшылыққа арналған. Жеке тақтада Тұрақты халықаралық сот туралы мәлімет тұр. Сот Лигадан дербес жұмыс істеді, бірақ оның бюджеті Ассамблея қабылдайтын Лиганың жалпы бюджетіне кірді.",
+          "explanation": "Сот Лигадан дербес болғанымен, оның қаржысы Лиганың жалпы бюджетінде қаралды.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "БҰҰ-ның Женева кеңсесі, Main Organs of the League of Nations",
+            "url": "https://www.ungeneva.org/en/about/league-of-nations/organs"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Ұйымдар арасындағы қаржылық байланыс",
+          "learningObjective": "Бюджеттік байланыс пен дербес мәртебенің айырмасын көрсету.",
+          "officialSection": "Контекстік тапсырмалар",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Сот Лигадан дербес болғанымен, оның қаржысы Лиганың жалпы бюджетінде қаралды."
+          }
+        },
+        {
+          "id": "world-history-full-exam-diplomacy-15",
+          "subjectId": "world-history",
+          "topicId": "world-history-full-exam-diplomacy",
+          "difficulty": "hard",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Мәтін қандай жалпы қорытынды жасауға мүмкіндік береді?",
+          "answers": [
+            "Мүше мемлекет пікірін тек сот арқылы жеткізе алған.",
+            "Кеңес пен Ассамблеяда өкілдік тәртібі бірдей болған.",
+            "Тең саяси өкілдік пен құқықтық қарау әртүрлі құрылым арқылы іске асқан.",
+            "Лига мүшелерінің бәрі Кеңестің тұрақты мүшесі болған."
+          ],
+          "correctIndex": 2,
+          "contextId": "world-history-full-exam-geneva-context",
+          "context": "Тарихи көрме Ұлттар Лигасының Женевадағы қызметін үш үстел арқылы таныстырады. Біріншісінде Ассамблеяда барлық мүше мемлекет тең негізде өкілдік еткені көрсетілген. Екіншісінде тұрақты және тұрақты емес мүшелері бар Кеңестің құрамы берілген. Үшіншісі күнделікті әкімшілік жұмысты атқарған Хатшылыққа арналған. Жеке тақтада Тұрақты халықаралық сот туралы мәлімет тұр. Сот Лигадан дербес жұмыс істеді, бірақ оның бюджеті Ассамблея қабылдайтын Лиганың жалпы бюджетіне кірді.",
+          "explanation": "Ассамблеядағы саяси өкілдік пен соттағы дауды құқықтық қарау жүйеде қатар болды. Сот Хатшылыққа бағынышты бөлім ретінде сипатталмаған.",
+          "reviewStatus": "source-verified",
+          "maxPoints": 1,
+          "author": "DAIYN",
+          "source": {
+            "type": "original",
+            "reference": "БҰҰ-ның Женева кеңсесі, Main Organs of the League of Nations",
+            "url": "https://www.ungeneva.org/en/about/league-of-nations/organs"
+          },
+          "version": 1,
+          "updatedAt": "2026-12-12",
+          "license": "unresolved",
+          "subtopic": "Тең өкілдік және халықаралық сот",
+          "learningObjective": "Институционалдық функцияларды салыстырып, мәтінге сай қорытынды жасау.",
+          "officialSection": "Контекстік тапсырмалар",
+          "sourceVerification": {
+            "checkedAt": "2026-12-12",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ассамблеядағы саяси өкілдік пен соттағы дауды құқықтық қарау жүйеде қатар болды. Сот Хатшылыққа бағынышты бөлім ретінде сипатталмаған."
+          }
+        }
+      ]
     }
   ]
 }

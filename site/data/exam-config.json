@@ -2,14 +2,20 @@
   "schemaVersion": 1,
   "formatId": "unt-full-noncreative-2026",
   "title": "ҰБТ · толық оқу мерзімі · 2026",
-  "status": "reference-only-content-incomplete",
+  "status": "verified-format",
   "source": "https://testcenter.kz/?page_id=23360",
   "checkedOn": "2026-12-06",
-  "formatPageCheckedOn": "2026-12-10",
+  "formatPageCheckedOn": "2026-12-12",
   "applicantNoticeSource": "https://testcenter.kz/?custom_news_section=%F0%9F%8E%93%D2%9B%D2%B1%D1%80%D0%BC%D0%B5%D1%82%D1%82%D1%96-2027-%D0%B6%D1%8B%D0%BB%D2%93%D1%8B-%D1%82%D0%B0%D0%BB%D0%B0%D0%BF%D0%BA%D0%B5%D1%80%D0%BB%D0%B5%D1%80&lang=kk",
   "durationSeconds": 14400,
   "totalQuestions": 120,
   "maxPoints": 140,
+  "answerOptionCounts": {
+    "single-choice": 4,
+    "context-single-choice": 4,
+    "matching": 4,
+    "multiple-select": 6
+  },
   "mandatory": [
     {
       "subjectId": "kazakhstan-history",
@@ -17,7 +23,8 @@
       "maxPoints": 20,
       "minPoints": 5,
       "questionTypes": {
-        "single-choice": 20
+        "single-choice": 10,
+        "context-single-choice": 10
       }
     },
     {
@@ -26,7 +33,7 @@
       "maxPoints": 10,
       "minPoints": 3,
       "questionTypes": {
-        "single-choice": 10
+        "context-single-choice": 10
       }
     },
     {
@@ -121,10 +128,10 @@
     ]
   ],
   "notes": [
-    "2026 пәндік спецификациялар 2026-12-06 күні қаралды; ҰТО-ның қолданыстағы тест форматы мен 2027 талапкерлеріне арналған хабарламасы 2026-12-10 күні қайта қаралды. Пәндік спецификациялар өзгергені туралы расталған ресми хабарлама анықталмады.",
+    "ҰТО-ның қолданыстағы форматы, 2026 пәндік спецификациялары және 2027 талапкерлеріне арналған хабарламасы 2026-12-12 күні қайта қаралды.",
     "Міндетті және бейіндік пәндер үшін 50/30/20 A/B/C қиындық үлесі 2026 жылдан қолданылатын ҰТО спецификацияларында берілген.",
-    "Full exam generation uses only approved questions and remains unavailable until every subject has the exact difficulty/type/context-group coverage. Private Preview does not bypass expert approval for full combo exams.",
-    "Demo and local practice scores are not official ҰБТ scores."
+    "Жергілікті Private Preview-де тек дереккөзбен салыстырылған және сарапшы мақұлдаған сұрақтар жарамды. Жария жинақта толық емтиханға тек мақұлданған сұрақтар кіреді.",
+    "Бұл жинақ оқу жаттығуына арналған. Ұпай ҰБТ сертификатына есептелмейді."
   ],
   "formatYear": 2026,
   "mandatorySubjectIds": [
@@ -133,6 +140,8 @@
     "kazakhstan-history"
   ],
   "formatSource": "https://testcenter.kz/?page_id=23360",
+  "mandatoryOptionsSource": "https://zan.gov.kz/api/documents/180105/kaz/download/pdf#page=12",
+  "matchingFormatSource": "https://testcenter-zhurnal.kz/index.php/sap/article/download/31/28#page=4",
   "scoringRuleSource": "https://old.adilet.zan.kz/kaz/docs/V1700015173",
   "scoringRuleCheckedOn": "2026-12-10",
   "partialScoringStatus": "verified-against-current-rule-18",

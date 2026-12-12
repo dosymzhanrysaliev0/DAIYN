@@ -1,4 +1,4 @@
-import { MAX_PRACTICE_VARIANT, scoreTest } from "./core.js";
+import { MAX_PRACTICE_VARIANT, getMatchingOptions, scoreTest } from "./core.js?v=11";
 
 const DATABASE = "daiyn-ubt-progress";
 const DATABASE_VERSION = 1;
@@ -78,6 +78,8 @@ function sanitizeTest(test, requireFinished) {
     if (!isRecord(input) || !isSafeId(input.id) || typeof input.prompt !== "string" || input.prompt.length > 5000 || !allowedTypes.has(input.questionType) || !isSafeId(input.subjectId) || typeof input.subject !== "string" || input.subject.length > 160) return null;
     const question = { id: input.id, subjectId: input.subjectId, subject: input.subject, topicId: typeof input.topicId === "string" ? input.topicId.slice(0, 120) : "untagged", topicTitle: typeof input.topicTitle === "string" ? input.topicTitle.slice(0, 200) : "Тақырып", difficulty: ["easy", "medium", "hard"].includes(input.difficulty) ? input.difficulty : "medium", questionType: input.questionType, prompt: input.prompt, maxPoints: Number.isInteger(input.maxPoints) && input.maxPoints >= 1 && input.maxPoints <= 10 ? input.maxPoints : 1 };
     if (typeof input.context === "string") question.context = input.context.slice(0, 12000);
+    if (isSafeId(input.contextId)) question.contextId = input.contextId;
+    if (["draft", "auto-validated", "source-verified", "reviewed", "approved", "rejected"].includes(input.reviewStatus)) question.reviewStatus = input.reviewStatus;
     if (typeof input.explanation === "string") question.explanation = input.explanation.slice(0, 5000);
     if (input.media && typeof input.media.src === "string" && /^\.\/media\/[a-zA-Z0-9_./-]+\.(svg|png|webp|avif)$/.test(input.media.src) && typeof input.media.alt === "string") question.media = { src: input.media.src, alt: input.media.alt.slice(0, 500) };
     if (["single-choice", "context-single-choice", "multiple-select"].includes(input.questionType)) {
@@ -93,9 +95,12 @@ function sanitizeTest(test, requireFinished) {
       question.correctIndices = input.correctIndices;
     }
     if (input.questionType === "matching") {
-      if (!Array.isArray(input.pairs) || input.pairs.length < 1 || input.pairs.length > 12 || input.pairs.some((pair) => !isRecord(pair) || typeof pair.leftId !== "string" || typeof pair.rightId !== "string" || typeof pair.left !== "string" || typeof pair.right !== "string")) return null;
+      if (!Array.isArray(input.pairs) || input.pairs.length < 1 || input.pairs.length > 12 || input.pairs.some((pair) => !isRecord(pair) || !isSafeId(pair.leftId) || !isSafeId(pair.rightId) || typeof pair.left !== "string" || typeof pair.right !== "string")) return null;
       question.pairs = input.pairs.map((pair) => ({ leftId: pair.leftId, rightId: pair.rightId, left: pair.left.slice(0, 1000), right: pair.right.slice(0, 1000) }));
-      question.matchOptions = Array.isArray(input.matchOptions) ? input.matchOptions.filter((item) => isRecord(item) && typeof item.id === "string" && typeof item.text === "string").slice(0, 12).map((item) => ({ id: item.id, text: item.text.slice(0, 1000) })) : [];
+      const options = Array.isArray(input.matchOptions) ? input.matchOptions.filter((item) => isRecord(item) && isSafeId(item.id) && typeof item.text === "string").slice(0, 12).map((item) => ({ id: item.id, text: item.text.slice(0, 1000) })) : [];
+      const optionById = new Map(options.map(({ id, text }) => [id, text]));
+      if (optionById.size === options.length && question.pairs.every((pair) => optionById.get(pair.rightId) === pair.right)) question.matchOptions = options;
+      else question.matchOptions = getMatchingOptions(question);
     }
     questions.push(question);
   }
@@ -109,7 +114,7 @@ function sanitizeTest(test, requireFinished) {
       else if (question.questionType === "multiple-select" && Array.isArray(response) && response.every((choice) => Number.isInteger(choice) && choice >= 0 && choice < question.answers.length)) answers[index] = [...new Set(response)];
       else if (question.questionType === "matching" && isRecord(response)) {
         const pairIds = new Set(question.pairs.map((pair) => pair.leftId));
-        const optionIds = new Set(question.pairs.map((pair) => pair.rightId));
+        const optionIds = new Set(question.matchOptions.map((option) => option.id));
         answers[index] = Object.fromEntries(Object.entries(response).filter(([left, right]) => pairIds.has(left) && optionIds.has(right)));
       }
     }

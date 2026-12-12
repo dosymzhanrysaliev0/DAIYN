@@ -2,14 +2,16 @@ import { createHash } from "node:crypto";
 import { readdir, cp, mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { getPracticeVariantCounts } from "../site/core.js";
+import { fullExamSubjectReadiness, getPracticeVariantCounts, validateExamConfiguration } from "../site/core.js";
 import { generateSubjectPages } from "./seo-pages.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const source = path.join(root, "site");
 const privatePreview = process.argv[2] === "--private-preview";
 const sourcePreview = process.argv[2] === "--source-preview";
+const preview = privatePreview || sourcePreview;
 const output = path.join(root, privatePreview ? "dist-preview" : "dist");
+const sourceQuestions = path.join(source, "data", "questions");
 const rawUrl = process.env.SITE_URL || "http://localhost:4173";
 let siteUrl;
 try {
@@ -21,23 +23,27 @@ try {
 
 await rm(output, { recursive: true, force: true });
 await mkdir(output, { recursive: true });
-await cp(source, output, { recursive: true });
+await cp(source, output, { recursive: true, filter: (entry) => preview || entry !== sourceQuestions });
+await mkdir(path.join(output, "data", "questions"), { recursive: true });
 const manifestPath = path.join(output, "data", "manifest.json");
 const manifest = JSON.parse(await readFile(manifestPath, "utf8"));
+const examConfig = JSON.parse(await readFile(path.join(output, "data", "exam-config.json"), "utf8"));
+const examErrors = validateExamConfiguration(examConfig, manifest.subjects);
+if (examErrors.length) throw new Error(examErrors.join("\n"));
 manifest.privatePreview = privatePreview;
 manifest.buildMode = privatePreview ? "private-preview" : sourcePreview ? "source-preview" : "public";
-const revision = createHash("sha256");
+const revision = createHash("sha256").update(JSON.stringify(examConfig));
 for (const subject of manifest.subjects) {
   const bankPath = path.join(output, "data", subject.file);
-  const sourceBank = JSON.parse(await readFile(bankPath, "utf8"));
-  const bank = privatePreview || sourcePreview ? sourceBank : {
+  const sourceBank = JSON.parse(await readFile(path.join(source, "data", subject.file), "utf8"));
+  const bank = preview ? sourceBank : {
     ...sourceBank,
     topics: sourceBank.topics
       .map((topic) => ({ ...topic, questions: topic.questions.filter((question) => question.reviewStatus === "approved") }))
       .filter((topic) => topic.questions.length > 0),
   };
   const data = JSON.stringify(bank);
-  if (!privatePreview && !sourcePreview) {
+  if (!preview) {
     if (bank.topics.some((topic) => topic.questions.length > 0)) await writeFile(bankPath, data);
     else await rm(bankPath, { force: true });
     subject.practice = {
@@ -49,14 +55,22 @@ for (const subject of manifest.subjects) {
       checked: getPracticeVariantCounts(bank, { includeDevelopmentContent: true }).filter((variant) => variant.ready),
     };
   }
+  const plan = examConfig.subjectBlueprints[subject.id] || examConfig.profileSubject;
+  subject.fullExam = fullExamSubjectReadiness(subject, bank, plan, {
+    includeSourceVerified: privatePreview,
+    answerOptionCounts: examConfig.answerOptionCounts,
+  });
   subject.bankVersion = createHash("sha256").update(data).digest("hex").slice(0, 12);
   revision.update(subject.bankVersion);
 }
 await writeFile(manifestPath, JSON.stringify(manifest));
 const workerPath = path.join(output, "sw.js");
 const worker = await readFile(workerPath, "utf8");
+for (const asset of ["app.js", "core.js", "progress-store.js", "index.html", "sw.js"]) {
+  revision.update(await readFile(path.join(output, asset)));
+}
 const cacheVersion = revision.update(`${privatePreview}:${sourcePreview}`).digest("hex").slice(0, 12);
-await writeFile(workerPath, worker.replace("shell-v23", `shell-v23-${cacheVersion}`));
+await writeFile(workerPath, worker.replace(/shell-v\d+/, (name) => `${name}-${cacheVersion}`));
 const publicUrls = await generateSubjectPages(output, siteUrl);
 const indexPath = path.join(output, "index.html");
 const siteData = JSON.stringify({ "@context": "https://schema.org", "@type": "WebSite", name: "Дайын — тегін ҰБТ дайындығы", url: `${siteUrl}/`, inLanguage: "kk" }).replace(/</g, "\\u003c");
@@ -70,7 +84,7 @@ if (siteUrl.startsWith("https://")) {
   const headersPath = path.join(output, "_headers");
   await writeFile(headersPath, `${await readFile(headersPath, "utf8")}  Strict-Transport-Security: max-age=31536000; includeSubDomains\n`);
 }
-if (privatePreview) {
+if (preview) {
   const files = await readdir(output, { recursive: true });
   for (const file of files.filter((entry) => entry.endsWith(".html"))) {
     const page = path.join(output, file);
@@ -81,4 +95,4 @@ if (privatePreview) {
   const headersPath = path.join(output, "_headers");
   await writeFile(headersPath, `${await readFile(headersPath, "utf8")}  X-Robots-Tag: noindex, nofollow\n`);
 }
-console.log(`Static output built: ${path.relative(root, output)} (${publicUrls.length} pages${privatePreview ? ", noindex" : ""}, SITE_URL=${siteUrl})`);
+console.log(`Static output built: ${path.relative(root, output)} (${publicUrls.length} pages${preview ? ", noindex" : ""}, SITE_URL=${siteUrl})`);

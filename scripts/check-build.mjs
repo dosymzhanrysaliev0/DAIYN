@@ -1,16 +1,36 @@
 import { readFile, stat } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { fullExamSubjectReadiness } from "../site/core.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dist = path.join(root, "dist");
 const read = async (file) => readFile(path.join(dist, file), "utf8");
 const manifest = JSON.parse(await readFile(path.join(root, "site/data/manifest.json"), "utf8"));
+const builtManifest = JSON.parse(await read("data/manifest.json"));
+const examConfig = JSON.parse(await read("data/exam-config.json"));
 const sitemap = await read("sitemap.xml");
 const robots = await read("robots.txt");
 const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
 const errors = [];
+if (builtManifest.buildMode !== "public" || builtManifest.privatePreview !== false) errors.push("dist must be a public build.");
+if (!/shell-v\d+-[0-9a-f]{12}/.test(await read("sw.js"))) errors.push("Service worker shell is missing the build revision.");
 const origin = new URL(urls[0] || "http://localhost:4173/").origin;
+const headers = await read("_headers");
+for (const required of [
+  "X-Content-Type-Options: nosniff",
+  "X-Frame-Options: DENY",
+  "Referrer-Policy: strict-origin-when-cross-origin",
+  "Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()",
+  "script-src 'self'",
+  "object-src 'none'",
+  "frame-ancestors 'none'",
+]) {
+  if (!headers.includes(required)) errors.push(`Missing public artifact header directive: ${required}`);
+}
+if (origin.startsWith("https://") && !headers.includes("Strict-Transport-Security: max-age=31536000")) {
+  errors.push("The HTTPS public artifact must include HSTS.");
+}
 const expected = ["/", "/subjects/", ...manifest.subjects.map((subject) => `/subjects/${subject.id}/`)];
 if (urls.length !== expected.length || new Set(urls).size !== expected.length) errors.push(`Sitemap should contain ${expected.length} unique public URLs; found ${urls.length}.`);
 for (const pathname of expected) if (!urls.includes(`${origin}${pathname}`)) errors.push(`Sitemap missing ${pathname}`);
@@ -44,6 +64,10 @@ for (const subject of manifest.subjects) {
     if (error.code !== "ENOENT") throw error;
     builtBank = null;
   }
+  const plan = examConfig.subjectBlueprints[subject.id] || examConfig.profileSubject;
+  const readiness = fullExamSubjectReadiness(subject, builtBank ? JSON.parse(builtBank) : { topics: [] }, plan, { answerOptionCounts: examConfig.answerOptionCounts });
+  const builtSubject = builtManifest.subjects.find(({ id }) => id === subject.id);
+  if (builtSubject?.fullExam?.ready !== readiness.ready) errors.push(`${subject.id}: full exam readiness disagrees with the approved public bank.`);
   if (!subject.approvedQuestionCount) {
     if (builtBank !== null) errors.push(`${subject.id}: public build exposes a question bank with no approved questions.`);
     continue;
