@@ -32,7 +32,7 @@
 | Responsive 320/390/768/1440 px | Негізгі бетте көлденең overflow жоқ | PASS: Chrome public artifact smoke |
 | Аяқтау диалогы | Focus, Tab циклі, Escape, opener-ге focus қайтуы | PASS: Chrome regression; толық WCAG 2.2 AA аудиті емес |
 | Пернетақта/экран оқу құралы | Көрінетін focus, логикалық реттілік, нәтиже хабарламасы | PARTIAL: dialog keyboard regression бар; screen-reader/толық WCAG audit қалды |
-| Онлайннан кейін offline | Shell/нұсқаулық ашылады; қаралған пән JSON-ы бар болса тест жалғасады | NOT RETESTED: service-worker cache unit test бар; end-to-end offline browser сценарийі осы қорытындыда іске қосылмады |
+| Онлайннан кейін offline | Кэштен бет ашылады және сақталған емтихан жалғасады | PASS: Chromium сынағы жергілікті серверді тоқтатып, жаңа құжатта толық ҰБТ-ны қайта ашады, ұпайын есептейді және нәтижені сақтайды |
 | Тестті сақтау/қалпына келтіру | Жауап, пән және таймер қайта ашылады. Үзіліп қалған жазу жаңа көшірмеден қалпына келеді | PASS: Chrome reload regression нақты commit пен әдейі ескіртілген IDB recovery-сін тексереді. Safari/Firefox қалды |
 | Тарих кітапханасы | 100+100 оқиға, іздеу/ғасыр, флеш-карта және жаттау тесті | PASS: 200 дерек unit test; Chrome кітапхана навигациясы және фильтр |
 | Кітапхана флеш-карталары | Пәндік тақырып және жауапты көріну/келесі картаны ауыстыру | PASS: Chrome topic flashcard reveal |

@@ -49,12 +49,15 @@ function run(command, args, env = process.env) {
 }
 const preview = `http://127.0.0.1:${previewPort}`;
 const production = `http://daiyn.test:${productionPort}`;
+async function startServer(folder, port) {
+  const server = run(process.execPath, ["scripts/serve.mjs", folder], { ...process.env, PORT: String(port) });
+  await waitFor(() => fetch(`http://127.0.0.1:${port}/`).then((r) => r.ok, () => false), folder);
+  return server;
+}
 let ws;
 try {
-  for (const [folder, port] of [["dist-preview", previewPort], ["dist", productionPort]]) {
-    run(process.execPath, ["scripts/serve.mjs", folder], { ...process.env, PORT: String(port) });
-    await waitFor(() => fetch(`http://127.0.0.1:${port}/`).then((r) => r.ok, () => false), folder);
-  }
+  const previewServer = await startServer("dist-preview", previewPort);
+  await startServer("dist", productionPort);
   run(chromium, [
     "--headless", ...(process.env.CHROMIUM_OUTER_SANDBOX === "1" ? ["--no-sandbox"] : []), "--no-proxy-server", "--remote-debugging-port=0", `--user-data-dir=${profile}`,
     "--host-resolver-rules=MAP daiyn.test 127.0.0.1", "about:blank",
@@ -395,9 +398,16 @@ try {
   await setMatch(secondPair.leftId, secondPair.rightId);
   await waitForSavedProgress((progress) => progress?.activeTest?.answers[matchingIndex]?.[firstPair.leftId] === distractor.id, "matching distractor autosave");
 
+  await waitFor(() => evaluate("Boolean(navigator.serviceWorker.controller)"), "Private Preview offline controller");
+  const previewStopped = new Promise((resolve) => previewServer.once("exit", resolve));
+  previewServer.kill();
+  await previewStopped;
+  await assert.rejects(fetch(preview), "Private Preview is unreachable outside the offline browser cache");
   await delay(1100);
+  const previousDocument = await evaluate("performance.timeOrigin");
   await call("Page.reload");
-  await waitForElement(prompt);
+  await waitFor(() => evaluate(`performance.timeOrigin !== ${previousDocument} && !!document.querySelector(${JSON.stringify(prompt)})`),
+    "full exam resumes in an offline document");
   assert.equal(await evaluate("document.querySelector('.matching-row select').value"), distractor.id, "wrong matching selection survives reload");
   await goTo(0);
   assert.equal(await value(prompt), initialPrompt, "full exam returns to the saved question map");
@@ -425,7 +435,13 @@ try {
   const review = `.review-item:nth-child(${matchingIndex + 1})`;
   assert.match(await value(`${review} .eyebrow`), /1\/2/);
   assert.ok((await value(`${review} p`)).includes(distractor.text), "results display the actual incorrect selected option");
+  await waitForSavedProgress((progress) => !progress?.activeTest
+    && progress?.latestResult?.mode === "full-exam"
+    && progress.attempts[0]?.title === exam.title
+    && progress.attempts[0].points === 4, "completed offline exam was saved");
 
+  await startServer("dist-preview", previewPort);
+  console.log("Offline regression passed: full exam resumed from a stopped server, graded, and saved.");
   await click('[data-view="tests"]');
   await click(selector("start-full-exam"));
   await waitForElement(prompt);
