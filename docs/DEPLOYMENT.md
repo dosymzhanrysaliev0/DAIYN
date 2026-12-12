@@ -16,6 +16,13 @@ Review `dist/`, confirm the domain is correct and owned, verify all question lic
 
 Cloudflare notes: direct-upload projects cannot later be converted to Git integration; moving to Git requires a new Pages project. Choose the integration based on the future workflow. Git-connected builds can publish automatically on push, so do not connect a repository until its privacy and branch behavior are understood.
 
+## Local release rehearsal · 2026-12-12
+
+- `SITE_URL=https://daiyn.example npm run build` produced 37 files. The largest file was 136,294 bytes. A separate run of `npm run check:build` verified 18 canonical pages, sitemap, structured data and approved-only question output.
+- Cloudflare Pages documents a Free plan with 20,000 files per site and a 25 MiB per-asset limit. [Pages limits](https://developers.cloudflare.com/pages/platform/limits/)
+- Build a fresh public `dist/` with the authorized HTTPS origin just before release. `npm run dev` generates development material in `dist/`, and `dist-preview/` contains review material. Check the artifact with `npm run check:build` before considering it for a release.
+- At the current approval count of zero, public practice and full exam controls are unavailable. The release decision still requires content approval and reuse-rights review. This rehearsal used local files and a reserved example hostname.
+
 ## Security and release checks
 
 - Serve only over HTTPS; the production build adds HSTS for `SITE_URL` beginning with `https://`.

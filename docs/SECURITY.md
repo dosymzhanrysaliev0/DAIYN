@@ -10,6 +10,7 @@
 - Runtime dependencies are zero. Local question editing has no listening server and is excluded from `dist/`.
 - Service worker caches only same-origin static app resources and visited question JSON; it ignores writes and admin paths.
 - Question reports are kept on-device. The app prepares a bounded, identity-free report for the student's clipboard; there is no external form endpoint or automatic delivery.
+- The public build writes only approved banks. Raw source banks are excluded at the copy step, so an interrupted public build cannot expose them through a running preview. The artifact check verifies question eligibility and the configured security headers. Preview builds use noindex and the local server listens on loopback.
 
 ## Threat review
 
