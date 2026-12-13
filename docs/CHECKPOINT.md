@@ -2,7 +2,7 @@
 
 ## 2026-12-13 · 13.1 · 15 нұсқаға арналған код шегі
 
-- **Бастапқы тексерілген commit** — `b7f2e0a`, `p0/subject-practice`. Осы шағын өзгерістің жергілікті commit hash-і жасалғаннан кейін жазылады.
+- **Бастапқы тексерілген commit** — `b7f2e0a`, `p0/subject-practice`. **Осы шағын өзгерістің жергілікті commit-і** — `eec938e`; push/merge жасалған жоқ.
 - **Өзгеріс** — `MAX_PRACTICE_VARIANT`, question schema және Admin selector шегі 15 болды; app/progress import URL-дары мен service-worker cache нұсқасы жаңартылды. Қолданыстағы банктерге сұрақ немесе review мәртебесі қосылған жоқ.
 - **Тексеру** — `npm run check:changed` өтті: 43 unit test, lint, typecheck, public/private build, build boundary және 16 пән/160 дайын нұсқаны тексерген Chromium регрессиясы. Бұған қоса `npm run validate`, `npm run build:admin`, `npm run coverage` өтті; Admin preview-де 15-нұсқа selector тексерілді.
 - **Қор және шекара** — 3420 жазба, 3370 `source-verified`, 50 `draft`, 160 local preview, 0 approved күйінде. 11–15 бос нұсқалар дайын деп есептелмейді.
