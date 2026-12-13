@@ -11,7 +11,7 @@
       "name": "Математикалық сауаттылық",
       "icon": "%",
       "mandatory": true,
-      "questionCount": 205,
+      "questionCount": 225,
       "approvedQuestionCount": 0,
       "file": "./questions/math-literacy.json",
       "topics": [
@@ -154,6 +154,26 @@
           "id": "v10-space-and-shape",
           "title": "Кеңістік пен форма",
           "questionCount": 4
+        },
+        {
+          "id": "v11-numeric-reasoning",
+          "title": "Сандық талқылау",
+          "questionCount": 5
+        },
+        {
+          "id": "v11-uncertainty",
+          "title": "Анықсыздық",
+          "questionCount": 5
+        },
+        {
+          "id": "v11-dependencies",
+          "title": "Өзгерістер мен тәуелділіктер",
+          "questionCount": 5
+        },
+        {
+          "id": "v11-space-and-shape",
+          "title": "Кеңістік пен форма",
+          "questionCount": 5
         }
       ],
       "approvedBreakdown": {
@@ -175,8 +195,8 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 205,
-      "sourceVerifiedQuestionCount": 100
+      "availableQuestionCount": 225,
+      "sourceVerifiedQuestionCount": 221
     },
     {
       "id": "reading-literacy",
