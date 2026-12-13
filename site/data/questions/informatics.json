@@ -8332,6 +8332,752 @@
           }
         }
       ]
+    },
+    {
+      "id": "csv-data-processing",
+      "title": "Python тілінде CSV деректерін өңдеу",
+      "questions": [
+        {
+          "id": "informatics-v11-csv-01",
+          "subjectId": "informatics",
+          "topicId": "csv-data-processing",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Python-да list(csv.reader(['Ай,Күн'])) қандай мән береді?",
+          "answers": [
+            "['Ай,Күн']",
+            "[['Ай,Күн']]",
+            "[['Ай', 'Күн']]",
+            "{'Ай': 'Күн'}"
+          ],
+          "correctIndex": 2,
+          "explanation": "Оқырман үтірмен бөлінген екі өрісті жолдың элементтері бар тізім ретінде қайтарады.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "Python 3.13 CSV File Reading and Writing",
+            "url": "https://github.com/python/cpython/blob/v3.13.7/Doc/library/csv.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "[['Ай', 'Күн']]. Оқырман үтірмен бөлінген екі өрісті жолдың элементтері бар тізім ретінде қайтарады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Жолдың құрылымы",
+          "learningObjective": "Python CSV модулімен «Жолдың құрылымы» бойынша дерек өңдеу нәтижесін анықтау.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v11-csv-02",
+          "subjectId": "informatics",
+          "topicId": "csv-data-processing",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "csv.reader(['07,12']) қайтарған бірінші өрістің мәні мен типі қандай?",
+          "answers": [
+            "7, int",
+            "'07', str",
+            "7.0, float",
+            "'7', str"
+          ],
+          "correctIndex": 1,
+          "explanation": "Әдепкі оқырман санға түрлендірмейді. Бастапқы нөл мәтінде сақталады.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "Python 3.13 CSV File Reading and Writing",
+            "url": "https://github.com/python/cpython/blob/v3.13.7/Doc/library/csv.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "'07', str. Әдепкі оқырман санға түрлендірмейді. Бастапқы нөл мәтінде сақталады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Өрістің әдепкі типі",
+          "learningObjective": "Python CSV модулімен «Өрістің әдепкі типі» бойынша дерек өңдеу нәтижесін анықтау.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v11-csv-03",
+          "subjectId": "informatics",
+          "topicId": "csv-data-processing",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "'Алматы;Астана' жолын екі өріс қылып оқу үшін csv.reader-ге қандай параметр беріледі?",
+          "answers": [
+            "delimiter=';'",
+            "quotechar=';'",
+            "escapechar=';'",
+            "skipinitialspace=True"
+          ],
+          "correctIndex": 0,
+          "explanation": "delimiter өрістерді ажырататын бір таңбаны анықтайды.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "Python 3.13 CSV File Reading and Writing",
+            "url": "https://github.com/python/cpython/blob/v3.13.7/Doc/library/csv.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "delimiter=';'. delimiter өрістерді ажырататын бір таңбаны анықтайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Бөлгішті көрсету",
+          "learningObjective": "Python CSV модулімен «Бөлгішті көрсету» бойынша дерек өңдеу нәтижесін анықтау.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v11-csv-04",
+          "subjectId": "informatics",
+          "topicId": "csv-data-processing",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Әдепкі CSV оқырманы «7,\"Алматы, KZ\"» жолынан неше өріс қайтарады?",
+          "answers": [
+            "3",
+            "4",
+            "1",
+            "2"
+          ],
+          "correctIndex": 3,
+          "explanation": "Тырнақша ішіндегі үтір жаңа өріс ашпайды. Екінші өрістің мәтіні Алматы, KZ.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "Python 3.13 CSV File Reading and Writing",
+            "url": "https://github.com/python/cpython/blob/v3.13.7/Doc/library/csv.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "2. Тырнақша ішіндегі үтір жаңа өріс ашпайды. Екінші өрістің мәтіні Алматы, KZ."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Кейіптелген өрістегі үтір",
+          "learningObjective": "Python CSV модулімен «Кейіптелген өрістегі үтір» бойынша дерек өңдеу нәтижесін анықтау.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v11-csv-05",
+          "subjectId": "informatics",
+          "topicId": "csv-data-processing",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "fieldnames берілмесе, csv.DictReader баған атауларын қайдан алады?",
+          "answers": [
+            "Файл атауының кеңейтімінен",
+            "Ең соңғы жолдан",
+            "Кірістің бірінші жолынан",
+            "Жолдардың ортақ мәндерінен"
+          ],
+          "correctIndex": 2,
+          "explanation": "DictReader бірінші жолды кілттер ретінде пайдаланып, дерек жолы ретінде қайтармайды.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "Python 3.13 CSV File Reading and Writing",
+            "url": "https://github.com/python/cpython/blob/v3.13.7/Doc/library/csv.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Кірістің бірінші жолынан. DictReader бірінші жолды кілттер ретінде пайдаланып, дерек жолы ретінде қайтармайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Баған атаулары",
+          "learningObjective": "Python CSV модулімен «Баған атаулары» бойынша дерек өңдеу нәтижесін анықтау.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v11-csv-06",
+          "subjectId": "informatics",
+          "topicId": "csv-data-processing",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "CSV жазғанда бағандардың ретін анықтайтын DictWriter параметрі қайсы?",
+          "answers": [
+            "restval",
+            "fieldnames",
+            "extrasaction",
+            "quotechar"
+          ],
+          "correctIndex": 1,
+          "explanation": "fieldnames тізбегі шығыс бағандарының ретін белгілейді.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "Python 3.13 CSV File Reading and Writing",
+            "url": "https://github.com/python/cpython/blob/v3.13.7/Doc/library/csv.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "fieldnames. fieldnames тізбегі шығыс бағандарының ретін белгілейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Баған ретін басқару",
+          "learningObjective": "Python CSV модулімен «Баған ретін басқару» бойынша дерек өңдеу нәтижесін анықтау.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v11-csv-07",
+          "subjectId": "informatics",
+          "topicId": "csv-data-processing",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "csv.DictWriter деректерден бұрын баған атауларын қандай әдіспен жазады?",
+          "answers": [
+            "writeheader()",
+            "writerow() аргументсіз",
+            "fieldnames()",
+            "next()"
+          ],
+          "correctIndex": 0,
+          "explanation": "writeheader() баған атаулары көрсетілген алғашқы жолды жазады.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "Python 3.13 CSV File Reading and Writing",
+            "url": "https://github.com/python/cpython/blob/v3.13.7/Doc/library/csv.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "writeheader(). writeheader() баған атаулары көрсетілген алғашқы жолды жазады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Тақырыпты жазу",
+          "learningObjective": "Python CSV модулімен «Тақырыпты жазу» бойынша дерек өңдеу нәтижесін анықтау.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v11-csv-08",
+          "subjectId": "informatics",
+          "topicId": "csv-data-processing",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бірнеше жолды бір рет беріп жазу үшін csv.writer-дің қай әдісі қолданылады?",
+          "answers": [
+            "writerow(rows)",
+            "writeheader(rows)",
+            "reader(rows)",
+            "writerows(rows)"
+          ],
+          "correctIndex": 3,
+          "explanation": "writerows сыртқы коллекциядағы әр элементті бөлек CSV жолы ретінде жазады.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "Python 3.13 CSV File Reading and Writing",
+            "url": "https://github.com/python/cpython/blob/v3.13.7/Doc/library/csv.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "writerows(rows). writerows сыртқы коллекциядағы әр элементті бөлек CSV жолы ретінде жазады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Жолдарды топтап жазу",
+          "learningObjective": "Python CSV модулімен «Жолдарды топтап жазу» бойынша дерек өңдеу нәтижесін анықтау.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v11-csv-09",
+          "subjectId": "informatics",
+          "topicId": "csv-data-processing",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«A, B» жолын оқығанда B алдындағы бөлгіштен кейінгі бос орынды өткізіп жіберу үшін не қосылады?",
+          "answers": [
+            "doublequote=False",
+            "strict=True",
+            "skipinitialspace=True",
+            "quotechar=' '"
+          ],
+          "correctIndex": 2,
+          "explanation": "skipinitialspace=True бөлгіштен кейін бірден келген бос орындарды елемейді.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "Python 3.13 CSV File Reading and Writing",
+            "url": "https://github.com/python/cpython/blob/v3.13.7/Doc/library/csv.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "skipinitialspace=True. skipinitialspace=True бөлгіштен кейін бірден келген бос орындарды елемейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Бос орын параметрі",
+          "learningObjective": "Python CSV модулімен «Бос орын параметрі» бойынша дерек өңдеу нәтижесін анықтау.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v11-csv-10",
+          "subjectId": "informatics",
+          "topicId": "csv-data-processing",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "CSV файлын Python-да open арқылы ашқанда csv құжаттамасы ұсынған newline аргументі қайсы?",
+          "answers": [
+            "newline='\\n'",
+            "newline=''",
+            "newline='\\r'",
+            "newline='\\r\\n'"
+          ],
+          "correctIndex": 1,
+          "explanation": "newline='' жол соңы белгілерін CSV модулінің өзіне өңдеуге береді.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "Python 3.13 CSV File Reading and Writing",
+            "url": "https://github.com/python/cpython/blob/v3.13.7/Doc/library/csv.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "newline=''. newline='' жол соңы белгілерін CSV модулінің өзіне өңдеуге береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Файлдағы жол соңы",
+          "learningObjective": "Python CSV модулімен «Файлдағы жол соңы» бойынша дерек өңдеу нәтижесін анықтау.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v11-csv-11",
+          "subjectId": "informatics",
+          "topicId": "csv-data-processing",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "csv.DictReader(['9,10','7,6'], fieldnames=['x','y']) оқырманынан алғаш алынған жазбадағы y мәні қандай?",
+          "answers": [
+            "'10'",
+            "'6'",
+            "10",
+            "'y'"
+          ],
+          "correctIndex": 0,
+          "explanation": "fieldnames тікелей берілгенде бірінші жол дерек ретінде қалады, ал 10 жолдық мән болып оқылады.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "Python 3.13 CSV File Reading and Writing",
+            "url": "https://github.com/python/cpython/blob/v3.13.7/Doc/library/csv.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "'10'. fieldnames тікелей берілгенде бірінші жол дерек ретінде қалады, ал 10 жолдық мән болып оқылады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Оқу кілттерін қолмен беру",
+          "learningObjective": "Python CSV модулімен «Оқу кілттерін қолмен беру» бойынша дерек өңдеу нәтижесін анықтау.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v11-csv-12",
+          "subjectId": "informatics",
+          "topicId": "csv-data-processing",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "csv.DictReader(['a,b','3'], restval='NA') оқырманының алғашқы дерек жолындағы b мәні қандай?",
+          "answers": [
+            "None",
+            "'3'",
+            "''",
+            "'NA'"
+          ],
+          "correctIndex": 3,
+          "explanation": "Екінші өріс жоқ болғандықтан DictReader оған берілген restval мәнін қояды.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "Python 3.13 CSV File Reading and Writing",
+            "url": "https://github.com/python/cpython/blob/v3.13.7/Doc/library/csv.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "'NA'. Екінші өріс жоқ болғандықтан DictReader оған берілген restval мәнін қояды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Жетпеген өрісті толтыру",
+          "learningObjective": "Python CSV модулімен «Жетпеген өрісті толтыру» бойынша дерек өңдеу нәтижесін анықтау.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v11-csv-13",
+          "subjectId": "informatics",
+          "topicId": "csv-data-processing",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "csv.DictReader(['a,b','1,2,3,4'], restkey='extra') алғашқы жазбасындағы extra кілтінің мәні қандай?",
+          "answers": [
+            "'3,4'",
+            "['1', '2']",
+            "['3', '4']",
+            "'4'"
+          ],
+          "correctIndex": 2,
+          "explanation": "Атау берілмеген соңғы екі өріс жолдық мәндер тізімі ретінде restkey астына түседі.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "Python 3.13 CSV File Reading and Writing",
+            "url": "https://github.com/python/cpython/blob/v3.13.7/Doc/library/csv.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "['3', '4']. Атау берілмеген соңғы екі өріс жолдық мәндер тізімі ретінде restkey астына түседі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Артық өрістер",
+          "learningObjective": "Python CSV модулімен «Артық өрістер» бойынша дерек өңдеу нәтижесін анықтау.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v11-csv-14",
+          "subjectId": "informatics",
+          "topicId": "csv-data-processing",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Әдепкі csv.writer бір жолға ['A,B','C'] мәндерін жазады. Жол соңы белгісін есептемесек, шығыс қандай?",
+          "answers": [
+            "A,B,C",
+            "\"A,B\",C",
+            "\"A,B\",\"C\"",
+            "A,B;C"
+          ],
+          "correctIndex": 1,
+          "explanation": "Әдепкі QUOTE_MINIMAL өрістегі бөлгішті қорғау үшін бірінші өрісті тырнақшаға алады.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "Python 3.13 CSV File Reading and Writing",
+            "url": "https://github.com/python/cpython/blob/v3.13.7/Doc/library/csv.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "\"A,B\",C. Әдепкі QUOTE_MINIMAL өрістегі бөлгішті қорғау үшін бірінші өрісті тырнақшаға алады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Минималды тырнақшалау",
+          "learningObjective": "Python CSV модулімен «Минималды тырнақшалау» бойынша дерек өңдеу нәтижесін анықтау.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v11-csv-15",
+          "subjectId": "informatics",
+          "topicId": "csv-data-processing",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Әдепкі оқырман «\"A\"\"B\",C» мәтінін оқиды. Бірінші өрістің мәні қандай?",
+          "answers": [
+            "A\"B",
+            "A\"\"B",
+            "AB",
+            "\"A\"\"B\""
+          ],
+          "correctIndex": 0,
+          "explanation": "Тырнақша ішіндегі қатар тұрған екі тырнақша бір тырнақша таңбасына айналады.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "Python 3.13 CSV File Reading and Writing",
+            "url": "https://github.com/python/cpython/blob/v3.13.7/Doc/library/csv.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "A\"B. Тырнақша ішіндегі қатар тұрған екі тырнақша бір тырнақша таңбасына айналады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Тырнақша таңбасының қайталануы",
+          "learningObjective": "Python CSV модулімен «Тырнақша таңбасының қайталануы» бойынша дерек өңдеу нәтижесін анықтау.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v11-csv-16",
+          "subjectId": "informatics",
+          "topicId": "csv-data-processing",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "rows = csv.reader(['02,7','03,8']). sum(int(row[0]) for row in rows) нені есептейді?",
+          "answers": [
+            "23",
+            "15",
+            "'0203'",
+            "5"
+          ],
+          "correctIndex": 3,
+          "explanation": "Бірінші бағандағы екі мәтін int арқылы 2 және 3 сандарына түрленіп, қосылады.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "Python 3.13 CSV File Reading and Writing",
+            "url": "https://github.com/python/cpython/blob/v3.13.7/Doc/library/csv.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "5. Бірінші бағандағы екі мәтін int арқылы 2 және 3 сандарына түрленіп, қосылады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Есептеу алдындағы түрлендіру",
+          "learningObjective": "Python CSV модулімен «Есептеу алдындағы түрлендіру» бойынша дерек өңдеу нәтижесін анықтау.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v11-csv-17",
+          "subjectId": "informatics",
+          "topicId": "csv-data-processing",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "CSV мәтіні «\"A\\nB\",3\\nC,4». Мұнда \\n жол ауыстыруды білдіреді. Мәтінді csv.reader оқығанда алғашқы жазбаның екінші өрісі мен reader.line_num қандай болады?",
+          "answers": [
+            "'3' және 1",
+            "'4' және 2",
+            "'3' және 2",
+            "'4' және 3"
+          ],
+          "correctIndex": 2,
+          "explanation": "Алғашқы жазба тырнақша ішіндегі жол ауысуына байланысты екі физикалық жолды қамтиды. Екінші өрісі 3.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "Python 3.13 CSV File Reading and Writing",
+            "url": "https://github.com/python/cpython/blob/v3.13.7/Doc/library/csv.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "'3' және 2. Алғашқы жазба тырнақша ішіндегі жол ауысуына байланысты екі физикалық жолды қамтиды. Екінші өрісі 3."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Бір өрістегі жол соңы",
+          "learningObjective": "Python CSV модулімен «Бір өрістегі жол соңы» бойынша дерек өңдеу нәтижесін анықтау.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v11-csv-18",
+          "subjectId": "informatics",
+          "topicId": "csv-data-processing",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "csv.reader(['\"07\";12'], delimiter=';', quoting=csv.QUOTE_NONNUMERIC) қандай жол қайтарады?",
+          "answers": [
+            "[7.0, 12.0]",
+            "['07', 12.0]",
+            "['07', '12']",
+            "[7.0, '12']"
+          ],
+          "correctIndex": 1,
+          "explanation": "QUOTE_NONNUMERIC тырнақшаға алынбаған мәнді ғана float түріне ауыстырады. Тырнақшалы кодтың бастапқы нөлі сақталады.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "Python 3.13 CSV File Reading and Writing",
+            "url": "https://github.com/python/cpython/blob/v3.13.7/Doc/library/csv.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "['07', 12.0]. QUOTE_NONNUMERIC тырнақшаға алынбаған мәнді ғана float түріне ауыстырады. Тырнақшалы кодтың бастапқы нөлі сақталады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Құрама оқу режимі",
+          "learningObjective": "Python CSV модулімен «Құрама оқу режимі» бойынша дерек өңдеу нәтижесін анықтау.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v11-csv-19",
+          "subjectId": "informatics",
+          "topicId": "csv-data-processing",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "DictWriter fieldnames=['b','a','d'], restval='NA', extrasaction='ignore' параметрлерімен {'a':4,'b':2,'c':9} жазады. Жол соңы белгісін алып тастағанда нәтиже қандай?",
+          "answers": [
+            "2,4,NA",
+            "4,2,NA",
+            "2,4,9",
+            "2,4"
+          ],
+          "correctIndex": 0,
+          "explanation": "Алдымен b, кейін a жазылады. c тізімге кірмейді, ал жоқ d үшін NA қойылады.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "Python 3.13 CSV File Reading and Writing",
+            "url": "https://github.com/python/cpython/blob/v3.13.7/Doc/library/csv.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "2,4,NA. Алдымен b, кейін a жазылады. c тізімге кірмейді, ал жоқ d үшін NA қойылады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Таңдамалы экспорт",
+          "learningObjective": "Python CSV модулімен «Таңдамалы экспорт» бойынша дерек өңдеу нәтижесін анықтау.",
+          "officialSection": "Компьютерлік ойлау"
+        },
+        {
+          "id": "informatics-v11-csv-20",
+          "subjectId": "informatics",
+          "topicId": "csv-data-processing",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "rows = csv.reader(['x,y','2,5','7,9']). Алдымен next(rows), кейін list(rows), соңында list(rows) орындалса, соңғы екі өрнек қандай мәндер береді?",
+          "answers": [
+            "[['x','y'],['2','5'],['7','9']] және []",
+            "[['2','5'],['7','9']] және [['2','5'],['7','9']]",
+            "[['7','9']] және []",
+            "[['2','5'],['7','9']] және []"
+          ],
+          "correctIndex": 3,
+          "explanation": "next тақырып жолын тұтынады. Бірінші list қалған екі жолды түгел оқып, итераторды тауысады.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "Python 3.13 CSV File Reading and Writing",
+            "url": "https://github.com/python/cpython/blob/v3.13.7/Doc/library/csv.rst"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "[['2','5'],['7','9']] және []. next тақырып жолын тұтынады. Бірінші list қалған екі жолды түгел оқып, итераторды тауысады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "CSV оқырманын қайталап оқу",
+          "learningObjective": "Python CSV модулімен «CSV оқырманын қайталап оқу» бойынша дерек өңдеу нәтижесін анықтау.",
+          "officialSection": "Компьютерлік ойлау"
+        }
+      ]
     }
   ]
 }

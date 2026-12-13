@@ -992,7 +992,7 @@
       "name": "Информатика",
       "icon": "01",
       "mandatory": false,
-      "questionCount": 219,
+      "questionCount": 239,
       "approvedQuestionCount": 0,
       "file": "./questions/informatics.json",
       "topics": [
@@ -1080,6 +1080,11 @@
           "id": "full-preview-informatics-formats",
           "title": "Python деректер құрылымдары мен алгоритмдері",
           "questionCount": 15
+        },
+        {
+          "id": "csv-data-processing",
+          "title": "Python тілінде CSV деректерін өңдеу",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -1101,7 +1106,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 219
+      "availableQuestionCount": 239
     },
     {
       "id": "geography",

@@ -31,3 +31,12 @@ Replace placeholders with a short task slug and the intended base branch. Check 
 ## Reusable VS Code prompts
 
 Use `.github/prompts/dev-task.prompt.md` to begin from the checkpoint and map, and `.github/prompts/verify-task.prompt.md` to run scoped checks and prepare a handoff. These reusable prompt files avoid depending on a particular Agent Skills rollout/version; shared project rules remain in `AGENTS.md`.
+
+## MEJE Cloud Private Preview
+
+```sh
+npm run build:private-preview
+PORT=4175 npm run preview:private
+```
+
+The server stays on loopback and sends `noindex` headers. Use the environment's authenticated HTTP Preview configured for port 4175. The public build and the local admin workspace use separate directories.

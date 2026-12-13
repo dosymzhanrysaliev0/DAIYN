@@ -37,7 +37,7 @@ try {
   for (const subject of subjects) {
     await page.locator("#subject").selectOption(subject.id);
     assert.match(await page.locator("#variants").textContent(), /1-нұсқа:/);
-    assert.match(await page.locator("#variants").textContent(), /15-нұсқа:/);
+    assert.match(await page.locator("#variants").textContent(), /25-нұсқа:/);
     assert.match(await page.locator("#expert-queue-summary").textContent(), /жазба/);
     assert.match(await page.locator("#similarity-summary").textContent(), /Dice trigram/);
   }
@@ -80,10 +80,10 @@ try {
   assert.equal(record.correctIndex, editedCorrectIndex, "the answer key is editable");
   assert.equal(record.explanation, "Түзетілген уақытша түсіндірме.");
   assert.equal(record.source.reference, editedSource.reference, "source details are editable");
-  await page.locator("#variant").selectOption("15");
+  await page.locator("#variant").selectOption("25");
   await question.fill(JSON.stringify({ ...record, explanation: "Үш саны — осы есептің дұрыс жауабы." }));
   await save();
-  assert.equal(JSON.parse(await question.inputValue()).practiceVariant, 15);
+  assert.equal(JSON.parse(await question.inputValue()).practiceVariant, 25);
   dismissNextConfirmation = true;
   await page.locator("#delete-question").click();
   assert.equal(JSON.parse(await question.inputValue()).id, draft.id, "canceling deletion keeps the disposable record");

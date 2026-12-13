@@ -342,6 +342,29 @@ try {
   await click('[data-view="library"]');
   await waitForElement('.book-card');
   assert.equal(await count(".book-card"), 16, "library has a lesson for every subject");
+  await evaluate(`(() => {
+    const subject = document.querySelector('[data-action="library-subject"]');
+    subject.value = 'Физика';
+    subject.dispatchEvent(new Event('change', { bubbles: true }));
+  })()`);
+  assert.equal(await count(".book-card"), 1);
+  assert.match(await value(".book-card h3"), /Қозғалыс/);
+  await evaluate(`(() => {
+    const search = document.querySelector('[data-action="library-search"]');
+    search.value = 'Бұндай материал жоқ';
+    search.dispatchEvent(new Event('input', { bubbles: true }));
+  })()`);
+  assert.equal(await count(".book-card"), 0);
+  assert.match(await value("#library-books"), /Материал табылмады/);
+  await evaluate(`(() => {
+    const search = document.querySelector('[data-action="library-search"]');
+    const subject = document.querySelector('[data-action="library-subject"]');
+    search.value = '';
+    subject.value = '';
+    search.dispatchEvent(new Event('input', { bubbles: true }));
+    subject.dispatchEvent(new Event('change', { bubbles: true }));
+  })()`);
+  assert.equal(await count(".book-card"), 16);
   await click('[data-action="read-material"][data-id="quadratics"]');
   assert.match(await value(".reader-card"), /Дискриминант/);
   assert.equal(await count('.reader-card a[href^="https://openstax.org/"]'), 1);
@@ -626,7 +649,9 @@ try {
   await call("Emulation.setDeviceMetricsOverride", { width: 390, height: 844, deviceScaleFactor: 1, mobile: true });
   await call("Page.navigate", { url: preview + "/?view=auth" });
   await waitForElement("#auth-page");
-  if (await evaluate("document.documentElement.dataset.theme") !== "dark") await click("[data-theme-toggle]");
+  for (let step = 0; step < 3 && await evaluate("document.documentElement.dataset.themePreference") !== "dark"; step += 1) {
+    await click("[data-theme-toggle]");
+  }
   await call("Page.reload");
   await waitForElement("#auth-page");
   assert.equal(await evaluate("document.documentElement.dataset.theme"), "dark");

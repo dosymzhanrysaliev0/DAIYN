@@ -295,7 +295,7 @@ export function fullExamSubjectReadiness(subject, bank, plan, options) {
   }
 }
 
-export const MAX_PRACTICE_VARIANT = 15;
+export const MAX_PRACTICE_VARIANT = 25;
 
 export function aggregateTopicPerformance(attempts) {
   const topics = new Map();
