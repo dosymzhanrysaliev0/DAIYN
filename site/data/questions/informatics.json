@@ -49,17 +49,22 @@
             "[2, 3, 4, 5, 6, 7, 8]"
           ],
           "correctIndex": 0,
-          "explanation": "range бастапқы мәннен басталып, қадаммен өседі және соңғы шекараны қоспайды: 2, 5, 8. Ресми құжаттамамен тексеру керек.",
+          "explanation": "Python құжаттамасындағы range мысалдары басталу мәнін қосып, тоқтау шекарасын қоспайды. Қадам 3 болғанда нәтиже 2, 5, 8 болады.",
           "subtopic": "Python range функциясының аргументтері",
           "learningObjective": "Бастапқы мән, қадам және кірмейтін шекараны ескеріп тізбекті анықтау",
           "officialSection": "Компьютерлік ойлау",
           "author": "DAIYN авторлық жоба (AI көмегімен жасалған жоба; адам тексеруі қажет)",
           "source": {
             "type": "original",
-            "reference": "Python ресми құжаттамасы, control flow; range ережесі",
+            "reference": "Python Tutorial 4.3, The range() Function",
             "url": "https://docs.python.org/3/tutorial/controlflow.html"
           },
-          "reviewStatus": "draft",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Python tutorial examples show range(start, stop, step), including the start and excluding the stop. Applying that rule gives 2, 5, 8 for range(2, 9, 3)."
+          },
+          "reviewStatus": "source-verified",
           "version": 1,
           "updatedAt": "2026-12-13",
           "license": "Авторлық жоба; пайдалану құқығы сарапшы тексеруін күтеді",

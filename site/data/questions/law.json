@@ -49,7 +49,7 @@
             "Парламенттік конфедерация"
           ],
           "correctIndex": 0,
-          "explanation": "Конституцияның 1-бабында Қазақстан демократиялық, зайырлы, құқықтық және әлеуметтік мемлекет деп көрсетілген. Баптың ресми мәтінімен тексеру керек.",
+          "explanation": "Ақорда жариялаған Конституцияның 1-бабы Қазақстанды демократиялық, зайырлы, құқықтық және әлеуметтік мемлекет деп анықтайды.",
           "subtopic": "Конституциялық құрылыс негіздері",
           "learningObjective": "Конституцияның 1-бабында бекітілген мемлекет сипаттарын тану",
           "officialSection": "Мемлекет және құқық",
@@ -59,7 +59,12 @@
             "reference": "Қазақстан Республикасы Конституциясы, 1-бап; ресми мәтін",
             "url": "https://www.akorda.kz/kz/kazakstan-respublikasynyn-konstituciyasy-3053334"
           },
-          "reviewStatus": "draft",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The official Akorda text of Constitution Article 1 describes Kazakhstan as a democratic, secular, legal and social state."
+          },
+          "reviewStatus": "source-verified",
           "version": 1,
           "updatedAt": "2026-12-13",
           "license": "Авторлық жоба; пайдалану құқығы сарапшы тексеруін күтеді",

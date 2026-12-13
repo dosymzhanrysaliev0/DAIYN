@@ -715,17 +715,22 @@
             "1500 ₸"
           ],
           "correctIndex": 2,
-          "explanation": "2400 × 0,15 = 360 ₸. Есеп қайта шығарылып, дереккөздегі пайыз ережесімен салыстырылуы қажет.",
+          "explanation": "Пайыздық бөлік = 2400 × 15/100 = 360 ₸. OpenStax пайызды негізге көбейту ережесін қолданады.",
           "subtopic": "Санның пайызын табу",
           "learningObjective": "Берілген шаманың пайыздық бөлігін есептеу",
           "officialSection": "Сандық талқылау",
           "author": "DAIYN авторлық жоба (AI көмегімен жасалған жоба; адам тексеруі қажет)",
           "source": {
             "type": "original",
-            "reference": "OpenStax Prealgebra 2e, пайыз есептері; есептеу қажет",
+            "reference": "OpenStax Prealgebra 2e, 6.2 Solve General Applications of Percent",
             "url": "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent"
           },
-          "reviewStatus": "draft",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "OpenStax 6.2 defines a percent amount as percent times base. 2400 × 0.15 = 360 ₸, matching the keyed answer."
+          },
+          "reviewStatus": "source-verified",
           "version": 1,
           "updatedAt": "2026-12-13",
           "license": "Авторлық жоба; пайдалану құқығы сарапшы тексеруін күтеді",

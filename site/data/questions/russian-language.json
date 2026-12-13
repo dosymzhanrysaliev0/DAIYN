@@ -115,17 +115,22 @@
             "Я ни знаю ответа."
           ],
           "correctIndex": 1,
-          "explanation": "С глаголами «не» обычно пишется раздельно: «не знаю». Орфографическую формулировку нужно подтвердить источником.",
+          "explanation": "Грамота.ру указывает, что «не» с глаголами обычно пишется раздельно: «не знаю».",
           "subtopic": "Раздельное написание НЕ с глаголами",
           "learningObjective": "Применить правило раздельного написания частицы НЕ с глаголом",
           "officialSection": "Орфографические нормы",
           "author": "DAIYN авторлық жоба (AI көмегімен жасалған жоба; адам тексеруі қажет)",
           "source": {
             "type": "original",
-            "reference": "Грамота.ру, НЕ с глаголами; ережені нақты беттен тексеру қажет",
+            "reference": "Грамота.ру, «НЕ с глаголами и деепричастиями»",
             "url": "https://gramota.ru/uchebnik/pravila/ne-s-glagolami-i-deeprichastiyami"
           },
-          "reviewStatus": "draft",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Gramota.ru states that НЕ is written separately with verbs in the ordinary case; «не знаю» is therefore the correct form."
+          },
+          "reviewStatus": "source-verified",
           "version": 1,
           "updatedAt": "2026-12-13",
           "license": "Авторлық жоба; пайдалану құқығы сарапшы тексеруін күтеді",

@@ -82,7 +82,7 @@
             "Электрондар міндетті түрде"
           ],
           "correctIndex": 0,
-          "explanation": "Изотоптарда протон саны бірдей, ал нейтрон саны әртүрлі болуы мүмкін. Жауапты дереккөзбен тексеру керек.",
+          "explanation": "Изотоптарда атомдық нөмір бірдей; атомдық нөмір протон санын көрсетеді. Нейтрон саны әртүрлі болуы мүмкін.",
           "subtopic": "Изотоптар және атом ядросы",
           "learningObjective": "Бір элемент изотоптарындағы бірдей субатомдық бөлшекті анықтау",
           "officialSection": "Заттардың бөлшектері",
@@ -92,7 +92,12 @@
             "reference": "OpenStax Chemistry 2e, 2-тарау; изотоптар мен атом құрылысы",
             "url": "https://openstax.org/books/chemistry-2e/pages/2-summary"
           },
-          "reviewStatus": "draft",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "OpenStax 2.3 states isotopes have the same atomic number; atomic number is the number of protons, so the keyed particle count is the same."
+          },
+          "reviewStatus": "source-verified",
           "version": 1,
           "updatedAt": "2026-12-13",
           "license": "Авторлық жоба; пайдалану құқығы сарапшы тексеруін күтеді",

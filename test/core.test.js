@@ -433,10 +433,12 @@ test("all manifest question banks validate and preserve their real review status
     }
   }
   assert.equal(count, manifest.subjects.reduce((sum, subject) => sum + subject.questionCount, 0));
-  assert.equal(drafts, 66);
+  assert.equal(drafts, 56);
   assert.equal(balancedDraftRound.length, 16);
   assert.equal(new Set(balancedDraftRound.map((question) => question.subjectId)).size, 16);
-  assert.ok(balancedDraftRound.every((question) => question.reviewStatus === "draft" && question.practiceVariant === undefined));
+  assert.equal(balancedDraftRound.filter((question) => question.reviewStatus === "source-verified").length, 10);
+  assert.equal(balancedDraftRound.filter((question) => question.reviewStatus === "draft").length, 6);
+  assert.ok(balancedDraftRound.every((question) => question.practiceVariant === undefined));
   assert.ok(balancedDraftRound.every((question) => {
     const sections = specifications.subjects.find((subject) => subject.id === question.subjectId)?.officialSections ?? [];
     return sections.includes(question.officialSection) && question.subtopic && question.learningObjective;

@@ -49,17 +49,22 @@
             "Нақты түбірі жоқ"
           ],
           "correctIndex": 1,
-          "explanation": "x² + 6x + 9 = (x + 3)², сондықтан жалғыз түбірі x = -3. Шешімді қайта есептеу және дереккөзбен салыстыру керек.",
+          "explanation": "x² + 6x + 9 = (x + 3)², сондықтан теңдеудің қос түбірі x = -3. Бұл жіктеу OpenStax-та берілген толық квадрат формуласына сай.",
           "subtopic": "Толық квадрат теңдеу",
           "learningObjective": "Квадрат үшмүшені толық квадрат түріне келтіріп, түбірін табу",
           "officialSection": "Теңдеулер",
           "author": "DAIYN авторлық жоба (AI көмегімен жасалған жоба; адам тексеруі қажет)",
           "source": {
             "type": "original",
-            "reference": "OpenStax Algebra and Trigonometry 2e, квадрат теңдеулер; тексеру қажет",
+            "reference": "OpenStax Algebra and Trigonometry 2e, Key Equations: Perfect Square Trinomial",
             "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/1-key-equations"
           },
-          "reviewStatus": "draft",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "OpenStax lists (x + a)^2 = x^2 + 2ax + a^2. Factoring x^2 + 6x + 9 as (x + 3)^2 gives the repeated root -3."
+          },
+          "reviewStatus": "source-verified",
           "version": 1,
           "updatedAt": "2026-12-13",
           "license": "Авторлық жоба; пайдалану құқығы сарапшы тексеруін күтеді",

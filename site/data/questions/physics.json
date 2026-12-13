@@ -49,17 +49,22 @@
             "12 м/с²"
           ],
           "correctIndex": 1,
-          "explanation": "Ньютонның екінші заңы бойынша a = F/m = 6/2 = 3 м/с². Физикалық мазмұн мен есепті дереккөзбен тексеру керек.",
+          "explanation": "Ньютонның екінші заңы бойынша a = F/m = 6/2 = 3 м/с². OpenStax бұл заңды F_net = ma түрінде береді.",
           "subtopic": "Ньютонның екінші заңы",
           "learningObjective": "Қорытқы күш пен масса арқылы үдеуді есептеу",
           "officialSection": "Механика",
           "author": "DAIYN авторлық жоба (AI көмегімен жасалған жоба; адам тексеруі қажет)",
           "source": {
             "type": "original",
-            "reference": "OpenStax Physics, 4-бөлім; Ньютонның екінші заңы",
+            "reference": "OpenStax Physics, 4.3 Newton's Second Law of Motion",
             "url": "https://openstax.org/books/physics/pages/4-section-summary"
           },
-          "reviewStatus": "draft",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "OpenStax states Newton's second law as F_net = ma. With net force 6 N and mass 2 kg, acceleration is 3 m/s²."
+          },
+          "reviewStatus": "source-verified",
           "version": 1,
           "updatedAt": "2026-12-13",
           "license": "Авторлық жоба; пайдалану құқығы сарапшы тексеруін күтеді",

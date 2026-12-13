@@ -49,17 +49,22 @@
             "Істеми қаған"
           ],
           "correctIndex": 0,
-          "explanation": "Оқу материалдарында Түрік қағанатының негізін қалаушы ретінде Бумын қаған көрсетіледі. Дереккөздегі тұжырымды нақтылау қажет.",
+          "explanation": "Қазақстан тарихы порталы Бумын қағанды Түрік қағанатының негізін салушы деп көрсетеді.",
           "subtopic": "Түрік қағанатының құрылуы",
           "learningObjective": "Түрік қағанатының негізін қалаушы тұлғаны анықтау",
           "officialSection": "Орта ғасыр кезеңі",
           "author": "DAIYN авторлық жоба (AI көмегімен жасалған жоба; адам тексеруі қажет)",
           "source": {
             "type": "original",
-            "reference": "Қазақстан тарихы порталы, Түрік қағанаты туралы материал; нақты тұжырымды тексеру қажет",
+            "reference": "Қазақстан тарихы порталы, «Қазақстан территориясындағы көне түркілер»",
             "url": "https://e-history.kz/media/scorm/144/18/text/text.htm"
           },
-          "reviewStatus": "draft",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The e-history.kz material states that Bumin Qaghan was the founder of the Turkic Khaganate."
+          },
+          "reviewStatus": "source-verified",
           "version": 1,
           "updatedAt": "2026-12-13",
           "license": "Авторлық жоба; пайдалану құқығы сарапшы тексеруін күтеді",
