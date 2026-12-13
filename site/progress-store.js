@@ -1,4 +1,4 @@
-import { MAX_PRACTICE_VARIANT, getMatchingOptions, scoreTest } from "./core.js?v=11";
+import { MAX_PRACTICE_VARIANT, getMatchingOptions, scoreTest } from "./core.js?v=12";
 
 const DATABASE = "daiyn-ubt-progress";
 const DATABASE_VERSION = 1;

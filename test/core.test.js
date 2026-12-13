@@ -180,10 +180,10 @@ test("one-subject practice does not repeat drafts or duplicate prompts to reach 
   assert.throws(() => preparePracticeQuestions(subject, bank, 19, () => 0.42), /дәл 20 сұрақтан/);
 });
 
-test("ten local practice variants each require 20 unique questions and the 10/6/4 split", () => {
+test("fifteen local practice variants each require 20 unique questions and the 10/6/4 split", () => {
   const subject = { id: "math-literacy", name: "Математикалық сауаттылық" };
   const questions = [];
-  for (let variant = 1; variant <= 10; variant += 1) {
+  for (let variant = 1; variant <= 15; variant += 1) {
     for (let index = 0; index < 20; index += 1) {
       questions.push({
         id: `variant-${variant}-question-${index + 1}`, practiceVariant: variant, topicId: "topic-one",
@@ -195,15 +195,16 @@ test("ten local practice variants each require 20 unique questions and the 10/6/
   }
   const bank = { subjectId: subject.id, topics: [{ id: "topic-one", title: "Үлгі тақырып", questions }] };
   const variants = getPracticeVariantCounts(bank, { includeDevelopmentContent: true });
-  assert.deepEqual(variants.map((item) => item.ready), Array(10).fill(true));
+  assert.equal(variants.length, 15);
+  assert.deepEqual(variants.map((item) => item.ready), Array(15).fill(true));
   assert.equal(getPracticeVariantCounts(bank).filter((item) => item.ready).length, 0);
-  const selected = preparePracticeQuestions(subject, bank, 20, () => 0.42, { includeDevelopmentContent: true, variant: 10 });
+  const selected = preparePracticeQuestions(subject, bank, 20, () => 0.42, { includeDevelopmentContent: true, variant: 15 });
   assert.equal(selected.length, 20);
-  assert.equal(selected.every((item) => item.practiceVariant === 10), true);
-  assert.equal(isValidPracticeSelection(subject, bank, selected, { includeDevelopmentContent: true, variant: 10 }), true);
-  assert.throws(() => preparePracticeQuestions(subject, bank, 20, () => 0.42, { variant: 10 }), /20 бірегей/);
-  questions.find((item) => item.practiceVariant === 10).reviewStatus = "auto-validated";
-  assert.equal(getPracticeVariantCounts(bank, { includeDevelopmentContent: true })[9].ready, false);
+  assert.equal(selected.every((item) => item.practiceVariant === 15), true);
+  assert.equal(isValidPracticeSelection(subject, bank, selected, { includeDevelopmentContent: true, variant: 15 }), true);
+  assert.throws(() => preparePracticeQuestions(subject, bank, 20, () => 0.42, { variant: 15 }), /20 бірегей/);
+  questions.find((item) => item.practiceVariant === 15).reviewStatus = "auto-validated";
+  assert.equal(getPracticeVariantCounts(bank, { includeDevelopmentContent: true })[14].ready, false);
 });
 
 test("full exam builder assembles a 120 question, 140 point combo", async () => {
@@ -363,6 +364,9 @@ test("source-verified status records the exact check without inventing a human r
   const question = { id: "q", subjectId: "s", topicId: "t", difficulty: "easy", questionType: "single-choice", language: "kk", prompt: "Сұрақ?", answers: ["Дұрыс", "Қате"], correctIndex: 0, explanation: "Есеппен тексерілді.", author: "Daiyn оқу материалы", source: { type: "original", reference: "OpenStax Algebra, 1.2", url: "https://openstax.org/books/algebra-and-trigonometry-2e/pages/1-2-exponents-and-scientific-notation" }, sourceVerification: { checkedAt: "2026-12-07", method: "calculation-and-source-comparison", checkedClaim: "Дәреже қасиеті мен есептелген мән дереккөздегі ережемен салыстырылды." }, reviewStatus: "source-verified", subtopic: "Дәреже", learningObjective: "Дәреже қасиетін қолдану", officialSection: "Сандар", practiceVariant: 1, version: 1, updatedAt: "2026-12-07", license: "Internal original item; rights review pending", maxPoints: 1 };
   const errors = validateQuestion(question, "s", new Set(["t"]));
   assert.deepEqual(errors, []);
+  assert.deepEqual(validateQuestion({ ...question, practiceVariant: 15 }, "s", new Set(["t"])), []);
+  assert.ok(validateQuestion({ ...question, practiceVariant: 16 }, "s", new Set(["t"]))
+    .some((message) => message.includes("practiceVariant 1–15")));
   assert.equal("reviewerId" in question, false);
   assert.ok(validateQuestion({ ...question, sourceVerification: undefined }, "s", new Set(["t"])).some((message) => message.includes("source-verified мәртебесіне")));
 });
@@ -455,7 +459,9 @@ test("all manifest question banks validate and preserve their real review status
     }
   }
   const variants = getPracticeVariantCounts(mathBank, { includeDevelopmentContent: true });
-  assert.deepEqual(variants.map((variant) => variant.ready), Array(10).fill(true));
+  assert.equal(variants.length, 15);
+  assert.deepEqual(variants.slice(0, 10).map((variant) => variant.ready), Array(10).fill(true));
+  assert.deepEqual(variants.slice(10).map((variant) => variant.ready), Array(5).fill(false));
   for (const variant of variants.filter((entry) => entry.ready)) {
     const prepared = preparePracticeQuestions({ id: "math-literacy", name: "Математикалық сауаттылық" }, mathBank, 20, () => 0.31, { includeDevelopmentContent: true, variant: variant.variant });
     assert.equal(prepared.length, 20);
