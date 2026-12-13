@@ -74,7 +74,7 @@ const cacheVersion = revision.update(`${privatePreview}:${sourcePreview}`).diges
 await writeFile(workerPath, worker.replace(/shell-v\d+/, (name) => `${name}-${cacheVersion}`));
 const publicUrls = await generateSubjectPages(output, siteUrl);
 const indexPath = path.join(output, "index.html");
-const siteData = JSON.stringify({ "@context": "https://schema.org", "@type": "WebSite", name: "Дайын — тегін ҰБТ дайындығы", url: `${siteUrl}/`, inLanguage: "kk" }).replace(/</g, "\\u003c");
+const siteData = JSON.stringify({ "@context": "https://schema.org", "@type": "WebSite", name: "MEJE — ҰБТ дайындығы", url: `${siteUrl}/`, inLanguage: "kk" }).replace(/</g, "\\u003c");
 const index = (await readFile(indexPath, "utf8"))
   .replace("<!-- generated:canonical -->", `<link rel="canonical" href="${siteUrl}/">`)
   .replace("<!-- generated:structured-data -->", `<script type="application/ld+json">${siteData}</script>`);

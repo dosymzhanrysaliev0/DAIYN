@@ -1,5 +1,14 @@
 # DAIYN жалғастыру нүктесі
 
+## 2026-12-14 · MEJE redesign · R1
+
+- **Тармақ/worktree** — `feature/meje-redesign`, жеке `/Users/dosymzhanicloud.com/Documents/Codex/2026-12-05/referenced-chatgpt-conversation-this-is-an/outputs/daiyn-meje-redesign` worktree. Негізгі worktree-дегі сақталмаған өзгерістерге тиіспедім.
+- **Өзгеріс** — MEJE shared design system және басты бет іске қосылды. Төстегі және сыртқы беттегі DAIYN көрінетін атаулары MEJE-ге ауыстырылды; PWA, favicon және metadata жаңартылды. Пән карточкалары тек ат пен «20 сұрақ» көрсетеді.
+- **Түс режимі** — жүйелік, жарық және қараңғы режимдер бар. Тақырып таңдау жүйелі қалауда сақталады және бар `daiyn-theme` localStorage кілті өзгеріссіз қалды.
+- **Деректер** — IndexedDB, legacy localStorage, export/import форматы және ішкі идентификаторлар өзгерген жоқ. Сұрақ/емтихан/статистика/кітапхана логикасы сақталды.
+- **Тексеру** — `npm run check:changed` өтті: 43 unit test, lint, typecheck, public/private build және Chromium regression. Desktop және mobile MEJE негізгі беті loopback Preview-де тексерілді.
+- **Келесі** — R2: тест, емтихан, нәтиже, кітапхана, кесте, профиль/auth және subject guide беттерін бірізді MEJE component/CSS жүйесіне көшіріп, әр фазаны жеке тексеріп commit-теу.
+
 ## 2026-12-14 · LEVEL 5 · Ағылшын тілі + Дүниежүзі тарихы толық симуляциясы
 
 - **Commit** — implementation және бастапқы checkpoint `ad21f72`; алдыңғы тексерілген нүкте `af1b368`, тармақ `p0/subject-practice`. Жергілікті ғана; push/merge жасалмады.

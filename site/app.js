@@ -159,15 +159,17 @@ function homeView() {
   const best = attempts.length ? Math.max(...store.attempts.map(accuracy)) : null;
   const totalAnswers = store.attempts.reduce((sum, attempt) => sum + attempt.correct, 0);
   const latest = store.attempts[0];
-  return `${pageHeading("БҮГІННЕН БАСТА", "Сәлем! Қай пәннен бастаймыз?", "Тегін демо-тест тапсыр, қысқа конспект оқы немесе өзіңе ыңғайлы оқу кестесін жаса.")}
-    <section class="hero"><div class="hero-copy"><div class="eyebrow">ТӨЛЕМСІЗ ДАЙЫНДЫҚ АЛАҢЫ</div><h2>ҰБТ-ға дайындал. Қолыңнан келеді.</h2><p>Комбо сынақ немесе бір пәнді таңда. Әр жауаптан кейін нені қайталау керегін көр.</p><div class="hero-actions"><button class="button button-primary" data-action="choose-combo">Комбо тест таңдау</button><button class="button button-white" data-action="choose-single">Бір пәнді таңдау</button></div></div><div class="hero-art" aria-hidden="true"><div class="hero-art-ring"><div class="hero-art-inner">✓</div></div><div class="hero-art-caption">ӨЗ ҚАРҚЫНЫҢМЕН ОҚЫ</div></div></section>
-    <div class="section-row"><div><div class="eyebrow">ӨЗІҢЕ ЫҢҒАЙЛЫСЫН ТАҢДА</div><h2>Қалай дайындалғың келеді?</h2></div><button class="section-link" data-view="tests">Барлық тест түрі</button></div>
-    <div class="mode-grid"><button class="mode-card combo" data-action="choose-combo"><span class="mode-icon">✳</span><span class="mode-copy"><strong>Комбо тест</strong><small>Үш міндетті пән мен екі бейіндік пәннен қысқа демо.</small></span><span class="mode-arrow" aria-hidden="true">+</span></button><button class="mode-card single" data-action="choose-single"><span class="mode-icon">◉</span><span class="mode-copy"><strong>Жеке пән</strong><small>Бір пәнге назар аударып, біліміңді тексер.</small></span><span class="mode-arrow" aria-hidden="true">+</span></button></div>
-    <div class="stats-row"><div class="stat-card"><span class="stat-icon">▤</span><span class="stat-copy"><small>Аяқтаған тест</small><strong>${attempts}</strong></span></div><div class="stat-card"><span class="stat-icon coral">◎</span><span class="stat-copy"><small>Ең жоғары ұпай үлесі</small><strong>${best === null ? "—" : `${best}%`}</strong></span></div><div class="stat-card"><span class="stat-icon blue">✓</span><span class="stat-copy"><small>Дұрыс жауап</small><strong>${totalAnswers}</strong></span></div></div>
-    <div class="section-row"><div><div class="eyebrow">ҰТО ЖАРИЯЛАҒАН АҒЫМДАҒЫ ҚҰРЫЛЫМ</div><h2>Ресми форматтан хабардар бол</h2></div></div>
-    <div class="two-column"><section class="format-card"><div class="eyebrow">ҰТО ЖАРИЯЛАҒАН АҚПАРАТ</div><h2>ҰБТ-ның қолданыстағы құрылымы</h2><div class="format-metrics">${metric("5", "пән")}${metric("120", "тапсырма")}${metric("140", "ең жоғары балл")}${metric("240", "минут")}</div><small class="source-note">Бұл сайттағы тесттер оқу үлгісі, ресми сынақ емес. <a href="https://testcenter.kz/?page_id=23360" target="_blank" rel="noopener noreferrer">ҰТО бетін ашу</a></small></section><section class="card recent-card"><div class="eyebrow">СОҢҒЫ НӘТИЖЕ</div>${latest ? `<div class="recent-empty"><span class="empty-icon">✓</span><strong>${escapeHtml(latest.title)}</strong><p>${formatDate(latest.date, { day: "numeric", month: "long" })} · ${latest.correct}/${latest.total} дұрыс · ${accuracy(latest)}% ұпай үлесі</p><button class="button button-quiet button-small" data-action="show-latest-result">Нәтижені талдау</button></div>` : `<div class="recent-empty"><span class="empty-icon">✦</span><strong>Алғашқы қадамыңды жаса</strong><p>Бір тест тапсырсаң, нәтижең осы жерде сақталады.</p><button class="button button-quiet button-small" data-view="tests">Тестті таңдау</button></div>`}</section></div>
-    <div class="section-row"><div><div class="eyebrow">ТЕГІН МАТЕРИАЛДАР</div><h2>Оқу мен қайталауды бірге жаса</h2></div><button class="section-link" data-view="library">Кітапхана</button></div>
-    ${testNotice()}`;
+  const targetScore = store.studyProfile.targetScore;
+  return `${pageHeading("MEJE · ҰБТ ДАЙЫНДЫҒЫ", "Сәлем! Бүгін неден бастайсың?", "Өз қарқыныңмен дайындал. Нәтижең мен жоспарың осы құрылғыда сақталады.")}
+    <section class="hero"><div class="hero-copy"><div class="eyebrow">БҮГІНГІ ОҚУЫҢ</div><h2>ҰБТ-ға дайындық. Бір қадамнан.</h2><p>Қысқа тестті баста, толық форматты таңда немесе оқу жоспарыңды жалғастыр.</p><div class="hero-actions"><button class="button button-primary" data-action="choose-combo">Тестті бастау</button><button class="button button-white" data-view="schedule">Оқу жоспары</button></div></div></section>
+    <div class="stats-row"><div class="stat-card"><span class="stat-icon">▤</span><span class="stat-copy"><small>Аяқтаған тест</small><strong>${attempts}</strong></span></div><div class="stat-card"><span class="stat-icon coral">◎</span><span class="stat-copy"><small>Ең жоғары ұпай үлесі</small><strong>${best === null ? "—" : `${best}%`}</strong></span></div><div class="stat-card"><span class="stat-icon blue">◎</span><span class="stat-copy"><small>Мақсатты балл</small><strong>${targetScore ?? "—"}</strong></span></div></div>
+    <div class="section-row"><div><div class="eyebrow">ТЕСТ ТҮРІ</div><h2>Өзіңе ыңғайлысын таңда</h2></div><button class="section-link" data-view="tests">Барлық тест түрі</button></div>
+    <div class="mode-grid"><button class="mode-card combo" data-action="choose-combo"><span class="mode-icon">↗</span><span class="mode-copy"><strong>Толық ҰБТ</strong><small>120 сұрақ · 140 ұпай · 240 минут</small></span><span class="mode-arrow" aria-hidden="true">→</span></button><button class="mode-card single" data-action="choose-single"><span class="mode-icon">□</span><span class="mode-copy"><strong>Бір пән</strong><small>Дайын нұсқаны таңдап, біліміңді тексер</small></span><span class="mode-arrow" aria-hidden="true">→</span></button></div>
+    <div class="section-row"><div><div class="eyebrow">ПӘНДЕР</div><h2>Бір пәннен 20 сұрақ</h2></div><button class="section-link" data-view="tests">Нұсқаларды ашу</button></div>
+    <div class="subject-catalog home-subject-catalog">${subjects.map((subject) => `<button class="subject-tile" type="button" data-action="home-subject" data-subject="${subject.id}"><strong>${escapeHtml(subject.name)}</strong><small>20 сұрақ</small></button>`).join("")}</div>
+    <div class="section-row"><div><div class="eyebrow">СОҢҒЫ НӘТИЖЕ</div><h2>Оқуыңның барысы</h2></div><button class="section-link" data-view="progress">Статистика</button></div>
+    <div class="two-column"><section class="format-card"><div class="eyebrow">ҰТО ЖАРИЯЛАҒАН ФОРМАТ</div><h2>Толық емтихан құрылымы</h2><div class="format-metrics">${metric("5", "пән")}${metric("120", "сұрақ")}${metric("140", "ұпай")}${metric("240", "минут")}</div><small class="source-note">MEJE-дегі нәтиже — оқу симуляциясы. <a href="https://testcenter.kz/?page_id=23360" target="_blank" rel="noopener noreferrer">ҰТО бетін ашу</a></small></section><section class="card recent-card"><div class="eyebrow">ТЕСТ ТАРИХЫ</div>${latest ? `<div class="recent-empty"><span class="empty-icon">✓</span><strong>${escapeHtml(latest.title)}</strong><p>${formatDate(latest.date, { day: "numeric", month: "long" })} · ${latest.correct}/${latest.total} дұрыс · ${accuracy(latest)}% ұпай үлесі · ${totalAnswers} дұрыс жауап</p><button class="button button-quiet button-small" data-action="show-latest-result">Нәтижені талдау</button></div>` : `<div class="recent-empty"><span class="empty-icon">○</span><strong>Әзірге аяқталған тест жоқ</strong><p>Алғашқы тест нәтижесі осы жерде сақталады.</p><button class="button button-quiet button-small" data-view="tests">Тестті таңдау</button></div>`}</section></div>
+    <div class="section-row"><div><div class="eyebrow">ОҚУ МАТЕРИАЛДАРЫ</div><h2>Қайталауды жалғастыр</h2></div><button class="section-link" data-view="library">Кітапхананы ашу</button></div>`;
 }
 
 function singlePracticeReadiness(subjectId) {
@@ -700,7 +702,7 @@ function shareResult() {
   const test = state.activeTest;
   if (!test) return;
   const text = `${test.title}: ${test.points}/${test.maxPoints} оқу ұпайы (${test.percent}%). Бұл ресми ҰБТ нәтижесі емес.`;
-  if (navigator.share) navigator.share({ title: "Дайын · демо нәтиже", text }).catch(() => {});
+  if (navigator.share) navigator.share({ title: "MEJE · оқу нәтижесі", text }).catch(() => {});
   else if (navigator.clipboard?.writeText) navigator.clipboard.writeText(text).then(() => notify("Жеке дерексіз нәтиже көшірілді."), () => notify(text));
   else notify(text);
 }
@@ -1015,6 +1017,15 @@ document.addEventListener("click", (event) => {
   }
   if (action === "choose-combo") { state.testMode = "combo"; goTo("tests"); return; }
   if (action === "choose-single") { state.testMode = "subject-practice"; goTo("tests"); return; }
+  if (action === "home-subject") {
+    if (!subjects.some((subject) => subject.id === button.dataset.subject)) return;
+    state.singleSubject = button.dataset.subject;
+    const available = (practiceVariantsBySubject.get(state.singleSubject) || []).find((item) => item.ready);
+    state.practiceVariant = available?.variant || 1;
+    state.testMode = "subject-practice";
+    goTo("tests");
+    return;
+  }
   if (action === "test-mode") { state.testMode = button.dataset.mode; render(); return; }
   if (action === "resume-test") { if (state.activeTest && !state.activeTest.finished) { state.view = "taking"; render(); window.scrollTo({ top: 0, behavior: "smooth" }); } return; }
   if (action === "combo-choice") { state.comboIndex = Number(button.dataset.index); render(); return; }
@@ -1197,7 +1208,7 @@ document.addEventListener("submit", async (event) => {
     store.reports.push({ id: crypto.randomUUID(), questionId, version: question.version || 1, topicId: question.topicId, type: "question-content", errorType, description, reportedAt });
     store.reports = store.reports.slice(-500);
     const typeLabels = { "answer-key": "Жауап кілті күмәнді", "question-wording": "Сұрақ түсініксіз", "answer-options": "Жауап нұсқаларында қате бар", explanation: "Түсіндірмеде қате бар", other: "Басқа мәселе" };
-    state.reportDraftText = `Дайын · сұрақты тексеру өтініші\nID: ${questionId}\nНұсқа: ${question.version || 1}\nПән: ${question.subject}\nТақырып: ${question.topicTitle || question.topicId}\nҚате түрі: ${typeLabels[errorType] || typeLabels.other}\nТүсіндірме: ${description}\nОқушының жеке дерегі қосылмаған.`;
+    state.reportDraftText = `MEJE · сұрақты тексеру өтініші\nID: ${questionId}\nНұсқа: ${question.version || 1}\nПән: ${question.subject}\nТақырып: ${question.topicTitle || question.topicId}\nҚате түрі: ${typeLabels[errorType] || typeLabels.other}\nТүсіндірме: ${description}\nОқушының жеке дерегі қосылмаған.`;
     await saveStore();
     render();
     void copyReportText();

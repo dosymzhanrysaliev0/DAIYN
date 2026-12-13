@@ -266,7 +266,7 @@ export async function importSavedProgress(input) {
     if (new Blob([input]).size > MAX_IMPORT_BYTES) throw new RangeError("Файл 5 МБ-тан үлкен.");
     parsed = JSON.parse(input);
   }
-  if (!isRecord(parsed) || parsed.format !== "daiyn-ubt-progress" || ![1, 2, 3].includes(parsed.schemaVersion) || !isRecord(parsed.data)) throw new TypeError("Бұл файл Дайын деректерінің танылатын көшірмесі емес.");
+  if (!isRecord(parsed) || parsed.format !== "daiyn-ubt-progress" || ![1, 2, 3].includes(parsed.schemaVersion) || !isRecord(parsed.data)) throw new TypeError("Бұл файл MEJE деректерінің танылатын көшірмесі емес.");
   const incoming = cleanProgress(parsed.data);
   const existing = await loadSavedProgress();
   const hasImportedDailyGoal = Number.isInteger(parsed.data.dailyGoalMinutes)
