@@ -386,6 +386,14 @@ try {
 
   await call("Page.navigate", { url: preview + "/?view=tests" });
   await waitForElement(mode);
+  const requestedCombo = examConfig.profileCombos.findIndex((pair) =>
+    pair[0] === "english" && pair[1] === "world-history");
+  assert.notEqual(requestedCombo, -1, "World History + English is in the official profile-combination list");
+  await click(selector("test-mode") + '[data-mode="combo"]');
+  await click(selector("combo-choice") + `[data-index="${requestedCombo}"]`);
+  assert.equal(await count(selector("combo-choice") + '[aria-pressed="true"]'), 1);
+  assert.match(await value("#full-exam-eligibility"), /сарапшы мақұлдауы емес/);
+  assert.match(await value("#full-exam-eligibility"), /ресми ҰБТ нәтижесі саналмайды/);
   await click(selector("start-full-exam"));
   await waitForElement(prompt);
   assert.match(await value(".question-number"), /Сұрақ 1 \/ 120/);
@@ -395,8 +403,16 @@ try {
   const initialTimer = await value("#timer-value");
   await waitForSavedProgress((progress) => progress?.activeTest?.mode === "full-exam", "full exam session persisted");
   const exam = (await readIndexedDBProgress()).activeTest;
+  assert.deepEqual(exam.profileSubjectIds, ["english", "world-history"]);
   assert.equal(exam.endsAt - exam.startedAt, examConfig.durationSeconds * 1000);
   assert.equal(new Set(exam.questions.map((question) => question.id)).size, 120);
+  assert.equal(exam.questions.filter((question) => question.subjectId === "english").length, 40);
+  assert.equal(exam.questions.filter((question) => question.subjectId === "world-history").length, 40);
+  assert.deepEqual(Object.fromEntries(Object.keys(examConfig.answerOptionCounts).map((type) =>
+    [type, exam.questions.filter((question) => question.questionType === type).length])), {
+    "single-choice": 70, "context-single-choice": 30, matching: 10, "multiple-select": 10,
+  });
+  assert.equal(exam.questions.reduce((sum, question) => sum + question.maxPoints, 0), 140);
   assert.ok(exam.questions.every((question) => ["source-verified", "approved"].includes(question.reviewStatus)));
   assert.match(await value(".question-number"), /Дереккөзбен салыстырылған|Сарапшы мақұлдаған/);
 

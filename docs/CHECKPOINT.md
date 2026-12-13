@@ -1,5 +1,14 @@
 # DAIYN жалғастыру нүктесі
 
+## 2026-12-14 · LEVEL 5 · Ағылшын тілі + Дүниежүзі тарихы толық симуляциясы
+
+- **Бастапқы commit** — `af1b368`, тармақ `p0/subject-practice`. Implementation және checkpoint жергілікті commit-термен сақталады; push/merge жасалмайды.
+- **Өзгеріс** — бар ортақ толық ҰБТ механизмін қайталамай, браузер регрессиясы нақты `Ағылшын тілі + Дүниежүзі тарихы` комбинациясын тексереді. Қолданыстағы қордан 120 `source-verified` сұрақ жиналады: 40 міндетті пән сұрағы, әр бейіндік пәннен 40; 140 ұпай, 240 минут, 70/30/10/10 тапсырма түрлері. Жаңа сұрақ қажет болмады.
+- **Қауіпсіздік/мәртебе** — Private Preview-де дереккөзбен салыстыру сарапшы мақұлдауы емес және нәтиже ресми ҰБТ нәтижесі еместігі көрсетіледі. Public режимнің approved-only шектеуі өзгерген жоқ; approved қоры 0 болғандықтан public толық емтихан жабық.
+- **Тексеру** — `npm run check:full` өтті: 43 тест; lint, typecheck, validation; public/source/private build және boundary; Chromium-да 16 пән картасы, 167 практика нұсқасы, 12 профиль жұбының дайындығы және толық 120 сұрақты тапсыру/сақтау/жалғастыру/нәтиже lifecycle-ы. Loopback preview: `http://127.0.0.1:4173/?view=tests`; ағылшын+дүниежүзі тарихы таңдалған.
+- **Сақталған жұмыс** — алдын ала бар `docs/DEPLOYMENT.md`, `docs/QUESTION_QUALITY.md`, `site/privacy.html`, `site/styles.css` өзгерістері осы жұмысқа қосылмады.
+- **Келесі әрекет** — implementation және checkpoint-ті жергілікті commit-пен сақтау; одан кейін 13.1-дегі теңгерімді 16 пәндік өсімді жалғастыру. Push/merge/жариялау жоқ.
+
 ## 2026-12-14 · 13.1 · математика пәнінің 11-нұсқасы
 
 - **Commit** — алдыңғы checkpoint `219a9cd`; математика контенті, manifest, регрессия тесті және progress docs `6c33ce6` (`Add source-checked mathematics variant 11`) commit-інде. `p0/subject-practice`; push/merge жасалған жоқ. Бұрыннан бар төрт unstaged өзгеріс (`docs/DEPLOYMENT.md`, `docs/QUESTION_QUALITY.md`, `site/privacy.html`, `site/styles.css`) сақталды және осы commit-ке кірмеді.
