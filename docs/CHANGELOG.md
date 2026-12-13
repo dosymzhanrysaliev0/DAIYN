@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-14 · MEJE redesign · R3
+
+- `npm run check:full` толық өтті: 43 unit test, lint, typecheck, question validation, public/source/private build, build boundary және Chromium browser regression.
+- Басты бет, барлық студент көріністері, пән guide, privacy және local admin үшін MEJE brand/system тексерілді; пән карточкалары тек ат пен «20 сұрақ» көрсетеді.
+- Қор, емтихан логикасы, 16 пән, 167 local Preview нұсқасы, 12 жұп, IndexedDB/localStorage форматтары және public approved-only қорғаныс сақталды.
+- Жария push, merge немесе deployment жасалмады; жұмыс тек `feature/meje-redesign` тармағындағы жеке worktree-де сақталды.
+
 ## 2026-12-14 · MEJE redesign · R2
 
 - Қолданушы беттерінің барлық негізгі көріністеріне MEJE shared design tokens қолданылды; тест, нәтиже, профиль, кітапхана, кесте және auth көріністері бар CSS жүйесін пайдаланады.

@@ -1,5 +1,13 @@
 # DAIYN жалғастыру нүктесі
 
+## 2026-12-14 · MEJE redesign · R3
+
+- **Тармақ/worktree** — `feature/meje-redesign`; қайта өту үшін жеке worktree `/Users/dosymzhanicloud.com/Documents/Codex/2026-12-05/referenced-chatgpt-conversation-this-is-an/outputs/daiyn-meje-redesign`.
+- **Тексеру** — `npm run check:full` өтті: 43 тест, lint, typecheck, validate, public/dev/private builds, build boundary және Chromium offline/full-exam/mobile/theme scenario.
+- **Сақталған дизайн** — Linear минимализм, #101114/#191C22/#292D36/#F5F6F8/#8CA5F5, жүйелік/жарық/қараңғы режимдер, SVG навигация, 60 px негізгі батырмалар және responsive mobile bottom navigation.
+- **Сақталған функциялар** — сұрақ банкі, толық ҰБТ, прогресс, кітапхана, кесте, profile/auth прототипі және local admin; IndexedDB/localStorage кілттерін және public approved-only қорғанысты өзгертуге болмайтын ережелер сақталды.
+- **Қалғаны** — worktree тек локалдық redesign дайын; push/merge/deploy жоқ. Келесі жұмысққа owner егер толық барлық беттер мен final visual QA мақұлдаса осы branch-те жалғастыруға болады.
+
 ## 2026-12-14 · MEJE redesign · R2
 
 - **Commit** — R1 `ba0748d`, R2 `d43fb31`; екі commit жергілікті `feature/meje-redesign` тармағында, push/merge жоқ.
