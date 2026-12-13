@@ -397,6 +397,7 @@ test("history library contains 100 dated events for each history subject", async
 test("all manifest question banks validate and preserve their real review statuses", async () => {
   const manifest = await json("site/data/manifest.json");
   const config = await json("site/data/exam-config.json");
+  const specifications = await json("site/data/subject-specifications.json");
   const banks = {};
   let count = 0;
   let drafts = 0;
@@ -436,6 +437,10 @@ test("all manifest question banks validate and preserve their real review status
   assert.equal(balancedDraftRound.length, 16);
   assert.equal(new Set(balancedDraftRound.map((question) => question.subjectId)).size, 16);
   assert.ok(balancedDraftRound.every((question) => question.reviewStatus === "draft" && question.practiceVariant === undefined));
+  assert.ok(balancedDraftRound.every((question) => {
+    const sections = specifications.subjects.find((subject) => subject.id === question.subjectId)?.officialSections ?? [];
+    return sections.includes(question.officialSection) && question.subtopic && question.learningObjective;
+  }));
   assert.equal(sourceVerified, count - drafts);
   assert.equal(practiceQuestions, 3200);
   for (const combo of config.profileCombos) {
