@@ -1,4 +1,4 @@
-import { MAX_PRACTICE_VARIANT, getMatchingOptions, scoreTest } from "./core.js?v=14";
+import { MAX_PRACTICE_VARIANT, getMatchingOptions, scoreTest } from "./core.js?v=15";
 
 const DATABASE = "daiyn-ubt-progress";
 const DATABASE_VERSION = 1;
@@ -34,6 +34,7 @@ function cleanProgress(value) {
   const pair = profile.profileSubjectIds;
   const profileSubjectIds = Array.isArray(pair) && pair.length === 2 && pair.every(isSafeId) && pair[0] !== pair[1] ? [...pair] : [];
   const studyProfile = { targetScore, profileSubjectIds };
+  if (Object.hasOwn(profile, "examDate")) studyProfile.examDate = isDateKey(profile.examDate) ? profile.examDate : null;
   const activeTest = sanitizeTest(value.activeTest, false);
   const latestResult = sanitizeTest(value.latestResult, true);
   return { schemaVersion: 3, attempts, checks, tasks, minutesByDate, readMaterials, reports, reviewItems, dailyGoalMinutes, studyProfile, activeTest, latestResult };
@@ -66,7 +67,7 @@ function cleanReviewItems(value) {
 }
 
 function isRecord(value) { return Boolean(value) && typeof value === "object" && !Array.isArray(value); }
-function isDateKey(value) {
+export function isDateKey(value) {
   if (typeof value !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
   const date = new Date(`${value}T12:00:00Z`);
   return !Number.isNaN(date.valueOf()) && date.toISOString().slice(0, 10) === value;
@@ -284,7 +285,7 @@ export async function importSavedProgress(input) {
     reports: [...existing.reports, ...incoming.reports].slice(-500),
     reviewItems: [...new Map([...existing.reviewItems, ...incoming.reviewItems].map((item) => [item.id, item])).values()].slice(-MAX_REVIEW_ITEMS),
     dailyGoalMinutes: hasImportedDailyGoal ? incoming.dailyGoalMinutes : existing.dailyGoalMinutes,
-    studyProfile: isRecord(parsed.data.studyProfile) ? incoming.studyProfile : existing.studyProfile,
+    studyProfile: isRecord(parsed.data.studyProfile) ? { ...existing.studyProfile, ...incoming.studyProfile } : existing.studyProfile,
     activeTest: incoming.activeTest || existing.activeTest,
     latestResult: incoming.latestResult || existing.latestResult,
   });

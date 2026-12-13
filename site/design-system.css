@@ -974,3 +974,28 @@ html[data-theme="dark"] .sidebar-bottom small b {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+.adaptive-plan {
+  margin-bottom: 16px;
+}
+
+.adaptive-days {
+  display: grid;
+  gap: 8px;
+  padding: 0;
+  list-style: none;
+}
+
+.adaptive-day {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.adaptive-day small {
+  display: block;
+  color: var(--muted);
+}

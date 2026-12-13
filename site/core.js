@@ -338,6 +338,38 @@ function addDays(dateKey, days) {
   return date.toISOString().slice(0, 10);
 }
 
+export function buildAdaptivePlan(progress, today, subjectIds, maxExamPoints = 140) {
+  const { examDate, targetScore } = progress.studyProfile;
+  const daysLeft = examDate ? Math.round((Date.parse(examDate) - Date.parse(today)) / 86_400_000) : null;
+  const scope = new Set(subjectIds);
+  const comparable = progress.attempts.filter((attempt) => attempt.maxPoints === maxExamPoints && attempt.total === 120
+    && subjectIds.length === 5 && attempt.bySubject?.length === scope.size
+    && attempt.bySubject.every((subject) => scope.has(subject.subjectId)));
+  const baseline = [...comparable].sort((a, b) => b.date.localeCompare(a.date))[0]?.points ?? null;
+  const scoreGap = baseline === null || targetScore === null ? null : Math.max(0, targetScore - baseline);
+  const learningAttempts = progress.attempts.filter((attempt) => attempt.mode !== "review");
+  const weak = getWeakTopics(learningAttempts).filter((topic) => scope.has(topic.subjectId));
+  const topicPerformance = aggregateTopicPerformance(learningAttempts);
+  const sampledCount = (id) => topicPerformance.filter((topic) => topic.subjectId === id).reduce((sum, topic) => sum + topic.questions, 0);
+  const leastPracticed = [...subjectIds].sort((left, right) => sampledCount(left) - sampledCount(right));
+  const horizon = daysLeft === null ? 7 : Math.max(0, Math.min(7, daysLeft));
+  const close = daysLeft !== null && daysLeft <= 14;
+  const block = close || scoreGap >= 20 ? 30 : 20;
+  const lateReview = progress.reviewItems.filter((item) => scope.has(item.question.subjectId) && item.dueAt <= today).length;
+  const days = [];
+  for (let offset = 0; offset < horizon; offset += 1) {
+    const date = addDays(today, offset);
+    const pendingMinutes = progress.tasks.filter((item) => item.date === date && !item.done).reduce((sum, item) => sum + item.minutes, 0);
+    const minutes = Math.max(0, Math.min(block, progress.dailyGoalMinutes - (progress.minutesByDate[date] || 0) - pendingMinutes));
+    if (!minutes) continue;
+    const topic = weak.length ? weak[offset % weak.length] : null;
+    const subjectId = topic?.subjectId || leastPracticed[offset % leastPracticed.length];
+    const review = offset === 0 && lateReview > 0;
+    if (review || subjectId) days.push({ date, minutes, action: review ? "review" : topic ? "practice" : "diagnostic", subjectId, topicId: topic?.topicId, topic: topic?.topic });
+  }
+  return { daysLeft, baseline, scoreGap, days };
+}
+
 export function scheduleSpacedReview(item, correct, reviewedAt) {
   const repetitions = correct ? Math.min(10, (item.repetitions || 0) + 1) : 0;
   const intervals = [1, 3, 7, 14, 30];

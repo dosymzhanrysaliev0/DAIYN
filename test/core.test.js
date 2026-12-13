@@ -4,8 +4,8 @@ import { readFile } from "node:fs/promises";
 import { runInNewContext } from "node:vm";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { preparePersonalQuestions, diagnosticLevel, aggregateTopicPerformance, difficultyQuotas, findDuplicatePrompts, findAnswerPositionImbalances, fullExamSubjectReadiness, getPracticeVariantCounts, getWeakTopics, gradeQuestion, isPrivateExamPreview, isValidPracticeSelection, prepareFullExamQuestions, preparePracticeQuestions, prepareSubjectQuestions, prepareTestQuestions, resolvePracticeMode, scheduleSpacedReview, scoreTest, shuffle, validateExamConfiguration, validateQuestion } from "../site/core.js";
-import { importSavedProgress, loadSavedProgress, normalizeProgress, saveSavedProgress } from "../site/progress-store.js";
+import { buildAdaptivePlan, preparePersonalQuestions, diagnosticLevel, aggregateTopicPerformance, difficultyQuotas, findDuplicatePrompts, findAnswerPositionImbalances, fullExamSubjectReadiness, getPracticeVariantCounts, getWeakTopics, gradeQuestion, isPrivateExamPreview, isValidPracticeSelection, prepareFullExamQuestions, preparePracticeQuestions, prepareSubjectQuestions, prepareTestQuestions, resolvePracticeMode, scheduleSpacedReview, scoreTest, shuffle, validateExamConfiguration, validateQuestion } from "../site/core.js";
+import { emptyProgress, importSavedProgress, loadSavedProgress, normalizeProgress, saveSavedProgress } from "../site/progress-store.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const json = async (name) => JSON.parse(await readFile(path.join(root, name), "utf8"));
@@ -939,4 +939,29 @@ test("personal practice respects difficulty, topic and preview eligibility", asy
   assert.throws(() => preparePersonalQuestions(subject, bank), RangeError);
   assert.match(diagnosticLevel({ percent: 0, unanswered: 12 }, 12), /жауап аз/);
   assert.match(diagnosticLevel({ percent: 83, unanswered: 0 }, 12), /меңгерілген/);
+});
+
+test("adaptive plan respects exam date, score gap, due items and time already scheduled", () => {
+  const subjects = ["a", "b", "c", "d", "e"];
+  const progress = {
+    ...emptyProgress(),
+    studyProfile: { examDate: "2026-12-17", targetScore: 110, profileSubjectIds: ["d", "e"] },
+    attempts: [{ mode: "full-exam", date: "2026-12-13", total: 120, points: 80, maxPoints: 140,
+      bySubject: subjects.map((subjectId) => ({ subjectId })),
+      byTopic: [{ subjectId: "d", topicId: "angles", topic: "Angles", total: 6, points: 2, maxPoints: 6 }] }],
+    reviewItems: [{ dueAt: "2026-12-14", question: { subjectId: "d" } }],
+    minutesByDate: { "2026-12-14": 10 },
+    tasks: [{ date: "2026-12-15", minutes: 20, done: false }],
+  };
+  const plan = buildAdaptivePlan(progress, "2026-12-14", subjects);
+  assert.equal(plan.daysLeft, 3);
+  assert.equal(plan.scoreGap, 30);
+  assert.deepEqual(plan.days.map(({ date, minutes, action }) => [date, minutes, action]), [
+    ["2026-12-14", 20, "review"], ["2026-12-15", 10, "practice"], ["2026-12-16", 30, "practice"],
+  ]);
+  assert.equal(plan.days[1].topicId, "angles");
+  assert.deepEqual(buildAdaptivePlan(progress, "2026-12-17", subjects).days, []);
+  assert.equal(buildAdaptivePlan(progress, "2026-12-14", ["a", "b", "c", "d", "f"]).baseline, null);
+  assert.equal(normalizeProgress(progress).studyProfile.examDate, "2026-12-17");
+  assert.equal(normalizeProgress({ studyProfile: { examDate: "2026-02-30" } }).studyProfile.examDate, null);
 });

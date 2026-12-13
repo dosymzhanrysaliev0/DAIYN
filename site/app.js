@@ -1,5 +1,5 @@
-import { preparePersonalQuestions, diagnosticLevel, prepareTestQuestions, prepareFullExamQuestions, preparePracticeQuestions, isValidPracticeSelection, scoreTest, findDuplicatePrompts, validateQuestion, resolvePracticeMode, isPrivateExamPreview, getMatchingOptions, getWeakTopics, scheduleSpacedReview, validateExamConfiguration, shuffle } from "./core.js?v=14";
-import { clearSavedProgress, emptyProgress, exportSavedProgress, importSavedProgress, loadSavedProgress, normalizeProgress, saveSavedProgress } from "./progress-store.js?v=10";
+import { buildAdaptivePlan, preparePersonalQuestions, diagnosticLevel, prepareTestQuestions, prepareFullExamQuestions, preparePracticeQuestions, isValidPracticeSelection, scoreTest, findDuplicatePrompts, validateQuestion, resolvePracticeMode, isPrivateExamPreview, getMatchingOptions, getWeakTopics, scheduleSpacedReview, validateExamConfiguration, shuffle } from "./core.js?v=15";
+import { isDateKey, clearSavedProgress, emptyProgress, exportSavedProgress, importSavedProgress, loadSavedProgress, normalizeProgress, saveSavedProgress } from "./progress-store.js?v=11";
 import { additionalStudyMaterials } from "./library-content.js?v=1";
 
 const app = document.querySelector("#app");
@@ -661,6 +661,30 @@ function maxScheduleKey() { return todayKey(maxScheduleDate()); }
 function scheduleDateIsSelectable(dateKey) {
   return dateKey >= todayKey() && dateKey <= maxScheduleKey();
 }
+function adaptivePlanView() {
+  const profile = store.studyProfile;
+  const plannedSubjects = [...new Set([...mandatorySubjectIds, ...profile.profileSubjectIds])].filter((id) => subjectById.has(id));
+  const today = todayKey();
+  const plan = buildAdaptivePlan(store, today, plannedSubjects);
+  const dateText = plan.daysLeft === null ? "Емтихан күнін кабинетте белгіле." : plan.daysLeft < 0
+    ? "Белгіленген емтихан күні өтті." : plan.daysLeft === 0 ? "Емтихан бүгін." : `Емтиханға ${plan.daysLeft} күн қалды.`;
+  const targetText = profile.targetScore === null ? "Мақсатты баллды кабинетте белгіле."
+    : plan.baseline === null ? `Мақсат ${profile.targetScore}/140. Айырманы есептеу үшін таңдаған пән жұбыңмен толық тест тапсыр.`
+    : `Соңғы толық тест ${plan.baseline}/140. Мақсат ${profile.targetScore}/140 · айырма ${plan.scoreGap} балл.`;
+  const rows = plan.days.map((item) => {
+    const label = item.action === "review" ? "Кезегі келген сұрақтар"
+      : item.action === "practice" ? `${subjectName(item.subjectId)} · ${item.topic}` : `${subjectName(item.subjectId)} · диагностика`;
+    const action = item.action === "review" ? 'data-action="review-due"'
+      : `data-action="start-planned-practice" data-subject="${escapeHtml(item.subjectId)}" data-topic="${escapeHtml(item.topicId || "")}"`;
+    return `<li class="adaptive-day"><div><strong>${escapeHtml(label)}</strong><small>${formatDate(item.date)} · ${item.minutes} минут</small></div>
+      ${item.date === today ? `<button class="button button-quiet button-small" ${action}>Бастау</button>` : ""}</li>`;
+  }).join("");
+  return `<section class="card card-pad adaptive-plan" id="adaptive-study-plan"><h2>Бейімделетін оқу жоспары</h2>
+    <p>${dateText} ${targetText}</p>
+    ${rows ? `<ul class="adaptive-days">${rows}</ul>` : `<p class="muted">${plan.daysLeft !== null && plan.daysLeft <= 0 ? "Жаңа күнді кабинетте белгілеуге болады." : "Алдағы күндерге қосымша оқу уақыты қажет емес."}</p>`}
+    <button class="section-link" data-view="profile">Мақсат пен күнді баптау</button></section>`;
+}
+
 function scheduleView() {
   const dayNames = ["Дүйсенбі","Сейсенбі","Сәрсенбі","Бейсенбі","Жұма","Сенбі","Жексенбі"];
   const today = todayKey();
@@ -679,6 +703,7 @@ function scheduleView() {
   const minutesToday = store.minutesByDate[today] || 0;
   const goal = store.dailyGoalMinutes || 30;
   return `${pageHeading("ӨЗ КЕСТЕҢ", "Дайындықты өз уақытыңа сыйғыз.", "Апталық жоспарыңды құр, орындалған тақырыпты белгіле. Кесте осы құрылғыда сақталады.")}
+    ${adaptivePlanView()}
     <section class="card daily-goal-card"><div><div class="eyebrow">БҮГІНГІ ОҚУ МАҚСАТЫ</div><strong>${minutesToday} / ${goal} минут</strong><p>${minutesToday >= goal ? "Мақсат орындалды. Керемет!" : `Тағы ${goal - minutesToday} минут оқуға уақыт бөл.`}</p></div><form class="goal-inline-form" data-daily-goal-form><label class="field-label" for="schedule-daily-goal">Күндік мақсат</label><select id="schedule-daily-goal" name="dailyGoalMinutes">${[15,20,30,45,60,90,120].map((minutes)=>`<option value="${minutes}" ${goal===minutes?"selected":""}>${minutes} минут</option>`).join("")}</select><button class="button button-quiet button-small">Сақтау</button></form></section>
     <div class="schedule-toolbar"><div><div class="eyebrow">${state.scheduleWeekOffset === 0 ? "ОСЫ АПТА" : state.scheduleWeekOffset > 0 ? "КЕЛЕСІ АПТАЛАР" : "ӨТКЕН АПТАЛАР"}</div><strong>${formatDate(weekStart,{day:"numeric",month:"long"})} – ${formatDate(weekEnd,{day:"numeric",month:"long"})}</strong><div class="week-summary">${weekTasks.length} жоспар · ${completedTasks.length} орындалды · ${completedMinutes}/${plannedMinutes} минут</div></div><div class="week-controls"><button class="button button-quiet button-small" data-action="schedule-week" data-step="-1" aria-label="Алдыңғы апта">←</button><button class="button button-quiet button-small" data-action="schedule-current" ${state.scheduleWeekOffset === 0 ? "disabled" : ""}>Осы апта</button><button class="button button-quiet button-small" data-action="schedule-week" data-step="1" aria-label="Келесі апта" ${canMoveForward ? "" : "disabled"}>Келесі <span aria-hidden="true">→</span></button></div></div><div class="week-grid">${dayCards}</div>
     <form class="card add-task-card" id="add-task-form"><label class="field-label">Күні<input name="date" type="date" min="${today}" max="${maxScheduleKey()}" value="${defaultDate}" required></label><label class="field-label">Пән<select name="subject">${validSubjects}</select></label><label class="field-label">Уақыты<select name="minutes"><option value="15">15 минут</option><option value="20" selected>20 минут</option><option value="30">30 минут</option><option value="45">45 минут</option></select></label><button class="button button-primary">Кестеге қосу</button></form>
@@ -917,7 +942,7 @@ function loadHistory() {
 
 function profileView() {
   const comboIndex = savedComboIndex();
-  const { targetScore } = store.studyProfile;
+  const { targetScore, examDate } = store.studyProfile;
   const totalTests = store.attempts.length;
   const averageAccuracy = totalTests
     ? Math.round(store.attempts.reduce((sum, attempt) => sum + accuracy(attempt), 0) / totalTests)
@@ -941,6 +966,7 @@ function profileView() {
     <p id="profile-best-score">${summary} Мақсатың мен пән жұбы осы браузерде сақталады.</p>
     <p id="profile-pair-label"><strong>Бейіндік пәндер:</strong> ${comboIndex >= 0 ? escapeHtml(comboNames(comboPairs[comboIndex]).join(" + ")) : "Әлі таңдалмаған"}.</p>
     <form id="study-profile-form" class="study-profile-form">
+      <label class="field-label">ҰБТ күні<input name="examDate" type="date" value="${examDate ?? ""}"></label>
       <label class="field-label">Мақсатты ҰБТ баллы<input id="profile-target-score" name="targetScore" type="number" min="1" max="140" placeholder="1–140" value="${targetScore ?? ""}"></label>
       <label class="field-label">Бейіндік пән жұбы<select name="profileCombo"><option value="">Әлі таңдамадым</option>
         ${comboPairs.map((pair, index) => `<option value="${index}" ${index === comboIndex ? "selected" : ""}>${escapeHtml(comboNames(pair).join(" + "))}</option>`).join("")}</select></label>
@@ -1151,6 +1177,11 @@ document.addEventListener("click", (event) => {
     if (/^\d{4}-\d{2}-\d{2}$/.test(button.dataset.date)) state.selectedProgressDate = button.dataset.date;
     render(); return;
   }
+  if (action === "start-planned-practice") {
+    const topicId = button.dataset.topic;
+    void startPersonalTest(topicId ? "personal-practice" : "diagnostic", button.dataset.subject, topicId);
+    return;
+  }
   if (action === "start-weak-topic") {
     const topic = getWeakTopics(store.attempts).find((item) => item.subjectId === button.dataset.subject && item.topicId === button.dataset.topic);
     if (topic) void startPersonalTest("personal-practice", topic.subjectId, topic.topicId);
@@ -1280,13 +1311,14 @@ document.addEventListener("submit", async (event) => {
     const data = new FormData(event.target);
     const rawScore = data.get("targetScore");
     const rawCombo = data.get("profileCombo");
+    const examDate = data.get("examDate") || null;
     const targetScore = rawScore === "" ? null : Number(rawScore);
     const profileSubjectIds = rawCombo === "" ? [] : comboPairs[Number(rawCombo)];
-    if ((targetScore !== null && (!Number.isInteger(targetScore) || targetScore < 1 || targetScore > 140)) || !profileSubjectIds) {
-      notify("Мақсатты балл мен пән жұбын қайта тексер.");
+    if ((targetScore !== null && (!Number.isInteger(targetScore) || targetScore < 1 || targetScore > 140)) || !profileSubjectIds || (examDate !== null && !isDateKey(examDate))) {
+      notify("Мақсатты баллды, емтихан күнін және пән жұбын қайта тексер.");
       return;
     }
-    store.studyProfile = { targetScore, profileSubjectIds: [...profileSubjectIds] };
+    store.studyProfile = { targetScore, examDate, profileSubjectIds: [...profileSubjectIds] };
     state.comboIndex = Math.max(0, savedComboIndex());
     const saved = await saveStore();
     render();
