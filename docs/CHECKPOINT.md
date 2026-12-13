@@ -4,6 +4,7 @@
 
 - **Commit** — `e479113` (`Add balanced draft seeds for all subjects`), бастапқы `bb14885`, тармақ `p0/subject-practice`. Бұрыннан бар төрт өзгеріс (`docs/DEPLOYMENT.md`, `docs/QUESTION_QUALITY.md`, `site/privacy.html`, `site/styles.css`) commit-ке қосылмады және жұмыс ағашында сақталды.
 - **Metadata commit** — `7c06179` (`Align draft seeds with official topic metadata`); барлық 16 draft үшін ресми бөлім атауы мен оқу мақсаты тексерілді. Оны дереккөз немесе пән маманы тексеруі деп есептеме.
+- **Source-check commit** — `bb75196` (`Verify source claims in balanced draft seeds`); 10 сұрақтың claim-і мен жауабы дереккөзбен салыстырылды, алты сұрақ `draft` күйінде қалды. Қолданыстағы практика жинағына жаңа сұрақ кірмеді.
 - **Өзгеріс** — 16 пәннің әрқайсына бір авторлық жоба сұрағы қосылды; әрқайсында ішкі тақырып, оқу мақсаты және 2026 спецификациясымен дәл сәйкес бөлім бар. Дәл дереккөзбен салыстырылған 10-ы `source-verified`, қалған 6-уы `draft`; ешқайсысына `practiceVariant` берілмеді.
 - **Қор** — 3436 жалпы жазба, 56 draft, 3380 source-verified; 180 source-verified жазба нұсқасыз. Practice-eligible 3200 (әр пәнде 200), 160 дайын local нұсқа, 0 approved өзгеріссіз.
 - **Тексеру** — `npm run check:changed` өтті: 43 тест, lint, typecheck, validate, coverage, public/private build шекарасы және Chromium регрессиясы. Тест 16 draft-тың пәндерге біркелкі бөлінуін және practice eligibility-ге кірмейтінін тексереді.
