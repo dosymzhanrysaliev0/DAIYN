@@ -153,6 +153,13 @@ try {
   await Promise.all([call("Runtime.enable"), call("Page.enable"), call("Network.enable")]);
   await call("Page.navigate", { url: preview + "/?view=tests" });
   await waitForElement(mode);
+  for (const [key, code, windowsVirtualKeyCode] of [["Tab", "Tab", 9], ["Enter", "Enter", 13]]) {
+    for (const type of ["keyDown", "keyUp"]) {
+      await call("Input.dispatchKeyEvent", { type, key, code, windowsVirtualKeyCode });
+    }
+    assert.equal(await evaluate("document.activeElement.matches(" + JSON.stringify(key === "Tab" ? ".skip-link" : "#app") + ")"), true,
+      `keyboard bypass after ${key}`);
+  }
   await click(mode);
   const manifest = JSON.parse(await readFile("dist-preview/data/manifest.json", "utf8"));
   const examConfig = JSON.parse(await readFile("dist-preview/data/exam-config.json", "utf8"));

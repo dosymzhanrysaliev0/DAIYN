@@ -90,7 +90,12 @@ if (preview) {
   for (const file of files.filter((entry) => entry.endsWith(".html"))) {
     const page = path.join(output, file);
     const html = await readFile(page, "utf8");
-    await writeFile(page, html.replace(/<head[^>]*>/i, '$&<meta name="robots" content="noindex, nofollow">'));
+    const robotsMeta = '<meta name="robots" content="noindex, nofollow">';
+    const previousRobotsMeta = /<meta\s+name=["']robots["'][^>]*>/gi;
+    const previewHtml = previousRobotsMeta.test(html)
+      ? html.replace(previousRobotsMeta, robotsMeta)
+      : html.replace(/<head[^>]*>/i, `$&${robotsMeta}`);
+    await writeFile(page, previewHtml);
   }
   await writeFile(path.join(output, "robots.txt"), "User-agent: *\nDisallow: /\n");
   const headersPath = path.join(output, "_headers");

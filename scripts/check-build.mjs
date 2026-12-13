@@ -41,6 +41,11 @@ const pages = [
   ["subjects/index.html", `${origin}/subjects/`, "CollectionPage"],
   ...manifest.subjects.map((subject) => [`subjects/${subject.id}/index.html`, `${origin}/subjects/${subject.id}/`, "WebPage"]),
 ];
+const totalQuestionCount = manifest.subjects.reduce((total, subject) => total + subject.questionCount, 0);
+const directory = await read("subjects/index.html");
+if (!directory.includes(`${manifest.subjects.length} пәнде ${totalQuestionCount} жазба бар.`)) {
+  errors.push("Subject directory must show the current total bank count.");
+}
 for (const [file, canonical, expectedType] of pages) {
   let html;
   try { html = await read(file); } catch { errors.push(`Built page is missing: ${file}`); continue; }
@@ -57,6 +62,10 @@ for (const [file, canonical, expectedType] of pages) {
 for (const subject of manifest.subjects) {
   const html = await read(`subjects/${subject.id}/index.html`);
   if (!html.includes("official-section") && !html.includes("guide-sections")) errors.push(`${subject.id}: official subject sections were not rendered.`);
+  for (const combo of manifest.combos.filter((pair) => pair.includes(subject.id))) {
+    const related = combo.find((id) => id !== subject.id);
+    if (!html.includes(`href="../${related}/"`)) errors.push(`${subject.id}: broken related subject link for ${related}.`);
+  }
   const bankPath = path.join(dist, "data", subject.file);
   let builtBank;
   try { builtBank = await readFile(bankPath, "utf8"); }
@@ -96,7 +105,10 @@ if (process.argv.includes("--previews")) {
       errors.push(`${folder}: preview indexing restrictions are missing.`);
     }
     for (const file of pages.map(([file]) => file)) {
-      if (!(await readPreview(file)).includes('name="robots" content="noindex, nofollow"')) errors.push(`${folder}/${file}: noindex meta is missing.`);
+      const previewRobots = (await readPreview(file)).match(/<meta name="robots"[^>]*>/g) || [];
+      if (previewRobots.length !== 1 || !previewRobots[0].includes('content="noindex, nofollow"')) {
+        errors.push(`${folder}/${file}: expected one noindex meta directive.`);
+      }
     }
     for (const subject of manifest.subjects) {
       const previewBank = JSON.parse(await readPreview(`data/${subject.file}`));
