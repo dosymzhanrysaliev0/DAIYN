@@ -2,7 +2,7 @@
 
 ## 2026-12-13 · 13.1 · 16 пәнге тең draft айналымы
 
-- **Бастапқы commit** — `bb14885`, тармақ `p0/subject-practice`; бастапқы жұмыс ағашында төрт бөлек құжат/UI өзгерісі бар еді, олар осы өзгеріске қосылмауы керек.
+- **Commit** — `e479113` (`Add balanced draft seeds for all subjects`), бастапқы `bb14885`, тармақ `p0/subject-practice`. Бұрыннан бар төрт өзгеріс (`docs/DEPLOYMENT.md`, `docs/QUESTION_QUALITY.md`, `site/privacy.html`, `site/styles.css`) commit-ке қосылмады және жұмыс ағашында сақталды.
 - **Өзгеріс** — 16 пәннің әрқайсына бір авторлық жоба сұрағы қосылды. Барлығы `draft`, `practiceVariant` берілмеген; сыртқы дереккөзі мен құқықтары расталмағандықтан дайын нұсқаға не 3200 eligible сұраққа қосылмайды. Контент сайтта пайдаланылмайды.
 - **Қор** — 3436 жалпы жазба, 66 draft, 3370 source-verified; practice-eligible 3200 (әр пәнде 200), 160 дайын local нұсқа, 0 approved.
 - **Тексеру** — `npm run check:changed` өтті: 43 тест, lint, typecheck, validate, coverage, public/private build шекарасы және Chromium регрессиясы. Тест 16 draft-тың пәндерге біркелкі бөлінуін және practice eligibility-ге кірмейтінін тексереді.
