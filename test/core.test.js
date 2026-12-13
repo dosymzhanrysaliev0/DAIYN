@@ -4,7 +4,7 @@ import { readFile } from "node:fs/promises";
 import { runInNewContext } from "node:vm";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { aggregateTopicPerformance, difficultyQuotas, findDuplicatePrompts, findAnswerPositionImbalances, fullExamSubjectReadiness, getPracticeVariantCounts, getWeakTopics, gradeQuestion, isPrivateExamPreview, isValidPracticeSelection, prepareFullExamQuestions, preparePracticeQuestions, prepareSubjectQuestions, prepareTestQuestions, resolvePracticeMode, scheduleSpacedReview, scoreTest, shuffle, validateExamConfiguration, validateQuestion } from "../site/core.js";
+import { preparePersonalQuestions, diagnosticLevel, aggregateTopicPerformance, difficultyQuotas, findDuplicatePrompts, findAnswerPositionImbalances, fullExamSubjectReadiness, getPracticeVariantCounts, getWeakTopics, gradeQuestion, isPrivateExamPreview, isValidPracticeSelection, prepareFullExamQuestions, preparePracticeQuestions, prepareSubjectQuestions, prepareTestQuestions, resolvePracticeMode, scheduleSpacedReview, scoreTest, shuffle, validateExamConfiguration, validateQuestion } from "../site/core.js";
 import { importSavedProgress, loadSavedProgress, normalizeProgress, saveSavedProgress } from "../site/progress-store.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -916,4 +916,27 @@ test("every navigation button points to a rendered page", async () => {
   const viewMap = source.match(/const views = \{([^}]+)\}/)?.[1] || "";
   const pages = new Set([...viewMap.matchAll(/([a-z-]+):\s*[a-zA-Z]+View/g)].map((match) => match[1]));
   for (const view of buttons) assert.ok(pages.has(view), `missing page for ${view}`);
+});
+
+test("personal practice respects difficulty, topic and preview eligibility", async () => {
+  const subject = { id: "mathematics", name: "Математика" };
+  const bank = await json("site/data/questions/mathematics.json");
+  const quiz = preparePersonalQuestions(subject, bank, { diagnostic: true, includeDevelopmentContent: true }, () => 0.25);
+  assert.equal(quiz.length, 12);
+  assert.equal(new Set(quiz.map((item) => item.id)).size, 12);
+  assert.ok(new Set(quiz.map((item) => item.topicId)).size > 3);
+  for (const [difficulty, count] of Object.entries(difficultyQuotas(12))) {
+    assert.equal(quiz.filter((item) => item.difficulty === difficulty).length, count);
+  }
+  for (const question of quiz.filter((item) => item.questionType.endsWith("single-choice"))) {
+    const original = bank.topics.flatMap((topic) => topic.questions).find((item) => item.id === question.id);
+    assert.equal(question.answers[question.correctIndex], original.answers[original.correctIndex]);
+  }
+  const first = quiz[0];
+  const focused = preparePersonalQuestions(subject, bank, { topicId: first.topicId, difficulty: first.difficulty, includeDevelopmentContent: true });
+  assert.ok(focused.length > 0 && focused.length <= 10);
+  assert.ok(focused.every((item) => item.topicId === first.topicId && item.difficulty === first.difficulty));
+  assert.throws(() => preparePersonalQuestions(subject, bank), RangeError);
+  assert.match(diagnosticLevel({ percent: 0, unanswered: 12 }, 12), /жауап аз/);
+  assert.match(diagnosticLevel({ percent: 83, unanswered: 0 }, 12), /меңгерілген/);
 });

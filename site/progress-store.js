@@ -1,4 +1,4 @@
-import { MAX_PRACTICE_VARIANT, getMatchingOptions, scoreTest } from "./core.js?v=13";
+import { MAX_PRACTICE_VARIANT, getMatchingOptions, scoreTest } from "./core.js?v=14";
 
 const DATABASE = "daiyn-ubt-progress";
 const DATABASE_VERSION = 1;
@@ -8,6 +8,7 @@ const LEGACY_KEY = "daiyn-ubt-progress-v1";
 const MAX_IMPORT_BYTES = 5_000_000;
 const MAX_TASKS = 200;
 const MAX_REVIEW_ITEMS = 100;
+const TEST_MODES = new Set(["combo", "single", "single-demo", "subject-practice", "full-exam", "review", "diagnostic", "personal-practice"]);
 const REPORT_ERROR_TYPES = new Set(["answer-key", "question-wording", "answer-options", "explanation", "other"]);
 let lastSaveRevision = 0;
 
@@ -20,7 +21,7 @@ export function normalizeProgress(value) { return cleanProgress(value); }
 function cleanProgress(value) {
   const empty = emptyProgress();
   if (!value || typeof value !== "object" || Array.isArray(value)) return empty;
-  const attempts = Array.isArray(value.attempts) ? value.attempts.filter(isValidAttempt).map((item) => ({ id: item.id, title: item.title, date: item.date, correct: item.correct, partial: item.partial || 0, points: item.points || 0, maxPoints: item.maxPoints || item.total, percent: item.percent, total: item.total, elapsedMinutes: item.elapsedMinutes || 0, bySubject: cleanStats(item.bySubject), byTopic: cleanStats(item.byTopic) })) : [];
+  const attempts = Array.isArray(value.attempts) ? value.attempts.filter(isValidAttempt).map((item) => ({ id: item.id, mode: TEST_MODES.has(item.mode) ? item.mode : undefined, title: item.title, date: item.date, correct: item.correct, partial: item.partial || 0, points: item.points || 0, maxPoints: item.maxPoints || item.total, percent: item.percent, total: item.total, elapsedMinutes: item.elapsedMinutes || 0, bySubject: cleanStats(item.bySubject), byTopic: cleanStats(item.byTopic) })) : [];
   const tasks = Array.isArray(value.tasks) ? value.tasks.slice(0, MAX_TASKS).filter(isValidTask).map((item) => ({ id: item.id, date: item.date, subject: item.subject, minutes: item.minutes, done: item.done })) : [];
   const checks = isRecord(value.checks) ? Object.fromEntries(Object.entries(value.checks).slice(0, 500).filter(([, flag]) => typeof flag === "boolean")) : {};
   const minutesByDate = isRecord(value.minutesByDate) ? Object.fromEntries(Object.entries(value.minutesByDate).slice(0, 400).filter(([date, minutes]) => isDateKey(date) && Number.isFinite(minutes) && minutes >= 0 && minutes <= 1440)) : {};
@@ -76,7 +77,7 @@ function isValidTask(item) { return isRecord(item) && isSafeId(item.id) && isDat
 function cleanStats(items) { return Array.isArray(items) ? items.filter((item) => isRecord(item) && typeof item.subject === "string" && item.subject.length <= 160 && Number.isFinite(item.points) && Number.isFinite(item.maxPoints) && item.maxPoints > 0).slice(0, 120).map((item) => ({ subject: item.subject, subjectId: typeof item.subjectId === "string" ? item.subjectId.slice(0, 120) : "", topic: typeof item.topic === "string" ? item.topic.slice(0, 200) : "", topicId: typeof item.topicId === "string" ? item.topicId.slice(0, 120) : "", points: item.points, maxPoints: item.maxPoints, correct: Number(item.correct) || 0, partial: Number(item.partial) || 0, incorrect: Number(item.incorrect) || 0, unanswered: Number(item.unanswered) || 0, total: Number(item.total) || 0 })) : []; }
 function sanitizeTest(test, requireFinished) {
   if (!isRecord(test) || !Array.isArray(test.questions) || !test.questions.length || test.questions.length > 120) return null;
-  if (typeof test.title !== "string" || test.title.length > 200 || !Number.isFinite(test.startedAt) || !Number.isFinite(test.endsAt) || Math.abs(test.startedAt) > 8.64e15 || Math.abs(test.endsAt) > 8.64e15 || !["combo", "single", "single-demo", "subject-practice", "full-exam", "review"].includes(test.mode) || (requireFinished && test.finished !== true)) return null;
+  if (typeof test.title !== "string" || test.title.length > 200 || !Number.isFinite(test.startedAt) || !Number.isFinite(test.endsAt) || Math.abs(test.startedAt) > 8.64e15 || Math.abs(test.endsAt) > 8.64e15 || !TEST_MODES.has(test.mode) || (requireFinished && test.finished !== true)) return null;
   const allowedTypes = new Set(["single-choice", "context-single-choice", "multiple-select", "matching"]);
   const questions = [];
   for (const input of test.questions) {

@@ -370,6 +370,47 @@ function eligiblePracticeStatuses(includeDevelopmentContent = false) {
   return includeDevelopmentContent ? LOCAL_PRACTICE_STATUSES : APPROVED_PRACTICE_STATUSES;
 }
 
+export function preparePersonalQuestions(subject, bank, { diagnostic = false, topicId = "", difficulty = "", includeDevelopmentContent = false } = {}, random = Math.random) {
+  const statuses = eligiblePracticeStatuses(includeDevelopmentContent);
+  const ids = new Set();
+  const prompts = new Set();
+  const candidates = withSubjectDetails(subject, bank).filter((question) => {
+    const prompt = normalizePrompt(question.prompt);
+    if (!statuses.has(question.reviewStatus) || !question.id || !prompt || ids.has(question.id) || prompts.has(prompt)
+      || (topicId && question.topicId !== topicId) || (difficulty && question.difficulty !== difficulty)) return false;
+    ids.add(question.id);
+    prompts.add(prompt);
+    return true;
+  });
+  if (!candidates.length) throw new RangeError("Бұл тақырып пен деңгейге жарамды сұрақ табылмады.");
+  if (!diagnostic) {
+    return balancedTopicSelection(candidates, Math.min(10, candidates.length), random).map((question) => shuffleAnswers(question, random));
+  }
+  const levels = Object.entries(difficultyQuotas(12)).map(([level, quota]) => {
+    const group = candidates.filter((question) => question.difficulty === level);
+    if (group.length < quota) throw new RangeError("Диагностикаға әр деңгейден жеткілікті сұрақ әзірге жоқ.");
+    return { group: shuffle(group, random), quota };
+  });
+  const topicCounts = new Map();
+  const selected = [];
+  for (const { group, quota } of levels) {
+    for (let index = 0; index < quota; index += 1) {
+      group.sort((a, b) => (topicCounts.get(a.topicId) || 0) - (topicCounts.get(b.topicId) || 0));
+      const question = group.shift();
+      selected.push(question);
+      topicCounts.set(question.topicId, (topicCounts.get(question.topicId) || 0) + 1);
+    }
+  }
+  return shuffle(selected, random).map((question) => shuffleAnswers(question, random));
+}
+
+export function diagnosticLevel(score, questionCount) {
+  if (questionCount - score.unanswered < Math.ceil(questionCount / 2)) return "Деңгейді бағалауға жауап аз";
+  if (score.percent >= 80) return "Осы іріктеменің басым бөлігі меңгерілген";
+  if (score.percent >= 60) return "Білімді бекіту қажет";
+  return "Негізгі тақырыптарды қайталау қажет";
+}
+
 export function getPracticeVariantCounts(bank, { includeDevelopmentContent = false } = {}) {
   const eligible = eligiblePracticeStatuses(includeDevelopmentContent);
   const all = (bank.topics || []).flatMap((topic) => topic.questions || []);

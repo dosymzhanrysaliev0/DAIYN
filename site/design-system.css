@@ -949,3 +949,28 @@ html[data-theme="dark"] .sidebar-bottom small,
 html[data-theme="dark"] .sidebar-bottom small b {
   color: var(--muted);
 }
+
+.personal-practice {
+  margin-top: 16px;
+}
+
+#personal-practice-form {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+#personal-practice-form .history-card-actions {
+  grid-column: 1 / -1;
+}
+
+#personal-practice-form select {
+  min-width: 0;
+  min-height: 44px;
+}
+
+@media (max-width: 640px) {
+  #personal-practice-form {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
