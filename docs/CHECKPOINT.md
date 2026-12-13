@@ -1,5 +1,13 @@
 # DAIYN жалғастыру нүктесі
 
+## 2026-12-14 · MEJE redesign · R2
+
+- **Commit** — R1 `ba0748d`, R2 `d43fb31`; екі commit жергілікті `feature/meje-redesign` тармағында, push/merge жоқ.
+- **Өзгеріс** — privacy, subject guide, 404 және local admin интерфейстеріне MEJE палитрасы мен component қағидалары қолданылды. Барлық студент app көріністері бір shared CSS design-system-нан пайдаланады.
+- **Пән карточкалары** — жеке subject tile/catalog тек пән атауы мен «20 сұрақ» көрсетеді; technical статус/санаулар оқу карточкасының мазмұнын толтырмайды.
+- **Тексеру** — R2 үшін `npm run check:changed` өтті: 43 unit test, lint, typecheck, 18 page public/private build, local admin build және Chromium браузердегі барлық пән/емтихан/прогресс сценарийі.
+- **Келесі** — R3 толық audit/build және соңғы checkpoint/PROJECT_MAP тексерісі. Сұрақ, прогресс, IndexedDB/localStorage кілттері мен public approved-only шектеуі сақталғанын соңғы тексеруден өткізу.
+
 ## 2026-12-14 · MEJE redesign · R1
 
 - **Тармақ/worktree** — `feature/meje-redesign`, жеке `/Users/dosymzhanicloud.com/Documents/Codex/2026-12-05/referenced-chatgpt-conversation-this-is-an/outputs/daiyn-meje-redesign` worktree. Негізгі worktree-дегі сақталмаған өзгерістерге тиіспедім.
