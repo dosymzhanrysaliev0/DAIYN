@@ -373,14 +373,21 @@ test("history library contains 100 dated events for each history subject", async
   assert.equal(events.filter((event) => event.region === "kazakhstan").length, 100);
   assert.equal(events.filter((event) => event.region === "world").length, 100);
   assert.equal(new Set(events.map((event) => event.id)).size, 200);
+  const datesByKind = new Map();
   for (const event of events) {
     assert.ok(Number.isInteger(event.year));
-    assert.ok(event.year >= 100 && event.year <= 2026);
-    assert.equal(event.century, Math.floor((event.year - 1) / 100) + 1);
-    assert.ok(typeof event.title === "string" && event.title.length > 0);
-    assert.ok(typeof event.explanation === "string" && event.explanation.length > 0);
-    assert.ok(typeof event.source === "string" && event.source.length > 0);
+    assert.ok(Number.isInteger(event.endYear));
+    assert.ok(event.year !== 0 && event.endYear !== 0 && event.year <= event.endYear);
+    assert.ok(event.title && event.date && !event.title.includes(event.date));
+    assert.match(event.source, /ҰТО .*№\d+/u);
+    assert.match(event.sourceUrl, /^https:\/\/testcenter\.kz\/.*\.pdf#page=[1-3]$/);
+    if (!datesByKind.has(event.dateKind)) datesByKind.set(event.dateKind, new Set());
+    datesByKind.get(event.dateKind).add(event.date);
   }
+  assert.deepEqual([...datesByKind.keys()].sort(), ["day", "month", "period", "range", "year"]);
+  assert.ok([...datesByKind.values()].every((dates) => dates.size >= 4));
+  assert.equal(events.find((event) => event.id === "ntc-kazakhstan-24").date, "1465 жыл");
+  assert.equal(events.find((event) => event.id === "ntc-world-63").date, "1914–1918 жылдар");
 });
 
 test("all manifest question banks validate and preserve their real review statuses", async () => {

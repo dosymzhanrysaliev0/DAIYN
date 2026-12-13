@@ -15,6 +15,7 @@ let localDevelopment = false;
 let modalTrigger = null;
 let historyEvents = null;
 let historyRequest = null;
+let historyQuizQuestions = null;
 const historyAnswerOptions = new Map();
 const historyPageSize = 30;
 const historyQuizSize = 10;
@@ -455,12 +456,16 @@ function topicFlashcardsView() {
 
 function filterHistoryEvents(events) {
   const query = state.historyQuery.trim().toLowerCase();
+  const century = Number(state.historyCentury);
   return events.filter((event) => event.region === state.historyRegion
-    && (state.historyCentury === "all" || event.century === Number(state.historyCentury))
-    && (!query || `${event.title} ${event.explanation} ${event.date || event.year}`.toLowerCase().includes(query)));
+    && (state.historyCentury === "all"
+      || (state.historyCentury === "ancient" && event.year < 0)
+      || (century > 0 && event.year <= century * 100 && event.endYear > (century - 1) * 100))
+    && (!query || `${event.title} ${event.date}`.toLowerCase().includes(query)));
 }
 
 function resetHistoryQuiz() {
+  historyQuizQuestions = null;
   state.historyTestIndex = 0;
   state.historyTestScore = 0;
   state.historyTestAnswered = false;
@@ -474,26 +479,19 @@ function resetHistorySelection() {
   resetHistoryQuiz();
 }
 
-function historyDate(event) {
-  return event.date || `${event.year} жыл`;
-}
-
-function historyOptions(event, regionEvents) {
+function historyOptions(event) {
   if (!historyAnswerOptions.has(event.id)) {
-    const correct = historyDate(event);
-    const related = regionEvents.filter((other) => other.dateKind === event.dateKind
-      && historyDate(other) !== correct).map(historyDate);
-    const fallback = [event.year - 10, event.year + 10, event.year + 25].map((year) => `${year} жыл`);
-    const distractors = [...new Set([...shuffle(related), ...fallback])].slice(0, 3);
-    historyAnswerOptions.set(event.id, shuffle([correct, ...distractors]));
+    const related = historyEvents.filter((other) => other.dateKind === event.dateKind && other.date !== event.date);
+    related.sort((a, b) => Math.abs(a.year - event.year) - Math.abs(b.year - event.year));
+    const closest = [...new Set(related.map((other) => other.date))].slice(0, 8);
+    const distractors = shuffle(closest).slice(0, 3);
+    historyAnswerOptions.set(event.id, shuffle([event.date, ...distractors]));
   }
   return historyAnswerOptions.get(event.id);
 }
 
 function historySource(event) {
-  return event.sourceUrl?.startsWith("https://")
-    ? `<a class="source-link" href="${escapeHtml(event.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(event.source)}</a>`
-    : '<small class="muted">Дереккөз сілтемесі тіркелмеген.</small>';
+  return `<a class="source-link" href="${escapeHtml(event.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(event.source)}</a>`;
 }
 
 function historyLibraryView() {
@@ -503,34 +501,35 @@ function historyLibraryView() {
       : '<section class="card card-pad"><p role="status">Тарихи оқиғалар ашылмады.</p><button class="button button-quiet button-small" data-action="history-retry">Қайта жүктеу</button></section>';
   }
   const regionEvents = historyEvents.filter((event) => event.region === state.historyRegion);
-  const centuries = [...new Set(regionEvents.map((event) => event.century))].sort((left, right) => left - right);
+  const centuries = Array.from({ length: 21 }, (_, index) => index + 1)
+    .filter((century) => regionEvents.some((event) => event.year <= century * 100 && event.endYear > (century - 1) * 100));
   const filtered = filterHistoryEvents(regionEvents);
   const current = filtered[state.historyIndex % Math.max(1, filtered.length)];
-  const testEvents = filtered.slice(0, historyQuizSize);
+  const testEvents = historyQuizQuestions ??= shuffle(filtered).slice(0, historyQuizSize);
   const testEvent = testEvents[state.historyTestIndex];
-  const options = testEvent ? historyOptions(testEvent, regionEvents) : [];
+  const options = testEvent ? historyOptions(testEvent) : [];
   const flashCard = current ? `<article class="history-flashcard ${state.historyFlashRevealed ? "revealed" : ""}">
       <span class="eyebrow">Тарихи карточка · ${state.historyIndex % filtered.length + 1}/${filtered.length}</span>
       <h3>${escapeHtml(current.title)}</h3>
-      ${state.historyFlashRevealed ? `<p><strong>${escapeHtml(historyDate(current))}.</strong> ${escapeHtml(current.explanation)}</p>${historySource(current)}` : '<p class="muted">Датаны есіңе түсіріп, жауабын аш.</p>'}
+      ${state.historyFlashRevealed ? `<p><strong>${escapeHtml(current.date)}</strong></p>${historySource(current)}` : '<p class="muted">Датаны есіңе түсіріп, жауабын аш.</p>'}
       <div class="history-card-actions">${state.historyFlashRevealed ? "" : '<button class="button button-primary button-small" data-action="history-flash-reveal">Жауабын ашу</button>'}<button class="button button-quiet button-small" data-action="history-flash-next">Келесі карта</button></div>
     </article>` : '<section class="card card-pad"><p class="muted">Іздеу шарттарына сай тарихи оқиға табылмады.</p></section>';
   const test = testEvent ? `<section class="card card-pad history-test">
       <div class="eyebrow">ЖАТТАУ ТЕСТІ · ${state.historyTestIndex + 1}/${testEvents.length}</div>
       <h3>${escapeHtml(testEvent.title)}</h3>
       <div class="answer-list">${options.map((date, index) => `<button class="answer-choice" type="button" data-action="history-test-answer" data-index="${index}" ${state.historyTestAnswered ? "disabled" : ""}><span class="answer-key" aria-hidden="true">${"ABCD"[index]}</span>${escapeHtml(date)}</button>`).join("")}</div>
-      ${state.historyTestAnswered ? `<p class="history-test-result" aria-live="polite">Дұрыс жауап: <strong>${escapeHtml(historyDate(testEvent))}</strong>. Ұпай: ${state.historyTestScore}/${testEvents.length}</p><button class="button button-quiet button-small" data-action="history-test-next">${state.historyTestIndex + 1 === testEvents.length ? "Қорытындыны көру" : "Келесі сұрақ"}</button>` : ""}
+      ${state.historyTestAnswered ? `<p class="history-test-result" aria-live="polite">Дұрыс жауап: <strong>${escapeHtml(testEvent.date)}</strong>. Ұпай: ${state.historyTestScore}/${testEvents.length}</p>${historySource(testEvent)} <button class="button button-quiet button-small" data-action="history-test-next">${state.historyTestIndex + 1 === testEvents.length ? "Қорытындыны көру" : "Келесі сұрақ"}</button>` : ""}
     </section>` : testEvents.length
     ? `<section class="card card-pad history-test"><h3>Тест қорытындысы</h3><p class="history-test-result" role="status">Дұрыс жауап: <strong>${state.historyTestScore}/${testEvents.length}</strong></p><button class="button button-quiet button-small" data-action="history-test-reset">Қайта бастау</button></section>`
     : '<section class="card card-pad"><p class="muted">Тестке арналған оқиға табылмады.</p></section>';
-  const cards = filtered.slice(0, state.historyVisibleCount).map((event) => `<article class="history-event-card"><div><span class="eyebrow">${escapeHtml(historyDate(event))}</span><h3>${escapeHtml(event.title)}</h3><p>${escapeHtml(event.explanation)}</p></div>${historySource(event)}</article>`).join("");
+  const cards = filtered.slice(0, state.historyVisibleCount).map((event) => `<article class="history-event-card"><div><span class="eyebrow">${escapeHtml(event.date)}</span><h3>${escapeHtml(event.title)}</h3></div>${historySource(event)}</article>`).join("");
   return `<section class="history-library">
     <div class="history-toolbar">
       <div class="choice-grid">${["kazakhstan","world"].map((region) => `<button class="subject-choice ${state.historyRegion === region ? "selected" : ""}" data-action="history-region" data-region="${region}" aria-pressed="${state.historyRegion === region}">${region === "kazakhstan" ? "Қазақстан тарихы" : "Дүниежүзі тарихы"}</button>`).join("")}</div>
       <label class="field-label">Іздеу<input type="search" data-action="history-search" value="${escapeHtml(state.historyQuery)}" placeholder="Оқиға, жыл немесе түсінік"></label>
-      <label class="field-label">Ғасыр<select data-action="history-century"><option value="all">Барлығы</option>${centuries.map((century) => `<option value="${century}" ${state.historyCentury === String(century) ? "selected" : ""}>${century}-ғасыр</option>`).join("")}</select></label>
+      <label class="field-label">Кезең<select data-action="history-century"><option value="all">Барлығы</option><option value="ancient" ${state.historyCentury === "ancient" ? "selected" : ""}>Біздің заманымызға дейін</option>${centuries.map((century) => `<option value="${century}" ${state.historyCentury === String(century) ? "selected" : ""}>${century}-ғасыр</option>`).join("")}</select></label>
     </div>
-    <div class="notice"><span>ⓘ</span><span>${filtered.length} тарихи оқиға көрсетілді. Дереккөздер оқиғаны әрі қарай тексеруге арналған; сайт деректері ресми ҰБТ жауап кілті емес.</span></div>
+    <div class="notice"><span>ⓘ</span><span>${filtered.length} оқиға. Даталар ҰТО-ның дайындық кестесінен алынды. Жаттау тесті осы кестеге сүйенеді.</span></div>
     <div class="history-learning-grid">${flashCard}${test}</div>
     <div class="section-row"><div><div class="eyebrow">ТАРИХИ ОҚИҒАЛАР</div><h2>${state.historyRegion === "kazakhstan" ? "Қазақстан" : "Дүниежүзі"} · күндер мен деректер</h2></div></div>
     <div class="history-event-list">${cards || '<p class="muted">Оқиға табылмады.</p>'}</div>
@@ -996,7 +995,7 @@ document.addEventListener("click", (event) => {
   if (action === "clear-progress") { if (window.confirm("Осы құрылғыдағы тест нәтижелері, жоспар және жауаптар өшірілсін бе? Экспорт жасамаған болсаң, оларды кейін қайтару мүмкін емес.")) void clearProgress(); return; }
   if (action === "library-tab") { state.libraryTab = button.dataset.tab; state.readerId = null; if (state.libraryTab === "history") loadHistory(); render(); return; }
   if (action === "history-retry") { loadHistory(); render(); return; }
-  if (action === "history-region") { state.historyRegion = button.dataset.region; resetHistorySelection(); render(); return; }
+  if (action === "history-region") { state.historyRegion = button.dataset.region; state.historyCentury = "all"; resetHistorySelection(); render(); return; }
   if (action === "history-flash-reveal") { state.historyFlashRevealed = true; render(); document.querySelector('[data-action="history-flash-next"]')?.focus({ preventScroll: true }); return; }
   if (action === "history-flash-next") { state.historyIndex += 1; state.historyFlashRevealed = false; render(); return; }
   if (action === "history-more") {
@@ -1008,9 +1007,9 @@ document.addEventListener("click", (event) => {
     return;
   }
   if (action === "history-test-answer") {
-    const event = filterHistoryEvents(historyEvents || []).slice(0, historyQuizSize)[state.historyTestIndex];
+    const event = historyQuizQuestions?.[state.historyTestIndex];
     if (event && !state.historyTestAnswered) {
-      if (historyAnswerOptions.get(event.id)?.[Number(button.dataset.index)] === historyDate(event)) state.historyTestScore += 1;
+      if (historyAnswerOptions.get(event.id)?.[Number(button.dataset.index)] === event.date) state.historyTestScore += 1;
       state.historyTestAnswered = true;
       render();
       document.querySelector('[data-action="history-test-next"]')?.focus({ preventScroll: true });

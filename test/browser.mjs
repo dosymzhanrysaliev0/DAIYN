@@ -349,8 +349,16 @@ try {
   assert.equal(await count(".history-event-card"), 60, "earlier cards do not hide the rest of the history catalog");
   await click('[data-action="history-region"][data-region="world"]');
   await waitForElement(".history-flashcard");
+  await evaluate(`(() => {
+    const filter = document.querySelector('${selector("history-century")}');
+    filter.value = "ancient";
+    filter.dispatchEvent(new Event("change", { bubbles: true }));
+  })()`);
+  assert.equal(await count(".history-event-card"), 6, "the BCE filter includes events spanning both eras");
+  assert.doesNotMatch(await value(".history-flashcard"), /IV мыңжылдық/);
   await click('[data-action="history-flash-reveal"]');
   assert.ok(await count(".history-flashcard.revealed") === 1, "history flashcard reveals its explanation");
+  assert.match(await value(".history-flashcard"), /IV мыңжылдық/);
   const history = JSON.parse(await readFile("dist-preview/data/history-events.json", "utf8"));
   const singleEvent = history.find((event) => event.region === "world");
   await evaluate(`(() => {
@@ -361,7 +369,7 @@ try {
   await waitForElement(".history-event-card");
   assert.equal(await count(".history-event-card"), 1, "history search filters the catalog");
   assert.equal(await count(".history-flashcard.revealed"), 0, "filters hide the previously revealed answer");
-  const expectedDate = singleEvent.date || `${singleEvent.year} жыл`;
+  const expectedDate = singleEvent.date;
   const matchingAnswer = await evaluate(`Array.from(document.querySelectorAll('${selector("history-test-answer")}')).find(
     (button) => button.textContent.slice(1) === ${JSON.stringify(expectedDate)}
   )?.dataset.index`);
