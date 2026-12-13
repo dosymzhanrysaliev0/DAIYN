@@ -14,6 +14,19 @@ let localDevelopment = false;
 let modalTrigger = null;
 let historyEvents = null;
 let historyRequest = null;
+const PREVIEW_ACCOUNT_KEY = "daiyn-preview-account";
+const previewAccountMethods = { google: "Google", email: "электрондық пошта" };
+let previewAccountMethod = "";
+let previewAccountStep = "";
+
+function setPreviewAccount(method) {
+  previewAccountMethod = method;
+  previewAccountStep = "";
+  try {
+    if (method) sessionStorage.setItem(PREVIEW_ACCOUNT_KEY, method);
+    else sessionStorage.removeItem(PREVIEW_ACCOUNT_KEY);
+  } catch { /* The preview can still be used in tabs with storage disabled. */ }
+}
 
 const materials = [
   { id: "math", subject: "Математикалық сауаттылық", title: "Пайыз бен пропорция", tag: "Қысқа конспект", icon: "%", time: "5 мин", intro: "Пайызды табу, бөлікті есептеу және күнделікті есептерге қолдану.", sections: ["1% дегеніміз — санның жүзден бір бөлігі. Мысалы, 800-дің 1%-ы: 800 ÷ 100 = 8.", "Санның p%-ын табу: санды p-ға көбейтіп, 100-ге бөл. 800-дің 15%-ы: 800 × 15 ÷ 100 = 120.", "Жеңілдіктен кейінгі баға = бастапқы баға − жеңілдік сомасы. Баға 20% арзандаса, жаңа баға бастапқының 80%-ы болады."], check: "Өзіңді тексер: 2 000 ₸-нің 10%-ы қанша?" },
@@ -697,11 +710,17 @@ async function bootstrap() {
     mandatorySubjectIds = examConfig.mandatorySubjectIds;
     comboPairs = examConfig.profileCombos;
     localDevelopment = resolvePracticeMode(manifest) === "development";
+    if (localDevelopment) {
+      try {
+        const savedMethod = sessionStorage.getItem(PREVIEW_ACCOUNT_KEY);
+        if (Object.hasOwn(previewAccountMethods, savedMethod)) previewAccountMethod = savedMethod;
+      } catch { /* The preview can still be used in tabs with storage disabled. */ }
+    }
     const readiness = localDevelopment ? "checked" : "approved";
     practiceVariantsBySubject = new Map(subjects.map((subject) => [subject.id, subject.practice?.[readiness] || []]));
     if (!subjects.some((subject) => subject.id === state.singleSubject)) state.singleSubject = subjects[0]?.id || "";
     const requestedView = new URLSearchParams(location.search).get("view");
-    if (["home", "tests", "library", "schedule", "progress"].includes(requestedView)) state.view = requestedView;
+    if (["home", "tests", "library", "schedule", "progress", "profile"].includes(requestedView)) state.view = requestedView;
     Object.assign(store, await loadSavedProgress());
     if (store.activeTest && ["single", "single-demo", "subject-practice"].includes(store.activeTest.mode)) {
       const savedTest = store.activeTest;
@@ -742,8 +761,36 @@ function loadHistory() {
   });
 }
 
+function profileView() {
+  const navigation = `<section class="card card-pad"><h2>Оқу деректерім</h2>
+    <p>Нәтижелер, оқу мақсаты мен кесте осы браузерде сақталады.</p>
+    <div class="history-card-actions"><button class="button button-primary" data-view="progress">Нәтижелерімді ашу</button>
+    <button class="button button-quiet" data-view="schedule">Оқу кестесі</button></div></section>`;
+  if (!localDevelopment) return pageHeading("МЕНІҢ ОҚУЫМ", "Менің кабинетім", "Оқуды қонақ ретінде жалғастыр.") + navigation;
+  const currentMethod = previewAccountMethods[previewAccountMethod];
+  const chosenMethod = previewAccountMethods[previewAccountStep];
+  const accountActions = previewAccountStep === "delete"
+    ? `<p>Демо аккаунт осы қойындыдан жойылады. Оқу тарихың осы браузерде сақталады.</p>
+      <div class="history-card-actions"><button class="button button-danger" data-action="preview-account-delete">Демо аккаунтты жою</button>
+      <button class="button button-quiet" data-action="preview-account-cancel">Бас тарту</button></div>`
+    : currentMethod
+      ? `<p><strong>Демо аккаунт белсенді.</strong> Кіру тәсілі — ${currentMethod}.</p>
+        <div class="history-card-actions"><button class="button button-quiet" data-action="preview-account-sign-out">Аккаунттан шығу</button>
+        <button class="button button-quiet" data-action="preview-account-delete-confirm">Демо аккаунтты жою</button></div>`
+      : chosenMethod
+        ? `<p>${previewAccountStep === "email" ? "Кіру мысалы — oku@daiyn.example. Ешқандай хат жіберілмейді." : "Google арқылы кіру экраны жергілікті үлгі ретінде көрсетіледі."}</p>
+          <div class="history-card-actions"><button class="button button-primary" data-action="preview-account-enter">Демо кіру</button>
+          <button class="button button-quiet" data-action="preview-account-cancel">Бас тарту</button></div>`
+        : `<div class="history-card-actions"><button class="button button-quiet" data-action="preview-account-method" data-method="google">Google арқылы кіруді көру</button>
+          <button class="button button-quiet" data-action="preview-account-method" data-method="email">Email арқылы кіруді көру</button></div>`;
+  return pageHeading("МЕНІҢ ОҚУЫМ", "Менің кабинетім", "Тесттер мен кітапхана қонаққа ашық.") + navigation
+    + `<section class="card card-pad" id="preview-account"><h2 tabindex="-1">Кіру прототипі</h2>
+      <p>Кіруді сынау осы қойындыда өтеді. Сынақта жеке дерек сұралмайды.</p>${accountActions}
+      <div class="history-card-actions"><button class="button button-quiet" data-view="tests">Тест таңдауға өту</button></div></section>`;
+}
+
 function render() {
-  const views = { home: homeView, tests: testsView, taking: takingView, results: resultsView, library: libraryView, schedule: scheduleView, progress: progressView };
+  const views = { home: homeView, tests: testsView, taking: takingView, results: resultsView, library: libraryView, schedule: scheduleView, progress: progressView, profile: profileView };
   const storageWarning = state.saveError ? `<div class="notice storage-warning" role="alert"><span aria-hidden="true">ⓘ</span><span>Прогресс браузерге сақталмады. Бұл бет жабылса, соңғы өзгерістер жоғалуы мүмкін. Қазір құрылғыңа көшірме жүктеп ал.</span><button class="button button-quiet button-small" data-action="export-progress">Көшірме жүктеу</button></div>` : "";
   app.innerHTML = `${storageWarning}${(views[state.view] || homeView)()}${reportDialogView()}`;
   const minutesToday = store.minutesByDate[todayKey()] || 0;
@@ -784,6 +831,18 @@ document.addEventListener("click", (event) => {
   const button = event.target.closest("[data-action]");
   if (!button) return;
   const action = button.dataset.action;
+  if (action?.startsWith("preview-account-")) {
+    if (!localDevelopment) return;
+    if (action === "preview-account-method" && !previewAccountMethod && Object.hasOwn(previewAccountMethods, button.dataset.method)) previewAccountStep = button.dataset.method;
+    if (action === "preview-account-enter" && Object.hasOwn(previewAccountMethods, previewAccountStep)) setPreviewAccount(previewAccountStep);
+    if (action === "preview-account-delete-confirm" && previewAccountMethod) previewAccountStep = "delete";
+    if (action === "preview-account-cancel") previewAccountStep = "";
+    if (action === "preview-account-sign-out") { setPreviewAccount(""); notify("Қонақ режиміне оралдың."); }
+    if (action === "preview-account-delete" && previewAccountStep === "delete") { setPreviewAccount(""); notify("Демо аккаунт жойылды. Оқу тарихың сақталды."); }
+    render();
+    document.querySelector("#preview-account h2")?.focus({ preventScroll: true });
+    return;
+  }
   if (action === "choose-combo") { state.testMode = "combo"; goTo("tests"); return; }
   if (action === "choose-single") { state.testMode = "subject-practice"; goTo("tests"); return; }
   if (action === "test-mode") { state.testMode = button.dataset.mode; render(); return; }

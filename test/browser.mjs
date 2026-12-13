@@ -464,6 +464,28 @@ try {
   assert.match(await value(".result-copy p"), /120 жауапсыз/);
   await waitForSavedProgress((current) => !current?.activeTest && current?.latestResult?.finished, "expired exam result persisted");
 
+  await call("Page.navigate", { url: preview + "/?view=profile" });
+  await waitForElement("#preview-account");
+  const guestProgress = await readIndexedDBProgress();
+  await click(selector("preview-account-method") + '[data-method="google"]');
+  await click(selector("preview-account-enter"));
+  await call("Page.reload");
+  await waitForElement(selector("preview-account-sign-out"));
+  assert.match(await value("#preview-account"), /Google/);
+  await click(selector("preview-account-sign-out"));
+  await click(selector("preview-account-method") + '[data-method="email"]');
+  assert.match(await value("#preview-account"), /oku@daiyn\.example/);
+  await click(selector("preview-account-enter"));
+  await click(selector("preview-account-delete-confirm"));
+  await click(selector("preview-account-cancel"));
+  assert.equal(await count(selector("preview-account-sign-out")), 1, "cancel keeps an active demo account");
+  await click(selector("preview-account-delete-confirm"));
+  await click(selector("preview-account-delete"));
+  assert.equal(await evaluate('sessionStorage.getItem("daiyn-preview-account")'), null);
+  assert.deepEqual(await readIndexedDBProgress(), guestProgress, "demo account actions preserve guest progress");
+  await click('#preview-account [data-view="tests"]');
+  await waitForElement(mode);
+
   for (const viewport of [{ width: 320, height: 568 }, { width: 390, height: 844 }, { width: 768, height: 1024 }, { width: 1440, height: 900 }]) {
     await call("Emulation.setDeviceMetricsOverride", { width: viewport.width, height: viewport.height, deviceScaleFactor: 1, mobile: viewport.width < 821 });
     await call("Page.navigate", { url: preview + "/?view=progress" });
@@ -495,6 +517,9 @@ try {
     const status = await evaluate(`fetch(${JSON.stringify(`./data/${subject.file}`)}).then((response) => response.status)`);
     assert.equal(status, subject.approvedQuestionCount ? 200 : 404, `${subject.id} public JSON route`);
   }
+  await click(".profile-button");
+  await waitForElement('.main-content [data-view="progress"]');
+  assert.equal(await count("#preview-account"), 0, "the public profile remains a guest view");
   assert.deepEqual(errors, []);
   console.log(`Browser checks passed: 16 subject cards, ${verified} completed variants, 12 combo choices, live 120-question resume/timer/scoring, mobile width and public status gate.`);
 } finally {
