@@ -1254,7 +1254,7 @@
       "name": "Биология",
       "icon": "◉",
       "mandatory": false,
-      "questionCount": 219,
+      "questionCount": 239,
       "approvedQuestionCount": 0,
       "file": "./questions/biology.json",
       "topics": [
@@ -1347,6 +1347,21 @@
           "id": "full-preview-biology-formats",
           "title": "Өсімдік ұлпалары және экожүйедегі байланыстар",
           "questionCount": 15
+        },
+        {
+          "id": "v11-population-sampling",
+          "title": "Популяция өлшемі және іріктеу",
+          "questionCount": 8
+        },
+        {
+          "id": "v11-population-dispersion",
+          "title": "Популяцияның кеңістікте таралуы",
+          "questionCount": 6
+        },
+        {
+          "id": "v11-population-demography",
+          "title": "Демография және тіршілік кестелері",
+          "questionCount": 6
         }
       ],
       "approvedBreakdown": {
@@ -1368,7 +1383,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 219
+      "availableQuestionCount": 239
     },
     {
       "id": "chemistry",

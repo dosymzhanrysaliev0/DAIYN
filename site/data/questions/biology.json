@@ -8339,6 +8339,764 @@
           }
         }
       ]
+    },
+    {
+      "id": "v11-population-sampling",
+      "title": "Популяция өлшемі және іріктеу",
+      "questions": [
+        {
+          "id": "biology-v11-01",
+          "subjectId": "biology",
+          "topicId": "v11-population-sampling",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Белгілі бір аумақта кездесіп, өзара әрекеттесе алатын бір түр дараларының жиынтығы қалай аталады?",
+          "answers": [
+            "Қауымдастық",
+            "Экожүйе",
+            "Популяция",
+            "Биосфера"
+          ],
+          "correctIndex": 2,
+          "explanation": "Бір аумақта кездесіп, өзара әрекеттесу мүмкіндігі бар бір түр даралары популяция құрайды.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 45.1 Population Demography",
+            "url": "https://openstax.org/books/biology-2e/pages/45-1-population-demography"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Популяцияны санау және іріктеу әдістері",
+          "learningObjective": "Популяция өлшемі мен тығыздығын ажыратып, іріктеу әдісін жағдайға сай таңдау",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "OpenStax 45.1 популяцияның аумақ пен түрге қатысты анықтамасын қолданады."
+          }
+        },
+        {
+          "id": "biology-v11-02",
+          "subjectId": "biology",
+          "topicId": "v11-population-sampling",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Популяция өлшемі N нені білдіреді?",
+          "answers": [
+            "Популяциядағы даралардың жалпы санын",
+            "Бір өлшем бірлігіндегі даралар санын",
+            "Тек көбею жасындағы дараларды",
+            "Аумақтағы түрлер санын"
+          ],
+          "correctIndex": 0,
+          "explanation": "Популяция өлшемі N — сол популяциядағы даралардың жалпы саны.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 45.1 Population Demography",
+            "url": "https://openstax.org/books/biology-2e/pages/45-1-population-demography"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Популяцияны санау және іріктеу әдістері",
+          "learningObjective": "Популяция өлшемі мен тығыздығын ажыратып, іріктеу әдісін жағдайға сай таңдау",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "OpenStax 45.1 популяция өлшемін N арқылы жалпы дара саны деп анықтайды."
+          }
+        },
+        {
+          "id": "biology-v11-03",
+          "subjectId": "biology",
+          "topicId": "v11-population-sampling",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Популяция тығыздығы қалай есептеледі?",
+          "answers": [
+            "Туу санын өлім санына бөлу арқылы",
+            "Даралар санын белгілі аумақ не көлемге шақыру арқылы",
+            "Түр санын популяция өлшеміне көбейту арқылы",
+            "Жас дараларды жалпы саннан азайту арқылы"
+          ],
+          "correctIndex": 1,
+          "explanation": "Тығыздық — белгілі аумақ немесе көлем ішіндегі даралар саны.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 45.1 Population Demography",
+            "url": "https://openstax.org/books/biology-2e/pages/45-1-population-demography"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Популяцияны санау және іріктеу әдістері",
+          "learningObjective": "Популяция өлшемі мен тығыздығын ажыратып, іріктеу әдісін жағдайға сай таңдау",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "OpenStax 45.1 популяция тығыздығын кеңістік бірлігіне келетін дара саны деп сипаттайды."
+          }
+        },
+        {
+          "id": "biology-v11-04",
+          "subjectId": "biology",
+          "topicId": "v11-population-sampling",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қозғалмайтын өсімдіктердің тығыздығын бағалау үшін қай әдіс қолайлы?",
+          "answers": [
+            "Белгілеу және қайта аулау",
+            "Қанат таңбасын бақылау",
+            "Радиотаратқышпен іздеу",
+            "Квадрат алаң ішіндегі дараларды санау"
+          ],
+          "correctIndex": 3,
+          "explanation": "Қозғалмайтын өсімдіктер үшін квадрат алаңдарда дараларды санап, бірнеше үлгіні біріктіруге болады.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 45.1 Population Demography",
+            "url": "https://openstax.org/books/biology-2e/pages/45-1-population-demography"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Популяцияны санау және іріктеу әдістері",
+          "learningObjective": "Популяция өлшемі мен тығыздығын ажыратып, іріктеу әдісін жағдайға сай таңдау",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "OpenStax 45.1 қозғалмайтын өсімдіктерді квадрат алаң арқылы іріктеуді ұсынады."
+          }
+        },
+        {
+          "id": "biology-v11-05",
+          "subjectId": "biology",
+          "topicId": "v11-population-sampling",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қозғалмалы жануарлар популяциясын бағалауда қандай тәсіл қолданылады?",
+          "answers": [
+            "Тек бір квадрат алаңдағы санды есептеу",
+            "Белгілеу және қайта аулау",
+            "Өсімдік жапырағын санау",
+            "Қорек массасын өлшеу"
+          ],
+          "correctIndex": 1,
+          "explanation": "Қозғалмалы жануарларды алғашқы аулауда белгілеп, кейінгі үлгіде қайта кездескендерін санауға болады.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 45.1 Population Demography",
+            "url": "https://openstax.org/books/biology-2e/pages/45-1-population-demography"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Популяцияны санау және іріктеу әдістері",
+          "learningObjective": "Популяция өлшемі мен тығыздығын ажыратып, іріктеу әдісін жағдайға сай таңдау",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "OpenStax 45.1 мобильді ағзалар үшін mark-and-recapture әдісін сипаттайды."
+          }
+        },
+        {
+          "id": "biology-v11-06",
+          "subjectId": "biology",
+          "topicId": "v11-population-sampling",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Белгілеу және қайта аулау әдісінде M — алғашқыда белгіленгендер, C — кейінгі аулаудың жалпы саны, R — қайта кездескен белгіленгендер болса, N бағасының формуласы қайсы?",
+          "answers": [
+            "N ≈ M + C − R",
+            "N ≈ R/(M × C)",
+            "N ≈ (M × C)/R",
+            "N ≈ (M + C)/R"
+          ],
+          "correctIndex": 2,
+          "explanation": "Белгіленгендердің алғашқы саны мен екінші үлгінің жалпы саны көбейтіліп, қайта кездескен белгіленгендер санына бөлінеді.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 45.1 Population Demography",
+            "url": "https://openstax.org/books/biology-2e/pages/45-1-population-demography"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Популяцияны санау және іріктеу әдістері",
+          "learningObjective": "Популяция өлшемі мен тығыздығын ажыратып, іріктеу әдісін жағдайға сай таңдау",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "OpenStax 45.1 белгілеу-қайта аулау бағалау теңдеуін қолданады."
+          }
+        },
+        {
+          "id": "biology-v11-07",
+          "subjectId": "biology",
+          "topicId": "v11-population-sampling",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Алғашқы үлгіде 60 балық белгіленді. Кейінгі 120 балықтың 15-і белгісі бар болып шықты. Белгілеу-қайта аулау бағасы бойынша популяция шамамен қанша?",
+          "answers": [
+            "120",
+            "240",
+            "360",
+            "480"
+          ],
+          "correctIndex": 3,
+          "explanation": "N ≈ (60 × 120)/15 = 480 дара.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 45.1 Population Demography",
+            "url": "https://openstax.org/books/biology-2e/pages/45-1-population-demography"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Популяцияны санау және іріктеу әдістері",
+          "learningObjective": "Популяция өлшемі мен тығыздығын ажыратып, іріктеу әдісін жағдайға сай таңдау",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "N ≈ M×C/R формуласына берілген шамалар қойылып қайта есептелді."
+          }
+        },
+        {
+          "id": "biology-v11-08",
+          "subjectId": "biology",
+          "topicId": "v11-population-sampling",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Алғашқыда белгіленген жануарлар кейінгі аулаудан қашуды үйренсе, популяция өлшемінің бағасы қалай ығысуы мүмкін?",
+          "answers": [
+            "Қайта кездескен белгіленгендер азайып, есептік популяция үлкейеді",
+            "Қайта кездескендер азайып, есептік популяция кішірейеді",
+            "Белгі саны артқандықтан бағалау өзгермейді",
+            "Алғашқы және кейінгі үлгі қажет болмай қалады"
+          ],
+          "correctIndex": 0,
+          "explanation": "Белгіленген даралар кейінгі аулаудан қашса, қайта кездескендер аз болады; формуладағы бөлім кішірейіп, популяция бағасы ұлғаяды.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 45.1 Population Demography",
+            "url": "https://openstax.org/books/biology-2e/pages/45-1-population-demography"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Популяцияны санау және іріктеу әдістері",
+          "learningObjective": "Популяция өлшемі мен тығыздығын ажыратып, іріктеу әдісін жағдайға сай таңдау",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "OpenStax 45.1 белгіленген жануарлардың қайта аулаудан қашуы бағалауды жоғарылататынын түсіндіреді."
+          }
+        }
+      ]
+    },
+    {
+      "id": "v11-population-dispersion",
+      "title": "Популяцияның кеңістікте таралуы",
+      "questions": [
+        {
+          "id": "biology-v11-09",
+          "subjectId": "biology",
+          "topicId": "v11-population-dispersion",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Даралар бір-бірінен шамалас арақашықтықта орналасса, таралу үлгісі қалай аталады?",
+          "answers": [
+            "Кездейсоқ",
+            "Біркелкі",
+            "Топтанып",
+            "Маусымдық"
+          ],
+          "correctIndex": 1,
+          "explanation": "Біркелкі таралуда даралар арасы шамалас болады.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 45.1 Population Demography",
+            "url": "https://openstax.org/books/biology-2e/pages/45-1-population-demography"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Популяция дараларының дисперсия үлгілері",
+          "learningObjective": "Біркелкі, кездейсоқ және топтанып таралу үлгілерін сипаттамадан анықтау",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "OpenStax 45.1 үш кеңістіктік таралу үлгісін ажыратады."
+          }
+        },
+        {
+          "id": "biology-v11-10",
+          "subjectId": "biology",
+          "topicId": "v11-population-dispersion",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Даралардың орналасуында болжамды кеңістіктік өрнек байқалмаса, ол қандай таралуға жатады?",
+          "answers": [
+            "Топтанып",
+            "Біркелкі",
+            "Кездейсоқ",
+            "Жасқа тәуелді"
+          ],
+          "correctIndex": 2,
+          "explanation": "Кездейсоқ таралуда даралардың орналасуы алдын ала болжанатын үлгі құрмайды.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 45.1 Population Demography",
+            "url": "https://openstax.org/books/biology-2e/pages/45-1-population-demography"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Популяция дараларының дисперсия үлгілері",
+          "learningObjective": "Біркелкі, кездейсоқ және топтанып таралу үлгілерін сипаттамадан анықтау",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "OpenStax 45.1 кездейсоқ таралуды болжамды үлгісі жоқ орналасу деп береді."
+          }
+        },
+        {
+          "id": "biology-v11-11",
+          "subjectId": "biology",
+          "topicId": "v11-population-dispersion",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Даралар топтар немесе шоғырлар түзсе, таралу үлгісі қалай аталады?",
+          "answers": [
+            "Кездейсоқ",
+            "Біркелкі",
+            "Жеке-дара",
+            "Топтанып таралу"
+          ],
+          "correctIndex": 3,
+          "explanation": "Топтанып таралуда популяция даралары шоғырлар құрады.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 45.1 Population Demography",
+            "url": "https://openstax.org/books/biology-2e/pages/45-1-population-demography"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Популяция дараларының дисперсия үлгілері",
+          "learningObjective": "Біркелкі, кездейсоқ және топтанып таралу үлгілерін сипаттамадан анықтау",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "OpenStax 45.1 clumped dispersion мысалдарын келтіреді."
+          }
+        },
+        {
+          "id": "biology-v11-12",
+          "subjectId": "biology",
+          "topicId": "v11-population-dispersion",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Өз аумағын қорғайтын пингвиндер популяциясында қай таралу үлгісі күтіледі?",
+          "answers": [
+            "Біркелкі",
+            "Кездейсоқ",
+            "Топтанып",
+            "Тек маусымдық"
+          ],
+          "correctIndex": 0,
+          "explanation": "Аумақтық мінез-құлық пингвин дараларының бір-бірінен біркелкі алшақ орналасуына ықпал етеді.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 45.1 Population Demography",
+            "url": "https://openstax.org/books/biology-2e/pages/45-1-population-demography"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Популяция дараларының дисперсия үлгілері",
+          "learningObjective": "Біркелкі, кездейсоқ және топтанып таралу үлгілерін сипаттамадан анықтау",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "OpenStax 45.1 аумақ ұстайтын пингвиндерді біркелкі таралу мысалы ретінде атайды."
+          }
+        },
+        {
+          "id": "biology-v11-13",
+          "subjectId": "biology",
+          "topicId": "v11-population-dispersion",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Желмен таралған бақбақ тұқымдары қолайлы жерлерде әр жерде өніп шықса, қандай үлгі ықтимал?",
+          "answers": [
+            "Біркелкі",
+            "Кездейсоқ",
+            "Топтанып",
+            "Жасқа тәуелді"
+          ],
+          "correctIndex": 1,
+          "explanation": "Желмен тараған тұқымдардың қолайлы жерде кездейсоқ өнуі кездейсоқ таралуға тән мысал.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 45.1 Population Demography",
+            "url": "https://openstax.org/books/biology-2e/pages/45-1-population-demography"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Популяция дараларының дисперсия үлгілері",
+          "learningObjective": "Біркелкі, кездейсоқ және топтанып таралу үлгілерін сипаттамадан анықтау",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "OpenStax 45.1 желмен тарайтын бақбақ тұқымдарын кездейсоқ үлгімен байланыстырады."
+          }
+        },
+        {
+          "id": "biology-v11-14",
+          "subjectId": "biology",
+          "topicId": "v11-population-dispersion",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қолайлы мекен біркелкі таралмаған, ал даралар сол ресурсы бар шағын учаскелерде жиі кездеседі. Әлеуметтік мінез-құлық болмаса да қандай үлгі байқалуы мүмкін?",
+          "answers": [
+            "Міндетті түрде біркелкі",
+            "Тек кездейсоқ",
+            "Топтанып таралу",
+            "Популяция тығыздығын анықтау мүмкін емес"
+          ],
+          "correctIndex": 2,
+          "explanation": "Мекеннің біркелкі болмауы даралардың қолайлы учаскелерде шоғырлануына, яғни топтанып таралуына әкелуі мүмкін.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 45.1 Population Demography",
+            "url": "https://openstax.org/books/biology-2e/pages/45-1-population-demography"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Популяция дараларының дисперсия үлгілері",
+          "learningObjective": "Біркелкі, кездейсоқ және топтанып таралу үлгілерін сипаттамадан анықтау",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "OpenStax 45.1 топтанып таралудың себептерінің бірі ретінде мекеннің әркелкілігін көрсетеді."
+          }
+        }
+      ]
+    },
+    {
+      "id": "v11-population-demography",
+      "title": "Демография және тіршілік кестелері",
+      "questions": [
+        {
+          "id": "biology-v11-15",
+          "subjectId": "biology",
+          "topicId": "v11-population-demography",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Популяциялық демография нені статистикалық түрде зерттейді?",
+          "answers": [
+            "Тек ағза жасушаларының көлемін",
+            "Популяция санының туу, өлім және өмір сүру ұзақтығы арқылы уақыт бойынша өзгеруін",
+            "Түрдің барлық гендерін бір мезетте",
+            "Жеке ағзаның қоректену тәртібін ғана"
+          ],
+          "correctIndex": 1,
+          "explanation": "Демография популяциядағы туу, өлім және өмір сүру ұзақтығы сияқты өзгерістерді зерттейді.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 45.1 Population Demography",
+            "url": "https://openstax.org/books/biology-2e/pages/45-1-population-demography"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Өлім-жітім және тірі қалу қисықтары",
+          "learningObjective": "Демографиялық көрсеткіштер мен тіршілік кестесіндегі өлім-жітім деректерін түсіндіру",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "OpenStax 45.1 демографияны популяция өзгерістерінің статистикалық зерттеуі деп анықтайды."
+          }
+        },
+        {
+          "id": "biology-v11-16",
+          "subjectId": "biology",
+          "topicId": "v11-population-demography",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Белгілі кезеңде популяциядағы туу саны өлім санына тең болса, популяция саны туралы қай тұжырым дұрыс?",
+          "answers": [
+            "Популяция саны тұрақты қалады",
+            "Популяция саны міндетті түрде екі есе артады",
+            "Популяция жойылады",
+            "Тығыздық нөлге түседі"
+          ],
+          "correctIndex": 0,
+          "explanation": "Туу мен өлім көрсеткіштері тең болса, популяция саны тұрақты болады.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 45.1 Population Demography",
+            "url": "https://openstax.org/books/biology-2e/pages/45-1-population-demography"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Өлім-жітім және тірі қалу қисықтары",
+          "learningObjective": "Демографиялық көрсеткіштер мен тіршілік кестесіндегі өлім-жітім деректерін түсіндіру",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "OpenStax 45.1 туу мен өлім тең болғандағы популяция күйін түсіндіреді."
+          }
+        },
+        {
+          "id": "biology-v11-17",
+          "subjectId": "biology",
+          "topicId": "v11-population-demography",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тіршілік кестесі популяция деректерін әдетте қалай топтайды?",
+          "answers": [
+            "Тек мекен түсі бойынша",
+            "Тек қорек түрі бойынша",
+            "Жас аралықтары бойынша, кейде жынысын да бөліп",
+            "Даралардың кеңістіктегі координаттары бойынша ғана"
+          ],
+          "correctIndex": 2,
+          "explanation": "Тіршілік кестесі популяцияны жас аралықтарына бөліп, көбіне жынысын да көрсетеді.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 45.1 Population Demography",
+            "url": "https://openstax.org/books/biology-2e/pages/45-1-population-demography"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Өлім-жітім және тірі қалу қисықтары",
+          "learningObjective": "Демографиялық көрсеткіштер мен тіршілік кестесіндегі өлім-жітім деректерін түсіндіру",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "OpenStax 45.1 life table құрылымын сипаттайды."
+          }
+        },
+        {
+          "id": "biology-v11-18",
+          "subjectId": "biology",
+          "topicId": "v11-population-demography",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тіршілік кестесіндегі 1000 дараға шаққандағы өлім көрсеткіші қалай табылады?",
+          "answers": [
+            "Өлгендер санын бастапқы даралар санына қосу арқылы",
+            "Өлгендер санын аралық басындағы тірі даралар санына бөліп, 1000-ға көбейту арқылы",
+            "Тірі қалғандарды өлгендерге бөліп, 100-ге көбейту арқылы",
+            "Жас аралықтарын өзара көбейту арқылы"
+          ],
+          "correctIndex": 1,
+          "explanation": "Өлім көрсеткіші = аралықта өлгендер / аралық басында тірі болғандар × 1000.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 45.1 Population Demography",
+            "url": "https://openstax.org/books/biology-2e/pages/45-1-population-demography"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Өлім-жітім және тірі қалу қисықтары",
+          "learningObjective": "Демографиялық көрсеткіштер мен тіршілік кестесіндегі өлім-жітім деректерін түсіндіру",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "OpenStax 45.1 life-table mortality formula қолданылды."
+          }
+        },
+        {
+          "id": "biology-v11-19",
+          "subjectId": "biology",
+          "topicId": "v11-population-demography",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "А аралығында бастапқы 800 дараның 12-сі, B аралығында бастапқы 150 дараның 6-уы өлді. 1000-ға шаққандағы өлім көрсеткіші қай аралықта жоғары?",
+          "answers": [
+            "А аралығында: 15/1000",
+            "Екеуінде бірдей",
+            "B аралығында: 40/1000",
+            "Аралықтағы бастапқы сандарды білмей салыстыруға болмайды"
+          ],
+          "correctIndex": 2,
+          "explanation": "A: 12/800×1000 = 15; B: 6/150×1000 = 40. B аралығындағы көрсеткіш жоғары.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 45.1 Population Demography",
+            "url": "https://openstax.org/books/biology-2e/pages/45-1-population-demography"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Өлім-жітім және тірі қалу қисықтары",
+          "learningObjective": "Демографиялық көрсеткіштер мен тіршілік кестесіндегі өлім-жітім деректерін түсіндіру",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Екі көрсеткіш OpenStax 45.1 формуласына қойылып қайта есептелді."
+          }
+        },
+        {
+          "id": "biology-v11-20",
+          "subjectId": "biology",
+          "topicId": "v11-population-demography",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жас даралардың көбі ерте өліп, ересек жасқа жеткендері ұзақ өмір сүретін популяцияға қай тірі қалу қисығы тән?",
+          "answers": [
+            "I тип: өлім негізінен қартайғанда",
+            "II тип: әр жаста өлім ықтималдығы шамалас",
+            "Жасқа тәуелсіз өсу қисығы",
+            "III тип: жас кезеңдегі өлім жоғары, аман қалғандары ұзақ өмір сүреді"
+          ],
+          "correctIndex": 3,
+          "explanation": "III типті қисықта жас даралардың көбі тірі қалмайды, бірақ ересек кезеңге жеткендері ұзақ өмір сүруге бейім.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 45.1 Population Demography",
+            "url": "https://openstax.org/books/biology-2e/pages/45-1-population-demography"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Өлім-жітім және тірі қалу қисықтары",
+          "learningObjective": "Демографиялық көрсеткіштер мен тіршілік кестесіндегі өлім-жітім деректерін түсіндіру",
+          "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "OpenStax 45.1 Type III survivorship curve сипаттамасы қолданылды."
+          }
+        }
+      ]
     }
   ]
 }
