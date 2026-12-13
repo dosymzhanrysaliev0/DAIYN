@@ -48,7 +48,7 @@ function run(command, args, env = process.env) {
   return child;
 }
 const preview = `http://127.0.0.1:${previewPort}`;
-const production = `http://daiyn.test:${productionPort}`;
+const production = `http://127.0.0.1:${productionPort}`;
 async function startServer(folder, port) {
   const server = run(process.execPath, ["scripts/serve.mjs", folder], { ...process.env, PORT: String(port) });
   await waitFor(() => fetch(`http://127.0.0.1:${port}/`).then((r) => r.ok, () => false), folder);
@@ -60,7 +60,7 @@ try {
   await startServer("dist", productionPort);
   run(chromium, [
     "--headless", ...(process.env.CHROMIUM_OUTER_SANDBOX === "1" ? ["--no-sandbox"] : []), "--no-proxy-server", "--remote-debugging-port=0", `--user-data-dir=${profile}`,
-    "--host-resolver-rules=MAP daiyn.test 127.0.0.1", "about:blank",
+    "about:blank",
   ]);
   const info = await waitFor(() => readFile(join(profile, "DevToolsActivePort"), "utf8").catch(() => null), "Chromium DevTools", 20_000);
   const targetsUrl = `http://127.0.0.1:${info.split("\n")[0]}/json/list`;
