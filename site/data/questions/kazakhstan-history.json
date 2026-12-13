@@ -33,42 +33,6 @@
           "version": 1,
           "updatedAt": "2026-12-06",
           "license": "unresolved"
-        },
-        {
-          "id": "draft-round-one-kazakhstan-history",
-          "subjectId": "kazakhstan-history",
-          "topicId": "period-2",
-          "difficulty": "easy",
-          "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Түрік қағанатының негізін қалаушы ретінде қай тұлға аталады?",
-          "answers": [
-            "Бумын қаған",
-            "Күлтегін",
-            "Тоныкөк",
-            "Істеми қаған"
-          ],
-          "correctIndex": 0,
-          "explanation": "Қазақстан тарихы порталы Бумын қағанды Түрік қағанатының негізін салушы деп көрсетеді.",
-          "subtopic": "Түрік қағанатының құрылуы",
-          "learningObjective": "Түрік қағанатының негізін қалаушы тұлғаны анықтау",
-          "officialSection": "Орта ғасыр кезеңі",
-          "author": "DAIYN авторлық жоба (AI көмегімен жасалған жоба; адам тексеруі қажет)",
-          "source": {
-            "type": "original",
-            "reference": "Қазақстан тарихы порталы, «Қазақстан территориясындағы көне түркілер»",
-            "url": "https://e-history.kz/media/scorm/144/18/text/text.htm"
-          },
-          "sourceVerification": {
-            "checkedAt": "2026-12-14",
-            "method": "model-assisted-source-comparison",
-            "checkedClaim": "The e-history.kz material states that Bumin Qaghan was the founder of the Turkic Khaganate."
-          },
-          "reviewStatus": "source-verified",
-          "version": 1,
-          "updatedAt": "2026-12-13",
-          "license": "Авторлық жоба; пайдалану құқығы сарапшы тексеруін күтеді",
-          "maxPoints": 1
         }
       ]
     },
@@ -396,6 +360,42 @@
           "subtopic": "Тарихи деректерді салыстыру",
           "learningObjective": "Тарихи оқиғаларды, олардың сабақтастығын және деректерді түсіндіру.",
           "officialSection": "Орта ғасыр кезеңі"
+        },
+        {
+          "id": "draft-round-one-kazakhstan-history",
+          "subjectId": "kazakhstan-history",
+          "topicId": "period-2",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Түрік қағанатының негізін қалаушы ретінде қай тұлға аталады?",
+          "answers": [
+            "Бумын қаған",
+            "Күлтегін",
+            "Тоныкөк",
+            "Істеми қаған"
+          ],
+          "correctIndex": 0,
+          "explanation": "Қазақстан тарихы порталы Бумын қағанды Түрік қағанатының негізін салушы деп көрсетеді.",
+          "subtopic": "Түрік қағанатының құрылуы",
+          "learningObjective": "Түрік қағанатының негізін қалаушы тұлғаны анықтау",
+          "officialSection": "Орта ғасыр кезеңі",
+          "author": "DAIYN авторлық жоба (AI көмегімен жасалған жоба; адам тексеруі қажет)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан тарихы порталы, «Қазақстан территориясындағы көне түркілер»",
+            "url": "https://e-history.kz/media/scorm/144/18/text/text.htm"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The e-history.kz material states that Bumin Qaghan was the founder of the Turkic Khaganate."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-13",
+          "license": "Авторлық жоба; пайдалану құқығы сарапшы тексеруін күтеді",
+          "maxPoints": 1
         }
       ]
     },

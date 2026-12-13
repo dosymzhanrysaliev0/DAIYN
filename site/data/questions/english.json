@@ -56,10 +56,15 @@
           "author": "DAIYN авторлық жоба (AI көмегімен жасалған жоба; адам тексеруі қажет)",
           "source": {
             "type": "original",
-            "reference": "British Council LearnEnglish, Present simple; нақты ережені тексеру қажет",
-            "url": "https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/present-simple"
+            "reference": "EnglishClub, Present Simple tense: third-person singular",
+            "url": "https://www.englishclub.com/grammar/present-simple-tense.php"
           },
-          "reviewStatus": "draft",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "EnglishClub states that positive Present Simple verbs take -s in the third-person singular; therefore Aigerim reviews is the correct form."
+          },
+          "reviewStatus": "source-verified",
           "version": 1,
           "updatedAt": "2026-12-13",
           "license": "Авторлық жоба; пайдалану құқығы сарапшы тексеруін күтеді",

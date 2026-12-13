@@ -33,42 +33,6 @@
           "version": 1,
           "updatedAt": "2026-12-06",
           "license": "unresolved"
-        },
-        {
-          "id": "draft-round-one-world-history",
-          "subjectId": "world-history",
-          "topicId": "variant-one-section-4",
-          "difficulty": "easy",
-          "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "АҚШ Мемлекеттік департаментінің тарихи шолуында Француз революциясы қай жылдар аралығында деп көрсетілген?",
-          "answers": [
-            "1789–1799 жылдары",
-            "1776–1783 жылдары",
-            "1815–1848 жылдары",
-            "1914–1918 жылдары"
-          ],
-          "correctIndex": 0,
-          "explanation": "АҚШ Мемлекеттік департаментінің тарихи шолуы Француз революциясының 1789–1799 жылдары болғанын көрсетеді.",
-          "subtopic": "Француз революциясының басталуы",
-          "learningObjective": "Француз революциясының басталу кезеңіне қатысты оқиғаны анықтау",
-          "officialSection": "Жаңа заман",
-          "author": "DAIYN авторлық жоба (AI көмегімен жасалған жоба; адам тексеруі қажет)",
-          "source": {
-            "type": "original",
-            "reference": "U.S. Department of State, The United States and the French Revolution, 1789–1799",
-            "url": "https://history.state.gov/milestones/1784-1800/french-rev"
-          },
-          "sourceVerification": {
-            "checkedAt": "2026-12-14",
-            "method": "model-assisted-source-comparison",
-            "checkedClaim": "The U.S. Department of State historical overview identifies the French Revolution as 1789–1799, matching the keyed date range."
-          },
-          "reviewStatus": "source-verified",
-          "version": 1,
-          "updatedAt": "2026-12-13",
-          "license": "Авторлық жоба; пайдалану құқығы сарапшы тексеруін күтеді",
-          "maxPoints": 1
         }
       ]
     },
@@ -215,6 +179,42 @@
           "subtopic": "Революция және сыртқы саясат",
           "learningObjective": "«Революция және сыртқы саясат» тақырыбындағы ұғымды қолданып, жауапты негіздеу.",
           "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "draft-round-one-world-history",
+          "subjectId": "world-history",
+          "topicId": "variant-one-section-4",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "АҚШ Мемлекеттік департаментінің тарихи шолуында Француз революциясы қай жылдар аралығында деп көрсетілген?",
+          "answers": [
+            "1789–1799 жылдары",
+            "1776–1783 жылдары",
+            "1815–1848 жылдары",
+            "1914–1918 жылдары"
+          ],
+          "correctIndex": 0,
+          "explanation": "АҚШ Мемлекеттік департаментінің тарихи шолуы Француз революциясының 1789–1799 жылдары болғанын көрсетеді.",
+          "subtopic": "Француз революциясының басталуы",
+          "learningObjective": "Француз революциясының басталу кезеңіне қатысты оқиғаны анықтау",
+          "officialSection": "Жаңа заман",
+          "author": "DAIYN авторлық жоба (AI көмегімен жасалған жоба; адам тексеруі қажет)",
+          "source": {
+            "type": "original",
+            "reference": "U.S. Department of State, The United States and the French Revolution, 1789–1799",
+            "url": "https://history.state.gov/milestones/1784-1800/french-rev"
+          },
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The U.S. Department of State historical overview identifies the French Revolution as 1789–1799, matching the keyed date range."
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-13",
+          "license": "Авторлық жоба; пайдалану құқығы сарапшы тексеруін күтеді",
+          "maxPoints": 1
         }
       ]
     },

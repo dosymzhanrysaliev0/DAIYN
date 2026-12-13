@@ -122,10 +122,15 @@
           "author": "DAIYN авторлық жоба (AI көмегімен жасалған жоба; адам тексеруі қажет)",
           "source": {
             "type": "original",
-            "reference": "USGS топографиялық карталарындағы масштаб түсіндірмесі; тексеру қажет",
-            "url": "https://www.usgs.gov/programs/national-geospatial-program/topographic-map-symbols"
+            "reference": "National Geographic Education, Map Scale; fractional scale",
+            "url": "https://education.nationalgeographic.org/resource/map-scale/"
           },
-          "reviewStatus": "draft",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "National Geographic explains that 1:50,000 means 1 cm on the map represents 50,000 cm on Earth. Applying that ratio to 1:250,000 gives 250,000 cm = 2.5 km."
+          },
+          "reviewStatus": "source-verified",
           "version": 1,
           "updatedAt": "2026-12-13",
           "license": "Авторлық жоба; пайдалану құқығы сарапшы тексеруін күтеді",

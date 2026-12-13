@@ -76,7 +76,7 @@
         {
           "id": "kazakh-language-adjectives-01",
           "subjectId": "kazakh-language",
-          "topicId": "adjectives",
+          "topicId": "variant-one-section-1",
           "difficulty": "easy",
           "prompt": "«Әдемі» сөзі қай сөз табына жатады?",
           "answers": [
@@ -107,25 +107,30 @@
           "difficulty": "easy",
           "questionType": "single-choice",
           "language": "kk",
-          "prompt": "«Көктемгі жаңбыр ерте басталды» сөйлеміндегі «көктемгі» сөзі қай сөз табына жатады?",
+          "prompt": "Emle.kz орфографиялық базасында «көктем» сөзінен жасалған сын есімнің дұрыс жазылуын таңда.",
           "answers": [
-            "Зат есім",
-            "Сын есім",
-            "Үстеу",
-            "Етістік"
+            "көктемгі",
+            "көктемғі",
+            "көктемгій",
+            "көктемді"
           ],
-          "correctIndex": 1,
-          "explanation": "«Көктемгі» заттың мезгілдік белгісін білдіріп, «жаңбыр» сөзін анықтайды. Сөз табын грамматикалық дереккөзбен растау қажет.",
-          "subtopic": "Сын есімнің анықтауыштық қызметі",
-          "learningObjective": "Сөйлемдегі заттың белгісін білдіретін сөз табын тану",
-          "officialSection": "Грамматикалық норма: морфология және сөзжасам",
+          "correctIndex": 0,
+          "explanation": "Emle.kz орфографиялық базасының іздеу нәтижесінде «көктемгі» нұсқасы берілген.",
+          "subtopic": "«Көктемгі» сын есімінің жазылуы",
+          "learningObjective": "Сын есімнің нормативтік жазылуын орфографиялық базадан табу",
+          "officialSection": "Орфографиялық және орфоэпиялық норма",
           "author": "DAIYN авторлық жоба (AI көмегімен жасалған жоба; адам тексеруі қажет)",
           "source": {
             "type": "original",
-            "reference": "Emle.kz орфографиялық ресурсы; грамматикалық тұжырымды тексеру қажет",
-            "url": "https://emle.kz/"
+            "reference": "Emle.kz, «көктемгі» сөзінің іздеу нәтижесі",
+            "url": "https://emle.kz/kz/search?keyWord=%D0%BA%D3%A9%D0%BA%D1%82%D0%B5%D0%BC%D0%B3%D1%96"
           },
-          "reviewStatus": "draft",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The Emle.kz search result for the exact key «көктемгі» lists that spelling under the orthographic dictionary."
+          },
+          "reviewStatus": "source-verified",
           "version": 1,
           "updatedAt": "2026-12-13",
           "license": "Авторлық жоба; пайдалану құқығы сарапшы тексеруін күтеді",

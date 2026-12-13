@@ -10,7 +10,7 @@
         {
           "id": "kazakh-literature-abai-01",
           "subjectId": "kazakh-literature",
-          "topicId": "abai",
+          "topicId": "literary-genres",
           "difficulty": "easy",
           "prompt": "«Қара сөздердің» авторы кім?",
           "answers": [
@@ -41,25 +41,30 @@
           "difficulty": "easy",
           "questionType": "single-choice",
           "language": "kk",
-          "prompt": "Абайдың «Қыс» өлеңінде қыстың бейнесін адам кейпінде суреттеу қандай тәсілге жатады?",
+          "prompt": "e-history.kz материалында «Қобыланды батыр» жырының қанша нұсқасы көрсетілген?",
           "answers": [
-            "Теңеу",
-            "Кейіптеу",
-            "Метонимия",
-            "Гипербола"
+            "15",
+            "29",
+            "20",
+            "33"
           ],
           "correctIndex": 1,
-          "explanation": "Жансыз табиғат құбылысына адамға тән сипат беру кейіптеу деп аталады. Өлеңге қатысты талдауды маман тексеруі керек.",
-          "subtopic": "Абай поэзиясындағы көркемдеуіш тәсіл",
-          "learningObjective": "Табиғат бейнесіне адам қасиетін телитін көркемдік тәсілді ажырату",
-          "officialSection": "ХІХ ғасыр әдебиеті",
+          "explanation": "Қазақстан тарихы порталының материалында жырдың 29 нұсқасы көрсетіледі; онда М.Ғабдуллин зерттеген 15 нұсқа бөлек айтылады.",
+          "subtopic": "«Қобыланды батыр» жырының нұсқалары",
+          "learningObjective": "Дереккөздегі эпостық жыр нұсқаларының санын анықтау",
+          "officialSection": "Халық ауыз әдебиеті",
           "author": "DAIYN авторлық жоба (AI көмегімен жасалған жоба; адам тексеруі қажет)",
           "source": {
             "type": "original",
-            "reference": "Абай шығармашылығы бойынша авторлық оқу сұрағы; дереккөз/құқық тексеруі қажет",
-            "url": "https://abai.institute/"
+            "reference": "Қазақстан тарихы порталы, «Қобыланды батыр жыры»",
+            "url": "https://e-history.kz/kz/projects/show/23134"
           },
-          "reviewStatus": "draft",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The e-history.kz page states that 29 versions of the Koblandy Batyr epic are known and distinguishes this from the 15 versions studied by M. Gabdullin."
+          },
+          "reviewStatus": "source-verified",
           "version": 1,
           "updatedAt": "2026-12-13",
           "license": "Авторлық жоба; пайдалану құқығы сарапшы тексеруін күтеді",

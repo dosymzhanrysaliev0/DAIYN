@@ -404,6 +404,7 @@ test("all manifest question banks validate and preserve their real review status
   let sourceVerified = 0;
   let practiceQuestions = 0;
   const balancedDraftRound = [];
+  const balancedDraftTopicIds = new Map();
   let mathBank;
   for (const subject of manifest.subjects) {
     const bank = await json(`site/data/${subject.file.replace(/^\.\//, "")}`);
@@ -412,7 +413,14 @@ test("all manifest question banks validate and preserve their real review status
     if (subject.id === "math-literacy") mathBank = bank;
     count += questions.length;
     drafts += questions.filter((question) => question.reviewStatus === "draft").length;
-    balancedDraftRound.push(...questions.filter((question) => question.id.startsWith("draft-round-one-")));
+    for (const topic of bank.topics) {
+      for (const question of topic.questions) {
+        if (question.id.startsWith("draft-round-one-")) {
+          balancedDraftRound.push(question);
+          balancedDraftTopicIds.set(question.id, topic.id);
+        }
+      }
+    }
     sourceVerified += questions.filter((question) => question.reviewStatus === "source-verified").length;
     practiceQuestions += questions.filter((question) => question.practiceVariant && question.reviewStatus === "source-verified").length;
     assert.equal(subject.questionCount, questions.length);
@@ -433,12 +441,13 @@ test("all manifest question banks validate and preserve their real review status
     }
   }
   assert.equal(count, manifest.subjects.reduce((sum, subject) => sum + subject.questionCount, 0));
-  assert.equal(drafts, 56);
+  assert.equal(drafts, 51);
   assert.equal(balancedDraftRound.length, 16);
   assert.equal(new Set(balancedDraftRound.map((question) => question.subjectId)).size, 16);
-  assert.equal(balancedDraftRound.filter((question) => question.reviewStatus === "source-verified").length, 10);
-  assert.equal(balancedDraftRound.filter((question) => question.reviewStatus === "draft").length, 6);
+  assert.equal(balancedDraftRound.filter((question) => question.reviewStatus === "source-verified").length, 15);
+  assert.equal(balancedDraftRound.filter((question) => question.reviewStatus === "draft").length, 1);
   assert.ok(balancedDraftRound.every((question) => question.practiceVariant === undefined));
+  assert.ok(balancedDraftRound.every((question) => balancedDraftTopicIds.get(question.id) === question.topicId));
   assert.ok(balancedDraftRound.every((question) => {
     const sections = specifications.subjects.find((subject) => subject.id === question.subjectId)?.officialSections ?? [];
     return sections.includes(question.officialSection) && question.subtopic && question.learningObjective;
