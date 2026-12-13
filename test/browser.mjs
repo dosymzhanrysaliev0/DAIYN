@@ -558,6 +558,24 @@ try {
   await waitForElement(selector("profile-start-combo"));
   assert.equal(await evaluate("document.querySelector('#study-profile-form select').value"), "2");
   assert.equal(await evaluate("document.querySelector('#study-profile-form input').value"), "115");
+  assert.equal(await count("#profile-summary-grid .progress-card"), 3, "the cabinet summarizes tests, average accuracy, and study time");
+  assert.equal(await evaluate("document.querySelector('#profile-daily-goal').value"), "45", "the cabinet reuses the saved daily goal");
+  assert.ok(await count("#profile-history .history-row") > 0, "the cabinet shows completed test history");
+  await click('[data-view="schedule"]');
+  await waitForElement("#add-task-form");
+  const plannedSubject = await evaluate("document.querySelector('#add-task-form').elements.subject.options[0].value");
+  await evaluate(`(() => {
+    const form = document.querySelector('#add-task-form');
+    form.elements.date.value = new Date().toLocaleDateString("en-CA");
+    form.elements.subject.value = ${JSON.stringify(plannedSubject)};
+    form.elements.minutes.value = "20";
+    form.requestSubmit();
+  })()`);
+  await waitFor(() => evaluate(`JSON.parse(localStorage.getItem('daiyn-ubt-progress-v1')||'{}').tasks?.some((task) => task.subject === ${JSON.stringify(plannedSubject)} && !task.done)`), "profile dashboard task saved locally");
+  await waitForSavedProgress((saved) => saved?.tasks.some((task) => task.subject === plannedSubject && !task.done), "profile dashboard plan persisted");
+  await click('[data-view="profile"]');
+  await waitForElement("#profile-plan .profile-task");
+  assert.ok((await value("#profile-plan")).includes(plannedSubject), "the cabinet shows a saved upcoming study task");
   await click(selector("profile-start-combo"));
   await waitForElement(selector("combo-choice") + '[data-index="2"][aria-pressed="true"]');
 

@@ -830,6 +830,18 @@ function loadHistory() {
 function profileView() {
   const comboIndex = savedComboIndex();
   const { targetScore } = store.studyProfile;
+  const totalTests = store.attempts.length;
+  const averageAccuracy = totalTests
+    ? Math.round(store.attempts.reduce((sum, attempt) => sum + accuracy(attempt), 0) / totalTests)
+    : null;
+  const studyMinutes = Object.values(store.minutesByDate).reduce((sum, minutes) => sum + minutes, 0);
+  const todayMinutes = store.minutesByDate[todayKey()] || 0;
+  const dailyGoal = store.dailyGoalMinutes || 30;
+  const nextTasks = store.tasks
+    .filter((task) => !task.done && task.date >= todayKey())
+    .sort((left, right) => left.date.localeCompare(right.date))
+    .slice(0, 3);
+  const recentAttempts = store.attempts.slice(0, 5);
   const bestScore = store.attempts.reduce((best, attempt) => (
     attempt.maxPoints === 140 && Number.isInteger(attempt.points) && attempt.points >= 0 && attempt.points <= 140
       ? Math.max(best ?? 0, attempt.points) : best
@@ -837,18 +849,36 @@ function profileView() {
   const summary = bestScore === null
     ? "Толық симуляция тапсырғаннан кейін ең жоғары оқу ұпайың осында шығады."
     : `Ең жоғары оқу ұпайың — ${bestScore}/140.${targetScore === null ? "" : bestScore >= targetScore ? " Жеке мақсатыңа жеттің." : ` Мақсатқа ${targetScore - bestScore} ұпай қалды.`}`;
-  const navigation = `<section class="card card-pad"><h2>Оқу профилім</h2>
-    <p>${summary} Мақсатың мен пән жұбы осы браузерде сақталады.</p>
+  const navigation = `<section class="card card-pad" id="profile-settings"><div class="eyebrow">ПРОФИЛЬ ЖӘНЕ БАПТАУЛАР</div><h2>Оқу мақсатың</h2>
+    <p id="profile-best-score">${summary} Мақсатың мен пән жұбы осы браузерде сақталады.</p>
+    <p id="profile-pair-label"><strong>Бейіндік пәндер:</strong> ${comboIndex >= 0 ? escapeHtml(comboNames(comboPairs[comboIndex]).join(" + ")) : "Әлі таңдалмаған"}.</p>
     <form id="study-profile-form" class="study-profile-form">
-      <label class="field-label">Мақсатты балл<input name="targetScore" type="number" min="1" max="140" placeholder="1–140" value="${targetScore ?? ""}"></label>
+      <label class="field-label">Мақсатты ҰБТ баллы<input id="profile-target-score" name="targetScore" type="number" min="1" max="140" placeholder="1–140" value="${targetScore ?? ""}"></label>
       <label class="field-label">Бейіндік пән жұбы<select name="profileCombo"><option value="">Әлі таңдамадым</option>
         ${comboPairs.map((pair, index) => `<option value="${index}" ${index === comboIndex ? "selected" : ""}>${escapeHtml(comboNames(pair).join(" + "))}</option>`).join("")}</select></label>
       <button class="button button-primary" type="submit">Профильді сақтау</button>
-    </form>
-    <p>Нәтижелер, оқу мақсаты мен кесте осы браузерде сақталады.</p>
+    </form><div class="card daily-goal-card"><div><div class="eyebrow">КҮНДІК ОҚУ МАҚСАТЫ</div><strong>${todayMinutes} / ${dailyGoal} минут</strong></div>
+      <form class="goal-inline-form" data-daily-goal-form><label class="field-label" for="profile-daily-goal">Күндік минут мақсаты</label>
+        <select id="profile-daily-goal" name="dailyGoalMinutes">${[15,20,30,45,60,90,120].map((minutes) => `<option value="${minutes}" ${dailyGoal === minutes ? "selected" : ""}>${minutes} минут</option>`).join("")}</select>
+        <button class="button button-quiet button-small" type="submit">Сақтау</button></form></div>
+    <p class="source-note">Нәтиже, пән жұбы және оқу мақсаты тек осы браузерде сақталады. Түс режимін жоғарғы мәзірден өзгертуге болады.</p>
     <div class="history-card-actions"><button class="button button-primary" data-view="progress">Нәтижелерімді ашу</button>
     <button class="button button-quiet" data-view="schedule">Оқу кестесі</button>
     ${comboIndex >= 0 ? '<button class="button button-quiet" data-action="profile-start-combo">Пән жұбыммен тест таңдау</button>' : ""}</div></section>`;
+  const dashboard = `<div class="progress-grid profile-summary-grid" id="profile-summary-grid">
+      <section class="card progress-card"><small>Аяқтаған тест</small><strong>${totalTests}</strong><p>Осы құрылғыдағы тарих</p></section>
+      <section class="card progress-card"><small>Орташа ұпай үлесі</small><strong>${averageAccuracy === null ? "—" : `${averageAccuracy}%`}</strong><p>${totalTests ? "Барлық сақталған тест" : "Алғашқы тесттен кейін есептеледі"}</p></section>
+      <section class="card progress-card"><small>Оқу уақыты</small><strong>${studyMinutes}</strong><p>Жоспар мен тест, минут</p></section></div>
+    <div class="two-column profile-dashboard-grid">${navigation}
+      <section class="card card-pad" id="profile-plan"><div class="section-row"><div><div class="eyebrow">КЕЛЕСІ ҚАДАМ</div><h2>Оқу жоспары</h2></div><button class="section-link" data-view="schedule">Толық жоспар</button></div>
+        ${nextTasks.length
+          ? nextTasks.map((task) => `<article class="day-task profile-task"><strong>${escapeHtml(task.subject)}</strong><span>${formatDate(task.date, { day: "numeric", month: "short" })} · ${task.minutes} мин</span><button type="button" data-action="toggle-task" data-id="${escapeHtml(task.id)}" aria-pressed="false">Орындадым</button></article>`).join("")
+          : `<p class="muted">Алдағы жоспар жоқ. Күн мен пәнді таңдап, өз жоспарыңды құр.</p>`}
+        <button class="button button-quiet button-small" data-view="schedule">Кестені ашу</button></section></div>
+    <section class="card card-pad profile-history" id="profile-history"><div class="section-row"><div><div class="eyebrow">СОҢҒЫ НӘТИЖЕЛЕР</div><h2>Тест тарихы</h2></div><button class="section-link" data-view="progress">Толық статистика</button></div>
+      ${recentAttempts.length
+        ? recentAttempts.map((attempt) => `<div class="history-row"><strong>${escapeHtml(attempt.title)}</strong><small>${formatDate(attempt.date, { day: "numeric", month: "short", year: "numeric" })} · ${attempt.correct}/${attempt.total} дұрыс</small><span class="history-score">${accuracy(attempt)}%</span></div>`).join("")
+        : `<p class="muted">Тест аяқталған соң нақты нәтижең осы жерде көрінеді.</p><button class="button button-primary button-small" data-view="tests">Тесттерді көру</button>`}</section>`;
   const account = localDevelopment
     ? previewAccountMethod
     ? `<p><strong>Белсенді демо күйі:</strong> ${previewAccountMethods[previewAccountMethod]}.</p>
@@ -863,9 +893,9 @@ function profileView() {
       <button class="button button-quiet" data-action="auth-guest">Қонақ ретінде жалғастыру</button></div>`
     : `<p>Қонақ ретінде жалғастыр. Оқу деректері осы браузерде сақталады.</p>
     <div class="history-card-actions"><button class="button button-primary" data-view="home">Оқуды жалғастыру</button></div>`;
-  return pageHeading("МЕНІҢ ОҚУЫМ", "Менің кабинетім", "Оқу баптаулары мен сақталған деректер осы құрылғыда қалады.") + navigation
+  return pageHeading("МЕНІҢ ОҚУЫМ", "Менің кабинетім", "Оқу баптаулары мен сақталған деректер осы құрылғыда қалады.")
     + `<section class="card card-pad" id="${localDevelopment ? "preview-account" : "guest-account"}"><div class="eyebrow">${localDevelopment ? "ЖЕРГІЛІКТІ ПРОТОТИП" : "ҚОНАҚ РЕЖИМІ"}</div>
-    <h2 tabindex="-1">${localDevelopment ? "Кіру күйі" : "Жеке кабинет"}</h2>${account}</section>`;
+    <h2 tabindex="-1">${localDevelopment ? "Кіру күйі" : "Жеке кабинет"}</h2>${account}</section>${dashboard}`;
 }
 
 function authView() {
