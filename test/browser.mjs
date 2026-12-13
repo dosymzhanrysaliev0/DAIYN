@@ -483,8 +483,20 @@ try {
   await click(selector("preview-account-delete"));
   assert.equal(await evaluate('sessionStorage.getItem("daiyn-preview-account")'), null);
   assert.deepEqual(await readIndexedDBProgress(), guestProgress, "demo account actions preserve guest progress");
-  await click('#preview-account [data-view="tests"]');
-  await waitForElement(mode);
+  await evaluate(`(() => {
+    const form = document.querySelector('#study-profile-form');
+    form.elements.targetScore.value = "115";
+    form.elements.profileCombo.value = "2";
+    form.requestSubmit();
+  })()`);
+  await waitForSavedProgress((saved) => saved?.studyProfile?.targetScore === 115, "study profile target persisted");
+  assert.deepEqual((await readIndexedDBProgress()).studyProfile.profileSubjectIds, examConfig.profileCombos[2]);
+  await call("Page.reload");
+  await waitForElement(selector("profile-start-combo"));
+  assert.equal(await evaluate("document.querySelector('#study-profile-form select').value"), "2");
+  assert.equal(await evaluate("document.querySelector('#study-profile-form input').value"), "115");
+  await click(selector("profile-start-combo"));
+  await waitForElement(selector("combo-choice") + '[data-index="2"][aria-pressed="true"]');
 
   for (const viewport of [{ width: 320, height: 568 }, { width: 390, height: 844 }, { width: 768, height: 1024 }, { width: 1440, height: 900 }]) {
     await call("Emulation.setDeviceMetricsOverride", { width: viewport.width, height: viewport.height, deviceScaleFactor: 1, mobile: viewport.width < 821 });

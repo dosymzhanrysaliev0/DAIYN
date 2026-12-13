@@ -12,7 +12,7 @@ const REPORT_ERROR_TYPES = new Set(["answer-key", "question-wording", "answer-op
 let lastSaveRevision = 0;
 
 export function emptyProgress() {
-  return { schemaVersion: 3, attempts: [], checks: {}, tasks: [], minutesByDate: {}, readMaterials: [], reports: [], reviewItems: [], dailyGoalMinutes: 30, activeTest: null, latestResult: null };
+  return { schemaVersion: 3, attempts: [], checks: {}, tasks: [], minutesByDate: {}, readMaterials: [], reports: [], reviewItems: [], dailyGoalMinutes: 30, studyProfile: { targetScore: null, profileSubjectIds: [] }, activeTest: null, latestResult: null };
 }
 
 export function normalizeProgress(value) { return cleanProgress(value); }
@@ -28,9 +28,14 @@ function cleanProgress(value) {
   const reports = Array.isArray(value.reports) ? value.reports.filter((item) => isRecord(item) && typeof item.id === "string" && item.id.length <= 120 && typeof item.type === "string" && item.type.length <= 60 && typeof item.reportedAt === "string").slice(-500).map((item) => ({ id: item.id, type: item.type, reportedAt: item.reportedAt.slice(0, 40), questionId: typeof item.questionId === "string" ? item.questionId.slice(0, 120) : undefined, version: Number.isInteger(item.version) && item.version > 0 ? item.version : undefined, topicId: typeof item.topicId === "string" ? item.topicId.slice(0, 120) : undefined, errorType: REPORT_ERROR_TYPES.has(item.errorType) ? item.errorType : undefined, description: typeof item.description === "string" ? item.description.slice(0, 500) : undefined })) : [];
   const reviewItems = cleanReviewItems(value.reviewItems);
   const dailyGoalMinutes = Number.isInteger(value.dailyGoalMinutes) && value.dailyGoalMinutes >= 10 && value.dailyGoalMinutes <= 240 && value.dailyGoalMinutes % 5 === 0 ? value.dailyGoalMinutes : 30;
+  const profile = isRecord(value.studyProfile) ? value.studyProfile : empty.studyProfile;
+  const targetScore = Number.isInteger(profile.targetScore) && profile.targetScore > 0 && profile.targetScore <= 140 ? profile.targetScore : null;
+  const pair = profile.profileSubjectIds;
+  const profileSubjectIds = Array.isArray(pair) && pair.length === 2 && pair.every(isSafeId) && pair[0] !== pair[1] ? [...pair] : [];
+  const studyProfile = { targetScore, profileSubjectIds };
   const activeTest = sanitizeTest(value.activeTest, false);
   const latestResult = sanitizeTest(value.latestResult, true);
-  return { schemaVersion: 3, attempts, checks, tasks, minutesByDate, readMaterials, reports, reviewItems, dailyGoalMinutes, activeTest, latestResult };
+  return { schemaVersion: 3, attempts, checks, tasks, minutesByDate, readMaterials, reports, reviewItems, dailyGoalMinutes, studyProfile, activeTest, latestResult };
 }
 
 function cleanReviewItems(value) {
@@ -278,6 +283,7 @@ export async function importSavedProgress(input) {
     reports: [...existing.reports, ...incoming.reports].slice(-500),
     reviewItems: [...new Map([...existing.reviewItems, ...incoming.reviewItems].map((item) => [item.id, item])).values()].slice(-MAX_REVIEW_ITEMS),
     dailyGoalMinutes: hasImportedDailyGoal ? incoming.dailyGoalMinutes : existing.dailyGoalMinutes,
+    studyProfile: isRecord(parsed.data.studyProfile) ? incoming.studyProfile : existing.studyProfile,
     activeTest: incoming.activeTest || existing.activeTest,
     latestResult: incoming.latestResult || existing.latestResult,
   });

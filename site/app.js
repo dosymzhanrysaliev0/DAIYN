@@ -1,5 +1,5 @@
 import { prepareTestQuestions, prepareFullExamQuestions, preparePracticeQuestions, isValidPracticeSelection, scoreTest, findDuplicatePrompts, validateQuestion, resolvePracticeMode, isPrivateExamPreview, getMatchingOptions, getWeakTopics, scheduleSpacedReview, validateExamConfiguration } from "./core.js?v=11";
-import { clearSavedProgress, exportSavedProgress, importSavedProgress, loadSavedProgress, normalizeProgress, saveSavedProgress } from "./progress-store.js?v=7";
+import { clearSavedProgress, emptyProgress, exportSavedProgress, importSavedProgress, loadSavedProgress, normalizeProgress, saveSavedProgress } from "./progress-store.js?v=8";
 
 const app = document.querySelector("#app");
 const questionCache = new Map();
@@ -74,7 +74,7 @@ const tables = {
   ] },
 };
 
-const store = { attempts: [], checks: {}, tasks: [], minutesByDate: {}, readMaterials: [], reports: [], reviewItems: [], dailyGoalMinutes: 30, activeTest: null, latestResult: null };
+const store = emptyProgress();
 const state = { view: "home", testMode: "combo", comboIndex: 0, singleSubject: "math-literacy", practiceVariant: 1, libraryTab: "books", tableId: "history", scheduleWeekOffset: 0, readerId: null, activeTest: null, finishConfirm: false, timer: null, loadingTest: false, saveError: false, resumeAvailable: false, importInput: null, reportQuestionId: null, reportDraftText: "", progressMetric: "score", selectedProgressDate: "", historyRegion: "kazakhstan", historyQuery: "", historyCentury: "all", historyIndex: 0, historyFlashRevealed: false, historyTestIndex: 0, historyTestScore: 0, historyTestAnswered: false, topicFlashIndex: 0, topicFlashRevealed: false };
 let saveQueue = Promise.resolve(true);
 
@@ -93,6 +93,10 @@ function saveStore() {
 function subjectName(id) { return subjectById.get(id)?.name || id; }
 function subjectIcon(id) { return subjectById.get(id)?.icon || "•"; }
 function comboNames(ids) { return ids.map(subjectName); }
+function savedComboIndex() {
+  const pair = store.studyProfile.profileSubjectIds;
+  return comboPairs.findIndex(([first, second]) => pair[0] === first && pair[1] === second);
+}
 async function getSubjectData(id) {
   if (questionCache.has(id)) return questionCache.get(id);
   const subject = subjectById.get(id);
@@ -629,7 +633,7 @@ async function downloadProgress() {
 }
 async function clearProgress() {
   if (!await clearSavedProgress()) { notify("Құрылғы жадын тазалай алмадым."); return; }
-  Object.assign(store, { attempts: [], checks: {}, tasks: [], minutesByDate: {}, readMaterials: [], reports: [], reviewItems: [], dailyGoalMinutes: 30, activeTest: null, latestResult: null });
+  Object.assign(store, emptyProgress());
   state.activeTest = null; clearInterval(state.timer); state.timer = null; state.view = "progress"; render(); notify("Осы браузердегі оқу деректері өшірілді.");
 }
 function shareResult() {
@@ -722,6 +726,7 @@ async function bootstrap() {
     const requestedView = new URLSearchParams(location.search).get("view");
     if (["home", "tests", "library", "schedule", "progress", "profile"].includes(requestedView)) state.view = requestedView;
     Object.assign(store, await loadSavedProgress());
+    state.comboIndex = Math.max(0, savedComboIndex());
     if (store.activeTest && ["single", "single-demo", "subject-practice"].includes(store.activeTest.mode)) {
       const savedTest = store.activeTest;
       const variant = savedTest.mode === "subject-practice" ? await restorePracticeVariant(savedTest) : null;
@@ -762,10 +767,27 @@ function loadHistory() {
 }
 
 function profileView() {
-  const navigation = `<section class="card card-pad"><h2>Оқу деректерім</h2>
+  const comboIndex = savedComboIndex();
+  const { targetScore } = store.studyProfile;
+  const bestScore = store.attempts.reduce((best, attempt) => (
+    attempt.maxPoints === 140 && Number.isInteger(attempt.points) && attempt.points >= 0 && attempt.points <= 140
+      ? Math.max(best ?? 0, attempt.points) : best
+  ), null);
+  const summary = bestScore === null
+    ? "Толық симуляция тапсырғаннан кейін ең жоғары оқу ұпайың осында шығады."
+    : `Ең жоғары оқу ұпайың — ${bestScore}/140.${targetScore === null ? "" : bestScore >= targetScore ? " Жеке мақсатыңа жеттің." : ` Мақсатқа ${targetScore - bestScore} ұпай қалды.`}`;
+  const navigation = `<section class="card card-pad"><h2>Оқу профилім</h2>
+    <p>${summary} Мақсатың мен пән жұбы осы браузерде сақталады.</p>
+    <form id="study-profile-form" class="study-profile-form">
+      <label class="field-label">Мақсатты балл<input name="targetScore" type="number" min="1" max="140" placeholder="1–140" value="${targetScore ?? ""}"></label>
+      <label class="field-label">Бейіндік пән жұбы<select name="profileCombo"><option value="">Әлі таңдамадым</option>
+        ${comboPairs.map((pair, index) => `<option value="${index}" ${index === comboIndex ? "selected" : ""}>${escapeHtml(comboNames(pair).join(" + "))}</option>`).join("")}</select></label>
+      <button class="button button-primary" type="submit">Профильді сақтау</button>
+    </form>
     <p>Нәтижелер, оқу мақсаты мен кесте осы браузерде сақталады.</p>
     <div class="history-card-actions"><button class="button button-primary" data-view="progress">Нәтижелерімді ашу</button>
-    <button class="button button-quiet" data-view="schedule">Оқу кестесі</button></div></section>`;
+    <button class="button button-quiet" data-view="schedule">Оқу кестесі</button>
+    ${comboIndex >= 0 ? '<button class="button button-quiet" data-action="profile-start-combo">Пән жұбыммен тест таңдау</button>' : ""}</div></section>`;
   if (!localDevelopment) return pageHeading("МЕНІҢ ОҚУЫМ", "Менің кабинетім", "Оқуды қонақ ретінде жалғастыр.") + navigation;
   const currentMethod = previewAccountMethods[previewAccountMethod];
   const chosenMethod = previewAccountMethods[previewAccountStep];
@@ -831,6 +853,14 @@ document.addEventListener("click", (event) => {
   const button = event.target.closest("[data-action]");
   if (!button) return;
   const action = button.dataset.action;
+  if (action === "profile-start-combo") {
+    const comboIndex = savedComboIndex();
+    if (comboIndex < 0) return;
+    state.comboIndex = comboIndex;
+    state.testMode = "combo";
+    goTo("tests");
+    return;
+  }
   if (action?.startsWith("preview-account-")) {
     if (!localDevelopment) return;
     if (action === "preview-account-method" && !previewAccountMethod && Object.hasOwn(previewAccountMethods, button.dataset.method)) previewAccountStep = button.dataset.method;
@@ -973,6 +1003,25 @@ document.addEventListener("keydown", (event) => {
 });
 
 document.addEventListener("submit", async (event) => {
+  if (event.target.id === "study-profile-form") {
+    event.preventDefault();
+    const data = new FormData(event.target);
+    const rawScore = data.get("targetScore");
+    const rawCombo = data.get("profileCombo");
+    const targetScore = rawScore === "" ? null : Number(rawScore);
+    const profileSubjectIds = rawCombo === "" ? [] : comboPairs[Number(rawCombo)];
+    if ((targetScore !== null && (!Number.isInteger(targetScore) || targetScore < 1 || targetScore > 140)) || !profileSubjectIds) {
+      notify("Мақсатты балл мен пән жұбын қайта тексер.");
+      return;
+    }
+    store.studyProfile = { targetScore, profileSubjectIds: [...profileSubjectIds] };
+    state.comboIndex = Math.max(0, savedComboIndex());
+    const saved = await saveStore();
+    render();
+    document.querySelector("#study-profile-form button")?.focus({ preventScroll: true });
+    if (saved) notify("Оқу профилі сақталды.");
+    return;
+  }
   if (event.target.id === "question-report-form") {
     event.preventDefault();
     const questionId = state.reportQuestionId;
@@ -1061,6 +1110,7 @@ document.addEventListener("change", async (event) => {
       if (file.size > 5_000_000) throw new RangeError("Файл 5 МБ-тан үлкен.");
       const imported = await importSavedProgress(await file.text());
       Object.assign(store, imported); state.activeTest = store.activeTest;
+      state.comboIndex = Math.max(0, savedComboIndex());
       state.view = state.activeTest ? "taking" : "progress";
       render();
       if (state.activeTest && state.activeTest.endsAt > Date.now()) { clearInterval(state.timer); state.timer = setInterval(updateTimer, 1000); }

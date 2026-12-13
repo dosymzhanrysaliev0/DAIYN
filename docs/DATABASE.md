@@ -2,7 +2,7 @@
 
 ## Current
 
-There is no server database. Progress is stored in the browser's IndexedDB database `daiyn-ubt-progress`, record `student-state`. It includes attempts, current test, answer map, schedule tasks, reading marks, checklist state and local question reports. The store has a `schemaVersion`; current version is 2. A legacy localStorage key is migrated on first read. If IndexedDB is not available, localStorage is a fallback; save failures are surfaced in the UI. Older saved tests may contain question flags; these are ignored when progress is read and are no longer written.
+There is no server database. Progress is stored in the browser's IndexedDB database `daiyn-ubt-progress`, record `student-state`. It includes attempts, current test, answer map, schedule tasks, reading marks, local question reports and an optional study profile. The study profile holds a target score and two subject IDs. Schema 3 exports include the profile. Importing an older backup without that field preserves the existing profile. A revisioned localStorage mirror recovers interrupted writes or provides a fallback.
 
 Question content is public static JSON by subject. It is read-only in the deployed app. The local CLI edits source files before a build.
 

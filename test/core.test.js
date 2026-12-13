@@ -493,10 +493,11 @@ test("progress import rejects an unrecognized payload", async () => {
   await assert.rejects(() => importSavedProgress({ format: "nope", schemaVersion: 1, data: {} }), /танылатын көшірмесі/);
 });
 
-test("legacy progress import preserves the existing daily goal when the backup has no goal", async () => {
+test("legacy progress import preserves newer daily goals and study profiles", async () => {
   const originalIndexedDB = Object.getOwnPropertyDescriptor(globalThis, "indexedDB");
   const originalLocalStorage = Object.getOwnPropertyDescriptor(globalThis, "localStorage");
-  const values = new Map([["daiyn-ubt-progress-v1", JSON.stringify({ dailyGoalMinutes: 60 })]]);
+  const studyProfile = { targetScore: 115, profileSubjectIds: ["biology", "chemistry"] };
+  const values = new Map([["daiyn-ubt-progress-v1", JSON.stringify({ dailyGoalMinutes: 60, studyProfile })]]);
   Object.defineProperty(globalThis, "indexedDB", { configurable: true, value: undefined });
   Object.defineProperty(globalThis, "localStorage", { configurable: true, value: {
     getItem: (key) => values.get(key) ?? null,
@@ -506,12 +507,23 @@ test("legacy progress import preserves the existing daily goal when the backup h
   try {
     const imported = await importSavedProgress({ format: "daiyn-ubt-progress", schemaVersion: 2, data: {} });
     assert.equal(imported.dailyGoalMinutes, 60);
+    assert.deepEqual(imported.studyProfile, studyProfile);
+    const newProfile = { targetScore: 125, profileSubjectIds: ["mathematics", "physics"] };
+    await importSavedProgress({ format: "daiyn-ubt-progress", schemaVersion: 3, data: { studyProfile: newProfile } });
+    assert.deepEqual((await loadSavedProgress()).studyProfile, newProfile);
   } finally {
     if (originalIndexedDB) Object.defineProperty(globalThis, "indexedDB", originalIndexedDB);
     else delete globalThis.indexedDB;
     if (originalLocalStorage) Object.defineProperty(globalThis, "localStorage", originalLocalStorage);
     else delete globalThis.localStorage;
   }
+});
+
+test("study profile stays local and rejects invalid score and subject ids", () => {
+  assert.deepEqual(normalizeProgress({ studyProfile: { targetScore: 141, profileSubjectIds: ["law", "law"] } }).studyProfile,
+    { targetScore: null, profileSubjectIds: [] });
+  assert.deepEqual(normalizeProgress({ studyProfile: { targetScore: 140, profileSubjectIds: ["law", "<invalid>"] } }).studyProfile,
+    { targetScore: 140, profileSubjectIds: [] });
 });
 
 test("progress schema upgrades saved v2 records without losing history or accepting invalid review data", () => {
