@@ -41,32 +41,32 @@
           "difficulty": "easy",
           "questionType": "single-choice",
           "language": "kk",
-          "prompt": "Массасы 2 кг денеге қорытқы 6 Н күш әсер етеді. Дененің үдеуі қандай?",
+          "prompt": "Ньютонның бірінші заңы бойынша дененің инерттілігімен байланысты негізгі физикалық шама қандай?",
           "answers": [
-            "2 м/с²",
-            "3 м/с²",
-            "8 м/с²",
-            "12 м/с²"
+            "Масса",
+            "Температура",
+            "Тығыздық",
+            "Электр заряды"
           ],
-          "correctIndex": 1,
-          "explanation": "Ньютонның екінші заңы бойынша a = F/m = 6/2 = 3 м/с². OpenStax бұл заңды F_net = ma түрінде береді.",
-          "subtopic": "Ньютонның екінші заңы",
-          "learningObjective": "Қорытқы күш пен масса арқылы үдеуді есептеу",
+          "correctIndex": 0,
+          "explanation": "OpenStax Ньютонның бірінші заңы бөлімінде инерттіліктің дене массасымен байланысты екенін көрсетеді.",
+          "subtopic": "Инерция және масса",
+          "learningObjective": "Инерттілік ұғымын оны сипаттайтын физикалық шамамен байланыстыру",
           "officialSection": "Механика",
           "author": "DAIYN авторлық жоба (AI көмегімен жасалған жоба; адам тексеруі қажет)",
           "source": {
             "type": "original",
-            "reference": "OpenStax Physics, 4.3 Newton's Second Law of Motion",
+            "reference": "OpenStax Physics, 4.2 Newton's First Law of Motion: Inertia",
             "url": "https://openstax.org/books/physics/pages/4-section-summary"
           },
           "sourceVerification": {
             "checkedAt": "2026-12-14",
-            "method": "calculation-and-source-comparison",
-            "checkedClaim": "OpenStax states Newton's second law as F_net = ma. With net force 6 N and mass 2 kg, acceleration is 3 m/s²."
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "OpenStax Physics 4.2 states that inertia is related to an object's mass."
           },
           "reviewStatus": "source-verified",
-          "version": 1,
-          "updatedAt": "2026-12-13",
+          "version": 2,
+          "updatedAt": "2026-12-14",
           "license": "Авторлық жоба; пайдалану құқығы сарапшы тексеруін күтеді",
           "maxPoints": 1
         }

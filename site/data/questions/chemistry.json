@@ -74,32 +74,32 @@
           "difficulty": "easy",
           "questionType": "single-choice",
           "language": "kk",
-          "prompt": "Бір элементтің екі изотопында қандай бөлшектер саны бірдей болады?",
+          "prompt": "Бейтарап Br атомы бір электрон қабылдап Br⁻ ионына айналды. Қай өзгеріс болады?",
           "answers": [
-            "Протондар",
-            "Нейтрондар",
-            "Протондар мен нейтрондар",
-            "Электрондар міндетті түрде"
+            "Электрон саны 1-ге артады, протон саны өзгермейді",
+            "Протон саны 1-ге артады, электрон саны өзгермейді",
+            "Протон мен нейтрон саны 1-ге артады",
+            "Нейтрон саны 1-ге азаяды"
           ],
           "correctIndex": 0,
-          "explanation": "Изотоптарда атомдық нөмір бірдей; атомдық нөмір протон санын көрсетеді. Нейтрон саны әртүрлі болуы мүмкін.",
-          "subtopic": "Изотоптар және атом ядросы",
-          "learningObjective": "Бір элемент изотоптарындағы бірдей субатомдық бөлшекті анықтау",
+          "explanation": "Br атомы теріс ион түзу үшін бір электрон қосып алады; ядродагы протон саны өзгермейді.",
+          "subtopic": "Электрон қосу арқылы анион түзілуі",
+          "learningObjective": "Электрон қосылғанда атомның бөлшек саны мен ион зарядын анықтау",
           "officialSection": "Заттардың бөлшектері",
           "author": "DAIYN авторлық жоба (AI көмегімен жасалған жоба; адам тексеруі қажет)",
           "source": {
             "type": "original",
-            "reference": "OpenStax Chemistry 2e, 2-тарау; изотоптар мен атом құрылысы",
-            "url": "https://openstax.org/books/chemistry-2e/pages/2-summary"
+            "reference": "OpenStax Chemistry 2e, 2.6 Ionic and Molecular Compounds",
+            "url": "https://openstax.org/books/chemistry-2e/pages/2-6-ionic-and-molecular-compounds"
           },
           "sourceVerification": {
             "checkedAt": "2026-12-14",
             "method": "model-assisted-source-comparison",
-            "checkedClaim": "OpenStax 2.3 states isotopes have the same atomic number; atomic number is the number of protons, so the keyed particle count is the same."
+            "checkedClaim": "OpenStax Chemistry 2e 2.6 states that a neutral bromine atom with 35 electrons gains one electron to form Br−; its proton count remains 35."
           },
           "reviewStatus": "source-verified",
-          "version": 1,
-          "updatedAt": "2026-12-13",
+          "version": 2,
+          "updatedAt": "2026-12-14",
           "license": "Авторлық жоба; пайдалану құқығы сарапшы тексеруін күтеді",
           "maxPoints": 1
         }

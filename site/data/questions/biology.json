@@ -41,17 +41,17 @@
           "difficulty": "easy",
           "questionType": "single-choice",
           "language": "kk",
-          "prompt": "Фотосинтездің жарыққа тәуелді реакциялары хлоропласттың қай бөлігінде жүреді?",
+          "prompt": "Өсімдіктер мен балдырларда хлорофиллден басқа фотосинтезге қатысатын негізгі пигменттер тобы қалай аталады?",
           "answers": [
-            "Тилакоид мембраналарында",
-            "Ядрошықта",
-            "Митохондрия матриксінде",
-            "Цитоплазмада"
+            "Каротиноидтар",
+            "Гемоглобиндер",
+            "Меланиндер",
+            "Кератиндер"
           ],
           "correctIndex": 0,
-          "explanation": "OpenStax 8.2 жарық реакциялары жүретін фотожүйелер тилакоид мембранасына ендірілгенін сипаттайды.",
-          "subtopic": "Фотосинтездің жарыққа тәуелді реакциялары",
-          "learningObjective": "Фотосинтез кезеңін хлоропласт құрылымымен сәйкестендіру",
+          "explanation": "OpenStax өсімдіктер мен балдырларда фотосинтездік пигменттердің екі негізгі тобы барын: хлорофиллдер мен каротиноидтарды көрсетеді.",
+          "subtopic": "Фотосинтездік пигменттер",
+          "learningObjective": "Өсімдіктердегі негізгі фотосинтездік пигменттер топтарын ажырату",
           "officialSection": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
           "author": "DAIYN авторлық жоба (AI көмегімен жасалған жоба; адам тексеруі қажет)",
           "source": {
@@ -62,11 +62,11 @@
           "sourceVerification": {
             "checkedAt": "2026-12-14",
             "method": "model-assisted-source-comparison",
-            "checkedClaim": "OpenStax 8.2 identifies photosystems embedded in the thylakoid membrane as the site where light-dependent photochemistry takes place; this supports the keyed location."
+            "checkedClaim": "OpenStax Biology 2e 8.2 identifies chlorophylls and carotenoids as the two major classes of photosynthetic pigments in plants and algae."
           },
           "reviewStatus": "source-verified",
-          "version": 1,
-          "updatedAt": "2026-12-13",
+          "version": 2,
+          "updatedAt": "2026-12-14",
           "license": "Авторлық жоба; пайдалану құқығы сарапшы тексеруін күтеді",
           "maxPoints": 1
         }

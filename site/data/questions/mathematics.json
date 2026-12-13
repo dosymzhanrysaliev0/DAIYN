@@ -41,17 +41,17 @@
           "difficulty": "easy",
           "questionType": "single-choice",
           "language": "kk",
-          "prompt": "x² + 6x + 9 = 0 теңдеуінің түбірі қандай?",
+          "prompt": "x² + 6x + 9 өрнегін толық квадрат түрінде жікте.",
           "answers": [
-            "x = 3",
-            "x = -3",
-            "x = -3 және x = 3",
-            "Нақты түбірі жоқ"
+            "(x + 3)²",
+            "(x - 3)²",
+            "(x + 9)²",
+            "(x + 3)(x - 3)"
           ],
-          "correctIndex": 1,
-          "explanation": "x² + 6x + 9 = (x + 3)², сондықтан теңдеудің қос түбірі x = -3. Бұл жіктеу OpenStax-та берілген толық квадрат формуласына сай.",
-          "subtopic": "Толық квадрат теңдеу",
-          "learningObjective": "Квадрат үшмүшені толық квадрат түріне келтіріп, түбірін табу",
+          "correctIndex": 0,
+          "explanation": "x² + 6x + 9 = x² + 2·3·x + 3², сондықтан толық квадрат түрі (x + 3)² болады.",
+          "subtopic": "Толық квадрат үшмүшені жіктеу",
+          "learningObjective": "Толық квадрат үшмүшенің формуласын қолданып көбейткіштерге жіктеу",
           "officialSection": "Теңдеулер",
           "author": "DAIYN авторлық жоба (AI көмегімен жасалған жоба; адам тексеруі қажет)",
           "source": {
@@ -62,11 +62,11 @@
           "sourceVerification": {
             "checkedAt": "2026-12-14",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "OpenStax lists (x + a)^2 = x^2 + 2ax + a^2. Factoring x^2 + 6x + 9 as (x + 3)^2 gives the repeated root -3."
+            "checkedClaim": "OpenStax lists (x + a)^2 = x^2 + 2ax + a^2. Using a=3 gives x^2 + 6x + 9 = (x + 3)^2."
           },
           "reviewStatus": "source-verified",
-          "version": 1,
-          "updatedAt": "2026-12-13",
+          "version": 2,
+          "updatedAt": "2026-12-14",
           "license": "Авторлық жоба; пайдалану құқығы сарапшы тексеруін күтеді",
           "maxPoints": 1
         }

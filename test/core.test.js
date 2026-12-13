@@ -405,11 +405,13 @@ test("all manifest question banks validate and preserve their real review status
   let practiceQuestions = 0;
   const balancedDraftRound = [];
   const balancedDraftTopicIds = new Map();
+  const allQuestions = [];
   let mathBank;
   for (const subject of manifest.subjects) {
     const bank = await json(`site/data/${subject.file.replace(/^\.\//, "")}`);
     banks[subject.id] = bank;
     const questions = bank.topics.flatMap((topic) => topic.questions);
+    allQuestions.push(...questions);
     if (subject.id === "math-literacy") mathBank = bank;
     count += questions.length;
     drafts += questions.filter((question) => question.reviewStatus === "draft").length;
@@ -444,6 +446,16 @@ test("all manifest question banks validate and preserve their real review status
   assert.equal(drafts, 51);
   assert.equal(balancedDraftRound.length, 16);
   assert.equal(new Set(balancedDraftRound.map((question) => question.subjectId)).size, 16);
+  const normalizePrompt = (prompt) => prompt.normalize("NFKC").toLocaleLowerCase()
+    .replace(/[^\p{L}\p{N}]+/gu, " ").replace(/\s+/gu, " ").trim();
+  const normalizedSeedPrompts = balancedDraftRound.map((question) => normalizePrompt(question.prompt));
+  const exactSeedPromptDuplicates = balancedDraftRound.filter((question) => {
+    const prompt = normalizePrompt(question.prompt);
+    return allQuestions.some((candidate) => candidate.id !== question.id
+      && normalizePrompt(candidate.prompt) === prompt);
+  }).map((question) => question.id);
+  assert.equal(new Set(normalizedSeedPrompts).size, balancedDraftRound.length);
+  assert.deepEqual(exactSeedPromptDuplicates, []);
   assert.equal(balancedDraftRound.filter((question) => question.reviewStatus === "source-verified").length, 15);
   assert.equal(balancedDraftRound.filter((question) => question.reviewStatus === "draft").length, 1);
   assert.ok(balancedDraftRound.every((question) => question.practiceVariant === undefined));

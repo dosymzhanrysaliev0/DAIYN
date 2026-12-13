@@ -107,17 +107,17 @@
           "difficulty": "easy",
           "questionType": "single-choice",
           "language": "kk",
-          "prompt": "Карта масштабы 1:250 000. Картадағы 1 см жер бетінде қанша қашықтыққа сәйкес?",
+          "prompt": "Шағын ауданның көшелері мен ғимараттарын егжей-тегжей көрсету үшін қай масштабтағы карта қолайлы?",
           "answers": [
-            "250 м",
-            "2,5 км",
-            "25 км",
-            "250 км"
+            "1:10 000",
+            "1:50 000",
+            "1:500 000",
+            "1:1 000 000"
           ],
-          "correctIndex": 1,
-          "explanation": "1 см картада 250 000 см-ге тең; бұл 2,5 км. Дереккөз бен есепті сарапшы тексеруі керек.",
-          "subtopic": "Карта масштабы",
-          "learningObjective": "Сандық масштабты нақты қашықтыққа айналдыру",
+          "correctIndex": 0,
+          "explanation": "Ірі масштаб кіші аумақты көбірек егжей-тегжеймен көрсетеді; 1:10 000 қатынасы берілген нұсқалардың ішіндегі ең ірісі.",
+          "subtopic": "Масштаб түрлері және картадағы егжей-тегжей",
+          "learningObjective": "Карта масштабының қатынасы мен көрсетілетін аумақтың егжей-тегжейін байланыстыру",
           "officialSection": "Картография және геоинформатика",
           "author": "DAIYN авторлық жоба (AI көмегімен жасалған жоба; адам тексеруі қажет)",
           "source": {
@@ -127,12 +127,12 @@
           },
           "sourceVerification": {
             "checkedAt": "2026-12-14",
-            "method": "calculation-and-source-comparison",
-            "checkedClaim": "National Geographic explains that 1:50,000 means 1 cm on the map represents 50,000 cm on Earth. Applying that ratio to 1:250,000 gives 250,000 cm = 2.5 km."
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "National Geographic explains that a large-scale map uses a smaller ratio and shows a smaller area with more detail; 1:10,000 is the largest scale among the options."
           },
           "reviewStatus": "source-verified",
-          "version": 1,
-          "updatedAt": "2026-12-13",
+          "version": 2,
+          "updatedAt": "2026-12-14",
           "license": "Авторлық жоба; пайдалану құқығы сарапшы тексеруін күтеді",
           "maxPoints": 1
         }

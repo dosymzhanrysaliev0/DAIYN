@@ -41,17 +41,17 @@
           "difficulty": "easy",
           "questionType": "single-choice",
           "language": "en",
-          "prompt": "Aigerim usually ___ her notes after class.",
+          "prompt": "Aigerim ___ review her notes after class on Sundays.",
           "answers": [
-            "review",
-            "reviews",
-            "reviewing",
-            "reviewed"
+            "doesn't",
+            "don't",
+            "isn't",
+            "not"
           ],
-          "correctIndex": 1,
-          "explanation": "Present Simple шағында үшінші жақ жекеше бастауышпен етістікке -s жалғанады. Бұл мысал дереккөзбен тексерілмеген.",
-          "subtopic": "Present Simple: үшінші жақ жекеше",
-          "learningObjective": "Үшінші жақ жекеше бастауышқа сай етістік формасын таңдау",
+          "correctIndex": 0,
+          "explanation": "Болымсыз Present Simple сөйлемінде үшінші жақ жекеше бастауышпен doesn't қолданылады, ал негізгі етістік бастапқы формада қалады.",
+          "subtopic": "Present Simple: үшінші жақ жекеше болымсыз түрі",
+          "learningObjective": "Үшінші жақ жекеше бастауышпен болымсыз көмекші етістікті және негізгі етістік формасын таңдау",
           "officialSection": "Morphology",
           "author": "DAIYN авторлық жоба (AI көмегімен жасалған жоба; адам тексеруі қажет)",
           "source": {
@@ -62,11 +62,11 @@
           "sourceVerification": {
             "checkedAt": "2026-12-14",
             "method": "model-assisted-source-comparison",
-            "checkedClaim": "EnglishClub states that positive Present Simple verbs take -s in the third-person singular; therefore Aigerim reviews is the correct form."
+            "checkedClaim": "EnglishClub's Present Simple table uses does not with he/she/it in negative sentences and leaves the main verb in its base form; therefore Aigerim doesn't review is correct."
           },
           "reviewStatus": "source-verified",
-          "version": 1,
-          "updatedAt": "2026-12-13",
+          "version": 2,
+          "updatedAt": "2026-12-14",
           "license": "Авторлық жоба; пайдалану құқығы сарапшы тексеруін күтеді",
           "maxPoints": 1
         }

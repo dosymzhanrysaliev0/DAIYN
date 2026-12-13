@@ -41,32 +41,32 @@
           "difficulty": "easy",
           "questionType": "single-choice",
           "language": "kk",
-          "prompt": "Python тіліндегі list(range(2, 9, 3)) өрнегі қандай тізім береді?",
+          "prompt": "Python-дағы for циклінде break орындалмай аяқталса, циклдің else блогы қашан орындалады?",
           "answers": [
-            "[2, 5, 8]",
-            "[2, 5, 8, 11]",
-            "[3, 6, 9]",
-            "[2, 3, 4, 5, 6, 7, 8]"
+            "Цикл қалыпты аяқталғаннан кейін",
+            "Әр итерациядан кейін",
+            "Тек break орындалғаннан кейін",
+            "Цикл басталмай тұрып"
           ],
           "correctIndex": 0,
-          "explanation": "Python құжаттамасындағы range мысалдары басталу мәнін қосып, тоқтау шекарасын қоспайды. Қадам 3 болғанда нәтиже 2, 5, 8 болады.",
-          "subtopic": "Python range функциясының аргументтері",
-          "learningObjective": "Бастапқы мән, қадам және кірмейтін шекараны ескеріп тізбекті анықтау",
+          "explanation": "Python құжаттамасына сай for циклінің else бөлігі break орындалмай, цикл соңына дейін қалыпты аяқталғанда орындалады.",
+          "subtopic": "Python цикліндегі else бөлігі",
+          "learningObjective": "Циклдің else бөлігінің break-пен байланысын түсіндіру",
           "officialSection": "Компьютерлік ойлау",
           "author": "DAIYN авторлық жоба (AI көмегімен жасалған жоба; адам тексеруі қажет)",
           "source": {
             "type": "original",
-            "reference": "Python Tutorial 4.3, The range() Function",
+            "reference": "Python Tutorial 4.5, else Clauses on Loops",
             "url": "https://docs.python.org/3/tutorial/controlflow.html"
           },
           "sourceVerification": {
             "checkedAt": "2026-12-14",
-            "method": "calculation-and-source-comparison",
-            "checkedClaim": "Python tutorial examples show range(start, stop, step), including the start and excluding the stop. Applying that rule gives 2, 5, 8 for range(2, 9, 3)."
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Python Tutorial 4.5 states that a for-loop else clause executes after the loop finishes if no break occurred."
           },
           "reviewStatus": "source-verified",
-          "version": 1,
-          "updatedAt": "2026-12-13",
+          "version": 2,
+          "updatedAt": "2026-12-14",
           "license": "Авторлық жоба; пайдалану құқығы сарапшы тексеруін күтеді",
           "maxPoints": 1
         }

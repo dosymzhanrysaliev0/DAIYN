@@ -107,32 +107,32 @@
           "difficulty": "easy",
           "questionType": "single-choice",
           "language": "ru",
-          "prompt": "В каком предложении частица «не» с глаголом написана правильно?",
+          "prompt": "Как правильно пишется глагол со значением «приходить к общему решению»?",
           "answers": [
-            "Я незнаю ответа.",
-            "Я не знаю ответа.",
-            "Я не-знаю ответа.",
-            "Я ни знаю ответа."
+            "договариваться",
+            "договориваться",
+            "договареваться",
+            "договореваться"
           ],
-          "correctIndex": 1,
-          "explanation": "Грамота.ру указывает, что «не» с глаголами обычно пишется раздельно: «не знаю».",
-          "subtopic": "Раздельное написание НЕ с глаголами",
-          "learningObjective": "Применить правило раздельного написания частицы НЕ с глаголом",
+          "correctIndex": 0,
+          "explanation": "Грамота.ру фиксирует нормативное написание «договариваться».",
+          "subtopic": "Правописание глагола «договариваться»",
+          "learningObjective": "Выбрать нормативное написание глагола по орфографическому словарю",
           "officialSection": "Орфографические нормы",
           "author": "DAIYN авторлық жоба (AI көмегімен жасалған жоба; адам тексеруі қажет)",
           "source": {
             "type": "original",
-            "reference": "Грамота.ру, «НЕ с глаголами и деепричастиями»",
-            "url": "https://gramota.ru/uchebnik/pravila/ne-s-glagolami-i-deeprichastiyami"
+            "reference": "Грамота.ру, метасловарь, «договариваться»",
+            "url": "https://gramota.ru/meta/dogovarivatsya"
           },
           "sourceVerification": {
             "checkedAt": "2026-12-14",
             "method": "model-assisted-source-comparison",
-            "checkedClaim": "Gramota.ru states that НЕ is written separately with verbs in the ordinary case; «не знаю» is therefore the correct form."
+            "checkedClaim": "Gramota.ru's meta dictionary lists «договариваться» as the standard spelling."
           },
           "reviewStatus": "source-verified",
-          "version": 1,
-          "updatedAt": "2026-12-13",
+          "version": 2,
+          "updatedAt": "2026-12-14",
           "license": "Авторлық жоба; пайдалану құқығы сарапшы тексеруін күтеді",
           "maxPoints": 1
         }

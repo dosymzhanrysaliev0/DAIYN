@@ -707,17 +707,17 @@
           "difficulty": "easy",
           "questionType": "single-choice",
           "language": "kk",
-          "prompt": "Қайырымдылық жәрмеңкесіне жиналған 2400 ₸-дің 15%-ы кітап алуға бөлінді. Бұл қанша теңге?",
+          "prompt": "Бағасы 20 000 ₸ тауарға 15% жеңілдік жасалды. Жеңілдетілген бағадан кейін 10% қызмет алымы қосылса, соңғы төлем қанша?",
           "answers": [
-            "240 ₸",
-            "300 ₸",
-            "360 ₸",
-            "1500 ₸"
+            "17 000 ₸",
+            "18 500 ₸",
+            "18 700 ₸",
+            "22 000 ₸"
           ],
           "correctIndex": 2,
-          "explanation": "Пайыздық бөлік = 2400 × 15/100 = 360 ₸. OpenStax пайызды негізге көбейту ережесін қолданады.",
-          "subtopic": "Санның пайызын табу",
-          "learningObjective": "Берілген шаманың пайыздық бөлігін есептеу",
+          "explanation": "Алдымен жеңілдік: 20 000 × 0,85 = 17 000 ₸. Одан кейін қызмет алымы: 17 000 × 1,10 = 18 700 ₸.",
+          "subtopic": "Көпсатылы пайыздық есеп",
+          "learningObjective": "Бір шамада кезекпен қолданылатын пайыздық өзгерістерді есептеу",
           "officialSection": "Сандық талқылау",
           "author": "DAIYN авторлық жоба (AI көмегімен жасалған жоба; адам тексеруі қажет)",
           "source": {
@@ -728,11 +728,11 @@
           "sourceVerification": {
             "checkedAt": "2026-12-14",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "OpenStax 6.2 defines a percent amount as percent times base. 2400 × 0.15 = 360 ₸, matching the keyed answer."
+            "checkedClaim": "OpenStax 6.2 describes percent applications; the discount gives 20,000 × 0.85 = 17,000 and the 10% fee on that amount gives 17,000 × 1.10 = 18,700."
           },
           "reviewStatus": "source-verified",
-          "version": 1,
-          "updatedAt": "2026-12-13",
+          "version": 2,
+          "updatedAt": "2026-12-14",
           "license": "Авторлық жоба; пайдалану құқығы сарапшы тексеруін күтеді",
           "maxPoints": 1
         }
