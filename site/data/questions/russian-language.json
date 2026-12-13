@@ -99,6 +99,36 @@
           "version": 1,
           "updatedAt": "2026-12-06",
           "license": "unresolved"
+        },
+        {
+          "id": "draft-round-one-russian-language",
+          "subjectId": "russian-language",
+          "topicId": "sentence-basis",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "ru",
+          "prompt": "В каком предложении частица «не» с глаголом написана правильно?",
+          "answers": [
+            "Я незнаю ответа.",
+            "Я не знаю ответа.",
+            "Я не-знаю ответа.",
+            "Я ни знаю ответа."
+          ],
+          "correctIndex": 1,
+          "explanation": "С глаголами «не» обычно пишется раздельно: «не знаю». Орфографическую формулировку нужно подтвердить источником.",
+          "subtopic": "Орыс тілі · алғашқы жоба сұрағы",
+          "learningObjective": "Тақырыпқа қатысты негізгі ұғымды қолдану; пән маманы дерек пен жауапты тексеруі қажет",
+          "author": "DAIYN авторлық жоба (AI көмегімен жасалған жоба; адам тексеруі қажет)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру, НЕ с глаголами; ережені нақты беттен тексеру қажет",
+            "url": "https://gramota.ru/uchebnik/pravila/ne-s-glagolami-i-deeprichastiyami"
+          },
+          "reviewStatus": "draft",
+          "version": 1,
+          "updatedAt": "2026-12-13",
+          "license": "Авторлық жоба; пайдалану құқығы сарапшы тексеруін күтеді",
+          "maxPoints": 1
         }
       ]
     },

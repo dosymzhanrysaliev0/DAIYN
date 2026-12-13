@@ -1,5 +1,11 @@
 # Жариялауға дайындық аудиті
 
+## 2026-12-13 · Тең draft айналымы
+
+- 16 пәнге бір-бірден `draft` сұрағы қосылды. Құрылым `npm run validate` арқылы өтті; сұрақтарда адам сараптамасы/дереккөз растауы жоқ, сондықтан public және practice жинақтарына жарамды емес.
+- Қор: 3436 жазба (66 draft, 3370 source-verified), 3200 practice-eligible және 160 жергілікті нұсқа. Өзгеріс readiness-ті өсірмеді, 0 approved сақталды.
+- `npm run check:changed` өтті: 43 тест, lint/typecheck, validate, coverage, public/private build, build boundary және Chromium регрессиясы. Толық 13.1 мақсаты орындалған жоқ.
+
 ## 2026-12-13 · Пернетақта және пәндік нұсқаулықтар
 
 - Практика нұсқаларының шегі core, schema, Admin selector және cache-busted app/service-worker import-тарда 15-ке көтерілді. Жаңа бос нұсқалар дайын деп көрсетілмейді; existing bank readiness 160 local/0 public күйінде. Алтыншы–он бесінші нұсқалар 20 unique eligible сұрақ пен 10/6/4 квотаны тексеру арқылы ғана ашылады.

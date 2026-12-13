@@ -99,6 +99,36 @@
           "version": 1,
           "updatedAt": "2026-12-06",
           "license": "unresolved"
+        },
+        {
+          "id": "draft-round-one-kazakh-language",
+          "subjectId": "kazakh-language",
+          "topicId": "adjectives",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Көктемгі жаңбыр ерте басталды» сөйлеміндегі «көктемгі» сөзі қай сөз табына жатады?",
+          "answers": [
+            "Зат есім",
+            "Сын есім",
+            "Үстеу",
+            "Етістік"
+          ],
+          "correctIndex": 1,
+          "explanation": "«Көктемгі» заттың мезгілдік белгісін білдіріп, «жаңбыр» сөзін анықтайды. Сөз табын грамматикалық дереккөзбен растау қажет.",
+          "subtopic": "Қазақ тілі · алғашқы жоба сұрағы",
+          "learningObjective": "Тақырыпқа қатысты негізгі ұғымды қолдану; пән маманы дерек пен жауапты тексеруі қажет",
+          "author": "DAIYN авторлық жоба (AI көмегімен жасалған жоба; адам тексеруі қажет)",
+          "source": {
+            "type": "original",
+            "reference": "Emle.kz орфографиялық ресурсы; грамматикалық тұжырымды тексеру қажет",
+            "url": "https://emle.kz/"
+          },
+          "reviewStatus": "draft",
+          "version": 1,
+          "updatedAt": "2026-12-13",
+          "license": "Авторлық жоба; пайдалану құқығы сарапшы тексеруін күтеді",
+          "maxPoints": 1
         }
       ]
     },

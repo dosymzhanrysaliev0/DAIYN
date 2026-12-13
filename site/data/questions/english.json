@@ -33,6 +33,36 @@
           "version": 1,
           "updatedAt": "2026-12-06",
           "license": "unresolved"
+        },
+        {
+          "id": "draft-round-one-english",
+          "subjectId": "english",
+          "topicId": "present-simple",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "en",
+          "prompt": "Aigerim usually ___ her notes after class.",
+          "answers": [
+            "review",
+            "reviews",
+            "reviewing",
+            "reviewed"
+          ],
+          "correctIndex": 1,
+          "explanation": "Present Simple шағында үшінші жақ жекеше бастауышпен етістікке -s жалғанады. Бұл мысал дереккөзбен тексерілмеген.",
+          "subtopic": "Ағылшын тілі · алғашқы жоба сұрағы",
+          "learningObjective": "Тақырыпқа қатысты негізгі ұғымды қолдану; пән маманы дерек пен жауапты тексеруі қажет",
+          "author": "DAIYN авторлық жоба (AI көмегімен жасалған жоба; адам тексеруі қажет)",
+          "source": {
+            "type": "original",
+            "reference": "British Council LearnEnglish, Present simple; нақты ережені тексеру қажет",
+            "url": "https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/present-simple"
+          },
+          "reviewStatus": "draft",
+          "version": 1,
+          "updatedAt": "2026-12-13",
+          "license": "Авторлық жоба; пайдалану құқығы сарапшы тексеруін күтеді",
+          "maxPoints": 1
         }
       ]
     },

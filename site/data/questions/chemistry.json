@@ -66,6 +66,36 @@
           "version": 1,
           "updatedAt": "2026-12-06",
           "license": "unresolved"
+        },
+        {
+          "id": "draft-round-one-chemistry",
+          "subjectId": "chemistry",
+          "topicId": "atomic-structure",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір элементтің екі изотопында қандай бөлшектер саны бірдей болады?",
+          "answers": [
+            "Протондар",
+            "Нейтрондар",
+            "Протондар мен нейтрондар",
+            "Электрондар міндетті түрде"
+          ],
+          "correctIndex": 0,
+          "explanation": "Изотоптарда протон саны бірдей, ал нейтрон саны әртүрлі болуы мүмкін. Жауапты дереккөзбен тексеру керек.",
+          "subtopic": "Химия · алғашқы жоба сұрағы",
+          "learningObjective": "Тақырыпқа қатысты негізгі ұғымды қолдану; пән маманы дерек пен жауапты тексеруі қажет",
+          "author": "DAIYN авторлық жоба (AI көмегімен жасалған жоба; адам тексеруі қажет)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 2-тарау; изотоптар мен атом құрылысы",
+            "url": "https://openstax.org/books/chemistry-2e/pages/2-summary"
+          },
+          "reviewStatus": "draft",
+          "version": 1,
+          "updatedAt": "2026-12-13",
+          "license": "Авторлық жоба; пайдалану құқығы сарапшы тексеруін күтеді",
+          "maxPoints": 1
         }
       ]
     },

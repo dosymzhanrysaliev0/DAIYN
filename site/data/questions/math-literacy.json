@@ -699,6 +699,36 @@
           "version": 1,
           "updatedAt": "2026-12-06",
           "license": "unresolved"
+        },
+        {
+          "id": "draft-round-one-math-literacy",
+          "subjectId": "math-literacy",
+          "topicId": "percent-discounts",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қайырымдылық жәрмеңкесіне жиналған 2400 ₸-дің 15%-ы кітап алуға бөлінді. Бұл қанша теңге?",
+          "answers": [
+            "240 ₸",
+            "300 ₸",
+            "360 ₸",
+            "1500 ₸"
+          ],
+          "correctIndex": 2,
+          "explanation": "2400 × 0,15 = 360 ₸. Есеп қайта шығарылып, дереккөздегі пайыз ережесімен салыстырылуы қажет.",
+          "subtopic": "Математикалық сауаттылық · алғашқы жоба сұрағы",
+          "learningObjective": "Тақырыпқа қатысты негізгі ұғымды қолдану; пән маманы дерек пен жауапты тексеруі қажет",
+          "author": "DAIYN авторлық жоба (AI көмегімен жасалған жоба; адам тексеруі қажет)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Prealgebra 2e, пайыз есептері; есептеу қажет",
+            "url": "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent"
+          },
+          "reviewStatus": "draft",
+          "version": 1,
+          "updatedAt": "2026-12-13",
+          "license": "Авторлық жоба; пайдалану құқығы сарапшы тексеруін күтеді",
+          "maxPoints": 1
         }
       ]
     },

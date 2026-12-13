@@ -33,6 +33,36 @@
           "version": 1,
           "updatedAt": "2026-12-06",
           "license": "unresolved"
+        },
+        {
+          "id": "draft-round-one-physics",
+          "subjectId": "physics",
+          "topicId": "dynamics",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Массасы 2 кг денеге қорытқы 6 Н күш әсер етеді. Дененің үдеуі қандай?",
+          "answers": [
+            "2 м/с²",
+            "3 м/с²",
+            "8 м/с²",
+            "12 м/с²"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ньютонның екінші заңы бойынша a = F/m = 6/2 = 3 м/с². Физикалық мазмұн мен есепті дереккөзбен тексеру керек.",
+          "subtopic": "Физика · алғашқы жоба сұрағы",
+          "learningObjective": "Тақырыпқа қатысты негізгі ұғымды қолдану; пән маманы дерек пен жауапты тексеруі қажет",
+          "author": "DAIYN авторлық жоба (AI көмегімен жасалған жоба; адам тексеруі қажет)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Physics, 4-бөлім; Ньютонның екінші заңы",
+            "url": "https://openstax.org/books/physics/pages/4-section-summary"
+          },
+          "reviewStatus": "draft",
+          "version": 1,
+          "updatedAt": "2026-12-13",
+          "license": "Авторлық жоба; пайдалану құқығы сарапшы тексеруін күтеді",
+          "maxPoints": 1
         }
       ]
     },

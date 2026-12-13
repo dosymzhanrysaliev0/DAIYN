@@ -33,6 +33,36 @@
           "version": 1,
           "updatedAt": "2026-12-06",
           "license": "unresolved"
+        },
+        {
+          "id": "draft-round-one-mathematics",
+          "subjectId": "mathematics",
+          "topicId": "quadratic-equations",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "x² + 6x + 9 = 0 теңдеуінің түбірі қандай?",
+          "answers": [
+            "x = 3",
+            "x = -3",
+            "x = -3 және x = 3",
+            "Нақты түбірі жоқ"
+          ],
+          "correctIndex": 1,
+          "explanation": "x² + 6x + 9 = (x + 3)², сондықтан жалғыз түбірі x = -3. Шешімді қайта есептеу және дереккөзбен салыстыру керек.",
+          "subtopic": "Математика · алғашқы жоба сұрағы",
+          "learningObjective": "Тақырыпқа қатысты негізгі ұғымды қолдану; пән маманы дерек пен жауапты тексеруі қажет",
+          "author": "DAIYN авторлық жоба (AI көмегімен жасалған жоба; адам тексеруі қажет)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Algebra and Trigonometry 2e, квадрат теңдеулер; тексеру қажет",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/1-key-equations"
+          },
+          "reviewStatus": "draft",
+          "version": 1,
+          "updatedAt": "2026-12-13",
+          "license": "Авторлық жоба; пайдалану құқығы сарапшы тексеруін күтеді",
+          "maxPoints": 1
         }
       ]
     },

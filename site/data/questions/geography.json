@@ -99,6 +99,36 @@
           "version": 1,
           "updatedAt": "2026-12-06",
           "license": "unresolved"
+        },
+        {
+          "id": "draft-round-one-geography",
+          "subjectId": "geography",
+          "topicId": "map-scale",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Карта масштабы 1:250 000. Картадағы 1 см жер бетінде қанша қашықтыққа сәйкес?",
+          "answers": [
+            "250 м",
+            "2,5 км",
+            "25 км",
+            "250 км"
+          ],
+          "correctIndex": 1,
+          "explanation": "1 см картада 250 000 см-ге тең; бұл 2,5 км. Дереккөз бен есепті сарапшы тексеруі керек.",
+          "subtopic": "География · алғашқы жоба сұрағы",
+          "learningObjective": "Тақырыпқа қатысты негізгі ұғымды қолдану; пән маманы дерек пен жауапты тексеруі қажет",
+          "author": "DAIYN авторлық жоба (AI көмегімен жасалған жоба; адам тексеруі қажет)",
+          "source": {
+            "type": "original",
+            "reference": "USGS топографиялық карталарындағы масштаб түсіндірмесі; тексеру қажет",
+            "url": "https://www.usgs.gov/programs/national-geospatial-program/topographic-map-symbols"
+          },
+          "reviewStatus": "draft",
+          "version": 1,
+          "updatedAt": "2026-12-13",
+          "license": "Авторлық жоба; пайдалану құқығы сарапшы тексеруін күтеді",
+          "maxPoints": 1
         }
       ]
     },

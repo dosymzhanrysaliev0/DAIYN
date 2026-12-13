@@ -11,14 +11,14 @@
       "name": "Математикалық сауаттылық",
       "icon": "%",
       "mandatory": true,
-      "questionCount": 204,
+      "questionCount": 205,
       "approvedQuestionCount": 0,
       "file": "./questions/math-literacy.json",
       "topics": [
         {
           "id": "percent-discounts",
           "title": "Пайыз және жеңілдік",
-          "questionCount": 19
+          "questionCount": 20
         },
         {
           "id": "speed-distance",
@@ -175,7 +175,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 204,
+      "availableQuestionCount": 205,
       "sourceVerifiedQuestionCount": 100
     },
     {
@@ -183,14 +183,14 @@
       "name": "Оқу сауаттылығы",
       "icon": "¶",
       "mandatory": true,
-      "questionCount": 203,
+      "questionCount": 204,
       "approvedQuestionCount": 0,
       "file": "./questions/reading-literacy.json",
       "topics": [
         {
           "id": "finding-information",
           "title": "Мәтіннен ақпарат табу",
-          "questionCount": 1
+          "questionCount": 2
         },
         {
           "id": "reading-details",
@@ -452,21 +452,21 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 203
+      "availableQuestionCount": 204
     },
     {
       "id": "kazakhstan-history",
       "name": "Қазақстан тарихы",
       "icon": "⌁",
       "mandatory": true,
-      "questionCount": 204,
+      "questionCount": 205,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakhstan-history.json",
       "topics": [
         {
           "id": "kazakh-khanate",
           "title": "Қазақ хандығы",
-          "questionCount": 1
+          "questionCount": 2
         },
         {
           "id": "modern-state",
@@ -608,21 +608,21 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 204
+      "availableQuestionCount": 205
     },
     {
       "id": "mathematics",
       "name": "Математика",
       "icon": "∑",
       "mandatory": false,
-      "questionCount": 218,
+      "questionCount": 219,
       "approvedQuestionCount": 0,
       "file": "./questions/mathematics.json",
       "topics": [
         {
           "id": "quadratic-equations",
           "title": "Квадрат теңдеулер",
-          "questionCount": 1
+          "questionCount": 2
         },
         {
           "id": "geometry-area",
@@ -794,21 +794,21 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 218
+      "availableQuestionCount": 219
     },
     {
       "id": "physics",
       "name": "Физика",
       "icon": "ƒ",
       "mandatory": false,
-      "questionCount": 218,
+      "questionCount": 219,
       "approvedQuestionCount": 0,
       "file": "./questions/physics.json",
       "topics": [
         {
           "id": "dynamics",
           "title": "Динамика",
-          "questionCount": 1
+          "questionCount": 2
         },
         {
           "id": "ohms-law",
@@ -915,21 +915,21 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 218
+      "availableQuestionCount": 219
     },
     {
       "id": "informatics",
       "name": "Информатика",
       "icon": "01",
       "mandatory": false,
-      "questionCount": 218,
+      "questionCount": 219,
       "approvedQuestionCount": 0,
       "file": "./questions/informatics.json",
       "topics": [
         {
           "id": "number-systems",
           "title": "Санау жүйелері",
-          "questionCount": 1
+          "questionCount": 2
         },
         {
           "id": "algorithms",
@@ -1031,14 +1031,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 218
+      "availableQuestionCount": 219
     },
     {
       "id": "geography",
       "name": "География",
       "icon": "◎",
       "mandatory": false,
-      "questionCount": 218,
+      "questionCount": 219,
       "approvedQuestionCount": 0,
       "file": "./questions/geography.json",
       "topics": [
@@ -1055,7 +1055,7 @@
         {
           "id": "map-scale",
           "title": "Карта масштабы",
-          "questionCount": 1
+          "questionCount": 2
         },
         {
           "id": "curriculum-section-2",
@@ -1167,21 +1167,21 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 218
+      "availableQuestionCount": 219
     },
     {
       "id": "biology",
       "name": "Биология",
       "icon": "◉",
       "mandatory": false,
-      "questionCount": 218,
+      "questionCount": 219,
       "approvedQuestionCount": 0,
       "file": "./questions/biology.json",
       "topics": [
         {
           "id": "photosynthesis",
           "title": "Фотосинтез",
-          "questionCount": 1
+          "questionCount": 2
         },
         {
           "id": "cell-organelles",
@@ -1288,14 +1288,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 218
+      "availableQuestionCount": 219
     },
     {
       "id": "chemistry",
       "name": "Химия",
       "icon": "⚗",
       "mandatory": false,
-      "questionCount": 218,
+      "questionCount": 219,
       "approvedQuestionCount": 0,
       "file": "./questions/chemistry.json",
       "topics": [
@@ -1307,7 +1307,7 @@
         {
           "id": "atomic-structure",
           "title": "Атом құрылысы",
-          "questionCount": 1
+          "questionCount": 2
         },
         {
           "id": "salts",
@@ -1464,21 +1464,21 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 218
+      "availableQuestionCount": 219
     },
     {
       "id": "world-history",
       "name": "Дүниежүзі тарихы",
       "icon": "⌛",
       "mandatory": false,
-      "questionCount": 218,
+      "questionCount": 219,
       "approvedQuestionCount": 0,
       "file": "./questions/world-history.json",
       "topics": [
         {
           "id": "world-wars",
           "title": "Дүниежүзілік соғыстар",
-          "questionCount": 1
+          "questionCount": 2
         },
         {
           "id": "renaissance",
@@ -1620,21 +1620,21 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 218
+      "availableQuestionCount": 219
     },
     {
       "id": "law",
       "name": "Құқық негіздері",
       "icon": "§",
       "mandatory": false,
-      "questionCount": 218,
+      "questionCount": 219,
       "approvedQuestionCount": 0,
       "file": "./questions/law.json",
       "topics": [
         {
           "id": "constitution",
           "title": "Конституция",
-          "questionCount": 1
+          "questionCount": 2
         },
         {
           "id": "legal-norms",
@@ -1786,21 +1786,21 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 218
+      "availableQuestionCount": 219
     },
     {
       "id": "english",
       "name": "Ағылшын тілі",
       "icon": "A",
       "mandatory": false,
-      "questionCount": 213,
+      "questionCount": 214,
       "approvedQuestionCount": 0,
       "file": "./questions/english.json",
       "topics": [
         {
           "id": "present-simple",
           "title": "Present Simple",
-          "questionCount": 1
+          "questionCount": 2
         },
         {
           "id": "opposites",
@@ -1987,14 +1987,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 213
+      "availableQuestionCount": 214
     },
     {
       "id": "kazakh-language",
       "name": "Қазақ тілі",
       "icon": "Қ",
       "mandatory": false,
-      "questionCount": 213,
+      "questionCount": 214,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakh-language.json",
       "topics": [
@@ -2011,7 +2011,7 @@
         {
           "id": "adjectives",
           "title": "Сын есім",
-          "questionCount": 1
+          "questionCount": 2
         },
         {
           "id": "variant-one-section-1",
@@ -2143,21 +2143,21 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 213
+      "availableQuestionCount": 214
     },
     {
       "id": "kazakh-literature",
       "name": "Қазақ әдебиеті",
       "icon": "Ә",
       "mandatory": false,
-      "questionCount": 213,
+      "questionCount": 214,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakh-literature.json",
       "topics": [
         {
           "id": "abai",
           "title": "Абай шығармашылығы",
-          "questionCount": 1
+          "questionCount": 2
         },
         {
           "id": "novel-authors",
@@ -2309,14 +2309,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 213
+      "availableQuestionCount": 214
     },
     {
       "id": "russian-language",
       "name": "Орыс тілі",
       "icon": "Я",
       "mandatory": false,
-      "questionCount": 213,
+      "questionCount": 214,
       "approvedQuestionCount": 0,
       "file": "./questions/russian-language.json",
       "topics": [
@@ -2333,7 +2333,7 @@
         {
           "id": "sentence-basis",
           "title": "Грамматическая основа",
-          "questionCount": 1
+          "questionCount": 2
         },
         {
           "id": "variant-one-section-1",
@@ -2465,21 +2465,21 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 213
+      "availableQuestionCount": 214
     },
     {
       "id": "russian-literature",
       "name": "Орыс әдебиеті",
       "icon": "Л",
       "mandatory": false,
-      "questionCount": 213,
+      "questionCount": 214,
       "approvedQuestionCount": 0,
       "file": "./questions/russian-literature.json",
       "topics": [
         {
           "id": "eugene-onegin",
           "title": "«Евгений Онегин»",
-          "questionCount": 1
+          "questionCount": 2
         },
         {
           "id": "fable",
@@ -2661,7 +2661,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 213
+      "availableQuestionCount": 214
     }
   ],
   "combos": [

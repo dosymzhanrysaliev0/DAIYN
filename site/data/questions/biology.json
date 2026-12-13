@@ -33,6 +33,36 @@
           "version": 1,
           "updatedAt": "2026-12-06",
           "license": "unresolved"
+        },
+        {
+          "id": "draft-round-one-biology",
+          "subjectId": "biology",
+          "topicId": "photosynthesis",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Фотосинтездің жарыққа тәуелді реакциялары хлоропласттың қай бөлігінде жүреді?",
+          "answers": [
+            "Тилакоид мембраналарында",
+            "Ядрошықта",
+            "Митохондрия матриксінде",
+            "Цитоплазмада"
+          ],
+          "correctIndex": 0,
+          "explanation": "Жарыққа тәуелді реакциялар хлоропласттың тилакоид мембраналарында өтеді. Бұл сәйкестікті дереккөзбен салыстыру қажет.",
+          "subtopic": "Биология · алғашқы жоба сұрағы",
+          "learningObjective": "Тақырыпқа қатысты негізгі ұғымды қолдану; пән маманы дерек пен жауапты тексеруі қажет",
+          "author": "DAIYN авторлық жоба (AI көмегімен жасалған жоба; адам тексеруі қажет)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Biology 2e, 4-тарау; фотосинтездің жарық реакциялары",
+            "url": "https://openstax.org/books/biology-2e/pages/4-chapter-summary"
+          },
+          "reviewStatus": "draft",
+          "version": 1,
+          "updatedAt": "2026-12-13",
+          "license": "Авторлық жоба; пайдалану құқығы сарапшы тексеруін күтеді",
+          "maxPoints": 1
         }
       ]
     },

@@ -402,6 +402,7 @@ test("all manifest question banks validate and preserve their real review status
   let drafts = 0;
   let sourceVerified = 0;
   let practiceQuestions = 0;
+  const balancedDraftRound = [];
   let mathBank;
   for (const subject of manifest.subjects) {
     const bank = await json(`site/data/${subject.file.replace(/^\.\//, "")}`);
@@ -410,6 +411,7 @@ test("all manifest question banks validate and preserve their real review status
     if (subject.id === "math-literacy") mathBank = bank;
     count += questions.length;
     drafts += questions.filter((question) => question.reviewStatus === "draft").length;
+    balancedDraftRound.push(...questions.filter((question) => question.id.startsWith("draft-round-one-")));
     sourceVerified += questions.filter((question) => question.reviewStatus === "source-verified").length;
     practiceQuestions += questions.filter((question) => question.practiceVariant && question.reviewStatus === "source-verified").length;
     assert.equal(subject.questionCount, questions.length);
@@ -430,7 +432,10 @@ test("all manifest question banks validate and preserve their real review status
     }
   }
   assert.equal(count, manifest.subjects.reduce((sum, subject) => sum + subject.questionCount, 0));
-  assert.equal(drafts, 50);
+  assert.equal(drafts, 66);
+  assert.equal(balancedDraftRound.length, 16);
+  assert.equal(new Set(balancedDraftRound.map((question) => question.subjectId)).size, 16);
+  assert.ok(balancedDraftRound.every((question) => question.reviewStatus === "draft" && question.practiceVariant === undefined));
   assert.equal(sourceVerified, count - drafts);
   assert.equal(practiceQuestions, 3200);
   for (const combo of config.profileCombos) {
