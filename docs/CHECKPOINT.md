@@ -1,5 +1,11 @@
 # DAIYN жалғастыру нүктесі
 
+## 2026-12-14 · Codex Cloud handoff дайындығы
+
+- **Тармақ/worktree** — `feature/meje-redesign`, бөлек worktree; соңғы дизайн commit `9033600`. `p0/subject-practice` негізінен кейін төрт MEJE commit бар.
+- **Upstream** — жергілікті `origin` remote бар, бірақ `origin/feature/meje-redesign` әзірге жоқ; жаңа branch push жасалса `-u origin feature/meje-redesign` қажет.
+- **Күйі** — жұмыс ағашы таза; тексерілген branch push-қа дайын. Рұқсат сұралмайынша push жасалмайды. Негізгі тармаққа merge, pull және deploy жасалмаған.
+
 ## 2026-12-14 · MEJE redesign · R3
 
 - **Тармақ/worktree** — `feature/meje-redesign`; қайта өту үшін жеке worktree `/Users/dosymzhanicloud.com/Documents/Codex/2026-12-05/referenced-chatgpt-conversation-this-is-an/outputs/daiyn-meje-redesign`.

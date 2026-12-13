@@ -2,6 +2,8 @@
 
 ## MEJE redesign
 
+Codex Cloud handoff: `feature/meje-redesign` ішінде R1–R3 аяқталды және төрт жергілікті commit бар; remote branch жоқ. Push-қа дейін owner рұқсаты күтіледі. Жаңа әзірлеу тапсырмасы басталған жоқ.
+
 | Кезең | Тапсырма | Мәртебе |
 | --- | --- | --- |
 | R1 | Басты бет, shared design tokens, MEJE brand assets және metadata | Орындалды; екінші кезеңде қалған студент беттері жаңа жүйеге көшеді |
