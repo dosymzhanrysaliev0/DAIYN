@@ -2,7 +2,7 @@
 
 ## 2026-12-13 · 13.1 · practice eligibility есебі
 
-- **Бастапқы код commit-і** — `eec938e`, `p0/subject-practice`; алдыңғы checkpoint commit-і — `3570cf1`.
+- **Бастапқы код commit-і** — `eec938e`, `p0/subject-practice`; practice санау құралдарының commit-і — `6501a75`; алдыңғы checkpoint commit-і — `3570cf1`.
 - **Өзгеріс** — `npm run status` және coverage есебі барлық банк жазбасын practice variant-ке бекітілген `source-verified`/`approved` жазбалардан бөлек көрсетеді. Нұсқасыз тексерілген жазба мен draft дайын практика квотасына қосылмайды.
 - **Өлшенген қор** — барлығы 3420 жазба; 3200 eligible практика сұрағы (әр пәнде 200), 170 нұсқасыз `source-verified`, 50 `draft`, 160 дайын local нұсқа, 0 approved.
 - **Тексеру** — `npm run coverage` және `npm run status` орындалды; `npm run check:changed` өтті: 43 unit test, lint, typecheck, public/private build, build boundary және Chromium регрессиясы.
