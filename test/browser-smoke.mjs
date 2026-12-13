@@ -45,8 +45,9 @@ for (const name of selected.length ? selected : Object.keys(engines)) {
     const firstQuestion = await prompt.textContent();
     assert.equal(await page.locator('[data-action="go-question"]').count(), 120);
     assert.equal(new Set(banks).size, 5, "five exam subjects are loaded");
-    await page.locator('[data-action="answer"]').first().click();
+    await page.locator('[data-action="answer"]').first().press("Space");
     await page.locator('[data-action="answer"][aria-pressed="true"]').waitFor();
+    assert.equal(await page.locator(":focus").getAttribute("data-action"), "answer", "choosing an answer keeps keyboard focus");
     await page.waitForFunction(() => {
       const saved = JSON.parse(localStorage.getItem("daiyn-ubt-progress-v1"));
       return saved?.activeTest?.answers?.[0] === 0;
@@ -56,13 +57,24 @@ for (const name of selected.length ? selected : Object.keys(engines)) {
     assert.equal(await prompt.textContent(), firstQuestion);
     assert.equal(await page.locator('[data-action="answer"][aria-pressed="true"]').count(), 1);
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+    await page.locator('[data-action="next"]').press("Enter");
+    assert.equal(await page.locator(":focus").getAttribute("class"), "question-prompt");
+    await page.locator('[data-action="previous"]').press("Enter");
+    assert.equal(await prompt.textContent(), firstQuestion);
+    await page.locator('.page-heading [data-action="finish-now"]').click();
+    await page.waitForFunction(() => document.activeElement?.dataset.action === "keep-testing");
+    await page.keyboard.press("Shift+Tab");
+    assert.equal(await page.locator(":focus").getAttribute("data-action"), "confirm-finish");
+    await page.keyboard.press("Escape");
+    assert.equal(await page.locator(":focus").getAttribute("data-action"), "finish-now");
     await page.locator('.page-heading [data-action="finish-now"]').click();
     await page.locator('[data-action="confirm-finish"]').click();
     await page.locator(".result-hero").waitFor();
     assert.match(await page.locator(".result-copy p").textContent(), /[01]\/140 оқу ұпайы/);
     await page.locator('.mobile-nav [data-view="library"]').click();
-    await page.locator('[data-action="library-tab"][data-tab="history"]').click();
+    await page.locator('[data-action="library-tab"][data-tab="history"]').press("Enter");
     await page.locator(".history-event-card").first().waitFor();
+    assert.equal(await page.locator(":focus").getAttribute("data-tab"), "history");
     assert.equal(await page.locator(".history-event-card").count(), 30, "the history catalog is loaded on demand");
     assert.deepEqual(errors, []);
     console.log(`${engine.name()} ${browser.version()}: 390px, first view ${startupMilliseconds} ms and ${startupBytes} bytes; keyboard, full exam, reload, score and history passed.`);

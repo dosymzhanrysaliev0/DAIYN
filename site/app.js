@@ -13,6 +13,7 @@ let subjectById = new Map();
 let practiceVariantsBySubject = new Map();
 let localDevelopment = false;
 let modalTrigger = null;
+let renderedView = "";
 let historyEvents = null;
 let historyRequest = null;
 let historyQuizQuestions = null;
@@ -874,7 +875,10 @@ function profileView() {
 function render() {
   const views = { home: homeView, tests: testsView, taking: takingView, results: resultsView, library: libraryView, schedule: scheduleView, progress: progressView, profile: profileView };
   const storageWarning = state.saveError ? `<div class="notice storage-warning" role="alert"><span aria-hidden="true">ⓘ</span><span>Прогресс браузерге сақталмады. Бұл бет жабылса, соңғы өзгерістер жоғалуы мүмкін. Қазір құрылғыңа көшірме жүктеп ал.</span><button class="button button-quiet button-small" data-action="export-progress">Көшірме жүктеу</button></div>` : "";
+  const active = document.activeElement;
+  const keepFocus = state.view === renderedView && app.contains(active) && active.matches("[data-action]");
   app.innerHTML = `${storageWarning}${(views[state.view] || homeView)()}${reportDialogView()}`;
+  renderedView = state.view;
   const minutesToday = store.minutesByDate[todayKey()] || 0;
   const dailyGoal = store.dailyGoalMinutes || 30;
   const progressLabel = document.querySelector("#today-progress-label");
@@ -885,6 +889,11 @@ function render() {
   if (state.view === "taking") updateTimer();
   const modal = document.querySelector(".finish-dialog,.report-dialog");
   if (modal) requestAnimationFrame(() => modal.querySelector("button:not([disabled]), input, textarea, select")?.focus({ preventScroll: true }));
+  else if (keepFocus) {
+    const previousData = Object.entries(active.dataset);
+    Array.from(app.querySelectorAll("[data-action]:not([disabled])")).find((control) => control.localName === active.localName
+      && previousData.every(([key, value]) => control.dataset[key] === value))?.focus({ preventScroll: true });
+  }
 }
 
 function rememberModalTrigger(button) {
@@ -955,7 +964,7 @@ document.addEventListener("click", (event) => {
     persistActiveTest(); render(); return;
   }
   if (action === "previous") { goToQuestion(Math.max(0, state.activeTest.index - 1)); return; }
-  if (action === "next") { if (state.activeTest.index === state.activeTest.questions.length - 1) { state.finishConfirm = true; render(); } else goToQuestion(state.activeTest.index + 1); return; }
+  if (action === "next") { if (state.activeTest.index === state.activeTest.questions.length - 1) { rememberModalTrigger(button); state.finishConfirm = true; render(); } else goToQuestion(state.activeTest.index + 1); return; }
   if (action === "go-question") { goToQuestion(Number(button.dataset.index)); return; }
   if (action === "go-subject") { goToQuestion(Number(button.dataset.index)); return; }
   if (action === "clear-answer") { delete state.activeTest.answers[state.activeTest.index]; persistActiveTest(); render(); return; }
