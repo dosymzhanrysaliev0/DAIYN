@@ -1,5 +1,9 @@
 # Қалған тапсырмалар
 
+## Codex Cloud handoff күйі
+
+`p0/subject-practice` тармағы upstream-тен 55 commit ahead/0 behind болды; төрт unstaged өзгеріс `2747bc4` commit-інде сақталды. Checkpoint/queue commit-тен соң outgoing count 57 болады. `feature/meje-redesign` тармағы жеке worktree-де төрт MEJE commit-пен дайын, remote тармағы әлі жасалмаған. Екі branch push рұқсаты күтілуде; бұл жазба жаңа тапсырма емес. Push, pull, merge және deploy әлі орындалған жоқ.
+
 ## Кросс-деңгейлі әзірлеу құралдары
 
 | Тапсырма | Мәртебе |

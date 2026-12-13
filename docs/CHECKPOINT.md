@@ -1,5 +1,13 @@
 # DAIYN жалғастыру нүктесі
 
+## 2026-12-14 · Codex Cloud handoff дайындығы
+
+- **p0 тармағы** — `p0/subject-practice` → `origin/p0/subject-practice`; upstream fetch-тен кейін 55 ahead/0 behind болған. Бұрыннан unstaged тұрған төрт файл тексеріліп, мазмұнына сай `2747bc4` жергілікті commit-іне сақталды; жаңа checkpoint/queue commit-інен кейін тармақ 57 ahead/0 behind болады.
+- **Өзгеріс** — deployment нұсқаулығы толықты, `QUESTION_QUALITY.md` ағымдағы 3576/3525/51/3340/167/185/0 көрсеткішіне сәйкестендірілді, privacy stylesheet кэш нұсқасы және контраст реттелді.
+- **Тексеру** — осы төрт файлға `npm run check:changed` өтті: 43 тест, lint, typecheck, public/private build және Chromium regression.
+- **MEJE тармағы** — `feature/meje-redesign`, жеке worktree, `9033600`; `origin/feature/meje-redesign` әлі жоқ, сондықтан remote upstream орнатылмаған. Тармақта төрт MEJE commit бар.
+- **GitHub** — push-қа арналған файлдық тексерісте құпия кілт үлгісі немесе артефакт белгісі табылмады; dedicated secret scanner орнатылмаған. Екі тармақты push ету тексерілді, бірақ push жасалмады және жоба иесінің рұқсатын күтеді. Pull/merge/deploy жасалған жоқ.
+
 ## 2026-12-14 · LEVEL 5 · Ағылшын тілі + Дүниежүзі тарихы толық симуляциясы
 
 - **Commit** — implementation және бастапқы checkpoint `ad21f72`; алдыңғы тексерілген нүкте `af1b368`, тармақ `p0/subject-practice`. Жергілікті ғана; push/merge жасалмады.
