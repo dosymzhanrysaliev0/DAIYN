@@ -12,7 +12,7 @@ function difficultyList(plan) {
 
 function layout({ title, description, canonical, css, body, structuredData }) {
   const jsonLd = JSON.stringify(structuredData).replace(/</g, "\\u003c");
-  const themeScript = css.startsWith("../..") ? "../../theme.js?v=1" : "../theme.js?v=1";
+  const themeScript = css.startsWith("../..") ? "../../theme.js?v=2" : "../theme.js?v=2";
   return `<!doctype html>
 <html lang="kk">
 <head>

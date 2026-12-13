@@ -10,7 +10,7 @@
 - Runtime dependencies are zero. Local question editing has no listening server and is excluded from `dist/`.
 - Service worker caches only same-origin static app resources and visited question JSON; it ignores writes and admin paths.
 - Question reports are kept on-device. The app prepares a bounded, identity-free report for the student's clipboard; there is no external form endpoint or automatic delivery.
-- The public build writes only approved banks. Raw source banks are excluded at the copy step, so an interrupted public build cannot expose them through a running preview. The artifact check verifies question eligibility and the configured security headers. Preview builds use noindex and the local server listens on loopback.
+- The public build writes only approved banks. Raw source banks are excluded at the copy step. The artifact check verifies question eligibility and the configured protection headers. Local previews listen on loopback and serve the global protection headers from their built `_headers` file. The HTTPS artifact carries HSTS, which is verified separately because local preview uses HTTP.
 
 ## Threat review
 
@@ -25,6 +25,12 @@
 | DDoS / API abuse | N/A | Local build has no runtime API. Hosting protections depend on the chosen host. |
 | Question theft/copying | NOT PREVENTABLE | Publicly served JSON is public content; publish only material with documented reuse rights. |
 | Local device access | PARTIAL | Browser profile privacy depends on device access; this app has no separate user lock. |
+
+## 2026-12-13 · Жергілікті дәлел
+
+- Private Preview жауабындағы CSP, iframe-ға тыйым, nosniff және noindex тақырыптары нақты HTTP сұрауымен тексерілді.
+- Оқшау Chrome профилінде оқу көшірмесі қалпына келді, қайталап импорттағанда нәтиже көбеймеді және 5 МБ-тан артық файл қабылданбады. Оқу, жүктеп алу және импорт сценарийінде сыртқы HTTP сұрауы байқалған жоқ.
+- Қолданба жинағында орындау кезіндегі npm тәуелділіктері жоқ. Mac-тағы күнделікті Node.js 24.15.0. Жергілікті релиз репетициясына ресми 24.24.0 архиві уақытша жүктеліп, SHA-256 сомасы тексерілді. [Node.js қауіпсіздік шығарылымы](https://nodejs.org/en/blog/vulnerability/december-2026-security-releases)
 
 ## Before production
 

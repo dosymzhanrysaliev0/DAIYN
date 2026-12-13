@@ -17,8 +17,7 @@
     if (meta) meta.content = next === "dark" ? "#0d1823" : "#f5f7f8";
     document.querySelectorAll("[data-theme-toggle]").forEach((button) => {
       const dark = next === "dark";
-      button.setAttribute("aria-label", dark ? "Жарық режимді қосу" : "Қараңғы режимді қосу");
-      button.setAttribute("aria-pressed", String(dark));
+      button.setAttribute("aria-label", dark ? "Жарық режим" : "Қараңғы режим");
       const icon = button.querySelector(".theme-icon");
       const label = button.querySelector(".theme-label");
       if (icon) icon.textContent = dark ? "☀" : "☾";
