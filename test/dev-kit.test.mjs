@@ -6,6 +6,7 @@ import { test } from "node:test";
 import { fileURLToPath } from "node:url";
 import { findSimilarPrompts } from "../admin/prompt-similarity.js";
 import { checksForChangedFiles } from "../scripts/check-changed.mjs";
+import { MAX_PRACTICE_VARIANT } from "../site/core.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -52,6 +53,28 @@ test("coverage summary reports real subject, status, and eligible variant totals
     report.subjects.reduce((sum, subject) => sum + Object.values(subject.statuses).reduce((a, b) => a + b, 0), 0),
     report.totals.questionCount,
   );
+  const manifest = JSON.parse(await readFile(path.join(root, "site/data/manifest.json"), "utf8"));
+  let practiceEligibleTotal = 0;
+  let unassignedSourceVerifiedTotal = 0;
+  for (const subject of report.subjects) {
+    const metadata = manifest.subjects.find((entry) => entry.id === subject.id);
+    const bankPath = path.join(root, "site/data", metadata.file.replace(/^\.\//u, ""));
+    const bank = JSON.parse(await readFile(bankPath, "utf8"));
+    const questions = bank.topics.flatMap((topic) => topic.questions);
+    const practiceEligible = questions.filter((question) =>
+      Number.isInteger(question.practiceVariant)
+        && question.practiceVariant >= 1
+        && question.practiceVariant <= MAX_PRACTICE_VARIANT
+        && ["source-verified", "approved"].includes(question.reviewStatus)).length;
+    const unassignedSourceVerified = questions.filter((question) =>
+      !Number.isInteger(question.practiceVariant) && question.reviewStatus === "source-verified").length;
+    assert.equal(subject.practiceEligibleQuestionCount, practiceEligible);
+    assert.equal(subject.unassignedSourceVerifiedQuestionCount, unassignedSourceVerified);
+    practiceEligibleTotal += practiceEligible;
+    unassignedSourceVerifiedTotal += unassignedSourceVerified;
+  }
+  assert.equal(report.totals.practiceEligibleQuestionCount, practiceEligibleTotal);
+  assert.equal(report.totals.unassignedSourceVerifiedQuestionCount, unassignedSourceVerifiedTotal);
   assert.equal(
     report.subjects.reduce((sum, subject) => sum + subject.variants.localPreview, 0),
     report.totals.variants.localPreview,

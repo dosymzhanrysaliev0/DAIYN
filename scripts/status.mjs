@@ -20,6 +20,7 @@ console.log(`DAIYN Dev Kit · ${git(["branch", "--show-current"])}`);
 console.log(`HEAD: ${git(["log", "-1", "--format=%h %s"])}`);
 console.log(`Worktree: ${git(["status", "--short", "--branch"]) || "clean"}`);
 console.log(`Subjects: ${report.subjects.length} · Questions: ${totals.questionCount}`);
+console.log(`Practice-eligible questions: ${totals.practiceEligibleQuestionCount} · unassigned source-verified: ${totals.unassignedSourceVerifiedQuestionCount}`);
 console.log(`Variants ready: ${totals.variants.localPreview} local preview · ${totals.variants.approved} public approved`);
 console.log(`Review status: ${statuses}`);
 console.log("Question counts are read directly from the banks; no AI or generated-report write is involved.");
