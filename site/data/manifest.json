@@ -665,7 +665,7 @@
       "name": "Математика",
       "icon": "∑",
       "mandatory": false,
-      "questionCount": 219,
+      "questionCount": 239,
       "approvedQuestionCount": 0,
       "file": "./questions/mathematics.json",
       "topics": [
@@ -823,6 +823,11 @@
           "id": "full-preview-mathematics-formats",
           "title": "Функцияларды талдау және уақыт бойынша өзгеріс",
           "questionCount": 15
+        },
+        {
+          "id": "v11-oblique-triangles",
+          "title": "Сүйір және доғал бұрышты үшбұрыштар",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -844,7 +849,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 219
+      "availableQuestionCount": 239
     },
     {
       "id": "physics",

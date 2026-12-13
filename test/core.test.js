@@ -428,7 +428,7 @@ test("all manifest question banks validate and preserve their real review status
     assert.equal(subject.questionCount, questions.length);
     assert.equal(subject.approvedQuestionCount, 0);
     const checkedVariants = getPracticeVariantCounts(bank, { includeDevelopmentContent: true });
-    const expectedVariants = ["math-literacy", "reading-literacy", "physics", "geography", "chemistry", "biology"].includes(subject.id)
+    const expectedVariants = ["math-literacy", "reading-literacy", "mathematics", "physics", "geography", "chemistry", "biology"].includes(subject.id)
       ? [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
       : [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
     assert.deepEqual(checkedVariants.filter((variant) => variant.ready).map((variant) => variant.variant), expectedVariants, subject.id);
@@ -530,6 +530,24 @@ test("all manifest question banks validate and preserve their real review status
         && question.sourceVerification?.checkedAt
         && question.source?.url === "https://openstax.org/books/biology-2e/pages/45-1-population-demography"));
     }
+    if (subject.id === "mathematics") {
+      const variantEleven = questions.filter((question) => question.practiceVariant === 11);
+      assert.equal(variantEleven.length, 20);
+      assert.deepEqual(variantEleven.reduce((counts, question) => {
+        counts[question.difficulty] += 1;
+        return counts;
+      }, { easy: 0, medium: 0, hard: 0 }), { easy: 10, medium: 6, hard: 4 });
+      assert.ok(variantEleven.every((question) => question.officialSection === "Планиметрия"));
+      const normalizePrompt = (prompt) => prompt.normalize("NFKC").toLocaleLowerCase()
+        .replace(/[^\p{L}\p{N}]+/gu, " ").replace(/\s+/gu, " ").trim();
+      assert.equal(new Set(variantEleven.map((question) => normalizePrompt(question.prompt))).size, 20);
+      assert.ok(variantEleven.every((question) => question.questionType === "single-choice"
+        && question.reviewStatus === "source-verified"
+        && question.license === "unresolved"
+        && question.sourceVerification?.checkedAt === "2026-12-14"
+        && ["https://openstax.org/books/precalculus-2e/pages/8-1-non-right-triangles-law-of-sines",
+          "https://openstax.org/books/precalculus-2e/pages/8-2-non-right-triangles-law-of-cosines"].includes(question.source?.url)));
+    }
     for (const question of questions) {
       assert.deepEqual(validateQuestion(question, subject.id, new Set(subject.topics.map((topic) => topic.id))), []);
       assert.ok(["draft", "auto-validated", "source-verified", "reviewed", "approved", "rejected"].includes(question.reviewStatus));
@@ -565,7 +583,7 @@ test("all manifest question banks validate and preserve their real review status
     return sections.includes(question.officialSection) && question.subtopic && question.learningObjective;
   }));
   assert.equal(sourceVerified, count - drafts);
-  assert.equal(practiceQuestions, 3320);
+  assert.equal(practiceQuestions, 3340);
   for (const combo of config.profileCombos) {
     const exam = prepareFullExamQuestions(manifest.subjects, banks, config, combo, () => 0.43, { includeSourceVerified: true });
     assert.equal(exam.length, 120, combo.join(" + "));
