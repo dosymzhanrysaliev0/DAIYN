@@ -1,5 +1,11 @@
 # DAIYN жалғастыру нүктесі
 
+## 2026-12-14 · MEJE Beta 1.0 · Интеграция
+
+- Жұмыс тармағы: `integration/meje-beta-1`, Cloud worktree: `/workspace/MEJE`.
+- Негіз: `1bad189`; redesign: `1133695`. Екі тармақтың тарихы сақталады.
+- Келесі тексеріс: Dev Kit толық suite, содан кейін beta интерфейсі мен 4175 портындағы жабық Preview.
+
 ## 2026-12-14 · Codex Cloud handoff дайындығы
 
 - **p0 тармағы** — `p0/subject-practice` → `origin/p0/subject-practice`; upstream fetch-тен кейін 55 ahead/0 behind болған. Бұрыннан unstaged тұрған төрт файл тексеріліп, мазмұнына сай `2747bc4` жергілікті commit-іне сақталды; жаңа checkpoint/queue commit-інен кейін тармақ 57 ahead/0 behind болады.
@@ -7,6 +13,37 @@
 - **Тексеру** — осы төрт файлға `npm run check:changed` өтті: 43 тест, lint, typecheck, public/private build және Chromium regression.
 - **MEJE тармағы** — `feature/meje-redesign`, жеке worktree, `9033600`; `origin/feature/meje-redesign` әлі жоқ, сондықтан remote upstream орнатылмаған. Тармақта төрт MEJE commit бар.
 - **GitHub** — push-қа арналған файлдық тексерісте құпия кілт үлгісі немесе артефакт белгісі табылмады; dedicated secret scanner орнатылмаған. Екі тармақты push ету тексерілді, бірақ push жасалмады және жоба иесінің рұқсатын күтеді. Pull/merge/deploy жасалған жоқ.
+
+### Redesign handoff
+
+- **Тармақ/worktree** — `feature/meje-redesign`, бөлек worktree; соңғы дизайн commit `9033600`. `p0/subject-practice` негізінен кейін төрт MEJE implementation commit және `c11ba1c` handoff құжаттамасы бар.
+- **Upstream** — жергілікті `origin` remote бар, бірақ `origin/feature/meje-redesign` әзірге жоқ; жаңа branch push жасалса `-u origin feature/meje-redesign` қажет.
+- **Күйі** — жұмыс ағашы таза; тексерілген branch push-қа дайын. Рұқсат сұралмайынша push жасалмайды. Негізгі тармаққа merge, pull және deploy жасалмаған.
+
+## 2026-12-14 · MEJE redesign · R3
+
+- **Тармақ/worktree** — `feature/meje-redesign`; қайта өту үшін жеке worktree `/Users/dosymzhanicloud.com/Documents/Codex/2026-12-05/referenced-chatgpt-conversation-this-is-an/outputs/daiyn-meje-redesign`.
+- **Тексеру** — `npm run check:full` өтті: 43 тест, lint, typecheck, validate, public/dev/private builds, build boundary және Chromium offline/full-exam/mobile/theme scenario.
+- **Сақталған дизайн** — Linear минимализм, #101114/#191C22/#292D36/#F5F6F8/#8CA5F5, жүйелік/жарық/қараңғы режимдер, SVG навигация, 60 px негізгі батырмалар және responsive mobile bottom navigation.
+- **Сақталған функциялар** — сұрақ банкі, толық ҰБТ, прогресс, кітапхана, кесте, profile/auth прототипі және local admin; IndexedDB/localStorage кілттерін және public approved-only қорғанысты өзгертуге болмайтын ережелер сақталды.
+- **Қалғаны** — worktree тек локалдық redesign дайын; push/merge/deploy жоқ. Келесі жұмысққа owner егер толық барлық беттер мен final visual QA мақұлдаса осы branch-те жалғастыруға болады.
+
+## 2026-12-14 · MEJE redesign · R2
+
+- **Commit** — R1 `ba0748d`, R2 `d43fb31`; екі commit жергілікті `feature/meje-redesign` тармағында, push/merge жоқ.
+- **Өзгеріс** — privacy, subject guide, 404 және local admin интерфейстеріне MEJE палитрасы мен component қағидалары қолданылды. Барлық студент app көріністері бір shared CSS design-system-нан пайдаланады.
+- **Пән карточкалары** — жеке subject tile/catalog тек пән атауы мен «20 сұрақ» көрсетеді; technical статус/санаулар оқу карточкасының мазмұнын толтырмайды.
+- **Тексеру** — R2 үшін `npm run check:changed` өтті: 43 unit test, lint, typecheck, 18 page public/private build, local admin build және Chromium браузердегі барлық пән/емтихан/прогресс сценарийі.
+- **Келесі** — R3 толық audit/build және соңғы checkpoint/PROJECT_MAP тексерісі. Сұрақ, прогресс, IndexedDB/localStorage кілттері мен public approved-only шектеуі сақталғанын соңғы тексеруден өткізу.
+
+## 2026-12-14 · MEJE redesign · R1
+
+- **Тармақ/worktree** — `feature/meje-redesign`, жеке `/Users/dosymzhanicloud.com/Documents/Codex/2026-12-05/referenced-chatgpt-conversation-this-is-an/outputs/daiyn-meje-redesign` worktree. Негізгі worktree-дегі сақталмаған өзгерістерге тиіспедім.
+- **Өзгеріс** — MEJE shared design system және басты бет іске қосылды. Төстегі және сыртқы беттегі DAIYN көрінетін атаулары MEJE-ге ауыстырылды; PWA, favicon және metadata жаңартылды. Пән карточкалары тек ат пен «20 сұрақ» көрсетеді.
+- **Түс режимі** — жүйелік, жарық және қараңғы режимдер бар. Тақырып таңдау жүйелі қалауда сақталады және бар `daiyn-theme` localStorage кілті өзгеріссіз қалды.
+- **Деректер** — IndexedDB, legacy localStorage, export/import форматы және ішкі идентификаторлар өзгерген жоқ. Сұрақ/емтихан/статистика/кітапхана логикасы сақталды.
+- **Тексеру** — `npm run check:changed` өтті: 43 unit test, lint, typecheck, public/private build және Chromium regression. Desktop және mobile MEJE негізгі беті loopback Preview-де тексерілді.
+- **Келесі** — R2: тест, емтихан, нәтиже, кітапхана, кесте, профиль/auth және subject guide беттерін бірізді MEJE component/CSS жүйесіне көшіріп, әр фазаны жеке тексеріп commit-теу.
 
 ## 2026-12-14 · LEVEL 5 · Ағылшын тілі + Дүниежүзі тарихы толық симуляциясы
 

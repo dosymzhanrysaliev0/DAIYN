@@ -3,44 +3,46 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#f5f7f8">
+  <meta name="theme-color" content="#101114">
   <meta name="description" content="ҰБТ-ға тегін дайындал: комбо тест, жеке пән, кітапхана және оқу кестесі." />
   <meta name="robots" content="index,follow,max-image-preview:large" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Дайын — тегін ҰБТ дайындығы" />
-  <meta property="og:description" content="Тіркелусіз қысқа тест, оқу материалдары мен жеке кесте." />
+  <meta property="og:title" content="MEJE — ҰБТ дайындығы" />
+  <meta property="og:description" content="Тегін тест, оқу материалдары және жеке оқу жоспары." />
   <!-- generated:canonical -->
   <!-- generated:structured-data -->
   <link rel="manifest" href="./manifest.webmanifest">
-  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
-  <title>Дайын — тегін ҰБТ дайындығы</title>
-  <script src="./theme.js?v=2"></script>
-  <link rel="stylesheet" href="./styles.css?v=14">
-  <script type="module" src="./app.js?v=31"></script>
+  <link rel="icon" href="./meje-icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./meje-icon.svg">
+  <title>MEJE — ҰБТ дайындығы</title>
+  <script src="./theme.js?v=3"></script>
+  <link rel="stylesheet" href="./styles.css?v=15">
+  <link rel="stylesheet" href="./design-system.css?v=1">
+  <script type="module" src="./app.js?v=32"></script>
 </head>
 <body>
   <a class="skip-link" href="#app">Негізгі мазмұнға өту</a>
   <div class="app-shell">
     <header class="topbar">
       <a class="brand" href="#home">
-        <span class="brand-mark" aria-hidden="true">Д</span>
-        <span class="brand-copy"><strong>дайын</strong><small>ТЕГІН ҰБТ ДАЙЫНДЫҒЫ</small></span>
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 23 13 9m2 14 8-14m2 14 4-7" /></svg>
+        <span class="brand-copy"><strong>MEJE</strong><small>ҰБТ ДАЙЫНДЫҒЫ</small></span>
       </a>
       <div class="topbar-center"><span class="free-pill"><i></i> ӘРҚАШАН ТЕГІН</span><span class="topbar-note">Төлемсіз. Тіркелусіз. Өз қарқыныңмен.</span></div>
-      <button class="theme-button" type="button" data-theme-toggle aria-label="Қараңғы режим"><span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Қараңғы режим</span></button>
+      <button class="theme-button" type="button" data-theme-toggle aria-label="Тақырып режимін өзгерту"><span class="theme-icon" aria-hidden="true">◐</span><span class="theme-label">Жүйелік</span></button>
       <button class="profile-button" type="button" data-view="profile"><span class="avatar" aria-hidden="true">С</span><span class="profile-copy"><strong>Оқушы</strong> <small>Менің оқуым</small></span><span class="profile-chevron" aria-hidden="true">⌄</span></button>
     </header>
 
     <div class="page-layout">
       <aside class="sidebar" aria-label="Негізгі мәзір">
         <div class="sidebar-label">ОҚУ АЙМАҒЫ</div>
-        <button class="side-link active" type="button" data-view="home"><span class="nav-icon">⌂</span>Басты бет</button>
-        <button class="side-link" type="button" data-view="tests"><span class="nav-icon">▤</span>Тест тапсыру</button>
-        <button class="side-link" type="button" data-view="library"><span class="nav-icon">▣</span>Кітапхана</button>
-        <button class="side-link" type="button" data-view="schedule"><span class="nav-icon">▦</span>Оқу кестесі</button>
-        <button class="side-link" type="button" data-view="progress"><span class="nav-icon">⌁</span>Нәтижелер</button>
+        <button class="side-link active" type="button" data-view="home"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1z" /></svg>Басты бет</button>
+        <button class="side-link" type="button" data-view="tests"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5" /></svg>Тест тапсыру</button>
+        <button class="side-link" type="button" data-view="library"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v17H6.5A2.5 2.5 0 0 0 4 22zM4 5.5V22m4-15h8" /></svg>Кітапхана</button>
+        <button class="side-link" type="button" data-view="schedule"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2" /><path d="M16 3v4M8 3v4M3 10h18m-13 4h2m4 0h2m-8 3h2" /></svg>Оқу кестесі</button>
+        <button class="side-link" type="button" data-view="progress"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V12m5 8V5m6 15v-9m5 9V3" /></svg>Нәтижелер</button>
         <div class="sidebar-bottom">
-          <div class="sidebar-help-icon">✦</div>
+          <div class="sidebar-help-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 3 2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2z" /></svg></div>
           <strong>Аз-аздан. Күн сайын.</strong>
           <p>Қысқа дайындық та үлкен мақсатқа жақындатады.</p>
           <div class="help-progress"><i></i></div>
@@ -61,14 +63,14 @@
       </main>
     </div>
     <nav class="mobile-nav" aria-label="Төменгі мәзір">
-      <button class="active" type="button" data-view="home"><span>⌂</span>Басты</button>
-      <button type="button" data-view="tests"><span>▤</span>Тест</button>
-      <button type="button" data-view="library"><span>▣</span>Кітапхана</button>
-      <button type="button" data-view="schedule"><span>▦</span>Кесте</button>
-      <button type="button" data-view="progress"><span>⌁</span>Нәтиже</button>
+      <button class="active" type="button" data-view="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1z" /></svg>Басты</button>
+      <button type="button" data-view="tests"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5" /></svg>Тест</button>
+      <button type="button" data-view="library"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v17H6.5A2.5 2.5 0 0 0 4 22zM4 5.5V22m4-15h8" /></svg>Кітапхана</button>
+      <button type="button" data-view="schedule"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2" /><path d="M16 3v4M8 3v4M3 10h18m-13 4h2m4 0h2m-8 3h2" /></svg>Кесте</button>
+      <button type="button" data-view="progress"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V12m5 8V5m6 15v-9m5 9V3" /></svg>Нәтиже</button>
     </nav>
     <div id="toast" class="toast" role="status" aria-live="polite"></div>
-    <div class="site-attribution">Дайын · оқу демосы · <a href="./privacy.html">Құпиялық</a></div>
+    <div class="site-attribution">MEJE · оқу симуляциясы · <a href="./privacy.html">Құпиялық</a></div>
   </div>
   <script src="./file-open.js" defer></script>
 </body>

@@ -4,6 +4,16 @@
 
 `p0/subject-practice` тармағы upstream-тен 55 commit ahead/0 behind болды; төрт unstaged өзгеріс `2747bc4` commit-інде сақталды. Checkpoint/queue commit-тен соң outgoing count 57 болады. `feature/meje-redesign` тармағы жеке worktree-де төрт MEJE commit-пен дайын, remote тармағы әлі жасалмаған. Екі branch push рұқсаты күтілуде; бұл жазба жаңа тапсырма емес. Push, pull, merge және deploy әлі орындалған жоқ.
 
+## MEJE redesign
+
+Codex Cloud handoff: `feature/meje-redesign` ішінде R1–R3 аяқталды: төрт implementation commit, қосымша `c11ba1c` handoff құжаттамасы бар. Remote branch жоқ. Push-қа дейін owner рұқсаты күтіледі. Жаңа әзірлеу тапсырмасы басталған жоқ.
+
+| Кезең | Тапсырма | Мәртебе |
+| --- | --- | --- |
+| R1 | Басты бет, shared design tokens, MEJE brand assets және metadata | Орындалды; екінші кезеңде қалған студент беттері жаңа жүйеге көшеді |
+| R2 | Барлық студент беттері мен пән/жалпы кітапхана беттерін MEJE жүйесіне ретпен біріктіру | Орындалды; privacy, subject guide және local admin CSS жүйеге көшірілді |
+| R3 | Толық аудит, CHECKPOINT/PROJECT_MAP жаңарту және жергілікті commit | Орындалды |
+
 ## Кросс-деңгейлі әзірлеу құралдары
 
 | Тапсырма | Мәртебе |

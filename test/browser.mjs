@@ -151,6 +151,11 @@ try {
   const start = selector("start-subject-practice");
   const prompt = ".question-prompt";
   await Promise.all([call("Runtime.enable"), call("Page.enable"), call("Network.enable")]);
+  await call("Page.navigate", { url: preview + "/?view=home" });
+  await waitForElement(".home-subject-catalog");
+  assert.equal(await evaluate("document.title"), "MEJE — ҰБТ дайындығы");
+  assert.equal(await count(".home-subject-catalog .subject-tile"), 16);
+  assert.ok(await evaluate("[...document.querySelectorAll('.home-subject-catalog .subject-tile')].every((card) => card.textContent.includes('20 сұрақ') && card.querySelectorAll('small').length === 1)"));
   await call("Page.navigate", { url: preview + "/?view=tests" });
   await waitForElement(mode);
   for (const [key, code, windowsVirtualKeyCode] of [["Tab", "Tab", 9], ["Enter", "Enter", 13]]) {

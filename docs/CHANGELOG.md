@@ -1,5 +1,28 @@
 # Changelog
 
+## 2026-12-14 · MEJE redesign · R3
+
+- `npm run check:full` толық өтті: 43 unit test, lint, typecheck, question validation, public/source/private build, build boundary және Chromium browser regression.
+- Басты бет, барлық студент көріністері, пән guide, privacy және local admin үшін MEJE brand/system тексерілді; пән карточкалары тек ат пен «20 сұрақ» көрсетеді.
+- Қор, емтихан логикасы, 16 пән, 167 local Preview нұсқасы, 12 жұп, IndexedDB/localStorage форматтары және public approved-only қорғаныс сақталды.
+- Жария push, merge немесе deployment жасалмады; жұмыс тек `feature/meje-redesign` тармағындағы жеке worktree-де сақталды.
+
+## 2026-12-14 · MEJE redesign · R2
+
+- Қолданушы беттерінің барлық негізгі көріністеріне MEJE shared design tokens қолданылды; тест, нәтиже, профиль, кітапхана, кесте және auth көріністері бар CSS жүйесін пайдаланады.
+- PWA/privacy және subject-guide беттері MEJE brand/metadata ережесіне көшірілді; пән тізімінің карточкалары тек атау және «20 сұрақ» көрсетеді.
+- Жергілікті admin interface қараңғы MEJE палитрасымен жаңартылды және public build шекарасынан шықпады.
+- Browser suite-қа MEJE title, 16 пән карточкасы және пән карточкасында дәл «20 сұрақ» болуы тексерісі қосылды.
+- `npm run check:changed` қайталап өтті және R2 жергілікті commit-ке сақталды.
+
+## 2026-12-14 · MEJE redesign · R1
+
+- Изолированды `feature/meje-redesign` worktree-де негізгі MEJE UI кірпіштері іске қосылды: фон #101114, карточка #191C22, жиек #292D36, мәтін #F5F6F8 және accent #8CA5F5 қолданылды.
+- Басты бет Linear-стиліндегі минимал құрылымға көшті; Inter-compatible жүйелік қаріп, 60 px негізгі батырмалар, SVG навигация, жүйелік/жарық/қараңғы режим және mobile bottom navigation сақталды.
+- PWA/metadata/бірінші бет бренді MEJE деп жаңартылды. Пән карточкалары тек пән атауы мен «20 сұрақ» көрсетеді.
+- IndexedDB/localStorage дерек кілттері мен емтихан/прогресс логикасы өзгертілмеді.
+- `npm run check:changed` өтті: 43 unit test, lint, typecheck, public/private build, 16 пән, 167 нұсқа, 12 combo және browser regression.
+
 ## 2026-12-14 · LEVEL 5 · English + World History толық симуляциясы
 
 - Қолданыстағы толық ҰБТ механизмін қайталамай, браузер регрессиясын нақты `Ағылшын тілі + Дүниежүзі тарихы` комбинациясына бекіттім. Private Preview-де 120 сұрақ, 140 балл, 240 минут және 70/30/10/10 тапсырма түрлері бар; жаңа сұрақ қажет болмады.

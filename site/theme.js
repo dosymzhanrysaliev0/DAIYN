@@ -1,40 +1,57 @@
 (function () {
   const key = "daiyn-theme";
   const root = document.documentElement;
+  const systemPreference = window.matchMedia?.("(prefers-color-scheme: dark)");
+  const themes = ["system", "light", "dark"];
 
   function preferredTheme() {
     try {
       const saved = localStorage.getItem(key);
-      if (saved === "light" || saved === "dark") return saved;
+      if (themes.includes(saved)) return saved;
     } catch {}
-    return window.matchMedia?.("(prefers-color-scheme: dark)")?.matches ? "dark" : "light";
+    return "system";
   }
 
   function apply(theme, save = false) {
-    const next = theme === "dark" ? "dark" : "light";
+    const preference = themes.includes(theme) ? theme : "system";
+    const next = preference === "system" ? (systemPreference?.matches ? "dark" : "light") : preference;
     root.dataset.theme = next;
+    root.dataset.themePreference = preference;
     const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.content = next === "dark" ? "#0d1823" : "#f5f7f8";
+    if (meta) meta.content = next === "dark" ? "#101114" : "#f5f6f8";
+    document.querySelectorAll("[data-theme-select]").forEach((select) => {
+      select.value = preference;
+    });
     document.querySelectorAll("[data-theme-toggle]").forEach((button) => {
-      const dark = next === "dark";
-      button.setAttribute("aria-label", dark ? "Жарық режим" : "Қараңғы режим");
+      const currentIndex = themes.indexOf(preference);
+      const nextPreference = themes[(currentIndex + 1) % themes.length];
+      button.setAttribute("aria-label", `Тақырыпты өзгерту. Қазір: ${preference}; келесі: ${nextPreference}`);
       const icon = button.querySelector(".theme-icon");
       const label = button.querySelector(".theme-label");
-      if (icon) icon.textContent = dark ? "☀" : "☾";
-      if (label) label.textContent = dark ? "Жарық режим" : "Қараңғы режим";
+      if (icon) icon.textContent = preference === "dark" ? "☾" : preference === "light" ? "☀" : "◐";
+      if (label) label.textContent = preference === "system" ? "Жүйелік" : preference === "dark" ? "Қараңғы" : "Жарық";
     });
     if (save) {
-      try { localStorage.setItem(key, next); } catch {}
+      try { localStorage.setItem(key, preference); } catch {}
     }
   }
 
   apply(preferredTheme());
   window.DaiynTheme = {
-    toggle() { apply(root.dataset.theme === "dark" ? "light" : "dark", true); },
+    toggle() {
+      const currentIndex = themes.indexOf(root.dataset.themePreference || "system");
+      apply(themes[(currentIndex + 1) % themes.length], true);
+    },
     apply,
   };
   document.addEventListener("click", (event) => {
     if (event.target.closest("[data-theme-toggle]")) window.DaiynTheme.toggle();
   });
-  document.addEventListener("DOMContentLoaded", () => apply(root.dataset.theme));
+  document.addEventListener("change", (event) => {
+    if (event.target.matches("[data-theme-select]")) apply(event.target.value, true);
+  });
+  systemPreference?.addEventListener?.("change", () => {
+    if (root.dataset.themePreference === "system") apply("system");
+  });
+  document.addEventListener("DOMContentLoaded", () => apply(root.dataset.themePreference));
 })();
