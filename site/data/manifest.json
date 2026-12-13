@@ -509,7 +509,7 @@
       "name": "Қазақстан тарихы",
       "icon": "⌁",
       "mandatory": true,
-      "questionCount": 205,
+      "questionCount": 225,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakhstan-history.json",
       "topics": [
@@ -637,6 +637,16 @@
           "id": "v10-collectivization-records",
           "title": "Ұжымдастыру және ашаршылық жөніндегі құжаттар",
           "questionCount": 10
+        },
+        {
+          "id": "v11-republic-status",
+          "title": "Қазақ КСР мәртебесі",
+          "questionCount": 1
+        },
+        {
+          "id": "v11-soviet-society",
+          "title": "Кеңестік Қазақстанның ғылымы, мәдениеті және қоғамы",
+          "questionCount": 19
         }
       ],
       "approvedBreakdown": {
@@ -658,7 +668,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 205
+      "availableQuestionCount": 225
     },
     {
       "id": "mathematics",
