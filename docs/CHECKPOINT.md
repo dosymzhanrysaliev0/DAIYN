@@ -3,13 +3,14 @@
 ## 2026-12-13 · 13.1 · 16 пәнге тең draft айналымы
 
 - **Commit** — `e479113` (`Add balanced draft seeds for all subjects`), бастапқы `bb14885`, тармақ `p0/subject-practice`. Бұрыннан бар төрт өзгеріс (`docs/DEPLOYMENT.md`, `docs/QUESTION_QUALITY.md`, `site/privacy.html`, `site/styles.css`) commit-ке қосылмады және жұмыс ағашында сақталды.
-- **Metadata commit** — `7c06179` (`Align draft seeds with official topic metadata`); барлық 16 draft үшін ресми бөлім атауы мен оқу мақсаты тексерілді. Оны дереккөз немесе пән маманы тексеруі деп есептеме.
+- **Metadata commit** — `7c06179` (`Align draft seeds with official topic metadata`); барлық 16 seed үшін ресми бөлім атауы мен оқу мақсаты сәйкестендірілді. Оны пәндік не дереккөз тексеруі деп есептеме.
 - **Source-check commit** — `bb75196` (`Verify source claims in balanced draft seeds`); 10 сұрақтың claim-і мен жауабы дереккөзбен салыстырылды, алты сұрақ `draft` күйінде қалды. Қолданыстағы практика жинағына жаңа сұрақ кірмеді.
+- **Follow-up source commit** — `b89f294` (`Verify fifteen balanced content seeds`); қолжетімді дәл дереккөзбен тағы бес сұрақ расталды, тақырып ішіндегі жазбалар өз тақырыптарына ауыстырылды.
 - **Өзгеріс** — 16 пәннің әрқайсына бір авторлық жоба сұрағы қосылды; әрқайсында ішкі тақырып, оқу мақсаты және 2026 спецификациясымен дәл сәйкес бөлім бар. Дәл дереккөзбен салыстырылған 15-і `source-verified`, оқу сауаттылығының біреуі `draft`; ешқайсысына `practiceVariant` берілмеді.
 - **Қор** — 3436 жалпы жазба, 51 draft, 3385 source-verified; 185 source-verified жазба нұсқасыз. Practice-eligible 3200 (әр пәнде 200), 160 дайын local нұсқа, 0 approved өзгеріссіз.
-- **Тексеру** — `npm run check:changed` өтті: 43 тест, lint, typecheck, validate, coverage, public/private build шекарасы және Chromium регрессиясы. Тест 16 draft-тың пәндерге біркелкі бөлінуін және practice eligibility-ге кірмейтінін тексереді.
+- **Тексеру** — `npm run check:changed` өтті: 43 тест, lint, typecheck, validate, coverage, public/private build шекарасы және Chromium регрессиясы. Regression test 16 seed-тің пәндерге біркелкі бөлінуін, дұрыс тақырып ішіне орналасуын және practice eligibility-ге кірмейтінін тексереді.
 - **Дереккөзді зерттеу** — OpenStax, Python құжаттамасы, e-history, Ақорда, Грамота, National Geographic, EnglishClub, Emle.kz, Wikisource және U.S. Department of State беттерінен 15 claim-ді растайтын нақты мәтін табылды; олар `source-verified` деп белгіленді. Оқу сауаттылығының өзіндік мәтіндік сұрағы `draft` күйінде қалды. Барлық лицензия мен авторлық құқық сараптамасы ашық.
-- **Нәтиже** — 13.1 әлі орындалуда: 300/15 межесіне әр пәнде 100 source-verified сұрақ және 5 толық 20-сұрақтық нұсқа жетіспейді. Бұл draft айналымы сол межеге үлес қоспайды.
+- **Нәтиже** — 13.1 әлі орындалуда: 300/15 межесіне әр пәнде 100 жаңа practice-eligible сұрақ және 5 толық 20-сұрақтық нұсқа қажет. Source-verified seed-тер нұсқаға тіркелмеген, сондықтан олар readiness/мақсат санағына кірмейді.
 - **Келесі әрекет** — жаңа сұрақтарды нақты claim, дұрыс жауап, ресми бөлім, HTTPS дереккөзі және құқық бойынша растау; әр 20 сұрақтық нұсқаны unique/10/6/4 ережесімен тексермей eligibility бермеу.
 
 ## 2026-12-13 · 13.1 · practice eligibility есебі
