@@ -1375,7 +1375,7 @@
       "name": "Химия",
       "icon": "⚗",
       "mandatory": false,
-      "questionCount": 219,
+      "questionCount": 239,
       "approvedQuestionCount": 0,
       "file": "./questions/chemistry.json",
       "topics": [
@@ -1523,6 +1523,21 @@
           "id": "full-preview-chemistry-formats",
           "title": "Молекулалық қасиеттер және идеал газ",
           "questionCount": 15
+        },
+        {
+          "id": "v11-radioactive-decay",
+          "title": "Радиоактивті ыдырау түрлері",
+          "questionCount": 8
+        },
+        {
+          "id": "v11-nuclear-equations",
+          "title": "Ядролық теңдеулер және түрленулер",
+          "questionCount": 6
+        },
+        {
+          "id": "v11-radioisotope-applications",
+          "title": "Радиоизотоптарды қолдану",
+          "questionCount": 6
         }
       ],
       "approvedBreakdown": {
@@ -1544,7 +1559,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 219
+      "availableQuestionCount": 239
     },
     {
       "id": "world-history",

@@ -8407,6 +8407,764 @@
           }
         }
       ]
+    },
+    {
+      "id": "v11-radioactive-decay",
+      "title": "Радиоактивті ыдырау түрлері",
+      "questions": [
+        {
+          "id": "chemistry-v11-01",
+          "subjectId": "chemistry",
+          "topicId": "v11-radioactive-decay",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тұрақсыз нуклидтің өздігінен басқа нуклидке айналуы қалай аталады?",
+          "answers": [
+            "Изотоптық алмасу",
+            "Радиоактивті ыдырау",
+            "Химиялық еріту",
+            "Электрондық қозу"
+          ],
+          "correctIndex": 1,
+          "explanation": "Тұрақсыз нуклидтің өздігінен өзгеруі радиоактивті ыдырау деп аталады.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 21.3 Radioactive Decay",
+            "url": "https://openstax.org/books/chemistry-2e/pages/21-3-radioactive-decay"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Нуклидтер және сәуле шығару",
+          "learningObjective": "Радиоактивті ыдыраудың негізгі бөлшектері мен нуклидтік ұғымдарын ажырату",
+          "officialSection": "Заттардың бөлшектері",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Радиоактивті ыдыраудың анықтамасы OpenStax 21.3 мәтінімен салыстырылды."
+          }
+        },
+        {
+          "id": "chemistry-v11-02",
+          "subjectId": "chemistry",
+          "topicId": "v11-radioactive-decay",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ыдырауға дейінгі тұрақсыз нуклид қалай аталады?",
+          "answers": [
+            "Туынды нуклид",
+            "Тұрақты изобар",
+            "Ата-аналық нуклид",
+            "Электрондық қабат"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ыдырауды бастайтын нуклид parent nuclide, яғни ата-аналық нуклид деп аталады.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 21.3 Radioactive Decay",
+            "url": "https://openstax.org/books/chemistry-2e/pages/21-3-radioactive-decay"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Нуклидтер және сәуле шығару",
+          "learningObjective": "Радиоактивті ыдыраудың негізгі бөлшектері мен нуклидтік ұғымдарын ажырату",
+          "officialSection": "Заттардың бөлшектері",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Parent nuclide терминінің анықтамасы OpenStax 21.3 мәтінімен салыстырылды."
+          }
+        },
+        {
+          "id": "chemistry-v11-03",
+          "subjectId": "chemistry",
+          "topicId": "v11-radioactive-decay",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Альфа-бөлшек қандай бөлшекке сәйкес келеді?",
+          "answers": [
+            "Жоғары энергиялы гелий ядросы",
+            "Жалғыз электрон",
+            "Нейтрондар шоғы",
+            "Төмен энергиялы фотон"
+          ],
+          "correctIndex": 0,
+          "explanation": "Альфа-бөлшек екі протон мен екі нейтроннан тұратын гелий ядросы.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 21.3 Radioactive Decay",
+            "url": "https://openstax.org/books/chemistry-2e/pages/21-3-radioactive-decay"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Нуклидтер және сәуле шығару",
+          "learningObjective": "Радиоактивті ыдыраудың негізгі бөлшектері мен нуклидтік ұғымдарын ажырату",
+          "officialSection": "Заттардың бөлшектері",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "OpenStax 21.3 альфа-бөлшекті гелий ядросы деп сипаттайды."
+          }
+        },
+        {
+          "id": "chemistry-v11-04",
+          "subjectId": "chemistry",
+          "topicId": "v11-radioactive-decay",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бета-минус ыдырауында ядродан бөлініп шығатын бета-бөлшек не?",
+          "answers": [
+            "Орбиталық электрон",
+            "Гелий ядросы",
+            "Протон",
+            "Жоғары энергиялы электрон"
+          ],
+          "correctIndex": 3,
+          "explanation": "Бета-бөлшек ядродан шығарылатын электрон; ол атомның бастапқы электрон қабатындағы электрон емес.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 21.3 Radioactive Decay",
+            "url": "https://openstax.org/books/chemistry-2e/pages/21-3-radioactive-decay"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Нуклидтер және сәуле шығару",
+          "learningObjective": "Радиоактивті ыдыраудың негізгі бөлшектері мен нуклидтік ұғымдарын ажырату",
+          "officialSection": "Заттардың бөлшектері",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "OpenStax 21.3 электронның ядродан шығатынын нақтылайды."
+          }
+        },
+        {
+          "id": "chemistry-v11-05",
+          "subjectId": "chemistry",
+          "topicId": "v11-radioactive-decay",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Гамма-сәуле қандай сипаттамаға ие?",
+          "answers": [
+            "Оң зарядты ауыр бөлшек",
+            "Жоғары энергиялы электромагниттік сәуле",
+            "Теріс зарядты ядро",
+            "Тек нейтрондардан тұратын ағын"
+          ],
+          "correctIndex": 1,
+          "explanation": "Гамма-сәуле — жоғары энергиялы электромагниттік сәуле.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 21.3 Radioactive Decay",
+            "url": "https://openstax.org/books/chemistry-2e/pages/21-3-radioactive-decay"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Нуклидтер және сәуле шығару",
+          "learningObjective": "Радиоактивті ыдыраудың негізгі бөлшектері мен нуклидтік ұғымдарын ажырату",
+          "officialSection": "Заттардың бөлшектері",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Гамма сәулесінің анықтамасы OpenStax 21.3 мәтінімен салыстырылды."
+          }
+        },
+        {
+          "id": "chemistry-v11-06",
+          "subjectId": "chemistry",
+          "topicId": "v11-radioactive-decay",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Альфа-ыдырау кезінде ядроның массалық және атомдық сандары қалай өзгереді?",
+          "answers": [
+            "Массалық сан 4-ке, атомдық сан 2-ге кемиді",
+            "Массалық сан өзгермей, атомдық сан 1-ге артады",
+            "Екеуі де 2-ге артады",
+            "Массалық сан 1-ге кеміп, атомдық сан өзгермейді"
+          ],
+          "correctIndex": 0,
+          "explanation": "Альфа-бөлшек төрт нуклон және екі протон алып шығады: A төртке, Z екіге кемиді.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 21.3 Radioactive Decay",
+            "url": "https://openstax.org/books/chemistry-2e/pages/21-3-radioactive-decay"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Нуклидтер және сәуле шығару",
+          "learningObjective": "Радиоактивті ыдыраудың негізгі бөлшектері мен нуклидтік ұғымдарын ажырату",
+          "officialSection": "Заттардың бөлшектері",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Альфа-ыдыраудың A және Z өзгерістері OpenStax 21.3 кестесімен салыстырылды."
+          }
+        },
+        {
+          "id": "chemistry-v11-07",
+          "subjectId": "chemistry",
+          "topicId": "v11-radioactive-decay",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бета-минус ыдырауда нейтрон протонға айналса, нуклидтің A және Z мәндері қалай өзгереді?",
+          "answers": [
+            "A біреуге кеміп, Z өзгермейді",
+            "A өзгермейді, Z біреуге артады",
+            "A мен Z екеуі де біреуге артады",
+            "A біреуге артып, Z біреуге кемиді"
+          ],
+          "correctIndex": 1,
+          "explanation": "Нейтрон протонға айналғандықтан нуклондардың жалпы саны A өзгермейді, ал протон саны Z біреуге артады.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 21.3 Radioactive Decay",
+            "url": "https://openstax.org/books/chemistry-2e/pages/21-3-radioactive-decay"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Нуклидтер және сәуле шығару",
+          "learningObjective": "Радиоактивті ыдыраудың негізгі бөлшектері мен нуклидтік ұғымдарын ажырату",
+          "officialSection": "Заттардың бөлшектері",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бета-минус ыдырауының OpenStax 21.3-тегі сипаттамасы қолданылды."
+          }
+        },
+        {
+          "id": "chemistry-v11-08",
+          "subjectId": "chemistry",
+          "topicId": "v11-radioactive-decay",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қозған күйдегі нуклид гамма-квант шығарса, ядроға қатысты қандай қорытынды дұрыс?",
+          "answers": [
+            "Массалық саны 4-ке кемиді",
+            "Атомдық саны 1-ге артады",
+            "Нуклид төмен энергиялы күйге өтеді, A мен Z өзгермейді",
+            "Ядро екі протон жоғалтады"
+          ],
+          "correctIndex": 2,
+          "explanation": "Гамма-сәуле шығару қозған ядроның энергиясын азайтады; гамма-ауысудың өзінде A және Z өзгермейді.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 21.3 Radioactive Decay",
+            "url": "https://openstax.org/books/chemistry-2e/pages/21-3-radioactive-decay"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Нуклидтер және сәуле шығару",
+          "learningObjective": "Радиоактивті ыдыраудың негізгі бөлшектері мен нуклидтік ұғымдарын ажырату",
+          "officialSection": "Заттардың бөлшектері",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Гамма-эмиссиядағы энергия күйі мен A/Z өзгерісінің жоқтығы OpenStax 21.3-пен салыстырылды."
+          }
+        }
+      ]
+    },
+    {
+      "id": "v11-nuclear-equations",
+      "title": "Ядролық теңдеулер және түрленулер",
+      "questions": [
+        {
+          "id": "chemistry-v11-09",
+          "subjectId": "chemistry",
+          "topicId": "v11-nuclear-equations",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бета-минус ыдырауында атомдық саны 53, массалық саны 131 болатын йод нуклиді қай нуклидке айналады?",
+          "answers": [
+            "¹³¹Te (Z=52)",
+            "¹³¹Xe (Z=54)",
+            "¹³⁰Xe (Z=54)",
+            "¹³²I (Z=53)"
+          ],
+          "correctIndex": 1,
+          "explanation": "Бета-минус ыдырауда A өзгермейді, Z біреуге артады: ¹³¹I → ¹³¹Xe.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 21.3 Radioactive Decay",
+            "url": "https://openstax.org/books/chemistry-2e/pages/21-3-radioactive-decay"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Ядролық ыдырау теңдеулері",
+          "learningObjective": "Ядролық реакцияда массалық және атомдық сандардың сақталуын қолданып, өзгерісті анықтау",
+          "officialSection": "Заттардың бөлшектері",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Йод-131 бета-ыдырауынан түзілетін өнім OpenStax 21.3 мысалымен салыстырылды."
+          }
+        },
+        {
+          "id": "chemistry-v11-10",
+          "subjectId": "chemistry",
+          "topicId": "v11-nuclear-equations",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "¹⁵O нуклиді позитрон шығарса, массалық сан мен атомдық санның өзгерісі қандай болады?",
+          "answers": [
+            "A өзгермейді, Z біреуге кемиді",
+            "A біреуге артады, Z өзгермейді",
+            "A төртке кемиді, Z екіге кемиді",
+            "A мен Z өзгермейді"
+          ],
+          "correctIndex": 0,
+          "explanation": "Позитрон шығару протонды нейтронға айналдырады: A өзгермейді, Z біреуге кемиді.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 21.3 Radioactive Decay",
+            "url": "https://openstax.org/books/chemistry-2e/pages/21-3-radioactive-decay"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Ядролық ыдырау теңдеулері",
+          "learningObjective": "Ядролық реакцияда массалық және атомдық сандардың сақталуын қолданып, өзгерісті анықтау",
+          "officialSection": "Заттардың бөлшектері",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "OpenStax 21.3-тегі ¹⁵O позитрон ыдырауының сипаттамасы қолданылды."
+          }
+        },
+        {
+          "id": "chemistry-v11-11",
+          "subjectId": "chemistry",
+          "topicId": "v11-nuclear-equations",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "²¹⁰Po нуклиді альфа-бөлшек шығарғанда түзілетін нуклидтің массалық саны қандай?",
+          "answers": [
+            "214",
+            "212",
+            "208",
+            "206"
+          ],
+          "correctIndex": 3,
+          "explanation": "Альфа-бөлшек массалық санды төртке азайтады: 210 − 4 = 206.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 21.3 Radioactive Decay",
+            "url": "https://openstax.org/books/chemistry-2e/pages/21-3-radioactive-decay"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Ядролық ыдырау теңдеулері",
+          "learningObjective": "Ядролық реакцияда массалық және атомдық сандардың сақталуын қолданып, өзгерісті анықтау",
+          "officialSection": "Заттардың бөлшектері",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Альфа-бөлшек массасының азаюы OpenStax ядролық теңдеу ережесімен есептелді."
+          }
+        },
+        {
+          "id": "chemistry-v11-12",
+          "subjectId": "chemistry",
+          "topicId": "v11-nuclear-equations",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "¹²⁵I ядросы электронды қармап алса, атомдық саны 53-тен қай мәнге өзгереді?",
+          "answers": [
+            "54",
+            "53",
+            "52",
+            "51"
+          ],
+          "correctIndex": 2,
+          "explanation": "Электронды қармау кезінде протон нейтронға айналады, сондықтан Z біреуге кеміп 52 болады.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 21.3 Radioactive Decay",
+            "url": "https://openstax.org/books/chemistry-2e/pages/21-3-radioactive-decay"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Ядролық ыдырау теңдеулері",
+          "learningObjective": "Ядролық реакцияда массалық және атомдық сандардың сақталуын қолданып, өзгерісті анықтау",
+          "officialSection": "Заттардың бөлшектері",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Electron capture-тен кейін Z және A өзгерістері OpenStax 21.3 мәтінімен салыстырылды."
+          }
+        },
+        {
+          "id": "chemistry-v11-13",
+          "subjectId": "chemistry",
+          "topicId": "v11-nuclear-equations",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Электронды қармау кезінде атомның ішкі қабатындағы электрон ядромен әрекеттескеннен соң, сыртқы электрон бос орынды толтырғанда әдетте қандай сәуле шығуы мүмкін?",
+          "answers": [
+            "Рентген сәулесі",
+            "Альфа-бөлшек",
+            "Нейтрон шоғы",
+            "Көрінетін радиотолқын"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ішкі электрон орнын сыртқы электрон толтырғанда көбіне рентген сәулесі шығуы мүмкін.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 21.3 Radioactive Decay",
+            "url": "https://openstax.org/books/chemistry-2e/pages/21-3-radioactive-decay"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Ядролық ыдырау теңдеулері",
+          "learningObjective": "Ядролық реакцияда массалық және атомдық сандардың сақталуын қолданып, өзгерісті анықтау",
+          "officialSection": "Заттардың бөлшектері",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "OpenStax 21.3 ішкі электрон қармалуынан кейінгі бос орынның толуын сипаттайды."
+          }
+        },
+        {
+          "id": "chemistry-v11-14",
+          "subjectId": "chemistry",
+          "topicId": "v11-nuclear-equations",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ядролық теңдеуде барлық бөлшектер белгілі, ал өнімнің бір нуклиді белгісіз. Оны табудың міндетті екі шарты қандай?",
+          "answers": [
+            "Температура мен қысымды сақтау",
+            "Электрон қабаттары мен байланыс бұрышын сақтау",
+            "Массалық сандар қосындысы мен заряд қосындысын сақтау",
+            "Өнім түсі мен тығыздығын сақтау"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ядролық теңдеуде массалық сандардың қосындысы да, зарядтардың қосындысы да тең болуы керек.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 21.2 Nuclear Equations",
+            "url": "https://openstax.org/books/chemistry-2e/pages/21-2-nuclear-equations"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Ядролық ыдырау теңдеулері",
+          "learningObjective": "Ядролық реакцияда массалық және атомдық сандардың сақталуын қолданып, өзгерісті анықтау",
+          "officialSection": "Заттардың бөлшектері",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "OpenStax 21.2 ядролық теңдеулерді масса саны және заряд бойынша теңестіреді."
+          }
+        }
+      ]
+    },
+    {
+      "id": "v11-radioisotope-applications",
+      "title": "Радиоизотоптарды қолдану",
+      "questions": [
+        {
+          "id": "chemistry-v11-15",
+          "subjectId": "chemistry",
+          "topicId": "v11-radioisotope-applications",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Радиоизотопты химиялық қосылысқа енгізіп, оның таралуын бақылаудың негізгі себебі қандай?",
+          "answers": [
+            "Радиоизотоп химиялық реакцияны тоқтатады",
+            "Оның сәулесін өлшеп, қосылыстың жолын немесе таралуын бақылауға болады",
+            "Ол барлық атомдарды тұрақты етеді",
+            "Қосылыстың массасын нөлге түсіреді"
+          ],
+          "correctIndex": 1,
+          "explanation": "Радиоактивті таңбаның сәулесін анықтау арқылы қосылыстың жолы не ағзадағы таралуы бақыланады.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 21.5 Uses of Radioisotopes",
+            "url": "https://openstax.org/books/chemistry-2e/pages/21-5-uses-of-radioisotopes"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Радиоизотоптық таңбалау және медицина",
+          "learningObjective": "Радиоизотоптың өлшенетін сәулесін бақылау, диагностика және емдеуде қолдануды түсіндіру",
+          "officialSection": "Химия және өмір",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "OpenStax 21.5 tracer анықтамасы және қолданылуы салыстырылды."
+          }
+        },
+        {
+          "id": "chemistry-v11-16",
+          "subjectId": "chemistry",
+          "topicId": "v11-radioisotope-applications",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Радиоиммундық талдау (RIA) радиоизотоптарды не үшін пайдалана алады?",
+          "answers": [
+            "Антигеннің бар-жоғын немесе мөлшерін өте аз концентрацияда анықтау",
+            "Қышқыл ерітіндінің қайнау температурасын көтеру",
+            "Ядроның массалық санын химиялық реакциямен өзгерту",
+            "Қоспадағы суды мұздату"
+          ],
+          "correctIndex": 0,
+          "explanation": "RIA радиоизотоп сигналын пайдаланып антигеннің бар-жоғын не концентрациясын сезімтал анықтайды.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 21.5 Uses of Radioisotopes",
+            "url": "https://openstax.org/books/chemistry-2e/pages/21-5-uses-of-radioisotopes"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Радиоизотоптық таңбалау және медицина",
+          "learningObjective": "Радиоизотоптың өлшенетін сәулесін бақылау, диагностика және емдеуде қолдануды түсіндіру",
+          "officialSection": "Химия және өмір",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "OpenStax 21.5 RIA қолданылуын сипаттайды."
+          }
+        },
+        {
+          "id": "chemistry-v11-17",
+          "subjectId": "chemistry",
+          "topicId": "v11-radioisotope-applications",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "PET зерттеуінде позитрон шығаратын радиоизотоп белгіленген қосылыс ағзаға енгізіледі. Сканердің сигналы нені бағалауға көмектеседі?",
+          "answers": [
+            "Тек мүшенің сыртқы пішінін",
+            "Тек сүйектің химиялық құрамын",
+            "Тіннің белгіленген затты қалай пайдаланатынын, яғни қызметін",
+            "Ағзадағы барлық тұрақты изотоптардың массасын"
+          ],
+          "correctIndex": 2,
+          "explanation": "PET радиоизотоп таңбаланған қосылыстың тінде қолданылуын тіркеп, мүшенің функциясын бағалайды.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 21.3 Radioactive Decay",
+            "url": "https://openstax.org/books/chemistry-2e/pages/21-3-radioactive-decay"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Радиоизотоптық таңбалау және медицина",
+          "learningObjective": "Радиоизотоптың өлшенетін сәулесін бақылау, диагностика және емдеуде қолдануды түсіндіру",
+          "officialSection": "Химия және өмір",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "OpenStax 21.3 PET сипаттамасы — функцияны кескіндеу — қолданылды."
+          }
+        },
+        {
+          "id": "chemistry-v11-18",
+          "subjectId": "chemistry",
+          "topicId": "v11-radioisotope-applications",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "F-18-мен таңбаланған глюкоза аналогы PET зерттеуінде неліктен пайдалы?",
+          "answers": [
+            "Глюкоза қолдану үлгісі тін қызметі мен кей ауытқулар туралы ақпарат береді",
+            "Ол барлық жасушада бірдей жиналып, фонды жояды",
+            "Ол тек рентген сәулесін жұтады",
+            "Ол ағзадағы ДНҚ-ны өлшеуге арналған бояғыш"
+          ],
+          "correctIndex": 0,
+          "explanation": "F-18 таңбаланған глюкоза аналогының тінде қалай қолданылатыны PET диагностикасына ақпарат береді.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 21.3 Radioactive Decay",
+            "url": "https://openstax.org/books/chemistry-2e/pages/21-3-radioactive-decay"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Радиоизотоптық таңбалау және медицина",
+          "learningObjective": "Радиоизотоптың өлшенетін сәулесін бақылау, диагностика және емдеуде қолдануды түсіндіру",
+          "officialSection": "Химия және өмір",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "OpenStax 21.3 бөліміндегі F-18 FDG түсіндірмесімен салыстырылды."
+          }
+        },
+        {
+          "id": "chemistry-v11-19",
+          "subjectId": "chemistry",
+          "topicId": "v11-radioisotope-applications",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Радиоизотоппен таңбаланған реакция қоспасын уақыт бойынша бақылағанда ең тікелей қандай ақпарат алынады?",
+          "answers": [
+            "Қоспадағы молекулалардың түсі",
+            "Белгіленген атом бар заттың реакциядағы жолы мен таралуы",
+            "Барлық өнімнің нақты дәмі",
+            "Реактор қабырғасының механикалық беріктігі"
+          ],
+          "correctIndex": 1,
+          "explanation": "Радиоизотоп белгісінің сәулесі таңбаланған заттардың реакция механизмі мен таралуын бақылауға мүмкіндік береді.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 21.5 Uses of Radioisotopes",
+            "url": "https://openstax.org/books/chemistry-2e/pages/21-5-uses-of-radioisotopes"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Радиоизотоптық таңбалау және медицина",
+          "learningObjective": "Радиоизотоптың өлшенетін сәулесін бақылау, диагностика және емдеуде қолдануды түсіндіру",
+          "officialSection": "Химия және өмір",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "OpenStax 21.5 радиоизотоптарды биохимиялық реакция механизмдерін зерттеуге пайдаланатынын айтады."
+          }
+        },
+        {
+          "id": "chemistry-v11-20",
+          "subjectId": "chemistry",
+          "topicId": "v11-radioisotope-applications",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Радиотерапияны химиотерапиядан радиоизотоп қолдану тұрғысынан ажырататын тұжырым қайсы?",
+          "answers": [
+            "Екеуі де тек изотоп массасын өлшейді",
+            "Радиотерапия жоғары энергиялы сәулемен рак жасушаларының ДНҚ-сын зақымдайды; химиотерапия химиялық заттарды қолданады",
+            "Химиотерапия әрдайым гамма-сәуле шығарады",
+            "Радиотерапия тек антиген мөлшерін анықтайды"
+          ],
+          "correctIndex": 1,
+          "explanation": "Радиотерапия жасуша ДНҚ-сын сәулемен зақымдайды, ал химиотерапия химиялық заттарға сүйенеді.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Chemistry 2e, 21.5 Uses of Radioisotopes",
+            "url": "https://openstax.org/books/chemistry-2e/pages/21-5-uses-of-radioisotopes"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Радиоизотоптық таңбалау және медицина",
+          "learningObjective": "Радиоизотоптың өлшенетін сәулесін бақылау, диагностика және емдеуде қолдануды түсіндіру",
+          "officialSection": "Химия және өмір",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "OpenStax 21.5 радиотерапия мен химиотерапияның айырмасын нақтылайды."
+          }
+        }
+      ]
     }
   ]
 }
