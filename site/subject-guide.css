@@ -93,3 +93,100 @@ html[data-theme="dark"] .guide-metrics li { color: #d3f0df; }
 @media (prefers-reduced-motion: reduce) {
   *,*::before,*::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
 }
+
+/* MEJE shared visual overrides */
+:root {
+  --guide-ink: #1b1e26;
+  --guide-muted: #727987;
+  --guide-line: #e2e4e9;
+  --guide-card: #ffffff;
+  --guide-paper: #f7f8fa;
+  --guide-navy: #20232b;
+  --guide-mint: #edf0ff;
+  --guide-accent: #536fca;
+  --guide-coral: #8ca5f5;
+}
+
+html[data-theme="dark"] {
+  --guide-ink: #f5f6f8;
+  --guide-muted: #a0a4af;
+  --guide-line: #292d36;
+  --guide-card: #191c22;
+  --guide-paper: #101114;
+  --guide-navy: #191c22;
+  --guide-mint: #222630;
+  --guide-accent: #8ca5f5;
+  --guide-coral: #8ca5f5;
+}
+
+.guide-header,
+html[data-theme="dark"] .guide-header {
+  min-height: 68px;
+  border-color: var(--guide-line);
+  background: var(--guide-paper);
+}
+
+.guide-mark {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  color: #101114;
+  background: #8ca5f5;
+  font-size: 15px;
+}
+
+.guide-brand strong {
+  font-size: 17px;
+  font-weight: 720;
+  letter-spacing: -.035em;
+}
+
+.guide-cta {
+  min-height: 60px;
+  border-radius: 8px;
+  color: #101114;
+  background: #8ca5f5;
+  box-shadow: none;
+}
+
+.guide-notice,
+.guide-panel,
+.subject-card,
+html[data-theme="dark"] .guide-notice,
+html[data-theme="dark"] .guide-panel,
+html[data-theme="dark"] .subject-card {
+  border-radius: 10px;
+  border-color: var(--guide-line);
+  background: var(--guide-card);
+  box-shadow: none;
+}
+
+.subject-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.subject-card {
+  min-height: 74px;
+  border-radius: 8px;
+}
+
+.subject-card:hover,
+html[data-theme="dark"] .subject-card:hover {
+  transform: none;
+  border-color: #8ca5f5;
+}
+
+.subject-card strong {
+  font-size: 15px;
+  font-weight: 620;
+}
+
+.subject-card > span:not(.subject-card-top) {
+  color: var(--guide-muted);
+  font-size: 12px;
+}
+
+@media (max-width: 760px) {
+  .subject-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .guide-cta { min-height: 56px; }
+}

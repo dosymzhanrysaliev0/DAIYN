@@ -12,7 +12,8 @@ function difficultyList(plan) {
 
 function layout({ title, description, canonical, css, body, structuredData }) {
   const jsonLd = JSON.stringify(structuredData).replace(/</g, "\\u003c");
-  const themeScript = css.startsWith("../..") ? "../../theme.js?v=2" : "../theme.js?v=2";
+  const themeScript = css.startsWith("../..") ? "../../theme.js?v=3" : "../theme.js?v=3";
+  const designCss = css.startsWith("../..") ? "../../design-system.css?v=1" : "../design-system.css?v=1";
   return `<!doctype html>
 <html lang="kk">
 <head>
@@ -25,6 +26,7 @@ function layout({ title, description, canonical, css, body, structuredData }) {
   <link rel="icon" href="${css === "../subject-guide.css" ? "../favicon.svg" : "../../favicon.svg"}" type="image/svg+xml">
   <script src="${themeScript}"></script>
   <link rel="stylesheet" href="${css}">
+  <link rel="stylesheet" href="${designCss}">
   <script type="application/ld+json">${jsonLd}</script>
   <title>${escapeHtml(title)}</title>
 </head>
