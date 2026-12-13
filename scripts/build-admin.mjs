@@ -10,6 +10,7 @@ await mkdir(output);
 for (const [source, file] of [
   ["admin/panel.html", "index.html"],
   ["admin/panel.js", "panel.js"],
+  ["admin/prompt-similarity.js", "prompt-similarity.js"],
   ["admin/panel.css", "panel.css"],
   ["site/core.js", "core.js"],
   ["site/data/manifest.json", "manifest.json"],

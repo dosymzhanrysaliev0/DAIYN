@@ -1,4 +1,5 @@
 import { getPracticeVariantCounts, MAX_PRACTICE_VARIANT, normalizePrompt, validateQuestion } from "./core.js";
+import { findSimilarPrompts } from "./prompt-similarity.js";
 
 const $ = (id) => document.getElementById(id);
 const STATUSES = {
@@ -14,6 +15,7 @@ let baseline;
 let questions = [];
 let reports = [];
 let editingId = "";
+const similarityCache = new Map();
 let removed = null;
 const setStatus = (message) => { $("status").textContent = message; };
 const options = (element, entries, value) => {
@@ -50,6 +52,84 @@ function listQuestions(selected = editingId) {
   $("variants").textContent = variants.map(({ variant, questionCount, ready }) =>
     `${variant}-нұсқа: ${questionCount}/20${ready ? " ✓" : ""}`).join(" · ");
   $("undo").hidden = !removed;
+  renderExpertQueue(subjectQuestions);
+  renderSimilarCandidates(subject, subjectQuestions);
+}
+
+function renderQuestionLinks(list, records, format) {
+  list.replaceChildren();
+  if (!records.length) {
+    const empty = document.createElement("li");
+    empty.textContent = "Бұл пәнде әзірге жазба жоқ.";
+    list.append(empty);
+    return;
+  }
+  for (const record of records) {
+    const item = document.createElement("li");
+    const button = document.createElement("button");
+    button.type = "button";
+    button.dataset.questionId = record.id;
+    button.textContent = format(record);
+    item.append(button);
+    list.append(item);
+  }
+}
+
+function renderExpertQueue(subjectQuestions) {
+  const queue = subjectQuestions
+    .filter((record) => ["auto-validated", "source-verified"].includes(record.reviewStatus))
+    .sort((left, right) => left.reviewStatus.localeCompare(right.reviewStatus) || left.id.localeCompare(right.id));
+  $("expert-queue-summary").textContent = `${queue.length} жазба: автоматты тексерілген немесе дереккөзбен салыстырылған. Бұл тізім сарапшы мақұлдауы болып саналмайды.`;
+  renderQuestionLinks($("expert-queue"), queue.slice(0, 40),
+    (record) => `${record.id} · ${STATUSES[record.reviewStatus]} · ${record.prompt.slice(0, 100)}`);
+  if (queue.length > 40) {
+    const more = document.createElement("li");
+    more.textContent = `Тағы ${queue.length - 40} жазба бар; мәртебе сүзгісін қолдан.`;
+    $("expert-queue").append(more);
+  }
+}
+
+function renderSimilarCandidates(subject, subjectQuestions) {
+  if (!similarityCache.has(subject.id)) {
+    similarityCache.set(subject.id, findSimilarPrompts(subjectQuestions, { threshold: 0.72 }));
+  }
+  const candidates = similarityCache.get(subject.id);
+  $("similarity-summary").textContent = `${candidates.length} мәтіндік ұқсастық кандидаты (Dice trigram ≥ 0.72; цифрлар маскаланады). Бұл эвристика мағыналық шешім емес — әр жұпты адам тексеруі керек.`;
+  const list = $("similar-questions");
+  list.replaceChildren();
+  for (const candidate of candidates.slice(0, 30)) {
+    const item = document.createElement("li");
+    const description = document.createElement("p");
+    description.textContent = `${Math.round(candidate.similarity * 100)}% ұқсастық`;
+    item.append(description);
+    for (const [id, prompt] of [[candidate.leftId, candidate.leftPrompt], [candidate.rightId, candidate.rightPrompt]]) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.dataset.questionId = id;
+      button.textContent = `${id} · ${prompt.slice(0, 120)}`;
+      item.append(button);
+    }
+    list.append(item);
+  }
+  if (!candidates.length) {
+    const empty = document.createElement("li");
+    empty.textContent = "Белгіленген шектен жоғары жұп табылмады.";
+    list.append(empty);
+  } else if (candidates.length > 30) {
+    const more = document.createElement("li");
+    more.textContent = `Тағы ${candidates.length - 30} кандидат бар.`;
+    list.append(more);
+  }
+}
+
+function openQuestion(id) {
+  const record = questions.find((item) => item.id === id);
+  if (!record) return;
+  $("subject").value = record.subjectId;
+  $("search").value = "";
+  $("status-filter").value = "";
+  listQuestions(record.id);
+  showEditor(record);
 }
 
 function showEditor(record) {
@@ -101,6 +181,12 @@ for (const id of ["search", "status-filter"]) {
 $("subject").addEventListener("change", () => { listQuestions(""); showEditor(null); });
 $("question").addEventListener("change", () => showEditor(currentQuestion()));
 $("new-question").addEventListener("click", () => { $("question").value = ""; showEditor(null); $("question-json").focus(); });
+for (const id of ["expert-queue", "similar-questions"]) {
+  $(id).addEventListener("click", (event) => {
+    const button = event.target.closest("button[data-question-id]");
+    if (button) openQuestion(button.dataset.questionId);
+  });
+}
 $("editor").addEventListener("submit", (event) => {
   event.preventDefault();
   try {
@@ -118,6 +204,7 @@ $("editor").addEventListener("submit", (event) => {
     if (duplicate) throw new Error(`Сұрақ немесе ID қайталанды: ${duplicate.id}.`);
     if (previous) questions[questions.indexOf(previous)] = record;
     else questions.push(record);
+    similarityCache.clear();
     $("search").value = "";
     $("status-filter").value = "";
     listQuestions(record.id);
@@ -131,6 +218,7 @@ $("delete-question").addEventListener("click", () => {
   if (!record || !confirm("Сұрақ жұмыс көшірмесінен жойылсын ба? Соңғы жоюды қайтаруға болады.")) return;
   removed = record;
   questions = questions.filter((item) => item.id !== record.id);
+  similarityCache.clear();
   listQuestions(""); showEditor(null);
   setStatus(`${record.id} жұмыс көшірмесінен жойылды.`);
 });
@@ -139,6 +227,7 @@ $("undo").addEventListener("click", () => {
     setStatus("Қайтару мүмкін болмады. Ұқсас сұрақ немесе сол ID бар."); return;
   }
   questions.push(removed);
+  similarityCache.clear();
   $("subject").value = removed.subjectId;
   $("search").value = "";
   $("status-filter").value = "";
@@ -201,6 +290,7 @@ $("import").addEventListener("change", async (event) => {
     questions = data.questions;
     reports = data.reports.map(({ id, version, kind }) => ({ id, version, kind }));
     removed = null;
+    similarityCache.clear();
     listQuestions(""); showEditor(null); showReports();
     setStatus("Жұмыс көшірмесі қалпына келтірілді.");
   } catch (error) { setStatus(error.message); }

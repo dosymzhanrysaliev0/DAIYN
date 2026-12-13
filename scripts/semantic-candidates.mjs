@@ -1,36 +1,11 @@
 import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { findSimilarPrompts } from "../admin/prompt-similarity.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const manifest = JSON.parse(await readFile(path.join(root, "site/data/manifest.json"), "utf8"));
 const checkedAt = new Date().toISOString().slice(0, 10);
-
-function normalizedPrompt(value) {
-  return String(value || "")
-    .normalize("NFKC")
-    .toLowerCase()
-    .replace(/\d+/gu, "0")
-    .replace(/[^\p{L}\p{N} ]/gu, " ")
-    .replace(/\s+/gu, " ")
-    .trim();
-}
-
-function charTrigrams(value) {
-  const text = normalizedPrompt(value);
-  const grams = new Set();
-  for (let index = 0; index <= text.length - 3; index += 1) grams.add(text.slice(index, index + 3));
-  return grams;
-}
-
-function trigramSimilarity(left, right) {
-  const a = charTrigrams(left);
-  const b = charTrigrams(right);
-  if (!a.size || !b.size) return 0;
-  let intersection = 0;
-  for (const gram of a) if (b.has(gram)) intersection += 1;
-  return (2 * intersection) / (a.size + b.size);
-}
 
 const candidates = [];
 const counts = [];
@@ -42,29 +17,25 @@ for (const subject of manifest.subjects) {
     .map((question) => ({ ...question, topicTitle: topic.title })))
     .filter((question) => Number.isInteger(question.practiceVariant)
       && ["source-verified", "approved"].includes(question.reviewStatus));
-  let subjectCount = 0;
-  for (let left = 0; left < questions.length; left += 1) {
-    for (let right = left + 1; right < questions.length; right += 1) {
-      const first = questions[left];
-      const second = questions[right];
-      if (first.practiceVariant === second.practiceVariant) continue;
-      const similarity = trigramSimilarity(first.prompt, second.prompt);
-      if (similarity < 0.72) continue;
-      candidates.push({
+  const byId = new Map(questions.map((question) => [question.id, question]));
+  const subjectCandidates = findSimilarPrompts(questions, { threshold: 0.72, excludeSameVariant: true })
+    .map((pair) => {
+      const first = byId.get(pair.leftId);
+      const second = byId.get(pair.rightId);
+      return {
         subjectId: subject.id,
         subject: subject.name,
-        leftId: first.id,
-        rightId: second.id,
+        leftId: pair.leftId,
+        rightId: pair.rightId,
         leftVariant: first.practiceVariant,
         rightVariant: second.practiceVariant,
-        similarity: Number(similarity.toFixed(3)),
-        leftPrompt: first.prompt,
-        rightPrompt: second.prompt,
-      });
-      subjectCount += 1;
-    }
-  }
-  counts.push({ subjectId: subject.id, subject: subject.name, count: subjectCount });
+        similarity: pair.similarity,
+        leftPrompt: pair.leftPrompt,
+        rightPrompt: pair.rightPrompt,
+      };
+    });
+  candidates.push(...subjectCandidates);
+  counts.push({ subjectId: subject.id, subject: subject.name, count: subjectCandidates.length });
 }
 
 const report = {

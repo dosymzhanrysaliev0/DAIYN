@@ -18,6 +18,16 @@
         <p id="stats"></p>
         <div class="fields"><label>Пән <select id="subject"></select></label><label>Іздеу <input id="search" type="search" placeholder="ID немесе сұрақ мәтіні"></label><label>Мәртебе <select id="status-filter"></select></label></div>
         <p id="variants"></p>
+        <section aria-labelledby="expert-queue-title">
+          <h3 id="expert-queue-title">Сарапшы қарауына кезек</h3>
+          <p id="expert-queue-summary"></p>
+          <ul id="expert-queue" class="candidate-list"></ul>
+        </section>
+        <section aria-labelledby="similarity-title">
+          <h3 id="similarity-title">Мағыналас қайталауға кандидаттар</h3>
+          <p id="similarity-summary"></p>
+          <ul id="similar-questions" class="candidate-list"></ul>
+        </section>
         <label>Сұрақ <select id="question" size="8"></select></label>
         <div class="buttons"><button id="new-question" type="button">Жаңа сұрақ</button><button id="undo" type="button" hidden>Соңғы жоюды қайтару</button></div>
       </section>

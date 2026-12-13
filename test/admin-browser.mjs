@@ -12,32 +12,82 @@ const browser = await firefox.launch();
 try {
   const page = await browser.newPage({ acceptDownloads: true, viewport: { width: 390, height: 844 } });
   const errors = [];
+  const confirmations = [];
+  let dismissNextConfirmation = false;
   page.on("pageerror", (error) => errors.push(error.message));
-  page.on("dialog", (dialog) => void dialog.accept());
+  page.on("dialog", async (dialog) => {
+    confirmations.push({ type: dialog.type, message: dialog.message });
+    if (dismissNextConfirmation) {
+      dismissNextConfirmation = false;
+      await dialog.dismiss();
+    } else await dialog.accept();
+  });
   const initial = await page.goto(endpoint.href);
   assert.equal(initial.headers()["x-robots-tag"], "noindex, nofollow");
   assert.match(initial.headers()["content-security-policy"], /default-src 'none'/);
   await page.locator("#workspace").waitFor();
   const originalStats = await page.locator("#stats").textContent();
-  const bankSize = JSON.parse(await readFile("dist-admin/questions.json", "utf8")).questions.length;
+  const workspace = JSON.parse(await readFile("dist-admin/questions.json", "utf8"));
+  const bankSize = workspace.questions.length;
   assert.ok(originalStats.startsWith(`Қорда ${bankSize} жазба.`));
-  const draft = {
-    id: "admin-test-item", prompt: "Әкімшілік редактордың сынақ жазбасы. 1 + 2 қанша?",
-    explanation: "Бір мен екінің қосындысы үшке тең.", answers: ["3", "2", "4", "5"],
-    correctIndex: 0, difficulty: "easy", questionType: "single-choice", language: "kk",
-    reviewStatus: "approved", author: "Тест", source: { type: "original", reference: "Тест жазбасы" },
-    license: "unresolved", maxPoints: 1,
-  };
+  const subjects = await page.locator("#subject option").evaluateAll((options) =>
+    options.map((option) => ({ id: option.value, name: option.textContent })));
+  assert.equal(subjects.length, 16, "the local panel lists every subject");
+  assert.equal(await page.locator("#status-filter option").count(), 7, "the panel exposes all review statuses plus the unfiltered choice");
+  for (const subject of subjects) {
+    await page.locator("#subject").selectOption(subject.id);
+    assert.match(await page.locator("#variants").textContent(), /1-нұсқа:/);
+    assert.match(await page.locator("#variants").textContent(), /10-нұсқа:/);
+    assert.match(await page.locator("#expert-queue-summary").textContent(), /жазба/);
+    assert.match(await page.locator("#similarity-summary").textContent(), /Dice trigram/);
+  }
+  const firstSubject = subjects[0].id;
+  await page.locator("#subject").selectOption(firstSubject);
+  await page.locator("#status-filter").selectOption("source-verified");
+  assert.ok(await page.locator("#question option").count() > 0, "review status filters the subject bank");
+  await page.locator("#status-filter").selectOption("");
+  const sourceQuestion = workspace.questions.find((record) =>
+    record.subjectId === firstSubject && record.practiceVariant === 1
+      && record.questionType === "single-choice" && /\d/.test(record.prompt));
+  assert.ok(sourceQuestion, "the temporary duplicate fixture is based on a real draft-independent item");
+  const draft = structuredClone(sourceQuestion);
+  draft.id = "admin-test-item";
+  draft.prompt = draft.prompt.replace(/\d+/u, (number) => String(Number(number) + 1));
+  draft.explanation = "Уақытша жұмыс көшірмесіне арналған сынақ түсіндірмесі.";
+  draft.author = "Disposable admin test fixture";
+  draft.source = { type: "original", reference: "Disposable local smoke-test data", url: null };
+  draft.reviewStatus = "approved";
   const question = page.locator("#question-json");
   const save = () => page.locator("#editor button[type=submit]").click();
   await question.fill(JSON.stringify(draft));
   await save();
-  const record = JSON.parse(await question.inputValue());
+  let record = JSON.parse(await question.inputValue());
   assert.equal(record.reviewStatus, "draft", "editor never grants expert approval");
+  const expectedVersion = record.version + 2;
+  assert.match(await page.locator("#similarity-summary").textContent(), /кандидаттары/);
+  assert.ok((await page.locator("#similar-questions").textContent()).includes(draft.id),
+    "number-masked near duplicates are surfaced for human review");
+  const editedCorrectIndex = (record.correctIndex + 1) % record.answers.length;
+  const editedSource = { ...record.source, reference: "Updated disposable source note" };
+  await question.fill(JSON.stringify({
+    ...record,
+    correctIndex: editedCorrectIndex,
+    explanation: "Түзетілген уақытша түсіндірме.",
+    source: editedSource,
+  }));
+  await save();
+  record = JSON.parse(await question.inputValue());
+  assert.equal(record.correctIndex, editedCorrectIndex, "the answer key is editable");
+  assert.equal(record.explanation, "Түзетілген уақытша түсіндірме.");
+  assert.equal(record.source.reference, editedSource.reference, "source details are editable");
   await page.locator("#variant").selectOption("10");
   await question.fill(JSON.stringify({ ...record, explanation: "Үш саны — осы есептің дұрыс жауабы." }));
   await save();
   assert.equal(JSON.parse(await question.inputValue()).practiceVariant, 10);
+  dismissNextConfirmation = true;
+  await page.locator("#delete-question").click();
+  assert.equal(JSON.parse(await question.inputValue()).id, draft.id, "canceling deletion keeps the disposable record");
+  assert.match(confirmations.at(-1).message, /жойылсын ба/);
   await page.locator("#delete-question").click();
   assert.equal(await page.locator("#stats").textContent(), originalStats);
   await page.locator("#undo").click();
@@ -52,12 +102,14 @@ try {
   assert.equal(Object.hasOwn(backup.reports[0], "description"), false, "student free text is not retained");
   await page.locator("#delete-question").click();
   await page.locator("#import").setInputFiles(backupFile);
+  assert.match(confirmations.at(-1).message, /резервпен ауыстырасың ба/);
   await page.getByText("Жұмыс көшірмесі қалпына келтірілді.", { exact: true }).waitFor();
   await page.locator("#question").selectOption(draft.id);
-  assert.equal(JSON.parse(await question.inputValue()).version, 2);
+  assert.equal(JSON.parse(await question.inputValue()).version, expectedVersion);
+  assert.equal(confirmations.length, 4, "delete and restore each require a confirmation dialog");
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
   assert.deepEqual(errors, []);
-  console.log("Admin preview: validate, add, edit, assign, delete, undo, report and restore passed.");
+  console.log("Admin preview: 16 subjects, variants, statuses, expert/similarity candidates, edit, cancel/confirm delete and disposable restore passed.");
 } finally {
   await browser.close();
 }
