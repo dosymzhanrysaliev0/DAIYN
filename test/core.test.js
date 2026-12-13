@@ -4,7 +4,7 @@ import { readFile } from "node:fs/promises";
 import { runInNewContext } from "node:vm";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { buildAdaptivePlan, preparePersonalQuestions, diagnosticLevel, aggregateTopicPerformance, difficultyQuotas, findDuplicatePrompts, findAnswerPositionImbalances, fullExamSubjectReadiness, getPracticeVariantCounts, getWeakTopics, gradeQuestion, isPrivateExamPreview, isValidPracticeSelection, prepareFullExamQuestions, preparePracticeQuestions, prepareSubjectQuestions, prepareTestQuestions, resolvePracticeMode, scheduleSpacedReview, scoreTest, shuffle, validateExamConfiguration, validateQuestion } from "../site/core.js";
+import { progressSeries, attemptComparisonKey, buildAdaptivePlan, preparePersonalQuestions, diagnosticLevel, aggregateTopicPerformance, difficultyQuotas, findDuplicatePrompts, findAnswerPositionImbalances, fullExamSubjectReadiness, getPracticeVariantCounts, getWeakTopics, gradeQuestion, isPrivateExamPreview, isValidPracticeSelection, prepareFullExamQuestions, preparePracticeQuestions, prepareSubjectQuestions, prepareTestQuestions, resolvePracticeMode, scheduleSpacedReview, scoreTest, shuffle, validateExamConfiguration, validateQuestion } from "../site/core.js";
 import { emptyProgress, importSavedProgress, loadSavedProgress, normalizeProgress, saveSavedProgress } from "../site/progress-store.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -964,4 +964,25 @@ test("adaptive plan respects exam date, score gap, due items and time already sc
   assert.equal(buildAdaptivePlan(progress, "2026-12-14", ["a", "b", "c", "d", "f"]).baseline, null);
   assert.equal(normalizeProgress(progress).studyProfile.examDate, "2026-12-17");
   assert.equal(normalizeProgress({ studyProfile: { examDate: "2026-02-30" } }).studyProfile.examDate, null);
+});
+
+test("weekly and monthly progress distinguish zero scores from absent attempts", () => {
+  const attempts = [{ date: "2026-12-14", percent: 0 }, { date: "2026-12-14", percent: 90 }, { date: "2026-11-15", percent: 90 }];
+  const week = progressSeries(attempts, { "2026-12-14": 30 }, "2026-12-14", "week");
+  assert.equal(week.length, 7);
+  assert.equal(week[0].percent, null);
+  assert.deepEqual(week.at(-1), { start: "2026-12-14", end: "2026-12-14", minutes: 30, attempts: 2, percent: 45 });
+  const month = progressSeries(attempts, {}, "2026-12-14", "month");
+  assert.equal(month.length, 6);
+  assert.equal(month[0].start, "2026-11-15");
+  assert.equal(month[0].percent, 90);
+  assert.equal(progressSeries([{ date: "2026-12-14", percent: 0 }], {}, "2026-12-14", "week").at(-1).percent, 0);
+});
+
+test("results comparison requires a shared scope, format and score scale", () => {
+  const base = { mode: "subject-practice", title: "Математика · 1-нұсқа · 20 сұрақ", total: 20, maxPoints: 20, bySubject: [{ subjectId: "mathematics" }] };
+  assert.equal(attemptComparisonKey(base), attemptComparisonKey({ ...base, mode: undefined, title: "Математика · 2-нұсқа · 20 сұрақ" }));
+  assert.notEqual(attemptComparisonKey(base), attemptComparisonKey({ ...base, bySubject: [{ subjectId: "physics" }] }));
+  assert.notEqual(attemptComparisonKey(base), attemptComparisonKey({ ...base, maxPoints: 30 }));
+  assert.notEqual(attemptComparisonKey(base), attemptComparisonKey({ ...base, mode: "personal-practice" }));
 });

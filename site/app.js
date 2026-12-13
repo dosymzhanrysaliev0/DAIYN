@@ -1,5 +1,5 @@
-import { buildAdaptivePlan, preparePersonalQuestions, diagnosticLevel, prepareTestQuestions, prepareFullExamQuestions, preparePracticeQuestions, isValidPracticeSelection, scoreTest, findDuplicatePrompts, validateQuestion, resolvePracticeMode, isPrivateExamPreview, getMatchingOptions, getWeakTopics, scheduleSpacedReview, validateExamConfiguration, shuffle } from "./core.js?v=15";
-import { isDateKey, clearSavedProgress, emptyProgress, exportSavedProgress, importSavedProgress, loadSavedProgress, normalizeProgress, saveSavedProgress } from "./progress-store.js?v=11";
+import { progressSeries, attemptComparisonKey, buildAdaptivePlan, preparePersonalQuestions, diagnosticLevel, prepareTestQuestions, prepareFullExamQuestions, preparePracticeQuestions, isValidPracticeSelection, scoreTest, findDuplicatePrompts, validateQuestion, resolvePracticeMode, isPrivateExamPreview, getMatchingOptions, getWeakTopics, scheduleSpacedReview, validateExamConfiguration, shuffle } from "./core.js?v=16";
+import { isDateKey, clearSavedProgress, emptyProgress, exportSavedProgress, importSavedProgress, loadSavedProgress, normalizeProgress, saveSavedProgress } from "./progress-store.js?v=12";
 import { additionalStudyMaterials } from "./library-content.js?v=1";
 
 const app = document.querySelector("#app");
@@ -91,7 +91,7 @@ const tables = {
 };
 
 const store = emptyProgress();
-const state = { view: "home", libraryQuery: "", librarySubject: "", testMode: "combo", personalSubject: "", comboIndex: 0, singleSubject: "math-literacy", practiceVariant: 1, libraryTab: "books", tableId: "history", scheduleWeekOffset: 0, readerId: null, activeTest: null, finishConfirm: false, timer: null, loadingTest: false, saveError: false, resumeAvailable: false, importInput: null, reportQuestionId: null, reportDraftText: "", progressMetric: "score", selectedProgressDate: "", historyRegion: "kazakhstan", historyQuery: "", historyCentury: "all", historyIndex: 0, historyVisibleCount: historyPageSize, historyFlashRevealed: false, historyTestIndex: 0, historyTestScore: 0, historyTestAnswered: false, topicFlashIndex: 0, topicFlashRevealed: false, authMode: "login", authNotice: "", authDeleteConfirm: false };
+const state = { view: "home", libraryQuery: "", librarySubject: "", testMode: "combo", personalSubject: "", comboIndex: 0, singleSubject: "math-literacy", practiceVariant: 1, libraryTab: "books", tableId: "history", scheduleWeekOffset: 0, readerId: null, activeTest: null, finishConfirm: false, timer: null, loadingTest: false, saveError: false, resumeAvailable: false, importInput: null, reportQuestionId: null, reportDraftText: "", progressMetric: "score", progressRange: "week", comparisonReference: "", comparisonMatch: "", selectedProgressDate: "", historyRegion: "kazakhstan", historyQuery: "", historyCentury: "all", historyIndex: 0, historyVisibleCount: historyPageSize, historyFlashRevealed: false, historyTestIndex: 0, historyTestScore: 0, historyTestAnswered: false, topicFlashIndex: 0, topicFlashRevealed: false, authMode: "login", authNotice: "", authDeleteConfirm: false };
 let saveQueue = Promise.resolve(true);
 
 function saveStore() {
@@ -139,7 +139,7 @@ function notify(message) {
   toast.textContent = message; toast.classList.add("show");
   clearTimeout(notify.timer); notify.timer = setTimeout(() => toast.classList.remove("show"), 2500);
 }
-function accuracy(attempt) { return Number.isFinite(attempt.maxPoints) && attempt.maxPoints > 0 ? Math.round((attempt.points || 0) / attempt.maxPoints * 100) : Number.isFinite(attempt.percent) ? attempt.percent : attempt.total ? Math.round(attempt.correct / attempt.total * 100) : 0; }
+function accuracy(attempt) { return Number.isFinite(attempt.percent) ? attempt.percent : attempt.maxPoints > 0 && Number.isFinite(attempt.points) ? Math.round(attempt.points / attempt.maxPoints * 100) : attempt.total ? Math.round(attempt.correct / attempt.total * 100) : 0; }
 function subjectLabel(subject) { return subject.replace("Математикалық сауаттылық", "Мат. сауаттылық").replace("Оқу сауаттылығы", "Оқу сауаттылығы"); }
 
 function pageHeading(eyebrow, title, description, action = "") {
@@ -469,13 +469,13 @@ function resultsView() {
   if (!test?.finished) { state.view = "home"; return homeView(); }
   const pct = test.percent ?? accuracy(test);
   const heading = test.mode === "diagnostic" ? diagnosticLevel(test.scoring, test.questions.length) : pct >= 80 ? "Мықты нәтиже!" : pct >= 55 ? "Жақсы қадам." : "Қайталап, тағы байқап көр.";
-  const previous = store.attempts[1];
+  const previous = store.attempts.slice(1).find((attempt) => attemptComparisonKey(attempt) === attemptComparisonKey(test));
   const weakest = [...(test.byTopic || [])].filter((topic) => topic.points < topic.maxPoints).sort((a,b) => a.points/a.maxPoints - b.points/b.maxPoints);
   const checkedQuestions = questionStatusSummary(test);
   return `${pageHeading("ОҚУ НӘТИЖЕСІ", "Тест аяқталды.", "Бұл — осы жаттығудағы оқу ұпайы. ҰТО-ның ресми нәтижесі немесе грантқа түсу болжамы емес.")}
     <section class="result-hero"><div class="score-ring"><div><strong>${pct}%</strong><small>оқу ұпайының үлесі</small></div></div><div class="result-copy"><div class="eyebrow">${escapeHtml(test.title)}</div><h2>${heading}</h2><p>${test.points}/${test.maxPoints} оқу ұпайы · ${test.correct} дұрыс · ${test.partial} жартылай · ${test.scoring.incorrect} қате · ${test.scoring.unanswered} жауапсыз · ${test.elapsedMinutes} минут.</p><div class="hero-actions"><button class="button button-primary" data-action="retry-test">Қайта тапсыру</button><button class="button button-white" data-action="share-result">Нәтижемен бөлісу</button><button class="button button-quiet button-small" data-action="retry-missed" ${!test.scoring.answers.some((item)=>item.status !== "correct") ? "disabled" : ""}>Қате сұрақтарды қайталау</button></div></div></section>
     ${checkedQuestions ? `<p class="notice">${checkedQuestions}</p>` : ""}
-    ${previous ? `<div class="notice"><span>↕</span><span>Алдыңғы оқу нәтижесі: ${previous.percent ?? accuracy(previous)}%. Осы жолы ${pct >= (previous.percent ?? accuracy(previous)) ? "ұпай үлесі жоғары" : "қайта жаттығуға мүмкіндік бар"}.</span></div>` : ""}
+    ${previous ? `<div class="notice"><span>↕</span><span>Алдыңғы салыстырмалы нәтиже ${accuracy(previous)}%. Қазіргі нәтиже ${pct}%.</span></div>` : ""}
     <div class="section-row"><div><div class="eyebrow">ПӘН БОЙЫНША</div><h2>Қай жерді қайталау керек?</h2></div></div><div class="result-breakdown">${test.bySubject.map((part)=>`<div class="result-subject"><strong>${escapeHtml(part.subject)}</strong><span>${part.points}/${part.maxPoints} балл · ${part.correct} дұрыс · ${part.partial} жартылай</span><meter class="result-meter" aria-label="${escapeHtml(part.subject)} ұпайы" min="0" max="${part.maxPoints || 1}" value="${part.points}"></meter></div>`).join("")}</div>
     ${weakest.length ? `<div class="section-row"><div><div class="eyebrow">ӘЛСІЗ ТАҚЫРЫПТАР</div><h2>Қайталауды осы жерден баста</h2></div></div><div class="result-breakdown">${weakest.map((item)=>`<div class="result-subject"><strong>${escapeHtml(item.topic)}</strong><span>${item.points}/${item.maxPoints} балл · ${escapeHtml(item.subject)}</span><button class="section-link" data-action="report-topic" data-topic="${escapeHtml(item.topicId)}">Тақырыпты қате белгілеу</button></div>`).join("")}</div>` : ""}
     <div class="section-row"><div><div class="eyebrow">ЖАУАПТАРДЫ ТАЛДАУ</div><h2>Неге дұрыс, қай жері қате?</h2></div></div><div class="review-list">${test.questions.map((question,index)=>{const answerResult=test.scoring.answers[index],userAnswer=test.answers[index],right=answerResult.status==="correct";return `<article class="review-item ${right?"correct":"incorrect"}"><div class="eyebrow">${escapeHtml(question.subject)} · ${escapeHtml(question.topicTitle)} · ${answerResult.points}/${answerResult.maxPoints} балл · ${answerResult.status==="unanswered"?"ЖАУАПСЫЗ":right?"ДҰРЫС":answerResult.status==="partial"?"ЖАРТЫЛАЙ":"ҚАЙТА ҚАРА"}</div><h3>${index+1}. ${escapeHtml(question.prompt)}</h3>${question.context?`<p>${escapeHtml(question.context)}</p>`:""}<p>Сенің жауабың: <strong>${escapeHtml(responseLabel(question,userAnswer))}</strong></p><p>Дұрыс жауап: <strong>${escapeHtml(responseLabel(question,question.questionType==="multiple-select"?question.correctIndices:question.questionType==="matching"?Object.fromEntries(question.pairs.map((pair)=>[pair.leftId,pair.rightId])):question.correctIndex))}</strong></p><p>${escapeHtml(question.explanation||"Бұл сұраққа түсіндірме әзірленбеген.")}</p><button class="button button-quiet button-small" data-action="report-question" data-id="${question.id}">Қате туралы белгі беру</button></article>`;}).join("")}</div>
@@ -710,33 +710,52 @@ function scheduleView() {
     <div class="notice"><span>✦</span><span>Ұзақ оқуға міндетті емессің: 15–20 минут зейін қойып оқу да пайдалы.</span></div>`;
 }
 
-function dateOffset(dateKey, days) {
-  const date = new Date(`${dateKey}T12:00:00`);
-  date.setDate(date.getDate() + days);
-  return todayKey(date);
+function progressChart() {
+  const monthly = state.progressRange === "month";
+  const buckets = progressSeries(store.attempts, store.minutesByDate, todayKey(), state.progressRange);
+  const selected = buckets.find((bucket) => bucket.start === state.selectedProgressDate) || buckets.at(-1);
+  const showMinutes = state.progressMetric === "minutes";
+  const max = showMinutes ? Math.max(1, ...buckets.map((bucket) => bucket.minutes)) : 100;
+  const labelFor = (bucket) => {
+    const format = { day: "numeric", month: "numeric" };
+    const start = formatDate(bucket.start, format);
+    return bucket.start === bucket.end ? start : `${start}–${formatDate(bucket.end, format)}`;
+  };
+  const chart = buckets.map((bucket) => {
+    const value = showMinutes ? bucket.minutes : bucket.percent;
+    const label = labelFor(bucket);
+    const score = value === null ? "—" : `${value}${showMinutes ? " мин" : "%"}`;
+    return `<button class="trend-column ${bucket === selected ? "selected" : ""}" type="button" data-action="select-progress-date" data-date="${bucket.start}" aria-pressed="${bucket === selected}" aria-label="${label} · ${score}"><span>${score}</span><i style="height:${value === null ? 0 : Math.round(value / max * 100)}%"${value === null ? ' hidden' : ''}></i><small>${label}</small></button>`;
+  }).join("");
+  const detail = showMinutes ? `${selected.minutes} минут` : selected.attempts
+    ? `${selected.attempts} тест · орташа ${selected.percent}%` : "Сақталған тест нәтижесі жоқ";
+  return `<section class="card card-pad progress-chart-card"><h2>Оқу барысы</h2>
+    <div class="chart-heading"><div class="chart-controls" role="group" aria-label="График кезеңі">
+      <button class="tab-button" type="button" data-action="progress-range" data-range="week" aria-pressed="${!monthly}">7 күн</button>
+      <button class="tab-button" type="button" data-action="progress-range" data-range="month" aria-pressed="${monthly}">30 күн</button>
+    </div><div class="chart-controls" role="group" aria-label="График өлшемі">
+      <button class="tab-button" type="button" data-action="progress-metric" data-metric="score" aria-pressed="${!showMinutes}">Ұпай үлесі</button>
+      <button class="tab-button" type="button" data-action="progress-metric" data-metric="minutes" aria-pressed="${showMinutes}">Оқу минуты</button>
+    </div></div>
+    <div class="trend-chart ${monthly ? "monthly-trend" : ""}" role="group" aria-label="Кезеңді таңдау">${chart}</div>
+    <p class="chart-detail" aria-live="polite"><strong>${labelFor(selected)}</strong> · ${detail}</p>
+  </section>`;
 }
 
-function progressChart() {
-  const days = Array.from({ length: 14 }, (_, index) => dateOffset(todayKey(), index - 13));
-  const selectedDate = days.includes(state.selectedProgressDate) ? state.selectedProgressDate : todayKey();
-  state.selectedProgressDate = selectedDate;
-  const values = days.map((date) => {
-    const attempts = store.attempts.filter((attempt) => attempt.date === date);
-    return state.progressMetric === "score"
-      ? attempts.length ? Math.round(attempts.reduce((sum, attempt) => sum + accuracy(attempt), 0) / attempts.length) : 0
-      : store.minutesByDate[date] || 0;
-  });
-  const max = Math.max(1, ...values);
-  const selectedAttempts = store.attempts.filter((attempt) => attempt.date === selectedDate);
-  const selectedMinutes = store.minutesByDate[selectedDate] || 0;
-  const chart = days.map((date, index) => {
-    const value = values[index];
-    const label = formatDate(date, { day: "numeric", month: "numeric" });
-    const unit = state.progressMetric === "score" ? "%" : "м";
-    const height = value ? Math.max(5, Math.round(value / max * 100)) : 3;
-    return `<button class="trend-column ${selectedDate===date?"selected":""}" type="button" data-action="select-progress-date" data-date="${date}" aria-pressed="${selectedDate===date}" aria-label="${value}${unit} · ${label}"><span>${value}${unit}</span><i style="height:${height}%"></i><small>${label}</small></button>`;
-  }).join("");
-  return `<section class="card card-pad progress-chart-card"><div class="chart-heading"><div><div class="eyebrow">СОҢҒЫ 14 КҮН</div><h2>Оқу барысының графигі</h2></div><div class="chart-controls" role="group" aria-label="График өлшемі"><button class="tab-button ${state.progressMetric==="score"?"active":""}" type="button" data-action="progress-metric" data-metric="score" aria-pressed="${state.progressMetric==="score"}">Ұпай үлесі</button><button class="tab-button ${state.progressMetric==="minutes"?"active":""}" type="button" data-action="progress-metric" data-metric="minutes" aria-pressed="${state.progressMetric==="minutes"}">Оқу минуты</button></div></div><div class="trend-chart" role="group" aria-label="Күнді таңдау арқылы сол күннің нақты нәтижесін қара">${chart}</div><p class="chart-detail" aria-live="polite"><strong>${formatDate(selectedDate,{day:"numeric",month:"long"})}:</strong> ${state.progressMetric==="score" ? selectedAttempts.length ? `${selectedAttempts.length} тест · орташа ${values[days.indexOf(selectedDate)]}%` : "сақталған тест нәтижесі жоқ" : `${selectedMinutes} минут оқу${store.tasks.some((task)=>task.date===selectedDate&&task.done)?" · жоспар орындалған":""}`}</p><p class="source-note">График тек құрылғыда сақталған нақты оқу деректеріне сүйенеді. Бос күндер нөл болып көрсетіледі.</p></section>`;
+function historyComparisonView(attempts) {
+  if (attempts.length < 2) return "";
+  const reference = attempts.find((attempt) => attempt.id === state.comparisonReference) || attempts[0];
+  const comparable = attempts.filter((attempt) => attempt.id !== reference.id && attemptComparisonKey(attempt) === attemptComparisonKey(reference));
+  const match = comparable.find((attempt) => attempt.id === state.comparisonMatch) || comparable[0];
+  const option = (attempt, selected) => `<option value="${escapeHtml(attempt.id)}" ${attempt === selected ? "selected" : ""}>${formatDate(attempt.date)} · ${escapeHtml(attempt.title)} · ${accuracy(attempt)}%</option>`;
+  const difference = match ? accuracy(reference) - accuracy(match) : null;
+  return `<div class="history-comparison" id="history-comparison"><h3>Екі нәтижені салыстыру</h3>
+    <div class="history-comparison-fields">
+      <label class="field-label">Негізгі тест<select data-action="compare-reference">${attempts.map((attempt) => option(attempt, reference)).join("")}</select></label>
+      <label class="field-label">Салыстырылатын тест<select data-action="compare-match" ${match ? "" : "disabled"}>${match ? comparable.map((attempt) => option(attempt, match)).join("") : "<option>Тең тест жоқ</option>"}</select></label>
+    </div>
+    <p aria-live="polite">${match ? `${accuracy(reference)}% және ${accuracy(match)}% · айырма ${difference > 0 ? "+" : ""}${difference} пайыздық тармақ` : "Бір формат, пән құрамы және ұпай шкаласы бар тесттерді таңда."}</p>
+  </div>`;
 }
 
 function reviewQueueView() {
@@ -757,6 +776,7 @@ function recommendationsView(weakTopics, dueCount, minutesToday, goal) {
 }
 
 function progressView() {
+  const history = [...store.attempts].sort((a, b) => b.date.localeCompare(a.date));
   const total = store.attempts.length;
   const best = total ? Math.max(...store.attempts.map(accuracy)) : 0;
   const average = total ? Math.round(store.attempts.reduce((sum,attempt)=>sum+accuracy(attempt),0)/total) : 0;
@@ -777,7 +797,7 @@ function progressView() {
     <div class="section-row"><div><div class="eyebrow">ТӘУЕКЕЛГЕ НЕГІЗДЕЛГЕН ТАЛДАУ</div><h2>Әлсіз тақырыптар</h2></div></div>${weakTopics.length?`<section class="card card-pad weak-topic-list">${weakTopics.slice(0,8).map((topic)=>`<article class="weak-topic-row"><div><strong>${escapeHtml(topic.subject)} · ${escapeHtml(topic.topic)}</strong><small>${topic.percent}% оқу ұпайы · ${topic.questions} сұрақ · ${topic.attempts} тесттен</small></div><div class="weak-topic-value">${topic.percent}%</div></article>`).join("")}</section>`:`<section class="card card-pad"><p class="muted">${total?"Әлсіз тақырып деп белгілеуге кемінде үш сұрақтық дерек әлі жиналмады.":"Бірнеше тест тапсырғаннан кейін нақты нәтижелерден әлсіз тақырыптар анықталады."}</p></section>`}
     <div class="section-row"><div><div class="eyebrow">КЕЛЕСІ ҚАДАМ</div><h2>Жеке дайындық ұсыныстары</h2></div></div>${recommendationsView(weakTopics,dueItems.length,minutesToday,goal)}
     <div class="section-row"><div><div class="eyebrow">ҚАТЕ СҰРАҚТАР</div><h2>Жеке қайталау жинағы</h2></div></div>${reviewQueueView()}
-    <div class="section-row"><div><div class="eyebrow">ТЕСТ ТАРИХЫ</div><h2>Соңғы тапсырғандарың</h2></div><button class="section-link" data-view="tests">Жаңа тест таңдау</button></div><section class="card card-pad">${total ? store.attempts.slice(0,12).map((attempt)=>`<div class="history-row"><strong>${escapeHtml(attempt.title)}</strong><small>${formatDate(attempt.date,{day:"numeric",month:"short",year:"numeric"})} · ${attempt.correct}/${attempt.total} дұрыс</small><span class="history-score">${accuracy(attempt)}%</span></div>`).join("") : `<div class="recent-empty"><span class="empty-icon">▤</span><strong>Нәтиже әзірге жоқ</strong><p>Алғашқы демо-тесті аяқтағанда, талдауың осы жерде шығады.</p><button class="button button-primary button-small" data-view="tests">Демо-тест таңдау</button></div>`}</section>
+    <div class="section-row"><div><div class="eyebrow">ТЕСТ ТАРИХЫ</div><h2>Соңғы тапсырғандарың</h2></div><button class="section-link" data-view="tests">Жаңа тест таңдау</button></div><section class="card card-pad">${historyComparisonView(history)}${total ? history.slice(0,12).map((attempt)=>`<div class="history-row"><strong>${escapeHtml(attempt.title)}</strong><small>${formatDate(attempt.date,{day:"numeric",month:"short",year:"numeric"})} · ${attempt.correct}/${attempt.total} дұрыс</small><span class="history-score">${accuracy(attempt)}%</span></div>`).join("") : `<div class="recent-empty"><span class="empty-icon">▤</span><strong>Нәтиже әзірге жоқ</strong><p>Алғашқы демо-тесті аяқтағанда, талдауың осы жерде шығады.</p><button class="button button-primary button-small" data-view="tests">Демо-тест таңдау</button></div>`}</section>
     <div class="section-row"><div><div class="eyebrow">ЕРКІН ҚОЛЖЕТІМДІЛІК</div><h2>Оқу деректеріңді басқару</h2></div></div><section class="card card-pad"><div class="notice" style="margin:0 0 16px"><span>✓</span><span>Демо-тесттер, қысқа конспектілер, кестелер және оқу жоспары тегін. Нәтижелер браузер жадында сақталады, қолданба серверіне жіберілмейді. Браузер дерегін өшірсең, сақталғандарың жоғалуы мүмкін.</span></div><div class="privacy-actions"><button class="button button-quiet button-small" data-action="export-progress">Деректерді көшіріп алу</button><button class="button button-quiet button-small" data-action="import-progress">Көшірмені біріктіру</button><button class="button button-danger button-small" data-action="clear-progress">Осы құрылғыдан өшіру</button><input id="progress-import" type="file" accept="application/json,.json" hidden></div><p class="source-note">Көшірме құрылғыңда өңделеді. Басқа адамға жібермес бұрын ішінде жеке мәлімет бар-жоғын тексер.</p></section>`;
 }
 
@@ -1077,7 +1097,9 @@ function restoreModalFocus() {
 }
 
 function goTo(view) {
-  if (state.view === "taking" && view !== "taking" && view !== "tests") { notify("Тест жүріп жатыр. Оған қайта оралып, аяқтаған соң басқа бөлімге өт."); return; }
+  const personal = ["diagnostic", "personal-practice"].includes(state.activeTest?.mode);
+  if (state.view === "taking" && view !== "taking" && view !== "tests" && !personal) { notify("Тест жүріп жатыр. Оған қайта оралып, аяқтаған соң басқа бөлімге өт."); return; }
+  if (view !== "taking") state.finishConfirm = false;
   state.readerId = null; state.view = view; render(); window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
@@ -1169,6 +1191,11 @@ document.addEventListener("click", (event) => {
   if (action === "retry-missed") { startMissedReview(); return; }
   if (action === "review-due") { startMissedReview("due"); return; }
   if (action === "review-all") { startMissedReview("all"); return; }
+  if (action === "progress-range") {
+    if (["week", "month"].includes(button.dataset.range)) state.progressRange = button.dataset.range;
+    state.selectedProgressDate = "";
+    render(); return;
+  }
   if (action === "progress-metric") {
     if (["score","minutes"].includes(button.dataset.metric)) state.progressMetric = button.dataset.metric;
     render(); return;
@@ -1390,6 +1417,17 @@ document.addEventListener("input", (event) => {
 });
 
 document.addEventListener("change", async (event) => {
+  if (event.target.matches('[data-action="compare-reference"]')) {
+    state.comparisonReference = event.target.value;
+    state.comparisonMatch = "";
+    render();
+    return;
+  }
+  if (event.target.matches('[data-action="compare-match"]')) {
+    state.comparisonMatch = event.target.value;
+    render();
+    return;
+  }
   if (event.target.matches('[data-action="personal-subject"]')) {
     state.personalSubject = event.target.value;
     render();

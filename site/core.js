@@ -327,7 +327,7 @@ export function aggregateTopicPerformance(attempts) {
 }
 
 export function getWeakTopics(attempts, minimumQuestions = 3, thresholdPercent = 65) {
-  return aggregateTopicPerformance(attempts)
+  return aggregateTopicPerformance(attempts?.filter((attempt) => attempt.mode !== "review"))
     .filter((topic) => topic.questions >= minimumQuestions && topic.percent < thresholdPercent)
     .sort((left, right) => left.percent - right.percent || right.questions - left.questions);
 }
@@ -343,7 +343,7 @@ export function buildAdaptivePlan(progress, today, subjectIds, maxExamPoints = 1
   const daysLeft = examDate ? Math.round((Date.parse(examDate) - Date.parse(today)) / 86_400_000) : null;
   const scope = new Set(subjectIds);
   const comparable = progress.attempts.filter((attempt) => attempt.maxPoints === maxExamPoints && attempt.total === 120
-    && subjectIds.length === 5 && attempt.bySubject?.length === scope.size
+    && subjectIds.length === 5 && new Set(attempt.bySubject?.map((subject) => subject.subjectId)).size === scope.size
     && attempt.bySubject.every((subject) => scope.has(subject.subjectId)));
   const baseline = [...comparable].sort((a, b) => b.date.localeCompare(a.date))[0]?.points ?? null;
   const scoreGap = baseline === null || targetScore === null ? null : Math.max(0, targetScore - baseline);
@@ -355,7 +355,7 @@ export function buildAdaptivePlan(progress, today, subjectIds, maxExamPoints = 1
   const horizon = daysLeft === null ? 7 : Math.max(0, Math.min(7, daysLeft));
   const close = daysLeft !== null && daysLeft <= 14;
   const block = close || scoreGap >= 20 ? 30 : 20;
-  const lateReview = progress.reviewItems.filter((item) => scope.has(item.question.subjectId) && item.dueAt <= today).length;
+  const lateReview = progress.reviewItems.filter((item) => item.dueAt <= today).length;
   const days = [];
   for (let offset = 0; offset < horizon; offset += 1) {
     const date = addDays(today, offset);
@@ -368,6 +368,35 @@ export function buildAdaptivePlan(progress, today, subjectIds, maxExamPoints = 1
     if (review || subjectId) days.push({ date, minutes, action: review ? "review" : topic ? "practice" : "diagnostic", subjectId, topicId: topic?.topicId, topic: topic?.topic });
   }
   return { daysLeft, baseline, scoreGap, days };
+}
+
+export function progressSeries(attempts, minutesByDate, today, range) {
+  const span = range === "month" ? 30 : 7;
+  const step = range === "month" ? 5 : 1;
+  const first = addDays(today, 1 - span);
+  const days = Array.from({ length: span }, (_, offset) => addDays(first, offset));
+  const buckets = days.filter((_, index) => index % step === 0).map((start, index) => ({
+    start, end: days[index * step + step - 1], minutes: 0, attempts: 0, percentSum: 0,
+  }));
+  const byDay = new Map(days.map((date, index) => [date, buckets[Math.floor(index / step)]]));
+  for (const [date, bucket] of byDay) bucket.minutes += minutesByDate[date] || 0;
+  for (const attempt of attempts) {
+    const bucket = byDay.get(attempt.date);
+    if (!bucket || !Number.isFinite(attempt.percent)) continue;
+    bucket.attempts += 1;
+    bucket.percentSum += attempt.percent;
+  }
+  return buckets.map(({ percentSum, ...bucket }) => ({
+    ...bucket, percent: bucket.attempts ? Math.round(percentSum / bucket.attempts) : null,
+  }));
+}
+
+export function attemptComparisonKey(attempt) {
+  const mode = attempt.mode || (attempt.total === 120 && attempt.maxPoints === 140 ? "full-exam"
+    : / · [0-9]+-нұсқа · 20 сұрақ$/.test(attempt.title) ? "subject-practice" : "legacy");
+  const ids = [...new Set((attempt.bySubject || []).map((item) => item.subjectId).filter(Boolean))].sort();
+  const scope = ids.length && ["subject-practice", "full-exam"].includes(mode) ? ids : attempt.title;
+  return JSON.stringify([mode, scope, attempt.total, attempt.maxPoints || attempt.total]);
 }
 
 export function scheduleSpacedReview(item, correct, reviewedAt) {

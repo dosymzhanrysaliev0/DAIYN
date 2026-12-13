@@ -255,7 +255,11 @@ try {
   }
   await click('[data-view="progress"]');
   await waitForElement(".progress-chart-card");
-  assert.equal(await count(".trend-column"), 14, "interactive chart covers the last 14 days");
+  assert.equal(await count(".trend-column"), 7, "weekly chart shows seven days");
+  await click(selector("progress-range") + '[data-range="month"]');
+  assert.equal(await count(".trend-column"), 6, "monthly chart groups 30 days into five-day intervals");
+  await click(selector("progress-range") + '[data-range="week"]');
+  assert.match(await value("#history-comparison"), /пайыздық тармақ/);
   assert.ok(await count(".review-queue-item") > 0, "completed test mistakes are collected");
   assert.equal(await evaluate("JSON.parse(localStorage.getItem('daiyn-ubt-progress-v1')).reviewItems.length"), 100, "review collection remains within its documented bound");
   assert.equal(await count(".review-limit-note"), 1, "review collection limit is explained to the student");
@@ -594,6 +598,9 @@ try {
     const form = document.querySelector('#study-profile-form');
     form.elements.targetScore.value = "115";
     form.elements.profileCombo.value = "2";
+    const exam = new Date();
+    exam.setDate(exam.getDate() + 21);
+    form.elements.examDate.value = exam.toLocaleDateString("en-CA");
     form.requestSubmit();
   })()`);
   await waitForSavedProgress((saved) => saved?.studyProfile?.targetScore === 115, "study profile target persisted");
@@ -601,12 +608,14 @@ try {
   await call("Page.reload");
   await waitForElement(selector("profile-start-combo"));
   assert.equal(await evaluate("document.querySelector('#study-profile-form select').value"), "2");
-  assert.equal(await evaluate("document.querySelector('#study-profile-form input').value"), "115");
+  assert.equal(await evaluate("document.querySelector('#profile-target-score').value"), "115");
+  assert.ok((await readIndexedDBProgress()).studyProfile.examDate, "exam date persists after reload");
   assert.equal(await count("#profile-summary-grid .progress-card"), 3, "the cabinet summarizes tests, average accuracy, and study time");
   assert.equal(await evaluate("document.querySelector('#profile-daily-goal').value"), "45", "the cabinet reuses the saved daily goal");
   assert.ok(await count("#profile-history .history-row") > 0, "the cabinet shows completed test history");
   await click('[data-view="schedule"]');
   await waitForElement("#add-task-form");
+  assert.match(await value("#adaptive-study-plan"), /Емтиханға 21 күн/);
   const plannedSubject = await evaluate("document.querySelector('#add-task-form').elements.subject.options[0].value");
   await evaluate(`(() => {
     const form = document.querySelector('#add-task-form');
@@ -622,6 +631,41 @@ try {
   assert.ok((await value("#profile-plan")).includes(plannedSubject), "the cabinet shows a saved upcoming study task");
   await click(selector("profile-start-combo"));
   await waitForElement(selector("combo-choice") + '[data-index="2"][aria-pressed="true"]');
+
+  await click(mode);
+  await click('#personal-practice-form button[value="diagnostic"]');
+  await waitForElement(prompt);
+  assert.equal(await count(selector("go-question")), 12);
+  await click(selector("answer"));
+  await waitForSavedProgress((saved) => saved?.activeTest?.mode === "diagnostic" && Object.hasOwn(saved.activeTest.answers, "0"), "diagnostic answer saved");
+  await click('[data-view="home"]');
+  await click(selector("resume-test"));
+  assert.equal(await count(selector("answer") + '[aria-pressed="true"]'), 1);
+  await call("Page.reload");
+  await waitForElement(prompt);
+  assert.equal(await count(selector("answer") + '[aria-pressed="true"]'), 1);
+  await click(selector("finish-now"));
+  await click(selector("confirm-finish"));
+  await waitForElement(".result-hero");
+  assert.match(await value(".result-copy h2"), /жауап аз/);
+  await click('[data-view="tests"]');
+  await click(mode);
+  await evaluate(`(() => {
+    const form = document.querySelector('#personal-practice-form');
+    form.elements.difficulty.value = "easy";
+    form.querySelector('button[value="personal-practice"]').click();
+  })()`);
+  await waitForElement(prompt);
+  const focusAttempt = await waitForSavedProgress((saved) => saved?.activeTest?.mode === "personal-practice" && saved.activeTest, "filtered practice saved");
+  assert.ok(focusAttempt.questions.every((item) => item.difficulty === "easy"));
+  await click('[data-view="progress"]');
+  await click(selector("review-all"));
+  assert.match(await value("#toast"), /ашық тестті/);
+  await click('[data-view="home"]');
+  await click(selector("resume-test"));
+  await click(selector("finish-now"));
+  await click(selector("confirm-finish"));
+  await waitForElement(".result-hero");
 
   for (const viewport of [{ width: 320, height: 568 }, { width: 390, height: 844 }, { width: 768, height: 1024 }, { width: 1440, height: 900 }]) {
     await call("Emulation.setDeviceMetricsOverride", { width: viewport.width, height: viewport.height, deviceScaleFactor: 1, mobile: viewport.width < 821 });
