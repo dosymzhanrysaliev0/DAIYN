@@ -335,17 +335,42 @@ try {
     && progress.reviewItems.length > 0,
   "newer local mirror recovers interrupted IndexedDB write");
   await click('[data-view="library"]');
+  await waitForElement('.book-card');
+  assert.equal(await count(".book-card"), 16, "library has a lesson for every subject");
+  await click('[data-action="read-material"][data-id="quadratics"]');
+  assert.match(await value(".reader-card"), /Дискриминант/);
+  assert.equal(await count('.reader-card a[href^="https://openstax.org/"]'), 1);
+  await click(selector("close-reader"));
   await waitForElement('[data-action="library-tab"][data-tab="history"]');
   await click('[data-action="library-tab"][data-tab="history"]');
   await waitForElement(".history-library");
   assert.equal(await count(".history-event-card"), 30, "history library shows searchable event cards");
+  await click(selector("history-more"));
+  assert.equal(await count(".history-event-card"), 60, "earlier cards do not hide the rest of the history catalog");
   await click('[data-action="history-region"][data-region="world"]');
   await waitForElement(".history-flashcard");
   await click('[data-action="history-flash-reveal"]');
   assert.ok(await count(".history-flashcard.revealed") === 1, "history flashcard reveals its explanation");
-  await evaluate("document.querySelector('[data-action=\"history-search\"]').value='олимп'; document.querySelector('[data-action=\"history-search\"]').dispatchEvent(new Event('input',{bubbles:true}))");
+  const history = JSON.parse(await readFile("dist-preview/data/history-events.json", "utf8"));
+  const singleEvent = history.find((event) => event.region === "world");
+  await evaluate(`(() => {
+    const search = document.querySelector('[data-action="history-search"]');
+    search.value = ${JSON.stringify(singleEvent.title)};
+    search.dispatchEvent(new Event('input', { bubbles: true }));
+  })()`);
   await waitForElement(".history-event-card");
-  assert.ok(await count(".history-event-card") > 0, "history search filters real event data");
+  assert.equal(await count(".history-event-card"), 1, "history search filters the catalog");
+  assert.equal(await count(".history-flashcard.revealed"), 0, "filters hide the previously revealed answer");
+  const expectedDate = singleEvent.date || `${singleEvent.year} жыл`;
+  const matchingAnswer = await evaluate(`Array.from(document.querySelectorAll('${selector("history-test-answer")}')).find(
+    (button) => button.textContent.slice(1) === ${JSON.stringify(expectedDate)}
+  )?.dataset.index`);
+  assert.ok(matchingAnswer !== undefined);
+  await click(`${selector("history-test-answer")}[data-index="${matchingAnswer}"]`);
+  await click(selector("history-test-next"));
+  assert.match(await value(".history-test"), /Тест қорытындысы.*1\/1/s);
+  await click(selector("history-test-reset"));
+  assert.equal(await count(selector("history-test-answer")), 4, "completed history test can be restarted");
   await click('[data-action="library-tab"][data-tab="flashcards"]');
   await waitForElement('[data-action="topic-flash-reveal"]');
   await click('[data-action="topic-flash-reveal"]');

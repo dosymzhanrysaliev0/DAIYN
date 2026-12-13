@@ -1,5 +1,6 @@
-import { prepareTestQuestions, prepareFullExamQuestions, preparePracticeQuestions, isValidPracticeSelection, scoreTest, findDuplicatePrompts, validateQuestion, resolvePracticeMode, isPrivateExamPreview, getMatchingOptions, getWeakTopics, scheduleSpacedReview, validateExamConfiguration } from "./core.js?v=11";
+import { prepareTestQuestions, prepareFullExamQuestions, preparePracticeQuestions, isValidPracticeSelection, scoreTest, findDuplicatePrompts, validateQuestion, resolvePracticeMode, isPrivateExamPreview, getMatchingOptions, getWeakTopics, scheduleSpacedReview, validateExamConfiguration, shuffle } from "./core.js?v=11";
 import { clearSavedProgress, emptyProgress, exportSavedProgress, importSavedProgress, loadSavedProgress, normalizeProgress, saveSavedProgress } from "./progress-store.js?v=8";
+import { additionalStudyMaterials } from "./library-content.js?v=1";
 
 const app = document.querySelector("#app");
 const questionCache = new Map();
@@ -14,6 +15,9 @@ let localDevelopment = false;
 let modalTrigger = null;
 let historyEvents = null;
 let historyRequest = null;
+const historyAnswerOptions = new Map();
+const historyPageSize = 30;
+const historyQuizSize = 10;
 const PREVIEW_ACCOUNT_KEY = "daiyn-preview-account";
 const previewAccountMethods = { google: "Google", email: "электрондық пошта" };
 let previewAccountMethod = "";
@@ -34,18 +38,22 @@ const materials = [
   { id: "biology", subject: "Биология", title: "Жасушаға шолу", tag: "Қысқа конспект", icon: "◉", time: "6 мин", intro: "Жасуша — тірі ағзаның құрылымдық және қызметтік бірлігі.", sections: ["Жасуша мембранасы заттардың кіруі мен шығуын реттейді.", "Ядро тұқым қуалайтын ақпаратты сақтайды және жасуша әрекетін басқарады.", "Митохондрия энергия түзуге, рибосома нәруыз синтезіне қатысады. Өсімдік жасушасындағы хлоропласт фотосинтез жүргізеді."], check: "Өзіңді тексер: нәруыз қай органоидта синтезделеді?" },
   { id: "chemistry", subject: "Химия", title: "Зат мөлшері және формула", tag: "Қысқа конспект", icon: "⚗", time: "6 мин", intro: "Есепті бастамас бұрын берілген шамаларды және олардың өлшем бірлігін жаз.", sections: ["Зат мөлшері n мольмен өлшенеді. Бөлшек саны N = n × Nₐ формуласымен табылады.", "Молярлық масса M — бір моль заттың массасы. Масса m = n × M.", "Реакция теңдеуін теңестіріп, коэффициенттер арқылы заттардың мольдік қатынасын тап."], check: "Өзіңді тексер: 2 моль судың молярлық массасын ескеріп, массасын қалай табасың?" },
   { id: "reading", subject: "Оқу сауаттылығы", title: "Мәтінді талдаудың үш қадамы", tag: "Оқу әдісі", icon: "¶", time: "4 мин", intro: "Алдымен сұрақты түсін, содан кейін мәтіннен дәлел ізде.", sections: ["Сұрақтағы тірек сөздерді белгіле: себеп, мақсат, қорытынды, автор пікірі.", "Мәтіннің тиісті бөлігін қайта оқып, жауапты дәлелдейтін сөйлемді тап.", "Өз біліміңмен толықтырып жібермей, тек мәтінде берілген ақпаратқа сүйен."], check: "Өзіңді тексер: автордың пікірін дәлелденген деректен қалай ажыратасың?" },
-  { id: "physics", subject: "Физика", title: "Қозғалыс пен күш формулалары", tag: "Формула парағы", icon: "∑", time: "5 мин", intro: "Формула қолданарда шамалардың өлшем бірліктерін бір жүйеге келтір.", sections: ["Жылдамдық: v = s/t. Жол: s = vt. Уақыт: t = s/v.", "Үдеу: a = (v − v₀)/t. Күш: F = ma.", "Ом заңы: U = IR. Кернеу вольтпен, ток ампермен, кедергі оммен өлшенеді."], check: "Өзіңді тексер: 12 В кернеу мен 3 Ом кедергі болса, ток күші неше ампер?" },
-  { id: "english", subject: "Ағылшын тілі", title: "Present tenses және сөз тіркесі", tag: "Грамматика", icon: "A", time: "6 мин", intro: "Уақыт мәні мен іс-әрекет түрін ажыратып, сөйлемдегі форманы таңда.", sections: ["Present Simple — тұрақты әдет немесе факті: I study every day.", "Present Continuous — сөйлеп тұрған сәттегі әрекет: I am studying now.", "Present Perfect — өткен тәжірибе мен қазіргі нәтиже байланысы: I have studied this lesson.", "Кездемеуі: have/has + үшінші форма немесе -ed жұрнағы."], check: "Өзіңді тексер: «Мен қазір оқып жатырмын» ағылшын тілінде қалай?" },
+  { id: "physics", subject: "Физика", title: "Қозғалыс пен күш формулалары", tag: "Формула парағы", icon: "∑", time: "5 мин", intro: "Формула қолданарда шамалардың өлшем бірліктерін бір жүйеге келтір.", sections: ["Бірқалыпты қозғалыста v = s/t, сондықтан s = vt.", "Тұрақты үдеуде v = v₀ + at, ал орын ауыстыру Δx = v₀t + at²/2. Нәтижелік күш: F = ma.", "Ом заңы: U = IR. Кернеу вольтпен, ток ампермен, кедергі оммен өлшенеді."], check: "Өзіңді тексер: 12 В кернеу мен 3 Ом кедергі болса, ток күші неше ампер?" },
+  { id: "english", subject: "Ағылшын тілі", title: "Present tenses және сөз тіркесі", tag: "Грамматика", icon: "A", time: "6 мин", intro: "Уақыт мәні мен іс-әрекет түрін ажыратып, сөйлемдегі форманы таңда.", sections: ["Present Simple — тұрақты әдет немесе факті: I study every day.", "Present Continuous — сөйлеп тұрған сәттегі әрекет: I am studying now.", "Present Perfect — өткен тәжірибе мен қазіргі нәтиже байланысы: I have studied this lesson.", "Present Perfect формасы: have/has + етістіктің үшінші формасы. Дұрыс етістікке әдетте -ed жалғанады."], check: "Өзіңді тексер: «Мен қазір оқып жатырмын» ағылшын тілінде қалай?" },
+  ...additionalStudyMaterials,
 ];
 
 const topicFlashcards = [
-  { topic: "Математика", prompt: "Квадрат түбір а > 0 үшін a²=...?", answer: "√a² = |a|" },
+  { topic: "Математика", prompt: "√(a²) неге тең?", answer: "√(a²) = |a|" },
   { topic: "Физика", prompt: "Ньютонның екінші заңы?", answer: "F = ma" },
   { topic: "Химия", prompt: "Мольдік зат мөлшері қай формуламен есептеледі?", answer: "n = m/M" },
   { topic: "Геометрия", prompt: "Тік төртбұрыш ауданы?", answer: "S = ab" },
   { topic: "Қазақстан тарихы", prompt: "Қазақ хандығы қай ғасырда құрылды?", answer: "XV ғасыр" },
   { topic: "Ағылшын тілі", prompt: "Present Perfect құрылысы?", answer: "have/has + үшінші форма" },
-  { topic: "Биология", prompt: "Жасушадағы жасушалық тыныс алаңы?", answer: "Митохондрия" },
+  { topic: "Биология", prompt: "Эукариот жасушасында аэробты тыныс алудың негізгі кезеңдері қай органоидта жүреді?", answer: "Митохондрия" },
+  { topic: "Математика", prompt: "Квадрат теңдеудің дискриминанты қалай табылады?", answer: "D = b² − 4ac" },
+  { topic: "География", prompt: "1:50 000 масштабында картадағы 2 см жерде неше километр болады?", answer: "1 км" },
+  { topic: "Қазақ тілі", prompt: "«Кітап — білім көзі» сөйлемінде сызықша неге қойылған?", answer: "Бастауыш пен баяндауыш атау тұлғалы зат есімнен жасалған." },
 ];
 
 const tables = {
@@ -64,7 +72,14 @@ const tables = {
     ["Тәуелсіздік кезеңі", "Тәуелсіз Қазақстан", "Негізгі оқиғаларды уақыт сызығына орналастыр."],
   ] },
   physics: { title: "Физика · жиі қолданылатын формулалар", columns: ["Шама", "Формула", "Өлшем бірлігі"], rows: [
-    ["Жылдамдық", "v = s / t", "м/с"], ["Үдеу", "a = Δv / t", "м/с²"], ["Күш", "F = m · a", "Н"], ["Қысым", "p = F / S", "Па"], ["Электр кернеуі", "U = I · R", "В"], ["Жұмыс", "A = F · s", "Дж"],
+    ["Жылдамдық", "v = s / t", "м/с"], ["Үдеу", "a = Δv / t", "м/с²"], ["Күш", "F = m · a", "Н"], ["Қысым", "p = F / S", "Па"], ["Электр кернеуі", "U = I · R", "В"], ["Тұрақты күштің жұмысы", "A = F · s · cos α", "Дж"],
+    ["Орын ауыстыру (тұрақты үдеуде)", "Δx = v₀t + at²/2", "м"],
+  ] },
+  mathematics: { title: "Математика · квадрат теңдеу", columns: ["Шарт", "Нәтиже", "Формула"], rows: [
+    ["ax² + bx + c = 0, a ≠ 0", "Дискриминант", "D = b² − 4ac"],
+    ["D > 0", "Екі нақты түбір", "x = (−b ± √D)/(2a)"],
+    ["D = 0", "Бір қос түбір", "x = −b/(2a)"],
+    ["D < 0", "Нақты түбір жоқ", "—"],
   ] },
   chemistry: { title: "Химия · есепке керек байланыстар", columns: ["Шама", "Формула", "Есте сақта"], rows: [
     ["Зат мөлшері", "n = m / M", "m — масса, M — молярлық масса"], ["Бөлшек саны", "N = n · Nₐ", "Nₐ ≈ 6,02 × 10²³ моль⁻¹"], ["Массалық үлес", "ω = m(элемент) / m(зат)", "Қажет болса 100%-ға көбейт"], ["Тығыздық", "ρ = m / V", "Өлшем бірліктерін сәйкестендір"],
@@ -75,7 +90,7 @@ const tables = {
 };
 
 const store = emptyProgress();
-const state = { view: "home", testMode: "combo", comboIndex: 0, singleSubject: "math-literacy", practiceVariant: 1, libraryTab: "books", tableId: "history", scheduleWeekOffset: 0, readerId: null, activeTest: null, finishConfirm: false, timer: null, loadingTest: false, saveError: false, resumeAvailable: false, importInput: null, reportQuestionId: null, reportDraftText: "", progressMetric: "score", selectedProgressDate: "", historyRegion: "kazakhstan", historyQuery: "", historyCentury: "all", historyIndex: 0, historyFlashRevealed: false, historyTestIndex: 0, historyTestScore: 0, historyTestAnswered: false, topicFlashIndex: 0, topicFlashRevealed: false };
+const state = { view: "home", testMode: "combo", comboIndex: 0, singleSubject: "math-literacy", practiceVariant: 1, libraryTab: "books", tableId: "history", scheduleWeekOffset: 0, readerId: null, activeTest: null, finishConfirm: false, timer: null, loadingTest: false, saveError: false, resumeAvailable: false, importInput: null, reportQuestionId: null, reportDraftText: "", progressMetric: "score", selectedProgressDate: "", historyRegion: "kazakhstan", historyQuery: "", historyCentury: "all", historyIndex: 0, historyVisibleCount: historyPageSize, historyFlashRevealed: false, historyTestIndex: 0, historyTestScore: 0, historyTestAnswered: false, topicFlashIndex: 0, topicFlashRevealed: false };
 let saveQueue = Promise.resolve(true);
 
 function saveStore() {
@@ -438,6 +453,49 @@ function topicFlashcardsView() {
   </article></section>`;
 }
 
+function filterHistoryEvents(events) {
+  const query = state.historyQuery.trim().toLowerCase();
+  return events.filter((event) => event.region === state.historyRegion
+    && (state.historyCentury === "all" || event.century === Number(state.historyCentury))
+    && (!query || `${event.title} ${event.explanation} ${event.date || event.year}`.toLowerCase().includes(query)));
+}
+
+function resetHistoryQuiz() {
+  state.historyTestIndex = 0;
+  state.historyTestScore = 0;
+  state.historyTestAnswered = false;
+  historyAnswerOptions.clear();
+}
+
+function resetHistorySelection() {
+  state.historyIndex = 0;
+  state.historyVisibleCount = historyPageSize;
+  state.historyFlashRevealed = false;
+  resetHistoryQuiz();
+}
+
+function historyDate(event) {
+  return event.date || `${event.year} жыл`;
+}
+
+function historyOptions(event, regionEvents) {
+  if (!historyAnswerOptions.has(event.id)) {
+    const correct = historyDate(event);
+    const related = regionEvents.filter((other) => other.dateKind === event.dateKind
+      && historyDate(other) !== correct).map(historyDate);
+    const fallback = [event.year - 10, event.year + 10, event.year + 25].map((year) => `${year} жыл`);
+    const distractors = [...new Set([...shuffle(related), ...fallback])].slice(0, 3);
+    historyAnswerOptions.set(event.id, shuffle([correct, ...distractors]));
+  }
+  return historyAnswerOptions.get(event.id);
+}
+
+function historySource(event) {
+  return event.sourceUrl?.startsWith("https://")
+    ? `<a class="source-link" href="${escapeHtml(event.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(event.source)}</a>`
+    : '<small class="muted">Дереккөз сілтемесі тіркелмеген.</small>';
+}
+
 function historyLibraryView() {
   if (historyEvents === null) {
     return historyRequest
@@ -446,27 +504,26 @@ function historyLibraryView() {
   }
   const regionEvents = historyEvents.filter((event) => event.region === state.historyRegion);
   const centuries = [...new Set(regionEvents.map((event) => event.century))].sort((left, right) => left - right);
-  const query = state.historyQuery.trim().toLowerCase();
-  const filtered = regionEvents.filter((event) => (state.historyCentury === "all" || event.century === Number(state.historyCentury))
-    && (!query || `${event.title} ${event.explanation} ${event.year}`.toLowerCase().includes(query)));
+  const filtered = filterHistoryEvents(regionEvents);
   const current = filtered[state.historyIndex % Math.max(1, filtered.length)];
-  const testEvents = filtered.slice(0, 10);
-  const testEvent = testEvents[state.historyTestIndex % Math.max(1, testEvents.length)];
-  const options = testEvent ? [...new Set([testEvent.year, testEvent.year - 10, testEvent.year + 10, testEvent.year + 25])]
-    .sort((left, right) => left - right) : [];
+  const testEvents = filtered.slice(0, historyQuizSize);
+  const testEvent = testEvents[state.historyTestIndex];
+  const options = testEvent ? historyOptions(testEvent, regionEvents) : [];
   const flashCard = current ? `<article class="history-flashcard ${state.historyFlashRevealed ? "revealed" : ""}">
-      <span class="eyebrow">${current.century}-ғасыр · ${current.year} жыл</span>
+      <span class="eyebrow">Тарихи карточка · ${state.historyIndex % filtered.length + 1}/${filtered.length}</span>
       <h3>${escapeHtml(current.title)}</h3>
-      ${state.historyFlashRevealed ? `<p>${escapeHtml(current.explanation)}</p><a class="source-link" href="${escapeHtml(current.sourceUrl || "#")}" ${current.sourceUrl ? 'target="_blank" rel="noopener noreferrer"' : ""}>Дерек: ${escapeHtml(current.source)}</a>` : '<p class="muted">Жауабын есте сақтап, картаны аш.</p>'}
-      <div class="history-card-actions"><button class="button button-primary button-small" data-action="history-flash-reveal">${state.historyFlashRevealed ? "Жауап ашылды" : "Жауабын ашу"}</button><button class="button button-quiet button-small" data-action="history-flash-next">Келесі карта</button></div>
+      ${state.historyFlashRevealed ? `<p><strong>${escapeHtml(historyDate(current))}.</strong> ${escapeHtml(current.explanation)}</p>${historySource(current)}` : '<p class="muted">Датаны есіңе түсіріп, жауабын аш.</p>'}
+      <div class="history-card-actions">${state.historyFlashRevealed ? "" : '<button class="button button-primary button-small" data-action="history-flash-reveal">Жауабын ашу</button>'}<button class="button button-quiet button-small" data-action="history-flash-next">Келесі карта</button></div>
     </article>` : '<section class="card card-pad"><p class="muted">Іздеу шарттарына сай тарихи оқиға табылмады.</p></section>';
   const test = testEvent ? `<section class="card card-pad history-test">
-      <div class="eyebrow">ЖАТТАУ ТЕСТІ · ${Math.min(state.historyTestIndex + 1, testEvents.length)}/${testEvents.length}</div>
+      <div class="eyebrow">ЖАТТАУ ТЕСТІ · ${state.historyTestIndex + 1}/${testEvents.length}</div>
       <h3>${escapeHtml(testEvent.title)}</h3>
-      <div class="answer-list">${options.map((year) => `<button class="answer-choice" type="button" data-action="history-test-answer" data-year="${year}" ${state.historyTestAnswered ? "disabled" : ""}><span class="answer-key">Ж</span>${year} жыл</button>`).join("")}</div>
-      ${state.historyTestAnswered ? `<p class="history-test-result" aria-live="polite">Дұрыс жауап: <strong>${testEvent.year} жыл</strong>. Ұпай: ${state.historyTestScore}/${testEvents.length}</p><button class="button button-quiet button-small" data-action="history-test-next">Келесі сұрақ</button>` : ""}
-    </section>` : '<section class="card card-pad"><p class="muted">Тестке кемінде бір оқиға таңда.</p></section>';
-  const cards = filtered.slice(0, 30).map((event) => `<article class="history-event-card"><div><span class="eyebrow">${event.century}-ғасыр · ${event.year} жыл</span><h3>${escapeHtml(event.title)}</h3><p>${escapeHtml(event.explanation)}</p></div>${event.sourceUrl ? `<a class="source-link" href="${escapeHtml(event.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(event.source)}</a>` : `<small>${escapeHtml(event.source)}</small>`}</article>`).join("");
+      <div class="answer-list">${options.map((date, index) => `<button class="answer-choice" type="button" data-action="history-test-answer" data-index="${index}" ${state.historyTestAnswered ? "disabled" : ""}><span class="answer-key" aria-hidden="true">${"ABCD"[index]}</span>${escapeHtml(date)}</button>`).join("")}</div>
+      ${state.historyTestAnswered ? `<p class="history-test-result" aria-live="polite">Дұрыс жауап: <strong>${escapeHtml(historyDate(testEvent))}</strong>. Ұпай: ${state.historyTestScore}/${testEvents.length}</p><button class="button button-quiet button-small" data-action="history-test-next">${state.historyTestIndex + 1 === testEvents.length ? "Қорытындыны көру" : "Келесі сұрақ"}</button>` : ""}
+    </section>` : testEvents.length
+    ? `<section class="card card-pad history-test"><h3>Тест қорытындысы</h3><p class="history-test-result" role="status">Дұрыс жауап: <strong>${state.historyTestScore}/${testEvents.length}</strong></p><button class="button button-quiet button-small" data-action="history-test-reset">Қайта бастау</button></section>`
+    : '<section class="card card-pad"><p class="muted">Тестке арналған оқиға табылмады.</p></section>';
+  const cards = filtered.slice(0, state.historyVisibleCount).map((event) => `<article class="history-event-card"><div><span class="eyebrow">${escapeHtml(historyDate(event))}</span><h3>${escapeHtml(event.title)}</h3><p>${escapeHtml(event.explanation)}</p></div>${historySource(event)}</article>`).join("");
   return `<section class="history-library">
     <div class="history-toolbar">
       <div class="choice-grid">${["kazakhstan","world"].map((region) => `<button class="subject-choice ${state.historyRegion === region ? "selected" : ""}" data-action="history-region" data-region="${region}" aria-pressed="${state.historyRegion === region}">${region === "kazakhstan" ? "Қазақстан тарихы" : "Дүниежүзі тарихы"}</button>`).join("")}</div>
@@ -477,13 +534,15 @@ function historyLibraryView() {
     <div class="history-learning-grid">${flashCard}${test}</div>
     <div class="section-row"><div><div class="eyebrow">ТАРИХИ ОҚИҒАЛАР</div><h2>${state.historyRegion === "kazakhstan" ? "Қазақстан" : "Дүниежүзі"} · күндер мен деректер</h2></div></div>
     <div class="history-event-list">${cards || '<p class="muted">Оқиға табылмады.</p>'}</div>
+    ${filtered.length > state.historyVisibleCount ? '<button class="button button-quiet button-small" data-action="history-more">Тағы оқиға көрсету</button>' : ""}
   </section>`;
 }
 
 function readerView() {
   const book = materials.find((item)=>item.id === state.readerId);
   if (!book) { state.readerId = null; return libraryView(); }
-  return `<button class="button button-quiet button-small" data-action="close-reader">Кітапханаға қайту</button><div class="section-row"><div><div class="eyebrow">${book.tag} · ${book.subject}</div><h2>${book.title}</h2></div></div><article class="card reader-card"><h2>${book.title}</h2><p>${book.intro}</p>${book.sections.map((paragraph)=>`<p>${paragraph}</p>`).join("")}<div class="reader-callout"><strong>${book.check}</strong></div><button class="button button-primary" data-action="mark-read" data-id="${book.id}">${store.readMaterials.includes(book.id) ? "Қайталағаның белгіленді" : "Қайталадым деп белгілеу"}</button></article>`;
+  const source = book.source ? `<p><a class="source-link" href="${escapeHtml(book.source[1])}" target="_blank" rel="noopener noreferrer">${escapeHtml(book.source[0])}</a></p>` : "";
+  return `<button class="button button-quiet button-small" data-action="close-reader">Кітапханаға қайту</button><div class="section-row"><div><div class="eyebrow">${book.tag} · ${book.subject}</div><h2>${book.title}</h2></div></div><article class="card reader-card"><h2>${book.title}</h2><p>${book.intro}</p>${book.sections.map((paragraph)=>`<p>${paragraph}</p>`).join("")}<div class="reader-callout"><strong>${book.check}</strong></div>${source}<button class="button button-primary" data-action="mark-read" data-id="${book.id}">${store.readMaterials.includes(book.id) ? "Қайталағаның белгіленді" : "Қайталадым деп белгілеу"}</button></article>`;
 }
 
 function tablesView() {
@@ -937,24 +996,29 @@ document.addEventListener("click", (event) => {
   if (action === "clear-progress") { if (window.confirm("Осы құрылғыдағы тест нәтижелері, жоспар және жауаптар өшірілсін бе? Экспорт жасамаған болсаң, оларды кейін қайтару мүмкін емес.")) void clearProgress(); return; }
   if (action === "library-tab") { state.libraryTab = button.dataset.tab; state.readerId = null; if (state.libraryTab === "history") loadHistory(); render(); return; }
   if (action === "history-retry") { loadHistory(); render(); return; }
-  if (action === "history-region") { state.historyRegion = button.dataset.region; state.historyIndex = 0; state.historyTestIndex = 0; state.historyTestScore = 0; state.historyTestAnswered = false; state.historyFlashRevealed = false; render(); return; }
-  if (action === "history-flash-reveal") { state.historyFlashRevealed = true; render(); return; }
+  if (action === "history-region") { state.historyRegion = button.dataset.region; resetHistorySelection(); render(); return; }
+  if (action === "history-flash-reveal") { state.historyFlashRevealed = true; render(); document.querySelector('[data-action="history-flash-next"]')?.focus({ preventScroll: true }); return; }
   if (action === "history-flash-next") { state.historyIndex += 1; state.historyFlashRevealed = false; render(); return; }
+  if (action === "history-more") {
+    state.historyVisibleCount += historyPageSize;
+    render();
+    const nextCard = document.querySelectorAll(".history-event-card")[state.historyVisibleCount - historyPageSize];
+    nextCard?.setAttribute("tabindex", "-1");
+    nextCard?.focus();
+    return;
+  }
   if (action === "history-test-answer") {
-    const regionEvents = historyEvents.filter((event) => event.region === state.historyRegion);
-    const query = state.historyQuery.trim().toLowerCase();
-    const filtered = regionEvents.filter((event) => (state.historyCentury === "all" || event.century === Number(state.historyCentury))
-      && (!query || `${event.title} ${event.explanation} ${event.year}`.toLowerCase().includes(query)));
-    const testEvents = filtered.slice(0, 10);
-    const event = testEvents[state.historyTestIndex % Math.max(1, testEvents.length)];
+    const event = filterHistoryEvents(historyEvents || []).slice(0, historyQuizSize)[state.historyTestIndex];
     if (event && !state.historyTestAnswered) {
-      if (Number(button.dataset.year) === event.year) state.historyTestScore += 1;
+      if (historyAnswerOptions.get(event.id)?.[Number(button.dataset.index)] === historyDate(event)) state.historyTestScore += 1;
       state.historyTestAnswered = true;
       render();
+      document.querySelector('[data-action="history-test-next"]')?.focus({ preventScroll: true });
     }
     return;
   }
   if (action === "history-test-next") { state.historyTestIndex += 1; state.historyTestAnswered = false; render(); return; }
+  if (action === "history-test-reset") { resetHistoryQuiz(); render(); return; }
   if (action === "topic-flash-reveal") { state.topicFlashRevealed = true; render(); return; }
   if (action === "topic-flash-next") { state.topicFlashIndex = (state.topicFlashIndex + 1) % topicFlashcards.length; state.topicFlashRevealed = false; render(); return; }
   if (action === "read-material") { state.readerId = button.dataset.id; render(); window.scrollTo({top:0,behavior:"smooth"}); return; }
@@ -1071,10 +1135,7 @@ document.addEventListener("submit", async (event) => {
 document.addEventListener("input", (event) => {
   if (event.target.matches('[data-action="history-search"]')) {
     state.historyQuery = event.target.value;
-    state.historyIndex = 0;
-    state.historyTestIndex = 0;
-    state.historyTestScore = 0;
-    state.historyTestAnswered = false;
+    resetHistorySelection();
     render();
     requestAnimationFrame(() => {
       const search = document.querySelector('[data-action="history-search"]');
@@ -1086,10 +1147,7 @@ document.addEventListener("input", (event) => {
 document.addEventListener("change", async (event) => {
   if (event.target.matches('[data-action="history-century"]')) {
     state.historyCentury = event.target.value;
-    state.historyIndex = 0;
-    state.historyTestIndex = 0;
-    state.historyTestScore = 0;
-    state.historyTestAnswered = false;
+    resetHistorySelection();
     render();
     return;
   }

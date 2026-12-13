@@ -67,7 +67,7 @@ for (const subject of manifest.subjects) {
 await writeFile(manifestPath, JSON.stringify(manifest));
 const workerPath = path.join(output, "sw.js");
 const worker = await readFile(workerPath, "utf8");
-for (const asset of ["app.js", "core.js", "progress-store.js", "index.html", "sw.js"]) {
+for (const asset of ["app.js", "library-content.js", "data/history-events.json", "core.js", "progress-store.js", "index.html", "sw.js"]) {
   revision.update(await readFile(path.join(output, asset)));
 }
 const cacheVersion = revision.update(`${privatePreview}:${sourcePreview}`).digest("hex").slice(0, 12);
