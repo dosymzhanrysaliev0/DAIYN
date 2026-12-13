@@ -1,5 +1,17 @@
 # DAIYN жалғастыру нүктесі
 
+## 2026-12-13 · DAIYN Dev Kit
+
+- **Деңгейі** — кросс-деңгейлі әзірлеу құралдары; сайт пен сұрақ мазмұны өзгертілмеді.
+- **Негізгі тармақ және бастапқы HEAD** — `p0/subject-practice`, `c4e0f40`; алдыңғы checkpoint-тің расталған негізі `0e9be87`.
+- **Бастапқыда бар, осы тапсырмадан тыс өзгерістер** — `docs/DEPLOYMENT.md`, `docs/QUESTION_QUALITY.md`, `site/index.html`, `site/privacy.html`, `site/styles.css`, `site/sw.js`; сақталды және осы commit-ке кірмейді.
+- **Қосылды** — қысқа Copilot нұсқауы, VS Code reusable prompts, жоба картасы, Dev Kit/worktree құжаты; status/changed/full/checkpoint/Private Preview командалары; coverage summary нұсқа жарамдылығын `site/core.js` арқылы AI-сіз есептейді.
+- **Нақты күй** — 16 пән, 3420 сұрақ, 50 draft, 3370 source-verified, 0 approved; 160 жергілікті Preview нұсқасы, 0 public approved нұсқа. Мәртебе қолдан өзгертілмеді.
+- **Тексеру** — `npm run check:quick`, `npm run check:changed`, `npm run check:full`, `npm run coverage`, `npm run status`, `npm run checkpoint` өтті. Толық регрессия: 42 unit test, lint (60 JS модулі/3 HTML), typecheck, validate, 3 build шекарасы, `check:build -- --previews`, Chromium-да 16 пән/160 нұсқа/12 комбо/120 сұрақтық offline resume.
+- **Preview** — `npm run preview:all` `127.0.0.1` адресінде HTTP 200 және `X-Robots-Tag: noindex, nofollow` қайтарды; тексеріс сервері тоқтатылды.
+- **Қалғаны** — Master Plan LEVEL 12.1, хост/домен мен rollback репетициясы және сыртқы рұқсаттар. Жариялау, push, merge жасалмайды.
+- **Келесі әрекет** — осы Dev Kit файлдарын ғана жеке жергілікті commit ету; кейін LEVEL 12.1 кезегін жалғастыру.
+
 ## 2026-12-13 · LEVEL 12
 
 - **Соңғы тексерілген коммит** — `0e9be87`, жергілікті `p0/subject-practice`.

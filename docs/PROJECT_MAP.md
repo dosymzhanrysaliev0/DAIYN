@@ -1,0 +1,24 @@
+# DAIYN project map
+
+Use this map with [CHECKPOINT.md](CHECKPOINT.md), [MASTER_PLAN.md](MASTER_PLAN.md), and [TASK_QUEUE.md](TASK_QUEUE.md). Open only the relevant paths and their tests; this is not a substitute for reading task-specific code.
+
+| Area | Main files | Dependencies / boundary | Tests and checks |
+| --- | --- | --- | --- |
+| Student app and navigation | `site/index.html`, `site/app.js`, `site/styles.css` | Static browser app; `app.js` uses `site/core.js`, `site/progress-store.js`, and `site/library-content.js` | `test/core.test.js`, `test/browser.mjs`, `npm run lint`, `npm run build` |
+| Question banks and exam rules | `site/data/manifest.json`, `site/data/exam-config.json`, `site/data/questions/*.json`, `site/core.js`, `schemas/question.schema.json` | One JSON bank per subject; `core.js` selects, scores, checks 20-question variants, and builds approved-only full exams | `test/core.test.js`, `scripts/validate.mjs`, `npm run validate`, `npm run check:build` |
+| Local progress and import/export | `site/progress-store.js`, `site/app.js` | IndexedDB on-device, bounded and validated import, localStorage fallback; no server sync | `test/core.test.js`, `test/browser.mjs` |
+| Library and history | `site/library-content.js`, `site/data/history-events.json`, `site/app.js` | Static content and locally executed practice; not completed-test history | `test/core.test.js`, browser tests |
+| Theme and offline behavior | `site/theme.js`, `site/sw.js`, `site/styles.css` | Theme preference is local; service worker caches same-origin static resources | `test/core.test.js`, `test/browser.mjs`, `npm run check:build` |
+| Static builds and local preview | `scripts/build.mjs`, `scripts/seo-pages.mjs`, `scripts/serve.mjs`, `scripts/check-build.mjs` | Node built-ins only; `site/` is the production input; admin and local data stay outside `dist/` | `npm run build`, `npm run build:dev`, `npm run build:private-preview`, `npm run check:build -- --previews`, `test/browser.mjs` |
+| Question validation and coverage | `scripts/validate.mjs`, `scripts/coverage-report.mjs`, `docs/SUBJECT_COVERAGE.md` | Counts/statuses come from manifest, specification and subject banks; report generation is deterministic and does not use AI | `test/core.test.js`, `test/dev-kit.test.mjs`, `npm run validate`, `npm run coverage` |
+| Local question admin | `admin/`, `scripts/admin.mjs`, `scripts/build-admin.mjs` | Local editing only; not copied into the public site build | `test/admin-browser.mjs`, `npm run build:admin`, `npm run check:build` |
+| Developer workflow | `AGENTS.md`, `.github/copilot-instructions.md`, `.github/prompts/`, `scripts/status.mjs`, `scripts/check-changed.mjs`, `scripts/checkpoint.mjs` | Reusable prompts and local Node/npm tooling; no service/API or added package | `test/dev-kit.test.mjs`, `npm run check:quick`, `npm run check:changed`, `npm run check:full` |
+
+## Entrypoints
+
+- Public build: `npm run build`; release checks: `npm run check:full`.
+- Source/local build: `npm run dev`; closed loopback Private Preview: `npm run preview:all`.
+- Admin: `npm run preview:admin`.
+- Bank status: `npm run status`; refresh the generated coverage document separately with `npm run coverage`.
+
+The browser regression needs a local Chromium/Chrome. Other checks use Node.js and built-in modules; there are no runtime or development package dependencies.
