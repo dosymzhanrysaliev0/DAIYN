@@ -651,18 +651,34 @@ try {
   await click('[data-view="tests"]');
   await click(mode);
   await evaluate(`(() => {
+    const subject = document.querySelector('#personal-practice-form [name="subject"]');
+    subject.value = "math-literacy";
+    subject.dispatchEvent(new Event("change", { bubbles: true }));
     const form = document.querySelector('#personal-practice-form');
+    form.elements.topic.value = "percent-discounts";
     form.elements.difficulty.value = "easy";
     form.querySelector('button[value="personal-practice"]').click();
   })()`);
   await waitForElement(prompt);
   const focusAttempt = await waitForSavedProgress((saved) => saved?.activeTest?.mode === "personal-practice" && saved.activeTest, "filtered practice saved");
-  assert.ok(focusAttempt.questions.every((item) => item.difficulty === "easy"));
+  assert.ok(focusAttempt.questions.every((item) => item.difficulty === "easy" && item.topicId === "percent-discounts"));
   await click('[data-view="progress"]');
   await click(selector("review-all"));
   assert.match(await value("#toast"), /ашық тестті/);
   await click('[data-view="home"]');
   await click(selector("resume-test"));
+  await click(selector("finish-now"));
+  await click(selector("confirm-finish"));
+  await waitForElement(".result-hero");
+  await click('[data-view="progress"]');
+  const weak = await evaluate(`(() => {
+    const button = document.querySelector('[data-action="start-weak-topic"]');
+    return { subject: button.dataset.subject, topic: button.dataset.topic };
+  })()`);
+  await click(selector("start-weak-topic"));
+  await waitForElement(prompt);
+  const weakAttempt = await waitForSavedProgress((saved) => saved?.activeTest?.mode === "personal-practice" && saved.activeTest, "weak-topic practice saved");
+  assert.ok(weakAttempt.questions.every((item) => item.subjectId === weak.subject && item.topicId === weak.topic));
   await click(selector("finish-now"));
   await click(selector("confirm-finish"));
   await waitForElement(".result-hero");
@@ -715,6 +731,9 @@ try {
   assert.equal(publicManifest.privatePreview, false);
   assert.equal(publicManifest.buildMode, "public");
   assert.equal(await count(selector("practice-variant") + ":enabled"), publicManifest.subjects[0].practice.approved.length);
+  if (publicManifest.subjects[0].approvedQuestionCount === 0) {
+    assert.equal(await count("#personal-practice-form button:enabled"), 0);
+  }
   for (const subject of publicManifest.subjects) {
     const status = await evaluate(`fetch(${JSON.stringify(`./data/${subject.file}`)}).then((response) => response.status)`);
     assert.equal(status, subject.approvedQuestionCount ? 200 : 404, `${subject.id} public JSON route`);

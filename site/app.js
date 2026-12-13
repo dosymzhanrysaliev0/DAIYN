@@ -188,6 +188,7 @@ function fullExamReadiness(profileSubjectIds) {
 function personalPracticeForm() {
   const subject = subjectById.get(state.personalSubject) || subjectById.get(state.singleSubject) || subjects[0];
   if (!subject) return "";
+  const ready = localDevelopment ? subject.availableQuestionCount > 0 : subject.approvedQuestionCount > 0;
   const options = subjects.map((item) => `<option value="${escapeHtml(item.id)}" ${subject.id === item.id ? "selected" : ""}>${escapeHtml(item.name)}</option>`).join("");
   const topics = subject.topics.filter((topic) => topic.questionCount > 0).map((topic) => `<option value="${escapeHtml(topic.id)}">${escapeHtml(topic.title)}</option>`).join("");
   return `<section class="card card-pad personal-practice">
@@ -196,9 +197,10 @@ function personalPracticeForm() {
       <label class="field-label">Пән<select name="subject" data-action="personal-subject">${options}</select></label>
       <label class="field-label">Тақырып<select name="topic"><option value="">Барлық тақырып</option>${topics}</select></label>
       <label class="field-label">Күрделілік<select name="difficulty"><option value="">Кез келген деңгей</option><option value="easy">Жеңіл</option><option value="medium">Орташа</option><option value="hard">Күрделі</option></select></label>
-      <div class="history-card-actions"><button class="button button-primary" type="submit" value="personal-practice" ${state.loadingTest ? "disabled" : ""}>Жаттығуды бастау</button>
-        <button class="button button-quiet" type="submit" value="diagnostic" ${state.loadingTest ? "disabled" : ""}>Пәндік диагностика · 12 сұрақ</button></div>
+      <div class="history-card-actions"><button class="button button-primary" type="submit" value="personal-practice" ${state.loadingTest || !ready ? "disabled" : ""}>Жаттығуды бастау</button>
+        <button class="button button-quiet" type="submit" value="diagnostic" ${state.loadingTest || !ready ? "disabled" : ""}>Пәндік диагностика · 12 сұрақ</button></div>
     </form>
+    ${ready ? "" : '<p class="source-note">Бұл пәнге жарамды сұрақтар әзірге жоқ.</p>'}
   </section>`;
 }
 
@@ -302,6 +304,10 @@ async function startPersonalTest(mode, subjectId, topicId = "", difficulty = "")
   if (!canStartTest()) return;
   const subject = subjectById.get(subjectId);
   if (!subject) return;
+  if (!localDevelopment && !subject.approvedQuestionCount) {
+    notify("Бұл пәнге сарапшы мақұлдаған сұрақтар әзірге жоқ.");
+    return;
+  }
   const diagnostic = mode === "diagnostic";
   state.loadingTest = true;
   try {
