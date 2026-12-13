@@ -11,14 +11,14 @@
       "name": "Математикалық сауаттылық",
       "icon": "%",
       "mandatory": true,
-      "questionCount": 104,
+      "questionCount": 225,
       "approvedQuestionCount": 0,
       "file": "./questions/math-literacy.json",
       "topics": [
         {
           "id": "percent-discounts",
           "title": "Пайыз және жеңілдік",
-          "questionCount": 19
+          "questionCount": 20
         },
         {
           "id": "speed-distance",
@@ -54,6 +54,126 @@
           "id": "unit-rates",
           "title": "Қатынас және бірлік баға",
           "questionCount": 3
+        },
+        {
+          "id": "variant-six-section-1",
+          "title": "Сандық талқылау",
+          "questionCount": 5
+        },
+        {
+          "id": "variant-six-section-2",
+          "title": "Анықсыздық",
+          "questionCount": 6
+        },
+        {
+          "id": "variant-six-section-3",
+          "title": "Өзгерістер мен тәуелділіктер",
+          "questionCount": 5
+        },
+        {
+          "id": "variant-six-section-4",
+          "title": "Кеңістік пен форма",
+          "questionCount": 4
+        },
+        {
+          "id": "variant-seven-section-1",
+          "title": "Сандық талқылау",
+          "questionCount": 5
+        },
+        {
+          "id": "variant-seven-section-2",
+          "title": "Анықсыздық",
+          "questionCount": 6
+        },
+        {
+          "id": "variant-seven-section-3",
+          "title": "Өзгерістер мен тәуелділіктер",
+          "questionCount": 4
+        },
+        {
+          "id": "variant-seven-section-4",
+          "title": "Кеңістік пен форма",
+          "questionCount": 5
+        },
+        {
+          "id": "variant-eight-section-1",
+          "title": "Сандық талқылау",
+          "questionCount": 5
+        },
+        {
+          "id": "variant-eight-section-2",
+          "title": "Анықсыздық",
+          "questionCount": 5
+        },
+        {
+          "id": "variant-eight-section-3",
+          "title": "Өзгерістер мен тәуелділіктер",
+          "questionCount": 5
+        },
+        {
+          "id": "variant-eight-section-4",
+          "title": "Кеңістік пен форма",
+          "questionCount": 5
+        },
+        {
+          "id": "variant-nine-section-1",
+          "title": "Сандық талқылау",
+          "questionCount": 6
+        },
+        {
+          "id": "variant-nine-section-2",
+          "title": "Анықсыздық",
+          "questionCount": 5
+        },
+        {
+          "id": "variant-nine-section-3",
+          "title": "Өзгерістер мен тәуелділіктер",
+          "questionCount": 4
+        },
+        {
+          "id": "variant-nine-section-4",
+          "title": "Кеңістік пен форма",
+          "questionCount": 5
+        },
+        {
+          "id": "v10-numerical-reasoning",
+          "title": "Сандық талқылау",
+          "questionCount": 5
+        },
+        {
+          "id": "v10-uncertainty",
+          "title": "Анықсыздық",
+          "questionCount": 6
+        },
+        {
+          "id": "v10-dependencies",
+          "title": "Өзгерістер мен тәуелділіктер",
+          "questionCount": 5
+        },
+        {
+          "id": "v10-space-and-shape",
+          "title": "Кеңістік пен форма",
+          "questionCount": 4
+        },
+        {
+          "id": "v11-numeric-reasoning",
+          "title": "Сандық талқылау",
+          "questionCount": 5
+        },
+        {
+          "id": "v11-uncertainty",
+          "title": "Анықсыздық",
+          "questionCount": 5
+        },
+        {
+          "id": "v11-dependencies",
+          "title": "Өзгерістер мен тәуелділіктер",
+          "questionCount": 5
+        },
+        {
+          "id": "v11-space-and-shape",
+          "title": "Кеңістік пен форма",
+          "questionCount": 5
         }
       ],
       "approvedBreakdown": {
@@ -75,22 +195,22 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 104,
-      "sourceVerifiedQuestionCount": 100
+      "availableQuestionCount": 225,
+      "sourceVerifiedQuestionCount": 221
     },
     {
       "id": "reading-literacy",
       "name": "Оқу сауаттылығы",
       "icon": "¶",
       "mandatory": true,
-      "questionCount": 3,
+      "questionCount": 224,
       "approvedQuestionCount": 0,
       "file": "./questions/reading-literacy.json",
       "topics": [
         {
           "id": "finding-information",
           "title": "Мәтіннен ақпарат табу",
-          "questionCount": 1
+          "questionCount": 2
         },
         {
           "id": "reading-details",
@@ -101,6 +221,266 @@
           "id": "main-idea",
           "title": "Негізгі ойды анықтау",
           "questionCount": 1
+        },
+        {
+          "id": "text-book-exchange",
+          "title": "Кітап алмасу",
+          "questionCount": 5
+        },
+        {
+          "id": "text-garden",
+          "title": "Мектеп бағы",
+          "questionCount": 5
+        },
+        {
+          "id": "text-market",
+          "title": "Аула базары",
+          "questionCount": 5
+        },
+        {
+          "id": "text-recordings",
+          "title": "Ауыл дауысы",
+          "questionCount": 5
+        },
+        {
+          "id": "text-tool-library",
+          "title": "Құралдар кітапханасы",
+          "questionCount": 5
+        },
+        {
+          "id": "text-museum-labels",
+          "title": "Мұражайдағы жазулар",
+          "questionCount": 5
+        },
+        {
+          "id": "text-shade-study",
+          "title": "Мектеп ауласындағы көлеңке",
+          "questionCount": 5
+        },
+        {
+          "id": "text-bus-stops",
+          "title": "Аялдамадағы кесте",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-seed",
+          "title": "Мектеп бағындағы тәжірибе",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-repair",
+          "title": "Жөндеу шеберханасы",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-pond",
+          "title": "Тоған жанындағы соқпақ",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-voices",
+          "title": "Ауызша естеліктер",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-clock",
+          "title": "Мұнара сағаты",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-bins",
+          "title": "Ауладағы сұрыптау",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-ice",
+          "title": "Мұздағы белгі",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-music",
+          "title": "Домбырадағы үш әуен",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-ticket",
+          "title": "Ұмыт қалған билет",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-net",
+          "title": "Жағадағы жіп",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-ink",
+          "title": "Көк сия",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-square",
+          "title": "Алаңдағы сағаттар",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v6-bees",
+          "title": "Ұяға апарар жол",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v6-press",
+          "title": "Таңбасы қалған қалып",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v6-lift",
+          "title": "Жөндеу кезіндегі тәртіп",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v6-sand",
+          "title": "Өзеннен алынған екі үлгі",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v7-wind-flags",
+          "title": "Желбағар сынағы",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v7-ceramic-tags",
+          "title": "Саз таңбалары",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v7-quiet-square",
+          "title": "Алаңдағы ортақ уақыт",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v7-school-paper",
+          "title": "Газеттегі түзету",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v8-evening-detour",
+          "title": "Кешкі жөндеу",
+          "questionCount": 2
+        },
+        {
+          "id": "text-v8-old-ferry-map",
+          "title": "Ескі өткелдің атауы",
+          "questionCount": 3
+        },
+        {
+          "id": "text-v8-window-light",
+          "title": "Терезедегі шам",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v8-bird-count",
+          "title": "Құстарды таңғы санау",
+          "questionCount": 2
+        },
+        {
+          "id": "text-v8-sewing-room",
+          "title": "Тігін бөлмесіндегі кезек",
+          "questionCount": 3
+        },
+        {
+          "id": "text-v8-leaf-trail",
+          "title": "Жапырақтағы ирек із",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v9-locker-notice",
+          "title": "Кешкі сақтау жәшігі",
+          "questionCount": 2
+        },
+        {
+          "id": "text-v9-backstage-rope",
+          "title": "Сахна артындағы арқан",
+          "questionCount": 3
+        },
+        {
+          "id": "text-v9-paper-bridge",
+          "title": "Қағаз көпірдің сынағы",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v9-snow-board",
+          "title": "Ауладағы қар өлшеуіші",
+          "questionCount": 2
+        },
+        {
+          "id": "text-v9-room-markers",
+          "title": "Үйірме бөлмелерінің белгілері",
+          "questionCount": 3
+        },
+        {
+          "id": "text-v9-wooden-whistle",
+          "title": "Ағаш ысқырықтың үні",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v10-seed-sleeves",
+          "title": "Тұқым салынған қалта",
+          "questionCount": 2
+        },
+        {
+          "id": "text-v10-bench-booking",
+          "title": "Ауладағы үстел",
+          "questionCount": 2
+        },
+        {
+          "id": "text-v10-paper-fold",
+          "title": "Қағаз көпір",
+          "questionCount": 3
+        },
+        {
+          "id": "text-v10-courier-door",
+          "title": "Кітап жеткізетін есік",
+          "questionCount": 3
+        },
+        {
+          "id": "text-v10-park-inventory",
+          "title": "Көлеңкедегі орындықтар",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v10-postcard-storage",
+          "title": "Теріс басылған ашықхат",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v11-observatory-evening",
+          "title": "Обсерваториядағы ашық кеш",
+          "questionCount": 2
+        },
+        {
+          "id": "text-v11-bike-pilot",
+          "title": "Қалалық велосипед сынағы",
+          "questionCount": 2
+        },
+        {
+          "id": "text-v11-warming-room",
+          "title": "Қоғамдық жылыну орны",
+          "questionCount": 3
+        },
+        {
+          "id": "text-v11-mural-record",
+          "title": "Қабырға суретінің екі датасы",
+          "questionCount": 3
+        },
+        {
+          "id": "text-v11-energy-dashboard",
+          "title": "Энергия панеліндегі тәуліктік есеп",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v11-neighborhood-observation",
+          "title": "Аудандық ашық дерек байқауы",
+          "questionCount": 5
         }
       ],
       "approvedBreakdown": {
@@ -121,14 +501,15 @@
           "multiple-select": {},
           "matching": {}
         }
-      }
+      },
+      "availableQuestionCount": 224
     },
     {
       "id": "kazakhstan-history",
       "name": "Қазақстан тарихы",
       "icon": "⌁",
       "mandatory": true,
-      "questionCount": 4,
+      "questionCount": 205,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakhstan-history.json",
       "topics": [
@@ -151,6 +532,111 @@
           "id": "historical-law",
           "title": "Тарихи заңдар",
           "questionCount": 1
+        },
+        {
+          "id": "period-2",
+          "title": "Орта ғасыр кезеңі",
+          "questionCount": 7
+        },
+        {
+          "id": "period-3",
+          "title": "Жаңа заман",
+          "questionCount": 3
+        },
+        {
+          "id": "period-4",
+          "title": "Қазақстан ХХ ғасырдың бірінші жартысында",
+          "questionCount": 5
+        },
+        {
+          "id": "period-5",
+          "title": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан",
+          "questionCount": 6
+        },
+        {
+          "id": "variant-two-section-1",
+          "title": "Ежелгі кезең",
+          "questionCount": 6
+        },
+        {
+          "id": "variant-two-section-2",
+          "title": "Орта ғасыр кезеңі",
+          "questionCount": 14
+        },
+        {
+          "id": "variant-three-section-3",
+          "title": "Жаңа заман",
+          "questionCount": 11
+        },
+        {
+          "id": "variant-three-section-4",
+          "title": "Қазақстан ХХ ғасырдың бірінші жартысында",
+          "questionCount": 4
+        },
+        {
+          "id": "variant-three-section-5",
+          "title": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан",
+          "questionCount": 5
+        },
+        {
+          "id": "variant-four-section-1",
+          "title": "Ежелгі кезең",
+          "questionCount": 9
+        },
+        {
+          "id": "variant-four-section-2",
+          "title": "Орта ғасыр кезеңі",
+          "questionCount": 11
+        },
+        {
+          "id": "variant-five-section-5",
+          "title": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан",
+          "questionCount": 14
+        },
+        {
+          "id": "variant-five-section-3",
+          "title": "Жаңа заман",
+          "questionCount": 6
+        },
+        {
+          "id": "variant-six-section-5",
+          "title": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-seven-section-2",
+          "title": "Ортағасырлық қалалар мен сәулет",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-eight-ancient-findings",
+          "title": "Ежелгі Қазақстанның археологиялық олжалары",
+          "questionCount": 10
+        },
+        {
+          "id": "text-v8-begazy-tombs",
+          "title": "Беғазының тас кесенелері",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v8-berel-eleven",
+          "title": "Берелдегі №11 оба",
+          "questionCount": 5
+        },
+        {
+          "id": "variant-nine-education",
+          "title": "Қазақстандағы ағарту, ғылым және баспа ісі",
+          "questionCount": 20
+        },
+        {
+          "id": "v10-turksib-industry",
+          "title": "Түрксіб және индустрияландыру",
+          "questionCount": 10
+        },
+        {
+          "id": "v10-collectivization-records",
+          "title": "Ұжымдастыру және ашаршылық жөніндегі құжаттар",
+          "questionCount": 10
         }
       ],
       "approvedBreakdown": {
@@ -171,21 +657,22 @@
           "multiple-select": {},
           "matching": {}
         }
-      }
+      },
+      "availableQuestionCount": 205
     },
     {
       "id": "mathematics",
       "name": "Математика",
       "icon": "∑",
       "mandatory": false,
-      "questionCount": 3,
+      "questionCount": 239,
       "approvedQuestionCount": 0,
       "file": "./questions/mathematics.json",
       "topics": [
         {
           "id": "quadratic-equations",
           "title": "Квадрат теңдеулер",
-          "questionCount": 1
+          "questionCount": 2
         },
         {
           "id": "geometry-area",
@@ -196,6 +683,151 @@
           "id": "functions",
           "title": "Функциялар",
           "questionCount": 1
+        },
+        {
+          "id": "p0-section-1",
+          "title": "Сандар",
+          "questionCount": 3
+        },
+        {
+          "id": "p0-section-2",
+          "title": "Теңдеулер",
+          "questionCount": 5
+        },
+        {
+          "id": "p0-section-4",
+          "title": "Теңсіздіктер",
+          "questionCount": 1
+        },
+        {
+          "id": "p0-section-7",
+          "title": "Математикалық модельдеу мен талдау",
+          "questionCount": 6
+        },
+        {
+          "id": "p0-section-6",
+          "title": "Тізбектер",
+          "questionCount": 3
+        },
+        {
+          "id": "p0-section-8",
+          "title": "Планиметрия",
+          "questionCount": 2
+        },
+        {
+          "id": "variant-two-section-8",
+          "title": "Планиметрия",
+          "questionCount": 6
+        },
+        {
+          "id": "variant-two-section-9",
+          "title": "Стереометрия",
+          "questionCount": 4
+        },
+        {
+          "id": "variant-two-section-7",
+          "title": "Математикалық модельдеу мен талдау",
+          "questionCount": 7
+        },
+        {
+          "id": "variant-two-section-3",
+          "title": "Теңдеулер жүйесі",
+          "questionCount": 2
+        },
+        {
+          "id": "variant-two-section-5",
+          "title": "Теңсіздіктер жүйесі",
+          "questionCount": 1
+        },
+        {
+          "id": "variant-three-section-1",
+          "title": "Сандар",
+          "questionCount": 4
+        },
+        {
+          "id": "variant-three-section-2",
+          "title": "Теңдеулер",
+          "questionCount": 4
+        },
+        {
+          "id": "variant-three-section-7",
+          "title": "Математикалық модельдеу мен талдау",
+          "questionCount": 9
+        },
+        {
+          "id": "variant-three-section-4",
+          "title": "Теңсіздіктер",
+          "questionCount": 3
+        },
+        {
+          "id": "variant-four-section-1",
+          "title": "Сандар",
+          "questionCount": 10
+        },
+        {
+          "id": "variant-four-section-7",
+          "title": "Математикалық модельдеу мен талдау",
+          "questionCount": 8
+        },
+        {
+          "id": "variant-four-section-4",
+          "title": "Теңсіздіктер",
+          "questionCount": 2
+        },
+        {
+          "id": "variant-five-section-7",
+          "title": "Математикалық модельдеу мен талдау",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-six-section-7",
+          "title": "Математикалық модельдеу мен талдау",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-seven-section-10",
+          "title": "Кеңістіктегі векторлар мен түрлендірулер",
+          "questionCount": 17
+        },
+        {
+          "id": "variant-seven-section-9",
+          "title": "Стереометрия",
+          "questionCount": 3
+        },
+        {
+          "id": "variant-eight-section-4",
+          "title": "Теңсіздіктер",
+          "questionCount": 15
+        },
+        {
+          "id": "variant-eight-section-5",
+          "title": "Теңсіздіктер жүйесі",
+          "questionCount": 5
+        },
+        {
+          "id": "variant-nine-section-8",
+          "title": "Шеңбер геометриясы",
+          "questionCount": 20
+        },
+        {
+          "id": "v10-arithmetic-and-recursion",
+          "title": "Арифметикалық және рекурсиялық тізбектер",
+          "questionCount": 12
+        },
+        {
+          "id": "v10-geometric-series",
+          "title": "Геометриялық прогрессия және қосынды",
+          "questionCount": 8
+        },
+        {
+          "id": "full-preview-mathematics-formats",
+          "title": "Функцияларды талдау және уақыт бойынша өзгеріс",
+          "questionCount": 15
+        },
+        {
+          "id": "v11-oblique-triangles",
+          "title": "Сүйір және доғал бұрышты үшбұрыштар",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -216,21 +848,22 @@
           "multiple-select": {},
           "matching": {}
         }
-      }
+      },
+      "availableQuestionCount": 239
     },
     {
       "id": "physics",
       "name": "Физика",
       "icon": "ƒ",
       "mandatory": false,
-      "questionCount": 3,
+      "questionCount": 239,
       "approvedQuestionCount": 0,
       "file": "./questions/physics.json",
       "topics": [
         {
           "id": "dynamics",
           "title": "Динамика",
-          "questionCount": 1
+          "questionCount": 2
         },
         {
           "id": "ohms-law",
@@ -241,6 +874,96 @@
           "id": "optics",
           "title": "Оптика",
           "questionCount": 1
+        },
+        {
+          "id": "new-section-1",
+          "title": "Механика",
+          "questionCount": 14
+        },
+        {
+          "id": "new-section-3",
+          "title": "Электр және магнетизм",
+          "questionCount": 6
+        },
+        {
+          "id": "variant-two-section-2",
+          "title": "Жылу физикасы",
+          "questionCount": 11
+        },
+        {
+          "id": "variant-two-section-6",
+          "title": "Оптика",
+          "questionCount": 9
+        },
+        {
+          "id": "variant-three-section-1",
+          "title": "Механика",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-four-section-1",
+          "title": "Механика",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-five-section-8",
+          "title": "Кванттық физика",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-six-section-3",
+          "title": "Электр және магнетизм",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-seven-section-2",
+          "title": "Жылу физикасы",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-eight-geometric-optics",
+          "title": "Геометриялық оптика",
+          "questionCount": 9
+        },
+        {
+          "id": "variant-eight-wave-optics",
+          "title": "Толқындық оптика",
+          "questionCount": 11
+        },
+        {
+          "id": "variant-nine-fluid-mechanics",
+          "title": "Сұйықтар мен газдардың механикасы",
+          "questionCount": 20
+        },
+        {
+          "id": "v10-mechanical-oscillations",
+          "title": "Механикалық тербелістер",
+          "questionCount": 11
+        },
+        {
+          "id": "v10-wave-motion",
+          "title": "Толқындық қозғалыс және дыбыс",
+          "questionCount": 9
+        },
+        {
+          "id": "full-preview-physics-formats",
+          "title": "Жарықтың таралуы және оптикалық кескіндер",
+          "questionCount": 15
+        },
+        {
+          "id": "v11-electromagnetic-induction",
+          "title": "Электромагниттік индукция",
+          "questionCount": 8
+        },
+        {
+          "id": "v11-transformers",
+          "title": "Трансформаторлар",
+          "questionCount": 6
+        },
+        {
+          "id": "v11-electromagnetic-waves",
+          "title": "Электромагниттік толқындар",
+          "questionCount": 6
         }
       ],
       "approvedBreakdown": {
@@ -261,21 +984,22 @@
           "multiple-select": {},
           "matching": {}
         }
-      }
+      },
+      "availableQuestionCount": 239
     },
     {
       "id": "informatics",
       "name": "Информатика",
       "icon": "01",
       "mandatory": false,
-      "questionCount": 3,
+      "questionCount": 219,
       "approvedQuestionCount": 0,
       "file": "./questions/informatics.json",
       "topics": [
         {
           "id": "number-systems",
           "title": "Санау жүйелері",
-          "questionCount": 1
+          "questionCount": 2
         },
         {
           "id": "algorithms",
@@ -286,6 +1010,76 @@
           "id": "spreadsheets",
           "title": "Электронды кесте",
           "questionCount": 1
+        },
+        {
+          "id": "new-section-3",
+          "title": "Компьютерлік ойлау",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-two-section-3",
+          "title": "Компьютерлік ойлау",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-three-section-2",
+          "title": "Ақпараттық процестер",
+          "questionCount": 7
+        },
+        {
+          "id": "variant-three-section-3",
+          "title": "Компьютерлік ойлау",
+          "questionCount": 13
+        },
+        {
+          "id": "variant-four-section-5",
+          "title": "Ақпараттық процестер мен жүйелер",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-five-section-3",
+          "title": "Компьютерлік ойлау",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-six-section-6",
+          "title": "Ақпараттық объектілерді құру және түрлендіру",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-seven-section-3",
+          "title": "Компьютерлік ойлау",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-eight-section-1",
+          "title": "Компьютерлік жүйелер",
+          "questionCount": 11
+        },
+        {
+          "id": "variant-eight-section-4",
+          "title": "Аппараттық және программалық қамтамасыз ету",
+          "questionCount": 9
+        },
+        {
+          "id": "variant-nine-computer-networks",
+          "title": "Компьютерлік желілер",
+          "questionCount": 20
+        },
+        {
+          "id": "v10-number-bases",
+          "title": "Санау жүйелеріндегі амалдар",
+          "questionCount": 11
+        },
+        {
+          "id": "v10-boolean-circuits",
+          "title": "Логикалық қақпалар мен ақиқат кестелері",
+          "questionCount": 9
+        },
+        {
+          "id": "full-preview-informatics-formats",
+          "title": "Python деректер құрылымдары мен алгоритмдері",
+          "questionCount": 15
         }
       ],
       "approvedBreakdown": {
@@ -306,14 +1100,15 @@
           "multiple-select": {},
           "matching": {}
         }
-      }
+      },
+      "availableQuestionCount": 219
     },
     {
       "id": "geography",
       "name": "География",
       "icon": "◎",
       "mandatory": false,
-      "questionCount": 3,
+      "questionCount": 239,
       "approvedQuestionCount": 0,
       "file": "./questions/geography.json",
       "topics": [
@@ -330,7 +1125,112 @@
         {
           "id": "map-scale",
           "title": "Карта масштабы",
-          "questionCount": 1
+          "questionCount": 2
+        },
+        {
+          "id": "curriculum-section-2",
+          "title": "Картография және геоинформатика",
+          "questionCount": 9
+        },
+        {
+          "id": "curriculum-section-3",
+          "title": "Физикалық география. Табиғатты пайдалану және геоэкология",
+          "questionCount": 9
+        },
+        {
+          "id": "curriculum-section-1",
+          "title": "Географиялық зерттеу әдістері",
+          "questionCount": 2
+        },
+        {
+          "id": "variant-two-section-3",
+          "title": "Физикалық география. Табиғатты пайдалану және геоэкология",
+          "questionCount": 9
+        },
+        {
+          "id": "variant-two-section-4",
+          "title": "Әлеуметтік география",
+          "questionCount": 11
+        },
+        {
+          "id": "variant-three-section-2",
+          "title": "Картография және геоинформатика",
+          "questionCount": 8
+        },
+        {
+          "id": "variant-three-section-3",
+          "title": "Физикалық география. Табиғатты пайдалану және геоэкология",
+          "questionCount": 12
+        },
+        {
+          "id": "variant-four-section-5",
+          "title": "Экономикалық география. Геоэкономика",
+          "questionCount": 17
+        },
+        {
+          "id": "variant-four-section-1",
+          "title": "Географиялық зерттеу әдістері",
+          "questionCount": 3
+        },
+        {
+          "id": "variant-five-section-7",
+          "title": "Адамзаттың ғаламдық проблемалары",
+          "questionCount": 18
+        },
+        {
+          "id": "variant-five-section-1",
+          "title": "Географиялық зерттеу әдістері",
+          "questionCount": 2
+        },
+        {
+          "id": "variant-six-section-6",
+          "title": "Елтану және саяси география негіздері. Геосаясат",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-seven-section-4",
+          "title": "Әлеуметтік география",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-eight-hydrology",
+          "title": "Өзен, көл және жер асты сулары",
+          "questionCount": 12
+        },
+        {
+          "id": "variant-eight-water-ecology",
+          "title": "Су ресурстары және геоэкология",
+          "questionCount": 8
+        },
+        {
+          "id": "variant-nine-remote-sensing",
+          "title": "Жерді қашықтан зерделеу",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-ten-remote-sensing-history",
+          "title": "Қашықтан зерделеудің теориясы мен тарихы",
+          "questionCount": 20
+        },
+        {
+          "id": "full-preview-geography-formats",
+          "title": "Картаны оқу және су жинау алаптары",
+          "questionCount": 15
+        },
+        {
+          "id": "v11-tide-terms",
+          "title": "Тасу мен қайту құбылыстары",
+          "questionCount": 8
+        },
+        {
+          "id": "v11-tide-forces",
+          "title": "Ай, Күн және тасу күштері",
+          "questionCount": 6
+        },
+        {
+          "id": "v11-tide-observations",
+          "title": "Жағалаудағы су деңгейін бақылау",
+          "questionCount": 6
         }
       ],
       "approvedBreakdown": {
@@ -351,21 +1251,22 @@
           "multiple-select": {},
           "matching": {}
         }
-      }
+      },
+      "availableQuestionCount": 239
     },
     {
       "id": "biology",
       "name": "Биология",
       "icon": "◉",
       "mandatory": false,
-      "questionCount": 3,
+      "questionCount": 239,
       "approvedQuestionCount": 0,
       "file": "./questions/biology.json",
       "topics": [
         {
           "id": "photosynthesis",
           "title": "Фотосинтез",
-          "questionCount": 1
+          "questionCount": 2
         },
         {
           "id": "cell-organelles",
@@ -376,6 +1277,96 @@
           "id": "genetics",
           "title": "Тұқымқуалаушылық",
           "questionCount": 1
+        },
+        {
+          "id": "curriculum-section-1",
+          "title": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "questionCount": 14
+        },
+        {
+          "id": "curriculum-section-2",
+          "title": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму",
+          "questionCount": 6
+        },
+        {
+          "id": "variant-two-section-1",
+          "title": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "questionCount": 13
+        },
+        {
+          "id": "variant-two-section-2",
+          "title": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму",
+          "questionCount": 7
+        },
+        {
+          "id": "variant-three-section-1",
+          "title": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-four-section-1",
+          "title": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-five-section-1",
+          "title": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-six-section-1",
+          "title": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-seven-section-1",
+          "title": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-eight-section-1",
+          "title": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-nine-flowering-plants",
+          "title": "Гүлді өсімдіктердің көбеюі және дамуы",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-ten-section-1",
+          "title": "Тірі ағзалардың көптүрлілігі, құрылымы мен қызметтері. Ағза мен қоршаған орта",
+          "questionCount": 6
+        },
+        {
+          "id": "variant-ten-section-2",
+          "title": "Көбею, тұқым қуалаушылық, өзгергіштік. Эволюциялық даму",
+          "questionCount": 9
+        },
+        {
+          "id": "variant-ten-section-3",
+          "title": "Қолданбалы кіріктірілген ғылымдар",
+          "questionCount": 5
+        },
+        {
+          "id": "full-preview-biology-formats",
+          "title": "Өсімдік ұлпалары және экожүйедегі байланыстар",
+          "questionCount": 15
+        },
+        {
+          "id": "v11-population-sampling",
+          "title": "Популяция өлшемі және іріктеу",
+          "questionCount": 8
+        },
+        {
+          "id": "v11-population-dispersion",
+          "title": "Популяцияның кеңістікте таралуы",
+          "questionCount": 6
+        },
+        {
+          "id": "v11-population-demography",
+          "title": "Демография және тіршілік кестелері",
+          "questionCount": 6
         }
       ],
       "approvedBreakdown": {
@@ -396,14 +1387,15 @@
           "multiple-select": {},
           "matching": {}
         }
-      }
+      },
+      "availableQuestionCount": 239
     },
     {
       "id": "chemistry",
       "name": "Химия",
       "icon": "⚗",
       "mandatory": false,
-      "questionCount": 3,
+      "questionCount": 239,
       "approvedQuestionCount": 0,
       "file": "./questions/chemistry.json",
       "topics": [
@@ -415,12 +1407,157 @@
         {
           "id": "atomic-structure",
           "title": "Атом құрылысы",
-          "questionCount": 1
+          "questionCount": 2
         },
         {
           "id": "salts",
           "title": "Тұздар",
           "questionCount": 1
+        },
+        {
+          "id": "curriculum-section-1",
+          "title": "Заттардың бөлшектері",
+          "questionCount": 7
+        },
+        {
+          "id": "curriculum-section-2",
+          "title": "Химиялық реакциялардың жүру заңдылықтары",
+          "questionCount": 5
+        },
+        {
+          "id": "curriculum-section-6",
+          "title": "Есептер",
+          "questionCount": 8
+        },
+        {
+          "id": "variant-two-section-1",
+          "title": "Заттардың бөлшектері",
+          "questionCount": 6
+        },
+        {
+          "id": "variant-two-section-2",
+          "title": "Химиялық реакциялардың жүру заңдылықтары",
+          "questionCount": 9
+        },
+        {
+          "id": "variant-two-section-3",
+          "title": "Химиялық реакциялардың энергетикасы",
+          "questionCount": 2
+        },
+        {
+          "id": "variant-two-section-6",
+          "title": "Есептер",
+          "questionCount": 3
+        },
+        {
+          "id": "variant-three-section-2",
+          "title": "Химиялық реакциялардың жүру заңдылықтары",
+          "questionCount": 12
+        },
+        {
+          "id": "variant-three-section-6",
+          "title": "Есептер",
+          "questionCount": 8
+        },
+        {
+          "id": "variant-four-section-6",
+          "title": "Есептер",
+          "questionCount": 12
+        },
+        {
+          "id": "variant-four-section-2",
+          "title": "Химиялық реакциялардың жүру заңдылықтары",
+          "questionCount": 5
+        },
+        {
+          "id": "variant-four-section-1",
+          "title": "Заттардың бөлшектері",
+          "questionCount": 3
+        },
+        {
+          "id": "variant-five-section-2",
+          "title": "Химиялық реакциялардың жүру заңдылықтары",
+          "questionCount": 10
+        },
+        {
+          "id": "variant-five-section-1",
+          "title": "Заттардың бөлшектері",
+          "questionCount": 2
+        },
+        {
+          "id": "variant-five-section-6",
+          "title": "Есептер",
+          "questionCount": 8
+        },
+        {
+          "id": "variant-six-section-2",
+          "title": "Химиялық реакциялардың жүру заңдылықтары",
+          "questionCount": 18
+        },
+        {
+          "id": "variant-six-section-4",
+          "title": "Химия және өмір",
+          "questionCount": 2
+        },
+        {
+          "id": "variant-seven-section-2",
+          "title": "Химиялық реакциялардың жүру заңдылықтары",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-eight-section-5",
+          "title": "Көмірсутектердің құрылысы мен изомериясы",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-nine-oxygen-organic",
+          "title": "Оттекті органикалық қосылыстар",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-ten-section-1",
+          "title": "Заттардың бөлшектері",
+          "questionCount": 10
+        },
+        {
+          "id": "variant-ten-section-3",
+          "title": "Химиялық реакциялардың энергетикасы",
+          "questionCount": 3
+        },
+        {
+          "id": "variant-ten-section-4",
+          "title": "Химия және өмір",
+          "questionCount": 2
+        },
+        {
+          "id": "variant-ten-section-5",
+          "title": "Химия және қоршаған орта",
+          "questionCount": 2
+        },
+        {
+          "id": "variant-ten-section-6",
+          "title": "Есептер",
+          "questionCount": 3
+        },
+        {
+          "id": "full-preview-chemistry-formats",
+          "title": "Молекулалық қасиеттер және идеал газ",
+          "questionCount": 15
+        },
+        {
+          "id": "v11-radioactive-decay",
+          "title": "Радиоактивті ыдырау түрлері",
+          "questionCount": 8
+        },
+        {
+          "id": "v11-nuclear-equations",
+          "title": "Ядролық теңдеулер және түрленулер",
+          "questionCount": 6
+        },
+        {
+          "id": "v11-radioisotope-applications",
+          "title": "Радиоизотоптарды қолдану",
+          "questionCount": 6
         }
       ],
       "approvedBreakdown": {
@@ -441,14 +1578,15 @@
           "multiple-select": {},
           "matching": {}
         }
-      }
+      },
+      "availableQuestionCount": 239
     },
     {
       "id": "world-history",
       "name": "Дүниежүзі тарихы",
       "icon": "⌛",
       "mandatory": false,
-      "questionCount": 3,
+      "questionCount": 219,
       "approvedQuestionCount": 0,
       "file": "./questions/world-history.json",
       "topics": [
@@ -466,6 +1604,116 @@
           "id": "industrialization",
           "title": "Өнеркәсіп төңкерісі",
           "questionCount": 1
+        },
+        {
+          "id": "variant-one-section-4",
+          "title": "Жаңа заман",
+          "questionCount": 3
+        },
+        {
+          "id": "variant-one-section-5",
+          "title": "ХХ ғасырдың басындағы әлем. Бірінші дүниежүзілік соғыс: себептері мен салдары",
+          "questionCount": 5
+        },
+        {
+          "id": "variant-one-section-6",
+          "title": "Екі дүниежүзілік соғыстар арасындағы әлем",
+          "questionCount": 3
+        },
+        {
+          "id": "variant-one-section-8",
+          "title": "ХХ ғасырдың екінші жартысындағы әлем",
+          "questionCount": 6
+        },
+        {
+          "id": "variant-one-section-7",
+          "title": "Екінші дүниежүзілік соғыс: себептері мен салдары",
+          "questionCount": 4
+        },
+        {
+          "id": "variant-two-section-9",
+          "title": "Ежелгі әлем мәдениетінің дамуы",
+          "questionCount": 5
+        },
+        {
+          "id": "variant-two-section-1",
+          "title": "Ежелгі әлем өркениеттері",
+          "questionCount": 6
+        },
+        {
+          "id": "variant-two-section-2",
+          "title": "Орта ғасырлар кезеңі",
+          "questionCount": 4
+        },
+        {
+          "id": "variant-two-section-10",
+          "title": "Ортағасырдағы мәдениеттің дамуы",
+          "questionCount": 2
+        },
+        {
+          "id": "variant-two-section-11",
+          "title": "Жаңа заманда мәдениеттің дамуы",
+          "questionCount": 3
+        },
+        {
+          "id": "variant-three-section-3",
+          "title": "Ұлы географиялық ашылулар және олардың салдары",
+          "questionCount": 12
+        },
+        {
+          "id": "variant-three-section-4",
+          "title": "Жаңа заман",
+          "questionCount": 8
+        },
+        {
+          "id": "variant-four-section-4",
+          "title": "Жаңа заман",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-five-section-8",
+          "title": "ХХ ғасырдың екінші жартысындағы әлем",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-six-section-4",
+          "title": "Жаңа заман",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-seven-section-6",
+          "title": "Екі дүниежүзілік соғыстар арасындағы әлем",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-eight-section-4",
+          "title": "XVII ғасырдағы Англияда тәж бен Парламенттің қатынасы",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-nine-us-independence",
+          "title": "АҚШ тәуелсіздігі және конституциялық құрылым",
+          "questionCount": 20
+        },
+        {
+          "id": "world-history-v10-peacekeeping",
+          "title": "БҰҰ бітімгерлігі",
+          "questionCount": 8
+        },
+        {
+          "id": "world-history-v10-europe",
+          "title": "НАТО және Еуропадағы өзгерістер",
+          "questionCount": 8
+        },
+        {
+          "id": "world-history-v10-space",
+          "title": "Ғарыш дәуірі",
+          "questionCount": 4
+        },
+        {
+          "id": "world-history-full-exam-diplomacy",
+          "title": "Соғыстан кейінгі дипломатия және Ұлттар Лигасы",
+          "questionCount": 15
         }
       ],
       "approvedBreakdown": {
@@ -486,21 +1734,22 @@
           "multiple-select": {},
           "matching": {}
         }
-      }
+      },
+      "availableQuestionCount": 219
     },
     {
       "id": "law",
       "name": "Құқық негіздері",
       "icon": "§",
       "mandatory": false,
-      "questionCount": 3,
+      "questionCount": 219,
       "approvedQuestionCount": 0,
       "file": "./questions/law.json",
       "topics": [
         {
           "id": "constitution",
           "title": "Конституция",
-          "questionCount": 1
+          "questionCount": 2
         },
         {
           "id": "legal-norms",
@@ -511,6 +1760,126 @@
           "id": "equality-before-law",
           "title": "Заң алдындағы теңдік",
           "questionCount": 1
+        },
+        {
+          "id": "variant-one-section-1",
+          "title": "Мемлекет және құқық",
+          "questionCount": 7
+        },
+        {
+          "id": "variant-one-section-2",
+          "title": "Жария құқық",
+          "questionCount": 3
+        },
+        {
+          "id": "variant-one-section-3",
+          "title": "Жеке құқық",
+          "questionCount": 3
+        },
+        {
+          "id": "variant-one-section-4",
+          "title": "Іс жүргізу құқығының негіздері",
+          "questionCount": 2
+        },
+        {
+          "id": "variant-one-section-5",
+          "title": "Халықаралық құқық",
+          "questionCount": 2
+        },
+        {
+          "id": "variant-one-section-6",
+          "title": "Құқық бойынша контекстік тапсырмалар",
+          "questionCount": 3
+        },
+        {
+          "id": "variant-two-section-2",
+          "title": "Жария құқық",
+          "questionCount": 4
+        },
+        {
+          "id": "variant-two-section-1",
+          "title": "Мемлекет және құқық",
+          "questionCount": 11
+        },
+        {
+          "id": "variant-two-section-4",
+          "title": "Іс жүргізу құқығының негіздері",
+          "questionCount": 1
+        },
+        {
+          "id": "variant-two-section-6",
+          "title": "Құқық бойынша контекстік тапсырмалар",
+          "questionCount": 4
+        },
+        {
+          "id": "variant-three-section-3",
+          "title": "Жеке құқық",
+          "questionCount": 9
+        },
+        {
+          "id": "variant-three-section-4",
+          "title": "Іс жүргізу құқығының негіздері",
+          "questionCount": 2
+        },
+        {
+          "id": "variant-three-section-6",
+          "title": "Құқық бойынша контекстік тапсырмалар",
+          "questionCount": 9
+        },
+        {
+          "id": "variant-four-section-5",
+          "title": "Халықаралық құқық",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-five-section-5",
+          "title": "Халықаралық құқық",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-six-section-3",
+          "title": "Жеке құқық",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-seven-section-3",
+          "title": "Жеке құқық",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-eight-section-4",
+          "title": "Азаматтық іс жүргізу негіздері",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-nine-administrative-procedure",
+          "title": "Әкімшілік рәсім негіздері",
+          "questionCount": 13
+        },
+        {
+          "id": "variant-nine-administrative-justice",
+          "title": "Әкімшілік сот ісін жүргізу",
+          "questionCount": 7
+        },
+        {
+          "id": "law-v10-constitutional-foundations",
+          "title": "Конституциялық құрылыс және мемлекет",
+          "questionCount": 8
+        },
+        {
+          "id": "law-v10-rights-and-institutions",
+          "title": "Құқықтар және халықаралық қатынастар",
+          "questionCount": 8
+        },
+        {
+          "id": "law-v10-constitutional-cases",
+          "title": "Конституциялық нормаларды жағдайға қолдану",
+          "questionCount": 4
+        },
+        {
+          "id": "law-full-exam-environment",
+          "title": "Экологиялық құқық және ақпаратқа қол жеткізу",
+          "questionCount": 15
         }
       ],
       "approvedBreakdown": {
@@ -531,21 +1900,22 @@
           "multiple-select": {},
           "matching": {}
         }
-      }
+      },
+      "availableQuestionCount": 219
     },
     {
       "id": "english",
       "name": "Ағылшын тілі",
       "icon": "A",
       "mandatory": false,
-      "questionCount": 3,
+      "questionCount": 214,
       "approvedQuestionCount": 0,
       "file": "./questions/english.json",
       "topics": [
         {
           "id": "present-simple",
           "title": "Present Simple",
-          "questionCount": 1
+          "questionCount": 2
         },
         {
           "id": "opposites",
@@ -556,6 +1926,161 @@
           "id": "present-continuous",
           "title": "Present Continuous",
           "questionCount": 1
+        },
+        {
+          "id": "variant-one-section-2",
+          "title": "Morphology",
+          "questionCount": 5
+        },
+        {
+          "id": "variant-one-section-3",
+          "title": "Syntax",
+          "questionCount": 10
+        },
+        {
+          "id": "variant-one-section-4",
+          "title": "Synthesis and analysis",
+          "questionCount": 5
+        },
+        {
+          "id": "variant-two-section-2",
+          "title": "Morphology",
+          "questionCount": 7
+        },
+        {
+          "id": "variant-two-section-3",
+          "title": "Syntax",
+          "questionCount": 9
+        },
+        {
+          "id": "variant-two-section-4",
+          "title": "Synthesis and analysis",
+          "questionCount": 4
+        },
+        {
+          "id": "text-v3-tools",
+          "title": "The tool library",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-bus",
+          "title": "A quieter route",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-seeds",
+          "title": "The travelling seed box",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-exhibit",
+          "title": "An exhibit with two labels",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-tide",
+          "title": "Before the tide returns",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-chalk",
+          "title": "An artist’s open workshop",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-print",
+          "title": "A different print run",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-bench",
+          "title": "The bench on the lane",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-bells",
+          "title": "A bell out of time",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-playground",
+          "title": "Drawing shade",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-thread",
+          "title": "A second spool",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-sensor",
+          "title": "One more reading",
+          "questionCount": 5
+        },
+        {
+          "id": "variant-six-section-1",
+          "title": "Vocabulary and orthography",
+          "questionCount": 5
+        },
+        {
+          "id": "variant-six-section-2",
+          "title": "Morphology",
+          "questionCount": 3
+        },
+        {
+          "id": "variant-six-section-3",
+          "title": "Syntax",
+          "questionCount": 9
+        },
+        {
+          "id": "variant-six-section-4",
+          "title": "Synthesis and analysis",
+          "questionCount": 3
+        },
+        {
+          "id": "variant-seven-section-3",
+          "title": "Syntax",
+          "questionCount": 11
+        },
+        {
+          "id": "variant-seven-section-4",
+          "title": "Synthesis and analysis",
+          "questionCount": 9
+        },
+        {
+          "id": "variant-eight-section-3",
+          "title": "Modal verbs in sentences",
+          "questionCount": 16
+        },
+        {
+          "id": "variant-eight-section-4",
+          "title": "Modal meanings in context",
+          "questionCount": 4
+        },
+        {
+          "id": "variant-nine-verb-patterns",
+          "title": "Infinitives and -ing complements",
+          "questionCount": 16
+        },
+        {
+          "id": "variant-nine-pattern-meaning",
+          "title": "Verb patterns and differences in meaning",
+          "questionCount": 4
+        },
+        {
+          "id": "english-v10-morphology",
+          "title": "Morphology",
+          "questionCount": 15
+        },
+        {
+          "id": "english-v10-syntax",
+          "title": "Syntax",
+          "questionCount": 5
+        },
+        {
+          "id": "english-full-exam-grammar",
+          "title": "Grammar in context: multiple choices and matching",
+          "questionCount": 10
         }
       ],
       "approvedBreakdown": {
@@ -576,14 +2101,15 @@
           "multiple-select": {},
           "matching": {}
         }
-      }
+      },
+      "availableQuestionCount": 214
     },
     {
       "id": "kazakh-language",
       "name": "Қазақ тілі",
       "icon": "Қ",
       "mandatory": false,
-      "questionCount": 3,
+      "questionCount": 214,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakh-language.json",
       "topics": [
@@ -600,7 +2126,117 @@
         {
           "id": "adjectives",
           "title": "Сын есім",
-          "questionCount": 1
+          "questionCount": 2
+        },
+        {
+          "id": "variant-one-section-1",
+          "title": "Орфографиялық және орфоэпиялық норма",
+          "questionCount": 9
+        },
+        {
+          "id": "variant-one-section-5",
+          "title": "Пунктуациялық норма",
+          "questionCount": 11
+        },
+        {
+          "id": "variant-two-section-5",
+          "title": "Пунктуациялық норма",
+          "questionCount": 15
+        },
+        {
+          "id": "variant-two-section-1",
+          "title": "Орфографиялық және орфоэпиялық норма",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-kilim",
+          "title": "Кілемнің ізі",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-route",
+          "title": "Жаңа бағыт туралы хабарлама",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-letter",
+          "title": "Қолжазбадағы екі белгі",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-talk",
+          "title": "Жобаны таныстыру",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-labels",
+          "title": "Қала бағындағы тақтайшалар",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-market",
+          "title": "Ашық базардағы ескерту",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-rain",
+          "title": "Жауын жайлы екі хабар",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-ferry",
+          "title": "Өткелдегі дәптер",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-clay",
+          "title": "Саз құмыра",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-radio",
+          "title": "Әуе толқынындағы өтініш",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-frame",
+          "title": "Сурет астындағы сөйлем",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-snow",
+          "title": "Қысқы сабақ",
+          "questionCount": 5
+        },
+        {
+          "id": "variant-six-section-3",
+          "title": "Грамматикалық норма: морфология және сөзжасам",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-seven-section-4",
+          "title": "Грамматикалық норма: синтаксис",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-eight-section-2",
+          "title": "Лексика және сөздің қолданысы",
+          "questionCount": 20
+        },
+        {
+          "id": "orthoepic-norm",
+          "title": "Орфоэпиялық норма",
+          "questionCount": 20
+        },
+        {
+          "id": "kazakh-language-v10-orthography",
+          "title": "Орфографиялық норма — 10-нұсқа",
+          "questionCount": 20
+        },
+        {
+          "id": "kazakh-language-full-exam-norms",
+          "title": "Қазақ тілінің емлесі, сөз қолданысы және тыныс белгілері",
+          "questionCount": 10
         }
       ],
       "approvedBreakdown": {
@@ -621,21 +2257,22 @@
           "multiple-select": {},
           "matching": {}
         }
-      }
+      },
+      "availableQuestionCount": 214
     },
     {
       "id": "kazakh-literature",
       "name": "Қазақ әдебиеті",
       "icon": "Ә",
       "mandatory": false,
-      "questionCount": 3,
+      "questionCount": 214,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakh-literature.json",
       "topics": [
         {
           "id": "abai",
           "title": "Абай шығармашылығы",
-          "questionCount": 1
+          "questionCount": 2
         },
         {
           "id": "novel-authors",
@@ -646,6 +2283,126 @@
           "id": "literary-genres",
           "title": "Әдеби жанрлар",
           "questionCount": 1
+        },
+        {
+          "id": "variant-one-section-2",
+          "title": "Халық ауыз әдебиеті",
+          "questionCount": 4
+        },
+        {
+          "id": "variant-one-section-4",
+          "title": "ХІХ ғасыр әдебиеті",
+          "questionCount": 8
+        },
+        {
+          "id": "variant-one-section-8",
+          "title": "Көркем шығарма үзіндісімен жұмыс",
+          "questionCount": 8
+        },
+        {
+          "id": "variant-two-section-5",
+          "title": "ХХ ғасырдың бірінші жартысындағы әдебиет",
+          "questionCount": 8
+        },
+        {
+          "id": "variant-two-section-4",
+          "title": "ХІХ ғасыр әдебиеті",
+          "questionCount": 6
+        },
+        {
+          "id": "variant-two-section-8",
+          "title": "Көркем шығарма үзіндісімен жұмыс",
+          "questionCount": 6
+        },
+        {
+          "id": "text-v3-bridge",
+          "title": "Көпірдегі шам",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-shadow",
+          "title": "Кешкі көлеңке",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-bell",
+          "title": "Қоңырау",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-coat",
+          "title": "Түйме",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-window",
+          "title": "Терезедегі қырау",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-saddle",
+          "title": "Бос ершік",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-yard",
+          "title": "Күзгі аула",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-stage",
+          "title": "Екінші орындық",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-apricot",
+          "title": "Өрік ағашы",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-cup",
+          "title": "Сынық кесе",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-snowbird",
+          "title": "Қардағы із",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-name",
+          "title": "Есімі жазылмаған сурет",
+          "questionCount": 5
+        },
+        {
+          "id": "variant-six-section-4",
+          "title": "ХІХ ғасыр әдебиеті",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-seven-section-4",
+          "title": "ХІХ ғасыр әдебиеті",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-eight-section-5",
+          "title": "Ахмет Байтұрсынұлының екі туындысы",
+          "questionCount": 20
+        },
+        {
+          "id": "mailin-shuga",
+          "title": "Бейімбет Майлиннің «Шұғаның белгісі»",
+          "questionCount": 20
+        },
+        {
+          "id": "kazakh-literature-v10-first-half-20c",
+          "title": "ХХ ғасырдың бірінші жартысындағы әдебиет — 10-нұсқа",
+          "questionCount": 20
+        },
+        {
+          "id": "kazakh-literature-full-exam-analysis",
+          "title": "Абай шығармаларын талдау",
+          "questionCount": 10
         }
       ],
       "approvedBreakdown": {
@@ -666,14 +2423,15 @@
           "multiple-select": {},
           "matching": {}
         }
-      }
+      },
+      "availableQuestionCount": 214
     },
     {
       "id": "russian-language",
       "name": "Орыс тілі",
       "icon": "Я",
       "mandatory": false,
-      "questionCount": 3,
+      "questionCount": 214,
       "approvedQuestionCount": 0,
       "file": "./questions/russian-language.json",
       "topics": [
@@ -690,7 +2448,117 @@
         {
           "id": "sentence-basis",
           "title": "Грамматическая основа",
-          "questionCount": 1
+          "questionCount": 2
+        },
+        {
+          "id": "variant-one-section-1",
+          "title": "Орфографические нормы",
+          "questionCount": 6
+        },
+        {
+          "id": "variant-one-section-2",
+          "title": "Грамматические и пунктуационные нормы",
+          "questionCount": 14
+        },
+        {
+          "id": "variant-two-section-1",
+          "title": "Орфографические нормы",
+          "questionCount": 9
+        },
+        {
+          "id": "variant-two-section-2",
+          "title": "Грамматические и пунктуационные нормы",
+          "questionCount": 11
+        },
+        {
+          "id": "text-v3-roof",
+          "title": "Наблюдения на крыше",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-workshop",
+          "title": "Порядок записи",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-sound",
+          "title": "Голоса двора",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-model",
+          "title": "Макет и чертёж",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-tickets",
+          "title": "Билет и бронь",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-types",
+          "title": "Тираж и выпуск",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-sparrows",
+          "title": "Два способа наблюдения",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-makers",
+          "title": "Точно о сроке",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-fountain",
+          "title": "Фонтан",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-train",
+          "title": "Схема пригородных поездов",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-sample",
+          "title": "Два образца",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-notice",
+          "title": "Дверь читального зала",
+          "questionCount": 5
+        },
+        {
+          "id": "variant-six-section-2",
+          "title": "Морфология",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-seven-section-2",
+          "title": "Грамматические и пунктуационные нормы",
+          "questionCount": 20
+        },
+        {
+          "id": "variant-eight-section-1",
+          "title": "Правописание НЕ и НИ",
+          "questionCount": 20
+        },
+        {
+          "id": "prefix-spelling-and-separators",
+          "title": "Приставки и разделительные знаки",
+          "questionCount": 20
+        },
+        {
+          "id": "russian-language-v10-orthography",
+          "title": "Орфографические нормы — вариант 10",
+          "questionCount": 20
+        },
+        {
+          "id": "russian-language-full-exam-norms",
+          "title": "Орфография и пунктуация в контексте",
+          "questionCount": 10
         }
       ],
       "approvedBreakdown": {
@@ -711,21 +2579,22 @@
           "multiple-select": {},
           "matching": {}
         }
-      }
+      },
+      "availableQuestionCount": 214
     },
     {
       "id": "russian-literature",
       "name": "Орыс әдебиеті",
       "icon": "Л",
       "mandatory": false,
-      "questionCount": 3,
+      "questionCount": 214,
       "approvedQuestionCount": 0,
       "file": "./questions/russian-literature.json",
       "topics": [
         {
           "id": "eugene-onegin",
           "title": "«Евгений Онегин»",
-          "questionCount": 1
+          "questionCount": 2
         },
         {
           "id": "fable",
@@ -736,6 +2605,156 @@
           "id": "khameleon",
           "title": "«Хамелеон»",
           "questionCount": 1
+        },
+        {
+          "id": "variant-one-section-1",
+          "title": "01 · Климат и природа; Семья; Ценности: дружба и любовь; Кем я хочу стать?; Жизнь и творчество; Культура одежды; Мир фантазии; Мы выбираем спорт; Каникулы и отдых",
+          "questionCount": 2
+        },
+        {
+          "id": "variant-one-section-3",
+          "title": "03 · Путешествия и достопримечательности; Жара и холод: страна и образ жизни; Культура: характер и личность; Здоровый образ жизни: спорт и здоровое питание; Национальные традиции и праздники; Хобби и свободное время; Музыка в нашей жизни; День Победы: никто не забыт, ничто не забыто; Культура: молодёжь в современном мире",
+          "questionCount": 2
+        },
+        {
+          "id": "variant-one-section-5",
+          "title": "05 · Культура народов мира; Природные ресурсы планеты Земля; История и личность; Реальность и фантазия; Отцы и дети: диалог и конфликт поколений; Молодёжь и средства массовой информации; Мир един: глобализация; Знаменитые люди",
+          "questionCount": 4
+        },
+        {
+          "id": "variant-one-section-7",
+          "title": "07 · Показатель развития общества: экология, биоресурсы; Показатель развития общества: свободное время; Человек и история; Энергия будущего; Энергия слова; Мир и безопасность; Театр и кино в современном мире; Высшая ценность — права человека; Современное общество: миграция",
+          "questionCount": 8
+        },
+        {
+          "id": "variant-one-section-6",
+          "title": "06 · Туризм; Экотуризм; Человек и Родина; Наука и этика; Планета Земля. Океаны; Литература и искусство; Тема социального неравенства в литературе; Развитие общества: экономика и сотрудничество; Значение труда в жизни человека и общества",
+          "questionCount": 4
+        },
+        {
+          "id": "variant-two-section-2",
+          "title": "02 · В человеке всё должно быть прекрасно; Живой мир вокруг нас; Климат: погода и времена года; Чудеса света; Древние и современные цивилизации; Язык и общение; Герои и антигерои: реальность и выдуманные истории; Планеты и спутники; Человек и мир техники",
+          "questionCount": 6
+        },
+        {
+          "id": "variant-two-section-1",
+          "title": "01 · Климат и природа; Семья; Ценности: дружба и любовь; Кем я хочу стать?; Жизнь и творчество; Культура одежды; Мир фантазии; Мы выбираем спорт; Каникулы и отдых",
+          "questionCount": 3
+        },
+        {
+          "id": "variant-two-section-3",
+          "title": "03 · Путешествия и достопримечательности; Жара и холод: страна и образ жизни; Культура: характер и личность; Здоровый образ жизни: спорт и здоровое питание; Национальные традиции и праздники; Хобби и свободное время; Музыка в нашей жизни; День Победы: никто не забыт, ничто не забыто; Культура: молодёжь в современном мире",
+          "questionCount": 4
+        },
+        {
+          "id": "variant-two-section-6",
+          "title": "06 · Туризм; Экотуризм; Человек и Родина; Наука и этика; Планета Земля. Океаны; Литература и искусство; Тема социального неравенства в литературе; Развитие общества: экономика и сотрудничество; Значение труда в жизни человека и общества",
+          "questionCount": 4
+        },
+        {
+          "id": "variant-two-section-5",
+          "title": "05 · Культура народов мира; Природные ресурсы планеты Земля; История и личность; Реальность и фантазия; Отцы и дети: диалог и конфликт поколений; Молодёжь и средства массовой информации; Мир един: глобализация; Знаменитые люди",
+          "questionCount": 3
+        },
+        {
+          "id": "text-v3-piano",
+          "title": "Пауза",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-tile",
+          "title": "Белая плитка",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-river",
+          "title": "После дождя",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v3-map",
+          "title": "Карта пути",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-umbrella",
+          "title": "Угол зонта",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-fog",
+          "title": "Утренний берег",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-thread",
+          "title": "Запасная нитка",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v4-parcel",
+          "title": "Обратный адрес",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-gloves",
+          "title": "Варежки на крючке",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-chalkline",
+          "title": "Белая черта",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-brush",
+          "title": "Кисть для двоих",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v5-compass",
+          "title": "Тяжёлая стрелка",
+          "questionCount": 5
+        },
+        {
+          "id": "variant-six-section-6",
+          "title": "Н. В. Гоголь: «Шинель»",
+          "questionCount": 10
+        },
+        {
+          "id": "variant-six-section-2",
+          "title": "А. П. Чехов: «Хамелеон»",
+          "questionCount": 10
+        },
+        {
+          "id": "variant-seven-section-2",
+          "title": "Л. Н. Толстой: «После бала»",
+          "questionCount": 10
+        },
+        {
+          "id": "variant-seven-section-4",
+          "title": "А. С. Пушкин: «Моцарт и Сальери»",
+          "questionCount": 10
+        },
+        {
+          "id": "variant-eight-section-3",
+          "title": "Н. В. Гоголь: «Ночь перед Рождеством»",
+          "questionCount": 20
+        },
+        {
+          "id": "paustovsky-telegram",
+          "title": "К. Г. Паустовский: «Телеграмма»",
+          "questionCount": 20
+        },
+        {
+          "id": "russian-literature-v10-life-and-work",
+          "title": "01 · Климат и природа; Семья; Ценности: дружба и любовь; Кем я хочу стать?; Жизнь и творчество; Культура одежды; Мир фантазии; Мы выбираем спорт; Каникулы и отдых",
+          "questionCount": 20
+        },
+        {
+          "id": "russian-literature-full-exam-analysis",
+          "title": "Герои, композиция и речь",
+          "questionCount": 10
         }
       ],
       "approvedBreakdown": {
@@ -756,7 +2775,8 @@
           "multiple-select": {},
           "matching": {}
         }
-      }
+      },
+      "availableQuestionCount": 214
     }
   ],
   "combos": [

@@ -1,0 +1,426 @@
+{
+  "checkedAt": "2026-12-12",
+  "method": "Dice coefficient over character trigrams after NFKC normalization, lowercasing, digit masking and punctuation removal",
+  "threshold": 0.72,
+  "excluded": [
+    "same variant",
+    "draft",
+    "auto-validated",
+    "rejected"
+  ],
+  "candidateCount": 30,
+  "counts": [
+    {
+      "subjectId": "math-literacy",
+      "subject": "Математикалық сауаттылық",
+      "count": 0
+    },
+    {
+      "subjectId": "reading-literacy",
+      "subject": "Оқу сауаттылығы",
+      "count": 0
+    },
+    {
+      "subjectId": "kazakhstan-history",
+      "subject": "Қазақстан тарихы",
+      "count": 0
+    },
+    {
+      "subjectId": "mathematics",
+      "subject": "Математика",
+      "count": 24
+    },
+    {
+      "subjectId": "physics",
+      "subject": "Физика",
+      "count": 1
+    },
+    {
+      "subjectId": "informatics",
+      "subject": "Информатика",
+      "count": 2
+    },
+    {
+      "subjectId": "geography",
+      "subject": "География",
+      "count": 0
+    },
+    {
+      "subjectId": "biology",
+      "subject": "Биология",
+      "count": 0
+    },
+    {
+      "subjectId": "chemistry",
+      "subject": "Химия",
+      "count": 1
+    },
+    {
+      "subjectId": "world-history",
+      "subject": "Дүниежүзі тарихы",
+      "count": 1
+    },
+    {
+      "subjectId": "law",
+      "subject": "Құқық негіздері",
+      "count": 0
+    },
+    {
+      "subjectId": "english",
+      "subject": "Ағылшын тілі",
+      "count": 0
+    },
+    {
+      "subjectId": "kazakh-language",
+      "subject": "Қазақ тілі",
+      "count": 1
+    },
+    {
+      "subjectId": "kazakh-literature",
+      "subject": "Қазақ әдебиеті",
+      "count": 0
+    },
+    {
+      "subjectId": "russian-language",
+      "subject": "Орыс тілі",
+      "count": 0
+    },
+    {
+      "subjectId": "russian-literature",
+      "subject": "Орыс әдебиеті",
+      "count": 0
+    }
+  ],
+  "candidates": [
+    {
+      "subjectId": "mathematics",
+      "subject": "Математика",
+      "leftId": "mathematics-v1-04",
+      "rightId": "mathematics-v8-13",
+      "leftVariant": 1,
+      "rightVariant": 8,
+      "similarity": 1,
+      "leftPrompt": "−3x+4>10 теңсіздігін шеш.",
+      "rightPrompt": "|2x + 1| ≥ 7 теңсіздігін шеш."
+    },
+    {
+      "subjectId": "mathematics",
+      "subject": "Математика",
+      "leftId": "mathematics-v3-12",
+      "rightId": "mathematics-v8-02",
+      "leftVariant": 3,
+      "rightVariant": 8,
+      "similarity": 1,
+      "leftPrompt": "(1/4)^(2x−1) ≥ 1/64 теңсіздігін шеш.",
+      "rightPrompt": "6x + 7 ≤ 8x − 1 теңсіздігін шеш."
+    },
+    {
+      "subjectId": "mathematics",
+      "subject": "Математика",
+      "leftId": "mathematics-v3-12",
+      "rightId": "mathematics-v8-05",
+      "leftVariant": 3,
+      "rightVariant": 8,
+      "similarity": 0.976,
+      "leftPrompt": "(1/4)^(2x−1) ≥ 1/64 теңсіздігін шеш.",
+      "rightPrompt": "x² − 4x − 5 < 0 теңсіздігін шеш."
+    },
+    {
+      "subjectId": "mathematics",
+      "subject": "Математика",
+      "leftId": "mathematics-v1-04",
+      "rightId": "mathematics-v3-12",
+      "leftVariant": 1,
+      "rightVariant": 3,
+      "similarity": 0.974,
+      "leftPrompt": "−3x+4>10 теңсіздігін шеш.",
+      "rightPrompt": "(1/4)^(2x−1) ≥ 1/64 теңсіздігін шеш."
+    },
+    {
+      "subjectId": "mathematics",
+      "subject": "Математика",
+      "leftId": "mathematics-v1-04",
+      "rightId": "mathematics-v8-02",
+      "leftVariant": 1,
+      "rightVariant": 8,
+      "similarity": 0.974,
+      "leftPrompt": "−3x+4>10 теңсіздігін шеш.",
+      "rightPrompt": "6x + 7 ≤ 8x − 1 теңсіздігін шеш."
+    },
+    {
+      "subjectId": "mathematics",
+      "subject": "Математика",
+      "leftId": "mathematics-v3-12",
+      "rightId": "mathematics-v8-13",
+      "leftVariant": 3,
+      "rightVariant": 8,
+      "similarity": 0.974,
+      "leftPrompt": "(1/4)^(2x−1) ≥ 1/64 теңсіздігін шеш.",
+      "rightPrompt": "|2x + 1| ≥ 7 теңсіздігін шеш."
+    },
+    {
+      "subjectId": "mathematics",
+      "subject": "Математика",
+      "leftId": "mathematics-v3-12",
+      "rightId": "mathematics-v8-11",
+      "leftVariant": 3,
+      "rightVariant": 8,
+      "similarity": 0.952,
+      "leftPrompt": "(1/4)^(2x−1) ≥ 1/64 теңсіздігін шеш.",
+      "rightPrompt": "−2x² + 4x + 6 ≥ 0 теңсіздігін шеш."
+    },
+    {
+      "subjectId": "mathematics",
+      "subject": "Математика",
+      "leftId": "mathematics-v1-04",
+      "rightId": "mathematics-v8-05",
+      "leftVariant": 1,
+      "rightVariant": 8,
+      "similarity": 0.95,
+      "leftPrompt": "−3x+4>10 теңсіздігін шеш.",
+      "rightPrompt": "x² − 4x − 5 < 0 теңсіздігін шеш."
+    },
+    {
+      "subjectId": "mathematics",
+      "subject": "Математика",
+      "leftId": "mathematics-v1-04",
+      "rightId": "mathematics-v8-11",
+      "leftVariant": 1,
+      "rightVariant": 8,
+      "similarity": 0.927,
+      "leftPrompt": "−3x+4>10 теңсіздігін шеш.",
+      "rightPrompt": "−2x² + 4x + 6 ≥ 0 теңсіздігін шеш."
+    },
+    {
+      "subjectId": "mathematics",
+      "subject": "Математика",
+      "leftId": "mathematics-v1-04",
+      "rightId": "mathematics-v8-16",
+      "leftVariant": 1,
+      "rightVariant": 8,
+      "similarity": 0.923,
+      "leftPrompt": "−3x+4>10 теңсіздігін шеш.",
+      "rightPrompt": "3/(x − 1) > 1 теңсіздігін шеш."
+    },
+    {
+      "subjectId": "mathematics",
+      "subject": "Математика",
+      "leftId": "mathematics-v3-12",
+      "rightId": "mathematics-v8-16",
+      "leftVariant": 3,
+      "rightVariant": 8,
+      "similarity": 0.9,
+      "leftPrompt": "(1/4)^(2x−1) ≥ 1/64 теңсіздігін шеш.",
+      "rightPrompt": "3/(x − 1) > 1 теңсіздігін шеш."
+    },
+    {
+      "subjectId": "mathematics",
+      "subject": "Математика",
+      "leftId": "mathematics-v3-16",
+      "rightId": "mathematics-v8-12",
+      "leftVariant": 3,
+      "rightVariant": 8,
+      "similarity": 0.889,
+      "leftPrompt": "log₅(2x + 1) > log₅(x + 4) теңсіздігінің шешімі қандай?",
+      "rightPrompt": "(x² − 9)/(x − 3) ≥ 5 теңсіздігінің шешімі қандай?"
+    },
+    {
+      "subjectId": "mathematics",
+      "subject": "Математика",
+      "leftId": "mathematics-v3-19",
+      "rightId": "mathematics-v8-16",
+      "leftVariant": 3,
+      "rightVariant": 8,
+      "similarity": 0.889,
+      "leftPrompt": "log₂(x) + log₂(6 − x) ≥ 3 теңсіздігін шеш.",
+      "rightPrompt": "3/(x − 1) > 1 теңсіздігін шеш."
+    },
+    {
+      "subjectId": "informatics",
+      "subject": "Информатика",
+      "leftId": "informatics-v1-01",
+      "rightId": "informatics-v3-06",
+      "leftVariant": 1,
+      "rightVariant": 3,
+      "similarity": 0.886,
+      "leftPrompt": "Python-да 17 // 5 өрнегінің мәні қандай?",
+      "rightPrompt": "Python-да 3 << 4 өрнегінің ондық мәні қандай?"
+    },
+    {
+      "subjectId": "mathematics",
+      "subject": "Математика",
+      "leftId": "mathematics-v1-04",
+      "rightId": "mathematics-v3-19",
+      "leftVariant": 1,
+      "rightVariant": 3,
+      "similarity": 0.818,
+      "leftPrompt": "−3x+4>10 теңсіздігін шеш.",
+      "rightPrompt": "log₂(x) + log₂(6 − x) ≥ 3 теңсіздігін шеш."
+    },
+    {
+      "subjectId": "mathematics",
+      "subject": "Математика",
+      "leftId": "mathematics-v3-19",
+      "rightId": "mathematics-v8-13",
+      "leftVariant": 3,
+      "rightVariant": 8,
+      "similarity": 0.818,
+      "leftPrompt": "log₂(x) + log₂(6 − x) ≥ 3 теңсіздігін шеш.",
+      "rightPrompt": "|2x + 1| ≥ 7 теңсіздігін шеш."
+    },
+    {
+      "subjectId": "kazakh-language",
+      "subject": "Қазақ тілі",
+      "leftId": "kazakh-language-v1-01",
+      "rightId": "kazakh-language-v2-06",
+      "leftVariant": 1,
+      "rightVariant": 2,
+      "similarity": 0.811,
+      "leftPrompt": "Құстың атауы дұрыс жазылған нұсқаны тап.",
+      "rightPrompt": "Өзен атауы дұрыс жазылған нұсқаны таңда."
+    },
+    {
+      "subjectId": "mathematics",
+      "subject": "Математика",
+      "leftId": "mathematics-v1-02",
+      "rightId": "mathematics-v6-05",
+      "leftVariant": 1,
+      "rightVariant": 6,
+      "similarity": 0.8,
+      "leftPrompt": "81^(3/4) мәнін тап.",
+      "rightPrompt": "∫₋₁³ 4 dx мәнін тап."
+    },
+    {
+      "subjectId": "mathematics",
+      "subject": "Математика",
+      "leftId": "mathematics-v3-19",
+      "rightId": "mathematics-v8-02",
+      "leftVariant": 3,
+      "rightVariant": 8,
+      "similarity": 0.8,
+      "leftPrompt": "log₂(x) + log₂(6 − x) ≥ 3 теңсіздігін шеш.",
+      "rightPrompt": "6x + 7 ≤ 8x − 1 теңсіздігін шеш."
+    },
+    {
+      "subjectId": "world-history",
+      "subject": "Дүниежүзі тарихы",
+      "leftId": "world-history-v7-16",
+      "rightId": "world-history-v9-16",
+      "leftVariant": 7,
+      "rightVariant": 9,
+      "similarity": 0.793,
+      "leftPrompt": "Төрт оқиғаның қай реті ертеден кешке қарай дұрыс берілген?",
+      "rightPrompt": "Құжаттар мен оқиғалардың қай реті ертеден кешке қарай дұрыс берілген?"
+    },
+    {
+      "subjectId": "mathematics",
+      "subject": "Математика",
+      "leftId": "mathematics-v3-19",
+      "rightId": "mathematics-v8-05",
+      "leftVariant": 3,
+      "rightVariant": 8,
+      "similarity": 0.783,
+      "leftPrompt": "log₂(x) + log₂(6 − x) ≥ 3 теңсіздігін шеш.",
+      "rightPrompt": "x² − 4x − 5 < 0 теңсіздігін шеш."
+    },
+    {
+      "subjectId": "mathematics",
+      "subject": "Математика",
+      "leftId": "mathematics-v3-19",
+      "rightId": "mathematics-v8-11",
+      "leftVariant": 3,
+      "rightVariant": 8,
+      "similarity": 0.766,
+      "leftPrompt": "log₂(x) + log₂(6 − x) ≥ 3 теңсіздігін шеш.",
+      "rightPrompt": "−2x² + 4x + 6 ≥ 0 теңсіздігін шеш."
+    },
+    {
+      "subjectId": "chemistry",
+      "subject": "Химия",
+      "leftId": "chemistry-v8-12",
+      "rightId": "chemistry-v9-08",
+      "leftVariant": 8,
+      "rightVariant": 9,
+      "similarity": 0.75,
+      "leftPrompt": "CH₃–CH(CH₃)–CH₂–CH=CH–CH₃ құрылымының жүйелік атауы қандай?",
+      "rightPrompt": "CH₃CH₂CH(OH)CH₃ қосылысының жүйелік атауы қандай?"
+    },
+    {
+      "subjectId": "mathematics",
+      "subject": "Математика",
+      "leftId": "mathematics-v1-02",
+      "rightId": "mathematics-v4-03",
+      "leftVariant": 1,
+      "rightVariant": 4,
+      "similarity": 0.741,
+      "leftPrompt": "81^(3/4) мәнін тап.",
+      "rightPrompt": "cos(5π/6) мәнін тап."
+    },
+    {
+      "subjectId": "mathematics",
+      "subject": "Математика",
+      "leftId": "mathematics-v1-02",
+      "rightId": "mathematics-v4-11",
+      "leftVariant": 1,
+      "rightVariant": 4,
+      "similarity": 0.741,
+      "leftPrompt": "81^(3/4) мәнін тап.",
+      "rightPrompt": "cos(π/4 − π/6) мәнін тап."
+    },
+    {
+      "subjectId": "physics",
+      "subject": "Физика",
+      "leftId": "physics-v4-06",
+      "rightId": "physics-v10-07",
+      "leftVariant": 4,
+      "rightVariant": 10,
+      "similarity": 0.738,
+      "leftPrompt": "Толқын ұзындығы 0,8 м, жиілігі 5 Гц. Толқын жылдамдығы қандай?",
+      "rightPrompt": "Толқынның таралу жылдамдығы 18 м/с, жиілігі 6 Гц. Толқын ұзындығын тап."
+    },
+    {
+      "subjectId": "mathematics",
+      "subject": "Математика",
+      "leftId": "mathematics-v1-02",
+      "rightId": "mathematics-v10-02",
+      "leftVariant": 1,
+      "rightVariant": 10,
+      "similarity": 0.733,
+      "leftPrompt": "81^(3/4) мәнін тап.",
+      "rightPrompt": "u₁ = 2, uₙ₊₁ = 2uₙ + 1. u₄ мәнін тап."
+    },
+    {
+      "subjectId": "mathematics",
+      "subject": "Математика",
+      "leftId": "mathematics-v2-12",
+      "rightId": "mathematics-v8-19",
+      "leftVariant": 2,
+      "rightVariant": 8,
+      "similarity": 0.732,
+      "leftPrompt": "2x−1≥5 және 3x+2<17 теңсіздіктер жүйесінің шешімі қандай?",
+      "rightPrompt": "(x + 2)/(x − 2) ≥ 0 және (x − 1)/(x + 4) < 0 теңсіздіктер жүйесін шеш."
+    },
+    {
+      "subjectId": "mathematics",
+      "subject": "Математика",
+      "leftId": "mathematics-v2-12",
+      "rightId": "mathematics-v8-10",
+      "leftVariant": 2,
+      "rightVariant": 8,
+      "similarity": 0.729,
+      "leftPrompt": "2x−1≥5 және 3x+2<17 теңсіздіктер жүйесінің шешімі қандай?",
+      "rightPrompt": "x ≥ 3 және x < 3 теңсіздіктер жүйесінің шешімдер жиынын тап."
+    },
+    {
+      "subjectId": "informatics",
+      "subject": "Информатика",
+      "leftId": "informatics-v3-05",
+      "rightId": "informatics-v7-10",
+      "leftVariant": 3,
+      "rightVariant": 7,
+      "similarity": 0.721,
+      "leftPrompt": "Python-да 0b1001 ^ 0b0011 нәтижесі қандай?",
+      "rightPrompt": "Python-да `\"  A   C  \".split()` нәтижесі қандай?"
+    }
+  ]
+}

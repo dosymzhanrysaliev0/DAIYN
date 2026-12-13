@@ -1,6 +1,6 @@
 const CACHE_PREFIX = "daiyn-ubt-";
-const CACHE_NAME = `${CACHE_PREFIX}shell-v21`;
-const SHELL = ["./", "./index.html", "./styles.css?v=7", "./theme.js?v=1", "./subject-guide.css", "./file-open.js", "./app.js?v=14", "./core.js?v=8", "./progress-store.js", "./data/manifest.json", "./data/exam-config.json", "./data/subject-specifications.json", "./privacy.html", "./404.html", "./manifest.webmanifest", "./favicon.svg"];
+const CACHE_NAME = `${CACHE_PREFIX}shell-v33`;
+const SHELL = ["./", "./index.html", "./styles.css?v=14", "./theme.js?v=2", "./subject-guide.css", "./file-open.js", "./app.js?v=31", "./library-content.js?v=1", "./core.js?v=12", "./progress-store.js?v=8", "./data/manifest.json", "./data/exam-config.json", "./data/subject-specifications.json", "./data/history-events.json", "./privacy.html", "./404.html", "./manifest.webmanifest", "./favicon.svg"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE_NAME).then(async (cache) => {
@@ -21,11 +21,15 @@ self.addEventListener("fetch", (event) => {
   if (event.request.method !== "GET") return;
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin || url.pathname.includes("/admin")) return;
-  if (url.pathname.endsWith(".json") && url.pathname.includes("/data/questions/")) {
-    event.respondWith(fetch(event.request).then(async (response) => {
-      if (response.ok) await caches.open(CACHE_NAME).then((cache) => cache.put(event.request, response.clone()));
+  const isManifest = url.pathname.endsWith("/data/manifest.json");
+  const isQuestionBank = url.pathname.endsWith(".json") && url.pathname.includes("/data/questions/");
+  if (isManifest || isQuestionBank) {
+    event.respondWith(fetch(event.request, { cache: "no-cache" }).then(async (response) => {
+      if (response.ok) {
+        await caches.open(CACHE_NAME).then((cache) => cache.put(event.request, response.clone())).catch(() => {});
+      }
       return response;
-    }).catch(async () => (await caches.match(event.request)) || new Response("Offline question data is unavailable", { status: 503 })));
+    }).catch(async () => (await caches.match(event.request)) || new Response("Offline test data is unavailable", { status: 503 })));
     return;
   }
   if (event.request.mode === "navigate") {

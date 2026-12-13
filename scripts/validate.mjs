@@ -1,7 +1,7 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { difficultyQuotas, validateQuestion, findDuplicatePrompts, findAnswerPositionImbalances } from "../site/core.js";
+import { MAX_PRACTICE_VARIANT, difficultyQuotas, validateQuestion, findDuplicatePrompts, findAnswerPositionImbalances } from "../site/core.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const readJson = async (name) => JSON.parse(await readFile(path.join(root, name), "utf8"));
@@ -11,6 +11,7 @@ const specificationIndex = await readJson("site/data/subject-specifications.json
 const errors = [];
 const warnings = [];
 const all = [];
+const questionIds = new Set();
 const manifestIds = new Set(manifest.subjects.map((subject) => subject.id));
 const specificationIds = new Set(specificationIndex.subjects.map((subject) => subject.id));
 const specificationById = new Map(specificationIndex.subjects.map((subject) => [subject.id, subject]));
@@ -49,6 +50,16 @@ function breakdown(questions) {
 }
 
 if (specificationIndex.checkedOn !== blueprint.checkedOn) errors.push("Specification source dates do not match the exam blueprint check date.");
+if (!/^\d{4}-\d{2}-\d{2}$/.test(blueprint.formatPageCheckedOn || "")
+  || blueprint.formatPageCheckedOn < blueprint.checkedOn) {
+  errors.push("Official exam format page needs a current, dated verification separate from the subject specification set.");
+}
+try {
+  const noticeSource = new URL(blueprint.applicantNoticeSource);
+  if (noticeSource.protocol !== "https:" || noticeSource.hostname !== "testcenter.kz") {
+    errors.push("The current applicant format notice must link to the official HTTPS NTC site.");
+  }
+} catch { errors.push("The current applicant format notice needs an official source URL."); }
 if (manifest.subjects.length !== 16) errors.push(`Expected 16 subject banks; found ${manifest.subjects.length}.`);
 if (specificationIds.size !== manifestIds.size || [...manifestIds].some((id) => !specificationIds.has(id))) errors.push("Official specification index must contain exactly one entry for each manifest subject.");
 for (const specification of specificationIndex.subjects) {
@@ -93,10 +104,22 @@ for (const subject of manifest.subjects) {
   const officialSections = new Set(specificationById.get(subject.id)?.officialSections || []);
   for (const question of questions) {
     errors.push(...validateQuestion(question, subject.id, topicIds));
+    if (questionIds.has(question.id)) errors.push(`Duplicate question ID: ${question.id}`);
+    questionIds.add(question.id);
     if (["auto-validated", "source-verified", "reviewed", "approved"].includes(question.reviewStatus) && !officialSections.has(question.officialSection)) errors.push(`${question.id}: officialSection осы пәннің 2026 спецификациясындағы бөліммен дәл сәйкес болуы керек`);
   }
-  const localCandidates = questions.filter((question) => ["auto-validated", "source-verified", "approved"].includes(question.reviewStatus) && Number.isInteger(question.practiceVariant));
-  for (let variant = 1; variant <= 5; variant += 1) {
+  const localCandidates = questions.filter((question) => ["source-verified", "approved"].includes(question.reviewStatus) && Number.isInteger(question.practiceVariant));
+  const templates = new Map();
+  for (const question of localCandidates) {
+    // Match near-identical wording even when punctuation, numbers or word order change.
+    const tokens = question.prompt.normalize("NFKC").toLowerCase().match(/[\p{L}\p{N}]+/gu) || [];
+    if (tokens.length < 6) continue;
+    const key = tokens.map((token) => /^\p{N}+$/u.test(token) ? "#" : token).sort().join(" ");
+    const previous = templates.get(key);
+    if (previous) warnings.push(`${subject.id}: мәтіні ұқсас тапсырмаларды салыстыр: ${previous} және ${question.id}.`);
+    else templates.set(key, question.id);
+  }
+  for (let variant = 1; variant <= MAX_PRACTICE_VARIANT; variant += 1) {
     const group = localCandidates.filter((question) => question.practiceVariant === variant);
     if (!group.length) continue;
     const levels = Object.fromEntries(["easy", "medium", "hard"].map((level) => [level, group.filter((question) => question.difficulty === level).length]));
@@ -110,6 +133,7 @@ if (JSON.stringify(manifest.mandatorySubjectIds) !== JSON.stringify(blueprint.ma
 if (blueprint.totalQuestions !== 120 || blueprint.maxPoints !== 140 || blueprint.durationSeconds !== 14400) errors.push("Official exam blueprint totals must remain 120 questions, 140 points and 240 minutes.");
 if (blueprint.partialScoringStatus !== "verified-against-current-rule-18") errors.push("Current profile scoring reference has not been verified.");
 if (!blueprint.formatSource || !blueprint.scoringRuleSource || !/^\d{4}-\d{2}-\d{2}$/.test(blueprint.checkedOn || "")) errors.push("Exam blueprint needs dated primary sources.");
+if (!/^\d{4}-\d{2}-\d{2}$/.test(blueprint.scoringRuleCheckedOn || "")) errors.push("Rule 18 scoring reference needs a separate verification date.");
 const mandatoryQuestionCount = blueprint.mandatory.reduce((sum, subject) => sum + subject.questions, 0);
 const mandatoryPoints = blueprint.mandatory.reduce((sum, subject) => sum + subject.maxPoints, 0);
 if (mandatoryQuestionCount !== 40 || mandatoryPoints !== 40) errors.push("Mandatory subject allocations must total 40 questions and 40 points.");
@@ -139,12 +163,12 @@ const checkedPositionGroups = [...positionGroups.values()].filter((size) => size
 for (const imbalance of findAnswerPositionImbalances(all)) warnings.push(`${imbalance.subjectId}/${imbalance.questionType}: ${imbalance.total} тексерілген тапсырмада дұрыс жауап орындарының таралуын қайта қара (${imbalance.counts.join("/")}; бір орынның үлесі ${(imbalance.maxShare * 100).toFixed(0)}%).`);
 if (!checkedPositionGroups) warnings.push("Дұрыс жауап позициялары әзірге бағаланбады: әр пән/тапсырма түрі үшін кемінде 20 автоматты тексерілген не адам қараған тапсырма қажет.");
 if (approved === 0) warnings.push("0 questions are expert-approved; official-format approved-pool modes remain unavailable.");
-if (approved < blueprint.totalQuestions) warnings.push(`Approved pool is ${approved}/${blueprint.totalQuestions}; no full-length exam can be offered yet.`);
+if (approved < blueprint.totalQuestions) warnings.push(`Approved pool is ${approved}/${blueprint.totalQuestions}; the public full-length exam remains unavailable.`);
 if (errors.length) {
   console.error(`Validation failed with ${errors.length} issue(s):\n- ${errors.join("\n- ")}`);
   process.exitCode = 1;
 } else {
   console.log(`Question data valid: ${manifest.subjects.length} subjects, ${total} questions, ${approved} approved.`);
-  console.log(`Official blueprint metadata valid: ${blueprint.totalQuestions} questions, ${blueprint.maxPoints} points, ${blueprint.durationSeconds / 60} minutes. Content remains incomplete.`);
+  console.log(`Official blueprint metadata valid: ${blueprint.totalQuestions} questions, ${blueprint.maxPoints} points, ${blueprint.durationSeconds / 60} minutes.`);
   for (const warning of warnings) console.warn(`CONTENT STATUS: ${warning}`);
 }

@@ -1,5 +1,6 @@
-import { prepareTestQuestions, prepareFullExamQuestions, preparePracticeQuestions, getPracticeVariantCounts, isValidPracticeSelection, scoreTest, findDuplicatePrompts, validateQuestion } from "./core.js?v=8";
-import { clearSavedProgress, exportSavedProgress, importSavedProgress, loadSavedProgress, normalizeProgress, saveSavedProgress } from "./progress-store.js";
+import { prepareTestQuestions, prepareFullExamQuestions, preparePracticeQuestions, isValidPracticeSelection, scoreTest, findDuplicatePrompts, validateQuestion, resolvePracticeMode, isPrivateExamPreview, getMatchingOptions, getWeakTopics, scheduleSpacedReview, validateExamConfiguration, shuffle } from "./core.js?v=12";
+import { clearSavedProgress, emptyProgress, exportSavedProgress, importSavedProgress, loadSavedProgress, normalizeProgress, saveSavedProgress } from "./progress-store.js?v=8";
+import { additionalStudyMaterials } from "./library-content.js?v=1";
 
 const app = document.querySelector("#app");
 const questionCache = new Map();
@@ -10,7 +11,27 @@ let mandatorySubjectIds = [];
 let comboPairs = [];
 let subjectById = new Map();
 let practiceVariantsBySubject = new Map();
-const localDevelopment = ["localhost", "127.0.0.1", "[::1]", "::1"].includes(location.hostname);
+let localDevelopment = false;
+let modalTrigger = null;
+let renderedView = "";
+let historyEvents = null;
+let historyRequest = null;
+let historyQuizQuestions = null;
+const historyAnswerOptions = new Map();
+const historyPageSize = 30;
+const historyQuizSize = 10;
+const PREVIEW_ACCOUNT_KEY = "daiyn-preview-account";
+const previewAccountMethods = { google: "Google", email: "электрондық пошта" };
+let previewAccountMethod = "";
+
+function setPreviewAccount(method) {
+  previewAccountMethod = method;
+  state.authDeleteConfirm = false;
+  try {
+    if (method) sessionStorage.setItem(PREVIEW_ACCOUNT_KEY, method);
+    else sessionStorage.removeItem(PREVIEW_ACCOUNT_KEY);
+  } catch { /* The preview can still be used in tabs with storage disabled. */ }
+}
 
 const materials = [
   { id: "math", subject: "Математикалық сауаттылық", title: "Пайыз бен пропорция", tag: "Қысқа конспект", icon: "%", time: "5 мин", intro: "Пайызды табу, бөлікті есептеу және күнделікті есептерге қолдану.", sections: ["1% дегеніміз — санның жүзден бір бөлігі. Мысалы, 800-дің 1%-ы: 800 ÷ 100 = 8.", "Санның p%-ын табу: санды p-ға көбейтіп, 100-ге бөл. 800-дің 15%-ы: 800 × 15 ÷ 100 = 120.", "Жеңілдіктен кейінгі баға = бастапқы баға − жеңілдік сомасы. Баға 20% арзандаса, жаңа баға бастапқының 80%-ы болады."], check: "Өзіңді тексер: 2 000 ₸-нің 10%-ы қанша?" },
@@ -18,10 +39,31 @@ const materials = [
   { id: "biology", subject: "Биология", title: "Жасушаға шолу", tag: "Қысқа конспект", icon: "◉", time: "6 мин", intro: "Жасуша — тірі ағзаның құрылымдық және қызметтік бірлігі.", sections: ["Жасуша мембранасы заттардың кіруі мен шығуын реттейді.", "Ядро тұқым қуалайтын ақпаратты сақтайды және жасуша әрекетін басқарады.", "Митохондрия энергия түзуге, рибосома нәруыз синтезіне қатысады. Өсімдік жасушасындағы хлоропласт фотосинтез жүргізеді."], check: "Өзіңді тексер: нәруыз қай органоидта синтезделеді?" },
   { id: "chemistry", subject: "Химия", title: "Зат мөлшері және формула", tag: "Қысқа конспект", icon: "⚗", time: "6 мин", intro: "Есепті бастамас бұрын берілген шамаларды және олардың өлшем бірлігін жаз.", sections: ["Зат мөлшері n мольмен өлшенеді. Бөлшек саны N = n × Nₐ формуласымен табылады.", "Молярлық масса M — бір моль заттың массасы. Масса m = n × M.", "Реакция теңдеуін теңестіріп, коэффициенттер арқылы заттардың мольдік қатынасын тап."], check: "Өзіңді тексер: 2 моль судың молярлық массасын ескеріп, массасын қалай табасың?" },
   { id: "reading", subject: "Оқу сауаттылығы", title: "Мәтінді талдаудың үш қадамы", tag: "Оқу әдісі", icon: "¶", time: "4 мин", intro: "Алдымен сұрақты түсін, содан кейін мәтіннен дәлел ізде.", sections: ["Сұрақтағы тірек сөздерді белгіле: себеп, мақсат, қорытынды, автор пікірі.", "Мәтіннің тиісті бөлігін қайта оқып, жауапты дәлелдейтін сөйлемді тап.", "Өз біліміңмен толықтырып жібермей, тек мәтінде берілген ақпаратқа сүйен."], check: "Өзіңді тексер: автордың пікірін дәлелденген деректен қалай ажыратасың?" },
-  { id: "physics", subject: "Физика", title: "Қозғалыс пен күш формулалары", tag: "Формула парағы", icon: "∑", time: "5 мин", intro: "Формула қолданарда шамалардың өлшем бірліктерін бір жүйеге келтір.", sections: ["Жылдамдық: v = s/t. Жол: s = vt. Уақыт: t = s/v.", "Үдеу: a = (v − v₀)/t. Күш: F = ma.", "Ом заңы: U = IR. Кернеу вольтпен, ток ампермен, кедергі оммен өлшенеді."], check: "Өзіңді тексер: 12 В кернеу мен 3 Ом кедергі болса, ток күші неше ампер?" },
+  { id: "physics", subject: "Физика", title: "Қозғалыс пен күш формулалары", tag: "Формула парағы", icon: "∑", time: "5 мин", intro: "Формула қолданарда шамалардың өлшем бірліктерін бір жүйеге келтір.", sections: ["Бірқалыпты қозғалыста v = s/t, сондықтан s = vt.", "Тұрақты үдеуде v = v₀ + at, ал орын ауыстыру Δx = v₀t + at²/2. Нәтижелік күш: F = ma.", "Ом заңы: U = IR. Кернеу вольтпен, ток ампермен, кедергі оммен өлшенеді."], check: "Өзіңді тексер: 12 В кернеу мен 3 Ом кедергі болса, ток күші неше ампер?" },
+  { id: "english", subject: "Ағылшын тілі", title: "Present tenses және сөз тіркесі", tag: "Грамматика", icon: "A", time: "6 мин", intro: "Уақыт мәні мен іс-әрекет түрін ажыратып, сөйлемдегі форманы таңда.", sections: ["Present Simple — тұрақты әдет немесе факті: I study every day.", "Present Continuous — сөйлеп тұрған сәттегі әрекет: I am studying now.", "Present Perfect — өткен тәжірибе мен қазіргі нәтиже байланысы: I have studied this lesson.", "Present Perfect формасы: have/has + етістіктің үшінші формасы. Дұрыс етістікке әдетте -ed жалғанады."], check: "Өзіңді тексер: «Мен қазір оқып жатырмын» ағылшын тілінде қалай?" },
+  ...additionalStudyMaterials,
+];
+
+const topicFlashcards = [
+  { topic: "Математика", prompt: "√(a²) неге тең?", answer: "√(a²) = |a|" },
+  { topic: "Физика", prompt: "Ньютонның екінші заңы?", answer: "F = ma" },
+  { topic: "Химия", prompt: "Мольдік зат мөлшері қай формуламен есептеледі?", answer: "n = m/M" },
+  { topic: "Геометрия", prompt: "Тік төртбұрыш ауданы?", answer: "S = ab" },
+  { topic: "Қазақстан тарихы", prompt: "Қазақ хандығы қай ғасырда құрылды?", answer: "XV ғасыр" },
+  { topic: "Ағылшын тілі", prompt: "Present Perfect құрылысы?", answer: "have/has + үшінші форма" },
+  { topic: "Биология", prompt: "Эукариот жасушасында аэробты тыныс алудың негізгі кезеңдері қай органоидта жүреді?", answer: "Митохондрия" },
+  { topic: "Математика", prompt: "Квадрат теңдеудің дискриминанты қалай табылады?", answer: "D = b² − 4ac" },
+  { topic: "География", prompt: "1:50 000 масштабында картадағы 2 см жерде неше километр болады?", answer: "1 км" },
+  { topic: "Қазақ тілі", prompt: "«Кітап — білім көзі» сөйлемінде сызықша неге қойылған?", answer: "Бастауыш пен баяндауыш атау тұлғалы зат есімнен жасалған." },
 ];
 
 const tables = {
+  english: { title: "Ағылшын тілі · Present формалары", columns: ["Форма", "Қолдану", "Мысал"], rows: [
+    ["Present Simple", "Тұрақты іс-әрекет/факт", "I study every day."],
+    ["Present Continuous", "Сөйлеп тұрған сәт", "I am studying now."],
+    ["Present Perfect", "Өткен тәжірибе мен қазіргі нәтиже", "I have studied this lesson."],
+    ["Present Perfect Continuous", "Ұзаққа созылған әрекет", "I have been studying for one hour."],
+  ] },
   history: { title: "Қазақстан тарихы · кезеңдер", columns: ["Кезең", "Негізгі ұғым", "Өзіңе сұрақ"], rows: [
     ["Ежелгі дәуір", "Сақ, үйсін, қаңлы, ғұн", "Әр бірлестіктің орналасқан аймағын есіңе түсір."],
     ["Ерте орта ғасыр", "Түрік қағанаттары", "Қағанаттардың құрылуы мен бөлінуін ретімен айт."],
@@ -31,7 +73,14 @@ const tables = {
     ["Тәуелсіздік кезеңі", "Тәуелсіз Қазақстан", "Негізгі оқиғаларды уақыт сызығына орналастыр."],
   ] },
   physics: { title: "Физика · жиі қолданылатын формулалар", columns: ["Шама", "Формула", "Өлшем бірлігі"], rows: [
-    ["Жылдамдық", "v = s / t", "м/с"], ["Үдеу", "a = Δv / t", "м/с²"], ["Күш", "F = m · a", "Н"], ["Қысым", "p = F / S", "Па"], ["Электр кернеуі", "U = I · R", "В"], ["Жұмыс", "A = F · s", "Дж"],
+    ["Жылдамдық", "v = s / t", "м/с"], ["Үдеу", "a = Δv / t", "м/с²"], ["Күш", "F = m · a", "Н"], ["Қысым", "p = F / S", "Па"], ["Электр кернеуі", "U = I · R", "В"], ["Тұрақты күштің жұмысы", "A = F · s · cos α", "Дж"],
+    ["Орын ауыстыру (тұрақты үдеуде)", "Δx = v₀t + at²/2", "м"],
+  ] },
+  mathematics: { title: "Математика · квадрат теңдеу", columns: ["Шарт", "Нәтиже", "Формула"], rows: [
+    ["ax² + bx + c = 0, a ≠ 0", "Дискриминант", "D = b² − 4ac"],
+    ["D > 0", "Екі нақты түбір", "x = (−b ± √D)/(2a)"],
+    ["D = 0", "Бір қос түбір", "x = −b/(2a)"],
+    ["D < 0", "Нақты түбір жоқ", "—"],
   ] },
   chemistry: { title: "Химия · есепке керек байланыстар", columns: ["Шама", "Формула", "Есте сақта"], rows: [
     ["Зат мөлшері", "n = m / M", "m — масса, M — молярлық масса"], ["Бөлшек саны", "N = n · Nₐ", "Nₐ ≈ 6,02 × 10²³ моль⁻¹"], ["Массалық үлес", "ω = m(элемент) / m(зат)", "Қажет болса 100%-ға көбейт"], ["Тығыздық", "ρ = m / V", "Өлшем бірліктерін сәйкестендір"],
@@ -41,8 +90,8 @@ const tables = {
   ] },
 };
 
-const store = { attempts: [], checks: {}, tasks: [], minutesByDate: {}, readMaterials: [], reports: [], activeTest: null, latestResult: null };
-const state = { view: "home", testMode: "combo", comboIndex: 0, singleSubject: "math-literacy", practiceVariant: 1, libraryTab: "books", tableId: "history", scheduleWeekOffset: 0, readerId: null, activeTest: null, finishConfirm: false, timer: null, loadingTest: false, saveError: false, resumeAvailable: false, importInput: null, reportQuestionId: null, reportDraftText: "" };
+const store = emptyProgress();
+const state = { view: "home", testMode: "combo", comboIndex: 0, singleSubject: "math-literacy", practiceVariant: 1, libraryTab: "books", tableId: "history", scheduleWeekOffset: 0, readerId: null, activeTest: null, finishConfirm: false, timer: null, loadingTest: false, saveError: false, resumeAvailable: false, importInput: null, reportQuestionId: null, reportDraftText: "", progressMetric: "score", selectedProgressDate: "", historyRegion: "kazakhstan", historyQuery: "", historyCentury: "all", historyIndex: 0, historyVisibleCount: historyPageSize, historyFlashRevealed: false, historyTestIndex: 0, historyTestScore: 0, historyTestAnswered: false, topicFlashIndex: 0, topicFlashRevealed: false, authMode: "login", authNotice: "", authDeleteConfirm: false };
 let saveQueue = Promise.resolve(true);
 
 function saveStore() {
@@ -60,15 +109,22 @@ function saveStore() {
 function subjectName(id) { return subjectById.get(id)?.name || id; }
 function subjectIcon(id) { return subjectById.get(id)?.icon || "•"; }
 function comboNames(ids) { return ids.map(subjectName); }
+function savedComboIndex() {
+  const pair = store.studyProfile.profileSubjectIds;
+  return comboPairs.findIndex(([first, second]) => pair[0] === first && pair[1] === second);
+}
 async function getSubjectData(id) {
   if (questionCache.has(id)) return questionCache.get(id);
   const subject = subjectById.get(id);
   if (!subject) throw new Error("Пән тізімнен табылмады.");
-  const request = fetch(`./data/${subject.file.replace(/^\.\//, "")}`, { cache: "default" }).then(async (response) => {
+  const url = new URL(subject.file, new URL("./data/", location.href));
+  if (subject.bankVersion) url.searchParams.set("v", subject.bankVersion);
+  const request = fetch(url, { cache: "default" }).then(async (response) => {
     if (!response.ok) throw new Error(`${subject.name}: сұрақ файлы ашылмады (${response.status}).`);
     const data = await response.json();
     if (data.subjectId !== id || !Array.isArray(data.topics)) throw new Error(`${subject.name}: сұрақ файлының құрылымы дұрыс емес.`);
-    const errors = data.topics.flatMap((topic) => topic.questions.flatMap((question) => validateQuestion(question, id, new Set(data.topics.map((item) => item.id)))));
+    const topicIds = new Set(data.topics.map((topic) => topic.id));
+    const errors = data.topics.flatMap((topic) => topic.questions.flatMap((question) => validateQuestion(question, id, topicIds)));
     if (errors.length) throw new Error("Сұрақ файлында тексеруді қажет ететін қате бар.");
     return data;
   }).catch((error) => { questionCache.delete(id); throw error; });
@@ -93,7 +149,7 @@ function testNotice() {
   const questionCount = manifest.subjects.reduce((sum, subject) => sum + subject.questionCount, 0);
   const approvedCount = manifest.subjects.reduce((sum, subject) => sum + subject.approvedQuestionCount, 0);
   const readyVariants = [...practiceVariantsBySubject.values()].flat().filter((item) => item.ready).length;
-  const localNote = localDevelopment ? `Жергілікті әзірлеуде автоматты тексерілген және дереккөзбен салыстырылған сұрақтар белгісімен көрсетіледі; олар сарапшы мақұлдаған деп саналмайды.` : `Бір пәндік дайын нұсқалар сарапшы мақұлдаған сұрақтардан құралады.`;
+  const localNote = localDevelopment ? `Жаттығуда дереккөзбен салыстырылған сұрақтар да қолжетімді.` : `Бір пәндік дайын нұсқалар сарапшы мақұлдаған сұрақтардан құралады.`;
   return `<div class="notice"><span aria-hidden="true">ⓘ</span><span><strong>Сұрақ мәртебесі ашық көрсетіледі.</strong> Қазір 16 пәнде ${questionCount} үлгі сұрақ бар; сарапшы мақұлдағаны — ${approvedCount}. Жеке 20 сұрақтық дайын нұсқа: ${readyVariants}. ${localNote} Толық 120 сұрақтық комбо режимі сақталған. Сайттағы нәтиже ҰТО-ның ресми нәтижесі емес.</span></div>`;
 }
 function metric(value, label) { return `<div class="format-metric"><strong>${value}</strong><small>${label}</small></div>`; }
@@ -102,45 +158,16 @@ function homeView() {
   const attempts = store.attempts.length;
   const best = attempts.length ? Math.max(...store.attempts.map(accuracy)) : null;
   const totalAnswers = store.attempts.reduce((sum, attempt) => sum + attempt.correct, 0);
-  const minutesToday = store.minutesByDate[todayKey()] || 0;
-  document.querySelector("#today-progress-label").textContent = `${minutesToday} / 30 мин`;
-  document.querySelector(".help-progress i").style.width = `${Math.min(100, Math.round(minutesToday / 30 * 100))}%`;
   const latest = store.attempts[0];
   return `${pageHeading("БҮГІННЕН БАСТА", "Сәлем! Қай пәннен бастаймыз?", "Тегін демо-тест тапсыр, қысқа конспект оқы немесе өзіңе ыңғайлы оқу кестесін жаса.")}
-    <section class="hero"><div class="hero-copy"><div class="eyebrow">ТӨЛЕМСІЗ ДАЙЫНДЫҚ АЛАҢЫ</div><h1>ҰБТ-ға дайындал. Қолыңнан келеді.</h1><p>Комбо сынақ немесе бір пәнді таңда. Әр жауаптан кейін нені қайталау керегін көр.</p><div class="hero-actions"><button class="button button-primary" data-action="choose-combo">Комбо тест таңдау</button><button class="button button-white" data-action="choose-single">Бір пәнді таңдау</button></div></div><div class="hero-art" aria-hidden="true"><div class="hero-art-ring"><div class="hero-art-inner">✓</div></div><div class="hero-art-caption">ӨЗ ҚАРҚЫНЫҢМЕН ОҚЫ</div></div></section>
+    <section class="hero"><div class="hero-copy"><div class="eyebrow">ТӨЛЕМСІЗ ДАЙЫНДЫҚ АЛАҢЫ</div><h2>ҰБТ-ға дайындал. Қолыңнан келеді.</h2><p>Комбо сынақ немесе бір пәнді таңда. Әр жауаптан кейін нені қайталау керегін көр.</p><div class="hero-actions"><button class="button button-primary" data-action="choose-combo">Комбо тест таңдау</button><button class="button button-white" data-action="choose-single">Бір пәнді таңдау</button></div></div><div class="hero-art" aria-hidden="true"><div class="hero-art-ring"><div class="hero-art-inner">✓</div></div><div class="hero-art-caption">ӨЗ ҚАРҚЫНЫҢМЕН ОҚЫ</div></div></section>
     <div class="section-row"><div><div class="eyebrow">ӨЗІҢЕ ЫҢҒАЙЛЫСЫН ТАҢДА</div><h2>Қалай дайындалғың келеді?</h2></div><button class="section-link" data-view="tests">Барлық тест түрі</button></div>
     <div class="mode-grid"><button class="mode-card combo" data-action="choose-combo"><span class="mode-icon">✳</span><span class="mode-copy"><strong>Комбо тест</strong><small>Үш міндетті пән мен екі бейіндік пәннен қысқа демо.</small></span><span class="mode-arrow" aria-hidden="true">+</span></button><button class="mode-card single" data-action="choose-single"><span class="mode-icon">◉</span><span class="mode-copy"><strong>Жеке пән</strong><small>Бір пәнге назар аударып, біліміңді тексер.</small></span><span class="mode-arrow" aria-hidden="true">+</span></button></div>
     <div class="stats-row"><div class="stat-card"><span class="stat-icon">▤</span><span class="stat-copy"><small>Аяқтаған тест</small><strong>${attempts}</strong></span></div><div class="stat-card"><span class="stat-icon coral">◎</span><span class="stat-copy"><small>Ең жоғары ұпай үлесі</small><strong>${best === null ? "—" : `${best}%`}</strong></span></div><div class="stat-card"><span class="stat-icon blue">✓</span><span class="stat-copy"><small>Дұрыс жауап</small><strong>${totalAnswers}</strong></span></div></div>
-    <div class="section-row"><div><div class="eyebrow">ҰБТ ҚҰРЫЛЫМЫ · 2026</div><h2>Ресми форматтан хабардар бол</h2></div></div>
-    <div class="two-column"><section class="format-card"><div class="eyebrow">ҰТО ЖАРИЯЛАҒАН АҚПАРАТ</div><h2>ҰБТ-ның қолданыстағы құрылымы</h2><div class="format-metrics">${metric("5", "пән")}${metric("120", "тапсырма")}${metric("140", "ең жоғары балл")}${metric("240", "минут")}</div><small class="source-note">Бұл сайттағы тесттер оқу үлгісі, ресми сынақ емес. <a href="https://testcenter.kz/?page_id=23360" target="_blank" rel="noreferrer">ҰТО бетін ашу</a></small></section><section class="card recent-card"><div class="eyebrow">СОҢҒЫ НӘТИЖЕ</div>${latest ? `<div class="recent-empty"><span class="empty-icon">✓</span><strong>${escapeHtml(latest.title)}</strong><p>${formatDate(latest.date, { day: "numeric", month: "long" })} · ${latest.correct}/${latest.total} дұрыс · ${accuracy(latest)}% ұпай үлесі</p><button class="button button-quiet button-small" data-action="show-latest-result">Нәтижені талдау</button></div>` : `<div class="recent-empty"><span class="empty-icon">✦</span><strong>Алғашқы қадамыңды жаса</strong><p>Бір тест тапсырсаң, нәтижең осы жерде сақталады.</p><button class="button button-quiet button-small" data-view="tests">Тестті таңдау</button></div>`}</section></div>
+    <div class="section-row"><div><div class="eyebrow">ҰТО ЖАРИЯЛАҒАН АҒЫМДАҒЫ ҚҰРЫЛЫМ</div><h2>Ресми форматтан хабардар бол</h2></div></div>
+    <div class="two-column"><section class="format-card"><div class="eyebrow">ҰТО ЖАРИЯЛАҒАН АҚПАРАТ</div><h2>ҰБТ-ның қолданыстағы құрылымы</h2><div class="format-metrics">${metric("5", "пән")}${metric("120", "тапсырма")}${metric("140", "ең жоғары балл")}${metric("240", "минут")}</div><small class="source-note">Бұл сайттағы тесттер оқу үлгісі, ресми сынақ емес. <a href="https://testcenter.kz/?page_id=23360" target="_blank" rel="noopener noreferrer">ҰТО бетін ашу</a></small></section><section class="card recent-card"><div class="eyebrow">СОҢҒЫ НӘТИЖЕ</div>${latest ? `<div class="recent-empty"><span class="empty-icon">✓</span><strong>${escapeHtml(latest.title)}</strong><p>${formatDate(latest.date, { day: "numeric", month: "long" })} · ${latest.correct}/${latest.total} дұрыс · ${accuracy(latest)}% ұпай үлесі</p><button class="button button-quiet button-small" data-action="show-latest-result">Нәтижені талдау</button></div>` : `<div class="recent-empty"><span class="empty-icon">✦</span><strong>Алғашқы қадамыңды жаса</strong><p>Бір тест тапсырсаң, нәтижең осы жерде сақталады.</p><button class="button button-quiet button-small" data-view="tests">Тестті таңдау</button></div>`}</section></div>
     <div class="section-row"><div><div class="eyebrow">ТЕГІН МАТЕРИАЛДАР</div><h2>Оқу мен қайталауды бірге жаса</h2></div><button class="section-link" data-view="library">Кітапхана</button></div>
     ${testNotice()}`;
-}
-
-function approvedBreakdown(subjectId) {
-  const subject = subjectById.get(subjectId);
-  return subject?.approvedBreakdown || { difficulty: {}, questionTypes: {}, contextGroups: {} };
-}
-
-function readinessForSubject(subjectId, plan) {
-  const subject = subjectById.get(subjectId);
-  if (!subject) return { ready: false, reasons: [`${subjectId}: пән табылмады`] };
-  const counts = approvedBreakdown(subjectId);
-  const reasons = [];
-  if ((subject.approvedQuestionCount || 0) < plan.questionCount) reasons.push(`${subject.name}: ${subject.approvedQuestionCount || 0}/${plan.questionCount} мақұлданған`);
-  for (const [level, required] of Object.entries(plan.difficulty || {})) {
-    const available = counts.difficulty?.[level] || 0;
-    if (available < required) reasons.push(`${subject.name}: ${level} деңгейі ${available}/${required}`);
-  }
-  for (const [type, required] of Object.entries(plan.questionTypes || {})) {
-    const available = counts.questionTypes?.[type] || 0;
-    if (available < required) reasons.push(`${subject.name}: ${type} ${available}/${required}`);
-  }
-  for (const group of plan.contextGroups || []) {
-    const available = counts.contextGroups?.[group.questionType]?.[String(group.size)] || 0;
-    if (available < group.sets) reasons.push(`${subject.name}: ${group.size} сұрақтық мәнмәтін ${available}/${group.sets}`);
-  }
-  return { ready: reasons.length === 0, reasons };
 }
 
 function singlePracticeReadiness(subjectId) {
@@ -150,24 +177,30 @@ function singlePracticeReadiness(subjectId) {
 
 function fullExamReadiness(profileSubjectIds) {
   const ids = [...examConfig.mandatorySubjectIds, ...profileSubjectIds];
-  const checks = ids.map((id) => readinessForSubject(id, examConfig.subjectBlueprints?.[id] || examConfig.profileSubject));
-  return { ready: checks.every((check) => check.ready), reasons: checks.flatMap((check) => check.reasons) };
+  const reasons = ids.flatMap((id) => {
+    const readiness = subjectById.get(id)?.fullExam;
+    return readiness?.ready ? [] : [readiness?.reason || `${subjectName(id)} пәнінің сұрақ қоры әзірге қолжетімсіз.`];
+  });
+  return { ready: reasons.length === 0, reasons };
 }
 
 function testsView() {
   const combo = comboPairs[state.comboIndex] || comboPairs[0];
   const selectedSubject = subjects.find((subject) => subject.id === state.singleSubject) || subjects[0];
-  const selectedVariant = (practiceVariantsBySubject.get(selectedSubject?.id) || []).find((item) => item.variant === state.practiceVariant);
   const singleStatus = selectedSubject ? singlePracticeReadiness(selectedSubject.id) : { ready: false };
   const fullStatus = fullExamReadiness(combo);
+  const fullEligibility = isPrivateExamPreview(manifest)
+    ? "Жабық Private Preview дереккөзі салыстырылған сұрақтарды қолдануы мүмкін. Бұл мәртебе сарапшы мақұлдауы емес; нәтиже ресми ҰБТ нәтижесі саналмайды."
+    : "Толық режимде сарапшы мақұлдаған сұрақтар қолданылады.";
+  const comboReady = localDevelopment || [...mandatorySubjectIds, ...combo].every((id) => (subjectById.get(id)?.approvedQuestionCount || 0) >= 3);
   const resumeNotice = state.activeTest && !state.activeTest.finished
     ? `<section class="test-resume-banner"><div><strong>Тестің жалғасып жатыр</strong><small>${escapeHtml(state.activeTest.title)} · ${formatTime(Math.ceil((state.activeTest.endsAt - Date.now()) / 1000))} қалды</small></div><button class="button button-primary button-small" data-action="resume-test">Тестке оралу</button></section>`
     : "";
-  const comboCard = `<section class="card selector-card"><div class="selector-section"><div class="selector-title"><strong>Бейіндік пән жұбын таңда</strong><small>Толық оқу мерзіміне арналған ҰТО тізімі.</small></div><div class="choice-grid">${comboPairs.map((pair,index)=>`<button class="subject-choice ${index === state.comboIndex ? "selected" : ""}" data-action="combo-choice" data-index="${index}" aria-pressed="${index === state.comboIndex}"><span class="subject-mark">${index + 1}</span>${escapeHtml(comboNames(pair).join(" + "))}</button>`).join("")}</div></div><div class="test-start-row"><p><strong>${escapeHtml(comboNames(combo).join(" + "))}</strong><br>15 үлгі сұрақ · 20 минут · қысқа демо</p><button class="button button-primary" data-action="start-combo" ${state.loadingTest ? "disabled" : ""}>${state.loadingTest ? "Сұрақтар жүктелуде…" : "Қысқа демоны бастау"}</button></div></section>
-    <section class="card selector-card"><div class="section-row"><div><div class="eyebrow">ТОЛЫҚ ҰБТ ҮЛГІСІ</div><h2>120 сұрақ · 140 ұпай · 240 минут</h2></div></div><p class="source-note">Үш міндетті пән және таңдалған екі бейіндік пән. Тек сараптамадан мақұлданған сұрақтар алынады.</p>${fullStatus.ready ? `<p class="notice"><span>✓</span><span>Қажетті сұрақ қоры дайын.</span></p>` : `<details class="notice"><summary>Неге әзірше басталмайды?</summary><span>${escapeHtml(fullStatus.reasons.join(" · "))}</span></details>`}<div class="test-start-row"><p><strong>${escapeHtml(comboNames(combo).join(" + "))}</strong><br>ҰТО-ның ресми тесті емес; оқу симуляциясы.</p><button class="button button-primary" data-action="start-full-exam" ${state.loadingTest || !fullStatus.ready ? "disabled" : ""}>Толық симуляцияны бастау</button></div></section><div class="notice"><span aria-hidden="true">ⓘ</span><span>Қысқа демода тексерілмеген үлгілер болуы мүмкін, ол ресми балл бермейді. Толық режим сарапшы мақұлдаған сұрақ қоры жеткілікті болғанда ғана ашылады. <a href="https://testcenter.kz/?page_id=23360" target="_blank" rel="noreferrer">ҰТО форматы мен пәндері</a>.</span></div>`;
-  const singleCard = `<section class="card selector-card"><div class="selector-title"><strong>Бір пәннен 20 сұрақ</strong><small>Пәнді басып, дайын нұсқалардың бірін таңда.</small></div><div class="subject-catalog">${subjects.map((subject)=>`<button class="subject-tile ${state.singleSubject === subject.id ? "selected" : ""}" data-action="single-choice" data-subject="${subject.id}" aria-pressed="${state.singleSubject === subject.id}"><strong>${escapeHtml(subject.name)}</strong><small>20 сұрақ</small></button>`).join("")}</div><div class="selector-section"><div class="selector-title"><strong>${escapeHtml(selectedSubject?.name || "Пән")}: тест нұсқасын таңда</strong><small>Әр нұсқада 20 қайталанбайтын сұрақ болады.</small></div><div class="choice-grid practice-variant-grid">${[1,2,3,4,5].map((variant)=>{const item=(practiceVariantsBySubject.get(selectedSubject?.id)||[]).find((entry)=>entry.variant===variant);const ready=Boolean(item?.ready);return `<button class="subject-choice ${state.practiceVariant===variant?"selected":""}" data-action="practice-variant" data-variant="${variant}" aria-pressed="${state.practiceVariant===variant}" ${ready?"":"disabled"}><span class="subject-mark">${variant}</span>${variant}-нұсқа${ready?"":" · дайындалуда"}</button>`;}).join("")}</div></div><div class="test-start-row"><p><strong>${escapeHtml(selectedSubject?.name || "")}</strong><br>${state.practiceVariant}-нұсқа · 20 сұрақ · 30 минут${selectedVariant?.ready?` · ${selectedVariant.levels.easy}/${selectedVariant.levels.medium}/${selectedVariant.levels.hard} деңгей үлесі`:""}</p><button class="button button-primary" data-action="start-subject-practice" ${state.loadingTest || !singleStatus.ready ? "disabled" : ""}>${state.loadingTest ? "Жүктелуде…" : "20 сұрақты бастау"}</button></div>${!singleStatus.ready?`<p class="source-note">Бұл нұсқаның 20 сұрағы әлі дайын емес. Толық сұрақ қоры қосылғанда осы жерден іске қосылады.</p>`:""}<div class="notice"><span aria-hidden="true">ⓘ</span><span>${localDevelopment?"Жергілікті әзірлеуде auto-validated және source-verified мәртебесіндегі сұрақтар қолданылуы мүмкін. Сарапшы мақұлдамаған сұрақтар солай белгіленеді.":"Жария нұсқада тек сарапшы мақұлдаған сұрақтар қолданылады."} Толық комбо ҰБТ режимі бөлек сақталған.</span></div></section>`;
+  const comboCard = `<section class="card selector-card"><div class="selector-section"><div class="selector-title"><strong>Бейіндік пән жұбын таңда</strong><small>Толық оқу мерзіміне арналған ҰТО тізімі.</small></div><div class="choice-grid">${comboPairs.map((pair,index)=>`<button class="subject-choice ${index === state.comboIndex ? "selected" : ""}" data-action="combo-choice" data-index="${index}" aria-pressed="${index === state.comboIndex}"><span class="subject-mark">${index + 1}</span>${escapeHtml(comboNames(pair).join(" + "))}</button>`).join("")}</div></div><div class="test-start-row"><p><strong>${escapeHtml(comboNames(combo).join(" + "))}</strong><br>15 үлгі сұрақ · 20 минут · қысқа демо</p><button class="button button-primary" data-action="start-combo" ${state.loadingTest || !comboReady ? "disabled" : ""}>${state.loadingTest ? "Сұрақтар жүктелуде…" : comboReady ? "Қысқа демоны бастау" : "Сұрақтар дайындалуда"}</button></div>${comboReady ? "" : '<p class="source-note">Бұл жария build үшін мақұлданған сұрақ саны әлі жеткіліксіз. Дайын болғанда демо ашылады.</p>'}</section>
+    <section class="card selector-card"><div class="section-row"><div><div class="eyebrow">ТОЛЫҚ ҰБТ ҮЛГІСІ</div><h2>${examConfig.totalQuestions} сұрақ · ${examConfig.maxPoints} ұпай · ${examConfig.durationSeconds / 60} минут</h2></div></div><p class="source-note" id="full-exam-eligibility">Үш міндетті пән және таңдалған екі бейіндік пән. ${fullEligibility}</p>${fullStatus.ready ? `<p class="notice"><span>✓</span><span>Қажетті сұрақ қоры дайын.</span></p>` : `<details class="notice"><summary>Қандай сұрақтар жетіспейді?</summary><ul>${fullStatus.reasons.map((reason) => `<li>${escapeHtml(reason)}</li>`).join("")}</ul></details>`}<div class="test-start-row"><p><strong>${escapeHtml(comboNames(combo).join(" + "))}</strong><br>ҰБТ форматына сай оқу симуляциясы.</p><button class="button button-primary" data-action="start-full-exam" ${state.loadingTest || !fullStatus.ready ? "disabled" : ""}>${state.loadingTest ? "Сұрақтар жүктелуде…" : "Толық симуляцияны бастау"}</button></div></section><div class="notice"><span aria-hidden="true">ⓘ</span><span>Сайт оқу ұпайын есептейді. <a href="https://testcenter.kz/?page_id=23360" target="_blank" rel="noopener noreferrer">ҰТО форматы мен пәндері</a>.</span></div>`;
+  const singleCard = `<section class="card selector-card"><div class="selector-title"><strong>Бір пәннен 20 сұрақ</strong><small>Пәнді басып, дайын нұсқалардың бірін таңда.</small></div><div class="subject-catalog">${subjects.map((subject)=>`<button class="subject-tile ${state.singleSubject === subject.id ? "selected" : ""}" data-action="single-choice" data-subject="${subject.id}" aria-pressed="${state.singleSubject === subject.id}"><strong>${escapeHtml(subject.name)}</strong><small>20 сұрақ</small></button>`).join("")}</div><div class="selector-section"><div class="selector-title"><strong>${escapeHtml(selectedSubject?.name || "Пән")}: тест нұсқасын таңда</strong></div><div class="choice-grid practice-variant-grid">${Array.from({ length: 5 }, (_, index) => index + 1).concat((practiceVariantsBySubject.get(selectedSubject?.id) || []).filter((item) => item.variant > 5 && item.ready).map((item) => item.variant)).map((variant)=>{const item=(practiceVariantsBySubject.get(selectedSubject?.id)||[]).find((entry)=>entry.variant===variant);const ready=Boolean(item?.ready);return `<button class="subject-choice ${state.practiceVariant===variant?"selected":""}" data-action="practice-variant" data-variant="${variant}" aria-pressed="${state.practiceVariant===variant}" ${ready?"":"disabled"}><span class="subject-mark">${variant}</span>${variant}-нұсқа${ready?"":" · дайындалуда"}</button>`;}).join("")}</div></div><div class="test-start-row"><p><strong>${escapeHtml(selectedSubject?.name || "")}</strong><br>${state.practiceVariant}-нұсқа · 20 сұрақ · 30 минут</p><button class="button button-primary" data-action="start-subject-practice" ${state.loadingTest || !singleStatus.ready ? "disabled" : ""}>${state.loadingTest ? "Жүктелуде…" : "20 сұрақты бастау"}</button></div>${!singleStatus.ready?`<p class="source-note">Бұл нұсқаның 20 сұрағы әлі дайын емес. Толық сұрақ қоры қосылғанда осы жерден іске қосылады.</p>`:""}<div class="notice"><span aria-hidden="true">ⓘ</span><span>${localDevelopment?"Жаттығуда дереккөзі тексерілген сұрақтар қолданылады.":"Жария нұсқада тек сарапшы мақұлдаған сұрақтар қолданылады."} Толық комбо ҰБТ режимі бөлек сақталған.</span></div></section>`;
   return `${pageHeading("ТЕГІН ТЕСТ ЖӘНЕ ПРАКТИКА", "Қай форматпен дайындаласың?", "Қысқа демо, жеке пәндік практика немесе толық ҰБТ үлгісі. Қай режимде екенің және сұрақтардың мәртебесі әрдайым көрсетіледі.")}${resumeNotice}
-    <div class="tabs" role="tablist" aria-label="Тест түрі"><button class="tab-button ${state.testMode === "combo" ? "active" : ""}" data-action="test-mode" data-mode="combo" role="tab" aria-selected="${state.testMode === "combo"}">Қысқа комбо</button><button class="tab-button ${state.testMode === "subject-practice" || state.testMode === "single-demo" ? "active" : ""}" data-action="test-mode" data-mode="subject-practice" role="tab" aria-selected="${state.testMode === "subject-practice" || state.testMode === "single-demo"}">Бір пән · 20 сұрақ</button></div>
+    <div class="tabs" role="group" aria-label="Тест түрі"><button class="tab-button ${state.testMode === "combo" ? "active" : ""}" data-action="test-mode" data-mode="combo" aria-pressed="${state.testMode === "combo"}">Қысқа комбо</button><button class="tab-button ${state.testMode === "subject-practice" || state.testMode === "single-demo" ? "active" : ""}" data-action="test-mode" data-mode="subject-practice" aria-pressed="${state.testMode === "subject-practice" || state.testMode === "single-demo"}">Бір пән · 20 сұрақ</button></div>
     ${state.testMode === "combo" ? comboCard : singleCard}`;
 }
 
@@ -181,9 +214,18 @@ async function startConfiguredTest(mode, profileSubjectIds = []) {
     notify("Бұл нұсқаға 20 жарамды сұрақ әлі толық жиналмаған.");
     return;
   }
+  if (mode === "full-exam" && !fullExamReadiness(profileSubjectIds).ready) {
+    notify("Бұл комбинацияға толық емтихан сұрақтары әлі жиналмаған.");
+    return;
+  }
+  if (mode === "combo" && !localDevelopment && ![...mandatorySubjectIds, ...profileSubjectIds].every((id) => (subjectById.get(id)?.approvedQuestionCount || 0) >= 3)) {
+    notify("Жария нұсқаға мақұлданған комбо сұрақтар әлі дайын емес.");
+    return;
+  }
+  const { singleSubject, practiceVariant } = state;
   state.loadingTest = true;
   if (state.view === "tests") render();
-  const subjectIds = mode === "full-exam" ? [...examConfig.mandatorySubjectIds, ...profileSubjectIds] : mode === "combo" ? [...mandatorySubjectIds, ...profileSubjectIds] : [state.singleSubject];
+  const subjectIds = mode === "full-exam" ? [...examConfig.mandatorySubjectIds, ...profileSubjectIds] : mode === "combo" ? [...mandatorySubjectIds, ...profileSubjectIds] : [singleSubject];
   const selectedSubjects = subjectIds.map((id) => subjectById.get(id)).filter(Boolean);
   try {
     const subjectData = await Promise.all(subjectIds.map(getSubjectData));
@@ -196,24 +238,24 @@ async function startConfiguredTest(mode, profileSubjectIds = []) {
       if (each < 1) throw new RangeError("Бұл пәнге әлі демо сұрақ қосылмаған.");
       questions = prepareTestQuestions(selectedSubjects, demoData, each);
     } else if (mode === "subject-practice") {
-      const subject = subjectById.get(state.singleSubject);
-      questions = preparePracticeQuestions(subject, banksBySubject[state.singleSubject], 20, Math.random, { includeDevelopmentContent: localDevelopment, variant: state.practiceVariant });
+      const subject = subjectById.get(singleSubject);
+      questions = preparePracticeQuestions(subject, banksBySubject[singleSubject], 20, Math.random, { includeDevelopmentContent: localDevelopment, variant: practiceVariant });
     } else if (mode === "full-exam") {
-      questions = prepareFullExamQuestions(subjects, banksBySubject, examConfig, profileSubjectIds);
+      questions = prepareFullExamQuestions(subjects, banksBySubject, examConfig, profileSubjectIds, Math.random, { includeSourceVerified: isPrivateExamPreview(manifest) });
     } else throw new RangeError("Тест режимі табылмады.");
     const now = Date.now();
     const profileNames = comboNames(profileSubjectIds);
     const lastBySubject = Object.fromEntries(subjectIds.map((id) => [id, questions.findIndex((question) => question.subjectId === id)]));
-    const title = mode === "combo" ? `Қысқа комбо демо · ${profileNames.join(" + ")}` : mode === "single-demo" ? `${selectedSubjects[0].name} · пәндік демо` : mode === "full-exam" ? `ҰБТ үлгісіндегі толық симуляция · ${profileNames.join(" + ")}` : `${selectedSubjects[0].name} · ${state.practiceVariant}-нұсқа · 20 сұрақ`;
-    const minutes = mode === "full-exam" ? 240 : mode === "combo" ? 20 : mode === "single-demo" ? 12 : 30;
-    state.activeTest = { mode, subjectIds, subjects: selectedSubjects.map((subject) => subject.name), profileSubjectIds, practiceVariant: mode === "subject-practice" ? state.practiceVariant : null, title, questions, answers: {}, lastBySubject, index: 0, startedAt: now, endsAt: now + minutes * 60 * 1000 };
+    const title = mode === "combo" ? `Қысқа комбо демо · ${profileNames.join(" + ")}` : mode === "single-demo" ? `${selectedSubjects[0].name} · пәндік демо` : mode === "full-exam" ? `ҰБТ үлгісіндегі толық симуляция · ${profileNames.join(" + ")}` : `${selectedSubjects[0].name} · ${practiceVariant}-нұсқа · 20 сұрақ`;
+    const seconds = mode === "full-exam" ? examConfig.durationSeconds : (mode === "combo" ? 20 : mode === "single-demo" ? 12 : 30) * 60;
+    state.activeTest = { mode, subjectIds, subjects: selectedSubjects.map((subject) => subject.name), profileSubjectIds, practiceVariant: mode === "subject-practice" ? practiceVariant : null, title, questions, answers: {}, lastBySubject, index: 0, startedAt: now, endsAt: now + seconds * 1000 };
     store.activeTest = state.activeTest;
     await saveStore();
     state.finishConfirm = false;
     state.view = "taking";
-    render();
     clearInterval(state.timer);
     state.timer = setInterval(updateTimer, 1000);
+    render();
     app.focus({ preventScroll: true });
   } catch (error) {
     notify(error instanceof RangeError ? error.message : "Сұрақтарды жүктей алмадым. Интернетті тексеріп, қайта байқап көр.");
@@ -228,14 +270,14 @@ function formatTime(seconds) {
   return `${String(Math.floor(safe / 60)).padStart(2,"0")}:${String(safe % 60).padStart(2,"0")}`;
 }
 function updateTimer() {
-  if (!state.activeTest) return;
+  if (!state.activeTest || state.activeTest.finished) return;
   const remaining = Math.ceil((state.activeTest.endsAt - Date.now()) / 1000);
   if (state.view === "taking") {
     const node = document.querySelector("#timer-value");
     if (node) node.textContent = formatTime(remaining);
     document.querySelector(".timer-pill")?.classList.toggle("urgent", remaining <= 60);
   }
-  if (remaining <= 0) finishTest();
+  if (remaining <= 0) void finishTest();
 }
 function isAnswered(value) {
   if (value === undefined || value === null) return false;
@@ -252,6 +294,7 @@ function goToQuestion(index) {
   test.lastBySubject[next.subjectId] = index;
   persistActiveTest();
   render();
+  document.querySelector(".question-prompt")?.focus();
 }
 function responseLabel(question, response) {
   if (!isAnswered(response)) return "Жауап берілмеді";
@@ -259,10 +302,32 @@ function responseLabel(question, response) {
   if (question.questionType === "multiple-select") return response.map((index) => question.answers[index]).filter(Boolean).join(", ");
   if (question.questionType === "matching") return Object.entries(response).map(([leftId,rightId]) => {
     const pair = question.pairs.find((item) => item.leftId === leftId);
-    const right = question.pairs.find((item) => item.rightId === rightId);
-    return pair && right ? `${pair.left} — ${right.right}` : "";
+    const right = getMatchingOptions(question).find((item) => item.id === rightId);
+    return pair && right ? `${pair.left} — ${right.text}` : "";
   }).filter(Boolean).join("; ") || "Жауап берілмеді";
   return "Жауап берілмеді";
+}
+
+const QUESTION_STATUS_LABELS = {
+  "source-verified": "Дереккөзбен салыстырылған",
+  approved: "Сарапшы мақұлдаған",
+};
+
+function questionStatusSummary(test) {
+  if (!["subject-practice", "full-exam"].includes(test.mode)) return "";
+  const counts = Object.keys(QUESTION_STATUS_LABELS).map((status) => test.questions.filter((item) => item.reviewStatus === status).length);
+  if (counts.every((count) => count === 0)) return "";
+  return `${counts[0]} сұрақ дереккөзбен салыстырылған · ${counts[1]} сұрақты сарапшы мақұлдаған.`;
+}
+
+function contextBlock(test, question) {
+  if (!question.context) return "";
+  const related = test.mode === "full-exam" && question.contextId
+    ? test.questions.filter((item) => item.subjectId === question.subjectId && item.contextId === question.contextId)
+    : [];
+  const step = related.length > 1 ? ` · ${related.indexOf(question) + 1}/${related.length}` : "";
+  const text = escapeHtml(question.context).replace(/\r?\n/g, "<br>");
+  return `<details open class="question-context"><summary>Ортақ мәнмәтін${step}</summary><div>${text}</div></details>`;
 }
 
 function takingView() {
@@ -279,24 +344,22 @@ function takingView() {
     return `<button class="subject-switch ${question.subjectId === id ? "active" : ""}" data-action="go-subject" data-subject="${id}" data-index="${currentIndex}" aria-pressed="${question.subjectId === id}"><strong>${escapeHtml(subjectName(id))}</strong><small>${answeredHere} / ${test.questions.filter((item)=>item.subjectId===id).length}</small></button>`;
   }).join("");
   const answerMarkup = question.questionType === "matching"
-    ? `<div class="matching-list">${question.pairs.map((pair) => `<label class="matching-row"><span>${escapeHtml(pair.left)}</span><select data-action="match-answer" data-left="${escapeHtml(pair.leftId)}" aria-label="${escapeHtml(pair.left)} жауабын таңда"><option value="">Таңда…</option>${question.matchOptions.map((option)=>`<option value="${escapeHtml(option.id)}" ${chosen?.[pair.leftId] === option.id ? "selected" : ""}>${escapeHtml(option.text)}</option>`).join("")}</select></label>`).join("")}</div>`
+    ? `<div class="matching-list">${question.pairs.map((pair) => `<label class="matching-row"><span>${escapeHtml(pair.left)}</span><select data-action="match-answer" data-left="${escapeHtml(pair.leftId)}" aria-label="${escapeHtml(pair.left)} жауабын таңда"><option value="">Таңда…</option>${getMatchingOptions(question).map((option)=>`<option value="${escapeHtml(option.id)}" ${chosen?.[pair.leftId] === option.id ? "selected" : ""}>${escapeHtml(option.text)}</option>`).join("")}</select></label>`).join("")}</div>`
     : `<div class="answer-list">${question.answers.map((answer,index)=>{const selected=Array.isArray(chosen)?chosen.includes(index):chosen===index;return `<button class="answer-choice ${selected?"selected":""}" data-action="answer" data-index="${index}" aria-pressed="${selected}"><span class="answer-key">${question.questionType === "multiple-select" ? selected ? "✓" : "□" : String.fromCharCode(65 + index)}</span>${escapeHtml(answer)}</button>`;}).join("")}</div>`;
   const modeLabel = ({ combo: "ҚЫСҚА КОМБО ДЕМО · РЕСМИ ЕМЕС", "single-demo": "ҚЫСҚА ПӘНДІК ДЕМО · РЕСМИ ЕМЕС", "subject-practice": "ЖЕКЕ ПӘНДІК ПРАКТИКА · РЕСМИ ЕМЕС", "full-exam": "ҰБТ ҮЛГІСІНДЕГІ ОҚУ СИМУЛЯЦИЯСЫ · РЕСМИ ЕМЕС", review: "ҚАТЕ СҰРАҚТАРДЫ ҚАЙТАЛАУ" })[test.mode] || "ОҚУ ТЕСТІ";
-  const practiceStatusCounts = test.mode === "subject-practice" ? Object.fromEntries(["source-verified", "auto-validated", "approved"].map((status) => [status, test.questions.filter((item) => item.reviewStatus === status).length])) : null;
+  const questionStatus = QUESTION_STATUS_LABELS[question.reviewStatus];
   const modeNotice = test.mode === "combo" || test.mode === "single-demo"
     ? "Бұл қысқа демода сарапшы бекітпеген үлгілер болуы мүмкін. Нәтиже ресми ҰБТ балы емес."
-    : test.mode === "subject-practice"
-      ? `${practiceStatusCounts["source-verified"]} дереккөзбен салыстырылған · ${practiceStatusCounts["auto-validated"]} автоматты тексерілген · ${practiceStatusCounts.approved} сарапшы мақұлдаған. Сарапшы мақұлдамаған сұрақтар соған сай белгіленген.`
-    : "Бұл — оқу жаттығуы. Нәтиже ресми ҰБТ балы немесе грантқа түсу болжамы емес.";
+    : questionStatusSummary(test) || "Бұл тест оқу ұпайын есептейді.";
   return `${pageHeading(modeLabel, escapeHtml(test.title), "Жауаптарың сақталады. Алдыңғы/келесі батырмаларын немесе сұрақ нөмірлерін пайдалан.", `<button class="button button-quiet button-small" data-action="finish-now">Тестті аяқтау</button>`)}
     <div class="test-surface"><section class="card test-main-card"><div class="subject-switcher">${subjectNav}</div><div class="test-topline"><span class="test-kind"><span>▤</span> ${escapeHtml(question.topicTitle)} · ${test.questions.length} сұрақ</span><span class="timer-pill"><span>◷</span><span id="timer-value">${formatTime(Math.ceil((test.endsAt - Date.now()) / 1000))}</span></span></div>
-      <div class="question-progress"><i style="width:${Math.round(answered / test.questions.length * 100)}%"></i></div><span class="question-subject">${escapeHtml(question.subject)} · ${question.difficulty === "easy" ? "жеңіл" : question.difficulty === "medium" ? "орташа" : "күрделі"}</span><div class="question-number">Сұрақ ${test.index + 1} / ${test.questions.length} · ${question.questionType === "multiple-select" ? "Бірнеше жауап" : question.questionType === "matching" ? "Сәйкестік" : "Бір дұрыс жауап"}</div>${question.context ? `<div class="question-context">${escapeHtml(question.context)}</div>` : ""}${question.media ? `<img class="question-media" src="${escapeHtml(question.media.src)}" alt="${escapeHtml(question.media.alt)}" loading="lazy">` : ""}<h2 class="question-prompt">${escapeHtml(question.prompt)}</h2>
+      <div class="question-progress"><i style="width:${Math.round(answered / test.questions.length * 100)}%"></i></div><span class="question-subject">${escapeHtml(question.subject)} · ${question.difficulty === "easy" ? "жеңіл" : question.difficulty === "medium" ? "орташа" : "күрделі"}</span><div class="question-number">Сұрақ ${test.index + 1} / ${test.questions.length} · ${question.questionType === "multiple-select" ? "Бір немесе бірнеше дұрыс жауап" : question.questionType === "matching" ? "Сәйкестік" : "Бір дұрыс жауап"}${questionStatus ? ` · ${questionStatus}` : ""}</div>${contextBlock(test, question)}${question.media ? `<img class="question-media" src="${escapeHtml(question.media.src)}" alt="${escapeHtml(question.media.alt)}" loading="lazy">` : ""}<h2 class="question-prompt" tabindex="-1">${escapeHtml(question.prompt)}</h2>
       ${answerMarkup}${isAnswered(chosen) ? `<div class="answer-reset"><button class="button button-quiet button-small" data-action="clear-answer">Жауапты өшіру</button></div>` : ""}<div class="question-actions"><button class="button button-quiet" data-action="previous" ${test.index === 0 ? "disabled" : ""}>Алдыңғы сұрақ</button><button class="button button-primary" data-action="next">Келесі сұрақ</button></div>
     </section><aside class="card test-side-card"><div class="question-map-title"><strong>Сұрақтар</strong><small>${answered}/${test.questions.length} жауап</small></div><div class="question-map">${test.questions.map((_,index)=>`<button class="map-button ${index === test.index ? "current" : ""} ${isAnswered(test.answers[index]) ? "answered" : ""}" data-action="go-question" data-index="${index}" aria-label="${index + 1}-сұрақ${isAnswered(test.answers[index]) ? ", жауап берілді" : ", жауап жоқ"}">${index + 1}</button>`).join("")}</div><div class="legend"><span><i class="current"></i> Ағымдағы</span><span><i class="answered"></i> Жауап берілді</span><span><i></i> Жауап жоқ</span></div><div class="notice"><span>ⓘ</span><span>${modeNotice}</span></div><button class="button button-quiet button-small" data-action="finish-now">Тестті аяқтау</button></aside></div>
     ${state.finishConfirm ? `<div class="finish-overlay"><section class="finish-dialog" role="dialog" aria-modal="true" aria-labelledby="finish-title"><div class="eyebrow">ТЕСТТІ АЯҚТАУ</div><h2 id="finish-title">Нәтижені есептейік пе?</h2><p>${formatTime(Math.ceil((test.endsAt-Date.now())/1000))} уақыт қалды. Жауапсыз ${unanswered} сұрақ бар. Жауапсыз сұрақтар 0 балл болады.</p><div><button class="button button-quiet" data-action="keep-testing">Тестке қайту</button><button class="button button-danger" data-action="confirm-finish">Қорытындылау</button></div></section></div>` : ""}`;
 }
 
-function finishTest() {
+async function finishTest() {
   const test = state.activeTest;
   if (!test || test.finished) return;
   clearInterval(state.timer); state.timer = null;
@@ -309,15 +372,41 @@ function finishTest() {
   test.percent = test.scoring.percent;
   test.total = test.questions.length;
   test.date = todayKey();
-  test.elapsedMinutes = Math.max(1, Math.round((Date.now() - test.startedAt) / 60000));
+  test.elapsedMinutes = Math.max(1, Math.round((Math.min(Date.now(), test.endsAt) - test.startedAt) / 60000));
   test.bySubject = test.scoring.bySubject;
   test.byTopic = test.scoring.byTopic;
   const attempt = { id: crypto.randomUUID(), title: test.title, date: test.date, correct: test.correct, partial: test.partial, points: test.points, maxPoints: test.maxPoints, percent: test.percent, total: test.total, elapsedMinutes: test.elapsedMinutes, bySubject: test.bySubject, byTopic: test.byTopic };
   store.attempts.unshift(attempt);
   store.minutesByDate[test.date] = (store.minutesByDate[test.date] || 0) + test.elapsedMinutes;
+  updateReviewQueue(test);
   store.latestResult = test;
   store.activeTest = null;
-  void saveStore(); state.finishConfirm = false; state.view = "results"; render();
+  await saveStore();
+  state.finishConfirm = false; state.view = "results"; render();
+}
+
+function updateReviewQueue(test) {
+  const items = new Map(store.reviewItems.map((item) => [item.id, item]));
+  test.questions.forEach((question, index) => {
+    const outcome = test.scoring.answers[index]?.status === "correct";
+    if (test.mode === "review") {
+      const current = items.get(question.id);
+      if (current) items.set(question.id, scheduleSpacedReview(current, outcome, test.date));
+      return;
+    }
+    if (outcome) return;
+    const current = items.get(question.id) || {
+      id: question.id,
+      question,
+      repetitions: 0,
+      intervalDays: 1,
+      dueAt: test.date,
+      lastReviewedAt: test.date,
+      lastOutcome: "incorrect",
+    };
+    items.set(question.id, scheduleSpacedReview({ ...current, question }, false, test.date));
+  });
+  store.reviewItems = [...items.values()].slice(-100);
 }
 
 function resultsView() {
@@ -327,8 +416,10 @@ function resultsView() {
   const heading = pct >= 80 ? "Мықты нәтиже!" : pct >= 55 ? "Жақсы қадам." : "Қайталап, тағы байқап көр.";
   const previous = store.attempts[1];
   const weakest = [...(test.byTopic || [])].filter((topic) => topic.points < topic.maxPoints).sort((a,b) => a.points/a.maxPoints - b.points/b.maxPoints);
+  const checkedQuestions = questionStatusSummary(test);
   return `${pageHeading("ОҚУ НӘТИЖЕСІ", "Тест аяқталды.", "Бұл — осы жаттығудағы оқу ұпайы. ҰТО-ның ресми нәтижесі немесе грантқа түсу болжамы емес.")}
-    <section class="result-hero"><div class="score-ring"><div><strong>${pct}%</strong><small>оқу ұпайының үлесі</small></div></div><div class="result-copy"><div class="eyebrow">${escapeHtml(test.title)}</div><h1>${heading}</h1><p>${test.points}/${test.maxPoints} оқу ұпайы · ${test.correct} дұрыс · ${test.partial} жартылай · ${test.scoring.unanswered} жауапсыз · ${test.elapsedMinutes} минут.</p><div class="hero-actions"><button class="button button-primary" data-action="retry-test">Қайта тапсыру</button><button class="button button-white" data-action="share-result">Нәтижемен бөлісу</button><button class="button button-quiet button-small" data-action="retry-missed" ${!test.scoring.answers.some((item)=>item.status !== "correct") ? "disabled" : ""}>Қате сұрақтарды қайталау</button></div></div></section>
+    <section class="result-hero"><div class="score-ring"><div><strong>${pct}%</strong><small>оқу ұпайының үлесі</small></div></div><div class="result-copy"><div class="eyebrow">${escapeHtml(test.title)}</div><h1>${heading}</h1><p>${test.points}/${test.maxPoints} оқу ұпайы · ${test.correct} дұрыс · ${test.partial} жартылай · ${test.scoring.incorrect} қате · ${test.scoring.unanswered} жауапсыз · ${test.elapsedMinutes} минут.</p><div class="hero-actions"><button class="button button-primary" data-action="retry-test">Қайта тапсыру</button><button class="button button-white" data-action="share-result">Нәтижемен бөлісу</button><button class="button button-quiet button-small" data-action="retry-missed" ${!test.scoring.answers.some((item)=>item.status !== "correct") ? "disabled" : ""}>Қате сұрақтарды қайталау</button></div></div></section>
+    ${checkedQuestions ? `<p class="notice">${checkedQuestions}</p>` : ""}
     ${previous ? `<div class="notice"><span>↕</span><span>Алдыңғы оқу нәтижесі: ${previous.percent ?? accuracy(previous)}%. Осы жолы ${pct >= (previous.percent ?? accuracy(previous)) ? "ұпай үлесі жоғары" : "қайта жаттығуға мүмкіндік бар"}.</span></div>` : ""}
     <div class="section-row"><div><div class="eyebrow">ПӘН БОЙЫНША</div><h2>Қай жерді қайталау керек?</h2></div></div><div class="result-breakdown">${test.bySubject.map((part)=>`<div class="result-subject"><strong>${escapeHtml(part.subject)}</strong><span>${part.points}/${part.maxPoints} балл · ${part.correct} дұрыс · ${part.partial} жартылай</span><div class="progress-bar"><i style="width:${part.maxPoints ? Math.round(part.points/part.maxPoints*100) : 0}%"></i></div></div>`).join("")}</div>
     ${weakest.length ? `<div class="section-row"><div><div class="eyebrow">ӘЛСІЗ ТАҚЫРЫПТАР</div><h2>Қайталауды осы жерден баста</h2></div></div><div class="result-breakdown">${weakest.map((item)=>`<div class="result-subject"><strong>${escapeHtml(item.topic)}</strong><span>${item.points}/${item.maxPoints} балл · ${escapeHtml(item.subject)}</span><button class="section-link" data-action="report-topic" data-topic="${escapeHtml(item.topicId)}">Тақырыпты қате белгілеу</button></div>`).join("")}</div>` : ""}
@@ -350,14 +441,108 @@ function reportDialogView() {
 function libraryView() {
   if (state.readerId) return readerView();
   return `${pageHeading("ТЕГІН КІТАПХАНА", "Қайталауға керек материал бір жерде.", "Қысқа авторлық конспектілер мен есте сақтауды тексеретін кестелер. Материалдарды өзіңе ыңғайлы ретпен аш.")}
-    <div class="tabs" role="tablist" aria-label="Кітапхана бөлімі"><button class="tab-button ${state.libraryTab === "books" ? "active" : ""}" data-action="library-tab" data-tab="books">Оқу кітапшалары</button><button class="tab-button ${state.libraryTab === "tables" ? "active" : ""}" data-action="library-tab" data-tab="tables">Кестелер</button><button class="tab-button ${state.libraryTab === "links" ? "active" : ""}" data-action="library-tab" data-tab="links">Ресми дереккөздер</button></div>
-    ${state.libraryTab === "books" ? `<div class="library-grid">${materials.map((book)=>`<article class="book-card"><span class="book-cover">${book.icon}</span><div class="eyebrow">${book.tag} · ${book.time}</div><h3>${book.title}</h3><p>${book.intro}</p><button class="button button-quiet button-small" data-action="read-material" data-id="${book.id}">${store.readMaterials.includes(book.id) ? "Қайталап оқу" : "Оқи бастау"}</button></article>`).join("")}</div><div class="notice"><span>ⓘ</span><span>Бұл — авторлық қысқа конспектілер. Толық оқулық немесе ҰТО-ның тапсырма жинағы емес.</span></div>` : state.libraryTab === "tables" ? tablesView() : officialLinksView()}`;
+    <div class="tabs" role="group" aria-label="Кітапхана бөлімі"><button class="tab-button ${state.libraryTab === "books" ? "active" : ""}" data-action="library-tab" data-tab="books" aria-pressed="${state.libraryTab === "books"}">Оқу кітапшалары</button><button class="tab-button ${state.libraryTab === "tables" ? "active" : ""}" data-action="library-tab" data-tab="tables" aria-pressed="${state.libraryTab === "tables"}">Кестелер</button><button class="tab-button ${state.libraryTab === "flashcards" ? "active" : ""}" data-action="library-tab" data-tab="flashcards" aria-pressed="${state.libraryTab === "flashcards"}">Флеш-карталар</button><button class="tab-button ${state.libraryTab === "history" ? "active" : ""}" data-action="library-tab" data-tab="history" aria-pressed="${state.libraryTab === "history"}">Тарих оқиғалары</button><button class="tab-button ${state.libraryTab === "links" ? "active" : ""}" data-action="library-tab" data-tab="links" aria-pressed="${state.libraryTab === "links"}">Ресми дереккөздер</button></div>
+    ${state.libraryTab === "books" ? `<div class="library-grid">${materials.map((book)=>`<article class="book-card"><span class="book-cover">${book.icon}</span><div class="eyebrow">${book.tag} · ${book.time}</div><h3>${book.title}</h3><p>${book.intro}</p><button class="button button-quiet button-small" data-action="read-material" data-id="${book.id}">${store.readMaterials.includes(book.id) ? "Қайталап оқу" : "Оқи бастау"}</button></article>`).join("")}</div><div class="notice"><span>ⓘ</span><span>Бұл — авторлық қысқа конспектілер. Толық оқулық немесе ҰТО-ның тапсырма жинағы емес.</span></div>` : state.libraryTab === "tables" ? tablesView() : state.libraryTab === "flashcards" ? topicFlashcardsView() : state.libraryTab === "history" ? historyLibraryView() : officialLinksView()}`;
+}
+
+function topicFlashcardsView() {
+  const card = topicFlashcards[state.topicFlashIndex % topicFlashcards.length];
+  return `<section class="history-learning-grid"><article class="history-flashcard ${state.topicFlashRevealed ? "revealed" : ""}">
+    <span class="eyebrow">${escapeHtml(card.topic)} · ${state.topicFlashIndex + 1}/${topicFlashcards.length}</span>
+    <h3>${escapeHtml(card.prompt)}</h3>
+    ${state.topicFlashRevealed ? `<p><strong>Жауап:</strong> ${escapeHtml(card.answer)}</p>` : '<p class="muted">Жауабын өзің ойлап, содан кейін аш.</p>'}
+    <div class="history-card-actions"><button class="button button-primary button-small" data-action="topic-flash-reveal">${state.topicFlashRevealed ? "Жауап ашылды" : "Жауабын ашу"}</button><button class="button button-quiet button-small" data-action="topic-flash-next">Келесі карточка</button></div>
+  </article></section>`;
+}
+
+function filterHistoryEvents(events) {
+  const query = state.historyQuery.trim().toLowerCase();
+  const century = Number(state.historyCentury);
+  return events.filter((event) => event.region === state.historyRegion
+    && (state.historyCentury === "all"
+      || (state.historyCentury === "ancient" && event.year < 0)
+      || (century > 0 && event.year <= century * 100 && event.endYear > (century - 1) * 100))
+    && (!query || `${event.title} ${event.date}`.toLowerCase().includes(query)));
+}
+
+function resetHistoryQuiz() {
+  historyQuizQuestions = null;
+  state.historyTestIndex = 0;
+  state.historyTestScore = 0;
+  state.historyTestAnswered = false;
+  historyAnswerOptions.clear();
+}
+
+function resetHistorySelection() {
+  state.historyIndex = 0;
+  state.historyVisibleCount = historyPageSize;
+  state.historyFlashRevealed = false;
+  resetHistoryQuiz();
+}
+
+function historyOptions(event) {
+  if (!historyAnswerOptions.has(event.id)) {
+    const related = historyEvents.filter((other) => other.dateKind === event.dateKind && other.date !== event.date);
+    related.sort((a, b) => Math.abs(a.year - event.year) - Math.abs(b.year - event.year));
+    const closest = [...new Set(related.map((other) => other.date))].slice(0, 8);
+    const distractors = shuffle(closest).slice(0, 3);
+    historyAnswerOptions.set(event.id, shuffle([event.date, ...distractors]));
+  }
+  return historyAnswerOptions.get(event.id);
+}
+
+function historySource(event) {
+  return `<a class="source-link" href="${escapeHtml(event.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(event.source)}</a>`;
+}
+
+function historyLibraryView() {
+  if (historyEvents === null) {
+    return historyRequest
+      ? '<p class="notice" role="status">Тарихи оқиғалар жүктеліп жатыр…</p>'
+      : '<section class="card card-pad"><p role="status">Тарихи оқиғалар ашылмады.</p><button class="button button-quiet button-small" data-action="history-retry">Қайта жүктеу</button></section>';
+  }
+  const regionEvents = historyEvents.filter((event) => event.region === state.historyRegion);
+  const centuries = Array.from({ length: 21 }, (_, index) => index + 1)
+    .filter((century) => regionEvents.some((event) => event.year <= century * 100 && event.endYear > (century - 1) * 100));
+  const filtered = filterHistoryEvents(regionEvents);
+  const current = filtered[state.historyIndex % Math.max(1, filtered.length)];
+  const testEvents = historyQuizQuestions ??= shuffle(filtered).slice(0, historyQuizSize);
+  const testEvent = testEvents[state.historyTestIndex];
+  const options = testEvent ? historyOptions(testEvent) : [];
+  const flashCard = current ? `<article class="history-flashcard ${state.historyFlashRevealed ? "revealed" : ""}">
+      <span class="eyebrow">Тарихи карточка · ${state.historyIndex % filtered.length + 1}/${filtered.length}</span>
+      <h3>${escapeHtml(current.title)}</h3>
+      ${state.historyFlashRevealed ? `<p><strong>${escapeHtml(current.date)}</strong></p>${historySource(current)}` : '<p class="muted">Датаны есіңе түсіріп, жауабын аш.</p>'}
+      <div class="history-card-actions">${state.historyFlashRevealed ? "" : '<button class="button button-primary button-small" data-action="history-flash-reveal">Жауабын ашу</button>'}<button class="button button-quiet button-small" data-action="history-flash-next">Келесі карта</button></div>
+    </article>` : '<section class="card card-pad"><p class="muted">Іздеу шарттарына сай тарихи оқиға табылмады.</p></section>';
+  const test = testEvent ? `<section class="card card-pad history-test">
+      <div class="eyebrow">ЖАТТАУ ТЕСТІ · ${state.historyTestIndex + 1}/${testEvents.length}</div>
+      <h3>${escapeHtml(testEvent.title)}</h3>
+      <div class="answer-list">${options.map((date, index) => `<button class="answer-choice" type="button" data-action="history-test-answer" data-index="${index}" ${state.historyTestAnswered ? "disabled" : ""}><span class="answer-key" aria-hidden="true">${"ABCD"[index]}</span>${escapeHtml(date)}</button>`).join("")}</div>
+      ${state.historyTestAnswered ? `<p class="history-test-result" aria-live="polite">Дұрыс жауап: <strong>${escapeHtml(testEvent.date)}</strong>. Ұпай: ${state.historyTestScore}/${testEvents.length}</p>${historySource(testEvent)} <button class="button button-quiet button-small" data-action="history-test-next">${state.historyTestIndex + 1 === testEvents.length ? "Қорытындыны көру" : "Келесі сұрақ"}</button>` : ""}
+    </section>` : testEvents.length
+    ? `<section class="card card-pad history-test"><h3>Тест қорытындысы</h3><p class="history-test-result" role="status">Дұрыс жауап: <strong>${state.historyTestScore}/${testEvents.length}</strong></p><button class="button button-quiet button-small" data-action="history-test-reset">Қайта бастау</button></section>`
+    : '<section class="card card-pad"><p class="muted">Тестке арналған оқиға табылмады.</p></section>';
+  const cards = filtered.slice(0, state.historyVisibleCount).map((event) => `<article class="history-event-card"><div><span class="eyebrow">${escapeHtml(event.date)}</span><h3>${escapeHtml(event.title)}</h3></div>${historySource(event)}</article>`).join("");
+  return `<section class="history-library">
+    <div class="history-toolbar">
+      <div class="choice-grid">${["kazakhstan","world"].map((region) => `<button class="subject-choice ${state.historyRegion === region ? "selected" : ""}" data-action="history-region" data-region="${region}" aria-pressed="${state.historyRegion === region}">${region === "kazakhstan" ? "Қазақстан тарихы" : "Дүниежүзі тарихы"}</button>`).join("")}</div>
+      <label class="field-label">Іздеу<input type="search" data-action="history-search" value="${escapeHtml(state.historyQuery)}" placeholder="Оқиға, жыл немесе түсінік"></label>
+      <label class="field-label">Кезең<select data-action="history-century"><option value="all">Барлығы</option><option value="ancient" ${state.historyCentury === "ancient" ? "selected" : ""}>Біздің заманымызға дейін</option>${centuries.map((century) => `<option value="${century}" ${state.historyCentury === String(century) ? "selected" : ""}>${century}-ғасыр</option>`).join("")}</select></label>
+    </div>
+    <div class="notice"><span>ⓘ</span><span>${filtered.length} оқиға. Даталар ҰТО-ның дайындық кестесінен алынды. Жаттау тесті осы кестеге сүйенеді.</span></div>
+    <div class="history-learning-grid">${flashCard}${test}</div>
+    <div class="section-row"><div><div class="eyebrow">ТАРИХИ ОҚИҒАЛАР</div><h2>${state.historyRegion === "kazakhstan" ? "Қазақстан" : "Дүниежүзі"} · күндер мен деректер</h2></div></div>
+    <div class="history-event-list">${cards || '<p class="muted">Оқиға табылмады.</p>'}</div>
+    ${filtered.length > state.historyVisibleCount ? '<button class="button button-quiet button-small" data-action="history-more">Тағы оқиға көрсету</button>' : ""}
+  </section>`;
 }
 
 function readerView() {
   const book = materials.find((item)=>item.id === state.readerId);
   if (!book) { state.readerId = null; return libraryView(); }
-  return `<button class="button button-quiet button-small" data-action="close-reader">Кітапханаға қайту</button><div class="section-row"><div><div class="eyebrow">${book.tag} · ${book.subject}</div><h2>${book.title}</h2></div></div><article class="card reader-card"><h2>${book.title}</h2><p>${book.intro}</p>${book.sections.map((paragraph)=>`<p>${paragraph}</p>`).join("")}<div class="reader-callout"><strong>${book.check}</strong></div><button class="button button-primary" data-action="mark-read" data-id="${book.id}">${store.readMaterials.includes(book.id) ? "Қайталағаның белгіленді" : "Қайталадым деп белгілеу"}</button></article>`;
+  const source = book.source ? `<p><a class="source-link" href="${escapeHtml(book.source[1])}" target="_blank" rel="noopener noreferrer">${escapeHtml(book.source[0])}</a></p>` : "";
+  return `<button class="button button-quiet button-small" data-action="close-reader">Кітапханаға қайту</button><div class="section-row"><div><div class="eyebrow">${book.tag} · ${book.subject}</div><h2>${book.title}</h2></div></div><article class="card reader-card"><h2>${book.title}</h2><p>${book.intro}</p>${book.sections.map((paragraph)=>`<p>${paragraph}</p>`).join("")}<div class="reader-callout"><strong>${book.check}</strong></div>${source}<button class="button button-primary" data-action="mark-read" data-id="${book.id}">${store.readMaterials.includes(book.id) ? "Қайталағаның белгіленді" : "Қайталадым деп белгілеу"}</button></article>`;
 }
 
 function tablesView() {
@@ -371,7 +556,7 @@ function officialLinksView() {
     ["ҰТО · Бейіндік пәндер", "Білім бағдарламасына сай пән жұбын тексер", "https://testcenter.kz/?custom_news_section=%D0%B1%D0%B5%D0%B9%D1%96%D0%BD%D0%B4%D1%96%D0%BA-%D0%BF%D3%99%D0%BD%D0%B4%D0%B5%D1%80&lang=kk"],
     ["ҰТО · Байқау тестілеуі", "Ресми байқау тесті туралы ақпарат", "https://testcenter.kz/?page_id=23360"],
   ];
-  return `<div class="library-grid">${links.map(([title,description,url])=>`<article class="book-card"><span class="book-cover">ҰТО</span><div class="eyebrow">РЕСМИ САЙТ</div><h3>${title}</h3><p>${description}</p><a class="button button-quiet button-small" href="${url}" target="_blank" rel="noreferrer">Ресми бетке өту</a></article>`).join("")}</div><div class="notice"><span>ⓘ</span><span>Ресми емтихан ақпараты өзгеруі мүмкін. Маңызды мерзімдер мен ережені ҰТО бетінен қайта тексер.</span></div>`;
+  return `<div class="library-grid">${links.map(([title,description,url])=>`<article class="book-card"><span class="book-cover">ҰТО</span><div class="eyebrow">РЕСМИ САЙТ</div><h3>${title}</h3><p>${description}</p><a class="button button-quiet button-small" href="${url}" target="_blank" rel="noopener noreferrer">Ресми бетке өту</a></article>`).join("")}</div><div class="notice"><span>ⓘ</span><span>Ресми емтихан ақпараты өзгеруі мүмкін. Маңызды мерзімдер мен ережені ҰТО бетінен қайта тексер.</span></div>`;
 }
 
 function dayDate(offset) {
@@ -407,7 +592,7 @@ function scheduleView() {
   const dayCards = dayNames.map((name,index)=>{
     const date = dayDate(index), dateKey = todayKey(date), tasks = store.tasks.filter((task)=>task.date === dateKey);
     const canAdd = scheduleDateIsSelectable(dateKey);
-    return `<article class="day-card ${dateKey === today ? "today" : ""}"><div class="day-name">${name.toUpperCase()}</div><div class="day-date">${date.getDate()} ${new Intl.DateTimeFormat("kk-KZ",{month:"short"}).format(date)}</div>${tasks.length ? tasks.map((task)=>`<div class="day-task ${task.done?"done":""}"><strong>${escapeHtml(task.subject)}</strong><span>${task.minutes} мин</span><button data-action="toggle-task" data-id="${escapeHtml(task.id)}" aria-pressed="${task.done}">${task.done ? "Қайта ашу" : "Орындадым"}</button></div>`).join("") : `<div class="day-empty">${canAdd ? `Әзірге жоспар жоқ.<button class="day-add" data-action="schedule-add-day" data-date="${dateKey}" aria-label="${name}, ${formatDate(date)}, жоспар қосу">+ Жоспар қосу</button>` : "Бос күн"}</div>`}</article>`;
+    return `<article class="day-card ${dateKey === today ? "today" : ""}"><div class="day-name">${name.toUpperCase()}</div><div class="day-date">${date.getDate()} ${new Intl.DateTimeFormat("kk-KZ",{month:"short"}).format(date)}</div>${tasks.length ? tasks.map((task)=>`<div class="day-task ${task.done?"done":""}"><strong>${escapeHtml(task.subject)}</strong><span>${task.minutes} мин</span><button data-action="toggle-task" data-id="${escapeHtml(task.id)}" aria-pressed="${task.done}">${task.done ? "Қайта ашу" : "Орындадым"}</button></div>`).join("") : `<div class="day-empty">${canAdd ? `Әзірге жоспар жоқ.<button class="day-add" data-action="schedule-add-day" data-date="${dateKey}" aria-label="Жоспар қосу · ${name}, ${formatDate(date)}"><span aria-hidden="true">+ </span>Жоспар қосу</button>` : "Бос күн"}</div>`}</article>`;
   }).join("");
   const validSubjects = subjects.map((subject)=>`<option value="${escapeHtml(subject.name)}">${escapeHtml(subject.name)}</option>`).join("");
   const weekTasks = store.tasks.filter((task)=>task.date >= todayKey(dayDate(0)) && task.date <= todayKey(dayDate(6)));
@@ -416,23 +601,82 @@ function scheduleView() {
   const completedMinutes = completedTasks.reduce((sum, task)=>sum + task.minutes, 0);
   const weekStart = dayDate(0), weekEnd = dayDate(6), canMoveForward = dayDate(7) <= maxScheduleDate();
   const defaultDate = state.scheduleWeekOffset > 0 ? todayKey(weekStart) : today;
+  const minutesToday = store.minutesByDate[today] || 0;
+  const goal = store.dailyGoalMinutes || 30;
   return `${pageHeading("ӨЗ КЕСТЕҢ", "Дайындықты өз уақытыңа сыйғыз.", "Апталық жоспарыңды құр, орындалған тақырыпты белгіле. Кесте осы құрылғыда сақталады.")}
-    <div class="schedule-toolbar"><div><div class="eyebrow">${state.scheduleWeekOffset === 0 ? "ОСЫ АПТА" : state.scheduleWeekOffset > 0 ? "КЕЛЕСІ АПТАЛАР" : "ӨТКЕН АПТАЛАР"}</div><strong>${formatDate(weekStart,{day:"numeric",month:"long"})} – ${formatDate(weekEnd,{day:"numeric",month:"long"})}</strong><div class="week-summary">${weekTasks.length} жоспар · ${completedTasks.length} орындалды · ${completedMinutes}/${plannedMinutes} минут</div></div><div class="week-controls"><button class="button button-quiet button-small" data-action="schedule-week" data-step="-1" aria-label="Алдыңғы апта">←</button><button class="button button-quiet button-small" data-action="schedule-current" ${state.scheduleWeekOffset === 0 ? "disabled" : ""}>Осы апта</button><button class="button button-quiet button-small" data-action="schedule-week" data-step="1" aria-label="Келесі апта" ${canMoveForward ? "" : "disabled"}>Келесі →</button></div></div><div class="week-grid">${dayCards}</div>
+    <section class="card daily-goal-card"><div><div class="eyebrow">БҮГІНГІ ОҚУ МАҚСАТЫ</div><strong>${minutesToday} / ${goal} минут</strong><p>${minutesToday >= goal ? "Мақсат орындалды. Керемет!" : `Тағы ${goal - minutesToday} минут оқуға уақыт бөл.`}</p></div><form class="goal-inline-form" data-daily-goal-form><label class="field-label" for="schedule-daily-goal">Күндік мақсат</label><select id="schedule-daily-goal" name="dailyGoalMinutes">${[15,20,30,45,60,90,120].map((minutes)=>`<option value="${minutes}" ${goal===minutes?"selected":""}>${minutes} минут</option>`).join("")}</select><button class="button button-quiet button-small">Сақтау</button></form></section>
+    <div class="schedule-toolbar"><div><div class="eyebrow">${state.scheduleWeekOffset === 0 ? "ОСЫ АПТА" : state.scheduleWeekOffset > 0 ? "КЕЛЕСІ АПТАЛАР" : "ӨТКЕН АПТАЛАР"}</div><strong>${formatDate(weekStart,{day:"numeric",month:"long"})} – ${formatDate(weekEnd,{day:"numeric",month:"long"})}</strong><div class="week-summary">${weekTasks.length} жоспар · ${completedTasks.length} орындалды · ${completedMinutes}/${plannedMinutes} минут</div></div><div class="week-controls"><button class="button button-quiet button-small" data-action="schedule-week" data-step="-1" aria-label="Алдыңғы апта">←</button><button class="button button-quiet button-small" data-action="schedule-current" ${state.scheduleWeekOffset === 0 ? "disabled" : ""}>Осы апта</button><button class="button button-quiet button-small" data-action="schedule-week" data-step="1" aria-label="Келесі апта" ${canMoveForward ? "" : "disabled"}>Келесі <span aria-hidden="true">→</span></button></div></div><div class="week-grid">${dayCards}</div>
     <form class="card add-task-card" id="add-task-form"><label class="field-label">Күні<input name="date" type="date" min="${today}" max="${maxScheduleKey()}" value="${defaultDate}" required></label><label class="field-label">Пән<select name="subject">${validSubjects}</select></label><label class="field-label">Уақыты<select name="minutes"><option value="15">15 минут</option><option value="20" selected>20 минут</option><option value="30">30 минут</option><option value="45">45 минут</option></select></label><button class="button button-primary">Кестеге қосу</button></form>
     <div class="notice"><span>✦</span><span>Ұзақ оқуға міндетті емессің: 15–20 минут зейін қойып оқу да пайдалы.</span></div>`;
+}
+
+function dateOffset(dateKey, days) {
+  const date = new Date(`${dateKey}T12:00:00`);
+  date.setDate(date.getDate() + days);
+  return todayKey(date);
+}
+
+function progressChart() {
+  const days = Array.from({ length: 14 }, (_, index) => dateOffset(todayKey(), index - 13));
+  const selectedDate = days.includes(state.selectedProgressDate) ? state.selectedProgressDate : todayKey();
+  state.selectedProgressDate = selectedDate;
+  const values = days.map((date) => {
+    const attempts = store.attempts.filter((attempt) => attempt.date === date);
+    return state.progressMetric === "score"
+      ? attempts.length ? Math.round(attempts.reduce((sum, attempt) => sum + accuracy(attempt), 0) / attempts.length) : 0
+      : store.minutesByDate[date] || 0;
+  });
+  const max = Math.max(1, ...values);
+  const selectedAttempts = store.attempts.filter((attempt) => attempt.date === selectedDate);
+  const selectedMinutes = store.minutesByDate[selectedDate] || 0;
+  const chart = days.map((date, index) => {
+    const value = values[index];
+    const label = formatDate(date, { day: "numeric", month: "numeric" });
+    const unit = state.progressMetric === "score" ? "%" : "м";
+    const height = value ? Math.max(5, Math.round(value / max * 100)) : 3;
+    return `<button class="trend-column ${selectedDate===date?"selected":""}" type="button" data-action="select-progress-date" data-date="${date}" aria-pressed="${selectedDate===date}" aria-label="${value}${unit} · ${label}"><span>${value}${unit}</span><i style="height:${height}%"></i><small>${label}</small></button>`;
+  }).join("");
+  return `<section class="card card-pad progress-chart-card"><div class="chart-heading"><div><div class="eyebrow">СОҢҒЫ 14 КҮН</div><h2>Оқу барысының графигі</h2></div><div class="chart-controls" role="group" aria-label="График өлшемі"><button class="tab-button ${state.progressMetric==="score"?"active":""}" type="button" data-action="progress-metric" data-metric="score" aria-pressed="${state.progressMetric==="score"}">Ұпай үлесі</button><button class="tab-button ${state.progressMetric==="minutes"?"active":""}" type="button" data-action="progress-metric" data-metric="minutes" aria-pressed="${state.progressMetric==="minutes"}">Оқу минуты</button></div></div><div class="trend-chart" role="group" aria-label="Күнді таңдау арқылы сол күннің нақты нәтижесін қара">${chart}</div><p class="chart-detail" aria-live="polite"><strong>${formatDate(selectedDate,{day:"numeric",month:"long"})}:</strong> ${state.progressMetric==="score" ? selectedAttempts.length ? `${selectedAttempts.length} тест · орташа ${values[days.indexOf(selectedDate)]}%` : "сақталған тест нәтижесі жоқ" : `${selectedMinutes} минут оқу${store.tasks.some((task)=>task.date===selectedDate&&task.done)?" · жоспар орындалған":""}`}</p><p class="source-note">График тек құрылғыда сақталған нақты оқу деректеріне сүйенеді. Бос күндер нөл болып көрсетіледі.</p></section>`;
+}
+
+function reviewQueueView() {
+  const reviewItems = [...store.reviewItems].sort((left,right)=>left.dueAt.localeCompare(right.dueAt));
+  const dueItems = reviewItems.filter((item)=>item.dueAt<=todayKey());
+  const content = reviewItems.length ? `<div class="review-queue-list">${reviewItems.slice(0,12).map((item)=>`<article class="review-queue-item"><strong>${escapeHtml(item.question.subject)} · ${escapeHtml(item.question.topicTitle)}</strong><p>${escapeHtml(item.question.prompt)}</p><small>${item.dueAt<=todayKey()?"Қайталау уақыты келді":`Келесі қайталау: ${formatDate(item.dueAt,{day:"numeric",month:"short"})}`} · аралығы ${item.intervalDays} күн</small></article>`).join("")}</div>${reviewItems.length>12?`<p class="source-note">Тағы ${reviewItems.length-12} сұрақ жергілікті жинақта сақтаулы.</p>`:""}` : `<div class="recent-empty"><span class="empty-icon">✓</span><strong>Қате сұрақ әлі жоқ</strong><p>Тест нәтижесіндегі қате немесе жауапсыз сұрақтар осында жергілікті сақталады.</p></div>`;
+  const queueLimitNotice = reviewItems.length >= 100 ? `<p class="source-note review-limit-note">Жергілікті жинақ ең көбі 100 сұрақ сақтайды. Жаңа қате сұрақ қосылғанда ең ерте қосылған жазба алмасады.</p>` : "";
+  return `<section class="card card-pad review-queue-card"><div class="queue-heading"><div><div class="eyebrow">ЖЕКЕ ҚАТЕ СҰРАҚТАР ЖИНАҒЫ</div><h2>Аралықпен қайталау</h2><p>${reviewItems.length} сұрақ сақталған · ${dueItems.length} сұрақты бүгін қайталауға болады</p></div><div class="queue-actions"><button class="button button-primary button-small" type="button" data-action="review-due" ${dueItems.length?"":"disabled"}>Кезектегіні қайталау (${dueItems.length})</button>${reviewItems.length?`<button class="button button-quiet button-small" type="button" data-action="review-all">Барлығын қайталау</button>`:""}</div></div>${queueLimitNotice}${content}</section>`;
+}
+
+function recommendationsView(weakTopics, dueCount, minutesToday, goal) {
+  const recommendations = [];
+  if (dueCount) recommendations.push(`<article class="recommendation-card"><span class="recommendation-icon">↻</span><div><strong>${dueCount} қате сұрақты қайталау уақыты келді</strong><p>Алдымен сақталған сұрақтарыңды қайта орында.</p></div><button class="button button-quiet button-small" data-action="review-due">Қайталау</button></article>`);
+  for (const topic of weakTopics.slice(0,3)) recommendations.push(`<article class="recommendation-card"><span class="recommendation-icon">◎</span><div><strong>${escapeHtml(topic.subject)} · ${escapeHtml(topic.topic)}</strong><p>${topic.percent}% оқу ұпайы · ${topic.questions} сұрақ нақты нәтижелерден есептелді.</p></div><button class="button button-quiet button-small" data-action="plan-topic" data-subject="${escapeHtml(topic.subjectId)}" data-topic="${escapeHtml(topic.topicId)}">15 мин жоспарлау</button></article>`);
+  if (minutesToday < goal) recommendations.push(`<article class="recommendation-card"><span class="recommendation-icon">◷</span><div><strong>Бүгін ${goal-minutesToday} минут қалды</strong><p>Қысқа оқу қадамын жоспарлап, бүгінгі мақсатыңды жалғастыр.</p></div><button class="button button-quiet button-small" data-view="schedule">Кесте ашу</button></article>`);
+  if (!store.attempts.length && !store.reviewItems.length) return `<section class="card card-pad"><div class="eyebrow">ЖЕКЕ ҰСЫНЫС</div><h2>Алғашқы оқу дерегін жина</h2><p class="muted">Тест аяқталғаннан кейін қате сұрақтарың, әлсіз тақырыптарың және ұсыныстар осы жерде нақты нәтижең бойынша шығады.</p><button class="button button-quiet button-small" data-view="tests">Тесттерді көру</button></section>`;
+  return `<section class="card card-pad recommendations"><div class="eyebrow">ЖЕКЕ ДАЙЫНДЫҚ ҰСЫНЫСЫ</div><h2>Келесі пайдалы қадам</h2>${recommendations.length?recommendations.join(""):`<p class="muted">Қазір жиналған деректерде шұғыл қайталау немесе мақсаттан қалған уақыт жоқ. Жоспарды жалғастыра бер.</p>`}</section>`;
 }
 
 function progressView() {
   const total = store.attempts.length;
   const best = total ? Math.max(...store.attempts.map(accuracy)) : 0;
+  const average = total ? Math.round(store.attempts.reduce((sum,attempt)=>sum+accuracy(attempt),0)/total) : 0;
+  const correctAnswers = store.attempts.reduce((sum,attempt)=>sum+(attempt.correct||0),0);
+  const studyMinutes = Object.values(store.minutesByDate).reduce((sum,minutes)=>sum+minutes,0);
   const checksDone = Object.values(store.checks).filter(Boolean).length;
   const booksRead = store.readMaterials.length;
   const tasksDone = store.tasks.filter((task)=>task.done).length;
-  const recentAttempts = store.attempts.slice(0, 7).reverse();
-  const trendChart = recentAttempts.length ? `<section class="card card-pad"><div class="eyebrow">СОҢҒЫ 7 ТЕСТ</div><div class="trend-chart" role="img" aria-label="Соңғы жеті тесттегі жиналған ұпай үлесі">${recentAttempts.map((attempt,index)=>`<div class="trend-column"><span>${accuracy(attempt)}%</span><i style="height:${Math.max(4,accuracy(attempt))}%"></i><small>${index + 1}</small></div>`).join("")}</div><p class="source-note">Бұл график құрылғыда сақталған оқу нәтижелерін ғана көрсетеді.</p></section>` : `<section class="card card-pad recent-empty"><strong>Нәтиже графигі алғашқы тесттен кейін шығады</strong><p>График жиналған ұпай үлесін көрсетеді.</p></section>`;
+  const weakTopics = getWeakTopics(store.attempts);
+  const dueItems = store.reviewItems.filter((item)=>item.dueAt<=todayKey());
+  const minutesToday = store.minutesByDate[todayKey()] || 0;
+  const goal = store.dailyGoalMinutes || 30;
+  const goalProgress = Math.min(100,Math.round(minutesToday/goal*100));
   return `${pageHeading("СЕНІҢ БАРЫСЫҢ", "Әр қадамың есепте.", "Нәтижелер мен оқу белгілері тек осы браузерде сақталады. Аккаунт та, төлем де керек емес.")}
-    <div class="progress-grid"><section class="card progress-card"><small>Аяқтаған тест</small><strong>${total}</strong><p>Барлық оқу режимі</p></section><section class="card progress-card"><small>Ең жоғары ұпай үлесі</small><strong>${total ? `${best}%` : "—"}</strong><p>Жиналған балл / мүмкін балл</p></section><section class="card progress-card"><small>Кестедегі орындалған</small><strong>${tasksDone}</strong><p>Оқу жоспары</p></section><section class="card progress-card"><small>Қайталаған кесте жолы</small><strong>${checksDone}</strong><p>Өзіңді тексеру</p></section><section class="card progress-card"><small>Қайталаған кітапша</small><strong>${booksRead}</strong><p>Кітапхана</p></section></div>
-    <div class="section-row"><div><div class="eyebrow">ҮЛГІ ДӘЛДІГІ</div><h2>Оқу қарқыныңды бақыла</h2></div></div>${trendChart}
+    <div class="progress-grid"><section class="card progress-card"><small>Аяқтаған тест</small><strong>${total}</strong><p>Барлық оқу режимі</p></section><section class="card progress-card"><small>Орташа ұпай үлесі</small><strong>${total ? `${average}%` : "—"}</strong><p>${total?`Ең жоғары нәтиже ${best}%`:"Нақты нәтижеден есептеледі"}</p></section><section class="card progress-card"><small>Дұрыс жауап</small><strong>${correctAnswers}</strong><p>Аяқталған тесттер бойынша</p></section><section class="card progress-card"><small>Оқу уақыты</small><strong>${studyMinutes}</strong><p>Жоспар және тест уақытынан, минут</p></section><section class="card progress-card"><small>Қайталау кезегі</small><strong>${store.reviewItems.length}</strong><p>${dueItems.length} сұрақ бүгін кезекте</p></section><section class="card progress-card"><small>Кестедегі орындалған</small><strong>${tasksDone}</strong><p>Жоспарланған тапсырмалар</p></section><section class="card progress-card"><small>Қайталаған кесте жолы</small><strong>${checksDone}</strong><p>Өзіңді тексеру</p></section><section class="card progress-card"><small>Қайталаған кітапша</small><strong>${booksRead}</strong><p>Кітапхана</p></section></div>
+    <section class="card daily-goal-card"><div><div class="eyebrow">БҮГІНГІ ОҚУ МАҚСАТЫ</div><strong>${minutesToday} / ${goal} минут · ${goalProgress}%</strong><p>${minutesToday>=goal?"Бүгінгі мақсатың орындалды.":`Мақсатқа ${goal-minutesToday} минут қалды.`}</p><div class="goal-progress" role="progressbar" aria-label="Бүгінгі оқу мақсаты" aria-valuenow="${Math.min(minutesToday,goal)}" aria-valuemin="0" aria-valuemax="${goal}"><i style="width:${goalProgress}%"></i></div></div><form class="goal-inline-form" data-daily-goal-form><label class="field-label" for="progress-daily-goal">Күндік минут мақсаты</label><select id="progress-daily-goal" name="dailyGoalMinutes">${[15,20,30,45,60,90,120].map((minutes)=>`<option value="${minutes}" ${goal===minutes?"selected":""}>${minutes} минут</option>`).join("")}</select><button class="button button-primary button-small">Мақсатты сақтау</button></form></section>
+    <div class="section-row"><div><div class="eyebrow">ЖЕКЕ СТАТИСТИКА</div><h2>Оқу барысының графигі</h2></div></div>${progressChart()}
+    <div class="section-row"><div><div class="eyebrow">ТӘУЕКЕЛГЕ НЕГІЗДЕЛГЕН ТАЛДАУ</div><h2>Әлсіз тақырыптар</h2></div></div>${weakTopics.length?`<section class="card card-pad weak-topic-list">${weakTopics.slice(0,8).map((topic)=>`<article class="weak-topic-row"><div><strong>${escapeHtml(topic.subject)} · ${escapeHtml(topic.topic)}</strong><small>${topic.percent}% оқу ұпайы · ${topic.questions} сұрақ · ${topic.attempts} тесттен</small></div><div class="weak-topic-value">${topic.percent}%</div></article>`).join("")}</section>`:`<section class="card card-pad"><p class="muted">${total?"Әлсіз тақырып деп белгілеуге кемінде үш сұрақтық дерек әлі жиналмады.":"Бірнеше тест тапсырғаннан кейін нақты нәтижелерден әлсіз тақырыптар анықталады."}</p></section>`}
+    <div class="section-row"><div><div class="eyebrow">КЕЛЕСІ ҚАДАМ</div><h2>Жеке дайындық ұсыныстары</h2></div></div>${recommendationsView(weakTopics,dueItems.length,minutesToday,goal)}
+    <div class="section-row"><div><div class="eyebrow">ҚАТЕ СҰРАҚТАР</div><h2>Жеке қайталау жинағы</h2></div></div>${reviewQueueView()}
     <div class="section-row"><div><div class="eyebrow">ТЕСТ ТАРИХЫ</div><h2>Соңғы тапсырғандарың</h2></div><button class="section-link" data-view="tests">Жаңа тест таңдау</button></div><section class="card card-pad">${total ? store.attempts.slice(0,12).map((attempt)=>`<div class="history-row"><strong>${escapeHtml(attempt.title)}</strong><small>${formatDate(attempt.date,{day:"numeric",month:"short",year:"numeric"})} · ${attempt.correct}/${attempt.total} дұрыс</small><span class="history-score">${accuracy(attempt)}%</span></div>`).join("") : `<div class="recent-empty"><span class="empty-icon">▤</span><strong>Нәтиже әзірге жоқ</strong><p>Алғашқы демо-тесті аяқтағанда, талдауың осы жерде шығады.</p><button class="button button-primary button-small" data-view="tests">Демо-тест таңдау</button></div>`}</section>
     <div class="section-row"><div><div class="eyebrow">ЕРКІН ҚОЛЖЕТІМДІЛІК</div><h2>Оқу деректеріңді басқару</h2></div></div><section class="card card-pad"><div class="notice" style="margin:0 0 16px"><span>✓</span><span>Демо-тесттер, қысқа конспектілер, кестелер және оқу жоспары тегін. Нәтижелер браузер жадында сақталады, қолданба серверіне жіберілмейді. Браузер дерегін өшірсең, сақталғандарың жоғалуы мүмкін.</span></div><div class="privacy-actions"><button class="button button-quiet button-small" data-action="export-progress">Деректерді көшіріп алу</button><button class="button button-quiet button-small" data-action="import-progress">Көшірмені біріктіру</button><button class="button button-danger button-small" data-action="clear-progress">Осы құрылғыдан өшіру</button><input id="progress-import" type="file" accept="application/json,.json" hidden></div><p class="source-note">Көшірме құрылғыңда өңделеді. Басқа адамға жібермес бұрын ішінде жеке мәлімет бар-жоғын тексер.</p></section>`;
 }
@@ -440,7 +684,7 @@ function progressView() {
 async function downloadProgress() {
   try {
     const snapshot = state.saveError
-      ? { format: "daiyn-ubt-progress", schemaVersion: 2, exportedAt: new Date().toISOString(), data: normalizeProgress(store) }
+      ? { format: "daiyn-ubt-progress", schemaVersion: 3, exportedAt: new Date().toISOString(), data: normalizeProgress(store) }
       : await exportSavedProgress();
     const url = URL.createObjectURL(new Blob([JSON.stringify(snapshot, null, 2)], { type: "application/json" }));
     const link = document.createElement("a"); link.href = url; link.download = `daiyn-ubt-progress-${todayKey()}.json`; link.click(); setTimeout(() => URL.revokeObjectURL(url), 1000);
@@ -449,7 +693,7 @@ async function downloadProgress() {
 }
 async function clearProgress() {
   if (!await clearSavedProgress()) { notify("Құрылғы жадын тазалай алмадым."); return; }
-  Object.assign(store, { attempts: [], checks: {}, tasks: [], minutesByDate: {}, readMaterials: [], reports: [], activeTest: null, latestResult: null });
+  Object.assign(store, emptyProgress());
   state.activeTest = null; clearInterval(state.timer); state.timer = null; state.view = "progress"; render(); notify("Осы браузердегі оқу деректері өшірілді.");
 }
 function shareResult() {
@@ -470,15 +714,42 @@ async function copyReportText() {
     notify("Дайын мәтін көшірілді. Оны жоба иесіне өзің жібере аласың.");
   } catch { notify("Мәтін белгіленді. Көшіріп, жоба иесіне өзің жібер."); }
 }
-async function startMissedReview() {
-  const previous = store.latestResult;
-  if (!previous?.scoring?.answers) return;
-  const questions = previous.questions.filter((_, index) => previous.scoring.answers[index]?.status !== "correct");
-  if (!questions.length) return;
+async function startMissedReview(scope = "all") {
+  const items = [...store.reviewItems]
+    .filter((item) => scope !== "due" || item.dueAt <= todayKey())
+    .sort((left,right)=>left.dueAt.localeCompare(right.dueAt));
+  const questions = items.map((item)=>item.question);
+  if (!questions.length) { notify(scope==="due"?"Бүгін қайталауға кезек келген сұрақ жоқ.":"Қайталау жинағында сұрақ жоқ."); return; }
   const now = Date.now();
   const subjectIds = [...new Set(questions.map((question) => question.subjectId))];
-  state.activeTest = { mode: "review", title: "Қате сұрақтарды қайталау", subjectIds, subjects: subjectIds.map(subjectName), profileSubjectIds: previous.profileSubjectIds || [], questions, answers: {}, lastBySubject: Object.fromEntries(subjectIds.map((id) => [id, questions.findIndex((question) => question.subjectId === id)])), index: 0, startedAt: now, endsAt: now + Math.max(10, questions.length * 2) * 60 * 1000 };
+  state.activeTest = { mode: "review", title: scope==="due"?"Бүгінгі сұрақтарды қайталау":"Қате сұрақтарды қайталау", subjectIds, subjects: subjectIds.map(subjectName), profileSubjectIds: [], questions, answers: {}, lastBySubject: Object.fromEntries(subjectIds.map((id) => [id, questions.findIndex((question) => question.subjectId === id)])), index: 0, startedAt: now, endsAt: now + Math.max(10, questions.length * 2) * 60 * 1000 };
   store.activeTest = state.activeTest; await saveStore(); state.view = "taking"; state.finishConfirm = false; render(); clearInterval(state.timer); state.timer = setInterval(updateTimer, 1000);
+}
+
+async function retryTest() {
+  const test = state.activeTest;
+  if (test.mode === "review") { await startMissedReview(); return; }
+  if (test.mode === "subject-practice") {
+    try {
+      const variant = test.practiceVariant ?? await restorePracticeVariant(test);
+      if (!variant) { notify("Бұл нұсқа қазір қолжетімсіз."); return; }
+      state.practiceVariant = variant;
+    } catch {
+      notify("Сұрақтарды жүктей алмадым. Қайта байқап көр.");
+      return;
+    }
+  }
+  if (test.mode === "single-demo" || test.mode === "subject-practice") state.singleSubject = test.subjectIds[0];
+  await startConfiguredTest(test.mode, test.profileSubjectIds || []);
+}
+
+async function restorePracticeVariant(test) {
+  const subject = test.subjectIds.length === 1 && subjectById.get(test.subjectIds[0]);
+  if (!subject) return null;
+  const bank = await getSubjectData(subject.id);
+  const variants = practiceVariantsBySubject.get(subject.id) || [];
+  return variants.find(({ variant }) => (test.practiceVariant == null || variant === test.practiceVariant)
+    && isValidPracticeSelection(subject, bank, test.questions, { includeDevelopmentContent: localDevelopment, variant }))?.variant ?? null;
 }
 
 async function bootstrap() {
@@ -487,8 +758,6 @@ async function bootstrap() {
     if (!manifestResponse.ok || !configResponse.ok) throw new Error("Сайт дерегін жүктеу мүмкін болмады.");
     [manifest, examConfig] = await Promise.all([manifestResponse.json(), configResponse.json()]);
     subjects = manifest.subjects;
-    mandatorySubjectIds = manifest.mandatorySubjectIds;
-    comboPairs = manifest.combos;
     subjectById = new Map(subjects.map((subject) => [subject.id, subject]));
     const configuredMandatoryIds = Array.isArray(examConfig.mandatorySubjectIds)
       ? examConfig.mandatorySubjectIds
@@ -496,26 +765,38 @@ async function bootstrap() {
         ? examConfig.mandatory.map((item) => item.subjectId)
         : mandatorySubjectIds;
     examConfig = { ...examConfig, mandatorySubjectIds: configuredMandatoryIds.filter((id) => subjectById.has(id)) };
-    if (!examConfig.mandatorySubjectIds.length) examConfig.mandatorySubjectIds = [...mandatorySubjectIds];
-    practiceVariantsBySubject = new Map(await Promise.all(subjects.map(async (subject) => {
+    if (!examConfig.mandatorySubjectIds.length) examConfig.mandatorySubjectIds = [...manifest.mandatorySubjectIds];
+    const configErrors = validateExamConfiguration(examConfig, subjects);
+    if (configErrors.length) throw new Error(`ҰБТ жоспары жарамсыз: ${configErrors.join(" ")}`);
+    if (JSON.stringify(manifest.combos) !== JSON.stringify(examConfig.profileCombos)) {
+      throw new Error("Пәндер тізіміндегі бейіндік комбинациялар ҰТО жоспарымен сәйкес емес.");
+    }
+    mandatorySubjectIds = examConfig.mandatorySubjectIds;
+    comboPairs = examConfig.profileCombos;
+    localDevelopment = resolvePracticeMode(manifest) === "development";
+    if (localDevelopment) {
       try {
-        const bank = await getSubjectData(subject.id);
-        return [subject.id, getPracticeVariantCounts(bank, { includeDevelopmentContent: localDevelopment })];
-      } catch { return [subject.id, getPracticeVariantCounts({ topics: [] }, { includeDevelopmentContent: localDevelopment })]; }
-    })));
+        const savedMethod = sessionStorage.getItem(PREVIEW_ACCOUNT_KEY);
+        if (Object.hasOwn(previewAccountMethods, savedMethod)) previewAccountMethod = savedMethod;
+      } catch { /* The preview can still be used in tabs with storage disabled. */ }
+    }
+    const readiness = localDevelopment ? "checked" : "approved";
+    practiceVariantsBySubject = new Map(subjects.map((subject) => [subject.id, subject.practice?.[readiness] || []]));
     if (!subjects.some((subject) => subject.id === state.singleSubject)) state.singleSubject = subjects[0]?.id || "";
     const requestedView = new URLSearchParams(location.search).get("view");
-    if (["home", "tests", "library", "schedule", "progress"].includes(requestedView)) state.view = requestedView;
+    if (["home", "tests", "library", "schedule", "progress", "profile"].includes(requestedView)
+      || (localDevelopment && requestedView === "auth")) state.view = requestedView;
     Object.assign(store, await loadSavedProgress());
+    state.comboIndex = Math.max(0, savedComboIndex());
     if (store.activeTest && ["single", "single-demo", "subject-practice"].includes(store.activeTest.mode)) {
       const savedTest = store.activeTest;
-      const subject = savedTest.mode === "subject-practice" && savedTest.subjectIds?.length === 1
-        ? subjects.find((item) => item.id === savedTest.subjectIds[0])
-        : null;
-      const bank = subject ? await getSubjectData(subject.id) : null;
-      if (!subject || !isValidPracticeSelection(subject, bank, savedTest.questions, { includeDevelopmentContent: localDevelopment, variant: savedTest.practiceVariant })) {
+      const variant = savedTest.mode === "subject-practice" ? await restorePracticeVariant(savedTest) : null;
+      if (variant) savedTest.practiceVariant = variant;
+      else {
         state.activeTest = null;
-        notify("Бұл ескі пән тестін жаңа талапқа сай жалғастыру мүмкін емес. Бұрынғы жауаптар осы құрылғыда сақталды.");
+        store.activeTest = null;
+        await saveStore();
+        notify("Бұл аяқталмаған пән тестін жалғастыру мүмкін емес.");
       }
     }
     if (store.activeTest && Array.isArray(store.activeTest.questions) && store.activeTest.questions.length) {
@@ -533,12 +814,152 @@ async function bootstrap() {
   }
 }
 
+function loadHistory() {
+  if (historyEvents !== null || historyRequest) return;
+  historyRequest = fetch("./data/history-events.json").then(async (response) => {
+    if (!response.ok) throw new Error("Тарихи оқиғалар ашылмады.");
+    const events = await response.json();
+    if (!Array.isArray(events)) throw new Error("Тарихи оқиғалардың пішімі дұрыс емес.");
+    historyEvents = events;
+  }).catch(() => {}).finally(() => {
+    historyRequest = null;
+    if (state.view === "library" && state.libraryTab === "history") render();
+  });
+}
+
+function profileView() {
+  const comboIndex = savedComboIndex();
+  const { targetScore } = store.studyProfile;
+  const totalTests = store.attempts.length;
+  const averageAccuracy = totalTests
+    ? Math.round(store.attempts.reduce((sum, attempt) => sum + accuracy(attempt), 0) / totalTests)
+    : null;
+  const studyMinutes = Object.values(store.minutesByDate).reduce((sum, minutes) => sum + minutes, 0);
+  const todayMinutes = store.minutesByDate[todayKey()] || 0;
+  const dailyGoal = store.dailyGoalMinutes || 30;
+  const nextTasks = store.tasks
+    .filter((task) => !task.done && task.date >= todayKey())
+    .sort((left, right) => left.date.localeCompare(right.date))
+    .slice(0, 3);
+  const recentAttempts = store.attempts.slice(0, 5);
+  const bestScore = store.attempts.reduce((best, attempt) => (
+    attempt.maxPoints === 140 && Number.isInteger(attempt.points) && attempt.points >= 0 && attempt.points <= 140
+      ? Math.max(best ?? 0, attempt.points) : best
+  ), null);
+  const summary = bestScore === null
+    ? "Толық симуляция тапсырғаннан кейін ең жоғары оқу ұпайың осында шығады."
+    : `Ең жоғары оқу ұпайың — ${bestScore}/140.${targetScore === null ? "" : bestScore >= targetScore ? " Жеке мақсатыңа жеттің." : ` Мақсатқа ${targetScore - bestScore} ұпай қалды.`}`;
+  const navigation = `<section class="card card-pad" id="profile-settings"><div class="eyebrow">ПРОФИЛЬ ЖӘНЕ БАПТАУЛАР</div><h2>Оқу мақсатың</h2>
+    <p id="profile-best-score">${summary} Мақсатың мен пән жұбы осы браузерде сақталады.</p>
+    <p id="profile-pair-label"><strong>Бейіндік пәндер:</strong> ${comboIndex >= 0 ? escapeHtml(comboNames(comboPairs[comboIndex]).join(" + ")) : "Әлі таңдалмаған"}.</p>
+    <form id="study-profile-form" class="study-profile-form">
+      <label class="field-label">Мақсатты ҰБТ баллы<input id="profile-target-score" name="targetScore" type="number" min="1" max="140" placeholder="1–140" value="${targetScore ?? ""}"></label>
+      <label class="field-label">Бейіндік пән жұбы<select name="profileCombo"><option value="">Әлі таңдамадым</option>
+        ${comboPairs.map((pair, index) => `<option value="${index}" ${index === comboIndex ? "selected" : ""}>${escapeHtml(comboNames(pair).join(" + "))}</option>`).join("")}</select></label>
+      <button class="button button-primary" type="submit">Профильді сақтау</button>
+    </form><div class="card daily-goal-card"><div><div class="eyebrow">КҮНДІК ОҚУ МАҚСАТЫ</div><strong>${todayMinutes} / ${dailyGoal} минут</strong></div>
+      <form class="goal-inline-form" data-daily-goal-form><label class="field-label" for="profile-daily-goal">Күндік минут мақсаты</label>
+        <select id="profile-daily-goal" name="dailyGoalMinutes">${[15,20,30,45,60,90,120].map((minutes) => `<option value="${minutes}" ${dailyGoal === minutes ? "selected" : ""}>${minutes} минут</option>`).join("")}</select>
+        <button class="button button-quiet button-small" type="submit">Сақтау</button></form></div>
+    <p class="source-note">Нәтиже, пән жұбы және оқу мақсаты тек осы браузерде сақталады. Түс режимін жоғарғы мәзірден өзгертуге болады.</p>
+    <div class="history-card-actions"><button class="button button-primary" data-view="progress">Нәтижелерімді ашу</button>
+    <button class="button button-quiet" data-view="schedule">Оқу кестесі</button>
+    ${comboIndex >= 0 ? '<button class="button button-quiet" data-action="profile-start-combo">Пән жұбыммен тест таңдау</button>' : ""}</div></section>`;
+  const dashboard = `<div class="progress-grid profile-summary-grid" id="profile-summary-grid">
+      <section class="card progress-card"><small>Аяқтаған тест</small><strong>${totalTests}</strong><p>Осы құрылғыдағы тарих</p></section>
+      <section class="card progress-card"><small>Орташа ұпай үлесі</small><strong>${averageAccuracy === null ? "—" : `${averageAccuracy}%`}</strong><p>${totalTests ? "Барлық сақталған тест" : "Алғашқы тесттен кейін есептеледі"}</p></section>
+      <section class="card progress-card"><small>Оқу уақыты</small><strong>${studyMinutes}</strong><p>Жоспар мен тест, минут</p></section></div>
+    <div class="two-column profile-dashboard-grid">${navigation}
+      <section class="card card-pad" id="profile-plan"><div class="section-row"><div><div class="eyebrow">КЕЛЕСІ ҚАДАМ</div><h2>Оқу жоспары</h2></div><button class="section-link" data-view="schedule">Толық жоспар</button></div>
+        ${nextTasks.length
+          ? nextTasks.map((task) => `<article class="day-task profile-task"><strong>${escapeHtml(task.subject)}</strong><span>${formatDate(task.date, { day: "numeric", month: "short" })} · ${task.minutes} мин</span><button type="button" data-action="toggle-task" data-id="${escapeHtml(task.id)}" aria-pressed="false">Орындадым</button></article>`).join("")
+          : `<p class="muted">Алдағы жоспар жоқ. Күн мен пәнді таңдап, өз жоспарыңды құр.</p>`}
+        <button class="button button-quiet button-small" data-view="schedule">Кестені ашу</button></section></div>
+    <section class="card card-pad profile-history" id="profile-history"><div class="section-row"><div><div class="eyebrow">СОҢҒЫ НӘТИЖЕЛЕР</div><h2>Тест тарихы</h2></div><button class="section-link" data-view="progress">Толық статистика</button></div>
+      ${recentAttempts.length
+        ? recentAttempts.map((attempt) => `<div class="history-row"><strong>${escapeHtml(attempt.title)}</strong><small>${formatDate(attempt.date, { day: "numeric", month: "short", year: "numeric" })} · ${attempt.correct}/${attempt.total} дұрыс</small><span class="history-score">${accuracy(attempt)}%</span></div>`).join("")
+        : `<p class="muted">Тест аяқталған соң нақты нәтижең осы жерде көрінеді.</p><button class="button button-primary button-small" data-view="tests">Тесттерді көру</button>`}</section>`;
+  const account = localDevelopment
+    ? previewAccountMethod
+    ? `<p><strong>Белсенді демо күйі:</strong> ${previewAccountMethods[previewAccountMethod]}.</p>
+      ${state.authDeleteConfirm
+        ? `<p>Бұл тек осы қойындыдағы прототип күйін өшіреді. Оқу деректері өзгермейді.</p>
+          <div class="history-card-actions"><button class="button button-danger" data-action="preview-account-delete">Демо күйін өшіру</button>
+          <button class="button button-quiet" data-action="preview-account-cancel">Бас тарту</button></div>`
+        : `<div class="history-card-actions"><button class="button button-quiet" data-action="preview-account-sign-out">Қонақ режиміне шығу</button>
+          <button class="button button-quiet" data-action="preview-account-delete-confirm">Демо күйін өшіру</button></div>`}`
+    : `<p>Қазір қонақ режиміндесің. Тіркелмей-ақ тест, кітапхана және оқу жоспарын қолдана аласың.</p>
+      <div class="history-card-actions"><button class="button button-primary" data-view="auth">Кіру немесе тіркелу прототипі</button>
+      <button class="button button-quiet" data-action="auth-guest">Қонақ ретінде жалғастыру</button></div>`
+    : `<p>Қонақ ретінде жалғастыр. Оқу деректері осы браузерде сақталады.</p>
+    <div class="history-card-actions"><button class="button button-primary" data-view="home">Оқуды жалғастыру</button></div>`;
+  return pageHeading("МЕНІҢ ОҚУЫМ", "Менің кабинетім", "Оқу баптаулары мен сақталған деректер осы құрылғыда қалады.")
+    + `<section class="card card-pad" id="${localDevelopment ? "preview-account" : "guest-account"}"><div class="eyebrow">${localDevelopment ? "ЖЕРГІЛІКТІ ПРОТОТИП" : "ҚОНАҚ РЕЖИМІ"}</div>
+    <h2 tabindex="-1">${localDevelopment ? "Кіру күйі" : "Жеке кабинет"}</h2>${account}</section>${dashboard}`;
+}
+
+function authView() {
+  if (!localDevelopment) return profileView();
+  const isReset = state.authMode === "reset";
+  const title = isReset ? "Құпиясөзді қалпына келтіру" : state.authMode === "register" ? "Тіркелу прототипі" : "Кіру прототипі";
+  const notice = state.authNotice ? `<p class="notice" role="status" aria-live="polite">${state.authNotice}</p>` : "";
+  const tabs = `<div class="history-card-actions" role="group" aria-label="Аккаунт әрекеті">
+    <button class="tab-button ${state.authMode === "login" ? "active" : ""}" type="button" aria-pressed="${state.authMode === "login"}" data-action="auth-mode" data-mode="login">Кіру</button>
+    <button class="tab-button ${state.authMode === "register" ? "active" : ""}" type="button" aria-pressed="${state.authMode === "register"}" data-action="auth-mode" data-mode="register">Тіркелу</button></div>`;
+  const emailForm = `<form id="auth-form" class="study-profile-form">
+    <label class="field-label" for="auth-email">Электрондық пошта<input id="auth-email" name="email" type="email" autocomplete="off" required></label>
+    <button class="button button-primary" type="submit">${isReset ? "Қалпына келтіруді көру" : state.authMode === "register" ? "Тіркелу прототипін жалғастыру" : "Email арқылы кіруді көру"}</button>
+  </form>`;
+  return pageHeading("ЖЕРГІЛІКТІ ПРОТОТИП", "Кіру немесе тіркелу", "Нақты авторизация провайдері қосылмаған. Қонақ ретінде жалғастыруға болады.")
+    + `<div class="two-column"><section class="card card-pad" id="auth-page"><h2>${title}</h2>
+    ${isReset
+      ? `<button class="button button-quiet button-small" type="button" data-action="auth-mode" data-mode="login">← Кіру бетіне оралу</button>${emailForm}`
+      : `${tabs}<button class="button button-quiet" type="button" data-action="auth-google">Google арқылы кіруді көру</button>
+        <p class="source-note" style="color:var(--muted)">Google қызметіне сұрау жіберілмейді.</p>${emailForm}
+        <button class="section-link" type="button" data-action="auth-mode" data-mode="reset">Құпиясөзді ұмыттың ба?</button>`}
+    ${notice}</section>
+    <section class="card card-pad"><div class="eyebrow">ҚАУІПСІЗДІК ЖӘНЕ ҚҰПИЯЛЫҚ</div><h2>Бұл — интерфейс прототипі</h2>
+      <p>Құпиясөз сұралмайды немесе сақталмайды. Email өрісі тек осы беттегі үлгі үшін; жіберілмейді және есте сақталмайды. Қалпына келтіру хаты да жіберілмейді.</p>
+      <button class="button button-primary" type="button" data-action="auth-guest">Тіркелмей жалғастыру</button></section></div>`;
+}
+
 function render() {
-  const views = { home: homeView, tests: testsView, taking: takingView, results: resultsView, library: libraryView, schedule: scheduleView, progress: progressView };
+  const views = { home: homeView, tests: testsView, taking: takingView, results: resultsView, library: libraryView, schedule: scheduleView, progress: progressView, profile: profileView, auth: authView };
   const storageWarning = state.saveError ? `<div class="notice storage-warning" role="alert"><span aria-hidden="true">ⓘ</span><span>Прогресс браузерге сақталмады. Бұл бет жабылса, соңғы өзгерістер жоғалуы мүмкін. Қазір құрылғыңа көшірме жүктеп ал.</span><button class="button button-quiet button-small" data-action="export-progress">Көшірме жүктеу</button></div>` : "";
+  const active = document.activeElement;
+  const keepFocus = state.view === renderedView && app.contains(active) && active.matches("[data-action]");
   app.innerHTML = `${storageWarning}${(views[state.view] || homeView)()}${reportDialogView()}`;
+  renderedView = state.view;
+  const minutesToday = store.minutesByDate[todayKey()] || 0;
+  const dailyGoal = store.dailyGoalMinutes || 30;
+  const progressLabel = document.querySelector("#today-progress-label");
+  const progressBar = document.querySelector(".help-progress i");
+  if (progressLabel) progressLabel.textContent = `${minutesToday} / ${dailyGoal} мин`;
+  if (progressBar) progressBar.style.width = `${Math.min(100, Math.round(minutesToday / dailyGoal * 100))}%`;
   document.querySelectorAll("[data-view]").forEach((button)=>button.classList.toggle("active",button.dataset.view===state.view || (state.view==="taking"&&button.dataset.view==="tests") || (state.view==="results"&&button.dataset.view==="progress")));
   if (state.view === "taking") updateTimer();
+  const modal = document.querySelector(".finish-dialog,.report-dialog");
+  if (modal) requestAnimationFrame(() => modal.querySelector("button:not([disabled]), input, textarea, select")?.focus({ preventScroll: true }));
+  else if (keepFocus) {
+    const previousData = Object.entries(active.dataset);
+    Array.from(app.querySelectorAll("[data-action]:not([disabled])")).find((control) => control.localName === active.localName
+      && previousData.every(([key, value]) => control.dataset[key] === value))?.focus({ preventScroll: true });
+  }
+}
+
+function rememberModalTrigger(button) {
+  const candidates = [...document.querySelectorAll(`[data-action="${button.dataset.action}"]`)];
+  modalTrigger = { action: button.dataset.action, id: button.dataset.id, index: candidates.indexOf(button) };
+}
+
+function restoreModalFocus() {
+  if (!modalTrigger) return;
+  const candidates = [...document.querySelectorAll(`[data-action="${modalTrigger.action}"]`)];
+  const trigger = modalTrigger.id
+    ? candidates.find((candidate) => candidate.dataset.id === modalTrigger.id)
+    : candidates[modalTrigger.index] || candidates[0];
+  trigger?.focus({ preventScroll: true });
+  modalTrigger = null;
 }
 
 function goTo(view) {
@@ -552,6 +973,46 @@ document.addEventListener("click", (event) => {
   const button = event.target.closest("[data-action]");
   if (!button) return;
   const action = button.dataset.action;
+  if (action === "auth-mode") {
+    if (!localDevelopment || !["login", "register", "reset"].includes(button.dataset.mode)) return;
+    state.authMode = button.dataset.mode;
+    state.authNotice = "";
+    render();
+    return;
+  }
+  if (action === "auth-google") {
+    if (!localDevelopment) return;
+    setPreviewAccount("google");
+    goTo("profile");
+    notify("Google кіруінің жергілікті прототипі көрсетілді.");
+    return;
+  }
+  if (action === "auth-guest") {
+    if (localDevelopment) setPreviewAccount("");
+    state.authMode = "login";
+    state.authNotice = "";
+    goTo("home");
+    notify("Қонақ ретінде жалғастыра аласың.");
+    return;
+  }
+  if (action === "profile-start-combo") {
+    const comboIndex = savedComboIndex();
+    if (comboIndex < 0) return;
+    state.comboIndex = comboIndex;
+    state.testMode = "combo";
+    goTo("tests");
+    return;
+  }
+  if (action?.startsWith("preview-account-")) {
+    if (!localDevelopment) return;
+    if (action === "preview-account-delete-confirm" && previewAccountMethod) state.authDeleteConfirm = true;
+    if (action === "preview-account-cancel") state.authDeleteConfirm = false;
+    if (action === "preview-account-sign-out") { setPreviewAccount(""); notify("Қонақ режиміне оралдың."); }
+    if (action === "preview-account-delete" && state.authDeleteConfirm) { setPreviewAccount(""); notify("Демо күйі өшірілді. Оқу тарихың сақталды."); }
+    render();
+    document.querySelector("#preview-account h2")?.focus({ preventScroll: true });
+    return;
+  }
   if (action === "choose-combo") { state.testMode = "combo"; goTo("tests"); return; }
   if (action === "choose-single") { state.testMode = "subject-practice"; goTo("tests"); return; }
   if (action === "test-mode") { state.testMode = button.dataset.mode; render(); return; }
@@ -574,29 +1035,73 @@ document.addEventListener("click", (event) => {
     persistActiveTest(); render(); return;
   }
   if (action === "previous") { goToQuestion(Math.max(0, state.activeTest.index - 1)); return; }
-  if (action === "next") { if (state.activeTest.index === state.activeTest.questions.length - 1) { state.finishConfirm = true; render(); } else goToQuestion(state.activeTest.index + 1); return; }
+  if (action === "next") { if (state.activeTest.index === state.activeTest.questions.length - 1) { rememberModalTrigger(button); state.finishConfirm = true; render(); } else goToQuestion(state.activeTest.index + 1); return; }
   if (action === "go-question") { goToQuestion(Number(button.dataset.index)); return; }
   if (action === "go-subject") { goToQuestion(Number(button.dataset.index)); return; }
   if (action === "clear-answer") { delete state.activeTest.answers[state.activeTest.index]; persistActiveTest(); render(); return; }
-  if (action === "finish-now") { state.finishConfirm = true; render(); return; }
-  if (action === "keep-testing") { state.finishConfirm = false; render(); return; }
-  if (action === "confirm-finish") { finishTest(); return; }
-  if (action === "retry-test") { const test=state.activeTest;if(test.mode==="review"){startMissedReview();return;}if(test.mode==="single"||test.mode==="single-demo"||test.mode==="subject-practice")state.singleSubject=test.subjectIds[0];startConfiguredTest(test.mode,test.profileSubjectIds || []);return; }
+  if (action === "finish-now") { rememberModalTrigger(button); state.finishConfirm = true; render(); return; }
+  if (action === "keep-testing") { state.finishConfirm = false; render(); restoreModalFocus(); return; }
+  if (action === "confirm-finish") { void finishTest(); return; }
+  if (action === "retry-test") { void retryTest(); return; }
   if (action === "retry-missed") { startMissedReview(); return; }
+  if (action === "review-due") { startMissedReview("due"); return; }
+  if (action === "review-all") { startMissedReview("all"); return; }
+  if (action === "progress-metric") {
+    if (["score","minutes"].includes(button.dataset.metric)) state.progressMetric = button.dataset.metric;
+    render(); return;
+  }
+  if (action === "select-progress-date") {
+    if (/^\d{4}-\d{2}-\d{2}$/.test(button.dataset.date)) state.selectedProgressDate = button.dataset.date;
+    render(); return;
+  }
+  if (action === "plan-topic") {
+    const topic = getWeakTopics(store.attempts).find((item)=>item.subjectId===button.dataset.subject&&item.topicId===button.dataset.topic);
+    if (!topic) { notify("Тақырып ұсынысы ескірген. Статистиканы қайта аш."); return; }
+    if (store.tasks.length>=200||store.tasks.filter((task)=>task.date===todayKey()).reduce((sum,task)=>sum+task.minutes,0)+15>360) { notify("Бүгінгі кестеге тапсырма қосу мүмкін болмады. Күндік жоспар шегін тексер."); return; }
+    store.tasks.push({id:`${Date.now()}-${Math.random().toString(16).slice(2,6)}`,date:todayKey(),subject:`${topic.subject} · ${topic.topic}`,minutes:15,done:false});
+    state.scheduleWeekOffset=0; state.view="schedule"; void saveStore(); render(); notify("Әлсіз тақырыпқа 15 минуттық жоспар қосылды."); return;
+  }
   if (action === "share-result") { shareResult(); return; }
   if (action === "report-question") {
+    rememberModalTrigger(button);
     state.reportQuestionId = button.dataset.id; state.reportDraftText = ""; render();
     document.querySelector("#report-description")?.focus({ preventScroll: true });
     return;
   }
-  if (action === "close-report") { state.reportQuestionId = null; state.reportDraftText = ""; render(); return; }
+  if (action === "close-report") { state.reportQuestionId = null; state.reportDraftText = ""; render(); restoreModalFocus(); return; }
   if (action === "copy-report") { void copyReportText(); return; }
   if (action === "report-topic") { store.reports.push({ id: crypto.randomUUID(), topicId: button.dataset.topic, reportedAt: new Date().toISOString(), type: "topic-review" }); saveStore(); notify("Тақырып белгісі сақталды."); return; }
   if (action === "show-latest-result") { if (store.latestResult) { state.activeTest = store.latestResult; state.view = "results"; render(); window.scrollTo({top:0,behavior:"smooth"}); } return; }
   if (action === "export-progress") { void downloadProgress(); return; }
   if (action === "import-progress") { document.querySelector("#progress-import")?.click(); return; }
   if (action === "clear-progress") { if (window.confirm("Осы құрылғыдағы тест нәтижелері, жоспар және жауаптар өшірілсін бе? Экспорт жасамаған болсаң, оларды кейін қайтару мүмкін емес.")) void clearProgress(); return; }
-  if (action === "library-tab") { state.libraryTab = button.dataset.tab; state.readerId = null; render(); return; }
+  if (action === "library-tab") { state.libraryTab = button.dataset.tab; state.readerId = null; if (state.libraryTab === "history") loadHistory(); render(); return; }
+  if (action === "history-retry") { loadHistory(); render(); return; }
+  if (action === "history-region") { state.historyRegion = button.dataset.region; state.historyCentury = "all"; resetHistorySelection(); render(); return; }
+  if (action === "history-flash-reveal") { state.historyFlashRevealed = true; render(); document.querySelector('[data-action="history-flash-next"]')?.focus({ preventScroll: true }); return; }
+  if (action === "history-flash-next") { state.historyIndex += 1; state.historyFlashRevealed = false; render(); return; }
+  if (action === "history-more") {
+    state.historyVisibleCount += historyPageSize;
+    render();
+    const nextCard = document.querySelectorAll(".history-event-card")[state.historyVisibleCount - historyPageSize];
+    nextCard?.setAttribute("tabindex", "-1");
+    nextCard?.focus();
+    return;
+  }
+  if (action === "history-test-answer") {
+    const event = historyQuizQuestions?.[state.historyTestIndex];
+    if (event && !state.historyTestAnswered) {
+      if (historyAnswerOptions.get(event.id)?.[Number(button.dataset.index)] === event.date) state.historyTestScore += 1;
+      state.historyTestAnswered = true;
+      render();
+      document.querySelector('[data-action="history-test-next"]')?.focus({ preventScroll: true });
+    }
+    return;
+  }
+  if (action === "history-test-next") { state.historyTestIndex += 1; state.historyTestAnswered = false; render(); return; }
+  if (action === "history-test-reset") { resetHistoryQuiz(); render(); return; }
+  if (action === "topic-flash-reveal") { state.topicFlashRevealed = true; render(); return; }
+  if (action === "topic-flash-next") { state.topicFlashIndex = (state.topicFlashIndex + 1) % topicFlashcards.length; state.topicFlashRevealed = false; render(); return; }
   if (action === "read-material") { state.readerId = button.dataset.id; render(); window.scrollTo({top:0,behavior:"smooth"}); return; }
   if (action === "close-reader") { state.readerId = null; render(); window.scrollTo({top:0,behavior:"smooth"}); return; }
   if (action === "mark-read") { const book=materials.find((item)=>item.id===button.dataset.id);if(book&&!store.readMaterials.includes(book.id)){store.readMaterials.push(book.id);saveStore();render();notify("Қайталағаның белгіленді. Жақсы жұмыс!");}return; }
@@ -616,7 +1121,69 @@ document.addEventListener("click", (event) => {
   if (action === "toggle-task") { const task=store.tasks.find((item)=>item.id===button.dataset.id);if(task){task.done=!task.done;store.minutesByDate[task.date]=Math.max(0,(store.minutesByDate[task.date]||0)+(task.done?task.minutes:-task.minutes));saveStore();render();}return; }
 });
 
+document.addEventListener("keydown", (event) => {
+  const dialog = document.querySelector(".finish-dialog,.report-dialog");
+  if (!dialog) return;
+  if (event.key === "Escape") {
+    event.preventDefault();
+    if (state.finishConfirm) {
+      state.finishConfirm = false;
+      render();
+    } else if (state.reportQuestionId) {
+      state.reportQuestionId = null;
+      state.reportDraftText = "";
+      render();
+    }
+    restoreModalFocus();
+    return;
+  }
+  if (event.key !== "Tab") return;
+  const focusable = [...dialog.querySelectorAll("button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [href], [tabindex]:not([tabindex='-1'])")]
+    .filter((element) => !element.hidden && element.offsetParent !== null);
+  if (!focusable.length) return;
+  const first = focusable[0];
+  const last = focusable[focusable.length - 1];
+  if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+  else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+});
+
 document.addEventListener("submit", async (event) => {
+  if (event.target.id === "auth-form") {
+    event.preventDefault();
+    if (!localDevelopment) return;
+    if (state.authMode === "reset") {
+      state.authNotice = "Бұл — қалпына келтіру прототипі. Хат жіберілмейді, email сақталмайды.";
+      render();
+      document.querySelector("#auth-email")?.focus({ preventScroll: true });
+      return;
+    }
+    const mode = state.authMode;
+    setPreviewAccount("email");
+    state.authMode = "login";
+    state.authNotice = "";
+    goTo("profile");
+    notify(mode === "register" ? "Тіркелу прототипі көрсетілді; дерек сақталмады." : "Email кіру прототипі көрсетілді; дерек сақталмады.");
+    return;
+  }
+  if (event.target.id === "study-profile-form") {
+    event.preventDefault();
+    const data = new FormData(event.target);
+    const rawScore = data.get("targetScore");
+    const rawCombo = data.get("profileCombo");
+    const targetScore = rawScore === "" ? null : Number(rawScore);
+    const profileSubjectIds = rawCombo === "" ? [] : comboPairs[Number(rawCombo)];
+    if ((targetScore !== null && (!Number.isInteger(targetScore) || targetScore < 1 || targetScore > 140)) || !profileSubjectIds) {
+      notify("Мақсатты балл мен пән жұбын қайта тексер.");
+      return;
+    }
+    store.studyProfile = { targetScore, profileSubjectIds: [...profileSubjectIds] };
+    state.comboIndex = Math.max(0, savedComboIndex());
+    const saved = await saveStore();
+    render();
+    document.querySelector("#study-profile-form button")?.focus({ preventScroll: true });
+    if (saved) notify("Оқу профилі сақталды.");
+    return;
+  }
   if (event.target.id === "question-report-form") {
     event.preventDefault();
     const questionId = state.reportQuestionId;
@@ -636,6 +1203,16 @@ document.addEventListener("submit", async (event) => {
     void copyReportText();
     return;
   }
+  if (event.target.matches("[data-daily-goal-form]")) {
+    event.preventDefault();
+    const minutes = Number(new FormData(event.target).get("dailyGoalMinutes"));
+    if (![15,20,30,45,60,90,120].includes(minutes)) { notify("Күндік оқу мақсатын тізімнен таңда."); return; }
+    store.dailyGoalMinutes = minutes;
+    const saved = await saveStore();
+    render();
+    if (saved) notify(`Күндік мақсат ${minutes} минут болып сақталды.`);
+    return;
+  }
   if (event.target.id !== "add-task-form") return;
   event.preventDefault();
   const data = new FormData(event.target);
@@ -653,14 +1230,33 @@ document.addEventListener("submit", async (event) => {
   if (saved) notify("Оқу тапсырмасы кестеге сақталды.");
 });
 
+document.addEventListener("input", (event) => {
+  if (event.target.matches('[data-action="history-search"]')) {
+    state.historyQuery = event.target.value;
+    resetHistorySelection();
+    render();
+    requestAnimationFrame(() => {
+      const search = document.querySelector('[data-action="history-search"]');
+      if (search) { search.focus({ preventScroll: true }); search.setSelectionRange(search.value.length, search.value.length); }
+    });
+  }
+});
+
 document.addEventListener("change", async (event) => {
+  if (event.target.matches('[data-action="history-century"]')) {
+    state.historyCentury = event.target.value;
+    resetHistorySelection();
+    render();
+    return;
+  }
   if (event.target.matches('[data-action="match-answer"]')) {
     const test = state.activeTest;
     if (!test) return;
     const response = { ...(test.answers[test.index] || {}) };
     if (event.target.value) response[event.target.dataset.left] = event.target.value;
     else delete response[event.target.dataset.left];
-    test.answers[test.index] = response;
+    if (isAnswered(response)) test.answers[test.index] = response;
+    else delete test.answers[test.index];
     persistActiveTest(); render();
     return;
   }
@@ -670,6 +1266,7 @@ document.addEventListener("change", async (event) => {
       if (file.size > 5_000_000) throw new RangeError("Файл 5 МБ-тан үлкен.");
       const imported = await importSavedProgress(await file.text());
       Object.assign(store, imported); state.activeTest = store.activeTest;
+      state.comboIndex = Math.max(0, savedComboIndex());
       state.view = state.activeTest ? "taking" : "progress";
       render();
       if (state.activeTest && state.activeTest.endsAt > Date.now()) { clearInterval(state.timer); state.timer = setInterval(updateTimer, 1000); }

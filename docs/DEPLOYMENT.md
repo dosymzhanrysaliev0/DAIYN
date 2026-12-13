@@ -1,31 +1,47 @@
-# Deployment guide (not performed)
+# Жариялауға дайындық
 
-The site is a static Pages candidate; this guide does not authorize publishing. The user must make a separate explicit request before any production upload, domain, Git push connected to deployment, or third-party account setup.
+DAIYN-ның `dist/` жинағы дайын файлдардан тұрады. Хостингті, нақты доменді және жариялау күнін жоба иесі бөлек бекітеді. Жергілікті релиз репетициясы `https://daiyn.example` үлгі адресін қолданды.
 
-## Build locally
+## Тегін хостинг және мекенжай
+
+| Нұсқа | Мекенжай мен тегін шарттары | DAIYN үшін |
+| --- | --- | --- |
+| Cloudflare Pages Free | `<project>.pages.dev`, 20 000 файл, әр файлға 25 MiB, Git арқылы айына 500 жинақ | Алдын ала жасалған `dist/` жинағын Direct Upload арқылы орналастыруға болады. Бұл жол жеке репозиторийді хостқа қоспайды. Жобада Pages Functions қолданылмайды. [Шектері](https://developers.cloudflare.com/pages/platform/limits/) · [Direct Upload](https://developers.cloudflare.com/pages/get-started/direct-upload/) · [HTTP тақырыптары](https://developers.cloudflare.com/pages/configuration/headers/) |
+| Netlify Free | `<project>.netlify.app`, айына 300 кредит. Лимитке жетсе, сайт келесі есеп кезеңіне дейін тоқтайды | `_headers` файлын қолдайды. Тегін тарифтегі лимитті алдын ала бағалау қажет. [Кредит есебі](https://docs.netlify.com/manage/billing/billing-for-credit-based-plans/how-credits-work/) · [HTTP тақырыптары](https://docs.netlify.com/manage/routing/headers/) |
+| GitHub Pages Free | `<owner>.github.io` немесе репозиторий жолы. Free тарифінде жария репозиторий керек | Қазіргі жеке бастапқы репозиторий үшін бұл тариф жарамайды. [GitHub Pages шарттары](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) |
+
+0 ₸ мақсаты үшін провайдер беретін мекенжай жеткілікті. Бұрыннан иелік ететін домен болса, оны кейін бөлек бекітілген рұқсатпен байланыстыруға болады. Жаңа домен сатып алу мен тарифті өзгерту бөлек шешім.
+
+Мысал ретінде Netlify-де айына бір жария жинақ, бір кіруге 0,5 МБ және 15 файл сұрауы алынды. 1000/10 000/100 000 кіруге тиісінше 28/145/1315 кредит шығады. Бұл кіру санының үлгісі. Нақты шығын кэш, сығымдау және қайта келушілер үлесіне тәуелді. Free жоспарында кредит біткенде есептелетін қосымша төлемнің орнына сайт тоқтайды. [Ресми мөлшерлемелер](https://docs.netlify.com/manage/billing/billing-for-credit-based-plans/how-credits-work/)
+
+## Жинақты дайындау
+
+Репетиция Node.js 24.24.0 LTS нұсқасында өтті. Mac-та күнделікті жүйелік Node.js бөлек қалды. Жинақтау алдында таңдалған LTS нұсқасының жаңа қауіпсіздік жаңартуларын тексер. [Node.js қауіпсіздік шығарылымы](https://nodejs.org/en/blog/vulnerability/december-2026-security-releases)
 
 ```sh
-npm ci
+npm ci --ignore-scripts
 npm test
 npm run lint
+npm run typecheck
 npm run validate
-SITE_URL=https://your-domain.example npm run build
+SITE_URL=https://daiyn.example npm run build
+npm run build:dev
+npm run build:private-preview
+npm run check:build -- --previews
+npm run test:browser
+npm run backup
 ```
 
-Review `dist/`, confirm the domain is correct and owned, verify all question licenses, check required legal/privacy text, and confirm no local admin or progress export appears in the output. In Cloudflare Pages, use the `dist/` output directory. Build command can be `npm run build` if the environment has Node and `SITE_URL` is configured; for a direct-upload flow, upload the already-built `dist/` folder. See [Pages build configuration](https://developers.cloudflare.com/pages/configuration/build-configuration/) and [Direct Upload](https://developers.cloudflare.com/pages/get-started/direct-upload/).
+Жариялау бөлек бекітілгенде `SITE_URL` үшін нақты HTTPS мекенжайын қолданып, жаңа `dist/` жинағын шығар. Жария пакетке тек осы бума және тексерілген хостинг тақырыптары кіреді. `dist-dev/`, `dist-preview/`, `dist-admin/`, жоба көздері және оқу көшірмелері жергілікті қалады.
 
-Cloudflare notes: direct-upload projects cannot later be converted to Git integration; moving to Git requires a new Pages project. Choose the integration based on the future workflow. Git-connected builds can publish automatically on push, so do not connect a repository until its privacy and branch behavior are understood.
+## Релизге дейін
 
-## Security and release checks
+1. Пән мамандары мақұлдаған сұрақтар мен тарату құқықтарын тексер. Қазір қорда 0 `approved` жазба бар. Жария режимдер тиісті қор жиналғанда ғана ашылады. [Контент кезегі](CONTENT_REVIEW_QUEUE.md)
+2. Иесі тегін жоспарды және мекенжайды бекітеді. Ақылы қосымша, карта, аналитика, дерекқор және онлайн аккаунт осы релиз құрамына кірмейді.
+3. Шығарылым күні, Git коммиті, артефакт SHA-256 сомасы және кері қайту нұсқасы тіркеледі. Қолданба HTTPS арқылы ашылған соң CSP, HSTS, nosniff, iframe шектеуі, `robots.txt`, sitemap, 404 және канондық адрес нақты хостта тексеріледі. [Қорғаныс аудиті](SECURITY.md)
+4. Нақты мекенжайда телефоннан басты бет, кітапхана, қонақ профилі және офлайн қайта ашылу сыналады. Мақұлданған тесттер ашылған жағдайда тест бастау, жауап сақтау, таймер мен баға қайта тексеріледі.
+5. Пайдаланушыға арналған құпиялылық мәтіні сайт пен таңдалған хост қалай жұмыс істейтінін дәл сипаттауы тиіс. Хост логтары қолданбаның жергілікті оқу дерегінен бөлек қаралады. [Құпиялылық құжаты](PRIVACY.md)
 
-- Serve only over HTTPS; the production build adds HSTS for `SITE_URL` beginning with `https://`.
-- Verify CSP, nosniff, referrer, permissions and frame headers from the deployed response.
-- Check 404, mobile navigation, offline reload after the shell has been cached, question JSON lazy-load, IndexedDB resume, export/import, and clear flow.
-- Confirm Cloudflare processing and Kazakhstan personal-data obligations with qualified review; app-side no-account design is not a legal guarantee.
-- Pages Functions are absent. Do not add a Function without a cost and security review.
-- Verify route, sitemap, canonical host, noindex strategy and production content.
-- Record release/version and rollback source snapshot.
+## Кері қайту
 
-## Rollback
-
-Keep the previous static artifact and source backup. Restore by redeploying the previously approved artifact through the chosen host's rollback process. Do not rely on browser cache as a rollback plan.
+Соңғы тексерілген статикалық пакет пен оның SHA-256 сомасын жеке сақта. Қате шықса, Cloudflare Pages-та бұрынғы сәтті production релизін таңда немесе тексерілген архивтен сол артефактіні қайта жүкте. Жаңа браузерде және бұрын қолданған браузерде бет, офлайн кэш пен жергілікті деректерді қайта тексер. Бұл репетицияда сыртқы хостқа жүктеу жасалған жоқ. [Cloudflare кері қайту нұсқаулығы](https://developers.cloudflare.com/pages/configuration/rollbacks/)
