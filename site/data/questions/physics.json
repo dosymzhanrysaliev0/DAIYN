@@ -8340,6 +8340,764 @@
           }
         }
       ]
+    },
+    {
+      "id": "v11-electromagnetic-induction",
+      "title": "Электромагниттік индукция",
+      "questions": [
+        {
+          "id": "physics-v11-01",
+          "subjectId": "physics",
+          "topicId": "v11-electromagnetic-induction",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тұрақты магнит катушкаға қатысты қозғалмай тұр. Идеал тәжірибеде индукция ЭҚК-і қандай болады?",
+          "answers": [
+            "Үлкен тұрақты ЭҚК пайда болады",
+            "Индукция ЭҚК-і болмайды",
+            "ЭҚК тек катушка қызғанда пайда болады",
+            "Магнит өрісі өздігінен артады"
+          ],
+          "correctIndex": 1,
+          "explanation": "Магнит ағыны өзгермесе, катушкада индукция ЭҚК-і пайда болмайды.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax University Physics Volume 2, 13.1 Faraday’s Law; қазақша сұрақтар мен есептер авторлық түрде құрастырылды.",
+            "url": "https://openstax.org/books/university-physics-volume-2/pages/13-1-faradays-law"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Магнит ағыны және Фарадей заңы",
+          "learningObjective": "Магнит ағынының өзгерісі индукция ЭҚК-іне қалай әсер ететінін анықтау",
+          "officialSection": "Электр және магнетизм",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "13.1-бөлім магнит катушкаға қатысты тыныш тұрғанда индукция ЭҚК-і болмайтынын түсіндіреді."
+          }
+        },
+        {
+          "id": "physics-v11-02",
+          "subjectId": "physics",
+          "topicId": "v11-electromagnetic-induction",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Магнитті катушкаға тезірек енгізсе, басқа шарттар бірдей болғанда индукция ЭҚК-інің модулі қалай өзгереді?",
+          "answers": [
+            "Кемиді",
+            "Өзгермейді",
+            "Артады",
+            "Нөлге тең болады"
+          ],
+          "correctIndex": 2,
+          "explanation": "Магнит ағыны неғұрлым жылдам өзгерсе, индукция ЭҚК-інің модулі соғұрлым үлкен болады.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax University Physics Volume 2, 13.1 Faraday’s Law; қазақша сұрақтар мен есептер авторлық түрде құрастырылды.",
+            "url": "https://openstax.org/books/university-physics-volume-2/pages/13-1-faradays-law"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Магнит ағыны және Фарадей заңы",
+          "learningObjective": "Магнит ағынының өзгерісі индукция ЭҚК-іне қалай әсер ететінін анықтау",
+          "officialSection": "Электр және магнетизм",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "13.1-бөлім магниттің салыстырмалы қозғалысы жылдамдағанда ЭҚК модулі артатынын көрсетеді."
+          }
+        },
+        {
+          "id": "physics-v11-03",
+          "subjectId": "physics",
+          "topicId": "v11-electromagnetic-induction",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Магнит катушкаға қарай қозғалғанда индукция тогы пайда болды. Магнитті кері бағытта суырса, индукция ЭҚК-інің бағыты не болады?",
+          "answers": [
+            "Қарама-қарсы бағытқа өзгереді",
+            "Бастапқы бағытта қалады",
+            "Міндетті түрде нөл болады",
+            "Тек магнит полюсін ауыстырғанда өзгереді"
+          ],
+          "correctIndex": 0,
+          "explanation": "Қозғалыс бағытын кері өзгерткенде магнит ағынының өзгеру бағыты да ауысып, индукция ЭҚК-інің бағыты өзгереді.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax University Physics Volume 2, 13.1 Faraday’s Law; қазақша сұрақтар мен есептер авторлық түрде құрастырылды.",
+            "url": "https://openstax.org/books/university-physics-volume-2/pages/13-1-faradays-law"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Магнит ағыны және Фарадей заңы",
+          "learningObjective": "Магнит ағынының өзгерісі индукция ЭҚК-іне қалай әсер ететінін анықтау",
+          "officialSection": "Электр және магнетизм",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "13.1-бөлім магнитті енгізу мен суыру қарама-қарсы таңбалы ЭҚК туғызатынын сипаттайды."
+          }
+        },
+        {
+          "id": "physics-v11-04",
+          "subjectId": "physics",
+          "topicId": "v11-electromagnetic-induction",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Магнит қозғалмай, катушка магнитке қарай жылжиды. Индукция тудыратын негізгі шартты қай сипаттама береді?",
+          "answers": [
+            "Магнит міндетті түрде электромагнит болуы",
+            "Катушкада темір өзек болуы",
+            "Катушка қызуы",
+            "Магнит пен катушканың өзара салыстырмалы қозғалысы"
+          ],
+          "correctIndex": 3,
+          "explanation": "Магнитті немесе катушканы қозғау бірдей әсер береді: маңыздысы — олардың салыстырмалы қозғалысы.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax University Physics Volume 2, 13.1 Faraday’s Law; қазақша сұрақтар мен есептер авторлық түрде құрастырылды.",
+            "url": "https://openstax.org/books/university-physics-volume-2/pages/13-1-faradays-law"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Магнит ағыны және Фарадей заңы",
+          "learningObjective": "Магнит ағынының өзгерісі индукция ЭҚК-іне қалай әсер ететінін анықтау",
+          "officialSection": "Электр және магнетизм",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "13.1-бөлім магнитті не катушканы жылжытудың эквивалент екенін салыстырады."
+          }
+        },
+        {
+          "id": "physics-v11-05",
+          "subjectId": "physics",
+          "topicId": "v11-electromagnetic-induction",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Катушкадағы магнит ағынын өзгертуге қай әрекет тікелей мүмкіндік береді?",
+          "answers": [
+            "Тек катушка сымының түсін өзгерту",
+            "Тек тізбекке кедергі қосу",
+            "Катушканың магнит өрісіне қатысты бағдарын өзгерту",
+            "Магнит пен катушкаға әсер етпей күту"
+          ],
+          "correctIndex": 2,
+          "explanation": "Катушканың магнит өрісіне қатысты бағдарын өзгерту магнит ағынын өзгертеді.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax University Physics Volume 2, 13.1 Faraday’s Law; қазақша сұрақтар мен есептер авторлық түрде құрастырылды.",
+            "url": "https://openstax.org/books/university-physics-volume-2/pages/13-1-faradays-law"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Магнит ағыны және Фарадей заңы",
+          "learningObjective": "Магнит ағынының өзгерісі индукция ЭҚК-іне қалай әсер ететінін анықтау",
+          "officialSection": "Электр және магнетизм",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "13.1-бөлім магнит өрісінің не аудан векторының бағдарын өзгерту ағынды өзгертетінін түсіндіреді."
+          }
+        },
+        {
+          "id": "physics-v11-06",
+          "subjectId": "physics",
+          "topicId": "v11-electromagnetic-induction",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір орам арқылы өтетін магнит ағыны 0,60 Вб-ден 0,36 Вб-ге 0,08 с ішінде өзгерді. Индукция ЭҚК-інің модулі қандай?",
+          "answers": [
+            "1 В",
+            "3 В",
+            "6 В",
+            "0,3 В"
+          ],
+          "correctIndex": 1,
+          "explanation": "ε = |ΔΦ|/Δt = |0,60 − 0,36|/0,08 = 3 В.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax University Physics Volume 2, 13.1 Faraday’s Law; қазақша сұрақтар мен есептер авторлық түрде құрастырылды.",
+            "url": "https://openstax.org/books/university-physics-volume-2/pages/13-1-faradays-law"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Магнит ағыны және Фарадей заңы",
+          "learningObjective": "Магнит ағынының өзгерісі индукция ЭҚК-іне қалай әсер ететінін анықтау",
+          "officialSection": "Электр және магнетизм",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Фарадей заңы бойынша бір орамның ЭҚК-і ағын өзгерісінің уақытқа қатынасына тең; есеп қайта шығарылды."
+          }
+        },
+        {
+          "id": "physics-v11-07",
+          "subjectId": "physics",
+          "topicId": "v11-electromagnetic-induction",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Катушка арқылы өтетін магнит ағынының ішке бағытталған мәні артып келеді. Ленц заңы бойынша индукцияланған магнит өрісі қай бағытта болады?",
+          "answers": [
+            "Сыртқа қарай, өзгерістің артуына қарсы",
+            "Ішке қарай, ағынды одан әрі арттыру үшін",
+            "Магнит өрісі пайда болмайды",
+            "Тек катушка кедергісіне қарай таңдалады"
+          ],
+          "correctIndex": 0,
+          "explanation": "Индукцияланған өріс магнит ағынының артуына қарсы бағытталады.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax University Physics Volume 2, 13.1 Faraday’s Law; қазақша сұрақтар мен есептер авторлық түрде құрастырылды.",
+            "url": "https://openstax.org/books/university-physics-volume-2/pages/13-1-faradays-law"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Магнит ағыны және Фарадей заңы",
+          "learningObjective": "Магнит ағынының өзгерісі индукция ЭҚК-іне қалай әсер ететінін анықтау",
+          "officialSection": "Электр және магнетизм",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "13.2-бөлім индукцияланған өріс ағынның өзгерісіне қарсы әсер ететінін айтады."
+          }
+        },
+        {
+          "id": "physics-v11-08",
+          "subjectId": "physics",
+          "topicId": "v11-electromagnetic-induction",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Солтүстік полюс катушкаға жақындағанда, катушканың магнитке қараған беті де солтүстік полюс болып қалыптасады. Бұл құбылыс Ленц заңының қай салдарын көрсетеді?",
+          "answers": [
+            "Катушка магнитті өзіне тартып, ағынды арттырады",
+            "Индукцияланған ток өзгеріске әсер етпейді",
+            "Магнит полюсі катушка ішінде жоғалады",
+            "Индукцияланған әсер жақындауға қарсы күш туғызады"
+          ],
+          "correctIndex": 3,
+          "explanation": "Катушканың жақын беті солтүстік полюс болып, жақындап келе жатқан солтүстік полюсті тебеді; индукция өзгеріске қарсы әрекет етеді.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax University Physics Volume 2, 13.1 Faraday’s Law; қазақша сұрақтар мен есептер авторлық түрде құрастырылды.",
+            "url": "https://openstax.org/books/university-physics-volume-2/pages/13-1-faradays-law"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Магнит ағыны және Фарадей заңы",
+          "learningObjective": "Магнит ағынының өзгерісі индукция ЭҚК-іне қалай әсер ететінін анықтау",
+          "officialSection": "Электр және магнетизм",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "13.2-бөлім жақындаған солтүстік полюске қарсы катушка беті де солтүстік болатынын мысал етеді."
+          }
+        }
+      ]
+    },
+    {
+      "id": "v11-transformers",
+      "title": "Трансформаторлар",
+      "questions": [
+        {
+          "id": "physics-v11-09",
+          "subjectId": "physics",
+          "topicId": "v11-transformers",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Трансформатордың екінші реттік орам саны бірінші реттік орам санынан көп. Идеал трансформатор кернеуді қалай өзгертеді?",
+          "answers": [
+            "Кернеуді өзгертпейді",
+            "Кернеуді жоғарылатады",
+            "Кернеуді нөлге түсіреді",
+            "Тек жиілікті арттырады"
+          ],
+          "correctIndex": 1,
+          "explanation": "Екінші орам саны көбірек болса, трансформатор кернеуді жоғарылатады.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax University Physics Volume 2, 15.6 Transformers; қазақша сұрақтар мен есептер авторлық түрде құрастырылды.",
+            "url": "https://openstax.org/books/university-physics-volume-2/pages/15-6-transformers"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Орам саны, кернеу және қуат",
+          "learningObjective": "Идеал трансформатор қатынастарын сапалық және сандық есептерде қолдану",
+          "officialSection": "Электромагниттік тербелістер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "15.6-бөлімдегі кернеу қатынасы екінші және бірінші орам санымен салыстырылды."
+          }
+        },
+        {
+          "id": "physics-v11-10",
+          "subjectId": "physics",
+          "topicId": "v11-transformers",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бірінші орамда 100, екінші орамда 400 орам бар. Бірінші реттік кернеу 6 В болса, идеал трансформатордың екінші реттік кернеуі қандай?",
+          "answers": [
+            "6 В",
+            "12 В",
+            "24 В",
+            "96 В"
+          ],
+          "correctIndex": 2,
+          "explanation": "Vs/Vp = Ns/Np = 400/100 = 4, сондықтан Vs = 4 × 6 = 24 В.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax University Physics Volume 2, 15.6 Transformers; қазақша сұрақтар мен есептер авторлық түрде құрастырылды.",
+            "url": "https://openstax.org/books/university-physics-volume-2/pages/15-6-transformers"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Орам саны, кернеу және қуат",
+          "learningObjective": "Идеал трансформатор қатынастарын сапалық және сандық есептерде қолдану",
+          "officialSection": "Электромагниттік тербелістер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "15.6-бөлімдегі орам-кернеу қатынасы қолданылып, нәтиже есептелді."
+          }
+        },
+        {
+          "id": "physics-v11-11",
+          "subjectId": "physics",
+          "topicId": "v11-transformers",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Электр қуатын ұзақ желі арқылы жеткізгенде кернеуді жоғарылатудың негізгі пайдасы қандай?",
+          "answers": [
+            "Токты көбейтіп, желі кедергісін азайтады",
+            "Желі ұзындығын қысқартады",
+            "Кедергіні нөлге түсіреді",
+            "Бірдей қуатта токты азайтып, I²R шығынын кемітеді"
+          ],
+          "correctIndex": 3,
+          "explanation": "Бірдей қуатты жоғары кернеумен жеткізгенде ток азаяды, сондықтан желідегі I²R шығыны төмендейді.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax University Physics Volume 2, 15.6 Transformers; қазақша сұрақтар мен есептер авторлық түрде құрастырылды.",
+            "url": "https://openstax.org/books/university-physics-volume-2/pages/15-6-transformers"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Орам саны, кернеу және қуат",
+          "learningObjective": "Идеал трансформатор қатынастарын сапалық және сандық есептерде қолдану",
+          "officialSection": "Электромагниттік тербелістер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "15.6-бөлім жоғары кернеу мен төмен токтың ұзын желідегі омикалық шығынды азайтатынын түсіндіреді."
+          }
+        },
+        {
+          "id": "physics-v11-12",
+          "subjectId": "physics",
+          "topicId": "v11-transformers",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Идеал трансформаторда орам санының қатынасы Ns/Np = 1/5, ал бірінші реттік кернеу 110 В. Екінші реттік кернеу қандай?",
+          "answers": [
+            "22 В",
+            "55 В",
+            "110 В",
+            "550 В"
+          ],
+          "correctIndex": 0,
+          "explanation": "Vs = Vp × Ns/Np = 110 × 1/5 = 22 В.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax University Physics Volume 2, 15.6 Transformers; қазақша сұрақтар мен есептер авторлық түрде құрастырылды.",
+            "url": "https://openstax.org/books/university-physics-volume-2/pages/15-6-transformers"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Орам саны, кернеу және қуат",
+          "learningObjective": "Идеал трансформатор қатынастарын сапалық және сандық есептерде қолдану",
+          "officialSection": "Электромагниттік тербелістер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "15.6-бөлімдегі кернеу-орам қатынасы бойынша екінші реттік кернеу есептелді."
+          }
+        },
+        {
+          "id": "physics-v11-13",
+          "subjectId": "physics",
+          "topicId": "v11-transformers",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бірінші орамдағы ток 0,25 А. Идеал трансформатордың Np/Ns қатынасы 4 болса, екінші орамдағы ток қандай болады?",
+          "answers": [
+            "0,0625 А",
+            "0,25 А",
+            "1,0 А",
+            "4,0 А"
+          ],
+          "correctIndex": 2,
+          "explanation": "Идеал трансформатор үшін Is = (Np/Ns)Ip = 4 × 0,25 = 1,0 А.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax University Physics Volume 2, 15.6 Transformers; қазақша сұрақтар мен есептер авторлық түрде құрастырылды.",
+            "url": "https://openstax.org/books/university-physics-volume-2/pages/15-6-transformers"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Орам саны, кернеу және қуат",
+          "learningObjective": "Идеал трансформатор қатынастарын сапалық және сандық есептерде қолдану",
+          "officialSection": "Электромагниттік тербелістер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "15.6-бөлімдегі токтардың кері орам-қатынас формуласы қолданылып, есеп қайта шығарылды."
+          }
+        },
+        {
+          "id": "physics-v11-14",
+          "subjectId": "physics",
+          "topicId": "v11-transformers",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Желі кедергісі өзгермейді. Трансформатор токты 5 А-ден 1 А-ге түсірді. Желіде бөлінетін I²R қуаты бастапқы мәнмен салыстырғанда қалай өзгереді?",
+          "answers": [
+            "5 есе артады",
+            "25 есе кемиді",
+            "5 есе кемиді",
+            "Өзгермейді"
+          ],
+          "correctIndex": 1,
+          "explanation": "P = I²R. Ток 5 есе азайғанда қуат шығыны 5² = 25 есе азаяды.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax University Physics Volume 2, 15.6 Transformers; қазақша сұрақтар мен есептер авторлық түрде құрастырылды.",
+            "url": "https://openstax.org/books/university-physics-volume-2/pages/15-6-transformers"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Орам саны, кернеу және қуат",
+          "learningObjective": "Идеал трансформатор қатынастарын сапалық және сандық есептерде қолдану",
+          "officialSection": "Электромагниттік тербелістер",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "15.6-бөлім жоғары кернеу/төмен ток стратегиясын I²R шығынымен байланыстырады; қатынас есептелді."
+          }
+        }
+      ]
+    },
+    {
+      "id": "v11-electromagnetic-waves",
+      "title": "Электромагниттік толқындар",
+      "questions": [
+        {
+          "id": "physics-v11-15",
+          "subjectId": "physics",
+          "topicId": "v11-electromagnetic-waves",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Электромагниттік толқын вакуумда таралу үшін міндетті түрде қандай орта қажет?",
+          "answers": [
+            "Ауа",
+            "Су",
+            "Қатты дене",
+            "Ешқандай материалдық орта қажет емес"
+          ],
+          "correctIndex": 3,
+          "explanation": "Электромагниттік толқын вакуумда да тарала алады; механикалық толқыннан айырмашылығы, орта қажет етпейді.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax University Physics Volume 2, 16.2 Plane Electromagnetic Waves; қазақша сұрақтар мен есептер авторлық түрде құрастырылды.",
+            "url": "https://openstax.org/books/university-physics-volume-2/pages/16-2-plane-electromagnetic-waves"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Электромагниттік толқынның қасиеттері",
+          "learningObjective": "Толқынның таралу ортасын, өріс бағыттарын және E/B қатынасын анықтау",
+          "officialSection": "Электромагниттік толқындар",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "16.2-бөлім электромагниттік толқындардың вакуумда орта қажет етпей таралатынын айтады."
+          }
+        },
+        {
+          "id": "physics-v11-16",
+          "subjectId": "physics",
+          "topicId": "v11-electromagnetic-waves",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Электромагниттік толқын таралған кезде электр және магнит өрістері қандай бағытта болады?",
+          "answers": [
+            "Екеуі де таралу бағытына перпендикуляр",
+            "Екеуі де таралу бағытымен бағыттас",
+            "Электр өрісі ғана перпендикуляр",
+            "Магнит өрісі ғана перпендикуляр"
+          ],
+          "correctIndex": 0,
+          "explanation": "Жазық электромагниттік толқын көлденең: электр және магнит өрістері де таралу бағытына перпендикуляр.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax University Physics Volume 2, 16.2 Plane Electromagnetic Waves; қазақша сұрақтар мен есептер авторлық түрде құрастырылды.",
+            "url": "https://openstax.org/books/university-physics-volume-2/pages/16-2-plane-electromagnetic-waves"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Электромагниттік толқынның қасиеттері",
+          "learningObjective": "Толқынның таралу ортасын, өріс бағыттарын және E/B қатынасын анықтау",
+          "officialSection": "Электромагниттік толқындар",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "16.2-бөлім электромагниттік толқындағы E және B өрістерінің таралу бағытына көлденең екенін дәлелдейді."
+          }
+        },
+        {
+          "id": "physics-v11-17",
+          "subjectId": "physics",
+          "topicId": "v11-electromagnetic-waves",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Вакуумдағы электромагниттік толқында E/B = 3,0 × 10⁸ м/с. B = 5,0 × 10⁻⁷ Тл болса, E неге тең?",
+          "answers": [
+            "15 В/м",
+            "300 В/м",
+            "150 В/м",
+            "600 В/м"
+          ],
+          "correctIndex": 2,
+          "explanation": "E = cB = 3,0 × 10⁸ × 5,0 × 10⁻⁷ = 150 В/м.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax University Physics Volume 2, 16.2 Plane Electromagnetic Waves; қазақша сұрақтар мен есептер авторлық түрде құрастырылды.",
+            "url": "https://openstax.org/books/university-physics-volume-2/pages/16-2-plane-electromagnetic-waves"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Электромагниттік толқынның қасиеттері",
+          "learningObjective": "Толқынның таралу ортасын, өріс бағыттарын және E/B қатынасын анықтау",
+          "officialSection": "Электромагниттік толқындар",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "16.2-бөлімдегі E/B = c қатынасы қолданылып, есеп тексерілді."
+          }
+        },
+        {
+          "id": "physics-v11-18",
+          "subjectId": "physics",
+          "topicId": "v11-electromagnetic-waves",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Вакуумда таралатын толқынның жиілігі 1,5 × 10⁸ Гц. c = 3,0 × 10⁸ м/с деп алғанда, толқын ұзындығы қандай?",
+          "answers": [
+            "0,5 м",
+            "2,0 м",
+            "4,5 м",
+            "4,5 × 10¹⁶ м"
+          ],
+          "correctIndex": 1,
+          "explanation": "λ = c/f = 3,0 × 10⁸ / 1,5 × 10⁸ = 2,0 м.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax University Physics Volume 2, 16.2 Plane Electromagnetic Waves; қазақша сұрақтар мен есептер авторлық түрде құрастырылды.",
+            "url": "https://openstax.org/books/university-physics-volume-2/pages/16-2-plane-electromagnetic-waves"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Электромагниттік толқынның қасиеттері",
+          "learningObjective": "Толқынның таралу ортасын, өріс бағыттарын және E/B қатынасын анықтау",
+          "officialSection": "Электромагниттік толқындар",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "16.2-бөлімдегі вакуумдағы таралу жылдамдығы және толқын теңдеуі қолданылды; нәтиже есептелді."
+          }
+        },
+        {
+          "id": "physics-v11-19",
+          "subjectId": "physics",
+          "topicId": "v11-electromagnetic-waves",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Электр өрісі +y бағытымен, ал магнит өрісі +z бағытымен бағытталған жазық электромагниттік толқын қай бағытта таралады?",
+          "answers": [
+            "−x бағытымен",
+            "+z бағытымен",
+            "−y бағытымен",
+            "+x бағытымен"
+          ],
+          "correctIndex": 3,
+          "explanation": "Энергия мен таралу бағыты E × B бағытымен анықталады; +y × +z = +x.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax University Physics Volume 2, 16.2 Plane Electromagnetic Waves; қазақша сұрақтар мен есептер авторлық түрде құрастырылды.",
+            "url": "https://openstax.org/books/university-physics-volume-2/pages/16-2-plane-electromagnetic-waves"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Электромагниттік толқынның қасиеттері",
+          "learningObjective": "Толқынның таралу ортасын, өріс бағыттарын және E/B қатынасын анықтау",
+          "officialSection": "Электромагниттік толқындар",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "16.2-бөлімдегі көлденең E және B өрістерінің бағыттары оң қол ережесімен салыстырылды."
+          }
+        },
+        {
+          "id": "physics-v11-20",
+          "subjectId": "physics",
+          "topicId": "v11-electromagnetic-waves",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Вакуумдағы толқында B = 8,0 × 10⁻⁷ Тл. c = 3,0 × 10⁸ м/с және E/B = c қатынасын қолданып, электр өрісін табыңыз.",
+          "answers": [
+            "240 В/м",
+            "24 В/м",
+            "2,4 × 10⁻¹⁵ В/м",
+            "3,75 × 10¹⁴ В/м"
+          ],
+          "correctIndex": 0,
+          "explanation": "E = cB = 3,0 × 10⁸ × 8,0 × 10⁻⁷ = 240 В/м.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax University Physics Volume 2, 16.2 Plane Electromagnetic Waves; қазақша сұрақтар мен есептер авторлық түрде құрастырылды.",
+            "url": "https://openstax.org/books/university-physics-volume-2/pages/16-2-plane-electromagnetic-waves"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Электромагниттік толқынның қасиеттері",
+          "learningObjective": "Толқынның таралу ортасын, өріс бағыттарын және E/B қатынасын анықтау",
+          "officialSection": "Электромагниттік толқындар",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "16.2-бөлімдегі E/B = c қатынасы қолданылып, көбейтінді қайта есептелді."
+          }
+        }
+      ]
     }
   ]
 }

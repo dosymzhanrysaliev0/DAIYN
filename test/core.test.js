@@ -428,7 +428,7 @@ test("all manifest question banks validate and preserve their real review status
     assert.equal(subject.questionCount, questions.length);
     assert.equal(subject.approvedQuestionCount, 0);
     const checkedVariants = getPracticeVariantCounts(bank, { includeDevelopmentContent: true });
-    const expectedVariants = ["math-literacy", "reading-literacy"].includes(subject.id)
+    const expectedVariants = ["math-literacy", "reading-literacy", "physics"].includes(subject.id)
       ? [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
       : [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
     assert.deepEqual(checkedVariants.filter((variant) => variant.ready).map((variant) => variant.variant), expectedVariants, subject.id);
@@ -443,6 +443,29 @@ test("all manifest question banks validate and preserve their real review status
         groups[question.contextId] = (groups[question.contextId] ?? 0) + 1;
         return groups;
       }, {})).sort((left, right) => left - right), [2, 2, 3, 3, 5, 5]);
+    }
+    if (subject.id === "physics") {
+      const variantEleven = questions.filter((question) => question.practiceVariant === 11);
+      assert.equal(variantEleven.length, 20);
+      assert.deepEqual(variantEleven.reduce((counts, question) => {
+        counts[question.difficulty] += 1;
+        return counts;
+      }, { easy: 0, medium: 0, hard: 0 }), { easy: 10, medium: 6, hard: 4 });
+      assert.deepEqual(variantEleven.reduce((counts, question) => {
+        counts[question.officialSection] = (counts[question.officialSection] ?? 0) + 1;
+        return counts;
+      }, {}), {
+        "Электр және магнетизм": 8,
+        "Электромагниттік тербелістер": 6,
+        "Электромагниттік толқындар": 6
+      });
+      assert.deepEqual(variantEleven.reduce((counts, question) => {
+        counts[question.correctIndex] += 1;
+        return counts;
+      }, [0, 0, 0, 0]), [5, 5, 5, 5]);
+      assert.ok(variantEleven.every((question) => question.questionType === "single-choice"
+        && question.reviewStatus === "source-verified"
+        && question.license === "unresolved"));
     }
     for (const question of questions) {
       assert.deepEqual(validateQuestion(question, subject.id, new Set(subject.topics.map((topic) => topic.id))), []);
@@ -479,7 +502,7 @@ test("all manifest question banks validate and preserve their real review status
     return sections.includes(question.officialSection) && question.subtopic && question.learningObjective;
   }));
   assert.equal(sourceVerified, count - drafts);
-  assert.equal(practiceQuestions, 3240);
+  assert.equal(practiceQuestions, 3260);
   for (const combo of config.profileCombos) {
     const exam = prepareFullExamQuestions(manifest.subjects, banks, config, combo, () => 0.43, { includeSourceVerified: true });
     assert.equal(exam.length, 120, combo.join(" + "));

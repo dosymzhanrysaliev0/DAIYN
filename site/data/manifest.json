@@ -851,7 +851,7 @@
       "name": "Физика",
       "icon": "ƒ",
       "mandatory": false,
-      "questionCount": 219,
+      "questionCount": 239,
       "approvedQuestionCount": 0,
       "file": "./questions/physics.json",
       "topics": [
@@ -944,6 +944,21 @@
           "id": "full-preview-physics-formats",
           "title": "Жарықтың таралуы және оптикалық кескіндер",
           "questionCount": 15
+        },
+        {
+          "id": "v11-electromagnetic-induction",
+          "title": "Электромагниттік индукция",
+          "questionCount": 8
+        },
+        {
+          "id": "v11-transformers",
+          "title": "Трансформаторлар",
+          "questionCount": 6
+        },
+        {
+          "id": "v11-electromagnetic-waves",
+          "title": "Электромагниттік толқындар",
+          "questionCount": 6
         }
       ],
       "approvedBreakdown": {
@@ -965,7 +980,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 219
+      "availableQuestionCount": 239
     },
     {
       "id": "informatics",
