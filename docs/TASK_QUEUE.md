@@ -2,7 +2,7 @@
 
 ## MEJE redesign
 
-Codex Cloud handoff: `feature/meje-redesign` ішінде R1–R3 аяқталды және төрт жергілікті commit бар; remote branch жоқ. Push-қа дейін owner рұқсаты күтіледі. Жаңа әзірлеу тапсырмасы басталған жоқ.
+Codex Cloud handoff: `feature/meje-redesign` ішінде R1–R3 аяқталды: төрт implementation commit, қосымша `c11ba1c` handoff құжаттамасы бар. Remote branch жоқ. Push-қа дейін owner рұқсаты күтіледі. Жаңа әзірлеу тапсырмасы басталған жоқ.
 
 | Кезең | Тапсырма | Мәртебе |
 | --- | --- | --- |

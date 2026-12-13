@@ -2,7 +2,7 @@
 
 ## 2026-12-14 · Codex Cloud handoff дайындығы
 
-- **Тармақ/worktree** — `feature/meje-redesign`, бөлек worktree; соңғы дизайн commit `9033600`. `p0/subject-practice` негізінен кейін төрт MEJE commit бар.
+- **Тармақ/worktree** — `feature/meje-redesign`, бөлек worktree; соңғы дизайн commit `9033600`. `p0/subject-practice` негізінен кейін төрт MEJE implementation commit және `c11ba1c` handoff құжаттамасы бар.
 - **Upstream** — жергілікті `origin` remote бар, бірақ `origin/feature/meje-redesign` әзірге жоқ; жаңа branch push жасалса `-u origin feature/meje-redesign` қажет.
 - **Күйі** — жұмыс ағашы таза; тексерілген branch push-қа дайын. Рұқсат сұралмайынша push жасалмайды. Негізгі тармаққа merge, pull және deploy жасалмаған.
 
