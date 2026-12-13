@@ -8358,6 +8358,764 @@
           }
         }
       ]
+    },
+    {
+      "id": "v11-tide-terms",
+      "title": "Тасу мен қайту құбылыстары",
+      "questions": [
+        {
+          "id": "geography-v11-01",
+          "subjectId": "geography",
+          "topicId": "v11-tide-terms",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Белгілі бір жағалауға толқынның ең биік бөлігі жеткен кезде қандай құбылыс байқалады?",
+          "answers": [
+            "Қайту",
+            "Толысу",
+            "Тынық су",
+            "Эбб ағысы"
+          ],
+          "correctIndex": 1,
+          "explanation": "Толқынның төбесі орынға жеткенде толысу болады.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "NOAA National Ocean Service Education, Tides and Water Levels: What Are Tides?",
+            "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides01_intro.html"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Тасу, қайту және толысу ағыстары",
+          "learningObjective": "Теңіз деңгейі мен жағалау ағыстарының негізгі атауларын мәтінге сүйеніп ажырату",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "NOAA мәтінінде толқын төбесінің келуі жоғары су деңгейімен, яғни толысумен байланыстырылады."
+          }
+        },
+        {
+          "id": "geography-v11-02",
+          "subjectId": "geography",
+          "topicId": "v11-tide-terms",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Толқынның ең төмен бөлігі белгілі орынға жеткенде не байқалады?",
+          "answers": [
+            "Толысу",
+            "Тасу ағысы",
+            "Қайту суы (төмен су деңгейі)",
+            "Тынық су"
+          ],
+          "correctIndex": 2,
+          "explanation": "Толқынның ең төмен бөлігі төмен су деңгейіне, яғни қайту суына сәйкес келеді.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "NOAA National Ocean Service Education, Tides and Water Levels: What Are Tides?",
+            "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides01_intro.html"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Тасу, қайту және толысу ағыстары",
+          "learningObjective": "Теңіз деңгейі мен жағалау ағыстарының негізгі атауларын мәтінге сүйеніп ажырату",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "NOAA мәтіні төмен су деңгейін толқын ойығымен байланыстырады."
+          }
+        },
+        {
+          "id": "geography-v11-03",
+          "subjectId": "geography",
+          "topicId": "v11-tide-terms",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тасу мен қайту деңгейлерінің биіктік айырмасы қалай аталады?",
+          "answers": [
+            "Тасу ауқымы",
+            "Ағыс жылдамдығы",
+            "Толқын периоды",
+            "Теңіз тереңдігі"
+          ],
+          "correctIndex": 0,
+          "explanation": "Тасу ауқымы — жоғары және төмен су деңгейлерінің биіктік айырмасы.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "NOAA National Ocean Service Education, Tides and Water Levels: What Are Tides?",
+            "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides01_intro.html"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Тасу, қайту және толысу ағыстары",
+          "learningObjective": "Теңіз деңгейі мен жағалау ағыстарының негізгі атауларын мәтінге сүйеніп ажырату",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "NOAA мәтініндегі tidal range анықтамасы сұрақпен салыстырылды."
+          }
+        },
+        {
+          "id": "geography-v11-04",
+          "subjectId": "geography",
+          "topicId": "v11-tide-terms",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Су жағалауға қарай қозғалғанда пайда болатын ағыс қалай аталады?",
+          "answers": [
+            "Эбб ағысы",
+            "Тынық су",
+            "Толысу",
+            "Тасу ағысы"
+          ],
+          "correctIndex": 3,
+          "explanation": "Жағаға қарай кіретін су қозғалысы тасу ағысы деп аталады.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "NOAA National Ocean Service Education, Tides and Water Levels: What Are Tides?",
+            "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides01_intro.html"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Тасу, қайту және толысу ағыстары",
+          "learningObjective": "Теңіз деңгейі мен жағалау ағыстарының негізгі атауларын мәтінге сүйеніп ажырату",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "NOAA анықтамасында flood current жағалауға қарай кіретін ағыс ретінде берілген."
+          }
+        },
+        {
+          "id": "geography-v11-05",
+          "subjectId": "geography",
+          "topicId": "v11-tide-terms",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Су жағадан ашық теңізге қарай қозғалғанда қай ағыс жүреді?",
+          "answers": [
+            "Тасу ағысы",
+            "Толысу",
+            "Қайту ағысы (ebb current)",
+            "Тынық су"
+          ],
+          "correctIndex": 2,
+          "explanation": "Жағадан кері бағыттағы ағыс ebb current деп сипатталады.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "NOAA National Ocean Service Education, Tides and Water Levels: What Are Tides?",
+            "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides01_intro.html"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Тасу, қайту және толысу ағыстары",
+          "learningObjective": "Теңіз деңгейі мен жағалау ағыстарының негізгі атауларын мәтінге сүйеніп ажырату",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "NOAA анықтамасында outgoing tide ebb current деп аталады."
+          }
+        },
+        {
+          "id": "geography-v11-06",
+          "subjectId": "geography",
+          "topicId": "v11-tide-terms",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тасу мен қайту ағыстарының арасындағы әлсіз ағыс кезеңі қалай аталады?",
+          "answers": [
+            "Толысу ауқымы",
+            "Тынық су (slack water)",
+            "Тасу шыңы",
+            "Қайту толқыны"
+          ],
+          "correctIndex": 1,
+          "explanation": "Тасу және қайту ағыстарының арасында ағыс ең әлсіз болып, slack water деп аталады.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "NOAA National Ocean Service Education, Tides and Water Levels: What Are Tides?",
+            "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides01_intro.html"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Тасу, қайту және толысу ағыстары",
+          "learningObjective": "Теңіз деңгейі мен жағалау ағыстарының негізгі атауларын мәтінге сүйеніп ажырату",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "NOAA мәтіні әлсіз ағыс кезеңін slack water немесе slack current деп белгілейді."
+          }
+        },
+        {
+          "id": "geography-v11-07",
+          "subjectId": "geography",
+          "topicId": "v11-tide-terms",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "NOAA сипаттамасы бойынша тасу және қайту ағыстары әдетте қай кезде күштірек болады?",
+          "answers": [
+            "Жоғары не төмен су деңгейіне дейін немесе сол мезетке жақын",
+            "Тек толысудан бірнеше сағат кейін",
+            "Тек ашық мұхиттың ортасында",
+            "Тек ай көрінбеген түнде"
+          ],
+          "correctIndex": 0,
+          "explanation": "Күшті тасу мен қайту ағыстары жоғары немесе төмен су деңгейіне дейін не оған жақын мезетте байқалады.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "NOAA National Ocean Service Education, Tides and Water Levels: What Are Tides?",
+            "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides01_intro.html"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Тасу, қайту және толысу ағыстары",
+          "learningObjective": "Теңіз деңгейі мен жағалау ағыстарының негізгі атауларын мәтінге сүйеніп ажырату",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "NOAA мәтініндегі күшті ағыстың толысу/қайту мезетіне қатысты орны тексерілді."
+          }
+        },
+        {
+          "id": "geography-v11-08",
+          "subjectId": "geography",
+          "topicId": "v11-tide-terms",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бір бақылаушы ашық мұхитта, екіншісі тар бұғазға жақын жерде тұр. Қай салыстыру NOAA сипаттамасына сай?",
+          "answers": [
+            "Екі жерде де ағыс міндетті түрде бірдей",
+            "Тар бұғазда ағыс әрқашан әлсіз",
+            "Ашық мұхитта ағыс ең күшті",
+            "Ашық мұхитта ағыс салыстырмалы әлсіз, тар өткелде жылдам болуы мүмкін"
+          ],
+          "correctIndex": 3,
+          "explanation": "NOAA ашық мұхитта тасу ағыстары салыстырмалы әлсіз, ал эстуарий кіреберісі мен тар өткелде жылдам болуы мүмкін деп көрсетеді.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "NOAA National Ocean Service Education, Tides and Water Levels: What Are Tides?",
+            "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides01_intro.html"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Тасу, қайту және толысу ағыстары",
+          "learningObjective": "Теңіз деңгейі мен жағалау ағыстарының негізгі атауларын мәтінге сүйеніп ажырату",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "NOAA мәтініндегі ашық мұхит пен тар өткел ағыстарының салыстыруы қолданылды."
+          }
+        }
+      ]
+    },
+    {
+      "id": "v11-tide-forces",
+      "title": "Ай, Күн және тасу күштері",
+      "questions": [
+        {
+          "id": "geography-v11-09",
+          "subjectId": "geography",
+          "topicId": "v11-tide-forces",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Мұхиттағы тасу құбылыстарын тудыратын негізгі аспан денелері қайсы?",
+          "answers": [
+            "Жер мен Марс",
+            "Ай мен Күн",
+            "Шолпан мен Юпитер",
+            "Тек Жердің айналуы"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ай мен Күннің тартылыс күші мұхиттағы тасуға әсер етеді.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "NOAA National Ocean Service Education, Tides and Water Levels: What Causes Tides?",
+            "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Ай мен Күннің тартылысы және тасу күші",
+          "learningObjective": "Тасу күшінің қашықтыққа тәуелділігін түсіндіріп, берілген салыстыруға қолдану",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "NOAA материалы тасу құбылысын Ай мен Күннің тартылысымен байланыстырады."
+          }
+        },
+        {
+          "id": "geography-v11-10",
+          "subjectId": "geography",
+          "topicId": "v11-tide-forces",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "NOAA түсіндірмесінде тасу күшін салыстыру кезінде қай фактор массаға қарағанда ерекше маңызды?",
+          "answers": [
+            "Нысандардың түсі",
+            "Мұхиттың тұздылығы",
+            "Тартушы денеге дейінгі қашықтық",
+            "Жағалаудағы ел саны"
+          ],
+          "correctIndex": 2,
+          "explanation": "Тасу күшін анықтауда денелер арасындағы қашықтықтың әсері масса салыстыруынан да маңызды болуы мүмкін.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "NOAA National Ocean Service Education, Tides and Water Levels: What Causes Tides?",
+            "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Ай мен Күннің тартылысы және тасу күші",
+          "learningObjective": "Тасу күшінің қашықтыққа тәуелділігін түсіндіріп, берілген салыстыруға қолдану",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "NOAA мәтінінде тасу күшіне қатысты қашықтықтың маңызы атап көрсетіледі."
+          }
+        },
+        {
+          "id": "geography-v11-11",
+          "subjectId": "geography",
+          "topicId": "v11-tide-forces",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "NOAA салыстыруы бойынша Күннің тасу күші Айдікінен шамамен қандай?",
+          "answers": [
+            "Күннің күші Айдікінен шамамен жарты",
+            "Күндікі 27 миллион есе артық",
+            "Айдікі 390 есе артық",
+            "Екеуінің тасу күші бірдей"
+          ],
+          "correctIndex": 0,
+          "explanation": "Күннің тасу күші Айдікінен шамамен екі есе аз, яғни жартысына жуық.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "NOAA National Ocean Service Education, Tides and Water Levels: What Causes Tides?",
+            "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Ай мен Күннің тартылысы және тасу күші",
+          "learningObjective": "Тасу күшінің қашықтыққа тәуелділігін түсіндіріп, берілген салыстыруға қолдану",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "NOAA мәтіні Күннің тасу күшін Айдікінен шамамен жарты деп береді."
+          }
+        },
+        {
+          "id": "geography-v11-12",
+          "subjectId": "geography",
+          "topicId": "v11-tide-forces",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бірдей массалы екі дененің біреуі тасу әсер ететін нысаннан екі есе алыстаса, кері куб заңымен оның тасу күші қалай өзгереді?",
+          "answers": [
+            "2 есе артады",
+            "2 есе кемиді",
+            "8 есе кемиді",
+            "4 есе кемиді"
+          ],
+          "correctIndex": 2,
+          "explanation": "Тасу күші қашықтықтың кубына кері пропорционал: 2³ = 8, сондықтан 8 есе кемиді.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "NOAA National Ocean Service Education, Tides and Water Levels: What Causes Tides?",
+            "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Ай мен Күннің тартылысы және тасу күші",
+          "learningObjective": "Тасу күшінің қашықтыққа тәуелділігін түсіндіріп, берілген салыстыруға қолдану",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "NOAA көрсеткен кері куб тәуелділігіне екі еселенген қашықтық қойылып есептелді."
+          }
+        },
+        {
+          "id": "geography-v11-13",
+          "subjectId": "geography",
+          "topicId": "v11-tide-forces",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тасу тудыратын күштің қашықтыққа тәуелділік дәрежесі кәдімгі тартылыс күшінің тәуелділігімен қалай салыстырылады?",
+          "answers": [
+            "Екеуі де қашықтыққа тәуелсіз",
+            "Тасу күші кері кубқа, тартылыс күші кері квадратқа тәуелді",
+            "Тасу күші кері квадратқа, тартылыс күші кері кубқа тәуелді",
+            "Екеуі де кері квадратқа тәуелді"
+          ],
+          "correctIndex": 1,
+          "explanation": "NOAA материалы тасу күші қашықтықтың кубына, ал тартылыс күші квадратқа кері өзгеретінін ажыратады.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "NOAA National Ocean Service Education, Tides and Water Levels: What Causes Tides?",
+            "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Ай мен Күннің тартылысы және тасу күші",
+          "learningObjective": "Тасу күшінің қашықтыққа тәуелділігін түсіндіріп, берілген салыстыруға қолдану",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "NOAA мәтініндегі екі қашықтық дәрежесі салыстырылды."
+          }
+        },
+        {
+          "id": "geography-v11-14",
+          "subjectId": "geography",
+          "topicId": "v11-tide-forces",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Айдың массасы Күннен әлдеқайда аз. Соған қарамастан Ай тасу құбылысына неге басым әсер етеді?",
+          "answers": [
+            "Ай Жерге жақынырақ; қашықтық тасу күшіне куб дәрежесімен әсер етеді",
+            "Айдың массасы Күннен үлкен",
+            "Күн мұхитқа тартылыс күшімен әсер етпейді",
+            "Ай тек түнде ғана тартылыс тудырады"
+          ],
+          "correctIndex": 0,
+          "explanation": "NOAA салыстыруында Күн әлдеқайда ауыр болғанымен, Ай Жерге жақынырақ болғандықтан тасу әсері күштірек.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "NOAA National Ocean Service Education, Tides and Water Levels: What Causes Tides?",
+            "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Ай мен Күннің тартылысы және тасу күші",
+          "learningObjective": "Тасу күшінің қашықтыққа тәуелділігін түсіндіріп, берілген салыстыруға қолдану",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "NOAA-ның Күн мен Ай массасы және арақашықтығы жөніндегі салыстыруы қолданылды."
+          }
+        }
+      ]
+    },
+    {
+      "id": "v11-tide-observations",
+      "title": "Жағалаудағы су деңгейін бақылау",
+      "questions": [
+        {
+          "id": "geography-v11-15",
+          "subjectId": "geography",
+          "topicId": "v11-tide-observations",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "NOAA-ның CO-OPS орталығы жағалауда қандай негізгі жұмыстар атқарады?",
+          "answers": [
+            "Тек жағажай құмын өлшейді",
+            "Тек ай фазасын жариялайды",
+            "Тек кемелерге бағыт береді",
+            "Су деңгейі мен ағысты өлшеп, болжайды және дерек таратады"
+          ],
+          "correctIndex": 3,
+          "explanation": "CO-OPS су деңгейлері мен ағыстарды болжауға, өлшеуге және деректі таратуға жауап береді.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "NOAA National Ocean Service, Tide Predictions and CO-OPS.",
+            "url": "https://oceanservice.noaa.gov/facts/tideprediction.html"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Тасуды өлшеу, болжау және жергілікті ерекшелік",
+          "learningObjective": "Су деңгейі дерегінің жергілікті шектеулерін және бақылау қызметін түсіндіру",
+          "officialSection": "Географиялық зерттеу әдістері",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "NOAA Tide Predictions және CO-OPS түсіндірмесіндегі негізгі міндеттер салыстырылды."
+          }
+        },
+        {
+          "id": "geography-v11-16",
+          "subjectId": "geography",
+          "topicId": "v11-tide-observations",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тасу деректері кеме қозғалысын жоспарлауда не үшін маңызды?",
+          "answers": [
+            "Теңіз суының түсін анықтау үшін",
+            "Қауіпсіз теңіз навигациясы мен су көлігіндегі сауданы қолдау үшін",
+            "Айдың массасын қайта есептеу үшін",
+            "Жағалаудағы құрылыс материалын таңдау үшін"
+          ],
+          "correctIndex": 1,
+          "explanation": "NOAA су деңгейі мен ағыс деректерін қауіпсіз теңіз навигациясы мен су көлігі саудасына пайдаланады.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "NOAA National Ocean Service, Tide Predictions and CO-OPS.",
+            "url": "https://oceanservice.noaa.gov/facts/tideprediction.html"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Тасуды өлшеу, болжау және жергілікті ерекшелік",
+          "learningObjective": "Су деңгейі дерегінің жергілікті шектеулерін және бақылау қызметін түсіндіру",
+          "officialSection": "Экономикалық география. Геоэкономика",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "NOAA CO-OPS түсіндірмесінде дерек қауіпсіз навигация мен су көлігі саудасына арналғаны тексерілді."
+          }
+        },
+        {
+          "id": "geography-v11-17",
+          "subjectId": "geography",
+          "topicId": "v11-tide-observations",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "NOAA Tide Predictions қызметі ағымдағы жылға қатысты қандай уақыт аралығын қамти алады?",
+          "answers": [
+            "Тек бүгінгі күнді",
+            "Тек келесі аптаны",
+            "Екі жыл бұрыннан екі жыл кейінге дейін",
+            "Шектеусіз барлық болашақ жылды"
+          ],
+          "correctIndex": 2,
+          "explanation": "NOAA қызметі ағымдағы жылдан екі жыл бұрынғы және екі жыл кейінгі даталарға болжам жасай алады.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "NOAA National Ocean Service, Tide Predictions and CO-OPS.",
+            "url": "https://oceanservice.noaa.gov/facts/tideprediction.html"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Тасуды өлшеу, болжау және жергілікті ерекшелік",
+          "learningObjective": "Су деңгейі дерегінің жергілікті шектеулерін және бақылау қызметін түсіндіру",
+          "officialSection": "Географиялық зерттеу әдістері",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "NOAA tideprediction бетінде болжамның қамту аралығы екі жыл бұрын және кейін деп көрсетілген."
+          }
+        },
+        {
+          "id": "geography-v11-18",
+          "subjectId": "geography",
+          "topicId": "v11-tide-observations",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "NOAA мәліметіндегі су деңгейін бақылау станциялары АҚШ-та шамамен қанша жерде орнатылған?",
+          "answers": [
+            "300-ден аз",
+            "3 000-нан астам",
+            "Тек 30 жерде",
+            "Дүниежүзінің әр елінде бір-бірден"
+          ],
+          "correctIndex": 1,
+          "explanation": "NOAA АҚШ-та су деңгейін бақылауға арналған 3 000-нан астам орын барын көрсетеді.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "NOAA National Ocean Service, Tide Predictions and CO-OPS.",
+            "url": "https://oceanservice.noaa.gov/facts/tideprediction.html"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Тасуды өлшеу, болжау және жергілікті ерекшелік",
+          "learningObjective": "Су деңгейі дерегінің жергілікті шектеулерін және бақылау қызметін түсіндіру",
+          "officialSection": "Географиялық зерттеу әдістері",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "NOAA Moon and Tides бетінде су деңгейі бақылау орындарының саны 3 000-нан асатыны берілген."
+          }
+        },
+        {
+          "id": "geography-v11-19",
+          "subjectId": "geography",
+          "topicId": "v11-tide-observations",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Теңіздегі жоғары су деңгейінің уақытын Айдың дәл үстінен өтуімен ғана анықтауға бола ма?",
+          "answers": [
+            "Иә, барлық жағалауда дәл сол мезетте",
+            "Иә, бірақ тек ашық мұхитта",
+            "Жоқ, тек Күннің массасы әсер етеді",
+            "Жоқ, жергілікті жағалау пішіні, мұхит түбі және уақыттық кідіріс те әсер етеді"
+          ],
+          "correctIndex": 3,
+          "explanation": "NOAA жоғары не төмен су уақыты Ай орнына ғана бағынбайтынын, жергілікті география мен кідірістер де маңызды екенін түсіндіреді.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "NOAA National Ocean Service, Moon and Tides.",
+            "url": "https://oceanservice.noaa.gov/facts/moon-tide.html"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Тасуды өлшеу, болжау және жергілікті ерекшелік",
+          "learningObjective": "Су деңгейі дерегінің жергілікті шектеулерін және бақылау қызметін түсіндіру",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "NOAA Moon and Tides бетіндегі жергілікті рельеф, тереңдік және уақыт кідірісі туралы түсіндірме қолданылды."
+          }
+        },
+        {
+          "id": "geography-v11-20",
+          "subjectId": "geography",
+          "topicId": "v11-tide-observations",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі жағалауда Ай мен Күннің орналасуы ұқсас болса да, толысу уақыты әртүрлі болуының ең орынды себебі қандай?",
+          "answers": [
+            "Жағалау пішіні мен теңіз түбінің еңісі су толқынының таралуын әр жерде әрқалай баяулатады",
+            "Айдың тартылысы бір жағалауда ғана жұмыс істейді",
+            "Толысу уақыты тек судың тұздылығына тәуелді",
+            "Барлық жағалаудағы су тереңдігі бірдей"
+          ],
+          "correctIndex": 0,
+          "explanation": "Жағалау маңындағы теңіз түбінің еңісі толқын қозғалысын баяулатып, уақыт кідірісін орынға қарай өзгертеді.",
+          "maxPoints": 1,
+          "author": "DAIYN (AI көмегімен әзірленген; адам сараптамасын күтеді)",
+          "source": {
+            "type": "original",
+            "reference": "NOAA National Ocean Service, Moon and Tides.",
+            "url": "https://oceanservice.noaa.gov/facts/moon-tide.html"
+          },
+          "reviewStatus": "source-verified",
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "practiceVariant": 11,
+          "subtopic": "Тасуды өлшеу, болжау және жергілікті ерекшелік",
+          "learningObjective": "Су деңгейі дерегінің жергілікті шектеулерін және бақылау қызметін түсіндіру",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "NOAA беті континенттік қайраң мен түп еңісі толқын кідірісіне нөлден басқа уақыт қосатынын сипаттайды."
+          }
+        }
+      ]
     }
   ]
 }

@@ -1103,7 +1103,7 @@
       "name": "География",
       "icon": "◎",
       "mandatory": false,
-      "questionCount": 219,
+      "questionCount": 239,
       "approvedQuestionCount": 0,
       "file": "./questions/geography.json",
       "topics": [
@@ -1211,6 +1211,21 @@
           "id": "full-preview-geography-formats",
           "title": "Картаны оқу және су жинау алаптары",
           "questionCount": 15
+        },
+        {
+          "id": "v11-tide-terms",
+          "title": "Тасу мен қайту құбылыстары",
+          "questionCount": 8
+        },
+        {
+          "id": "v11-tide-forces",
+          "title": "Ай, Күн және тасу күштері",
+          "questionCount": 6
+        },
+        {
+          "id": "v11-tide-observations",
+          "title": "Жағалаудағы су деңгейін бақылау",
+          "questionCount": 6
         }
       ],
       "approvedBreakdown": {
@@ -1232,7 +1247,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 219
+      "availableQuestionCount": 239
     },
     {
       "id": "biology",
