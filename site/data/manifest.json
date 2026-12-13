@@ -203,7 +203,7 @@
       "name": "Оқу сауаттылығы",
       "icon": "¶",
       "mandatory": true,
-      "questionCount": 204,
+      "questionCount": 224,
       "approvedQuestionCount": 0,
       "file": "./questions/reading-literacy.json",
       "topics": [
@@ -451,6 +451,36 @@
           "id": "text-v10-postcard-storage",
           "title": "Теріс басылған ашықхат",
           "questionCount": 5
+        },
+        {
+          "id": "text-v11-observatory-evening",
+          "title": "Обсерваториядағы ашық кеш",
+          "questionCount": 2
+        },
+        {
+          "id": "text-v11-bike-pilot",
+          "title": "Қалалық велосипед сынағы",
+          "questionCount": 2
+        },
+        {
+          "id": "text-v11-warming-room",
+          "title": "Қоғамдық жылыну орны",
+          "questionCount": 3
+        },
+        {
+          "id": "text-v11-mural-record",
+          "title": "Қабырға суретінің екі датасы",
+          "questionCount": 3
+        },
+        {
+          "id": "text-v11-energy-dashboard",
+          "title": "Энергия панеліндегі тәуліктік есеп",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v11-neighborhood-observation",
+          "title": "Аудандық ашық дерек байқауы",
+          "questionCount": 5
         }
       ],
       "approvedBreakdown": {
@@ -472,7 +502,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 204
+      "availableQuestionCount": 224
     },
     {
       "id": "kazakhstan-history",

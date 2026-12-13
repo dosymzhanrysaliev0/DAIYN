@@ -428,10 +428,22 @@ test("all manifest question banks validate and preserve their real review status
     assert.equal(subject.questionCount, questions.length);
     assert.equal(subject.approvedQuestionCount, 0);
     const checkedVariants = getPracticeVariantCounts(bank, { includeDevelopmentContent: true });
-    const expectedVariants = subject.id === "math-literacy"
+    const expectedVariants = ["math-literacy", "reading-literacy"].includes(subject.id)
       ? [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
       : [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
     assert.deepEqual(checkedVariants.filter((variant) => variant.ready).map((variant) => variant.variant), expectedVariants, subject.id);
+    if (subject.id === "reading-literacy") {
+      const variantEleven = questions.filter((question) => question.practiceVariant === 11);
+      assert.equal(variantEleven.length, 20);
+      assert.deepEqual(variantEleven.reduce((counts, question) => {
+        counts[question.difficulty] += 1;
+        return counts;
+      }, { easy: 0, medium: 0, hard: 0 }), { easy: 10, medium: 6, hard: 4 });
+      assert.deepEqual(Object.values(variantEleven.reduce((groups, question) => {
+        groups[question.contextId] = (groups[question.contextId] ?? 0) + 1;
+        return groups;
+      }, {})).sort((left, right) => left - right), [2, 2, 3, 3, 5, 5]);
+    }
     for (const question of questions) {
       assert.deepEqual(validateQuestion(question, subject.id, new Set(subject.topics.map((topic) => topic.id))), []);
       assert.ok(["draft", "auto-validated", "source-verified", "reviewed", "approved", "rejected"].includes(question.reviewStatus));
@@ -467,7 +479,7 @@ test("all manifest question banks validate and preserve their real review status
     return sections.includes(question.officialSection) && question.subtopic && question.learningObjective;
   }));
   assert.equal(sourceVerified, count - drafts);
-  assert.equal(practiceQuestions, 3220);
+  assert.equal(practiceQuestions, 3240);
   for (const combo of config.profileCombos) {
     const exam = prepareFullExamQuestions(manifest.subjects, banks, config, combo, () => 0.43, { includeSourceVerified: true });
     assert.equal(exam.length, 120, combo.join(" + "));
