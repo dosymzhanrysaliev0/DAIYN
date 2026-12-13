@@ -13,6 +13,13 @@ const sitemap = await read("sitemap.xml");
 const robots = await read("robots.txt");
 const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
 const errors = [];
+for (const privateEntry of ["admin", "panel.js", "panel.html", "questions.json", "history.json"]) {
+  const exposed = await stat(path.join(dist, privateEntry)).catch((error) => {
+    if (error.code !== "ENOENT") throw error;
+    return null;
+  });
+  if (exposed) errors.push(`Public build contains an administrative entry: ${privateEntry}.`);
+}
 if (builtManifest.buildMode !== "public" || builtManifest.privatePreview !== false) errors.push("dist must be a public build.");
 if (!/shell-v\d+-[0-9a-f]{12}/.test(await read("sw.js"))) errors.push("Service worker shell is missing the build revision.");
 const origin = new URL(urls[0] || "http://localhost:4173/").origin;

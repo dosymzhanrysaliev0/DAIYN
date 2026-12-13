@@ -7,6 +7,8 @@
   "scripts": {
     "dev": "npm run build:dev && node scripts/serve.mjs dist-dev",
     "admin": "node scripts/admin.mjs",
+    "build:admin": "node scripts/build-admin.mjs",
+    "preview:admin": "npm run build:admin && node scripts/serve.mjs dist-admin",
     "validate": "node scripts/validate.mjs",
     "coverage": "node scripts/coverage-report.mjs",
     "audit:similarity": "node scripts/semantic-candidates.mjs",

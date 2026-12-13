@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Дайын · Сұрақ редакторы</title>
+  <link rel="stylesheet" href="./panel.css">
+  <script type="module" src="./panel.js"></script>
+</head>
+<body>
+  <main>
+    <header><h1>Сұрақ редакторы</h1><p>Жергілікті жұмыс көшірмесі. Браузердегі өзгеріс бастапқы сұрақ файлына бірден жазылмайды.</p></header>
+    <p id="status" role="status">Сұрақ қоры жүктелуде…</p>
+    <div id="workspace" hidden>
+      <section aria-labelledby="catalog-title">
+        <h2 id="catalog-title">Сұрақ қоры</h2>
+        <p id="stats"></p>
+        <div class="fields"><label>Пән <select id="subject"></select></label><label>Іздеу <input id="search" type="search" placeholder="ID немесе сұрақ мәтіні"></label><label>Мәртебе <select id="status-filter"></select></label></div>
+        <p id="variants"></p>
+        <label>Сұрақ <select id="question" size="8"></select></label>
+        <div class="buttons"><button id="new-question" type="button">Жаңа сұрақ</button><button id="undo" type="button" hidden>Соңғы жоюды қайтару</button></div>
+      </section>
+      <section aria-labelledby="editor-title">
+        <h2 id="editor-title">Редактор</h2>
+        <form id="editor">
+          <div class="fields"><label>Бастапқы тақырып <select id="topic"></select></label><label>Пәндік нұсқа <select id="variant"></select></label><label>Сақталатын күй <select id="edit-status"><option value="draft">Дайындалуда</option><option value="auto-validated">Автоматты тексерілген</option></select></label></div>
+          <label>Сұрақ JSON-ы <textarea id="question-json" rows="12" spellcheck="false" required></textarea></label>
+          <p id="source"></p>
+          <div class="buttons"><button type="submit">Жұмыс көшірмесіне сақтау</button><button id="delete-question" type="button" class="secondary">Жою</button><button id="export-question" type="button" class="secondary">Сұрақ JSON-ын жүктеу</button></div>
+        </form>
+      </section>
+      <section aria-labelledby="reports-title">
+        <h2 id="reports-title">Қате туралы хабарлар</h2>
+        <p>Сайттан көшірілген хабардың ID, нұсқа және қате түрі оқылады.</p>
+        <form id="report-form">
+          <label>Көшірілген хабар <textarea id="report-text" rows="4" maxlength="1600" required></textarea></label>
+          <button type="submit">Кезекке қосу</button>
+        </form>
+        <ul id="reports"></ul>
+      </section>
+      <section aria-labelledby="backup-title">
+        <h2 id="backup-title">Жұмыс көшірмесі</h2>
+        <div class="buttons"><button id="export" type="button">Резервтік JSON жүктеу</button><label>Жұмыс көшірмесін ашу <input id="import" type="file" accept=".json,application/json"></label></div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
