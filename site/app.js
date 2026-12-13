@@ -12,7 +12,8 @@ let subjectById = new Map();
 let practiceVariantsBySubject = new Map();
 let localDevelopment = false;
 let modalTrigger = null;
-let historyEvents = [];
+let historyEvents = null;
+let historyRequest = null;
 
 const materials = [
   { id: "math", subject: "Математикалық сауаттылық", title: "Пайыз бен пропорция", tag: "Қысқа конспект", icon: "%", time: "5 мин", intro: "Пайызды табу, бөлікті есептеу және күнделікті есептерге қолдану.", sections: ["1% дегеніміз — санның жүзден бір бөлігі. Мысалы, 800-дің 1%-ы: 800 ÷ 100 = 8.", "Санның p%-ын табу: санды p-ға көбейтіп, 100-ге бөл. 800-дің 15%-ы: 800 × 15 ÷ 100 = 120.", "Жеңілдіктен кейінгі баға = бастапқы баға − жеңілдік сомасы. Баға 20% арзандаса, жаңа баға бастапқының 80%-ы болады."], check: "Өзіңді тексер: 2 000 ₸-нің 10%-ы қанша?" },
@@ -421,6 +422,11 @@ function topicFlashcardsView() {
 }
 
 function historyLibraryView() {
+  if (historyEvents === null) {
+    return historyRequest
+      ? '<p class="notice" role="status">Тарихи оқиғалар жүктеліп жатыр…</p>'
+      : '<section class="card card-pad"><p role="status">Тарихи оқиғалар ашылмады.</p><button class="button button-quiet button-small" data-action="history-retry">Қайта жүктеу</button></section>';
+  }
   const regionEvents = historyEvents.filter((event) => event.region === state.historyRegion);
   const centuries = [...new Set(regionEvents.map((event) => event.century))].sort((left, right) => left - right);
   const query = state.historyQuery.trim().toLowerCase();
@@ -671,9 +677,9 @@ async function restorePracticeVariant(test) {
 
 async function bootstrap() {
   try {
-    const [manifestResponse, configResponse, historyResponse] = await Promise.all([fetch("./data/manifest.json"), fetch("./data/exam-config.json"), fetch("./data/history-events.json")]);
-    if (!manifestResponse.ok || !configResponse.ok || !historyResponse.ok) throw new Error("Сайт дерегін жүктеу мүмкін болмады.");
-    [manifest, examConfig, historyEvents] = await Promise.all([manifestResponse.json(), configResponse.json(), historyResponse.json()]);
+    const [manifestResponse, configResponse] = await Promise.all([fetch("./data/manifest.json"), fetch("./data/exam-config.json")]);
+    if (!manifestResponse.ok || !configResponse.ok) throw new Error("Сайт дерегін жүктеу мүмкін болмады.");
+    [manifest, examConfig] = await Promise.all([manifestResponse.json(), configResponse.json()]);
     subjects = manifest.subjects;
     subjectById = new Map(subjects.map((subject) => [subject.id, subject]));
     const configuredMandatoryIds = Array.isArray(examConfig.mandatorySubjectIds)
@@ -721,6 +727,19 @@ async function bootstrap() {
   } catch (error) {
     app.innerHTML = `<section class="card card-pad"><h1>Деректерді ашу мүмкін болмады</h1><p>${escapeHtml(error.message)}</p><a class="button button-primary" href="./">Қайта жүктеу</a></section>`;
   }
+}
+
+function loadHistory() {
+  if (historyEvents !== null || historyRequest) return;
+  historyRequest = fetch("./data/history-events.json").then(async (response) => {
+    if (!response.ok) throw new Error("Тарихи оқиғалар ашылмады.");
+    const events = await response.json();
+    if (!Array.isArray(events)) throw new Error("Тарихи оқиғалардың пішімі дұрыс емес.");
+    historyEvents = events;
+  }).catch(() => {}).finally(() => {
+    historyRequest = null;
+    if (state.view === "library" && state.libraryTab === "history") render();
+  });
 }
 
 function render() {
@@ -827,7 +846,8 @@ document.addEventListener("click", (event) => {
   if (action === "export-progress") { void downloadProgress(); return; }
   if (action === "import-progress") { document.querySelector("#progress-import")?.click(); return; }
   if (action === "clear-progress") { if (window.confirm("Осы құрылғыдағы тест нәтижелері, жоспар және жауаптар өшірілсін бе? Экспорт жасамаған болсаң, оларды кейін қайтару мүмкін емес.")) void clearProgress(); return; }
-  if (action === "library-tab") { state.libraryTab = button.dataset.tab; state.readerId = null; render(); return; }
+  if (action === "library-tab") { state.libraryTab = button.dataset.tab; state.readerId = null; if (state.libraryTab === "history") loadHistory(); render(); return; }
+  if (action === "history-retry") { loadHistory(); render(); return; }
   if (action === "history-region") { state.historyRegion = button.dataset.region; state.historyIndex = 0; state.historyTestIndex = 0; state.historyTestScore = 0; state.historyTestAnswered = false; state.historyFlashRevealed = false; render(); return; }
   if (action === "history-flash-reveal") { state.historyFlashRevealed = true; render(); return; }
   if (action === "history-flash-next") { state.historyIndex += 1; state.historyFlashRevealed = false; render(); return; }
