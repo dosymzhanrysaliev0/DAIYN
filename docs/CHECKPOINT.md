@@ -1,14 +1,14 @@
 # DAIYN жалғастыру нүктесі
 
-## 2026-12-13 · LEVEL 8 · жеке кабинет интеграциясы · тексерілді
+## 2026-12-13 · LEVEL 8 · жеке кабинет интеграциясы · commit `656dffe`
 
-- **Бастапқы HEAD** — `7caa28a` (`Add local auth prototype screens`), `p0/subject-practice`.
+- **Негізі және commit** — `7caa28a` (`Add local auth prototype screens`) → `656dffe` (`Add local profile dashboard`), `p0/subject-practice`.
 - **Қолда барын қайталамағаны** — IndexedDB-дегі `studyProfile.targetScore`/`profileSubjectIds`, күндік мақсат, тест тарихы мен кесте сақталып, бұрынғы progress/schedule беттері өзгеріссіз қалды.
 - **Өзгеріс** — кабинеттегі жаңа қорытынды тест санын, орташа дәлдікті және оқу минутын есептейді; соңғы бес нәтижені әрі алдағы үш тапсырманы көрсетеді; профиль, пән жұбы, күндік мақсат және толық талдау/кестеге сілтемелер бір бетте.
 - **Шекара** — деректерді тек жергілікті IndexedDB-тен оқиды; жаңа аккаунт провайдері/дерекқор қосылмады. CSS/app/static cache нұсқалары көтерілді.
 - **Тексеру** — `npm run check:changed` өтті: 42 unit test, lint, typecheck, public/private preview build, build boundary және Chromium регрессиясы. Браузер 16 пән/160 нұсқа, офлайн толық тест, кабинеттегі нәтиже/тапсырма, 320–1440 px, жарық/қараңғы режимдерді тексерді. Бұл толық аудит емес.
-- **Сақталған бөлек өзгерістер** — `docs/DEPLOYMENT.md`, `docs/QUESTION_QUALITY.md`, `site/privacy.html` және осы файлдағы LEVEL 8 ережесінен бөлек `site/styles.css` түзетулері; CSS ішінен тек жаңа кабинет ережелері жеке commit-ке алынады.
-- **Келесі әрекет** — LEVEL 8 өзгерістерін жеке commit ету, содан соң commit hash-ін осы checkpoint-ке тіркеу.
+- **Сақталған бөлек өзгерістер** — `docs/DEPLOYMENT.md`, `docs/QUESTION_QUALITY.md`, `site/privacy.html` және бұрыннан бар `site/styles.css` түзетулері unstaged күйінде қалды. CSS-ке тек кабинетке арналған жаңа ережелер `656dffe` commit-іне кірді.
+- **Келесі әрекет** — LEVEL 7–8 аяқталды; жаңа тапсырма басталғанда `TASK_QUEUE.md` ішіндегі келесі рұқсатты жұмысты таңда. Push, merge және жариялау жасалмайды.
 
 ## 2026-12-13 · LEVEL 7 · аккаунт интерфейсінің прототипі
 
