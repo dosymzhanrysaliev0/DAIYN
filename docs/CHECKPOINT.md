@@ -1,5 +1,15 @@
 # DAIYN жалғастыру нүктесі
 
+## 2026-12-13 · LEVEL 7 · аккаунт интерфейсінің прототипі
+
+- **Бастапқы HEAD** — `4910965`, тармақ `p0/subject-practice`.
+- **Worktree тәртібі** — бұл жұмыс жеке `p0/subject-practice` worktree-де орындалды; `feature/personal-learning` worktree-ге тимедік.
+- **Алдын ала бар өзгерістер** — `docs/DEPLOYMENT.md`, `docs/QUESTION_QUALITY.md`, `site/privacy.html`, `site/styles.css` сақталды және осы commit-ке кірмейді. `site/index.html`/`site/sw.js` ішіндегі қолданба нұсқасы мен offline cache жаңартуы осы UI-ге тікелей тәуелді болғандықтан бірге жаңартылды.
+- **Қолда барын қайталамағаны** — `studyProfile`-ийн target score/profile pair, guest режимі және Google/email demo session сақталды. Жаңа жергілікті кіру/тіркелу/құпиясөз қалпына келтіру көрінісі қосылды.
+- **Құпиялылық шегі** — форма email-ді серверге жібермейді, сақтау қоймасына жазбайды; пароль сұрамайды. Google, тіркелу және reset — нақты интеграциясыз UI прототипі.
+- **Тексеру** — `npm run check:changed` өтті: 42 unit test, lint, typecheck, validate, public/Private Preview build, `check:build`, Chromium регрессиясы. 16 пән/160 local нұсқа, тіркелу/reset/Google демо, қонақ прогресін сақтау, 320/390/768/1440 px, жарық/қараңғы auth/profile және public approved-only gate тексерілді.
+- **Келесі әрекет** — LEVEL 8: бар статистика, тест тарихы және оқу жоспарын жеке кабинетке жинақтап, бар профиль баптауларын сақтап қалу.
+
 ## 2026-12-13 · DAIYN Dev Kit
 
 - **Деңгейі** — кросс-деңгейлі әзірлеу құралдары; сайт пен сұрақ мазмұны өзгертілмеді.

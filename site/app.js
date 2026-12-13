@@ -23,11 +23,10 @@ const historyQuizSize = 10;
 const PREVIEW_ACCOUNT_KEY = "daiyn-preview-account";
 const previewAccountMethods = { google: "Google", email: "электрондық пошта" };
 let previewAccountMethod = "";
-let previewAccountStep = "";
 
 function setPreviewAccount(method) {
   previewAccountMethod = method;
-  previewAccountStep = "";
+  state.authDeleteConfirm = false;
   try {
     if (method) sessionStorage.setItem(PREVIEW_ACCOUNT_KEY, method);
     else sessionStorage.removeItem(PREVIEW_ACCOUNT_KEY);
@@ -92,7 +91,7 @@ const tables = {
 };
 
 const store = emptyProgress();
-const state = { view: "home", testMode: "combo", comboIndex: 0, singleSubject: "math-literacy", practiceVariant: 1, libraryTab: "books", tableId: "history", scheduleWeekOffset: 0, readerId: null, activeTest: null, finishConfirm: false, timer: null, loadingTest: false, saveError: false, resumeAvailable: false, importInput: null, reportQuestionId: null, reportDraftText: "", progressMetric: "score", selectedProgressDate: "", historyRegion: "kazakhstan", historyQuery: "", historyCentury: "all", historyIndex: 0, historyVisibleCount: historyPageSize, historyFlashRevealed: false, historyTestIndex: 0, historyTestScore: 0, historyTestAnswered: false, topicFlashIndex: 0, topicFlashRevealed: false };
+const state = { view: "home", testMode: "combo", comboIndex: 0, singleSubject: "math-literacy", practiceVariant: 1, libraryTab: "books", tableId: "history", scheduleWeekOffset: 0, readerId: null, activeTest: null, finishConfirm: false, timer: null, loadingTest: false, saveError: false, resumeAvailable: false, importInput: null, reportQuestionId: null, reportDraftText: "", progressMetric: "score", selectedProgressDate: "", historyRegion: "kazakhstan", historyQuery: "", historyCentury: "all", historyIndex: 0, historyVisibleCount: historyPageSize, historyFlashRevealed: false, historyTestIndex: 0, historyTestScore: 0, historyTestAnswered: false, topicFlashIndex: 0, topicFlashRevealed: false, authMode: "login", authNotice: "", authDeleteConfirm: false };
 let saveQueue = Promise.resolve(true);
 
 function saveStore() {
@@ -785,7 +784,8 @@ async function bootstrap() {
     practiceVariantsBySubject = new Map(subjects.map((subject) => [subject.id, subject.practice?.[readiness] || []]));
     if (!subjects.some((subject) => subject.id === state.singleSubject)) state.singleSubject = subjects[0]?.id || "";
     const requestedView = new URLSearchParams(location.search).get("view");
-    if (["home", "tests", "library", "schedule", "progress", "profile"].includes(requestedView)) state.view = requestedView;
+    if (["home", "tests", "library", "schedule", "progress", "profile"].includes(requestedView)
+      || (localDevelopment && requestedView === "auth")) state.view = requestedView;
     Object.assign(store, await loadSavedProgress());
     state.comboIndex = Math.max(0, savedComboIndex());
     if (store.activeTest && ["single", "single-demo", "subject-practice"].includes(store.activeTest.mode)) {
@@ -849,31 +849,52 @@ function profileView() {
     <div class="history-card-actions"><button class="button button-primary" data-view="progress">Нәтижелерімді ашу</button>
     <button class="button button-quiet" data-view="schedule">Оқу кестесі</button>
     ${comboIndex >= 0 ? '<button class="button button-quiet" data-action="profile-start-combo">Пән жұбыммен тест таңдау</button>' : ""}</div></section>`;
-  if (!localDevelopment) return pageHeading("МЕНІҢ ОҚУЫМ", "Менің кабинетім", "Оқуды қонақ ретінде жалғастыр.") + navigation;
-  const currentMethod = previewAccountMethods[previewAccountMethod];
-  const chosenMethod = previewAccountMethods[previewAccountStep];
-  const accountActions = previewAccountStep === "delete"
-    ? `<p>Демо аккаунт осы қойындыдан жойылады. Оқу тарихың осы браузерде сақталады.</p>
-      <div class="history-card-actions"><button class="button button-danger" data-action="preview-account-delete">Демо аккаунтты жою</button>
-      <button class="button button-quiet" data-action="preview-account-cancel">Бас тарту</button></div>`
-    : currentMethod
-      ? `<p><strong>Демо аккаунт белсенді.</strong> Кіру тәсілі — ${currentMethod}.</p>
-        <div class="history-card-actions"><button class="button button-quiet" data-action="preview-account-sign-out">Аккаунттан шығу</button>
-        <button class="button button-quiet" data-action="preview-account-delete-confirm">Демо аккаунтты жою</button></div>`
-      : chosenMethod
-        ? `<p>${previewAccountStep === "email" ? "Кіру мысалы — oku@daiyn.example. Ешқандай хат жіберілмейді." : "Google арқылы кіру экраны жергілікті үлгі ретінде көрсетіледі."}</p>
-          <div class="history-card-actions"><button class="button button-primary" data-action="preview-account-enter">Демо кіру</button>
+  const account = localDevelopment
+    ? previewAccountMethod
+    ? `<p><strong>Белсенді демо күйі:</strong> ${previewAccountMethods[previewAccountMethod]}.</p>
+      ${state.authDeleteConfirm
+        ? `<p>Бұл тек осы қойындыдағы прототип күйін өшіреді. Оқу деректері өзгермейді.</p>
+          <div class="history-card-actions"><button class="button button-danger" data-action="preview-account-delete">Демо күйін өшіру</button>
           <button class="button button-quiet" data-action="preview-account-cancel">Бас тарту</button></div>`
-        : `<div class="history-card-actions"><button class="button button-quiet" data-action="preview-account-method" data-method="google">Google арқылы кіруді көру</button>
-          <button class="button button-quiet" data-action="preview-account-method" data-method="email">Email арқылы кіруді көру</button></div>`;
-  return pageHeading("МЕНІҢ ОҚУЫМ", "Менің кабинетім", "Тесттер мен кітапхана қонаққа ашық.") + navigation
-    + `<section class="card card-pad" id="preview-account"><h2 tabindex="-1">Кіру прототипі</h2>
-      <p>Кіруді сынау осы қойындыда өтеді. Сынақта жеке дерек сұралмайды.</p>${accountActions}
-      <div class="history-card-actions"><button class="button button-quiet" data-view="tests">Тест таңдауға өту</button></div></section>`;
+        : `<div class="history-card-actions"><button class="button button-quiet" data-action="preview-account-sign-out">Қонақ режиміне шығу</button>
+          <button class="button button-quiet" data-action="preview-account-delete-confirm">Демо күйін өшіру</button></div>`}`
+    : `<p>Қазір қонақ режиміндесің. Тіркелмей-ақ тест, кітапхана және оқу жоспарын қолдана аласың.</p>
+      <div class="history-card-actions"><button class="button button-primary" data-view="auth">Кіру немесе тіркелу прототипі</button>
+      <button class="button button-quiet" data-action="auth-guest">Қонақ ретінде жалғастыру</button></div>`
+    : `<p>Қонақ ретінде жалғастыр. Оқу деректері осы браузерде сақталады.</p>
+    <div class="history-card-actions"><button class="button button-primary" data-view="home">Оқуды жалғастыру</button></div>`;
+  return pageHeading("МЕНІҢ ОҚУЫМ", "Менің кабинетім", "Оқу баптаулары мен сақталған деректер осы құрылғыда қалады.") + navigation
+    + `<section class="card card-pad" id="${localDevelopment ? "preview-account" : "guest-account"}"><div class="eyebrow">${localDevelopment ? "ЖЕРГІЛІКТІ ПРОТОТИП" : "ҚОНАҚ РЕЖИМІ"}</div>
+    <h2 tabindex="-1">${localDevelopment ? "Кіру күйі" : "Жеке кабинет"}</h2>${account}</section>`;
+}
+
+function authView() {
+  if (!localDevelopment) return profileView();
+  const isReset = state.authMode === "reset";
+  const title = isReset ? "Құпиясөзді қалпына келтіру" : state.authMode === "register" ? "Тіркелу прототипі" : "Кіру прототипі";
+  const notice = state.authNotice ? `<p class="notice" role="status" aria-live="polite">${state.authNotice}</p>` : "";
+  const tabs = `<div class="history-card-actions" role="group" aria-label="Аккаунт әрекеті">
+    <button class="tab-button ${state.authMode === "login" ? "active" : ""}" type="button" aria-pressed="${state.authMode === "login"}" data-action="auth-mode" data-mode="login">Кіру</button>
+    <button class="tab-button ${state.authMode === "register" ? "active" : ""}" type="button" aria-pressed="${state.authMode === "register"}" data-action="auth-mode" data-mode="register">Тіркелу</button></div>`;
+  const emailForm = `<form id="auth-form" class="study-profile-form">
+    <label class="field-label" for="auth-email">Электрондық пошта<input id="auth-email" name="email" type="email" autocomplete="off" required></label>
+    <button class="button button-primary" type="submit">${isReset ? "Қалпына келтіруді көру" : state.authMode === "register" ? "Тіркелу прототипін жалғастыру" : "Email арқылы кіруді көру"}</button>
+  </form>`;
+  return pageHeading("ЖЕРГІЛІКТІ ПРОТОТИП", "Кіру немесе тіркелу", "Нақты авторизация провайдері қосылмаған. Қонақ ретінде жалғастыруға болады.")
+    + `<div class="two-column"><section class="card card-pad" id="auth-page"><h2>${title}</h2>
+    ${isReset
+      ? `<button class="button button-quiet button-small" type="button" data-action="auth-mode" data-mode="login">← Кіру бетіне оралу</button>${emailForm}`
+      : `${tabs}<button class="button button-quiet" type="button" data-action="auth-google">Google арқылы кіруді көру</button>
+        <p class="source-note" style="color:var(--muted)">Google қызметіне сұрау жіберілмейді.</p>${emailForm}
+        <button class="section-link" type="button" data-action="auth-mode" data-mode="reset">Құпиясөзді ұмыттың ба?</button>`}
+    ${notice}</section>
+    <section class="card card-pad"><div class="eyebrow">ҚАУІПСІЗДІК ЖӘНЕ ҚҰПИЯЛЫҚ</div><h2>Бұл — интерфейс прототипі</h2>
+      <p>Құпиясөз сұралмайды немесе сақталмайды. Email өрісі тек осы беттегі үлгі үшін; жіберілмейді және есте сақталмайды. Қалпына келтіру хаты да жіберілмейді.</p>
+      <button class="button button-primary" type="button" data-action="auth-guest">Тіркелмей жалғастыру</button></section></div>`;
 }
 
 function render() {
-  const views = { home: homeView, tests: testsView, taking: takingView, results: resultsView, library: libraryView, schedule: scheduleView, progress: progressView, profile: profileView };
+  const views = { home: homeView, tests: testsView, taking: takingView, results: resultsView, library: libraryView, schedule: scheduleView, progress: progressView, profile: profileView, auth: authView };
   const storageWarning = state.saveError ? `<div class="notice storage-warning" role="alert"><span aria-hidden="true">ⓘ</span><span>Прогресс браузерге сақталмады. Бұл бет жабылса, соңғы өзгерістер жоғалуы мүмкін. Қазір құрылғыңа көшірме жүктеп ал.</span><button class="button button-quiet button-small" data-action="export-progress">Көшірме жүктеу</button></div>` : "";
   const active = document.activeElement;
   const keepFocus = state.view === renderedView && app.contains(active) && active.matches("[data-action]");
@@ -922,6 +943,28 @@ document.addEventListener("click", (event) => {
   const button = event.target.closest("[data-action]");
   if (!button) return;
   const action = button.dataset.action;
+  if (action === "auth-mode") {
+    if (!localDevelopment || !["login", "register", "reset"].includes(button.dataset.mode)) return;
+    state.authMode = button.dataset.mode;
+    state.authNotice = "";
+    render();
+    return;
+  }
+  if (action === "auth-google") {
+    if (!localDevelopment) return;
+    setPreviewAccount("google");
+    goTo("profile");
+    notify("Google кіруінің жергілікті прототипі көрсетілді.");
+    return;
+  }
+  if (action === "auth-guest") {
+    if (localDevelopment) setPreviewAccount("");
+    state.authMode = "login";
+    state.authNotice = "";
+    goTo("home");
+    notify("Қонақ ретінде жалғастыра аласың.");
+    return;
+  }
   if (action === "profile-start-combo") {
     const comboIndex = savedComboIndex();
     if (comboIndex < 0) return;
@@ -932,12 +975,10 @@ document.addEventListener("click", (event) => {
   }
   if (action?.startsWith("preview-account-")) {
     if (!localDevelopment) return;
-    if (action === "preview-account-method" && !previewAccountMethod && Object.hasOwn(previewAccountMethods, button.dataset.method)) previewAccountStep = button.dataset.method;
-    if (action === "preview-account-enter" && Object.hasOwn(previewAccountMethods, previewAccountStep)) setPreviewAccount(previewAccountStep);
-    if (action === "preview-account-delete-confirm" && previewAccountMethod) previewAccountStep = "delete";
-    if (action === "preview-account-cancel") previewAccountStep = "";
+    if (action === "preview-account-delete-confirm" && previewAccountMethod) state.authDeleteConfirm = true;
+    if (action === "preview-account-cancel") state.authDeleteConfirm = false;
     if (action === "preview-account-sign-out") { setPreviewAccount(""); notify("Қонақ режиміне оралдың."); }
-    if (action === "preview-account-delete" && previewAccountStep === "delete") { setPreviewAccount(""); notify("Демо аккаунт жойылды. Оқу тарихың сақталды."); }
+    if (action === "preview-account-delete" && state.authDeleteConfirm) { setPreviewAccount(""); notify("Демо күйі өшірілді. Оқу тарихың сақталды."); }
     render();
     document.querySelector("#preview-account h2")?.focus({ preventScroll: true });
     return;
@@ -1077,6 +1118,23 @@ document.addEventListener("keydown", (event) => {
 });
 
 document.addEventListener("submit", async (event) => {
+  if (event.target.id === "auth-form") {
+    event.preventDefault();
+    if (!localDevelopment) return;
+    if (state.authMode === "reset") {
+      state.authNotice = "Бұл — қалпына келтіру прототипі. Хат жіберілмейді, email сақталмайды.";
+      render();
+      document.querySelector("#auth-email")?.focus({ preventScroll: true });
+      return;
+    }
+    const mode = state.authMode;
+    setPreviewAccount("email");
+    state.authMode = "login";
+    state.authNotice = "";
+    goTo("profile");
+    notify(mode === "register" ? "Тіркелу прототипі көрсетілді; дерек сақталмады." : "Email кіру прототипі көрсетілді; дерек сақталмады.");
+    return;
+  }
   if (event.target.id === "study-profile-form") {
     event.preventDefault();
     const data = new FormData(event.target);
