@@ -1601,7 +1601,7 @@
       "name": "Дүниежүзі тарихы",
       "icon": "⌛",
       "mandatory": false,
-      "questionCount": 219,
+      "questionCount": 239,
       "approvedQuestionCount": 0,
       "file": "./questions/world-history.json",
       "topics": [
@@ -1729,6 +1729,21 @@
           "id": "world-history-full-exam-diplomacy",
           "title": "Соғыстан кейінгі дипломатия және Ұлттар Лигасы",
           "questionCount": 15
+        },
+        {
+          "id": "v11-sahara-trade",
+          "title": "Сахара арқылы сауда",
+          "questionCount": 5
+        },
+        {
+          "id": "v11-songhai-empire",
+          "title": "Сонгай империясы",
+          "questionCount": 13
+        },
+        {
+          "id": "v11-atlantic-connections",
+          "title": "Батыс Африка және Атлант байланыстары",
+          "questionCount": 2
         }
       ],
       "approvedBreakdown": {
@@ -1750,7 +1765,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 219
+      "availableQuestionCount": 239
     },
     {
       "id": "law",
@@ -1923,7 +1938,7 @@
       "name": "Ағылшын тілі",
       "icon": "A",
       "mandatory": false,
-      "questionCount": 214,
+      "questionCount": 234,
       "approvedQuestionCount": 0,
       "file": "./questions/english.json",
       "topics": [
@@ -2096,6 +2111,26 @@
           "id": "english-full-exam-grammar",
           "title": "Grammar in context: multiple choices and matching",
           "questionCount": 10
+        },
+        {
+          "id": "text-v11-rain-gauges",
+          "title": "Rain gauges",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v11-repair-desk",
+          "title": "The repair desk",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v11-route-notice",
+          "title": "A route notice",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v11-warm-hall",
+          "title": "The warm hall",
+          "questionCount": 5
         }
       ],
       "approvedBreakdown": {
@@ -2117,7 +2152,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 214
+      "availableQuestionCount": 234
     },
     {
       "id": "kazakh-language",

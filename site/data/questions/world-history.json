@@ -8381,6 +8381,764 @@
           }
         }
       ]
+    },
+    {
+      "id": "v11-sahara-trade",
+      "title": "Сахара арқылы сауда",
+      "questions": [
+        {
+          "id": "world-history-v11-01",
+          "subjectId": "world-history",
+          "topicId": "v11-sahara-trade",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сахараны кесіп өткен ірі сауда керуендерінде шөлге бейімділігі үшін қандай жануар пайдаланылды?",
+          "answers": [
+            "Жылқы",
+            "Түйе",
+            "Қашыр",
+            "Есек"
+          ],
+          "correctIndex": 1,
+          "explanation": "Түйе суды ұзақ ішпей жүре алады және шөл құмына бейімделген.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History, vol. 2 §3.1 · The Roots of African Trade",
+            "url": "https://github.com/openstax/osbooks-world-history/blob/c0dd82697bc2c7cd355c942e778f215762768c43/modules/m00040/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Түйе суды ұзақ ішпей жүре алады және шөл құмына бейімделген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Тасымал құралы",
+          "learningObjective": "«Тасымал құралы» тақырыбындағы деректі қолданып, тұжырымды негіздеу.",
+          "officialSection": "Орта ғасырлар кезеңі"
+        },
+        {
+          "id": "world-history-v11-02",
+          "subjectId": "world-history",
+          "topicId": "v11-sahara-trade",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сахарадағы оазис қалалары ұзақ сапарға шыққан керуенге қандай қызмет атқарды?",
+          "answers": [
+            "Су мен жол азығын толықтыруға мүмкіндік берді",
+            "Кемелерді жөндейтін порт қызметін атқарды",
+            "Теңіз кеденінде мүлік тіркеді",
+            "Алтын кенін теңізге тасымалдады"
+          ],
+          "correctIndex": 0,
+          "explanation": "Оазистерде жолаушылар тынығып, жануарларын суарып, келесі жолға қамданды.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History, vol. 2 §3.1 · The Roots of African Trade",
+            "url": "https://github.com/openstax/osbooks-world-history/blob/c0dd82697bc2c7cd355c942e778f215762768c43/modules/m00040/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Оазистерде жолаушылар тынығып, жануарларын суарып, келесі жолға қамданды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Оазис қалаларының қызметі",
+          "learningObjective": "«Оазис қалаларының қызметі» тақырыбындағы деректі қолданып, тұжырымды негіздеу.",
+          "officialSection": "Орта ғасырлар кезеңі"
+        },
+        {
+          "id": "world-history-v11-03",
+          "subjectId": "world-history",
+          "topicId": "v11-sahara-trade",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Батыс Африканың алтыны Еуропада қандай мақсатта пайдаланылды?",
+          "answers": [
+            "Ауыл шаруашылығы құралын құюға",
+            "Керуенге жаңа маршрут белгілеуге",
+            "Жүк артатын жануарларды жабдықтауға",
+            "Тиын соғуға"
+          ],
+          "correctIndex": 3,
+          "explanation": "Оқулықта Батыс Африка алтынының Еуропада тиын соғуға пайдаланылғаны көрсетілген.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History, vol. 2 §3.1 · The Roots of African Trade",
+            "url": "https://github.com/openstax/osbooks-world-history/blob/c0dd82697bc2c7cd355c942e778f215762768c43/modules/m00040/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Оқулықта Батыс Африка алтынының Еуропада тиын соғуға пайдаланылғаны көрсетілген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Алтынның Еуропаға жетуі",
+          "learningObjective": "«Алтынның Еуропаға жетуі» тақырыбындағы деректі қолданып, тұжырымды негіздеу.",
+          "officialSection": "Орта ғасырлар кезеңі"
+        },
+        {
+          "id": "world-history-v11-15",
+          "subjectId": "world-history",
+          "topicId": "v11-sahara-trade",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тоңазытқышсыз шаруашылықта тұздың құнды тауар болуын қандай қажеттілік жақсы түсіндіреді?",
+          "answers": [
+            "Керуен жолын қағазға түсіру",
+            "Матаны сәндеу",
+            "Қолжазбаларды түптеу",
+            "Азық-түлікті ұзақ сақтау"
+          ],
+          "correctIndex": 3,
+          "explanation": "Тұз азықты сақтауға көмектескендіктен, оның сұранысы тұрмыстық қажеттілікке де сүйенді.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History, vol. 2 §3.1 · The Roots of African Trade",
+            "url": "https://github.com/openstax/osbooks-world-history/blob/c0dd82697bc2c7cd355c942e778f215762768c43/modules/m00040/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тұз азықты сақтауға көмектескендіктен, оның сұранысы тұрмыстық қажеттілікке де сүйенді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Тұзға сұраныстың себебі",
+          "learningObjective": "«Тұзға сұраныстың себебі» тақырыбындағы деректі қолданып, тұжырымды негіздеу.",
+          "officialSection": "Орта ғасырлар кезеңі"
+        },
+        {
+          "id": "world-history-v11-17",
+          "subjectId": "world-history",
+          "topicId": "v11-sahara-trade",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Әртүрлі өңірден келген екі көпес Сахара арқылы тауар алмасады. Ортақ құқықтық дәстүр мен арабша жаза білу бұрын кездеспеген көпестердің саудасын қалай жеңілдетті?",
+          "answers": [
+            "Тұз бен алтынның нарықтық құнын барлық кезеңде теңестірді",
+            "Келісім шарттарын рәсімдеуге және ортақ ереже бойынша дауды шешуге негіз берді",
+            "Керуендердің оазисте аялдау қажеттігін жойды",
+            "Алтын кендеріне әр саудагердің тікелей иелік етуін қамтамасыз етті"
+          ],
+          "correctIndex": 1,
+          "explanation": "Оқулық ортақ құқық, тіл және жазбаша келісімнің алыстағы саудагерлер арасындағы сенімді күшейткенін көрсетеді.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History, vol. 2 §3.1 · The Roots of African Trade",
+            "url": "https://github.com/openstax/osbooks-world-history/blob/c0dd82697bc2c7cd355c942e778f215762768c43/modules/m00040/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Оқулық ортақ құқық, тіл және жазбаша келісімнің алыстағы саудагерлер арасындағы сенімді күшейткенін көрсетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Сауда жүйесіндегі сенім тетігі",
+          "learningObjective": "«Сауда жүйесіндегі сенім тетігі» тақырыбындағы деректі қолданып, тұжырымды негіздеу.",
+          "officialSection": "Орта ғасырлар кезеңі"
+        }
+      ]
+    },
+    {
+      "id": "v11-songhai-empire",
+      "title": "Сонгай империясы",
+      "questions": [
+        {
+          "id": "world-history-v11-04",
+          "subjectId": "world-history",
+          "topicId": "v11-songhai-empire",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сунни Әли жаулап алу жорықтарын қай астанадан басқарды?",
+          "answers": [
+            "Канодан",
+            "Дженнеден",
+            "Гаодан",
+            "Тагазадан"
+          ],
+          "correctIndex": 2,
+          "explanation": "Гао Сунни Әлидің астанасы болды. Қалған қалалар сауда желісінің басқа нүктелері.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History, vol. 2 §3.2 · The Songhai Empire",
+            "url": "https://github.com/openstax/osbooks-world-history/blob/c0dd82697bc2c7cd355c942e778f215762768c43/modules/m00041/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Гао Сунни Әлидің астанасы болды. Қалған қалалар сауда желісінің басқа нүктелері."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Сонгай астанасы",
+          "learningObjective": "«Сонгай астанасы» тақырыбындағы деректі қолданып, тұжырымды негіздеу.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "world-history-v11-05",
+          "subjectId": "world-history",
+          "topicId": "v11-songhai-empire",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сунни Баруды биліктен кетіріп, Аския әулетін бастаған қайраткер кім?",
+          "answers": [
+            "Манса Мұса",
+            "Мұхаммед Туре",
+            "Жудар паша",
+            "Ахмад әл-Мансур"
+          ],
+          "correctIndex": 1,
+          "explanation": "Мұхаммед Туре Сунни Баруды 1493 жылы жеңіп, Аския Мұхаммед атанды.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History, vol. 2 §3.2 · The Songhai Empire",
+            "url": "https://github.com/openstax/osbooks-world-history/blob/c0dd82697bc2c7cd355c942e778f215762768c43/modules/m00041/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Мұхаммед Туре Сунни Баруды 1493 жылы жеңіп, Аския Мұхаммед атанды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Мұрагер мен билік ауысуы",
+          "learningObjective": "«Мұрагер мен билік ауысуы» тақырыбындағы деректі қолданып, тұжырымды негіздеу.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "world-history-v11-06",
+          "subjectId": "world-history",
+          "topicId": "v11-songhai-empire",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сонгай солтүстігіндегі Тагаза қандай шикізат өндірісімен белгілі болды?",
+          "answers": [
+            "Тұз",
+            "Көмір",
+            "Мыс",
+            "Күміс"
+          ],
+          "correctIndex": 0,
+          "explanation": "Тагаза Сахарадағы тұз өндіру және сауда орталығы еді.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History, vol. 2 §3.2 · The Songhai Empire",
+            "url": "https://github.com/openstax/osbooks-world-history/blob/c0dd82697bc2c7cd355c942e778f215762768c43/modules/m00041/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тагаза Сахарадағы тұз өндіру және сауда орталығы еді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Солтүстіктегі кен орны",
+          "learningObjective": "«Солтүстіктегі кен орны» тақырыбындағы деректі қолданып, тұжырымды негіздеу.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "world-history-v11-07",
+          "subjectId": "world-history",
+          "topicId": "v11-songhai-empire",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Оқулық Сонгай ішіндегі саудада қандай төлем құралын атайды?",
+          "answers": [
+            "Еуропалық қағаз ақша",
+            "Мыс тақтайшалар",
+            "Күміс құймалар",
+            "Каури қабыршағы"
+          ],
+          "correctIndex": 3,
+          "explanation": "Сонгай ішінде каури қабыршағы қолданылған, ал оқулық сыртқы саудада тұздың рөлін бөлек атайды.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History, vol. 2 §3.2 · The Songhai Empire",
+            "url": "https://github.com/openstax/osbooks-world-history/blob/c0dd82697bc2c7cd355c942e778f215762768c43/modules/m00041/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Сонгай ішінде каури қабыршағы қолданылған, ал оқулық сыртқы саудада тұздың рөлін бөлек атайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Ішкі саудадағы төлем",
+          "learningObjective": "«Ішкі саудадағы төлем» тақырыбындағы деректі қолданып, тұжырымды негіздеу.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "world-history-v11-08",
+          "subjectId": "world-history",
+          "topicId": "v11-songhai-empire",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Аския дәуірінде Тимбуктуда кітап көшіруге кімдер тартылды?",
+          "answers": [
+            "Керуен бағыттаушылары",
+            "Кен өндірушілер мен балқытушылар",
+            "Хатшылар мен каллиграфтар",
+            "Су арнасын қазған жұмысшылар"
+          ],
+          "correctIndex": 2,
+          "explanation": "Оқулық кітапханалармен қатар қолжазбаларды көшіретін хатшылар мен каллиграфтарды атайды.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History, vol. 2 §3.2 · The Songhai Empire",
+            "url": "https://github.com/openstax/osbooks-world-history/blob/c0dd82697bc2c7cd355c942e778f215762768c43/modules/m00041/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Оқулық кітапханалармен қатар қолжазбаларды көшіретін хатшылар мен каллиграфтарды атайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Қаладағы оқу мен білім",
+          "learningObjective": "«Қаладағы оқу мен білім» тақырыбындағы деректі қолданып, тұжырымды негіздеу.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "world-history-v11-10",
+          "subjectId": "world-history",
+          "topicId": "v11-songhai-empire",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Аския Мұхаммед сауда мәмілелерін біріздендіру үшін не енгізді?",
+          "answers": [
+            "Салмақ пен өлшемнің ортақ стандарттарын",
+            "Әр қалаға бөлек керуен тілін",
+            "Сыртқа шығатын барлық саудаға тыйым",
+            "Әр саудагерге дербес өлшем белгілеуді"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ортақ салмақ пен өлшем ірі сауда орталықтарындағы мәмілелерді салыстыруға мүмкіндік берді.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History, vol. 2 §3.2 · The Songhai Empire",
+            "url": "https://github.com/openstax/osbooks-world-history/blob/c0dd82697bc2c7cd355c942e778f215762768c43/modules/m00041/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Ортақ салмақ пен өлшем ірі сауда орталықтарындағы мәмілелерді салыстыруға мүмкіндік берді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Сауда ережелерін біріздендіру",
+          "learningObjective": "«Сауда ережелерін біріздендіру» тақырыбындағы деректі қолданып, тұжырымды негіздеу.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "world-history-v11-11",
+          "subjectId": "world-history",
+          "topicId": "v11-songhai-empire",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сунни Әлидің Дженнені тез алуына жыл сайын қандай жағдай кедергі болды?",
+          "answers": [
+            "Мұхит толқыны портты жауып тастады",
+            "Шөл дауылы қаланың тұз кенін көміп қалды",
+            "Нигердің тартылуы қорғанды бұзды",
+            "Бани өзені тасығанда қаланы су қоршады"
+          ],
+          "correctIndex": 3,
+          "explanation": "Бани өзенінің маусымдық тасуы қаланы сумен қоршап, шабуылды қиындатты.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History, vol. 2 §3.2 · The Songhai Empire",
+            "url": "https://github.com/openstax/osbooks-world-history/blob/c0dd82697bc2c7cd355c942e778f215762768c43/modules/m00041/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Бани өзенінің маусымдық тасуы қаланы сумен қоршап, шабуылды қиындатты."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Дженненің табиғи қорғанысы",
+          "learningObjective": "«Дженненің табиғи қорғанысы» тақырыбындағы деректі қолданып, тұжырымды негіздеу.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "world-history-v11-12",
+          "subjectId": "world-history",
+          "topicId": "v11-songhai-empire",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сунни Әли мен Аския Мұхаммед тұсындағы провинция басқаруын қай жауап дұрыс салыстырады?",
+          "answers": [
+            "Екеуі де барлық провинциялық қызметті сырттан келген саудагерлерге берді",
+            "Алғашқысы туыстарын тағайындады, кейінгісі тек дәстүрлі әулеттерді қалдырды",
+            "Алғашқысы дәстүрлі билеушілерге сүйенді, кейінгісі өзіне сенімді әкімдерді тағайындады",
+            "Екеуі де провинцияларды орталықтан тәуелсіз қалдырды"
+          ],
+          "correctIndex": 2,
+          "explanation": "Аскияның тағайындау тәсілі провинциялық билеушілерді патшаға тәуелді ету арқылы орталықтың ықпалын күшейтті.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History, vol. 2 §3.2 · The Songhai Empire",
+            "url": "https://github.com/openstax/osbooks-world-history/blob/c0dd82697bc2c7cd355c942e778f215762768c43/modules/m00041/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Аскияның тағайындау тәсілі провинциялық билеушілерді патшаға тәуелді ету арқылы орталықтың ықпалын күшейтті."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Өңірлік басқару",
+          "learningObjective": "«Өңірлік басқару» тақырыбындағы деректі қолданып, тұжырымды негіздеу.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "world-history-v11-13",
+          "subjectId": "world-history",
+          "topicId": "v11-songhai-empire",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сонгай байлығының қалыптасуына қай екі тетік бірге үлес қосты?",
+          "answers": [
+            "Тек теңіз портынан алынатын салық және балық аулау",
+            "Нигер жайылмасындағы егіншілік және сауда тауарларынан алынатын салық",
+            "Тек шөлдегі қой өсіру және ағаш экспорты",
+            "Еуропада жер иелену және Тынық мұхиты саудасы"
+          ],
+          "correctIndex": 1,
+          "explanation": "Оқулық ауыл шаруашылығы өнімдері мен алтын, тұз тәрізді сауда тауарларынан жиналған салықты қатар атайды.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History, vol. 2 §3.2 · The Songhai Empire",
+            "url": "https://github.com/openstax/osbooks-world-history/blob/c0dd82697bc2c7cd355c942e778f215762768c43/modules/m00041/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Оқулық ауыл шаруашылығы өнімдері мен алтын, тұз тәрізді сауда тауарларынан жиналған салықты қатар атайды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Нигер аңғарының экономикасы",
+          "learningObjective": "«Нигер аңғарының экономикасы» тақырыбындағы деректі қолданып, тұжырымды негіздеу.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "world-history-v11-14",
+          "subjectId": "world-history",
+          "topicId": "v11-songhai-empire",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сунни Әлидің Тимбукту мен Дженнедегі ғалымдарға қатынасы қалай ерекшеленді?",
+          "answers": [
+            "Тимбуктуда қудалады, Дженнеде олардың жұмысын жалғастыруына жағдай жасады",
+            "Екі қалада да ғалымдарды бірдей жер аударды",
+            "Тимбуктуда оларды қолдады, Дженнеде тіршілік етуге тыйым салды",
+            "Екі қалада да ғылыми мекемелерді еш өзгеріссіз қалдырды"
+          ],
+          "correctIndex": 0,
+          "explanation": "Тимбуктудан бірқатар ғалым көшті, ал Дженненің ғылыми қауымы зерттеуін жалғастырды.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History, vol. 2 §3.2 · The Songhai Empire",
+            "url": "https://github.com/openstax/osbooks-world-history/blob/c0dd82697bc2c7cd355c942e778f215762768c43/modules/m00041/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тимбуктудан бірқатар ғалым көшті, ал Дженненің ғылыми қауымы зерттеуін жалғастырды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Қалаларға қатысты саясат",
+          "learningObjective": "«Қалаларға қатысты саясат» тақырыбындағы деректі қолданып, тұжырымды негіздеу.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "world-history-v11-16",
+          "subjectId": "world-history",
+          "topicId": "v11-songhai-empire",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сонгай тарихындағы оқиғаларды ертеден кейінге қарай көрсететін қатарды тап.",
+          "answers": [
+            "Дженнені алу → Аския әулетінің басталуы → Тимбуктуды алу",
+            "Аския әулетінің басталуы → Тимбуктуды алу → Дженнені алу",
+            "Тимбуктуды алу → Дженнені алу → Аския әулетінің басталуы",
+            "Дженнені алу → Тимбуктуды алу → Аския әулетінің басталуы"
+          ],
+          "correctIndex": 2,
+          "explanation": "Тимбукту 1468 жылы, Дженне 1473 жылы алынды. Аския әулеті 1493 жылы басталды.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History, vol. 2 §3.2 · The Songhai Empire",
+            "url": "https://github.com/openstax/osbooks-world-history/blob/c0dd82697bc2c7cd355c942e778f215762768c43/modules/m00041/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тимбукту 1468 жылы, Дженне 1473 жылы алынды. Аския әулеті 1493 жылы басталды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Сонгай оқиғаларының реті",
+          "learningObjective": "«Сонгай оқиғаларының реті» тақырыбындағы деректі қолданып, тұжырымды негіздеу.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "world-history-v11-18",
+          "subjectId": "world-history",
+          "topicId": "v11-songhai-empire",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Оқулық Аския туралы ауызша эпостың хатқа түскен нұсқасын және Лео Африканустың XVI ғасырдағы сипаттамасын ұсынады. Осы екеуін қолданудың тиімді жолы қандай?",
+          "answers": [
+            "Эпос пен саяхатшы жазбасының мақсаты мен шығу тегін ескеріп, сәйкес тұстарын тәуелсіз дерекпен тексеру",
+            "Эпостағы әр оқиғаны сапар күнделігіндегі бір күнге сәйкестендіріп, содан қорытынды жасау",
+            "Екі мәтін де бір дәуір жайлы болғандықтан, олардың барлық тұжырымын бірдей сенімді деп қабылдау",
+            "Әуелі бір мәтінді таңдап, екінші деректі соның көшірмесі ретінде пайдалану"
+          ],
+          "correctIndex": 0,
+          "explanation": "Эпос ауызша дәстүрді жеткізеді, сипаттама бақылаушының мәтіні. Екеуінің жанры бөлек болғандықтан, ортақ тұжырымды қосымша дәлелмен салыстырған дұрыс.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History, vol. 2 §3.2 · The Songhai Empire",
+            "url": "https://github.com/openstax/osbooks-world-history/blob/c0dd82697bc2c7cd355c942e778f215762768c43/modules/m00041/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Эпос ауызша дәстүрді жеткізеді, сипаттама бақылаушының мәтіні. Екеуінің жанры бөлек болғандықтан, ортақ тұжырымды қосымша дәлелмен салыстырған дұрыс."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Дерек түрін салыстыру",
+          "learningObjective": "«Дерек түрін салыстыру» тақырыбындағы деректі қолданып, тұжырымды негіздеу.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "world-history-v11-20",
+          "subjectId": "world-history",
+          "topicId": "v11-songhai-empire",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Аскиядан кейінгі азаматтық тартыс пен Марокконың Сонгайға басып кіруін себептік деңгейі жағынан қай жауап дұрыс ажыратады?",
+          "answers": [
+            "Азаматтық тартыс сырттан келді, Марокко жорығы тек ішкі әулеттік дауды білдірді",
+            "Екеуі тәуелсіз сауда реформалары болып, Сонгайдың орталық бақылауын бірдей күшейтті",
+            "Азаматтық тартыс басқаруды әлсіретті, Марокконың басып кіруі осы жағдайды пайдаланған сыртқы соққы болды",
+            "Марокко жорығы бүкіл ішкі тартыстан бұрын болып, оны тоқтатты"
+          ],
+          "correctIndex": 2,
+          "explanation": "Оқулықта орталықтағы тартыстың мемлекетті әлсіреткені, ал Марокко билігінің осы мүмкіндікті пайдаланғаны бөлек түсіндіріледі.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History, vol. 2 §3.2 · The Songhai Empire",
+            "url": "https://github.com/openstax/osbooks-world-history/blob/c0dd82697bc2c7cd355c942e778f215762768c43/modules/m00041/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Оқулықта орталықтағы тартыстың мемлекетті әлсіреткені, ал Марокко билігінің осы мүмкіндікті пайдаланғаны бөлек түсіндіріледі."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Ішкі дағдарыс пен сыртқы шабуыл",
+          "learningObjective": "«Ішкі дағдарыс пен сыртқы шабуыл» тақырыбындағы деректі қолданып, тұжырымды негіздеу.",
+          "officialSection": "Жаңа заман"
+        }
+      ]
+    },
+    {
+      "id": "v11-atlantic-connections",
+      "title": "Батыс Африка және Атлант байланыстары",
+      "questions": [
+        {
+          "id": "world-history-v11-09",
+          "subjectId": "world-history",
+          "topicId": "v11-atlantic-connections",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Португалдар Батыс Африка жағалауына ерте сапарларында ең алдымен қандай тауар көзін тікелей іздеді?",
+          "answers": [
+            "Қытай жібегін",
+            "Батыс Африка алтынын",
+            "Жапон күмісін",
+            "Үнді мұхитының кауриін"
+          ],
+          "correctIndex": 1,
+          "explanation": "Оқулық алғашқы жағалау сапарларында Батыс Африка алтыны негізгі мақсат болғанын айтады.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History, vol. 2 §3.4 · The Trans-Saharan Slave Trade",
+            "url": "https://github.com/openstax/osbooks-world-history/blob/c0dd82697bc2c7cd355c942e778f215762768c43/modules/m00043/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Оқулық алғашқы жағалау сапарларында Батыс Африка алтыны негізгі мақсат болғанын айтады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Португалияның бастапқы мақсаты",
+          "learningObjective": "«Португалияның бастапқы мақсаты» тақырыбындағы деректі қолданып, тұжырымды негіздеу.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "world-history-v11-19",
+          "subjectId": "world-history",
+          "topicId": "v11-atlantic-connections",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Сонгай ыдырағаннан кейін шағын мемлекеттер пайда болып, кейбір билеушілер еуропалық саудагерлермен тікелей байланысқа шықты. Бұл оқиғалар сауда жолының өзгеруін қалай түсіндіреді?",
+          "answers": [
+            "Ұсақ мемлекеттер бірден жаңа бірыңғай орталық құрып, тек Сахарадағы саудаға оралды",
+            "Жағалаудағы байланыс артқанымен, барлық тауар бұрынғыдай тек Тимбукту арқылы өтті",
+            "Жаңа байланыстар сауда қорын өзгертпей, тек патша атауларын өзгертті",
+            "Бұрынғы орталық бақылау әлсіреп, жағалаудағы сауда арнасы шағын мемлекеттер үшін тартымды болды"
+          ],
+          "correctIndex": 3,
+          "explanation": "Оқулық саяси бөлшектенуден кейін кейбір мемлекеттердің керуен жүйесінен тыс жағалау саудасына бет бұрғанын атап өтеді.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History, vol. 2 §3.4 · The Trans-Saharan Slave Trade",
+            "url": "https://github.com/openstax/osbooks-world-history/blob/c0dd82697bc2c7cd355c942e778f215762768c43/modules/m00043/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Оқулық саяси бөлшектенуден кейін кейбір мемлекеттердің керуен жүйесінен тыс жағалау саудасына бет бұрғанын атап өтеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Сауда бағыты мен биліктің өзгеруі",
+          "learningObjective": "«Сауда бағыты мен биліктің өзгеруі» тақырыбындағы деректі қолданып, тұжырымды негіздеу.",
+          "officialSection": "Жаңа заман"
+        }
+      ]
     }
   ]
 }
