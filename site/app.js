@@ -501,7 +501,7 @@ function reportDialogView() {
     || store.latestResult?.questions.find((item) => item.id === state.reportQuestionId);
   if (!question) return "";
   const reportBody = state.reportDraftText
-    ? `<div class="notice"><span>ⓘ</span><span>Өтініш құрылғыңда сақталды. Автоматты жіберу жоқ; мәтінді көшіріп, жоба иесіне жібер.</span></div><label class="field-label" for="question-report-text">Жіберуге дайын мәтін</label><textarea id="question-report-text" class="report-text" readonly rows="9">${escapeHtml(state.reportDraftText)}</textarea><div class="report-actions"><button class="button button-quiet" data-action="close-report">Жабу</button><button class="button button-primary" data-action="copy-report">Мәтінді көшіру</button></div>`
+    ? `<div class="notice"><span>ⓘ</span><span>Өтініш дайын. Мәтінді көшіріп немесе файлды жүктеп, жоба иесіне өзің жібере аласың.</span></div><label class="field-label" for="question-report-text">Жіберуге дайын мәтін</label><textarea id="question-report-text" class="report-text" readonly rows="9">${escapeHtml(state.reportDraftText)}</textarea><div class="report-actions"><button class="button button-quiet" data-action="close-report">Жабу</button><button class="button button-quiet" data-action="download-report">Файлды жүктеу</button><button class="button button-primary" data-action="copy-report">Мәтінді көшіру</button></div>`
     : `<p class="report-question-meta">${escapeHtml(question.subject)} · ${escapeHtml(question.topicTitle || question.topicId)} · ID ${escapeHtml(question.id)} · v${escapeHtml(question.version || 1)}</p><form id="question-report-form" class="report-form"><label class="field-label">Қате түрі<select name="errorType" required><option value="answer-key">Жауап кілті күмәнді</option><option value="question-wording">Сұрақ түсініксіз</option><option value="answer-options">Жауап нұсқаларында қате бар</option><option value="explanation">Түсіндірмеде қате бар</option><option value="other">Басқа мәселе</option></select></label><label class="field-label" for="report-description">Қысқаша түсіндірме</label><textarea id="report-description" name="description" maxlength="500" rows="4" required placeholder="Қай жерін тексеру керек екенін қысқа жаз."></textarea><small>Аты-жөніңді немесе байланыс дерегіңді жазба. Өтініш бұл құрылғыдан автоматты түрде жіберілмейді.</small><div class="report-actions"><button class="button button-quiet" type="button" data-action="close-report">Болдырмау</button><button class="button button-primary" type="submit">Өтініш мәтінін дайындау</button></div></form>`;
   return `<div class="report-overlay"><section class="report-dialog" role="dialog" aria-modal="true" aria-labelledby="report-title"><div class="eyebrow">СҰРАҚТЫ ТЕКСЕРУ</div><h2 id="report-title">Мәселені хабарла</h2>${reportBody}</section></div>`;
 }
@@ -838,13 +838,21 @@ function progressView() {
     <div class="section-row"><div><div class="eyebrow">ЕРКІН ҚОЛЖЕТІМДІЛІК</div><h2>Оқу деректеріңді басқару</h2></div></div><section class="card card-pad"><div class="notice" style="margin:0 0 16px"><span>✓</span><span>Демо-тесттер, қысқа конспектілер, кестелер және оқу жоспары тегін. Нәтижелер браузер жадында сақталады, қолданба серверіне жіберілмейді. Браузер дерегін өшірсең, сақталғандарың жоғалуы мүмкін.</span></div><div class="privacy-actions"><button class="button button-quiet button-small" data-action="export-progress">Деректерді көшіріп алу</button><button class="button button-quiet button-small" data-action="import-progress">Көшірмені біріктіру</button><button class="button button-danger button-small" data-action="clear-progress">Осы құрылғыдан өшіру</button><input id="progress-import" type="file" accept="application/json,.json" hidden></div><p class="source-note">Көшірме құрылғыңда өңделеді. Басқа адамға жібермес бұрын ішінде жеке мәлімет бар-жоғын тексер.</p></section>`;
 }
 
+function downloadLocalFile(content, type, name) {
+  const url = URL.createObjectURL(new Blob([content], { type }));
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = name;
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
 async function downloadProgress() {
   try {
     const snapshot = state.saveError
       ? { format: "daiyn-ubt-progress", schemaVersion: 3, exportedAt: new Date().toISOString(), data: normalizeProgress(store) }
       : await exportSavedProgress();
-    const url = URL.createObjectURL(new Blob([JSON.stringify(snapshot, null, 2)], { type: "application/json" }));
-    const link = document.createElement("a"); link.href = url; link.download = `daiyn-ubt-progress-${todayKey()}.json`; link.click(); setTimeout(() => URL.revokeObjectURL(url), 1000);
+    downloadLocalFile(JSON.stringify(snapshot, null, 2), "application/json", `daiyn-ubt-progress-${todayKey()}.json`);
     notify("Көшірме файл жүктелді.");
   } catch { notify("Көшірмені дайындау мүмкін болмады."); }
 }
@@ -1333,6 +1341,10 @@ document.addEventListener("click", (event) => {
   }
   if (action === "close-report") { state.reportQuestionId = null; state.reportDraftText = ""; render(); restoreModalFocus(); return; }
   if (action === "copy-report") { void copyReportText(); return; }
+  if (action === "download-report") {
+    if (state.reportDraftText) downloadLocalFile(state.reportDraftText, "text/plain;charset=utf-8", "meje-question-report.txt");
+    return;
+  }
   if (action === "report-topic") { store.reports.push({ id: crypto.randomUUID(), topicId: button.dataset.topic, reportedAt: new Date().toISOString(), type: "topic-review" }); saveStore(); notify("Тақырып белгісі сақталды."); return; }
   if (action === "show-latest-result") { if (store.latestResult) { state.activeTest = store.latestResult; state.view = "results"; render(); window.scrollTo({top:0,behavior:"smooth"}); } return; }
   if (action === "export-progress") { void downloadProgress(); return; }
@@ -1475,10 +1487,9 @@ document.addEventListener("submit", async (event) => {
     store.reports.push({ id: crypto.randomUUID(), questionId, version: question.version || 1, topicId: question.topicId, type: "question-content", errorType, description, reportedAt });
     store.reports = store.reports.slice(-500);
     const typeLabels = { "answer-key": "Жауап кілті күмәнді", "question-wording": "Сұрақ түсініксіз", "answer-options": "Жауап нұсқаларында қате бар", explanation: "Түсіндірмеде қате бар", other: "Басқа мәселе" };
-    state.reportDraftText = `MEJE · сұрақты тексеру өтініші\nID: ${questionId}\nНұсқа: ${question.version || 1}\nПән: ${question.subject}\nТақырып: ${question.topicTitle || question.topicId}\nҚате түрі: ${typeLabels[errorType] || typeLabels.other}\nТүсіндірме: ${description}\nОқушының жеке дерегі қосылмаған.`;
+    state.reportDraftText = `MEJE · сұрақты тексеру өтініші\nID: ${questionId}\nНұсқа: ${question.version || 1}\nПән: ${question.subject}\nТақырып: ${question.topicTitle || question.topicId}\nҚате түрі: ${typeLabels[errorType] || typeLabels.other}\nТүсіндірме: ${description}`;
     await saveStore();
     render();
-    void copyReportText();
     return;
   }
   if (event.target.matches("[data-daily-goal-form]")) {

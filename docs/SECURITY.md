@@ -9,7 +9,7 @@
 - Rendered question/user strings pass through `escapeHtml`. Imported progress is size-limited to 5,000,000 bytes (5 MB) and structurally bounded. Question-bank records are validated before use.
 - Runtime dependencies are zero. Local question editing has no listening server and is excluded from `dist/`.
 - Service worker caches only same-origin static app resources and visited question JSON; it ignores writes and admin paths.
-- Question reports are kept on-device. The app prepares a bounded, identity-free report for the student's clipboard; there is no external form endpoint or automatic delivery.
+- Question reports are kept on-device. The app prepares a bounded, identity-free report for manual copying or download. The local admin workspace can read the file and retains only the question ID, version, category, and resolution flag in its backup. Free-text notes are visible in the current admin session. There is no external form endpoint or automatic delivery.
 - The public build writes only approved banks. Raw source banks are excluded at the copy step. The artifact check verifies question eligibility and the configured protection headers. Local previews listen on loopback and serve the global protection headers from their built `_headers` file. The HTTPS artifact carries HSTS, which is verified separately because local preview uses HTTP.
 
 ## Threat review

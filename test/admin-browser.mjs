@@ -95,10 +95,15 @@ try {
   await page.locator("#report-text").fill("ID: admin-test-item\nНұсқа: 2\nҚате түрі: Сұрақ түсініксіз\nТүсіндірме: сақталмайтын сынақ.");
   await page.locator("#report-form button[type=submit]").click();
   assert.match(await page.locator("#reports").textContent(), /admin-test-item/);
+  assert.match(await page.locator("#reports").textContent(), /сақталмайтын сынақ/);
+  await page.locator("#reports").getByRole("button", { name: "Сұрақты ашу" }).click();
+  assert.equal(JSON.parse(await question.inputValue()).id, draft.id);
+  await page.locator("#reports").getByRole("button", { name: "Қаралды деп белгілеу" }).click();
   const [download] = await Promise.all([page.waitForEvent("download"), page.locator("#export").click()]);
   const backupFile = await download.path();
   const backup = JSON.parse(await readFile(backupFile, "utf8"));
   assert.equal(backup.reports.length, 1);
+  assert.equal(backup.reports[0].handled, true);
   assert.equal(Object.hasOwn(backup.reports[0], "description"), false, "student free text is not retained");
   await page.locator("#delete-question").click();
   await page.locator("#import").setInputFiles(backupFile);
