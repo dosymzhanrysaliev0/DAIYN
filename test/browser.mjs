@@ -597,17 +597,19 @@ try {
   await evaluate(`(() => {
     const form = document.querySelector('#study-profile-form');
     form.elements.targetScore.value = "115";
-    form.elements.profileCombo.value = "2";
+    form.elements.profileCombo.value = ${requestedCombo};
     const exam = new Date();
     exam.setDate(exam.getDate() + 21);
     form.elements.examDate.value = exam.toLocaleDateString("en-CA");
     form.requestSubmit();
   })()`);
   await waitForSavedProgress((saved) => saved?.studyProfile?.targetScore === 115, "study profile target persisted");
-  assert.deepEqual((await readIndexedDBProgress()).studyProfile.profileSubjectIds, examConfig.profileCombos[2]);
+  assert.deepEqual((await readIndexedDBProgress()).studyProfile.profileSubjectIds, examConfig.profileCombos[requestedCombo]);
   await call("Page.reload");
   await waitForElement(selector("profile-start-combo"));
-  assert.equal(await evaluate("document.querySelector('#study-profile-form select').value"), "2");
+  assert.equal(await evaluate("document.querySelector('#study-profile-form select').value"), String(requestedCombo));
+  assert.equal(await count("#profile-goal-progress meter"), 2, "the goal panel uses only the comparable full attempts");
+  assert.match(await value("#profile-goal-progress"), /-4 балл/);
   assert.equal(await evaluate("document.querySelector('#profile-target-score').value"), "115");
   assert.ok((await readIndexedDBProgress()).studyProfile.examDate, "exam date persists after reload");
   assert.equal(await count("#profile-summary-grid .progress-card"), 3, "the cabinet summarizes tests, average accuracy, and study time");
@@ -630,7 +632,7 @@ try {
   await waitForElement("#profile-plan .profile-task");
   assert.ok((await value("#profile-plan")).includes(plannedSubject), "the cabinet shows a saved upcoming study task");
   await click(selector("profile-start-combo"));
-  await waitForElement(selector("combo-choice") + '[data-index="2"][aria-pressed="true"]');
+  await waitForElement(selector("combo-choice") + `[data-index="${requestedCombo}"][aria-pressed="true"]`);
 
   await click(mode);
   await click('#personal-practice-form button[value="diagnostic"]');

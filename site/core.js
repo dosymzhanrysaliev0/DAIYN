@@ -338,14 +338,22 @@ function addDays(dateKey, days) {
   return date.toISOString().slice(0, 10);
 }
 
+export function comparableFullExamAttempts(attempts, subjectIds, maxExamPoints = 140) {
+  const scope = new Set(subjectIds);
+  if (scope.size !== 5) return [];
+  return attempts.filter((attempt) => {
+    if ((attempt.mode && attempt.mode !== "full-exam") || attempt.maxPoints !== maxExamPoints || attempt.total !== 120
+      || !Number.isInteger(attempt.points) || attempt.points < 0 || attempt.points > maxExamPoints) return false;
+    const recorded = new Set(attempt.bySubject?.map((subject) => subject.subjectId));
+    return recorded.size === scope.size && [...recorded].every((id) => scope.has(id));
+  }).sort((a, b) => b.date.localeCompare(a.date));
+}
+
 export function buildAdaptivePlan(progress, today, subjectIds, maxExamPoints = 140) {
   const { examDate, targetScore } = progress.studyProfile;
   const daysLeft = examDate ? Math.round((Date.parse(examDate) - Date.parse(today)) / 86_400_000) : null;
   const scope = new Set(subjectIds);
-  const comparable = progress.attempts.filter((attempt) => attempt.maxPoints === maxExamPoints && attempt.total === 120
-    && subjectIds.length === 5 && new Set(attempt.bySubject?.map((subject) => subject.subjectId)).size === scope.size
-    && attempt.bySubject.every((subject) => scope.has(subject.subjectId)));
-  const baseline = [...comparable].sort((a, b) => b.date.localeCompare(a.date))[0]?.points ?? null;
+  const baseline = comparableFullExamAttempts(progress.attempts, subjectIds, maxExamPoints)[0]?.points ?? null;
   const scoreGap = baseline === null || targetScore === null ? null : Math.max(0, targetScore - baseline);
   const learningAttempts = progress.attempts.filter((attempt) => attempt.mode !== "review");
   const weak = getWeakTopics(learningAttempts).filter((topic) => scope.has(topic.subjectId));

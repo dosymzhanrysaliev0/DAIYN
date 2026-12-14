@@ -1,5 +1,5 @@
-import { progressSeries, attemptComparisonKey, buildAdaptivePlan, preparePersonalQuestions, diagnosticLevel, prepareTestQuestions, prepareFullExamQuestions, preparePracticeQuestions, isValidPracticeSelection, scoreTest, findDuplicatePrompts, validateQuestion, resolvePracticeMode, isPrivateExamPreview, getMatchingOptions, getWeakTopics, scheduleSpacedReview, validateExamConfiguration, shuffle } from "./core.js?v=16";
-import { isDateKey, clearSavedProgress, emptyProgress, exportSavedProgress, importSavedProgress, loadSavedProgress, normalizeProgress, saveSavedProgress } from "./progress-store.js?v=12";
+import { comparableFullExamAttempts, progressSeries, attemptComparisonKey, buildAdaptivePlan, preparePersonalQuestions, diagnosticLevel, prepareTestQuestions, prepareFullExamQuestions, preparePracticeQuestions, isValidPracticeSelection, scoreTest, findDuplicatePrompts, validateQuestion, resolvePracticeMode, isPrivateExamPreview, getMatchingOptions, getWeakTopics, scheduleSpacedReview, validateExamConfiguration, shuffle } from "./core.js?v=17";
+import { isDateKey, clearSavedProgress, emptyProgress, exportSavedProgress, importSavedProgress, loadSavedProgress, normalizeProgress, saveSavedProgress } from "./progress-store.js?v=13";
 import { additionalStudyMaterials } from "./library-content.js?v=1";
 
 const app = document.querySelector("#app");
@@ -966,6 +966,29 @@ function loadHistory() {
   });
 }
 
+function goalProgressView(pair) {
+  const { targetScore } = store.studyProfile;
+  const scope = [...mandatorySubjectIds, ...pair];
+  const maxPoints = examConfig.maxPoints;
+  const attempts = comparableFullExamAttempts(store.attempts, scope, maxPoints).slice(0, 6);
+  const latest = attempts[0];
+  const change = attempts.length > 1 ? latest.points - attempts[1].points : null;
+  const goal = targetScore === null ? "Мақсатты баллды жоғарыдағы баптаудан белгіле."
+    : latest ? latest.points >= targetScore ? `Мақсат ${targetScore}/${maxPoints} · соңғы тестте орындалды`
+      : `Мақсат ${targetScore}/${maxPoints} · ${targetScore - latest.points} балл қалды`
+      : `Мақсат ${targetScore}/${maxPoints}`;
+  const rows = [...attempts].reverse().map((item) => `<li class="goal-result">
+    <span>${formatDate(item.date, {day: "numeric", month: "short", year: "numeric"})}</span>
+    <meter min="0" max="${maxPoints}" value="${item.points}" aria-label="Оқу ұпайы">${item.points}/${maxPoints}</meter>
+    <strong>${item.points}/${maxPoints}</strong>
+  </li>`).join("");
+  return `<section class="card card-pad" id="profile-goal-progress"><h2>Мақсатқа жету барысы</h2>
+    <p>${goal}</p>
+    ${change === null ? "" : `<p>Алдыңғы толық тесттен өзгеріс · ${change > 0 ? "+" : ""}${change} балл</p>`}
+    ${rows ? `<ol class="goal-results">${rows}</ol>` : `<p class="muted">${pair.length ? "Таңдалған пән жұбымен толық тест тапсырғанда нәтиже осы жерде шығады." : "Салыстыру үшін бейіндік пән жұбын таңда."}</p>`}
+  </section>`;
+}
+
 function profileView() {
   const comboIndex = savedComboIndex();
   const { targetScore, examDate } = store.studyProfile;
@@ -987,7 +1010,7 @@ function profileView() {
   ), null);
   const summary = bestScore === null
     ? "Толық симуляция тапсырғаннан кейін ең жоғары оқу ұпайың осында шығады."
-    : `Ең жоғары оқу ұпайың — ${bestScore}/140.${targetScore === null ? "" : bestScore >= targetScore ? " Жеке мақсатыңа жеттің." : ` Мақсатқа ${targetScore - bestScore} ұпай қалды.`}`;
+    : `Барлық пән жұбы бойынша ең жоғары оқу ұпайың — ${bestScore}/140.`;
   const navigation = `<section class="card card-pad" id="profile-settings"><div class="eyebrow">ПРОФИЛЬ ЖӘНЕ БАПТАУЛАР</div><h2>Оқу мақсатың</h2>
     <p id="profile-best-score">${summary} Мақсатың мен пән жұбы осы браузерде сақталады.</p>
     <p id="profile-pair-label"><strong>Бейіндік пәндер:</strong> ${comboIndex >= 0 ? escapeHtml(comboNames(comboPairs[comboIndex]).join(" + ")) : "Әлі таңдалмаған"}.</p>
@@ -1015,6 +1038,7 @@ function profileView() {
           ? nextTasks.map((task) => `<article class="day-task profile-task"><strong>${escapeHtml(task.subject)}</strong><span>${formatDate(task.date, { day: "numeric", month: "short" })} · ${task.minutes} мин</span><button type="button" data-action="toggle-task" data-id="${escapeHtml(task.id)}" aria-pressed="false">Орындадым</button></article>`).join("")
           : `<p class="muted">Алдағы жоспар жоқ. Күн мен пәнді таңдап, өз жоспарыңды құр.</p>`}
         <button class="button button-quiet button-small" data-view="schedule">Кестені ашу</button></section></div>
+    ${goalProgressView(comboIndex >= 0 ? comboPairs[comboIndex] : [])}
     <section class="card card-pad profile-history" id="profile-history"><div class="section-row"><div><div class="eyebrow">СОҢҒЫ НӘТИЖЕЛЕР</div><h2>Тест тарихы</h2></div><button class="section-link" data-view="progress">Толық статистика</button></div>
       ${recentAttempts.length
         ? recentAttempts.map((attempt) => `<div class="history-row"><strong>${escapeHtml(attempt.title)}</strong><small>${formatDate(attempt.date, { day: "numeric", month: "short", year: "numeric" })} · ${attempt.correct}/${attempt.total} дұрыс</small><span class="history-score">${accuracy(attempt)}%</span></div>`).join("")

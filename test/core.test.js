@@ -4,7 +4,7 @@ import { readFile } from "node:fs/promises";
 import { runInNewContext } from "node:vm";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { progressSeries, attemptComparisonKey, buildAdaptivePlan, preparePersonalQuestions, diagnosticLevel, aggregateTopicPerformance, difficultyQuotas, findDuplicatePrompts, findAnswerPositionImbalances, fullExamSubjectReadiness, getPracticeVariantCounts, getWeakTopics, gradeQuestion, isPrivateExamPreview, isValidPracticeSelection, prepareFullExamQuestions, preparePracticeQuestions, prepareSubjectQuestions, prepareTestQuestions, resolvePracticeMode, scheduleSpacedReview, scoreTest, shuffle, validateExamConfiguration, validateQuestion } from "../site/core.js";
+import { comparableFullExamAttempts, progressSeries, attemptComparisonKey, buildAdaptivePlan, preparePersonalQuestions, diagnosticLevel, aggregateTopicPerformance, difficultyQuotas, findDuplicatePrompts, findAnswerPositionImbalances, fullExamSubjectReadiness, getPracticeVariantCounts, getWeakTopics, gradeQuestion, isPrivateExamPreview, isValidPracticeSelection, prepareFullExamQuestions, preparePracticeQuestions, prepareSubjectQuestions, prepareTestQuestions, resolvePracticeMode, scheduleSpacedReview, scoreTest, shuffle, validateExamConfiguration, validateQuestion } from "../site/core.js";
 import { emptyProgress, importSavedProgress, loadSavedProgress, normalizeProgress, saveSavedProgress } from "../site/progress-store.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -985,4 +985,16 @@ test("results comparison requires a shared scope, format and score scale", () =>
   assert.notEqual(attemptComparisonKey(base), attemptComparisonKey({ ...base, bySubject: [{ subjectId: "physics" }] }));
   assert.notEqual(attemptComparisonKey(base), attemptComparisonKey({ ...base, maxPoints: 30 }));
   assert.notEqual(attemptComparisonKey(base), attemptComparisonKey({ ...base, mode: "personal-practice" }));
+});
+
+test("goal progress includes only full exams with the selected five subjects", () => {
+  const scope = ["a", "b", "c", "d", "e"];
+  const record = { mode: "full-exam", points: 87, maxPoints: 140, total: 120, date: "2026-12-14",
+    bySubject: scope.map((subjectId) => ({ subjectId })) };
+  const prior = { ...record, mode: undefined, date: "2026-12-12", points: 73 };
+  assert.deepEqual(comparableFullExamAttempts([
+    prior, { ...record, mode: "diagnostic" }, record, { ...record, points: 142 },
+    { ...record, bySubject: [...record.bySubject.slice(0, 4), { subjectId: "x" }] },
+  ], scope).map((attempt) => attempt.points), [87, 73]);
+  assert.deepEqual(comparableFullExamAttempts([record], scope.slice(0, 3)), []);
 });
