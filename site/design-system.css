@@ -1078,3 +1078,262 @@ html[data-theme="dark"] .sidebar-bottom small b {
 .topic-flashcard-grid select {
   min-height: 44px;
 }
+
+.mobile-question-count,
+.mobile-next-label,
+.question-actions .question-map-toggle {
+  display: none;
+}
+
+@media (max-width: 820px) {
+  html {
+    --mobile-header: calc(64px + env(safe-area-inset-top, 0px));
+    --mobile-nav: calc(61px + env(safe-area-inset-bottom, 0px));
+    --exam-controls: 65px;
+    scroll-padding-bottom: calc(var(--mobile-nav) + 12px);
+  }
+
+  html:has(body[data-screen="taking"]) {
+    scroll-padding-bottom: calc(var(--mobile-nav) + var(--exam-controls) + 12px);
+  }
+
+  .topbar {
+    height: var(--mobile-header);
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-left: max(12px, env(safe-area-inset-left, 0px));
+    padding-right: max(12px, env(safe-area-inset-right, 0px));
+  }
+
+  .topbar .brand,
+  .topbar .profile-button,
+  .topbar .theme-button {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .main-content {
+    min-width: 0;
+    padding-left: max(14px, env(safe-area-inset-left, 0px));
+    padding-right: max(14px, env(safe-area-inset-right, 0px));
+    padding-bottom: 24px;
+    overflow-wrap: anywhere;
+  }
+
+  .site-attribution {
+    padding-bottom: calc(var(--mobile-nav) + 16px);
+    padding-left: max(14px, env(safe-area-inset-left, 0px));
+    padding-right: max(14px, env(safe-area-inset-right, 0px));
+  }
+
+  .mobile-nav {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 2px;
+    min-height: var(--mobile-nav);
+    padding: 6px max(8px, env(safe-area-inset-right, 0px))
+      calc(6px + env(safe-area-inset-bottom, 0px)) max(8px, env(safe-area-inset-left, 0px));
+  }
+
+  .mobile-nav button {
+    align-content: center;
+    min-width: 44px;
+    min-height: 48px;
+    line-height: 1.2;
+  }
+
+  .toast {
+    bottom: calc(var(--mobile-nav) + 8px);
+  }
+
+  .main-content :is(.button, .tab-button, .check-button, .section-link, .subject-switch, .choice-button, input:not([type="checkbox"]), select) {
+    min-width: 0;
+    min-height: 44px;
+  }
+
+  .main-content :is(input:not([type="checkbox"]), select, textarea) {
+    max-width: 100%;
+    font-size: 16px;
+  }
+
+  .main-content :is(.tabs, .chart-controls, .hero-actions, .schedule-toolbar, .history-card-actions) {
+    flex-wrap: wrap;
+  }
+
+  .main-content :is(.table-wrap, .study-table, .test-surface, .question-context, .matching-row, .answer-choice, .review-item) {
+    max-width: 100%;
+  }
+
+  .study-table {
+    table-layout: fixed;
+    overflow-wrap: anywhere;
+  }
+
+  .study-table :is(th, td) {
+    padding-inline: 8px;
+  }
+
+  .main-content .table-check {
+    width: 56px;
+  }
+
+  .practice-options {
+    scroll-margin-top: calc(var(--mobile-header) + 12px);
+  }
+
+  body[data-screen="taking"] .page-heading {
+    flex-flow: row nowrap;
+    align-items: center;
+    gap: 8px;
+  }
+
+  body[data-screen="taking"] .page-heading h1 {
+    margin: 0;
+    font-size: clamp(17px, 4vw, 22px);
+    line-height: 1.25;
+  }
+
+  body[data-screen="taking"] .page-heading :is(.eyebrow, p),
+  .subject-switcher[data-subject-count="1"] {
+    display: none;
+  }
+
+  body[data-screen="taking"] .page-heading > .button {
+    flex-shrink: 0;
+  }
+
+  .test-main-card {
+    padding: 12px;
+  }
+
+  .exam-progress {
+    height: 8px;
+  }
+
+  .test-topline {
+    position: sticky;
+    z-index: 4;
+    top: var(--mobile-header);
+    align-items: center;
+    min-height: 44px;
+    margin: -6px -6px 10px;
+    padding: 5px 6px;
+    border-bottom: 1px solid var(--line);
+    background: var(--card);
+    font-size: 14px;
+    font-weight: 650;
+  }
+
+  .test-topline .test-kind,
+  .desktop-question-count,
+  .desktop-next-label {
+    display: none;
+  }
+
+  .mobile-question-count,
+  .mobile-next-label {
+    display: inline;
+  }
+
+  .timer-pill {
+    font-size: 14px;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+
+  .question-prompt {
+    scroll-margin-top: calc(var(--mobile-header) + 56px);
+    font-size: 20px;
+  }
+
+  .question-context,
+  .answer-choice {
+    font-size: 16px;
+    line-height: 1.55;
+  }
+
+  .question-media {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+
+  .question-context summary {
+    min-height: 44px;
+    align-content: center;
+    cursor: pointer;
+  }
+
+  .answer-choice {
+    min-height: 52px;
+    padding: 10px;
+  }
+
+  .answer-key {
+    flex-shrink: 0;
+  }
+
+  .matching-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .question-actions {
+    position: fixed;
+    z-index: 29;
+    right: 0;
+    bottom: var(--mobile-nav);
+    left: 0;
+    grid-template-columns: minmax(0, 1fr) 48px minmax(0, 1fr);
+    gap: 8px;
+    min-height: var(--exam-controls);
+    margin: 0;
+    padding: 8px max(14px, env(safe-area-inset-right, 0px)) 8px max(14px, env(safe-area-inset-left, 0px));
+    background: var(--paper);
+  }
+
+  .question-actions > .button {
+    min-height: 48px;
+    padding: 6px;
+    text-align: center;
+  }
+
+  .question-actions .question-map-toggle {
+    display: inline-flex;
+  }
+
+  .question-map-toggle[aria-expanded="true"] {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+
+  .test-side-card {
+    display: none;
+    position: fixed;
+    z-index: 28;
+    right: max(10px, env(safe-area-inset-right, 0px));
+    bottom: calc(var(--mobile-nav) + var(--exam-controls) + 6px);
+    left: max(10px, env(safe-area-inset-left, 0px));
+    padding: 12px;
+    box-shadow: 0 10px 30px rgb(0 0 0 / 18%);
+  }
+
+  .test-side-card.open {
+    display: block;
+  }
+
+  .test-side-card > :is(.notice, .button) {
+    display: none;
+  }
+
+  .question-map {
+    max-height: min(42vh, 280px);
+    max-height: clamp(44px, calc(100dvh - var(--mobile-header) - var(--mobile-nav) - var(--exam-controls) - 86px), 280px);
+    overscroll-behavior: contain;
+  }
+
+  body[data-screen="taking"] .site-attribution {
+    padding-bottom: calc(var(--mobile-nav) + var(--exam-controls) + 16px);
+  }
+
+  body[data-screen="taking"] .toast {
+    bottom: calc(var(--mobile-nav) + var(--exam-controls) + 8px);
+  }
+}

@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { checkMobileBrowser } from "./mobile-browser.mjs";
 import { spawn, spawnSync } from "node:child_process";
 import { mkdtemp, readFile, rm } from "node:fs/promises";
 import { createServer } from "node:net";
@@ -344,8 +345,7 @@ try {
     && progress.reviewItems.length > 0,
   "newer local mirror recovers interrupted IndexedDB write");
   await click('[data-view="library"]');
-  await waitForElement('.book-card');
-  assert.equal(await count(".book-card"), 20, "library contains all 16 subjects and four additional lessons");
+  await waitFor(async () => (await count(".book-card")) === 20, "library contains all 16 subjects and four additional lessons");
   await evaluate(`(() => {
     const subject = document.querySelector('[data-action="library-subject"]');
     subject.value = 'Физика';
@@ -707,42 +707,7 @@ try {
   await click(selector("confirm-finish"));
   await waitForElement(".result-hero");
 
-  for (const viewport of [{ width: 320, height: 568 }, { width: 390, height: 844 }, { width: 768, height: 1024 }, { width: 1440, height: 900 }]) {
-    await call("Emulation.setDeviceMetricsOverride", { width: viewport.width, height: viewport.height, deviceScaleFactor: 1, mobile: viewport.width < 821 });
-    await call("Page.navigate", { url: preview + "/?view=progress" });
-    await waitForElement(".progress-chart-card");
-    assert.equal(await evaluate("document.documentElement.scrollWidth <= innerWidth"), true, `progress horizontal overflow at ${viewport.width}px`);
-    await call("Page.navigate", { url: preview + "/?view=schedule" });
-    await waitForElement("#add-task-form");
-    assert.equal(await evaluate("document.documentElement.scrollWidth <= innerWidth"), true, `schedule horizontal overflow at ${viewport.width}px`);
-    await call("Page.navigate", { url: preview + "/?view=profile" });
-    await waitForElement("#study-profile-form");
-    assert.equal(await evaluate("document.documentElement.scrollWidth <= innerWidth"), true, `profile horizontal overflow at ${viewport.width}px`);
-    await call("Page.navigate", { url: preview + "/?view=auth" });
-    await waitForElement("#auth-page");
-    assert.equal(await evaluate("document.documentElement.scrollWidth <= innerWidth"), true, `auth horizontal overflow at ${viewport.width}px`);
-    await call("Page.navigate", { url: production + "/?view=tests" });
-    await waitForElement(mode);
-    assert.equal(await evaluate("document.documentElement.scrollWidth <= innerWidth"), true, `horizontal overflow at ${viewport.width}px`);
-  }
-  await click("[data-theme-toggle]");
-  const theme = await evaluate("document.documentElement.dataset.theme");
-  await call("Page.reload");
-  await waitForElement(mode);
-  assert.equal(await evaluate("document.documentElement.dataset.theme"), theme);
-  await call("Emulation.setDeviceMetricsOverride", { width: 390, height: 844, deviceScaleFactor: 1, mobile: true });
-  await call("Page.navigate", { url: preview + "/?view=auth" });
-  await waitForElement("#auth-page");
-  for (let step = 0; step < 3 && await evaluate("document.documentElement.dataset.themePreference") !== "dark"; step += 1) {
-    await click("[data-theme-toggle]");
-  }
-  await call("Page.reload");
-  await waitForElement("#auth-page");
-  assert.equal(await evaluate("document.documentElement.dataset.theme"), "dark");
-  assert.equal(await evaluate("document.documentElement.scrollWidth <= innerWidth"), true, "auth screen fits in the dark theme");
-  await call("Page.navigate", { url: preview + "/?view=profile" });
-  await waitForElement("#study-profile-form");
-  assert.equal(await evaluate("document.documentElement.scrollWidth <= innerWidth"), true, "profile screen fits in the dark theme");
+  await checkMobileBrowser({ call, evaluate, preview, click, waitFor, waitForElement });
   await call("Page.navigate", { url: production + "/?view=tests" });
   await waitForElement(mode);
   await click(selector("test-mode") + '[data-mode="combo"]');
