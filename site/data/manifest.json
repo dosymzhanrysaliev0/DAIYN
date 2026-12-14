@@ -2159,7 +2159,7 @@
       "name": "Қазақ тілі",
       "icon": "Қ",
       "mandatory": false,
-      "questionCount": 214,
+      "questionCount": 234,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakh-language.json",
       "topics": [
@@ -2287,6 +2287,26 @@
           "id": "kazakh-language-full-exam-norms",
           "title": "Қазақ тілінің емлесі, сөз қолданысы және тыныс белгілері",
           "questionCount": 10
+        },
+        {
+          "id": "text-v11-ornament-copy",
+          "title": "Өрнектің көшірмесі",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v11-thread-repair",
+          "title": "Жамаудың орны",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v11-warm-archive",
+          "title": "Қоймадағы сызба",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v11-exhibit-voice",
+          "title": "Диктордың үні",
+          "questionCount": 5
         }
       ],
       "approvedBreakdown": {
@@ -2308,7 +2328,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 214
+      "availableQuestionCount": 234
     },
     {
       "id": "kazakh-literature",

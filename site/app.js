@@ -1020,7 +1020,8 @@ function profileView() {
     .slice(0, 3);
   const recentAttempts = store.attempts.slice(0, 5);
   const bestScore = store.attempts.reduce((best, attempt) => (
-    attempt.maxPoints === 140 && Number.isInteger(attempt.points) && attempt.points >= 0 && attempt.points <= 140
+    attempt.total === 120 && attempt.maxPoints === 140 && (!attempt.mode || attempt.mode === "full-exam")
+      && Number.isInteger(attempt.points) && attempt.points >= 0 && attempt.points <= 140
       ? Math.max(best ?? 0, attempt.points) : best
   ), null);
   const summary = bestScore === null

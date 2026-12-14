@@ -552,6 +552,7 @@ try {
   await startServer("dist-preview", previewPort);
   console.log("Offline regression passed: full exam resumed from a stopped server, graded, and saved.");
   await click('[data-view="tests"]');
+  await click(selector("combo-choice") + `[data-index="${requestedCombo}"]`);
   await click(selector("start-full-exam"));
   await waitForElement(prompt);
   await waitForSavedProgress((progress) => progress?.activeTest?.mode === "full-exam", "new attempt saved");

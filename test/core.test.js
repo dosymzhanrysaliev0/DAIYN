@@ -428,7 +428,7 @@ test("all manifest question banks validate and preserve their real review status
     assert.equal(subject.questionCount, questions.length);
     assert.equal(subject.approvedQuestionCount, 0);
     const checkedVariants = getPracticeVariantCounts(bank, { includeDevelopmentContent: true });
-    const expectedVariants = ["math-literacy", "reading-literacy", "mathematics", "physics", "geography", "chemistry", "biology", "informatics", "kazakhstan-history", "world-history", "english"].includes(subject.id)
+    const expectedVariants = ["math-literacy", "reading-literacy", "mathematics", "physics", "geography", "chemistry", "biology", "informatics", "kazakhstan-history", "world-history", "english", "kazakh-language"].includes(subject.id)
       ? [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
       : [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
     assert.deepEqual(checkedVariants.filter((variant) => variant.ready).map((variant) => variant.variant), expectedVariants, subject.id);
@@ -583,7 +583,7 @@ test("all manifest question banks validate and preserve their real review status
     return sections.includes(question.officialSection) && question.subtopic && question.learningObjective;
   }));
   assert.equal(sourceVerified, count - drafts);
-  assert.equal(practiceQuestions, 3420);
+  assert.equal(practiceQuestions, 3440);
   for (const combo of config.profileCombos) {
     const exam = prepareFullExamQuestions(manifest.subjects, banks, config, combo, () => 0.43, { includeSourceVerified: true });
     assert.equal(exam.length, 120, combo.join(" + "));
