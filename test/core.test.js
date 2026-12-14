@@ -964,6 +964,13 @@ test("adaptive plan respects exam date, score gap, due items and time already sc
   assert.equal(buildAdaptivePlan(progress, "2026-12-14", ["a", "b", "c", "d", "f"]).baseline, null);
   assert.equal(normalizeProgress(progress).studyProfile.examDate, "2026-12-17");
   assert.equal(normalizeProgress({ studyProfile: { examDate: "2026-02-30" } }).studyProfile.examDate, null);
+  const availability = [0, 25, 15, null, 30, 45, 0];
+  progress.studyProfile.weeklyMinutes = availability;
+  assert.deepEqual(normalizeProgress(progress).studyProfile.weeklyMinutes, availability);
+  assert.equal(normalizeProgress({ studyProfile: { weeklyMinutes: [0, 1, 0, 0, 0, 0, 0] } }).studyProfile.weeklyMinutes, undefined);
+  assert.deepEqual(buildAdaptivePlan(progress, "2026-12-14", subjects).days.map(({ date, minutes, action }) => [date, minutes, action]), [
+    ["2026-12-15", 5, "review"], ["2026-12-16", 15, "practice"],
+  ]);
 });
 
 test("weekly and monthly progress distinguish zero scores from absent attempts", () => {

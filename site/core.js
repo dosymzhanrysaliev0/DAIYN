@@ -350,7 +350,7 @@ export function comparableFullExamAttempts(attempts, subjectIds, maxExamPoints =
 }
 
 export function buildAdaptivePlan(progress, today, subjectIds, maxExamPoints = 140) {
-  const { examDate, targetScore } = progress.studyProfile;
+  const { examDate, targetScore, weeklyMinutes } = progress.studyProfile;
   const daysLeft = examDate ? Math.round((Date.parse(examDate) - Date.parse(today)) / 86_400_000) : null;
   const scope = new Set(subjectIds);
   const baseline = comparableFullExamAttempts(progress.attempts, subjectIds, maxExamPoints)[0]?.points ?? null;
@@ -363,17 +363,25 @@ export function buildAdaptivePlan(progress, today, subjectIds, maxExamPoints = 1
   const horizon = daysLeft === null ? 7 : Math.max(0, Math.min(7, daysLeft));
   const close = daysLeft !== null && daysLeft <= 14;
   const block = close || scoreGap >= 20 ? 30 : 20;
-  const lateReview = progress.reviewItems.filter((item) => item.dueAt <= today).length;
   const days = [];
+  let reviewPlanned = false;
+  let practiceDay = 0;
   for (let offset = 0; offset < horizon; offset += 1) {
     const date = addDays(today, offset);
     const pendingMinutes = progress.tasks.filter((item) => item.date === date && !item.done).reduce((sum, item) => sum + item.minutes, 0);
-    const minutes = Math.max(0, Math.min(block, progress.dailyGoalMinutes - (progress.minutesByDate[date] || 0) - pendingMinutes));
+    const weekday = (new Date(date).getUTCDay() + 6) % 7;
+    const budget = weeklyMinutes?.[weekday] ?? progress.dailyGoalMinutes;
+    const minutes = Math.max(0, Math.min(block, budget - (progress.minutesByDate[date] || 0) - pendingMinutes));
     if (!minutes) continue;
-    const topic = weak.length ? weak[offset % weak.length] : null;
-    const subjectId = topic?.subjectId || leastPracticed[offset % leastPracticed.length];
-    const review = offset === 0 && lateReview > 0;
-    if (review || subjectId) days.push({ date, minutes, action: review ? "review" : topic ? "practice" : "diagnostic", subjectId, topicId: topic?.topicId, topic: topic?.topic });
+    if (!reviewPlanned && progress.reviewItems.some((item) => item.dueAt <= date)) {
+      days.push({ date, minutes, action: "review" });
+      reviewPlanned = true;
+      continue;
+    }
+    const topic = weak.length ? weak[practiceDay % weak.length] : null;
+    const subjectId = topic?.subjectId || leastPracticed[practiceDay % leastPracticed.length];
+    if (subjectId) days.push({ date, minutes, action: topic ? "practice" : "diagnostic", subjectId, topicId: topic?.topicId, topic: topic?.topic });
+    practiceDay += 1;
   }
   return { daysLeft, baseline, scoreGap, days };
 }

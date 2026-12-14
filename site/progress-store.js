@@ -1,4 +1,4 @@
-import { MAX_PRACTICE_VARIANT, getMatchingOptions, scoreTest } from "./core.js?v=17";
+import { MAX_PRACTICE_VARIANT, getMatchingOptions, scoreTest } from "./core.js?v=18";
 
 const DATABASE = "daiyn-ubt-progress";
 const DATABASE_VERSION = 1;
@@ -18,6 +18,11 @@ export function emptyProgress() {
 
 export function normalizeProgress(value) { return cleanProgress(value); }
 
+export function isValidWeeklyMinutes(minutes) {
+  return Array.isArray(minutes) && minutes.length === 7 && minutes.every((value) =>
+    value === null || (Number.isInteger(value) && value >= 0 && value <= 240 && value % 5 === 0));
+}
+
 function cleanProgress(value) {
   const empty = emptyProgress();
   if (!value || typeof value !== "object" || Array.isArray(value)) return empty;
@@ -35,6 +40,7 @@ function cleanProgress(value) {
   const profileSubjectIds = Array.isArray(pair) && pair.length === 2 && pair.every(isSafeId) && pair[0] !== pair[1] ? [...pair] : [];
   const studyProfile = { targetScore, profileSubjectIds };
   if (Object.hasOwn(profile, "examDate")) studyProfile.examDate = isDateKey(profile.examDate) ? profile.examDate : null;
+  if (isValidWeeklyMinutes(profile.weeklyMinutes)) studyProfile.weeklyMinutes = [...profile.weeklyMinutes];
   const activeTest = sanitizeTest(value.activeTest, false);
   const latestResult = sanitizeTest(value.latestResult, true);
   return { schemaVersion: 3, attempts, checks, tasks, minutesByDate, readMaterials, reports, reviewItems, dailyGoalMinutes, studyProfile, activeTest, latestResult };

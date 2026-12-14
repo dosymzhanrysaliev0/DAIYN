@@ -1,5 +1,5 @@
-import { comparableFullExamAttempts, progressSeries, attemptComparisonKey, buildAdaptivePlan, preparePersonalQuestions, diagnosticLevel, prepareTestQuestions, prepareFullExamQuestions, preparePracticeQuestions, isValidPracticeSelection, scoreTest, findDuplicatePrompts, validateQuestion, resolvePracticeMode, isPrivateExamPreview, getMatchingOptions, getWeakTopics, scheduleSpacedReview, validateExamConfiguration, shuffle } from "./core.js?v=17";
-import { isDateKey, clearSavedProgress, emptyProgress, exportSavedProgress, importSavedProgress, loadSavedProgress, normalizeProgress, saveSavedProgress } from "./progress-store.js?v=13";
+import { comparableFullExamAttempts, progressSeries, attemptComparisonKey, buildAdaptivePlan, preparePersonalQuestions, diagnosticLevel, prepareTestQuestions, prepareFullExamQuestions, preparePracticeQuestions, isValidPracticeSelection, scoreTest, findDuplicatePrompts, validateQuestion, resolvePracticeMode, isPrivateExamPreview, getMatchingOptions, getWeakTopics, scheduleSpacedReview, validateExamConfiguration, shuffle } from "./core.js?v=18";
+import { isDateKey, isValidWeeklyMinutes, clearSavedProgress, emptyProgress, exportSavedProgress, importSavedProgress, loadSavedProgress, normalizeProgress, saveSavedProgress } from "./progress-store.js?v=14";
 
 const app = document.querySelector("#app");
 const questionCache = new Map();
@@ -698,6 +698,8 @@ function maxScheduleKey() { return todayKey(maxScheduleDate()); }
 function scheduleDateIsSelectable(dateKey) {
   return dateKey >= todayKey() && dateKey <= maxScheduleKey();
 }
+const scheduleDayNames = ["Дүйсенбі", "Сейсенбі", "Сәрсенбі", "Бейсенбі", "Жұма", "Сенбі", "Жексенбі"];
+
 function adaptivePlanView() {
   const profile = store.studyProfile;
   const plannedSubjects = [...new Set([...mandatorySubjectIds, ...profile.profileSubjectIds])].filter((id) => subjectById.has(id));
@@ -708,6 +710,9 @@ function adaptivePlanView() {
   const targetText = profile.targetScore === null ? "Мақсатты баллды кабинетте белгіле."
     : plan.baseline === null ? `Мақсат ${profile.targetScore}/140. Айырманы есептеу үшін таңдаған пән жұбыңмен толық тест тапсыр.`
     : `Соңғы толық тест ${plan.baseline}/140. Мақсат ${profile.targetScore}/140 · айырма ${plan.scoreGap} балл.`;
+  const availability = scheduleDayNames.map((day, index) => `<label class="field-label">${day}<input
+    type="number" name="day-${index}" min="0" max="240" step="5" inputmode="numeric"
+    value="${profile.weeklyMinutes?.[index] ?? ""}" placeholder="${store.dailyGoalMinutes}"></label>`).join("");
   const rows = plan.days.map((item) => {
     const label = item.action === "review" ? "Кезегі келген сұрақтар"
       : item.action === "practice" ? `${subjectName(item.subjectId)} · ${item.topic}` : `${subjectName(item.subjectId)} · диагностика`;
@@ -719,13 +724,16 @@ function adaptivePlanView() {
   return `<section class="card card-pad adaptive-plan" id="adaptive-study-plan"><h2>Бейімделетін оқу жоспары</h2>
     <p>${dateText} ${targetText}</p>
     ${rows ? `<ul class="adaptive-days">${rows}</ul>` : `<p class="muted">${plan.daysLeft !== null && plan.daysLeft <= 0 ? "Жаңа күнді кабинетте белгілеуге болады." : "Алдағы күндерге қосымша оқу уақыты қажет емес."}</p>`}
+    <details class="short-test"><summary>Апталық бос уақыт</summary>
+      <form id="study-availability-form"><p>Минутпен енгіз. 0 — демалыс күні. Бос жолға күндік мақсат қолданылады.</p>
+        <div class="choice-grid">${availability}</div><button class="button button-quiet button-small" type="submit">Уақытты сақтау</button>
+      </form></details>
     <button class="section-link" data-view="profile">Мақсат пен күнді баптау</button></section>`;
 }
 
 function scheduleView() {
-  const dayNames = ["Дүйсенбі","Сейсенбі","Сәрсенбі","Бейсенбі","Жұма","Сенбі","Жексенбі"];
   const today = todayKey();
-  const dayCards = dayNames.map((name,index)=>{
+  const dayCards = scheduleDayNames.map((name,index)=>{
     const date = dayDate(index), dateKey = todayKey(date), tasks = store.tasks.filter((task)=>task.date === dateKey);
     const canAdd = scheduleDateIsSelectable(dateKey);
     return `<article class="day-card ${dateKey === today ? "today" : ""}"><div class="day-name">${name.toUpperCase()}</div><div class="day-date">${date.getDate()} ${new Intl.DateTimeFormat("kk-KZ",{month:"short"}).format(date)}</div>${tasks.length ? tasks.map((task)=>`<div class="day-task ${task.done?"done":""}"><strong>${escapeHtml(task.subject)}</strong><span>${task.minutes} мин</span><button data-action="toggle-task" data-id="${escapeHtml(task.id)}" aria-pressed="${task.done}">${task.done ? "Қайта ашу" : "Орындадым"}</button></div>`).join("") : `<div class="day-empty">${canAdd ? `Әзірге жоспар жоқ.<button class="day-add" data-action="schedule-add-day" data-date="${dateKey}" aria-label="Жоспар қосу · ${name}, ${formatDate(date)}"><span aria-hidden="true">+ </span>Жоспар қосу</button>` : "Бос күн"}</div>`}</article>`;
@@ -1466,7 +1474,7 @@ document.addEventListener("submit", async (event) => {
       notify("Мақсатты баллды, емтихан күнін және пән жұбын қайта тексер.");
       return;
     }
-    store.studyProfile = { targetScore, examDate, profileSubjectIds: [...profileSubjectIds] };
+    Object.assign(store.studyProfile, { targetScore, examDate, profileSubjectIds: [...profileSubjectIds] });
     state.comboIndex = Math.max(0, savedComboIndex());
     const saved = await saveStore();
     render();
@@ -1490,6 +1498,21 @@ document.addEventListener("submit", async (event) => {
     state.reportDraftText = `MEJE · сұрақты тексеру өтініші\nID: ${questionId}\nНұсқа: ${question.version || 1}\nПән: ${question.subject}\nТақырып: ${question.topicTitle || question.topicId}\nҚате түрі: ${typeLabels[errorType] || typeLabels.other}\nТүсіндірме: ${description}`;
     await saveStore();
     render();
+    return;
+  }
+  if (event.target.id === "study-availability-form") {
+    event.preventDefault();
+    const data = new FormData(event.target);
+    const minutes = scheduleDayNames.map((_, index) => {
+      const field = data.get(`day-${index}`);
+      return field === "" ? null : field === null ? NaN : Number(field);
+    });
+    if (!isValidWeeklyMinutes(minutes)) { notify("Әр күнге 0–240 минутты 5 минуттық қадаммен енгіз."); return; }
+    store.studyProfile.weeklyMinutes = minutes;
+    const saved = await saveStore();
+    render();
+    document.querySelector(".adaptive-plan summary")?.focus({ preventScroll: true });
+    if (saved) notify("Апталық бос уақыт сақталды.");
     return;
   }
   if (event.target.matches("[data-daily-goal-form]")) {
