@@ -2521,7 +2521,7 @@
       "name": "Орыс тілі",
       "icon": "Я",
       "mandatory": false,
-      "questionCount": 214,
+      "questionCount": 234,
       "approvedQuestionCount": 0,
       "file": "./questions/russian-language.json",
       "topics": [
@@ -2649,6 +2649,26 @@
           "id": "russian-language-full-exam-norms",
           "title": "Орфография и пунктуация в контексте",
           "questionCount": 10
+        },
+        {
+          "id": "russian-language-v11-editor",
+          "title": "Два адресата",
+          "questionCount": 5
+        },
+        {
+          "id": "russian-language-v11-seedlings",
+          "title": "Влажность почвы",
+          "questionCount": 5
+        },
+        {
+          "id": "russian-language-v11-returns",
+          "title": "Карточка возврата",
+          "questionCount": 5
+        },
+        {
+          "id": "russian-language-v11-ice",
+          "title": "Спор о подписи",
+          "questionCount": 5
         }
       ],
       "approvedBreakdown": {
@@ -2670,7 +2690,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 214
+      "availableQuestionCount": 234
     },
     {
       "id": "russian-literature",
