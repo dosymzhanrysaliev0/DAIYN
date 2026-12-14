@@ -2697,7 +2697,7 @@
       "name": "Орыс әдебиеті",
       "icon": "Л",
       "mandatory": false,
-      "questionCount": 214,
+      "questionCount": 234,
       "approvedQuestionCount": 0,
       "file": "./questions/russian-literature.json",
       "topics": [
@@ -2865,6 +2865,26 @@
           "id": "russian-literature-full-exam-analysis",
           "title": "Герои, композиция и речь",
           "questionCount": 10
+        },
+        {
+          "id": "russian-literature-v11-seal",
+          "title": "Печать на коробке",
+          "questionCount": 5
+        },
+        {
+          "id": "russian-literature-v11-rats",
+          "title": "Общий колокол",
+          "questionCount": 5
+        },
+        {
+          "id": "russian-literature-v11-pupils",
+          "title": "След в дверном проёме",
+          "questionCount": 5
+        },
+        {
+          "id": "russian-literature-v11-lamp",
+          "title": "До поднятия занавеса",
+          "questionCount": 5
         }
       ],
       "approvedBreakdown": {
@@ -2886,7 +2906,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 214
+      "availableQuestionCount": 234
     }
   ],
   "combos": [
