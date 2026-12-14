@@ -1,5 +1,5 @@
 import { comparableFullExamAttempts, progressSeries, attemptComparisonKey, buildAdaptivePlan, preparePersonalQuestions, diagnosticLevel, prepareTestQuestions, prepareFullExamQuestions, preparePracticeQuestions, isValidPracticeSelection, scoreTest, findDuplicatePrompts, validateQuestion, resolvePracticeMode, isPrivateExamPreview, getMatchingOptions, getWeakTopics, scheduleSpacedReview, validateExamConfiguration, shuffle } from "./core.js?v=18";
-import { isDateKey, isValidWeeklyMinutes, clearSavedProgress, emptyProgress, exportSavedProgress, importSavedProgress, loadSavedProgress, normalizeProgress, saveSavedProgress } from "./progress-store.js?v=14";
+import { isDateKey, isValidWeeklyMinutes, clearSavedProgress, emptyProgress, exportSavedProgress, importSavedProgress, loadSavedProgress, normalizeProgress, saveSavedProgress } from "./progress-store.js?v=15";
 
 const app = document.querySelector("#app");
 const questionCache = new Map();
@@ -14,6 +14,8 @@ let localDevelopment = false;
 let modalTrigger = null;
 let renderedView = "";
 let libraryStatus = "idle";
+let studyBookByTopic = new Map();
+let resultReaderReturn = null;
 let historyEvents = null;
 let historyRequest = null;
 let historyQuizQuestions = null;
@@ -491,8 +493,30 @@ function resultsView() {
     ${previous ? `<div class="notice"><span>↕</span><span>Алдыңғы салыстырмалы нәтиже ${accuracy(previous)}%. Қазіргі нәтиже ${pct}%.</span></div>` : ""}
     <div class="section-row"><div><div class="eyebrow">ПӘН БОЙЫНША</div><h2>Қай жерді қайталау керек?</h2></div></div><div class="result-breakdown">${test.bySubject.map((part)=>`<div class="result-subject"><strong>${escapeHtml(part.subject)}</strong><span>${part.points}/${part.maxPoints} балл · ${part.correct} дұрыс · ${part.partial} жартылай</span><meter class="result-meter" aria-label="${escapeHtml(part.subject)} ұпайы" min="0" max="${part.maxPoints || 1}" value="${part.points}"></meter></div>`).join("")}</div>
     ${weakest.length ? `<div class="section-row"><div><div class="eyebrow">ӘЛСІЗ ТАҚЫРЫПТАР</div><h2>Қайталауды осы жерден баста</h2></div></div><div class="result-breakdown">${weakest.map((item)=>`<div class="result-subject"><strong>${escapeHtml(item.topic)}</strong><span>${item.points}/${item.maxPoints} балл · ${escapeHtml(item.subject)}</span><button class="section-link" data-action="report-topic" data-topic="${escapeHtml(item.topicId)}">Тақырыпты қате белгілеу</button></div>`).join("")}</div>` : ""}
-    <div class="section-row"><div><div class="eyebrow">ЖАУАПТАРДЫ ТАЛДАУ</div><h2>Неге дұрыс, қай жері қате?</h2></div></div><div class="review-list">${test.questions.map((question,index)=>{const answerResult=test.scoring.answers[index],userAnswer=test.answers[index],right=answerResult.status==="correct";return `<article class="review-item ${right?"correct":"incorrect"}"><div class="eyebrow">${escapeHtml(question.subject)} · ${escapeHtml(question.topicTitle)} · ${answerResult.points}/${answerResult.maxPoints} балл · ${answerResult.status==="unanswered"?"ЖАУАПСЫЗ":right?"ДҰРЫС":answerResult.status==="partial"?"ЖАРТЫЛАЙ":"ҚАЙТА ҚАРА"}</div><h3>${index+1}. ${escapeHtml(question.prompt)}</h3>${question.context?`<p>${escapeHtml(question.context)}</p>`:""}<p>Сенің жауабың: <strong>${escapeHtml(responseLabel(question,userAnswer))}</strong></p><p>Дұрыс жауап: <strong>${escapeHtml(responseLabel(question,question.questionType==="multiple-select"?question.correctIndices:question.questionType==="matching"?Object.fromEntries(question.pairs.map((pair)=>[pair.leftId,pair.rightId])):question.correctIndex))}</strong></p><p>${escapeHtml(question.explanation||"Бұл сұраққа түсіндірме әзірленбеген.")}</p><button class="button button-quiet button-small" data-action="report-question" data-id="${question.id}">Қате туралы белгі беру</button></article>`;}).join("")}</div>
+    <div class="section-row"><div><div class="eyebrow">ЖАУАПТАРДЫ ТАЛДАУ</div><h2>Неге дұрыс, қай жері қате?</h2></div></div><div class="review-list">${test.questions.map((question, index) => questionFeedback(test, question, index)).join("")}</div>
     ${testNotice()}`;
+}
+
+function questionFeedback(test, question, index) {
+  const result = test.scoring.answers[index];
+  const correct = result.status === "correct";
+  const outcome = { correct: "ДҰРЫС", partial: "ЖАРТЫЛАЙ", incorrect: "ҚАЙТА ҚАРА", unanswered: "ЖАУАПСЫЗ" }[result.status];
+  const expected = question.questionType === "multiple-select" ? question.correctIndices
+    : question.questionType === "matching" ? Object.fromEntries(question.pairs.map((pair) => [pair.leftId, pair.rightId]))
+    : question.correctIndex;
+  const book = studyBookByTopic.get(`${question.subjectId}:${question.topicId}`);
+  const explanation = question.explanation ? escapeHtml(question.explanation).replace(/\r?\n/g, "<br>") : "Бұл сұраққа түсіндірме әзірленбеген.";
+  return `<article class="review-item ${correct ? "correct" : "incorrect"}">
+    <div class="eyebrow">${escapeHtml(question.subject)} · ${escapeHtml(question.topicTitle)} · ${result.points}/${result.maxPoints} балл · ${outcome}</div>
+    <h3>${index + 1}. ${escapeHtml(question.prompt)}</h3>
+    ${question.context ? `<details class="question-context"><summary>Ортақ мәнмәтін</summary><p>${escapeHtml(question.context).replace(/\r?\n/g, "<br>")}</p></details>` : ""}
+    <p>Сенің жауабың: <strong>${escapeHtml(responseLabel(question, test.answers[index]))}</strong></p>
+    <p>Дұрыс жауап: <strong>${escapeHtml(responseLabel(question, expected))}</strong></p>
+    <p><strong>Түсіндірме</strong><br>${explanation}</p>
+    <div class="history-card-actions">
+      ${book ? `<button type="button" class="button button-quiet button-small" data-action="read-related-material" data-id="${escapeHtml(question.id)}">${escapeHtml(book.title)}</button>` : ""}
+      <button type="button" class="button button-quiet button-small" data-action="report-question" data-id="${escapeHtml(question.id)}">Қате туралы белгі беру</button>
+    </div></article>`;
 }
 
 function reportDialogView() {
@@ -522,14 +546,19 @@ async function loadLibraryBooks() {
   if (libraryStatus !== "idle") return;
   libraryStatus = "loading";
   try {
-    const { additionalStudyMaterials } = await import("./library-content.js?v=2");
-    materials.push(...additionalStudyMaterials);
+    const library = await import("./library-content.js?v=3");
+    materials.push(...library.additionalStudyMaterials);
+    studyBookByTopic = library.studyBookByTopic;
     libraryStatus = "ready";
   } catch {
     libraryStatus = "unavailable";
   } finally {
-    if (state.view === "library" && state.libraryTab === "books" && !state.readerId) render();
+    if (shouldLoadLibrary()) render();
   }
+}
+
+function shouldLoadLibrary() {
+  return state.view === "results" || (state.view === "library" && state.libraryTab === "books" && !state.readerId);
 }
 
 function libraryBooksView() {
@@ -654,7 +683,7 @@ function readerView() {
   const book = materials.find((item)=>item.id === state.readerId);
   if (!book) { state.readerId = null; return libraryView(); }
   const source = book.source ? `<p><a class="source-link" href="${escapeHtml(book.source[1])}" target="_blank" rel="noopener noreferrer">${escapeHtml(book.source[0])}</a></p>` : "";
-  return `<button class="button button-quiet button-small" data-action="close-reader">Кітапханаға қайту</button><div class="section-row"><div><div class="eyebrow">${book.tag} · ${book.subject}</div><h2>${book.title}</h2></div></div><article class="card reader-card"><h2>${book.title}</h2><p>${book.intro}</p>${book.sections.map((paragraph)=>`<p>${paragraph}</p>`).join("")}<div class="reader-callout"><strong>${book.check}</strong></div>${source}<button class="button button-primary" data-action="mark-read" data-id="${book.id}">${store.readMaterials.includes(book.id) ? "Қайталағаның белгіленді" : "Қайталадым деп белгілеу"}</button></article>`;
+  return `<button class="button button-quiet button-small" data-action="close-reader">${resultReaderReturn ? "Нәтижеге қайту" : "Кітапханаға қайту"}</button><div class="section-row"><div><div class="eyebrow">${book.tag} · ${book.subject}</div><h2>${book.title}</h2></div></div><article class="card reader-card"><h2>${book.title}</h2><p>${book.intro}</p>${book.sections.map((paragraph)=>`<p>${paragraph}</p>`).join("")}<div class="reader-callout"><strong>${book.check}</strong></div>${source}<button class="button button-primary" data-action="mark-read" data-id="${book.id}">${store.readMaterials.includes(book.id) ? "Қайталағаның белгіленді" : "Қайталадым деп белгілеу"}</button></article>`;
 }
 
 function tablesView() {
@@ -1143,8 +1172,8 @@ function render() {
   app.innerHTML = `${storageWarning}${(views[state.view] || homeView)()}${reportDialogView()}`;
   document.body.dataset.screen = state.view;
   renderedView = state.view;
-  if (state.view === "library" && state.libraryTab === "books" && !state.readerId && libraryStatus === "idle") {
-    queueMicrotask(() => { if (state.view === "library" && state.libraryTab === "books") void loadLibraryBooks(); });
+  if (libraryStatus === "idle" && shouldLoadLibrary()) {
+    queueMicrotask(() => { if (shouldLoadLibrary()) void loadLibraryBooks(); });
   }
   const minutesToday = store.minutesByDate[todayKey()] || 0;
   const dailyGoal = store.dailyGoalMinutes || 30;
@@ -1202,7 +1231,7 @@ function goTo(view) {
   const personal = ["diagnostic", "personal-practice"].includes(state.activeTest?.mode);
   if (state.view === "taking" && view !== "taking" && view !== "tests" && !personal) { notify("Тест жүріп жатыр. Оған қайта оралып, аяқтаған соң басқа бөлімге өт."); return; }
   if (view !== "taking") state.finishConfirm = false;
-  state.readerId = null; state.view = view; render(); window.scrollTo({ top: 0, behavior: "smooth" });
+  resultReaderReturn = null; state.readerId = null; state.view = view; render(); window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
 document.addEventListener("click", (event) => {
@@ -1386,7 +1415,34 @@ document.addEventListener("click", (event) => {
   if (action === "topic-flash-reveal") { state.topicFlashRevealed = true; render(); return; }
   if (action === "topic-flash-next") { state.topicFlashIndex = (state.topicFlashIndex + 1) % filteredTopicFlashcards().length; state.topicFlashRevealed = false; render(); return; }
   if (action === "read-material") { state.readerId = button.dataset.id; render(); window.scrollTo({top:0,behavior:"smooth"}); return; }
-  if (action === "close-reader") { state.readerId = null; render(); window.scrollTo({top:0,behavior:"smooth"}); return; }
+  if (action === "read-related-material") {
+    const question = state.activeTest?.finished && state.activeTest.questions.find(({ id }) => id === button.dataset.id);
+    const book = question && studyBookByTopic.get(`${question.subjectId}:${question.topicId}`);
+    if (!book) return;
+    resultReaderReturn = { questionId: question.id, scroll: window.scrollY };
+    state.readerId = book.id;
+    state.view = "library";
+    render();
+    window.scrollTo({ top: 0, behavior: "instant" });
+    document.querySelector('[data-action="close-reader"]')?.focus({ preventScroll: true });
+    return;
+  }
+  if (action === "close-reader") {
+    state.readerId = null;
+    const result = resultReaderReturn;
+    resultReaderReturn = null;
+    if (result) {
+      state.view = "results";
+      render();
+      window.scrollTo({ top: result.scroll, behavior: "instant" });
+      Array.from(app.querySelectorAll('[data-action="read-related-material"]'))
+        .find((control) => control.dataset.id === result.questionId)?.focus({ preventScroll: true });
+    } else {
+      render();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+    return;
+  }
   if (action === "mark-read") { const book=materials.find((item)=>item.id===button.dataset.id);if(book&&!store.readMaterials.includes(book.id)){store.readMaterials.push(book.id);saveStore();render();notify("Қайталағаның белгіленді. Жақсы жұмыс!");}return; }
   if (action === "table-choice") { state.tableId = button.dataset.id; render(); return; }
   if (action === "check-row") { store.checks[button.dataset.id] = !store.checks[button.dataset.id]; saveStore(); render(); return; }

@@ -213,7 +213,7 @@ export async function checkMobileBrowser({ call, evaluate, preview, click, waitF
   await call("Emulation.setEmulatedMedia", { features: [{ name: "prefers-color-scheme", value: "light" }] });
   await waitFor(() => evaluate("document.documentElement.dataset.theme === 'light'"), "system follows the device theme");
   await tap(mobileNav("library"));
-  await waitFor(() => evaluate("document.querySelectorAll('.book-card').length === 20"), "all 20 library summaries load on demand");
+  await waitFor(() => evaluate("document.querySelectorAll('.book-card').length === 36"), "all 36 library summaries load on demand");
   await call("Emulation.setEmulatedMedia", { features: [] });
   await call("Emulation.setTouchEmulationEnabled", { enabled: false });
   console.log("Mobile Chromium regression passed: 320, 360, 375, 390, 393, 414, 430, 768 and 1440 px; touch, themes, PWA criteria and offline resume.");

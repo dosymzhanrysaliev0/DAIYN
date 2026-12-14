@@ -345,13 +345,13 @@ try {
     && progress.reviewItems.length > 0,
   "newer local mirror recovers interrupted IndexedDB write");
   await click('[data-view="library"]');
-  await waitFor(async () => (await count(".book-card")) === 20, "library contains all 16 subjects and four additional lessons");
+  await waitFor(async () => (await count(".book-card")) === 36, "library contains 36 lessons across all 16 subjects");
   await evaluate(`(() => {
     const subject = document.querySelector('[data-action="library-subject"]');
     subject.value = 'Физика';
     subject.dispatchEvent(new Event('change', { bubbles: true }));
   })()`);
-  assert.equal(await count(".book-card"), 1);
+  assert.equal(await count(".book-card"), 2);
   assert.match(await value(".book-card h3"), /Қозғалыс/);
   await evaluate(`(() => {
     const search = document.querySelector('[data-action="library-search"]');
@@ -368,7 +368,7 @@ try {
     search.dispatchEvent(new Event('input', { bubbles: true }));
     subject.dispatchEvent(new Event('change', { bubbles: true }));
   })()`);
-  assert.equal(await count(".book-card"), 20);
+  assert.equal(await count(".book-card"), 36);
   await evaluate(`(() => {
     const search = document.querySelector('[data-action="library-search"]');
     search.value = 'нигер жайылмасындағы';

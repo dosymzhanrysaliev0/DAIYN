@@ -90,6 +90,7 @@ function sanitizeTest(test, requireFinished) {
   for (const input of test.questions) {
     if (!isRecord(input) || !isSafeId(input.id) || typeof input.prompt !== "string" || input.prompt.length > 5000 || !allowedTypes.has(input.questionType) || !isSafeId(input.subjectId) || typeof input.subject !== "string" || input.subject.length > 160) return null;
     const question = { id: input.id, subjectId: input.subjectId, subject: input.subject, topicId: typeof input.topicId === "string" ? input.topicId.slice(0, 120) : "untagged", topicTitle: typeof input.topicTitle === "string" ? input.topicTitle.slice(0, 200) : "Тақырып", difficulty: ["easy", "medium", "hard"].includes(input.difficulty) ? input.difficulty : "medium", questionType: input.questionType, prompt: input.prompt, maxPoints: Number.isInteger(input.maxPoints) && input.maxPoints >= 1 && input.maxPoints <= 10 ? input.maxPoints : 1 };
+    if (Number.isSafeInteger(input.version) && input.version > 0) question.version = input.version;
     if (typeof input.context === "string") question.context = input.context.slice(0, 12000);
     if (isSafeId(input.contextId)) question.contextId = input.contextId;
     if (["draft", "auto-validated", "source-verified", "reviewed", "approved", "rejected"].includes(input.reviewStatus)) question.reviewStatus = input.reviewStatus;
