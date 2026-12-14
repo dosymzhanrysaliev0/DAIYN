@@ -345,7 +345,7 @@ try {
   "newer local mirror recovers interrupted IndexedDB write");
   await click('[data-view="library"]');
   await waitForElement('.book-card');
-  assert.equal(await count(".book-card"), 16, "library has a lesson for every subject");
+  assert.equal(await count(".book-card"), 20, "library contains all 16 subjects and four additional lessons");
   await evaluate(`(() => {
     const subject = document.querySelector('[data-action="library-subject"]');
     subject.value = 'Физика';
@@ -368,7 +368,19 @@ try {
     search.dispatchEvent(new Event('input', { bubbles: true }));
     subject.dispatchEvent(new Event('change', { bubbles: true }));
   })()`);
-  assert.equal(await count(".book-card"), 16);
+  assert.equal(await count(".book-card"), 20);
+  await evaluate(`(() => {
+    const search = document.querySelector('[data-action="library-search"]');
+    search.value = 'нигер жайылмасындағы';
+    search.dispatchEvent(new Event('input', { bubbles: true }));
+  })()`);
+  assert.equal(await count(".book-card"), 1, "search includes lesson body text");
+  assert.match(await value(".book-card h3"), /Сонгай/);
+  await evaluate(`(() => {
+    const search = document.querySelector('[data-action="library-search"]');
+    search.value = '';
+    search.dispatchEvent(new Event('input', { bubbles: true }));
+  })()`);
   await click('[data-action="read-material"][data-id="quadratics"]');
   assert.match(await value(".reader-card"), /Дискриминант/);
   assert.equal(await count('.reader-card a[href^="https://openstax.org/"]'), 1);
@@ -415,6 +427,15 @@ try {
   await waitForElement('[data-action="topic-flash-reveal"]');
   await click('[data-action="topic-flash-reveal"]');
   assert.ok(await count(".history-flashcard.revealed") === 1, "topic flashcards reveal their answers");
+  await evaluate(`(() => {
+    const filter = document.querySelector('[data-action="topic-flash-subject"]');
+    filter.value = "Дүниежүзі тарихы";
+    filter.dispatchEvent(new Event("change", { bubbles: true }));
+  })()`);
+  assert.equal(await count(".history-flashcard.revealed"), 0, "changing the card subject hides the previous answer");
+  assert.match(await value(".history-flashcard"), /Сонгай/);
+  await click('[data-action="topic-flash-reveal"]');
+  assert.match(await value(".history-flashcard"), /Сунни Әли/);
 
   await call("Page.navigate", { url: preview + "/?view=tests" });
   await waitForElement(mode);

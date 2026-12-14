@@ -1,6 +1,6 @@
 import { comparableFullExamAttempts, progressSeries, attemptComparisonKey, buildAdaptivePlan, preparePersonalQuestions, diagnosticLevel, prepareTestQuestions, prepareFullExamQuestions, preparePracticeQuestions, isValidPracticeSelection, scoreTest, findDuplicatePrompts, validateQuestion, resolvePracticeMode, isPrivateExamPreview, getMatchingOptions, getWeakTopics, scheduleSpacedReview, validateExamConfiguration, shuffle } from "./core.js?v=17";
 import { isDateKey, clearSavedProgress, emptyProgress, exportSavedProgress, importSavedProgress, loadSavedProgress, normalizeProgress, saveSavedProgress } from "./progress-store.js?v=13";
-import { additionalStudyMaterials } from "./library-content.js?v=1";
+import { additionalStudyMaterials } from "./library-content.js?v=2";
 
 const app = document.querySelector("#app");
 const questionCache = new Map();
@@ -48,13 +48,21 @@ const topicFlashcards = [
   { topic: "Математика", prompt: "√(a²) неге тең?", answer: "√(a²) = |a|" },
   { topic: "Физика", prompt: "Ньютонның екінші заңы?", answer: "F = ma" },
   { topic: "Химия", prompt: "Мольдік зат мөлшері қай формуламен есептеледі?", answer: "n = m/M" },
-  { topic: "Геометрия", prompt: "Тік төртбұрыш ауданы?", answer: "S = ab" },
+  { topic: "Математика", prompt: "Тік төртбұрыш ауданы?", answer: "S = ab" },
   { topic: "Қазақстан тарихы", prompt: "Қазақ хандығы қай ғасырда құрылды?", answer: "XV ғасыр" },
   { topic: "Ағылшын тілі", prompt: "Present Perfect құрылысы?", answer: "have/has + үшінші форма" },
   { topic: "Биология", prompt: "Эукариот жасушасында аэробты тыныс алудың негізгі кезеңдері қай органоидта жүреді?", answer: "Митохондрия" },
   { topic: "Математика", prompt: "Квадрат теңдеудің дискриминанты қалай табылады?", answer: "D = b² − 4ac" },
   { topic: "География", prompt: "1:50 000 масштабында картадағы 2 см жерде неше километр болады?", answer: "1 км" },
   { topic: "Қазақ тілі", prompt: "«Кітап — білім көзі» сөйлемінде сызықша неге қойылған?", answer: "Бастауыш пен баяндауыш атау тұлғалы зат есімнен жасалған." },
+  { topic: "Дүниежүзі тарихы", prompt: "Тимбукту мен Дженнені алған Сонгай билеушісі кім?", answer: "Сунни Әли" },
+  { topic: "Информатика", prompt: "Әдепкі csv.reader алғашқы нөлі бар 07 өрісін қандай типте береді?", answer: "str. 07 мәтін күйінде сақталады." },
+  { topic: "Математикалық сауаттылық", prompt: "Баға 20% төмендеді. Жаңа баға бастапқының неше пайызы?", answer: "80%" },
+  { topic: "Оқу сауаттылығы", prompt: "Мәтіннің негізгі ойын іздегенде бірінші дереккөз қандай?", answer: "Мәтіннің өзіндегі қайталанатын ойлар мен оларды жинақтайтын сөйлемдер." },
+  { topic: "Құқық негіздері", prompt: "Адам құқықтарының жалпыға бірдей декларациясында адамды мәжбүрлеп бірлестік мүшесі етуге бола ма?", answer: "Болмайды. 20-баптың 2-тармағы мәжбүрлеуге тыйым салады." },
+  { topic: "Қазақ әдебиеті", prompt: "Лирикалық шығармадағы сезім иесін қалай атаймыз?", answer: "Лирикалық кейіпкер. Оны шығарманың авторымен автоматты түрде теңестірмейміз." },
+  { topic: "Орыс тілі", prompt: "Где ставится запятая в предложении «Вероятно поезд задержится»?", answer: "После вводного слова: «Вероятно, поезд задержится»." },
+  { topic: "Орыс әдебиеті", prompt: "Как называется резкое противопоставление образов или реплик?", answer: "Антитеза. Это приём художественного контраста." },
 ];
 
 const tables = {
@@ -91,7 +99,7 @@ const tables = {
 };
 
 const store = emptyProgress();
-const state = { view: "home", libraryQuery: "", librarySubject: "", testMode: "combo", personalSubject: "", comboIndex: 0, singleSubject: "math-literacy", practiceVariant: 1, libraryTab: "books", tableId: "history", scheduleWeekOffset: 0, readerId: null, activeTest: null, finishConfirm: false, timer: null, loadingTest: false, saveError: false, resumeAvailable: false, importInput: null, reportQuestionId: null, reportDraftText: "", progressMetric: "score", progressRange: "week", comparisonReference: "", comparisonMatch: "", selectedProgressDate: "", historyRegion: "kazakhstan", historyQuery: "", historyCentury: "all", historyIndex: 0, historyVisibleCount: historyPageSize, historyFlashRevealed: false, historyTestIndex: 0, historyTestScore: 0, historyTestAnswered: false, topicFlashIndex: 0, topicFlashRevealed: false, authMode: "login", authNotice: "", authDeleteConfirm: false };
+const state = { view: "home", libraryQuery: "", librarySubject: "", testMode: "combo", personalSubject: "", comboIndex: 0, singleSubject: "math-literacy", practiceVariant: 1, libraryTab: "books", tableId: "history", scheduleWeekOffset: 0, readerId: null, activeTest: null, finishConfirm: false, timer: null, loadingTest: false, saveError: false, resumeAvailable: false, importInput: null, reportQuestionId: null, reportDraftText: "", progressMetric: "score", progressRange: "week", comparisonReference: "", comparisonMatch: "", selectedProgressDate: "", historyRegion: "kazakhstan", historyQuery: "", historyCentury: "all", historyIndex: 0, historyVisibleCount: historyPageSize, historyFlashRevealed: false, historyTestIndex: 0, historyTestScore: 0, historyTestAnswered: false, topicFlashIndex: 0, topicFlashSubject: "", topicFlashRevealed: false, authMode: "login", authNotice: "", authDeleteConfirm: false };
 let saveQueue = Promise.resolve(true);
 
 function saveStore() {
@@ -500,9 +508,9 @@ function reportDialogView() {
 }
 
 function libraryBookList() {
-  const query = state.libraryQuery.trim().toLocaleLowerCase("kk");
+  const terms = state.libraryQuery.trim().toLocaleLowerCase("kk").split(/\s+/).filter(Boolean);
   const matches = materials.filter((book) => (!state.librarySubject || book.subject === state.librarySubject)
-    && [book.title, book.subject, book.tag, book.intro].some((value) => value.toLocaleLowerCase("kk").includes(query)));
+    && terms.every((term) => [book.title, book.subject, book.tag, book.intro, ...book.sections].some((value) => value.toLocaleLowerCase("kk").includes(term))));
   return matches.length ? matches.map((book) => `<article class="book-card">
     <p class="eyebrow">${escapeHtml(book.subject)} · ${escapeHtml(book.tag)}</p>
     <h3>${escapeHtml(book.title)}</h3>
@@ -526,10 +534,17 @@ function libraryView() {
     ${state.libraryTab === "books" ? libraryBooksView() : state.libraryTab === "tables" ? tablesView() : state.libraryTab === "flashcards" ? topicFlashcardsView() : state.libraryTab === "history" ? historyLibraryView() : officialLinksView()}`;
 }
 
+function filteredTopicFlashcards() {
+  return topicFlashcards.filter((card) => !state.topicFlashSubject || card.topic === state.topicFlashSubject);
+}
+
 function topicFlashcardsView() {
-  const card = topicFlashcards[state.topicFlashIndex % topicFlashcards.length];
-  return `<section class="history-learning-grid"><article class="history-flashcard ${state.topicFlashRevealed ? "revealed" : ""}">
-    <span class="eyebrow">${escapeHtml(card.topic)} · ${state.topicFlashIndex + 1}/${topicFlashcards.length}</span>
+  const filtered = filteredTopicFlashcards();
+  const card = filtered[state.topicFlashIndex];
+  const options = [...new Set(topicFlashcards.map(({ topic }) => topic))].sort((a, b) => a.localeCompare(b, "kk"));
+  return `<section class="topic-flashcard-grid">
+    <label class="field-label">Пән<select data-action="topic-flash-subject"><option value="">Барлық пән</option>${options.map((topic) => `<option value="${escapeHtml(topic)}" ${topic === state.topicFlashSubject ? "selected" : ""}>${escapeHtml(topic)}</option>`).join("")}</select></label><article class="history-flashcard ${state.topicFlashRevealed ? "revealed" : ""}">
+    <span class="eyebrow">${escapeHtml(card.topic)} · ${state.topicFlashIndex + 1}/${filtered.length}</span>
     <h3>${escapeHtml(card.prompt)}</h3>
     ${state.topicFlashRevealed ? `<p><strong>Жауап:</strong> ${escapeHtml(card.answer)}</p>` : '<p class="muted">Жауабын өзің ойлап, содан кейін аш.</p>'}
     <div class="history-card-actions"><button class="button button-primary button-small" data-action="topic-flash-reveal">${state.topicFlashRevealed ? "Жауап ашылды" : "Жауабын ашу"}</button><button class="button button-quiet button-small" data-action="topic-flash-next">Келесі карточка</button></div>
@@ -1291,7 +1306,7 @@ document.addEventListener("click", (event) => {
   if (action === "history-test-next") { state.historyTestIndex += 1; state.historyTestAnswered = false; render(); return; }
   if (action === "history-test-reset") { resetHistoryQuiz(); render(); return; }
   if (action === "topic-flash-reveal") { state.topicFlashRevealed = true; render(); return; }
-  if (action === "topic-flash-next") { state.topicFlashIndex = (state.topicFlashIndex + 1) % topicFlashcards.length; state.topicFlashRevealed = false; render(); return; }
+  if (action === "topic-flash-next") { state.topicFlashIndex = (state.topicFlashIndex + 1) % filteredTopicFlashcards().length; state.topicFlashRevealed = false; render(); return; }
   if (action === "read-material") { state.readerId = button.dataset.id; render(); window.scrollTo({top:0,behavior:"smooth"}); return; }
   if (action === "close-reader") { state.readerId = null; render(); window.scrollTo({top:0,behavior:"smooth"}); return; }
   if (action === "mark-read") { const book=materials.find((item)=>item.id===button.dataset.id);if(book&&!store.readMaterials.includes(book.id)){store.readMaterials.push(book.id);saveStore();render();notify("Қайталағаның белгіленді. Жақсы жұмыс!");}return; }
@@ -1447,6 +1462,14 @@ document.addEventListener("input", (event) => {
 });
 
 document.addEventListener("change", async (event) => {
+  if (event.target.matches('[data-action="topic-flash-subject"]')) {
+    const value = event.target.value;
+    state.topicFlashSubject = topicFlashcards.some((card) => card.topic === value) ? value : "";
+    state.topicFlashIndex = 0;
+    state.topicFlashRevealed = false;
+    render();
+    return;
+  }
   if (event.target.matches('[data-action="compare-reference"]')) {
     state.comparisonReference = event.target.value;
     state.comparisonMatch = "";

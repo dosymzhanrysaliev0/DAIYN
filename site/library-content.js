@@ -1,5 +1,52 @@
 export const additionalStudyMaterials = [
   {
+    id: "songhai-trade", subject: "Дүниежүзі тарихы", title: "Сонгай және Сахара саудасы", tag: "Тақырыптық конспект", icon: "⌁", time: "5 мин",
+    intro: "Сонгай қалаларының саудадағы, басқарудағы және білімдегі рөлін ажырат.",
+    sections: [
+      "Сахара жолындағы оазистер керуеннің су мен азық қорын толықтырып отырды. Сауда Нигер аңғарындағы қалаларды Солтүстік Африка нарықтарымен байланыстырды.",
+      "Сунни Әли Гаодан билік жүргізіп, 1468 жылы Тимбуктуды, 1473 жылы Дженнені алды. Сауда жолдарын бақылау Сонгайдың ықпалын кеңейтті.",
+      "Аския Мұхаммед 1493 жылы жаңа әулетті бастады. Салмақ пен өлшемді біріздендіріп, ірі сауда орталықтарына бақылаушылар қойды. Тимбуктуда білім қайта дамыды.",
+      "Сонгайдың кірісі Нигер жайылмасындағы егіншілікке және сауда салығына сүйенді. Ішкі тартыстар мемлекетті әлсіретті, ал 1591 жылғы Марокко жорығы орталық билікке сыртқы соққы болды.",
+    ],
+    check: "Өзіңді тексер: бірдей өлшем бірліктері алыстағы екі саудагерге қандай пайда береді?",
+    source: ["OpenStax · The Songhai Empire", "https://github.com/openstax/osbooks-world-history/blob/c0dd82697bc2c7cd355c942e778f215762768c43/modules/m00041/index.cnxml"],
+  },
+  {
+    id: "csv-reading", subject: "Информатика", title: "CSV кестесін Python-да оқу", tag: "Тақырыптық конспект", icon: "01", time: "4 мин",
+    intro: "CSV жолын өрістерге бөліп, мәтінді санға қашан түрлендіру керегін анықта.",
+    sections: [
+      "CSV файлын open(path, newline='') арқылы ашқанда, жол ауысуын csv модулі өзі өңдейді. csv.reader әр жолды өрістер тізімі ретінде қайтарады.",
+      "Әдепкіде өрістер мәтін болып оқылады. Мысалы, ['07', '12'] тізіміндегі бірінші элемент — '07'. Есептеу керек болса, int('07') мәні 7 болады.",
+      "Тырнақшаға алынған өрістегі үтір бағанды бөлмейді. Мысалы, 7,\"Алматы, KZ\" жолында екі өріс бар.",
+      "csv.DictReader параметрлері өзгертілмегенде бірінші жолдан атауларды алады. Дерек жолында баған жетіспесе, оның мәніне None қояды.",
+    ],
+    check: "Өзіңді тексер: CSV дерегіндегі 0017 нөмірі идентификатор болса, оны қай типте сақтаған дұрыс?",
+    source: ["Python · CSV File Reading and Writing", "https://github.com/python/cpython/blob/v3.13.7/Doc/library/csv.rst"],
+  },
+  {
+    id: "english-reading-evidence", subject: "Ағылшын тілі", title: "Reading: evidence and inference", tag: "Мәтінді талдау", icon: "A", time: "4 мин",
+    intro: "Мәтіндегі тікелей деректі, одан шығатын қорытындыны және жорамалды бөлек қара.",
+    sections: [
+      "The notice says, ‘Wait outside the bakery, facing the park.’ The bakery is a stated landmark. You can point to the exact words that support the answer.",
+      "If passengers wait on the wrong side although they know the street name, the sign probably needs a more precise location. That conclusion combines two details.",
+      "‘The route stayed the same’ limits what you can conclude. A route change cannot explain an improvement that happened while the route was unchanged.",
+      "When comparing options, underline the evidence for each claim. Words like always or only require stronger evidence than often or may.",
+    ],
+    check: "Check yourself: if a waiting line got shorter but repair totals stayed the same, which conclusion can you support?",
+    source: ["MEJE · 11-нұсқадағы авторлық оқу мәтіндері", "./?view=tests"],
+  },
+  {
+    id: "english-obligation", subject: "Ағылшын тілі", title: "Must, have to and permission", tag: "Грамматика", icon: "A", time: "4 мин",
+    intro: "Тыйым, міндет және міндеттің болмауы арасындағы айырманы ажырат.",
+    sections: [
+      "You must show your ticket and You have to show your ticket both express a requirement here.",
+      "You mustn't use your phone expresses a prohibition. You don't have to bring a laptop leaves it optional.",
+      "You can use the side entrance gives permission in a notice. In other contexts, can can express ability.",
+    ],
+    check: "Check yourself: if bringing a notebook is optional, which fits the notice — mustn't bring or don't have to bring?",
+    source: ["British Council · Modals: permission and obligation", "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"],
+  },
+  {
     id: "quadratics", subject: "Математика", title: "Квадрат теңдеу", tag: "Формула парағы", icon: "x²", time: "5 мин",
     intro: "Дискриминант теңдеудің нақты түбірлерінің санын көрсетеді.",
     sections: [
