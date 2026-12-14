@@ -2335,7 +2335,7 @@
       "name": "Қазақ әдебиеті",
       "icon": "Ә",
       "mandatory": false,
-      "questionCount": 214,
+      "questionCount": 234,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakh-literature.json",
       "topics": [
@@ -2473,6 +2473,26 @@
           "id": "kazakh-literature-full-exam-analysis",
           "title": "Абай шығармаларын талдау",
           "questionCount": 10
+        },
+        {
+          "id": "kazakh-literature-v11-departure",
+          "title": "Кешіккен хабарландыру",
+          "questionCount": 5
+        },
+        {
+          "id": "kazakh-literature-v11-rehearsal",
+          "title": "Бор сызығы",
+          "questionCount": 5
+        },
+        {
+          "id": "kazakh-literature-v11-wind",
+          "title": "Желге қалған орын",
+          "questionCount": 5
+        },
+        {
+          "id": "kazakh-literature-v11-watch",
+          "title": "Он минут",
+          "questionCount": 5
         }
       ],
       "approvedBreakdown": {
@@ -2494,7 +2514,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 214
+      "availableQuestionCount": 234
     },
     {
       "id": "russian-language",
