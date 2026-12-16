@@ -67,14 +67,14 @@ for (const subject of manifest.subjects) {
 await writeFile(manifestPath, JSON.stringify(manifest));
 const workerPath = path.join(output, "sw.js");
 const worker = await readFile(workerPath, "utf8");
-for (const asset of ["app.js", "library-content.js", "data/history-events.json", "core.js", "progress-store.js", "index.html", "sw.js"]) {
+for (const asset of ["app.js", "library-content.js", "data/history-events.json", "core.js", "progress-store.js", "index.html", "design-system.css", "apple-touch-icon.png", "sw.js"]) {
   revision.update(await readFile(path.join(output, asset)));
 }
 const cacheVersion = revision.update(`${privatePreview}:${sourcePreview}`).digest("hex").slice(0, 12);
 await writeFile(workerPath, worker.replace(/shell-v\d+/, (name) => `${name}-${cacheVersion}`));
 const publicUrls = await generateSubjectPages(output, siteUrl);
 const indexPath = path.join(output, "index.html");
-const siteData = JSON.stringify({ "@context": "https://schema.org", "@type": "WebSite", name: "Дайын — тегін ҰБТ дайындығы", url: `${siteUrl}/`, inLanguage: "kk" }).replace(/</g, "\\u003c");
+const siteData = JSON.stringify({ "@context": "https://schema.org", "@type": "WebSite", name: "MEJE — ҰБТ дайындығы", url: `${siteUrl}/`, inLanguage: "kk" }).replace(/</g, "\\u003c");
 const index = (await readFile(indexPath, "utf8"))
   .replace("<!-- generated:canonical -->", `<link rel="canonical" href="${siteUrl}/">`)
   .replace("<!-- generated:structured-data -->", `<script type="application/ld+json">${siteData}</script>`);

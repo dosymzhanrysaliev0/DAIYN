@@ -7716,6 +7716,1510 @@
           }
         }
       ]
+    },
+    {
+      "id": "v11-republic-status",
+      "title": "Қазақ КСР мәртебесі",
+      "questions": [
+        {
+          "id": "kazakhstan-history-v11-01",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v11-republic-status",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1937 жылғы алғашқы Қазақ КСР Конституциясы қабылданар алдында республика мәртебесінде қандай өзгеріс болды?",
+          "answers": [
+            "Қазақстан КСРО құрамынан шықты",
+            "Қазақ автономиясына одақтас республика мәртебесі берілді",
+            "Қазақ КСР автономиялық облысқа айналды",
+            "Қазақ КСР екінші Конституциясын қабылдады"
+          ],
+          "correctIndex": 1,
+          "explanation": "1936 жылы Қазақ автономиясы одақтас республикаға айналды. Алғашқы Қазақ КСР Конституциясы келесі жылы қабылданды.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №63, №65 · репозиторийде сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf#page=2"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "1936 жылы Қазақ автономиясы одақтас республикаға айналды. Алғашқы Қазақ КСР Конституциясы келесі жылы қабылданды. Тексеру негізі — `site/data/history-events.json` ішіндегі ntc-kazakhstan-63, ntc-kazakhstan-65."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Одақтас республика мәртебесі",
+          "learningObjective": "«Одақтас республика мәртебесі» бойынша хронологиядағы деректерді анықтау немесе салыстыру.",
+          "officialSection": "Қазақстан ХХ ғасырдың бірінші жартысында"
+        }
+      ]
+    },
+    {
+      "id": "v11-soviet-society",
+      "title": "Кеңестік Қазақстанның ғылымы, мәдениеті және қоғамы",
+      "questions": [
+        {
+          "id": "kazakhstan-history-v11-02",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v11-soviet-society",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Соғыстан кейін Қазақ КСР-де ғылыми зерттеулерді ұйымдастыратын қай мекеме ашылды?",
+          "answers": [
+            "Ғылым академиясы",
+            "Жазушылар одағының баспасы",
+            "Кеншілер кәсіподағы",
+            "Мемлекеттік сыйлық комитеті"
+          ],
+          "correctIndex": 0,
+          "explanation": "ҰТО хронологиясында Қазақ КСР Ғылым академиясының ашылуы 1946 жылға қойылған.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №67 · репозиторийде сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf#page=2"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "ҰТО хронологиясында Қазақ КСР Ғылым академиясының ашылуы 1946 жылға қойылған. Тексеру негізі — `site/data/history-events.json` ішіндегі ntc-kazakhstan-67."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Соғыстан кейінгі ғылым",
+          "learningObjective": "«Соғыстан кейінгі ғылым» бойынша хронологиядағы деректерді анықтау немесе салыстыру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        },
+        {
+          "id": "kazakhstan-history-v11-03",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v11-soviet-society",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1949 жылғы одақтық сыйлыққа қатысты жазбада Мұхтар Әуезовтің қай шығармасы аталады?",
+          "answers": [
+            "«Қилы заман» повесі",
+            "«Көксерек» әңгімесі",
+            "«Еңлік–Кебек» пьесасы",
+            "«Абай» романы"
+          ],
+          "correctIndex": 3,
+          "explanation": "Хронологиядағы 1949 жылғы жазбада сыйлықтың «Абай» романы үшін берілгені көрсетілген.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №69 · репозиторийде сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf#page=2"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Хронологиядағы 1949 жылғы жазбада сыйлықтың «Абай» романы үшін берілгені көрсетілген. Тексеру негізі — `site/data/history-events.json` ішіндегі ntc-kazakhstan-69."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Әдеби еңбек пен марапат",
+          "learningObjective": "«Әдеби еңбек пен марапат» бойынша хронологиядағы деректерді анықтау немесе салыстыру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        },
+        {
+          "id": "kazakhstan-history-v11-04",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v11-soviet-society",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1946–1954 жылдары Қазақстанда бірінші хатшы қызметін атқарған қайраткер кім?",
+          "answers": [
+            "Дінмұхамед Қонаев",
+            "Геннадий Колбин",
+            "Жұмабай Шаяхметов",
+            "Нұрсұлтан Назарбаев"
+          ],
+          "correctIndex": 2,
+          "explanation": "ҰТО кестесінде Жұмабай Шаяхметовтің бірінші хатшы болған аралығы 1946–1954 жылдар деп берілген.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №71 · репозиторийде сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf#page=2"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "ҰТО кестесінде Жұмабай Шаяхметовтің бірінші хатшы болған аралығы 1946–1954 жылдар деп берілген. Тексеру негізі — `site/data/history-events.json` ішіндегі ntc-kazakhstan-71."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Соғыстан кейінгі партиялық басшылық",
+          "learningObjective": "«Соғыстан кейінгі партиялық басшылық» бойынша хронологиядағы деректерді анықтау немесе салыстыру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        },
+        {
+          "id": "kazakhstan-history-v11-05",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v11-soviet-society",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1959 жылғы оқиға жұмысшылар наразылығымен байланысты. ҰТО кестесінде ол қай қалада болған?",
+          "answers": [
+            "Целиноградта",
+            "Теміртауда",
+            "Алматыда",
+            "Семейде"
+          ],
+          "correctIndex": 1,
+          "explanation": "1959 жылғы жұмысшылар наразылығы кестеде Теміртау қаласына қатысты көрсетілген.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №72 · репозиторийде сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf#page=2"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "1959 жылғы жұмысшылар наразылығы кестеде Теміртау қаласына қатысты көрсетілген. Тексеру негізі — `site/data/history-events.json` ішіндегі ntc-kazakhstan-72."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Өнеркәсіп қаласындағы наразылық",
+          "learningObjective": "«Өнеркәсіп қаласындағы наразылық» бойынша хронологиядағы деректерді анықтау немесе салыстыру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        },
+        {
+          "id": "kazakhstan-history-v11-06",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v11-soviet-society",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1961 жылы «Адамға табын, Жер, енді» шығармасын жариялаған автор кім?",
+          "answers": [
+            "Олжас Сүлейменов",
+            "Мұхтар Әуезов",
+            "Жұбан Молдағалиев",
+            "Ғабит Мүсірепов"
+          ],
+          "correctIndex": 0,
+          "explanation": "ҰТО тізімі 1961 жылғы осы шығарманы Олжас Сүлейменовпен байланыстырады.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №73 · репозиторийде сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf#page=2"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "ҰТО тізімі 1961 жылғы осы шығарманы Олжас Сүлейменовпен байланыстырады. Тексеру негізі — `site/data/history-events.json` ішіндегі ntc-kazakhstan-73."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Әдеби жарияланым",
+          "learningObjective": "«Әдеби жарияланым» бойынша хронологиядағы деректерді анықтау немесе салыстыру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        },
+        {
+          "id": "kazakhstan-history-v11-07",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v11-soviet-society",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1978 жылы Қазақ КСР-де қандай негізгі заң қабылданды?",
+          "answers": [
+            "Одақтас Қазақ КСР-інің алғашқы Конституциясы",
+            "Мемлекеттік егемендік туралы декларация",
+            "Мемлекеттік тәуелсіздік туралы Конституциялық заң",
+            "Кеңестік Қазақстанның екінші Конституциясы"
+          ],
+          "correctIndex": 3,
+          "explanation": "1978 жыл екінші кеңестік Конституцияға жатады. Алғашқы Қазақ КСР Конституциясы 1937 жылы қабылданған.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №77 · репозиторийде сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf#page=3"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "1978 жыл екінші кеңестік Конституцияға жатады. Алғашқы Қазақ КСР Конституциясы 1937 жылы қабылданған. Тексеру негізі — `site/data/history-events.json` ішіндегі ntc-kazakhstan-77."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Кеңестік конституциялық өзгеріс",
+          "learningObjective": "«Кеңестік конституциялық өзгеріс» бойынша хронологиядағы деректерді анықтау немесе салыстыру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        },
+        {
+          "id": "kazakhstan-history-v11-08",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v11-soviet-society",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1979 жылы Целиноградта шеруге шыққандар қандай жобаға қарсы болды?",
+          "answers": [
+            "Қазақ КСР Ғылым академиясын ашу жобасына",
+            "Одақтас республиканың алғашқы Конституциясына",
+            "Неміс автономиясын құру жобасына",
+            "Астананы Алматыға көшіру жобасына"
+          ],
+          "correctIndex": 2,
+          "explanation": "Хронологияда 1979 жылғы шеру неміс автономиясын құру жобасына қарсылық ретінде көрсетілген.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №78 · репозиторийде сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf#page=3"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Хронологияда 1979 жылғы шеру неміс автономиясын құру жобасына қарсылық ретінде көрсетілген. Тексеру негізі — `site/data/history-events.json` ішіндегі ntc-kazakhstan-78."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Целиноградтағы наразылықтың нысаны",
+          "learningObjective": "«Целиноградтағы наразылықтың нысаны» бойынша хронологиядағы деректерді анықтау немесе салыстыру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        },
+        {
+          "id": "kazakhstan-history-v11-09",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v11-soviet-society",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1986 жылғы Желтоқсан наразылығының негізгі оқиғасы ҰТО кестесінде қай қаламен байланыстырылған?",
+          "answers": [
+            "Қарағандымен",
+            "Алматымен",
+            "Целиноградпен",
+            "Қызылордамен"
+          ],
+          "correctIndex": 1,
+          "explanation": "Хронология Желтоқсан наразылығын 1986 жылғы Алматы оқиғасы ретінде береді.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №79 · репозиторийде сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf#page=3"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Хронология Желтоқсан наразылығын 1986 жылғы Алматы оқиғасы ретінде береді. Тексеру негізі — `site/data/history-events.json` ішіндегі ntc-kazakhstan-79."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Желтоқсан оқиғасының орны",
+          "learningObjective": "«Желтоқсан оқиғасының орны» бойынша хронологиядағы деректерді анықтау немесе салыстыру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        },
+        {
+          "id": "kazakhstan-history-v11-10",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v11-soviet-society",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1989 жылғы тіл заңында қазақ тіліне қандай мәртебе берілгені кестеде көрсетілген?",
+          "answers": [
+            "Мемлекеттік тіл мәртебесі",
+            "Халықаралық ұйымның жұмыс тілі мәртебесі",
+            "Одақтық республикалардың бірыңғай тілі мәртебесі",
+            "Ресми мәртебесіз тұрмыстық тіл мәртебесі"
+          ],
+          "correctIndex": 0,
+          "explanation": "ҰТО хронологиясы 1989 жылғы тіл заңының қазақ тіліне мемлекеттік мәртебе бергенін көрсетеді.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №83 · репозиторийде сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf#page=3"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "ҰТО хронологиясы 1989 жылғы тіл заңының қазақ тіліне мемлекеттік мәртебе бергенін көрсетеді. Тексеру негізі — `site/data/history-events.json` ішіндегі ntc-kazakhstan-83."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Тіл мәртебесі",
+          "learningObjective": "«Тіл мәртебесі» бойынша хронологиядағы деректерді анықтау немесе салыстыру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        },
+        {
+          "id": "kazakhstan-history-v11-11",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v11-soviet-society",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Соғыстан кейінгі Қазақ КСР-дегі ғылым, әдебиет және тың игеру оқиғаларын уақыт ретімен орналастыр.",
+          "answers": [
+            "Тың игеру науқанының басталуы → Ғылым академиясының ашылуы → Әуезовке одақтық сыйлық берілуі",
+            "Әуезовке одақтық сыйлық берілуі → Ғылым академиясының ашылуы → тың игеру науқанының басталуы",
+            "Ғылым академиясының ашылуы → тың игеру науқанының басталуы → Әуезовке одақтық сыйлық берілуі",
+            "Ғылым академиясының ашылуы → Әуезовке одақтық сыйлық берілуі → тың игеру науқанының басталуы"
+          ],
+          "correctIndex": 3,
+          "explanation": "Жылдар реті: 1946, 1949, 1954.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №67, №69, №70 · репозиторийде сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf#page=2"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Жылдар реті: 1946, 1949, 1954. Тексеру негізі — `site/data/history-events.json` ішіндегі ntc-kazakhstan-67, ntc-kazakhstan-69, ntc-kazakhstan-70."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Ғылым, әдебиет және шаруашылық реті",
+          "learningObjective": "«Ғылым, әдебиет және шаруашылық реті» бойынша хронологиядағы деректерді анықтау немесе салыстыру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        },
+        {
+          "id": "kazakhstan-history-v11-12",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v11-soviet-society",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай оқиға кестеде Жұмабай Шаяхметовтің бірінші хатшылық мерзімі басталған жылға қойылған?",
+          "answers": [
+            "«Адамға табын, Жер, енді» шығармасының жариялануы",
+            "Целиноградтағы автономия жобасына қарсы шеру",
+            "Қазақ КСР-де Ғылым академиясының ашылуы",
+            "Қарағанды кеншілерінің ереуілі"
+          ],
+          "correctIndex": 2,
+          "explanation": "Академия 1946 жылы ашылды. Бұл кестедегі 1946–1954 кезеңіне кіреді. Қалған оқиғалар кейін болды.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №71, №67, №73 · репозиторийде сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf#page=2"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Академия 1946 жылы ашылды. Бұл кестедегі 1946–1954 кезеңіне кіреді. Қалған оқиғалар кейін болды. Тексеру негізі — `site/data/history-events.json` ішіндегі ntc-kazakhstan-71, ntc-kazakhstan-67, ntc-kazakhstan-73."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Басшылық пен оқиға мерзімінің қабысуы",
+          "learningObjective": "«Басшылық пен оқиға мерзімінің қабысуы» бойынша хронологиядағы деректерді анықтау немесе салыстыру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        },
+        {
+          "id": "kazakhstan-history-v11-13",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v11-soviet-society",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай жұпта оқиға орны мен сипаты дұрыс берілген?",
+          "answers": [
+            "Теміртау — 1979 жылғы автономия жобасына қарсылық",
+            "Қарағанды — 1989 жылғы кеншілердің еңбек ереуілі",
+            "Целиноград — 1959 жылғы өнеркәсіп жұмысшыларының наразылығы",
+            "Алматы — 1989 жылғы Қарағанды кеншілерінің ереуілі"
+          ],
+          "correctIndex": 1,
+          "explanation": "Кесте 1989 жылғы кеншілер ереуілінің орнын Қарағанды, 1959 жылғы жұмысшылар наразылығының орнын Теміртау деп көрсетеді. Автономия жобасына қарсы шеру Целиноградта өтті.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №72, №78, №81 · репозиторийде сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Кесте 1989 жылғы кеншілер ереуілінің орнын Қарағанды, 1959 жылғы жұмысшылар наразылығының орнын Теміртау деп көрсетеді. Автономия жобасына қарсы шеру Целиноградта өтті. Тексеру негізі — `site/data/history-events.json` ішіндегі ntc-kazakhstan-72, ntc-kazakhstan-78, ntc-kazakhstan-81."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Қоғамдық және еңбек наразылығын ажырату",
+          "learningObjective": "«Қоғамдық және еңбек наразылығын ажырату» бойынша хронологиядағы деректерді анықтау немесе салыстыру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        },
+        {
+          "id": "kazakhstan-history-v11-14",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v11-soviet-society",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1936 және 1978 жылдардағы екі өзгерістің тарихи сипаты қалай ажыратылады?",
+          "answers": [
+            "1936 жыл — одақтас республика мәртебесі · 1978 жыл — Конституция қабылдау",
+            "1936 жыл — екінші Конституция · 1978 жыл — одақтас республика мәртебесі",
+            "1936 жыл — мемлекеттік тіл бекіту · 1978 жыл — республика тәуелсіздігі",
+            "1936 жыл — тәуелсіздік · 1978 жыл — алғашқы Конституция"
+          ],
+          "correctIndex": 0,
+          "explanation": "1936 жылғы жазба республиканың мәртебесіне, 1978 жылғы оқиға сол республиканың негізгі заңына қатысты.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №63, №77 · репозиторийде сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "1936 жылғы жазба республиканың мәртебесіне, 1978 жылғы оқиға сол республиканың негізгі заңына қатысты. Тексеру негізі — `site/data/history-events.json` ішіндегі ntc-kazakhstan-63, ntc-kazakhstan-77."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Мемлекеттік мәртебе мен заңды ажырату",
+          "learningObjective": "«Мемлекеттік мәртебе мен заңды ажырату» бойынша хронологиядағы деректерді анықтау немесе салыстыру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        },
+        {
+          "id": "kazakhstan-history-v11-15",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v11-soviet-society",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1969 және 1961 жылдардағы оқиғаларды деректің түрі бойынша қалай дұрыс ажыратуға болады?",
+          "answers": [
+            "Екі бөлек әдеби басылым",
+            "Екі конституциялық құжат",
+            "Екі замандас адамның ауызша куәлігі",
+            "Есік обасынан табылған заттай айғақ және жарияланған әдеби шығарма"
+          ],
+          "correctIndex": 3,
+          "explanation": "1969 жылғы Алтын адам — археологиялық табылым. 1961 жылғы Сүлейменов туындысы жарияланым ретінде тіркелген.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №76, №73 · репозиторийде сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "1969 жылғы Алтын адам — археологиялық табылым. 1961 жылғы Сүлейменов туындысы жарияланым ретінде тіркелген. Тексеру негізі — `site/data/history-events.json` ішіндегі ntc-kazakhstan-76, ntc-kazakhstan-73."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Археологиялық және әдеби оқиға",
+          "learningObjective": "«Археологиялық және әдеби оқиға» бойынша хронологиядағы деректерді анықтау немесе салыстыру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        },
+        {
+          "id": "kazakhstan-history-v11-16",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v11-soviet-society",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1937–1938 және 1988 жылдардағы жазбаларды салыстырғанда, қай тұжырым дерекке сай?",
+          "answers": [
+            "1988 жылғы оқиға 1937–1938 жылдардағы қуғын-сүргіннің басталуын білдірді",
+            "Екі жазба да орыс тілі мәртебесіне қатысты заңды көрсетеді",
+            "Бірінші кезең жаппай қуғын-сүргінге, екіншісі қуғындалған қаламгерлердің бір тобын ақтауға қатысты",
+            "1937–1938 жылдары бұрын қуғындалған қаламгерлерді жаппай ақтау басталды"
+          ],
+          "correctIndex": 2,
+          "explanation": "1937–1938 — қуғын-сүргін жүрген кезең. 1988 жылғы жазбада қазақ қаламгерлерінің бір тобын ақтау туралы айтылады.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №64, №80 · репозиторийде сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "1937–1938 — қуғын-сүргін жүрген кезең. 1988 жылғы жазбада қазақ қаламгерлерінің бір тобын ақтау туралы айтылады. Тексеру негізі — `site/data/history-events.json` ішіндегі ntc-kazakhstan-64, ntc-kazakhstan-80."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Саяси қуғын-сүргін және кейінгі ақтау",
+          "learningObjective": "«Саяси қуғын-сүргін және кейінгі ақтау» бойынша хронологиядағы деректерді анықтау немесе салыстыру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        },
+        {
+          "id": "kazakhstan-history-v11-17",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v11-soviet-society",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қонаевтың бірінші хатшы болған екі кезеңі 1960–1962 және 1964–1986 деп берілген. Қай оқиға олардың арасындағы үзіліске түседі?",
+          "answers": [
+            "Есік обасынан Алтын адамның табылуы",
+            "Ядролық сынақтарға үш ортада шектеу қойған шарт",
+            "Кеңестік Қазақстанның екінші Конституциясы",
+            "Ғылым академиясының ашылуы"
+          ],
+          "correctIndex": 1,
+          "explanation": "Екі аралыққа кірмейтін аралық жыл — 1963. Қалған оқиғалар 1946, 1969 және 1978 жылдары болды.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №74, №75, №76, №77 · репозиторийде сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Екі аралыққа кірмейтін аралық жыл — 1963. Қалған оқиғалар 1946, 1969 және 1978 жылдары болды. Тексеру негізі — `site/data/history-events.json` ішіндегі ntc-kazakhstan-74, ntc-kazakhstan-75, ntc-kazakhstan-76, ntc-kazakhstan-77."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Басшылық мерзімі мен хронологиялық үзіліс",
+          "learningObjective": "«Басшылық мерзімі мен хронологиялық үзіліс» бойынша хронологиядағы деректерді анықтау немесе салыстыру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        },
+        {
+          "id": "kazakhstan-history-v11-18",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v11-soviet-society",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екінші Конституция 1978 жылы, Целиноградтағы шеру 1979 жылы болған. Бір оқиға екіншісіне тікелей себеп болды деген пайымды тексеруге қай дерек қажет?",
+          "answers": [
+            "Шерушілердің талаптары мен автономия жобасының құжаттары",
+            "Келесі онжылдықта туған жазушылардың тізімі",
+            "Екі жылды қайта көрсететін қысқа күнтізбе",
+            "Аймақтағы жолдардың қазіргі картасы"
+          ],
+          "correctIndex": 0,
+          "explanation": "Хронология тек уақыт ретін береді. Тікелей себепті тексеру үшін шерудің нақты талаптары мен жобаның мазмұнын оқу керек.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №77, №78 · репозиторийде сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf#page=3"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Хронология тек уақыт ретін береді. Тікелей себепті тексеру үшін шерудің нақты талаптары мен жобаның мазмұнын оқу керек. Тексеру негізі — `site/data/history-events.json` ішіндегі ntc-kazakhstan-77, ntc-kazakhstan-78."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Хронологиялық жақындық және себептілік",
+          "learningObjective": "«Хронологиялық жақындық және себептілік» бойынша хронологиядағы деректерді анықтау немесе салыстыру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        },
+        {
+          "id": "kazakhstan-history-v11-19",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v11-soviet-society",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1989 жылғы заң қазақ тіліне мемлекеттік мәртебе берді. Мәртебенің іс жүзінде кеңселерде қалай орындалғанын зерттеу үшін қай деректер жұбы тиімді?",
+          "answers": [
+            "Әдеби сыйлық иелерінің тізімі және тың игеру картасы",
+            "Әкімшілік шекара картасы және жер бедерінің сызбасы",
+            "Заңның шыққан жылы мен сол жылдағы ауа райы есебі",
+            "Заң мәтіні және кейінгі кеңсе құжаттарының тілін көрсететін мұрағат үлгілері"
+          ],
+          "correctIndex": 3,
+          "explanation": "Заң құқықтық норманы береді. Кейінгі іс жүргізу құжаттары сол норманың тәжірибеде қалай қолданылғанын салыстыруға мүмкіндік береді.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №83 · репозиторийде сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf#page=3"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Заң құқықтық норманы береді. Кейінгі іс жүргізу құжаттары сол норманың тәжірибеде қалай қолданылғанын салыстыруға мүмкіндік береді. Тексеру негізі — `site/data/history-events.json` ішіндегі ntc-kazakhstan-83."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Тіл заңының орындалуын тексеру",
+          "learningObjective": "«Тіл заңының орындалуын тексеру» бойынша хронологиядағы деректерді анықтау немесе салыстыру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        },
+        {
+          "id": "kazakhstan-history-v11-20",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v11-soviet-society",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Үш оқиғаға қатысты жазба бар: Қарағанды кеншілерінің ереуілі — 1989 жылғы шілде; «Невада–Семей» бастамасы және тіл заңы — 1989 жыл. Тек осы даталардан қай қорытынды шығады?",
+          "answers": [
+            "Алдымен шілдедегі ереуіл, кейін қозғалыс, соңында тіл заңы болды",
+            "Тіл заңы ереуілге дейін, ал қозғалыс одан кейін басталды",
+            "Үшеуі бір жылы болды, өзара нақты ретті анықтауға мәлімет жеткіліксіз",
+            "Қозғалыс пен тіл заңы дәл шілдеде тіркелді"
+          ],
+          "correctIndex": 2,
+          "explanation": "Тек ереуілге ай берілген. Қалған екі оқиғаның айы не күні болмағандықтан, толық ретті растау мүмкін емес.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №81, №82, №83 · репозиторийде сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf#page=3"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Тек ереуілге ай берілген. Қалған екі оқиғаның айы не күні болмағандықтан, толық ретті растау мүмкін емес. Тексеру негізі — `site/data/history-events.json` ішіндегі ntc-kazakhstan-81, ntc-kazakhstan-82, ntc-kazakhstan-83."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Бір жылдағы оқиғалар ретін қалпына келтіру",
+          "learningObjective": "«Бір жылдағы оқиғалар ретін қалпына келтіру» бойынша хронологиядағы деректерді анықтау немесе салыстыру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        }
+      ]
+    },
+    {
+      "id": "v12-independence-institutions",
+      "title": "Тәуелсіздіктің алғашқы жылдарындағы институттар",
+      "questions": [
+        {
+          "id": "kazakhstan-history-v12-01",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v12-independence-institutions",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "ҰТО хронологиясында 1991 жылы құрылған қандай мемлекеттік қорлар аталады?",
+          "answers": [
+            "Мемлекеттік кітап қоры",
+            "Алтын және алмас қорлары",
+            "Ұлттық кино қоры",
+            "Жас ғалымдар қоры"
+          ],
+          "correctIndex": 1,
+          "explanation": "Кестенің №86 жазбасы 1991 жылы республиканың алтын және алмас қорларын қалыптастыруды көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №86 · сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf#page=3"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "Кестенің №86 жазбасы 1991 жылы республиканың алтын және алмас қорларын қалыптастыруды көрсетеді. Тексеру негізі — ntc-kazakhstan-86."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Мемлекеттік қор",
+          "learningObjective": "Мемлекеттік қор бойынша уақыт, оқиға және деректерді сәйкестендіру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        },
+        {
+          "id": "kazakhstan-history-v12-02",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v12-independence-institutions",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1991 жылғы 1 желтоқсандағы президент сайлауы қалай ұйымдастырылды?",
+          "answers": [
+            "Бүкілхалықтық сайлау өтті",
+            "Мәслихаттар ғана дауыс берді",
+            "Съезд делегаттары ғана дауыс берді",
+            "Облыс басшылары өзара таңдады"
+          ],
+          "correctIndex": 0,
+          "explanation": "№87 жазба бұл оқиғаны Қазақстандағы тұңғыш бүкілхалықтық президент сайлауы деп атайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №87 · сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf#page=3"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "№87 жазба бұл оқиғаны Қазақстандағы тұңғыш бүкілхалықтық президент сайлауы деп атайды. Тексеру негізі — ntc-kazakhstan-87."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Президент сайлауының нысаны",
+          "learningObjective": "Президент сайлауының нысаны бойынша уақыт, оқиға және деректерді сәйкестендіру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        },
+        {
+          "id": "kazakhstan-history-v12-03",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v12-independence-institutions",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Әлем қазақтарының 1992 жылғы бірінші құрылтайы қай қалада өтті?",
+          "answers": [
+            "Ақмолада",
+            "Түркістанда",
+            "Қызылордада",
+            "Алматыда"
+          ],
+          "correctIndex": 3,
+          "explanation": "№89 жазба әлем қазақтарының бірінші құрылтайын Алматы қаласымен байланыстырады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №89 · сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf#page=3"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "№89 жазба әлем қазақтарының бірінші құрылтайын Алматы қаласымен байланыстырады. Тексеру негізі — ntc-kazakhstan-89."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Бірінші құрылтайдың орны",
+          "learningObjective": "Бірінші құрылтайдың орны бойынша уақыт, оқиға және деректерді сәйкестендіру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        },
+        {
+          "id": "kazakhstan-history-v12-04",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v12-independence-institutions",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1992 жылғы хронология жазбасында қай екі мемлекеттік рәміздің бекітілуі көрсетілген?",
+          "answers": [
+            "Ту мен Мемлекеттік әнұран",
+            "Елтаңба мен Мемлекеттік әнұран",
+            "Ту мен Елтаңба",
+            "Теңге мен Елтаңба"
+          ],
+          "correctIndex": 2,
+          "explanation": "№90 жазбада Тәуелсіз Қазақстанның Туы мен Елтаңбасын бекіту аталады. Сұрақ осы жазбадағы рәміздер жұбын сұрайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №90 · сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf#page=3"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "№90 жазбада Тәуелсіз Қазақстанның Туы мен Елтаңбасын бекіту аталады. Сұрақ осы жазбадағы рәміздер жұбын сұрайды. Тексеру негізі — ntc-kazakhstan-90."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Тәуелсіздіктің рәміздері",
+          "learningObjective": "Тәуелсіздіктің рәміздері бойынша уақыт, оқиға және деректерді сәйкестендіру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        },
+        {
+          "id": "kazakhstan-history-v12-05",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v12-independence-institutions",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1997 жыл ҰТО хронологиясында қандай қоғамдық тақырыпқа арналған жыл ретінде аталады?",
+          "answers": [
+            "Мәдени мұраны цифрлық сақтау",
+            "Ұлттық татулық және қуғын-сүргін құрбандарын еске алу",
+            "Мемлекеттік рәміздердің мерейтойы",
+            "Дене шынықтыру мен туризмді қолдау"
+          ],
+          "correctIndex": 1,
+          "explanation": "№93 жазбаның тақырыбы — ұлттық татулық пен қуғын-сүргін құрбандарын еске алу.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №93 · сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf#page=3"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "№93 жазбаның тақырыбы — ұлттық татулық пен қуғын-сүргін құрбандарын еске алу. Тексеру негізі — ntc-kazakhstan-93."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Қоғамдық еске алу",
+          "learningObjective": "Қоғамдық еске алу бойынша уақыт, оқиға және деректерді сәйкестендіру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        },
+        {
+          "id": "kazakhstan-history-v12-06",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v12-independence-institutions",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1997 жылы Қазақстан астанасы қай қаладан қай қалаға көшірілді?",
+          "answers": [
+            "Алматыдан Ақмолаға",
+            "Ақмоладан Алматыға",
+            "Қызылордадан Ақмолаға",
+            "Алматыдан Түркістанға"
+          ],
+          "correctIndex": 0,
+          "explanation": "№94 хронология жазбасы астананың Алматыдан Ақмолаға көшірілгенін көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №94 · сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf#page=3"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "№94 хронология жазбасы астананың Алматыдан Ақмолаға көшірілгенін көрсетеді. Тексеру негізі — ntc-kazakhstan-94."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Астананың ауысу бағыты",
+          "learningObjective": "Астананың ауысу бағыты бойынша уақыт, оқиға және деректерді сәйкестендіру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        },
+        {
+          "id": "kazakhstan-history-v12-07",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v12-independence-institutions",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Алтын және алмас қорларын қалыптастыру мен теңгені айналымға енгізудің айырмасы неде?",
+          "answers": [
+            "Алғашқысы ұлттық валютаны айналымға шығаруға, екіншісі мемлекеттік қор құруға қатысты.",
+            "Алғашқысы халықаралық ұйымға кіру, екіншісі сол ұйымнан шығу туралы.",
+            "Екі жазба да бір валюта айырбастау бағамының бекітілуін сипаттайды.",
+            "Алғашқысы мемлекеттік қор құруға, екіншісі ұлттық валютаны айналымға шығаруға қатысты."
+          ],
+          "correctIndex": 3,
+          "explanation": "№86 мемлекеттік қор құруды, №92 теңгенің айналымға енуін көрсетеді. Екеуінің де қаржыға қатысы бар, бірақ қызметі бөлек.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №86, №92 · сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf#page=3"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "№86 мемлекеттік қор құруды, №92 теңгенің айналымға енуін көрсетеді. Екеуінің де қаржыға қатысы бар, бірақ қызметі бөлек. Тексеру негізі — ntc-kazakhstan-86, ntc-kazakhstan-92."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Қор мен төлем құралы",
+          "learningObjective": "Қор мен төлем құралы бойынша уақыт, оқиға және деректерді сәйкестендіру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        },
+        {
+          "id": "kazakhstan-history-v12-08",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v12-independence-institutions",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1997 жылға қойылған екі жазбаны оқиға сипатына қарай қалай ажыратуға болады?",
+          "answers": [
+            "Бірі жаңа валютаны, екіншісі сол валютаның бағамын өзгертуді көрсетеді.",
+            "Бірі астана мәртебесінің берілуін, екіншісі халықаралық ұйым мүшелігін көрсетеді.",
+            "Бірі қоғамдық еске алу жылын, екіншісі елдің әкімшілік орталығын көшіруді көрсетеді.",
+            "Екеуі де ұлттық мерекенің күнін белгілеуді көрсетеді."
+          ],
+          "correctIndex": 2,
+          "explanation": "№93 татулық пен құрбандарды еске алуға арналған жыл туралы, №94 астананы көшіру туралы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №93, №94 · сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf#page=3"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "№93 татулық пен құрбандарды еске алуға арналған жыл туралы, №94 астананы көшіру туралы. Тексеру негізі — ntc-kazakhstan-93, ntc-kazakhstan-94."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Бір жылдағы әртүрлі шешімдер",
+          "learningObjective": "Бір жылдағы әртүрлі шешімдер бойынша уақыт, оқиға және деректерді сәйкестендіру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        },
+        {
+          "id": "kazakhstan-history-v12-09",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v12-independence-institutions",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бірінші және екінші әлем қазақтары құрылтайларының арасындағы уақыт қанша және олар қай қалаларда өтті?",
+          "answers": [
+            "5 жыл. Алғашқысы Алматыда, екіншісі Ақмолада өтті.",
+            "10 жыл. Алғашқысы Алматыда, екіншісі Түркістанда өтті.",
+            "10 жыл. Алғашқысы Түркістанда, екіншісі Алматыда өтті.",
+            "7 жыл. Екеуі де Түркістанда өтті."
+          ],
+          "correctIndex": 1,
+          "explanation": "№89 бірінші құрылтайды 1992 жылғы Алматыға, №96 екіншісін 2002 жылғы Түркістанға жатқызады. Аралығы — 10 жыл.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №89, №96 · сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf#page=3"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "№89 бірінші құрылтайды 1992 жылғы Алматыға, №96 екіншісін 2002 жылғы Түркістанға жатқызады. Аралығы — 10 жыл. Тексеру негізі — ntc-kazakhstan-89, ntc-kazakhstan-96."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Екі әлемдік құрылтай",
+          "learningObjective": "Екі әлемдік құрылтай бойынша уақыт, оқиға және деректерді сәйкестендіру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        },
+        {
+          "id": "kazakhstan-history-v12-10",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v12-independence-institutions",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Кестеде БҰҰ-ға кіру 1992 жылғы 2 наурыз деп, бірінші құрылтай мен Ту және Елтаңбаны бекіту 1992 жыл деп берілген. Тек осы жазбалармен нені айтуға болады?",
+          "answers": [
+            "Үш оқиғаның жылы ортақ. Қалған екі оқиғаны 2 наурызға қатысты реттеу үшін нақтырақ дата керек.",
+            "Үш оқиға да 2 наурыз күні болған.",
+            "Алдымен міндетті түрде құрылтай, одан соң БҰҰ-ға кіру, кейін рәміздерді бекіту болған.",
+            "БҰҰ-ға кіру күнмен көрсетілгендіктен, ол сол жылғы басқа екі оқиғадан кеш болған."
+          ],
+          "correctIndex": 0,
+          "explanation": "№91 бір оқиғаның күнін береді, №89 мен №90 тек жылын көрсетеді. Жылдық жазба наурызға дейінгі не кейінгі мерзімді өздігінен ажыратпайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №89, №90, №91 · сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf#page=3"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "№91 бір оқиғаның күнін береді, №89 мен №90 тек жылын көрсетеді. Жылдық жазба наурызға дейінгі не кейінгі мерзімді өздігінен ажыратпайды. Тексеру негізі — ntc-kazakhstan-89, ntc-kazakhstan-90, ntc-kazakhstan-91."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Жылдық және күндік дәлдік",
+          "learningObjective": "Жылдық және күндік дәлдік бойынша уақыт, оқиға және деректерді сәйкестендіру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        },
+        {
+          "id": "kazakhstan-history-v12-11",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v12-independence-institutions",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ұлттық татулық жылы астананы көшіруге тікелей түрткі болды деген болжамды тексеруге қай дерек қажет?",
+          "answers": [
+            "Татулық жылында өткен еске алу шараларының күнтізбесі",
+            "Көшкенге дейінгі және кейінгі астаналардың карталары",
+            "Астананың көшкенін хабарлаған газеттің қысқа аңдатпасы",
+            "Астананы көшіру жөніндегі шешім құжаттары мен талқылауда келтірілген уәждер"
+          ],
+          "correctIndex": 3,
+          "explanation": "№93 пен №94 оқиғалардың бір жылға түскенін көрсетеді. Себептік байланысты тексеру үшін шешім қабылдағандардың уәждері керек.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №93, №94 · сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf#page=3"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "№93 пен №94 оқиғалардың бір жылға түскенін көрсетеді. Себептік байланысты тексеру үшін шешім қабылдағандардың уәждері керек. Тексеру негізі — ntc-kazakhstan-93, ntc-kazakhstan-94."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Хронология мен себеп",
+          "learningObjective": "Хронология мен себеп бойынша уақыт, оқиға және деректерді сәйкестендіру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        }
+      ]
+    },
+    {
+      "id": "v12-public-international",
+      "title": "Тәуелсіз Қазақстанның қоғамдық және халықаралық оқиғалары",
+      "questions": [
+        {
+          "id": "kazakhstan-history-v12-12",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v12-public-international",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Астанаға 1999 жылы «Бейбітшілік қаласы» атағын берген ұйым қайсы?",
+          "answers": [
+            "ЕҚЫҰ",
+            "Дүниежүзілік банк",
+            "ЮНЕСКО",
+            "Халықаралық Олимпиада комитеті"
+          ],
+          "correctIndex": 2,
+          "explanation": "№95 жазба атақ берген ұйым ретінде ЮНЕСКО-ны көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №95 · сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf#page=3"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "№95 жазба атақ берген ұйым ретінде ЮНЕСКО-ны көрсетеді. Тексеру негізі — ntc-kazakhstan-95."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Халықаралық атақ берген ұйым",
+          "learningObjective": "Халықаралық атақ берген ұйым бойынша уақыт, оқиға және деректерді сәйкестендіру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        },
+        {
+          "id": "kazakhstan-history-v12-13",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v12-public-international",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстанда 2011 жылы өткен құрлықтық спорт жарысы қалай аталады?",
+          "answers": [
+            "Жазғы Азия ойындары",
+            "Жетінші қысқы Азия ойындары",
+            "Қысқы Олимпиада ойындары",
+            "Жастардың жазғы Олимпиада ойындары"
+          ],
+          "correctIndex": 1,
+          "explanation": "№98 жазба 2011 жылы Қазақстанда жетінші қысқы Азия ойындары өткенін көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №98 · сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf#page=3"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "№98 жазба 2011 жылы Қазақстанда жетінші қысқы Азия ойындары өткенін көрсетеді. Тексеру негізі — ntc-kazakhstan-98."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Қысқы Азия ойындары",
+          "learningObjective": "Қысқы Азия ойындары бойынша уақыт, оқиға және деректерді сәйкестендіру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        },
+        {
+          "id": "kazakhstan-history-v12-14",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v12-public-international",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2017 жылы Астанада өткен халықаралық көрме қайсы?",
+          "answers": [
+            "EXPO",
+            "Еуропалық білім жәрмеңкесі",
+            "Дүниежүзілік кітап форумы",
+            "Халықаралық кино фестивалі"
+          ],
+          "correctIndex": 0,
+          "explanation": "№99 хронологиясында 2017 жылғы Астана оқиғасы халықаралық EXPO көрмесі деп көрсетілген.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №99 · сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf#page=3"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "№99 хронологиясында 2017 жылғы Астана оқиғасы халықаралық EXPO көрмесі деп көрсетілген. Тексеру негізі — ntc-kazakhstan-99."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Халықаралық көрме",
+          "learningObjective": "Халықаралық көрме бойынша уақыт, оқиға және деректерді сәйкестендіру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        },
+        {
+          "id": "kazakhstan-history-v12-15",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v12-public-international",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2019 жылы Қасым-Жомарт Тоқаев алғаш қай мемлекеттік қызметке сайланды?",
+          "answers": [
+            "Парламент Мәжілісі төрағасы қызметіне",
+            "Астана әкімі қызметіне",
+            "Конституциялық Кеңес төрағасы қызметіне",
+            "Қазақстан Президенті қызметіне"
+          ],
+          "correctIndex": 3,
+          "explanation": "№100 жазба 2019 жылы Қасым-Жомарт Тоқаевтың Президент болып алғаш сайланғанын көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №100 · сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf#page=3"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "№100 жазба 2019 жылы Қасым-Жомарт Тоқаевтың Президент болып алғаш сайланғанын көрсетеді. Тексеру негізі — ntc-kazakhstan-100."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "2019 жылғы сайлау",
+          "learningObjective": "2019 жылғы сайлау бойынша уақыт, оқиға және деректерді сәйкестендіру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        },
+        {
+          "id": "kazakhstan-history-v12-16",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v12-public-international",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Астанаға берілген халықаралық атақ пен астананы Ақмолаға көшіру қалай реттеледі?",
+          "answers": [
+            "Алдымен 1999 жылы атақ берілді, 1997 жылы қала көшірілді.",
+            "Екі шешім де 1997 жылы қабылданды.",
+            "Алдымен 1997 жылы көшіру болды, 1999 жылы халықаралық атақ берілді.",
+            "Қаланың көшуі мен атақ берілуі кестеде 1999 жылға қойылған."
+          ],
+          "correctIndex": 2,
+          "explanation": "№94 астананың көшуін 1997 жылға, №95 ЮНЕСКО атағын 1999 жылға жатқызады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №95, №94 · сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf#page=3"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "№94 астананың көшуін 1997 жылға, №95 ЮНЕСКО атағын 1999 жылға жатқызады. Тексеру негізі — ntc-kazakhstan-95, ntc-kazakhstan-94."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Көшіру мен танылу",
+          "learningObjective": "Көшіру мен танылу бойынша уақыт, оқиға және деректерді сәйкестендіру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        },
+        {
+          "id": "kazakhstan-history-v12-17",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v12-public-international",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2010, 2011 және 2017 жылдардағы Қазақстанның халықаралық оқиғалары қай ретпен берілген?",
+          "answers": [
+            "Қысқы Азия ойындары, ЕҚЫҰ-ға төрағалық, EXPO көрмесі",
+            "ЕҚЫҰ-ға төрағалық, қысқы Азия ойындары, EXPO көрмесі",
+            "EXPO көрмесі, қысқы Азия ойындары, ЕҚЫҰ-ға төрағалық",
+            "ЕҚЫҰ-ға төрағалық, EXPO көрмесі, қысқы Азия ойындары"
+          ],
+          "correctIndex": 1,
+          "explanation": "№97–99 жазбалары үш оқиғаны тиісінше 2010, 2011 және 2017 жылдарға қояды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №97, №98, №99 · сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf#page=3"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "№97–99 жазбалары үш оқиғаны тиісінше 2010, 2011 және 2017 жылдарға қояды. Тексеру негізі — ntc-kazakhstan-97, ntc-kazakhstan-98, ntc-kazakhstan-99."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Халықаралық оқиғалардың салалары",
+          "learningObjective": "Халықаралық оқиғалардың салалары бойынша уақыт, оқиға және деректерді сәйкестендіру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        },
+        {
+          "id": "kazakhstan-history-v12-18",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v12-public-international",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1991 және 2019 жылдардағы президенттік сайлау жазбаларында «тұңғыш» және «алғаш» сөздері нені білдіреді?",
+          "answers": [
+            "1991 жылы елдегі алғашқы бүкілхалықтық сайлау өтті. 2019 жылы аталған тұлға Президент болып алғаш сайланды.",
+            "Екі жазба да Қазақстандағы тұңғыш бүкілхалықтық сайлау бір ретте өткенін көрсетеді.",
+            "1991 жылғы оқиға белгілі бір тұлғаның 2019 жылғы алғашқы сайлануымен бір мерзімде өтті.",
+            "2019 жылы тұңғыш бүкілхалықтық сайлау өтті, ал 1991 жылы Қасым-Жомарт Тоқаев алғаш сайланды."
+          ],
+          "correctIndex": 0,
+          "explanation": "№87 сипаттамасы сайлаудың ел тарихындағы нысанына, №100 сипаттамасы нақты тұлғаның Президент болып алғаш сайлануына қатысты.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №87, №100 · сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf#page=3"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "№87 сипаттамасы сайлаудың ел тарихындағы нысанына, №100 сипаттамасы нақты тұлғаның Президент болып алғаш сайлануына қатысты. Тексеру негізі — ntc-kazakhstan-87, ntc-kazakhstan-100."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Сайлау жазбаларының ауқымы",
+          "learningObjective": "Сайлау жазбаларының ауқымы бойынша уақыт, оқиға және деректерді сәйкестендіру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        },
+        {
+          "id": "kazakhstan-history-v12-19",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v12-public-international",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Кесте ЮНЕСКО Астанаға 1999 жылы «Бейбітшілік қаласы» атағын бергенін көрсетеді. Атақтың қандай өлшемдермен берілгенін зерттеу үшін қай дерек тиімді?",
+          "answers": [
+            "1999 жылғы марапаттау рәсімінің фотосуреттері",
+            "Астанаға аталым берілгенін хабарлаған қысқа жаңалық",
+            "Сол жылы өткен қалалық іс-шаралар күнтізбесі",
+            "ЮНЕСКО-ның ресми шешімі мен атақ беру туралы негіздемесі"
+          ],
+          "correctIndex": 3,
+          "explanation": "№95 атақты кім және қашан бергенін көрсетеді. Өлшемдерді анықтау үшін ұйымның шешімі мен негіздемесін қарау қажет.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №95 · сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf#page=3"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "№95 атақты кім және қашан бергенін көрсетеді. Өлшемдерді анықтау үшін ұйымның шешімі мен негіздемесін қарау қажет. Тексеру негізі — ntc-kazakhstan-95."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Деректің түсіндіру шегі",
+          "learningObjective": "Деректің түсіндіру шегі бойынша уақыт, оқиға және деректерді сәйкестендіру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        },
+        {
+          "id": "kazakhstan-history-v12-20",
+          "subjectId": "kazakhstan-history",
+          "topicId": "v12-public-international",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2011 жылғы Азия ойындары мен 2017 жылғы EXPO көрмесінің туризмге әсерін салыстыру үшін хронологияға қандай дерек қосу керек?",
+          "answers": [
+            "Тек екі іс-шараның билеттері мен қатысушы топтарының жиынтық саны",
+            "Оқиғалар өткен жылы тек бір қонақүйде тіркелген келушілер саны",
+            "Оқиғаға дейінгі және кейінгі келушілер саны мен туризм көрсеткіштерінің салыстырмалы қатары",
+            "Екі іс-шараның ұйымдастыру шығындары мен павильон аудандары"
+          ],
+          "correctIndex": 2,
+          "explanation": "№98–99 іс-шаралардың өткенін растайды. Туризмдегі өзгерісті бағалауға оқиға маңындағы салыстырмалы көрсеткіштер қажет.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "ҰТО Қазақстан тарихы хронологиясы · №98, №99 · сақталған көшірме",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/09/100-%D0%94%D0%B0%D1%82%D0%B0_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD-%D1%82%D0%B0%D1%80%D0%B8%D1%85%D1%8B_2027.pdf#page=3"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "№98–99 іс-шаралардың өткенін растайды. Туризмдегі өзгерісті бағалауға оқиға маңындағы салыстырмалы көрсеткіштер қажет. Тексеру негізі — ntc-kazakhstan-98, ntc-kazakhstan-99."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Оқиға мен экономикалық әсер",
+          "learningObjective": "Оқиға мен экономикалық әсер бойынша уақыт, оқиға және деректерді сәйкестендіру.",
+          "officialSection": "XX ғасырдың екінші жартысы – XXI ғасырдың басындағы Қазақстан"
+        }
+      ]
     }
   ]
 }

@@ -7978,6 +7978,770 @@
           "reviewStatus": "source-verified", "version": 1, "updatedAt": "2026-12-14", "license": "unresolved; авторлық құқық сараптамасы қажет", "maxPoints": 1
         }
       ]
+    },
+    {
+      "id": "v12-numerical",
+      "title": "Сандар және өлшемдер",
+      "questions": [
+        {
+          "id": "math-literacy-v12-01",
+          "subjectId": "math-literacy",
+          "topicId": "v12-numerical",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Кітапхана көрмеге 87 суретті орналастырады. Әр толық жиекте 8 сурет болады. Ең көбі неше толық жиек жасалады?",
+          "answers": [
+            "10",
+            "9",
+            "11",
+            "12"
+          ],
+          "correctIndex": 0,
+          "explanation": "87 = 8 × 10 + 7. Жеті сурет тағы бір толық жиекке жетпейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Толық топтамалар · авторлық есеп, бастапқы дерек есептің өзінде. ҰТО сілтемесі бөлімге арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/07_%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0%D0%BB%D1%8B%D2%9B-%D1%81%D0%B0%D1%83%D0%B0%D1%82%D1%82%D1%8B%D0%BB%D1%8B%D2%9B.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "87 = 8 × 10 + 7. Жеті сурет тағы бір толық жиекке жетпейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Толық топтамалар",
+          "learningObjective": "Толық топтамалар тәсілін есептің деректерімен қолдану.",
+          "officialSection": "Сандық талқылау"
+        },
+        {
+          "id": "math-literacy-v12-02",
+          "subjectId": "math-literacy",
+          "topicId": "v12-numerical",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Құтыда 1 кг 250 г құм бар. Оның 480 грамын алды. Қанша құм қалды?",
+          "answers": [
+            "730 г",
+            "820 г",
+            "770 г",
+            "1 020 г"
+          ],
+          "correctIndex": 2,
+          "explanation": "1 кг 250 г = 1 250 г. Қалған масса 1 250 − 480 = 770 г.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Массаның құрама бірлігі · авторлық есеп, бастапқы дерек есептің өзінде. ҰТО сілтемесі бөлімге арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/07_%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0%D0%BB%D1%8B%D2%9B-%D1%81%D0%B0%D1%83%D0%B0%D1%82%D1%82%D1%8B%D0%BB%D1%8B%D2%9B.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "1 кг 250 г = 1 250 г. Қалған масса 1 250 − 480 = 770 г."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Массаның құрама бірлігі",
+          "learningObjective": "Массаның құрама бірлігі тәсілін есептің деректерімен қолдану.",
+          "officialSection": "Сандық талқылау"
+        },
+        {
+          "id": "math-literacy-v12-03",
+          "subjectId": "math-literacy",
+          "topicId": "v12-numerical",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Таңертең салқындатқыштағы температура −7 °C болды. Күндіз ол 11 °C-қа көтерілді. Күндізгі температура қандай болды?",
+          "answers": [
+            "−4 °C",
+            "4 °C",
+            "−18 °C",
+            "11 °C"
+          ],
+          "correctIndex": 1,
+          "explanation": "Көтерілген өзгерісті бастапқы мәнге қосамыз: −7 + 11 = 4 °C.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Күндік қалдық · авторлық есеп, бастапқы дерек есептің өзінде. ҰТО сілтемесі бөлімге арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/07_%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0%D0%BB%D1%8B%D2%9B-%D1%81%D0%B0%D1%83%D0%B0%D1%82%D1%82%D1%8B%D0%BB%D1%8B%D2%9B.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Көтерілген өзгерісті бастапқы мәнге қосамыз: −7 + 11 = 4 °C."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Күндік қалдық",
+          "learningObjective": "Күндік қалдық тәсілін есептің деректерімен қолдану.",
+          "officialSection": "Сандық талқылау"
+        },
+        {
+          "id": "math-literacy-v12-04",
+          "subjectId": "math-literacy",
+          "topicId": "v12-numerical",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ұстаханаға кемінде 18 қолғап керек. 6 қолғаптық қаптама 960 ₸, 10 қолғаптық қаптама 1 430 ₸ тұрады. Қаптаманы бөлшектеп сатпайды. Ең аз шығынды тап.",
+          "answers": [
+            "2 880 ₸",
+            "2 390 ₸",
+            "3 350 ₸",
+            "2 860 ₸"
+          ],
+          "correctIndex": 3,
+          "explanation": "Екі үлкен қаптама 20 қолғап береді және 2 × 1 430 = 2 860 ₸ тұрады. Үш кіші 2 880 ₸. Бір үлкен мен бір кіші тек 16 қолғап береді, ал бір үлкен мен екі кіші 3 350 ₸ тұрады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ең аз шығынмен қаптама таңдау · авторлық есеп, бастапқы дерек есептің өзінде. ҰТО сілтемесі бөлімге арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/07_%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0%D0%BB%D1%8B%D2%9B-%D1%81%D0%B0%D1%83%D0%B0%D1%82%D1%82%D1%8B%D0%BB%D1%8B%D2%9B.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Екі үлкен қаптама 20 қолғап береді және 2 × 1 430 = 2 860 ₸ тұрады. Үш кіші 2 880 ₸. Бір үлкен мен бір кіші тек 16 қолғап береді, ал бір үлкен мен екі кіші 3 350 ₸ тұрады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Ең аз шығынмен қаптама таңдау",
+          "learningObjective": "Ең аз шығынмен қаптама таңдау тәсілін есептің деректерімен қолдану.",
+          "officialSection": "Сандық талқылау"
+        },
+        {
+          "id": "math-literacy-v12-05",
+          "subjectId": "math-literacy",
+          "topicId": "v12-numerical",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Шеберхана 6 бірдей тақтайды алды. Тақтайлардың бастапқы жалпы бағасына 15% жеңілдік берілді. Жеңілдіктен кейін жеткізу үшін 900 ₸ қосылды. Барлық төлем 11 100 ₸ болса, бір тақтайдың бастапқы бағасы қанша?",
+          "answers": [
+            "2 000 ₸",
+            "1 850 ₸",
+            "1 700 ₸",
+            "2 200 ₸"
+          ],
+          "correctIndex": 0,
+          "explanation": "Тақтайларға жеңілдікпен 11 100 − 900 = 10 200 ₸ төленді. Бұл бастапқы бағаның 85%-ы, сондықтан бастапқы жалпы баға 10 200 ÷ 0,85 = 12 000 ₸. Бір тақтай 12 000 ÷ 6 = 2 000 ₸.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Екі сатылы төлемнен бастапқы соманы табу · авторлық есеп, бастапқы дерек есептің өзінде. ҰТО сілтемесі бөлімге арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/07_%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0%D0%BB%D1%8B%D2%9B-%D1%81%D0%B0%D1%83%D0%B0%D1%82%D1%82%D1%8B%D0%BB%D1%8B%D2%9B.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тақтайларға жеңілдікпен 11 100 − 900 = 10 200 ₸ төленді. Бұл бастапқы бағаның 85%-ы, сондықтан бастапқы жалпы баға 10 200 ÷ 0,85 = 12 000 ₸. Бір тақтай 12 000 ÷ 6 = 2 000 ₸."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Екі сатылы төлемнен бастапқы соманы табу",
+          "learningObjective": "Екі сатылы төлемнен бастапқы соманы табу тәсілін есептің деректерімен қолдану.",
+          "officialSection": "Сандық талқылау"
+        }
+      ]
+    },
+    {
+      "id": "v12-data",
+      "title": "Деректерді салыстыру",
+      "questions": [
+        {
+          "id": "math-literacy-v12-06",
+          "subjectId": "math-literacy",
+          "topicId": "v12-data",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Үйірмеге 18 оқушы жазылды. Құрастыруды 7 оқушы, сурет салуды 6 оқушы, қалғаны ән айтуды таңдады. Ән айтуды неше оқушы таңдады?",
+          "answers": [
+            "6",
+            "7",
+            "12",
+            "5"
+          ],
+          "correctIndex": 3,
+          "explanation": "Белгілі екі топта 7 + 6 = 13 оқушы. Қалғаны 18 − 13 = 5.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қарапайым жиілік · авторлық есеп, бастапқы дерек есептің өзінде. ҰТО сілтемесі бөлімге арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/07_%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0%D0%BB%D1%8B%D2%9B-%D1%81%D0%B0%D1%83%D0%B0%D1%82%D1%82%D1%8B%D0%BB%D1%8B%D2%9B.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Белгілі екі топта 7 + 6 = 13 оқушы. Қалғаны 18 − 13 = 5."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Қарапайым жиілік",
+          "learningObjective": "Қарапайым жиілік тәсілін есептің деректерімен қолдану.",
+          "officialSection": "Анықсыздық"
+        },
+        {
+          "id": "math-literacy-v12-07",
+          "subjectId": "math-literacy",
+          "topicId": "v12-data",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "25 бірдей сынақта құрылғы 4 рет қате белгі берді. Қате белгінің тәжірибелік салыстырмалы жиілігі қандай?",
+          "answers": [
+            "16%",
+            "4%",
+            "21%",
+            "25%"
+          ],
+          "correctIndex": 0,
+          "explanation": "Жиілік — қате санының барлық сынақ санына қатынасы. 4/25 = 0,16 = 16%.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Тәжірибелік жиілік · авторлық есеп, бастапқы дерек есептің өзінде. ҰТО сілтемесі бөлімге арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/07_%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0%D0%BB%D1%8B%D2%9B-%D1%81%D0%B0%D1%83%D0%B0%D1%82%D1%82%D1%8B%D0%BB%D1%8B%D2%9B.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жиілік — қате санының барлық сынақ санына қатынасы. 4/25 = 0,16 = 16%."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Тәжірибелік жиілік",
+          "learningObjective": "Тәжірибелік жиілік тәсілін есептің деректерімен қолдану.",
+          "officialSection": "Анықсыздық"
+        },
+        {
+          "id": "math-literacy-v12-08",
+          "subjectId": "math-literacy",
+          "topicId": "v12-data",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Шағын жылыжайда төрт күнде 12 °C, 17 °C, 15 °C және 21 °C тіркелді. Температуралар ауқымы неше градус?",
+          "answers": [
+            "4 °C",
+            "6 °C",
+            "9 °C",
+            "33 °C"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ең жоғары және ең төмен температуралардың айырмасы 21 − 12 = 9 °C.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Ауқымды өлшеу · авторлық есеп, бастапқы дерек есептің өзінде. ҰТО сілтемесі бөлімге арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/07_%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0%D0%BB%D1%8B%D2%9B-%D1%81%D0%B0%D1%83%D0%B0%D1%82%D1%82%D1%8B%D0%BB%D1%8B%D2%9B.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ең жоғары және ең төмен температуралардың айырмасы 21 − 12 = 9 °C."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Ауқымды өлшеу",
+          "learningObjective": "Ауқымды өлшеу тәсілін есептің деректерімен қолдану.",
+          "officialSection": "Анықсыздық"
+        },
+        {
+          "id": "math-literacy-v12-09",
+          "subjectId": "math-literacy",
+          "topicId": "v12-data",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі көлік бірінші күні сәйкесінше 30 кг және 50 кг жүк жеткізді. Екінші күні үш көліктің біреуі 35 кг, екіншісі 40 кг, үшіншісі 70 кг жеткізді. Екі күндегі бір көлікке шаққандағы орташа жүк неше килограмм?",
+          "answers": [
+            "40 кг",
+            "45 кг",
+            "47,5 кг",
+            "50 кг"
+          ],
+          "correctIndex": 1,
+          "explanation": "Жалпы жүк 30 + 50 + 35 + 40 + 70 = 225 кг. Бес көлікке шаққанда 225 ÷ 5 = 45 кг.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Топтардың мөлшері әртүрлі болғандағы орташа · авторлық есеп, бастапқы дерек есептің өзінде. ҰТО сілтемесі бөлімге арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/07_%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0%D0%BB%D1%8B%D2%9B-%D1%81%D0%B0%D1%83%D0%B0%D1%82%D1%82%D1%8B%D0%BB%D1%8B%D2%9B.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жалпы жүк 30 + 50 + 35 + 40 + 70 = 225 кг. Бес көлікке шаққанда 225 ÷ 5 = 45 кг."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Топтардың мөлшері әртүрлі болғандағы орташа",
+          "learningObjective": "Топтардың мөлшері әртүрлі болғандағы орташа тәсілін есептің деректерімен қолдану.",
+          "officialSection": "Анықсыздық"
+        },
+        {
+          "id": "math-literacy-v12-10",
+          "subjectId": "math-literacy",
+          "topicId": "v12-data",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Таңғы ауысымда 24 қатысушының 18-і тапсырманы уақытында бітірді. Кешкі ауысымда 16 қатысушының 8-і уақытында бітірді. Уақытында бітірмегендердің арасынан бір адам тең ықтималдықпен таңдалады. Оның кешкі ауысымнан шығу ықтималдығы қандай?",
+          "answers": [
+            "2/5",
+            "1/2",
+            "4/7",
+            "8/26"
+          ],
+          "correctIndex": 2,
+          "explanation": "Уақытында бітірмегендер таңертең 24 − 18 = 6, кешке 16 − 8 = 8. Таңдау осы 14 адамның ішінен, сондықтан ықтималдық 8/14 = 4/7.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Іріктелген топтың ішіндегі үлес · авторлық есеп, бастапқы дерек есептің өзінде. ҰТО сілтемесі бөлімге арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/07_%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0%D0%BB%D1%8B%D2%9B-%D1%81%D0%B0%D1%83%D0%B0%D1%82%D1%82%D1%8B%D0%BB%D1%8B%D2%9B.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Уақытында бітірмегендер таңертең 24 − 18 = 6, кешке 16 − 8 = 8. Таңдау осы 14 адамның ішінен, сондықтан ықтималдық 8/14 = 4/7."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Іріктелген топтың ішіндегі үлес",
+          "learningObjective": "Іріктелген топтың ішіндегі үлес тәсілін есептің деректерімен қолдану.",
+          "officialSection": "Анықсыздық"
+        }
+      ]
+    },
+    {
+      "id": "v12-relations",
+      "title": "Кесте мен тәуелділік",
+      "questions": [
+        {
+          "id": "math-literacy-v12-11",
+          "subjectId": "math-literacy",
+          "topicId": "v12-relations",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Шағын пеште алғашқы партия 09:10-да дайын болды. Келесі партиялар әр 35 минут сайын дайын болады. Үшінші партия қашан дайын болады?",
+          "answers": [
+            "09:45",
+            "10:20",
+            "10:15",
+            "10:55"
+          ],
+          "correctIndex": 1,
+          "explanation": "Үшінші партияға дейін екі аралық өтеді: 2 × 35 = 70 минут. 09:10-ға 1 сағат 10 минут қосамыз.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қадамдық кестені оқу · авторлық есеп, бастапқы дерек есептің өзінде. ҰТО сілтемесі бөлімге арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/07_%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0%D0%BB%D1%8B%D2%9B-%D1%81%D0%B0%D1%83%D0%B0%D1%82%D1%82%D1%8B%D0%BB%D1%8B%D2%9B.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Үшінші партияға дейін екі аралық өтеді: 2 × 35 = 70 минут. 09:10-ға 1 сағат 10 минут қосамыз."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Қадамдық кестені оқу",
+          "learningObjective": "Қадамдық кестені оқу тәсілін есептің деректерімен қолдану.",
+          "officialSection": "Өзгерістер мен тәуелділіктер"
+        },
+        {
+          "id": "math-literacy-v12-12",
+          "subjectId": "math-literacy",
+          "topicId": "v12-relations",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бірдей қарқынмен жұмыс істейтін 4 принтер бір тапсырысты 60 минутта орындайды. Осы тапсырысты 8 принтерге теңдей бөлсе, қанша минут қажет?",
+          "answers": [
+            "15 минут",
+            "60 минут",
+            "120 минут",
+            "30 минут"
+          ],
+          "correctIndex": 3,
+          "explanation": "Тапсырыс көлемі тұрақты, принтер саны екі есе көп. Сондықтан уақыт екі есе аз: 60 ÷ 2 = 30 минут.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Кері тәуелділікті тану · авторлық есеп, бастапқы дерек есептің өзінде. ҰТО сілтемесі бөлімге арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/07_%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0%D0%BB%D1%8B%D2%9B-%D1%81%D0%B0%D1%83%D0%B0%D1%82%D1%82%D1%8B%D0%BB%D1%8B%D2%9B.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тапсырыс көлемі тұрақты, принтер саны екі есе көп. Сондықтан уақыт екі есе аз: 60 ÷ 2 = 30 минут."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Кері тәуелділікті тану",
+          "learningObjective": "Кері тәуелділікті тану тәсілін есептің деректерімен қолдану.",
+          "officialSection": "Өзгерістер мен тәуелділіктер"
+        },
+        {
+          "id": "math-literacy-v12-13",
+          "subjectId": "math-literacy",
+          "topicId": "v12-relations",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қалалық шағын автобус бір айналымды 28 минутта өтеді. Әр айналымнан кейін, келесісін бастамас бұрын, жүргізуші 4 минут демалады. Алғашқы шығудан үшінші айналымның аяқталуына дейін қанша минут өтеді?",
+          "answers": [
+            "92 минут",
+            "84 минут",
+            "88 минут",
+            "96 минут"
+          ],
+          "correctIndex": 0,
+          "explanation": "Үш айналым 84 минут алады. Олардың арасында екі үзіліс бар, сондықтан 84 + 2 × 4 = 92 минут.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Толық айналым мен кідіріс · авторлық есеп, бастапқы дерек есептің өзінде. ҰТО сілтемесі бөлімге арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/07_%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0%D0%BB%D1%8B%D2%9B-%D1%81%D0%B0%D1%83%D0%B0%D1%82%D1%82%D1%8B%D0%BB%D1%8B%D2%9B.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Үш айналым 84 минут алады. Олардың арасында екі үзіліс бар, сондықтан 84 + 2 × 4 = 92 минут."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Толық айналым мен кідіріс",
+          "learningObjective": "Толық айналым мен кідіріс тәсілін есептің деректерімен қолдану.",
+          "officialSection": "Өзгерістер мен тәуелділіктер"
+        },
+        {
+          "id": "math-literacy-v12-14",
+          "subjectId": "math-literacy",
+          "topicId": "v12-relations",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Шағын бассейнде сағат 09:00-де су 50 см, 10:00-де 43 см, 11:00-де 47 см, 12:00-де 38 см болды. Қай бір сағаттық аралықта деңгей ең көп төмендеді?",
+          "answers": [
+            "09:00–10:00",
+            "10:00–11:00",
+            "11:00–12:00",
+            "09:00–12:00"
+          ],
+          "correctIndex": 2,
+          "explanation": "Бірінші аралықта 7 см азайды, екіншіде 4 см өсті, үшіншіде 9 см азайды. Ең үлкен төмендеу соңғы бір сағатта болды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Бағана кестесіндегі өзгерістердің бағыты · авторлық есеп, бастапқы дерек есептің өзінде. ҰТО сілтемесі бөлімге арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/07_%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0%D0%BB%D1%8B%D2%9B-%D1%81%D0%B0%D1%83%D0%B0%D1%82%D1%82%D1%8B%D0%BB%D1%8B%D2%9B.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бірінші аралықта 7 см азайды, екіншіде 4 см өсті, үшіншіде 9 см азайды. Ең үлкен төмендеу соңғы бір сағатта болды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Бағана кестесіндегі өзгерістердің бағыты",
+          "learningObjective": "Бағана кестесіндегі өзгерістердің бағыты тәсілін есептің деректерімен қолдану.",
+          "officialSection": "Өзгерістер мен тәуелділіктер"
+        },
+        {
+          "id": "math-literacy-v12-15",
+          "subjectId": "math-literacy",
+          "topicId": "v12-relations",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Оқу залы қорды бірінші күні 12 жаңа кітаппен толықтырды. Келесі әр күні алдыңғы күннен 3 кітап артық қосты. Жинақталған жаңа кітап саны алғаш рет 100-ден қай күні асады?",
+          "answers": [
+            "5-күні",
+            "7-күні",
+            "8-күні",
+            "6-күні"
+          ],
+          "correctIndex": 3,
+          "explanation": "Алғашқы бес күнде 12 + 15 + 18 + 21 + 24 = 90 кітап қосылады. Алтыншы күнгі 27 кітаппен жалпы саны 117-ге жетеді. Бұл 100-ден алғаш асқан күн.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Шектен алғаш асатын күн · авторлық есеп, бастапқы дерек есептің өзінде. ҰТО сілтемесі бөлімге арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/07_%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0%D0%BB%D1%8B%D2%9B-%D1%81%D0%B0%D1%83%D0%B0%D1%82%D1%82%D1%8B%D0%BB%D1%8B%D2%9B.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Алғашқы бес күнде 12 + 15 + 18 + 21 + 24 = 90 кітап қосылады. Алтыншы күнгі 27 кітаппен жалпы саны 117-ге жетеді. Бұл 100-ден алғаш асқан күн."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Шектен алғаш асатын күн",
+          "learningObjective": "Шектен алғаш асатын күн тәсілін есептің деректерімен қолдану.",
+          "officialSection": "Өзгерістер мен тәуелділіктер"
+        }
+      ]
+    },
+    {
+      "id": "v12-measure",
+      "title": "Фигура және кеңістік",
+      "questions": [
+        {
+          "id": "math-literacy-v12-16",
+          "subjectId": "math-literacy",
+          "topicId": "v12-measure",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Дөңгелек тақтайдың диаметрі 46 см. Шетінен центріне дейінгі қашықтық қанша?",
+          "answers": [
+            "46 см",
+            "23 см",
+            "22 см",
+            "92 см"
+          ],
+          "correctIndex": 1,
+          "explanation": "Шетінен центріне дейінгі қашықтық — радиус, яғни диаметрдің жартысы: 46 ÷ 2 = 23 см.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Диаметр мен радиус · авторлық есеп, бастапқы дерек есептің өзінде. ҰТО сілтемесі бөлімге арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/07_%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0%D0%BB%D1%8B%D2%9B-%D1%81%D0%B0%D1%83%D0%B0%D1%82%D1%82%D1%8B%D0%BB%D1%8B%D2%9B.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Шетінен центріне дейінгі қашықтық — радиус, яғни диаметрдің жартысы: 46 ÷ 2 = 23 см."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Диаметр мен радиус",
+          "learningObjective": "Диаметр мен радиус тәсілін есептің деректерімен қолдану.",
+          "officialSection": "Кеңістік пен форма"
+        },
+        {
+          "id": "math-literacy-v12-17",
+          "subjectId": "math-literacy",
+          "topicId": "v12-measure",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Робот (−2; 4) нүктесінен тор бойынша оңға 5 ұяшық, төмен қарай 2 ұяшық жүрді. Соңғы координатасын тап.",
+          "answers": [
+            "(3; 2)",
+            "(−7; 2)",
+            "(3; 6)",
+            "(2; 3)"
+          ],
+          "correctIndex": 0,
+          "explanation": "Оңға жүргенде x өседі: −2 + 5 = 3. Төмен түскенде y азаяды: 4 − 2 = 2.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Тордағы орын ауыстыру · авторлық есеп, бастапқы дерек есептің өзінде. ҰТО сілтемесі бөлімге арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/07_%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0%D0%BB%D1%8B%D2%9B-%D1%81%D0%B0%D1%83%D0%B0%D1%82%D1%82%D1%8B%D0%BB%D1%8B%D2%9B.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Оңға жүргенде x өседі: −2 + 5 = 3. Төмен түскенде y азаяды: 4 − 2 = 2."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Тордағы орын ауыстыру",
+          "learningObjective": "Тордағы орын ауыстыру тәсілін есептің деректерімен қолдану.",
+          "officialSection": "Кеңістік пен форма"
+        },
+        {
+          "id": "math-literacy-v12-18",
+          "subjectId": "math-literacy",
+          "topicId": "v12-measure",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тік төртбұрыш жапсырманың әр қабырғасы түпнұсқадан 1,5 есе ұзын етіп басылды. Түпнұсқа ауданы 24 см² болса, жаңа аудан қанша?",
+          "answers": [
+            "36 см²",
+            "48 см²",
+            "60 см²",
+            "54 см²"
+          ],
+          "correctIndex": 3,
+          "explanation": "Аудан масштаб коэффициентінің квадратына көбейеді: 24 × 1,5 × 1,5 = 54 см².",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Масштаб және аудан · авторлық есеп, бастапқы дерек есептің өзінде. ҰТО сілтемесі бөлімге арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/07_%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0%D0%BB%D1%8B%D2%9B-%D1%81%D0%B0%D1%83%D0%B0%D1%82%D1%82%D1%8B%D0%BB%D1%8B%D2%9B.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Аудан масштаб коэффициентінің квадратына көбейеді: 24 × 1,5 × 1,5 = 54 см²."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Масштаб және аудан",
+          "learningObjective": "Масштаб және аудан тәсілін есептің деректерімен қолдану.",
+          "officialSection": "Кеңістік пен форма"
+        },
+        {
+          "id": "math-literacy-v12-19",
+          "subjectId": "math-literacy",
+          "topicId": "v12-measure",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Куб жазбасында төрт шаршы солдан оңға A, B, C, D ретімен бір қатарда тұр. E шаршысы B-ның үстіне, F шаршысы B-ның астына тіркелген. Жазбаны бүктегенде A бетіне қай бет қарама-қарсы болады?",
+          "answers": [
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "correctIndex": 1,
+          "explanation": "Бір қатардағы A, B, C, D кубтың бүйірлерін айнала орналасады. A мен C арасына B орналасқан, сондықтан A мен C — қарама-қарсы беттер.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Кубтың қарама-қарсы беті · авторлық есеп, бастапқы дерек есептің өзінде. ҰТО сілтемесі бөлімге арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/07_%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0%D0%BB%D1%8B%D2%9B-%D1%81%D0%B0%D1%83%D0%B0%D1%82%D1%82%D1%8B%D0%BB%D1%8B%D2%9B.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бір қатардағы A, B, C, D кубтың бүйірлерін айнала орналасады. A мен C арасына B орналасқан, сондықтан A мен C — қарама-қарсы беттер."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Кубтың қарама-қарсы беті",
+          "learningObjective": "Кубтың қарама-қарсы беті тәсілін есептің деректерімен қолдану.",
+          "officialSection": "Кеңістік пен форма"
+        },
+        {
+          "id": "math-literacy-v12-20",
+          "subjectId": "math-literacy",
+          "topicId": "v12-measure",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Табаны 30 см × 20 см ыдыста су 12 см биіктікте тұр. Суды толықтай табаны 24 см × 15 см екінші ыдысқа құйды. Екінші ыдыстың ең жоғарғы қауіпсіз деңгейі 18 см. Қауіпсіз деңгейден аспау үшін екінші ыдыстан қанша су алу керек? (1 л = 1 000 см³.)",
+          "answers": [
+            "0,36 л",
+            "1,20 л",
+            "0,72 л",
+            "1,80 л"
+          ],
+          "correctIndex": 2,
+          "explanation": "Бастапқы көлем 30 × 20 × 12 = 7 200 см³. Екінші ыдыста қауіпсіз көлем 24 × 15 × 18 = 6 480 см³. Артық мөлшер 720 см³ = 0,72 л.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Көлемді сақтау және салыстыру · авторлық есеп, бастапқы дерек есептің өзінде. ҰТО сілтемесі бөлімге арналған.",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/07_%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0%D0%BB%D1%8B%D2%9B-%D1%81%D0%B0%D1%83%D0%B0%D1%82%D1%82%D1%8B%D0%BB%D1%8B%D2%9B.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бастапқы көлем 30 × 20 × 12 = 7 200 см³. Екінші ыдыста қауіпсіз көлем 24 × 15 × 18 = 6 480 см³. Артық мөлшер 720 см³ = 0,72 л."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Көлемді сақтау және салыстыру",
+          "learningObjective": "Көлемді сақтау және салыстыру тәсілін есептің деректерімен қолдану.",
+          "officialSection": "Кеңістік пен форма"
+        }
+      ]
     }
   ]
 }

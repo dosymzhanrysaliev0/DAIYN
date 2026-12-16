@@ -14,6 +14,7 @@ let sections;
 let baseline;
 let questions = [];
 let reports = [];
+const sessionReportNotes = new Map();
 let editingId = "";
 const similarityCache = new Map();
 let removed = null;
@@ -170,7 +171,38 @@ function download(value, name) {
 function showReports() {
   $("reports").replaceChildren(...reports.map((report) => {
     const item = document.createElement("li");
-    item.textContent = `${report.id} · ${report.version}-нұсқа · ${report.kind}`;
+    const question = questions.find(({ id }) => id === report.id);
+    const label = document.createElement("p");
+    const versionStatus = !question ? " · Сұрақ қорда жоқ"
+      : question.version !== report.version ? ` · Қордағы нұсқа ${question.version}` : "";
+    label.textContent = `${report.id} · ${report.version}-нұсқа · ${report.kind}${versionStatus}`;
+    item.append(label);
+    const description = sessionReportNotes.get(reportKey(report));
+    if (description) {
+      const note = document.createElement("p");
+      note.textContent = description;
+      item.append(note);
+    }
+    if (question) {
+      const edit = document.createElement("button");
+      edit.type = "button";
+      edit.textContent = "Сұрақты ашу";
+      edit.addEventListener("click", () => {
+        openQuestion(question.id);
+        $("question-json").focus();
+      });
+      item.append(edit);
+    }
+    const resolve = document.createElement("button");
+    resolve.type = "button";
+    resolve.setAttribute("aria-pressed", String(report.handled === true));
+    resolve.textContent = report.handled ? "Қаралды" : "Қаралды деп белгілеу";
+    resolve.addEventListener("click", () => {
+      report.handled = !report.handled;
+      resolve.setAttribute("aria-pressed", String(report.handled));
+      resolve.textContent = report.handled ? "Қаралды" : "Қаралды деп белгілеу";
+    });
+    item.append(resolve);
     return item;
   }));
 }
@@ -209,6 +241,7 @@ $("editor").addEventListener("submit", (event) => {
     $("status-filter").value = "";
     listQuestions(record.id);
     showEditor(record);
+    showReports();
     setStatus(`${record.id} жұмыс көшірмесіне сақталды.`);
   } catch (error) { setStatus(error.message); }
 });
@@ -219,7 +252,7 @@ $("delete-question").addEventListener("click", () => {
   removed = record;
   questions = questions.filter((item) => item.id !== record.id);
   similarityCache.clear();
-  listQuestions(""); showEditor(null);
+  listQuestions(""); showEditor(null); showReports();
   setStatus(`${record.id} жұмыс көшірмесінен жойылды.`);
 });
 $("undo").addEventListener("click", () => {
@@ -233,6 +266,7 @@ $("undo").addEventListener("click", () => {
   $("status-filter").value = "";
   listQuestions(removed.id); showEditor(removed);
   removed = null; $("undo").hidden = true;
+  showReports();
   setStatus("Сұрақ қалпына келтірілді.");
 });
 $("export-question").addEventListener("click", () => {
@@ -241,26 +275,50 @@ $("export-question").addEventListener("click", () => {
 });
 
 function reportKey(report) { return JSON.stringify([report.id, report.version, report.kind]); }
-function matchReport({ id, version, kind }) {
+function matchReport({ id, version, kind, handled }) {
   return typeof id === "string" && /^[a-z0-9-]{1,120}$/.test(id)
-    && Number.isSafeInteger(version) && version > 0 && REPORT_TYPES.has(kind);
+    && Number.isSafeInteger(version) && version > 0 && REPORT_TYPES.has(kind)
+    && (handled === undefined || typeof handled === "boolean");
 }
-$("report-form").addEventListener("submit", (event) => {
-  event.preventDefault();
-  const message = $("report-text").value;
+function addReport(message) {
+  if (message.length > 1600) throw new Error("Хабар 1600 таңбадан аспауы керек.");
+  const header = message.split(/^Түсіндірме:/m, 1)[0];
   const report = {
-    id: message.match(/^ID: ([a-z0-9-]+)\s*$/m)?.[1],
-    version: Number(message.match(/^Нұсқа: (\d+)\s*$/m)?.[1]),
-    kind: message.match(/^Қате түрі: ([^\r\n]+)$/m)?.[1]?.trim(),
+    id: header.match(/^ID: ([a-z0-9-]+)\s*$/m)?.[1],
+    version: Number(header.match(/^Нұсқа: (\d+)\s*$/m)?.[1]),
+    kind: header.match(/^Қате түрі: ([^\r\n]+)$/m)?.[1]?.trim(),
+    handled: false,
   };
   if (!matchReport(report) || !questions.some(({ id }) => id === report.id)) {
-    setStatus("Хабарда қордағы сұрақтың ID-і, нұсқасы және қате түрі болуы керек."); return;
+    throw new Error("Хабарда қордағы сұрақтың ID-і, нұсқасы және қате түрі болуы керек.");
   }
-  if (reports.length >= 500 || reports.some((item) => reportKey(item) === reportKey(report))) {
-    setStatus("Бұл хабар кезекте бар немесе кезек толған."); return;
+  const key = reportKey(report);
+  if (reports.length >= 500 || reports.some((item) => reportKey(item) === key)) {
+    throw new Error("Бұл хабар кезекте бар немесе кезек толған.");
   }
-  reports.push(report); $("report-text").value = ""; showReports();
+  const note = message.match(/^Түсіндірме:[ \t]*([\s\S]*)/m)?.[1]
+    ?.replace(/\r?\nОқушының жеке дерегі қосылмаған\.\s*$/, "");
+  if (note) sessionReportNotes.set(key, note.trim().slice(0, 500));
+  reports.push(report);
+  showReports();
   setStatus("Хабар шолуға қосылды.");
+}
+
+$("report-form").addEventListener("submit", (event) => {
+  event.preventDefault();
+  try {
+    addReport($("report-text").value);
+    $("report-text").value = "";
+  } catch (error) { setStatus(error.message); }
+});
+$("report-file").addEventListener("change", async (event) => {
+  const file = event.target.files[0];
+  if (!file) return;
+  try {
+    if (file.size > 6400) throw new Error("Хабар файлы тым үлкен.");
+    addReport(await file.text());
+  } catch (error) { setStatus(error.message); }
+  finally { event.target.value = ""; }
 });
 
 $("export").addEventListener("click", () => download({ format: FORMAT, version: 1, questions, reports }, `daiyn-admin-${today()}.json`));
@@ -288,7 +346,8 @@ $("import").addEventListener("change", async (event) => {
     }
     if (!confirm("Ашық жұмыс көшірмесін осы резервпен ауыстырасың ба?")) return;
     questions = data.questions;
-    reports = data.reports.map(({ id, version, kind }) => ({ id, version, kind }));
+    reports = data.reports.map(({ id, version, kind, handled }) => ({ id, version, kind, handled: handled === true }));
+    sessionReportNotes.clear();
     removed = null;
     similarityCache.clear();
     listQuestions(""); showEditor(null); showReports();

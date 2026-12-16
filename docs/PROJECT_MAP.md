@@ -5,8 +5,9 @@ Use this map with [CHECKPOINT.md](CHECKPOINT.md), [MASTER_PLAN.md](MASTER_PLAN.m
 | Area | Main files | Dependencies / boundary | Tests and checks |
 | --- | --- | --- | --- |
 | Student app and navigation | `site/index.html`, `site/app.js`, `site/styles.css` | Static browser app; `app.js` uses `site/core.js`, `site/progress-store.js`, and `site/library-content.js` | `test/core.test.js`, `test/browser.mjs`, `npm run lint`, `npm run build` |
+| MEJE brand and shared design system | `site/index.html`, `site/app.js`, `site/styles.css`, `site/design-system.css`, `site/theme.js`, `site/manifest.webmanifest`, `site/meje-icon.svg`, `site/favicon.svg` | Shared static UI tokens and local theme preference; IndexedDB/localStorage keys and exam logic remain unchanged | `test/browser.mjs`, `npm run check:changed`, `npm run check:full` |
 | Local account prototype and personal cabinet | `site/app.js`, `site/progress-store.js`, `site/styles.css`, `site/index.html`, `site/sw.js` | Profile dashboard derives saved attempts, study minutes, tasks and goals from local progress; auth remains a development/private-preview UI prototype with no provider or remote account | `test/browser.mjs` (account, profile, history, schedule, mobile and theme flows), `npm run check:changed` |
-| Question banks and exam rules | `site/data/manifest.json`, `site/data/exam-config.json`, `site/data/questions/*.json`, `site/core.js`, `schemas/question.schema.json` | One JSON bank per subject; `core.js` selects, scores, checks 20-question variants, and builds approved-only full exams | `test/core.test.js`, `scripts/validate.mjs`, `npm run validate`, `npm run check:build` |
+| Question banks and exam rules | `site/data/manifest.json`, `site/data/exam-config.json`, `site/data/questions/*.json`, `site/core.js`, `schemas/question.schema.json` | One JSON bank per subject; `core.js` selects, scores, checks 20-question variants, and builds approved-only public exams or source-verified Private Preview exams | `test/core.test.js`, `scripts/validate.mjs`, `npm run validate`, `npm run check:build` |
 | Local progress and import/export | `site/progress-store.js`, `site/app.js` | IndexedDB on-device, bounded and validated import, localStorage fallback; no server sync | `test/core.test.js`, `test/browser.mjs` |
 | Library and history | `site/library-content.js`, `site/data/history-events.json`, `site/app.js` | Static content and locally executed practice; not completed-test history | `test/core.test.js`, browser tests |
 | Theme and offline behavior | `site/theme.js`, `site/sw.js`, `site/styles.css` | Theme preference is local; service worker caches same-origin static resources | `test/core.test.js`, `test/browser.mjs`, `npm run check:build` |
@@ -18,7 +19,7 @@ Use this map with [CHECKPOINT.md](CHECKPOINT.md), [MASTER_PLAN.md](MASTER_PLAN.m
 ## Entrypoints
 
 - Public build: `npm run build`; release checks: `npm run check:full`.
-- Source/local build: `npm run dev`; closed loopback Private Preview: `npm run preview:all`.
+- Source/local build: `npm run dev`; closed loopback Private Preview: `PORT=4175 npm run preview:private` after `npm run build:private-preview`.
 - Admin: `npm run preview:admin`.
 - Bank status: `npm run status`; refresh the generated coverage document separately with `npm run coverage`.
 

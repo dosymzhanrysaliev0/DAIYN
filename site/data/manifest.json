@@ -11,7 +11,7 @@
       "name": "Математикалық сауаттылық",
       "icon": "%",
       "mandatory": true,
-      "questionCount": 225,
+      "questionCount": 245,
       "approvedQuestionCount": 0,
       "file": "./questions/math-literacy.json",
       "topics": [
@@ -174,6 +174,26 @@
           "id": "v11-space-and-shape",
           "title": "Кеңістік пен форма",
           "questionCount": 5
+        },
+        {
+          "id": "v12-numerical",
+          "title": "Сандар және өлшемдер",
+          "questionCount": 5
+        },
+        {
+          "id": "v12-data",
+          "title": "Деректерді салыстыру",
+          "questionCount": 5
+        },
+        {
+          "id": "v12-relations",
+          "title": "Кесте мен тәуелділік",
+          "questionCount": 5
+        },
+        {
+          "id": "v12-measure",
+          "title": "Фигура және кеңістік",
+          "questionCount": 5
         }
       ],
       "approvedBreakdown": {
@@ -195,7 +215,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 225,
+      "availableQuestionCount": 245,
       "sourceVerifiedQuestionCount": 221
     },
     {
@@ -203,7 +223,7 @@
       "name": "Оқу сауаттылығы",
       "icon": "¶",
       "mandatory": true,
-      "questionCount": 224,
+      "questionCount": 244,
       "approvedQuestionCount": 0,
       "file": "./questions/reading-literacy.json",
       "topics": [
@@ -481,6 +501,26 @@
           "id": "text-v11-neighborhood-observation",
           "title": "Аудандық ашық дерек байқауы",
           "questionCount": 5
+        },
+        {
+          "id": "reading-literacy-v12-night-sky",
+          "title": "Екі бақылау кеші",
+          "questionCount": 5
+        },
+        {
+          "id": "reading-literacy-v12-shared-mill",
+          "title": "Ауладағы диірмен тас",
+          "questionCount": 5
+        },
+        {
+          "id": "reading-literacy-v12-course-envelopes",
+          "title": "Таңдау парағы",
+          "questionCount": 5
+        },
+        {
+          "id": "reading-literacy-v12-winter-shrubs",
+          "title": "Қар басқан бұталар",
+          "questionCount": 5
         }
       ],
       "approvedBreakdown": {
@@ -502,14 +542,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 224
+      "availableQuestionCount": 244
     },
     {
       "id": "kazakhstan-history",
       "name": "Қазақстан тарихы",
       "icon": "⌁",
       "mandatory": true,
-      "questionCount": 205,
+      "questionCount": 245,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakhstan-history.json",
       "topics": [
@@ -637,6 +677,26 @@
           "id": "v10-collectivization-records",
           "title": "Ұжымдастыру және ашаршылық жөніндегі құжаттар",
           "questionCount": 10
+        },
+        {
+          "id": "v11-republic-status",
+          "title": "Қазақ КСР мәртебесі",
+          "questionCount": 1
+        },
+        {
+          "id": "v11-soviet-society",
+          "title": "Кеңестік Қазақстанның ғылымы, мәдениеті және қоғамы",
+          "questionCount": 19
+        },
+        {
+          "id": "v12-independence-institutions",
+          "title": "Тәуелсіздіктің алғашқы жылдарындағы институттар",
+          "questionCount": 11
+        },
+        {
+          "id": "v12-public-international",
+          "title": "Тәуелсіз Қазақстанның қоғамдық және халықаралық оқиғалары",
+          "questionCount": 9
         }
       ],
       "approvedBreakdown": {
@@ -658,14 +718,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 205
+      "availableQuestionCount": 245
     },
     {
       "id": "mathematics",
       "name": "Математика",
       "icon": "∑",
       "mandatory": false,
-      "questionCount": 239,
+      "questionCount": 259,
       "approvedQuestionCount": 0,
       "file": "./questions/mathematics.json",
       "topics": [
@@ -828,6 +888,26 @@
           "id": "v11-oblique-triangles",
           "title": "Сүйір және доғал бұрышты үшбұрыштар",
           "questionCount": 20
+        },
+        {
+          "id": "v12-function-composition",
+          "title": "Функция ережесі және композиция",
+          "questionCount": 6
+        },
+        {
+          "id": "v12-graph-transformations",
+          "title": "Функция графигін түрлендіру",
+          "questionCount": 5
+        },
+        {
+          "id": "v12-inverse-function",
+          "title": "Кері функция және бірмәнділік",
+          "questionCount": 5
+        },
+        {
+          "id": "v12-exponential-logarithmic",
+          "title": "Көрсеткіш пен логарифм байланысы",
+          "questionCount": 4
         }
       ],
       "approvedBreakdown": {
@@ -849,7 +929,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 239
+      "availableQuestionCount": 259
     },
     {
       "id": "physics",
@@ -992,7 +1072,7 @@
       "name": "Информатика",
       "icon": "01",
       "mandatory": false,
-      "questionCount": 219,
+      "questionCount": 239,
       "approvedQuestionCount": 0,
       "file": "./questions/informatics.json",
       "topics": [
@@ -1080,6 +1160,11 @@
           "id": "full-preview-informatics-formats",
           "title": "Python деректер құрылымдары мен алгоритмдері",
           "questionCount": 15
+        },
+        {
+          "id": "csv-data-processing",
+          "title": "Python тілінде CSV деректерін өңдеу",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -1101,7 +1186,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 219
+      "availableQuestionCount": 239
     },
     {
       "id": "geography",
@@ -1586,7 +1671,7 @@
       "name": "Дүниежүзі тарихы",
       "icon": "⌛",
       "mandatory": false,
-      "questionCount": 219,
+      "questionCount": 239,
       "approvedQuestionCount": 0,
       "file": "./questions/world-history.json",
       "topics": [
@@ -1714,6 +1799,21 @@
           "id": "world-history-full-exam-diplomacy",
           "title": "Соғыстан кейінгі дипломатия және Ұлттар Лигасы",
           "questionCount": 15
+        },
+        {
+          "id": "v11-sahara-trade",
+          "title": "Сахара арқылы сауда",
+          "questionCount": 5
+        },
+        {
+          "id": "v11-songhai-empire",
+          "title": "Сонгай империясы",
+          "questionCount": 13
+        },
+        {
+          "id": "v11-atlantic-connections",
+          "title": "Батыс Африка және Атлант байланыстары",
+          "questionCount": 2
         }
       ],
       "approvedBreakdown": {
@@ -1735,7 +1835,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 219
+      "availableQuestionCount": 239
     },
     {
       "id": "law",
@@ -1908,7 +2008,7 @@
       "name": "Ағылшын тілі",
       "icon": "A",
       "mandatory": false,
-      "questionCount": 214,
+      "questionCount": 234,
       "approvedQuestionCount": 0,
       "file": "./questions/english.json",
       "topics": [
@@ -2081,6 +2181,26 @@
           "id": "english-full-exam-grammar",
           "title": "Grammar in context: multiple choices and matching",
           "questionCount": 10
+        },
+        {
+          "id": "text-v11-rain-gauges",
+          "title": "Rain gauges",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v11-repair-desk",
+          "title": "The repair desk",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v11-route-notice",
+          "title": "A route notice",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v11-warm-hall",
+          "title": "The warm hall",
+          "questionCount": 5
         }
       ],
       "approvedBreakdown": {
@@ -2102,14 +2222,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 214
+      "availableQuestionCount": 234
     },
     {
       "id": "kazakh-language",
       "name": "Қазақ тілі",
       "icon": "Қ",
       "mandatory": false,
-      "questionCount": 214,
+      "questionCount": 234,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakh-language.json",
       "topics": [
@@ -2237,6 +2357,26 @@
           "id": "kazakh-language-full-exam-norms",
           "title": "Қазақ тілінің емлесі, сөз қолданысы және тыныс белгілері",
           "questionCount": 10
+        },
+        {
+          "id": "text-v11-ornament-copy",
+          "title": "Өрнектің көшірмесі",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v11-thread-repair",
+          "title": "Жамаудың орны",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v11-warm-archive",
+          "title": "Қоймадағы сызба",
+          "questionCount": 5
+        },
+        {
+          "id": "text-v11-exhibit-voice",
+          "title": "Диктордың үні",
+          "questionCount": 5
         }
       ],
       "approvedBreakdown": {
@@ -2258,14 +2398,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 214
+      "availableQuestionCount": 234
     },
     {
       "id": "kazakh-literature",
       "name": "Қазақ әдебиеті",
       "icon": "Ә",
       "mandatory": false,
-      "questionCount": 214,
+      "questionCount": 234,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakh-literature.json",
       "topics": [
@@ -2403,6 +2543,26 @@
           "id": "kazakh-literature-full-exam-analysis",
           "title": "Абай шығармаларын талдау",
           "questionCount": 10
+        },
+        {
+          "id": "kazakh-literature-v11-departure",
+          "title": "Кешіккен хабарландыру",
+          "questionCount": 5
+        },
+        {
+          "id": "kazakh-literature-v11-rehearsal",
+          "title": "Бор сызығы",
+          "questionCount": 5
+        },
+        {
+          "id": "kazakh-literature-v11-wind",
+          "title": "Желге қалған орын",
+          "questionCount": 5
+        },
+        {
+          "id": "kazakh-literature-v11-watch",
+          "title": "Он минут",
+          "questionCount": 5
         }
       ],
       "approvedBreakdown": {
@@ -2424,14 +2584,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 214
+      "availableQuestionCount": 234
     },
     {
       "id": "russian-language",
       "name": "Орыс тілі",
       "icon": "Я",
       "mandatory": false,
-      "questionCount": 214,
+      "questionCount": 234,
       "approvedQuestionCount": 0,
       "file": "./questions/russian-language.json",
       "topics": [
@@ -2559,6 +2719,26 @@
           "id": "russian-language-full-exam-norms",
           "title": "Орфография и пунктуация в контексте",
           "questionCount": 10
+        },
+        {
+          "id": "russian-language-v11-editor",
+          "title": "Два адресата",
+          "questionCount": 5
+        },
+        {
+          "id": "russian-language-v11-seedlings",
+          "title": "Влажность почвы",
+          "questionCount": 5
+        },
+        {
+          "id": "russian-language-v11-returns",
+          "title": "Карточка возврата",
+          "questionCount": 5
+        },
+        {
+          "id": "russian-language-v11-ice",
+          "title": "Спор о подписи",
+          "questionCount": 5
         }
       ],
       "approvedBreakdown": {
@@ -2580,14 +2760,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 214
+      "availableQuestionCount": 234
     },
     {
       "id": "russian-literature",
       "name": "Орыс әдебиеті",
       "icon": "Л",
       "mandatory": false,
-      "questionCount": 214,
+      "questionCount": 234,
       "approvedQuestionCount": 0,
       "file": "./questions/russian-literature.json",
       "topics": [
@@ -2755,6 +2935,26 @@
           "id": "russian-literature-full-exam-analysis",
           "title": "Герои, композиция и речь",
           "questionCount": 10
+        },
+        {
+          "id": "russian-literature-v11-seal",
+          "title": "Печать на коробке",
+          "questionCount": 5
+        },
+        {
+          "id": "russian-literature-v11-rats",
+          "title": "Общий колокол",
+          "questionCount": 5
+        },
+        {
+          "id": "russian-literature-v11-pupils",
+          "title": "След в дверном проёме",
+          "questionCount": 5
+        },
+        {
+          "id": "russian-literature-v11-lamp",
+          "title": "До поднятия занавеса",
+          "questionCount": 5
         }
       ],
       "approvedBreakdown": {
@@ -2776,7 +2976,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 214
+      "availableQuestionCount": 234
     }
   ],
   "combos": [

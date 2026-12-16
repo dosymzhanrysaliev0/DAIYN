@@ -8904,6 +8904,770 @@
           "officialSection": "Планиметрия"
         }
       ]
+    },
+    {
+      "id": "v12-function-composition",
+      "title": "Функция ережесі және композиция",
+      "questions": [
+        {
+          "id": "mathematics-v12-01",
+          "subjectId": "mathematics",
+          "topicId": "v12-function-composition",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Функцияның анықталу облысы {−2, 0, 3}. Мәндері f(−2) = 4, f(0) = 4, f(3) = −1. Функцияның мәндер жиынын тап.",
+          "answers": [
+            "{−2, 0, 3}",
+            "{−1, 4}",
+            "{−2, −1, 4}",
+            "{0, 4}"
+          ],
+          "correctIndex": 1,
+          "explanation": "Мәндер жиынына тек нәтижелер кіреді. 4 екі рет алынса да, жиынға бір рет жазылады, сондықтан {−1, 4}.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 1 · 1.1 Review of Functions",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53477/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Мәндер жиынына тек нәтижелер кіреді. 4 екі рет алынса да, жиынға бір рет жазылады, сондықтан {−1, 4}. Амал OpenStax бөлімінің сақталған мәтінімен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Кестенің мәндер жиыны",
+          "learningObjective": "Кестенің мәндер жиыны ұғымын берілген функцияға қолдану.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v12-02",
+          "subjectId": "mathematics",
+          "topicId": "v12-function-composition",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай нүктелер жұбы бір ғана y = f(x) функциясының графигінде бірге жата алмайды?",
+          "answers": [
+            "(2; 1) және (5; 1)",
+            "(−1; 0) және (0; −1)",
+            "(3; 1) және (3; 4)",
+            "(1; 3) және (3; 1)"
+          ],
+          "correctIndex": 2,
+          "explanation": "Бір x аргументіне бір ғана y мәні сәйкес келеді. Бірінші жұпта x = 3 үшін екі түрлі мән берілген.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 1 · 1.1 Review of Functions",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53477/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бір x аргументіне бір ғана y мәні сәйкес келеді. Бірінші жұпта x = 3 үшін екі түрлі мән берілген. Амал OpenStax бөлімінің сақталған мәтінімен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Функцияның бірмәнділігі",
+          "learningObjective": "Функцияның бірмәнділігі ұғымын берілген функцияға қолдану.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v12-03",
+          "subjectId": "mathematics",
+          "topicId": "v12-function-composition",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Функцияның ережесі 2 саны тұсында ауысады. Сол жақта, x < 2 болса, x + 2 алынады. x ≥ 2 болса, x² − 1 алынады. Шекарадағы шығыс мәні қанша?",
+          "answers": [
+            "3",
+            "4",
+            "1",
+            "2"
+          ],
+          "correctIndex": 0,
+          "explanation": "2 шекарасы екінші шартқа кіреді. Квадраттық ережемен 2² − 1 = 3 шығады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 1 · 1.1 Review of Functions",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53477/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "2 шекарасы екінші шартқа кіреді. Квадраттық ережемен 2² − 1 = 3 шығады. Амал OpenStax бөлімінің сақталған мәтінімен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Бөлікті формуладағы шекара",
+          "learningObjective": "Бөлікті формуладағы шекара ұғымын берілген функцияға қолдану.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v12-04",
+          "subjectId": "mathematics",
+          "topicId": "v12-function-composition",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "А ережесі 2-ні 6-ға, ал 6-ны 10-ға сәйкестендіреді. B ережесі 2-ні 6-ға, ал 6-ны 18-ге сәйкестендіреді. 2 санына әуелі А, содан соң B қолданылса, соңғы нәтиже қандай?",
+          "answers": [
+            "10",
+            "6",
+            "24",
+            "18"
+          ],
+          "correctIndex": 3,
+          "explanation": "А ережесі бастапқы 2 санын 6-ға ауыстырады. B осы жаңа 6 санына қолданылады және 18 береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 1 · 1.1 Review of Functions",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53477/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "А ережесі бастапқы 2 санын 6-ға ауыстырады. B осы жаңа 6 санына қолданылады және 18 береді. Амал OpenStax бөлімінің сақталған мәтінімен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Кестемен берілген композиция",
+          "learningObjective": "Кестемен берілген композиция ұғымын берілген функцияға қолдану.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v12-05",
+          "subjectId": "mathematics",
+          "topicId": "v12-function-composition",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі ереже тізбектей орындалады. Бірінші ереже кіріске p қосады. Екінші ереже жаңа санды квадраттап, 1-ді азайтады. Кіріс 5, шығыс 8 болса, p қандай мәндер қабылдайды?",
+          "answers": [
+            "тек −2",
+            "−8 немесе −2",
+            "−5 немесе 3",
+            "−4 немесе −6"
+          ],
+          "correctIndex": 1,
+          "explanation": "Композиция (5 + p)² − 1 = 8. Сондықтан 5 + p = 3 немесе 5 + p = −3. Екі мүмкіндік те жарайды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 1 · 1.1 Review of Functions",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53477/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Композиция (5 + p)² − 1 = 8. Сондықтан 5 + p = 3 немесе 5 + p = −3. Екі мүмкіндік те жарайды. Амал OpenStax бөлімінің сақталған мәтінімен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Композициядан белгісіз параметрді табу",
+          "learningObjective": "Композициядан белгісіз параметрді табу ұғымын берілген функцияға қолдану.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v12-06",
+          "subjectId": "mathematics",
+          "topicId": "v12-function-composition",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Құрама өрнектің бөлімінде √((x + 1)(4 − x)) тұр. Жарамды x мәндерінде бөлімдегі түбір нақты және нөлден өзгеше болуы керек. Осы шартты қанағаттандыратын аралықты таңда.",
+          "answers": [
+            "(−1; 4)",
+            "[−1; 4]",
+            "(−∞; −1) ∪ (4; +∞)",
+            "(−∞; 4)"
+          ],
+          "correctIndex": 0,
+          "explanation": "Түбірдің ішіндегі көбейтінді қатаң оң болуы керек. Ол −1 мен 4 арасында оң, ал шекараларында нөлге тең.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 1 · 1.1 Review of Functions",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53477/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Түбірдің ішіндегі көбейтінді қатаң оң болуы керек. Ол −1 мен 4 арасында оң, ал шекараларында нөлге тең. Амал OpenStax бөлімінің сақталған мәтінімен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Композициядағы оң аргумент",
+          "learningObjective": "Композициядағы оң аргумент ұғымын берілген функцияға қолдану.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        }
+      ]
+    },
+    {
+      "id": "v12-graph-transformations",
+      "title": "Функция графигін түрлендіру",
+      "questions": [
+        {
+          "id": "mathematics-v12-07",
+          "subjectId": "mathematics",
+          "topicId": "v12-graph-transformations",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бастапқы функция бір аргументте 6 мәнін алды. Сол аргументте жаңа функцияның мәні 0 болды. Егер барлық аргументте жаңа мән бастапқы мәннен дәл осынша өзгерсе, график қалай жылжыған?",
+          "answers": [
+            "6 бірлік солға жылжиды",
+            "6 бірлік жоғары жылжиды",
+            "6 бірлік төмен жылжиды",
+            "6 бірлік оңға жылжиды"
+          ],
+          "correctIndex": 2,
+          "explanation": "Бір аргументте 0 − 6 = −6. Әр мәннен 6 азайса, бүкіл график тік бағытта 6 бірлік төмен жылжиды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 1 · 1.2 Basic Classes of Functions",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53478/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бір аргументте 0 − 6 = −6. Әр мәннен 6 азайса, бүкіл график тік бағытта 6 бірлік төмен жылжиды. Амал OpenStax бөлімінің сақталған мәтінімен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Тік ығысу және шығыс айырмасы",
+          "learningObjective": "Тік ығысу және шығыс айырмасы ұғымын берілген функцияға қолдану.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v12-08",
+          "subjectId": "mathematics",
+          "topicId": "v12-graph-transformations",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "g(x) = f(−x) графигін алу үшін y = f(x) графигін қай оське қатысты шағылдырады?",
+          "answers": [
+            "Ox осіне",
+            "Екі оське бірдей",
+            "y = x түзуіне",
+            "Oy осіне"
+          ],
+          "correctIndex": 3,
+          "explanation": "Аргументтің таңбасы ғана өзгереді. (a; b) нүктесі (−a; b) нүктесіне көшеді, бұл Oy осіне қатысты шағылу.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 1 · 1.2 Basic Classes of Functions",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53478/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Аргументтің таңбасы ғана өзгереді. (a; b) нүктесі (−a; b) нүктесіне көшеді, бұл Oy осіне қатысты шағылу. Амал OpenStax бөлімінің сақталған мәтінімен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Функция графигінің айнасы",
+          "learningObjective": "Функция графигінің айнасы ұғымын берілген функцияға қолдану.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v12-09",
+          "subjectId": "mathematics",
+          "topicId": "v12-graph-transformations",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Функцияның тек екі нөлі бар: −1 және 5. Графикті 2 бірлік оңға жылжытқанда оның жаңа нөлдері қай сандар болады?",
+          "answers": [
+            "1 және 7",
+            "−3 және 3",
+            "−1 және 5",
+            "1 және 5"
+          ],
+          "correctIndex": 0,
+          "explanation": "Оңға жылжығанда әр нүктенің абсциссасына 2 қосылады. Жаңа нөлдер −1 + 2 = 1 және 5 + 2 = 7.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 1 · 1.2 Basic Classes of Functions",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53478/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Оңға жылжығанда әр нүктенің абсциссасына 2 қосылады. Жаңа нөлдер −1 + 2 = 1 және 5 + 2 = 7. Амал OpenStax бөлімінің сақталған мәтінімен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Ығысқан графиктің нөлдері",
+          "learningObjective": "Ығысқан графиктің нөлдері ұғымын берілген функцияға қолдану.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v12-10",
+          "subjectId": "mathematics",
+          "topicId": "v12-graph-transformations",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "f графигінде (−3; 5) нүктесі бар. g(x) = f(x + 2) + 4 графигінде сол нүктеге сәйкес қай нүкте жатады?",
+          "answers": [
+            "(−1; 9)",
+            "(−5; 1)",
+            "(−5; 9)",
+            "(−1; 1)"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ішкі аргумент −3 болуы үшін x + 2 = −3, яғни x = −5. Жаңа мән 5 + 4 = 9.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 1 · 1.2 Basic Classes of Functions",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53478/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ішкі аргумент −3 болуы үшін x + 2 = −3, яғни x = −5. Жаңа мән 5 + 4 = 9. Амал OpenStax бөлімінің сақталған мәтінімен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "График нүктесін жылжыту",
+          "learningObjective": "График нүктесін жылжыту ұғымын берілген функцияға қолдану.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v12-11",
+          "subjectId": "mathematics",
+          "topicId": "v12-graph-transformations",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "f(−4) = 7. h(x) = 5 − 2f(2(x − 3)) графигінде f графигінің (−4; 7) нүктесіне сәйкес нүкте қандай?",
+          "answers": [
+            "(5; −9)",
+            "(1; 9)",
+            "(−1; −19)",
+            "(1; −9)"
+          ],
+          "correctIndex": 3,
+          "explanation": "2(x − 3) = −4 теңдеуінен x = 1. Сонда h(1) = 5 − 2 × 7 = −9, яғни (1; −9).",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 1 · 1.2 Basic Classes of Functions",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53478/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "2(x − 3) = −4 теңдеуінен x = 1. Сонда h(1) = 5 − 2 × 7 = −9, яғни (1; −9). Амал OpenStax бөлімінің сақталған мәтінімен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Көлденең сығу және шағылу",
+          "learningObjective": "Көлденең сығу және шағылу ұғымын берілген функцияға қолдану.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        }
+      ]
+    },
+    {
+      "id": "v12-inverse-function",
+      "title": "Кері функция және бірмәнділік",
+      "questions": [
+        {
+          "id": "mathematics-v12-12",
+          "subjectId": "mathematics",
+          "topicId": "v12-inverse-function",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Кері функциясы бар f үшін f(−2) = 9 екені белгілі. f⁻¹(9) мәнін тап.",
+          "answers": [
+            "2",
+            "−2",
+            "9",
+            "1/9"
+          ],
+          "correctIndex": 1,
+          "explanation": "Кері функция f берген 9 мәнін бастапқы −2 аргументіне қайтарады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 1 · 1.4 Inverse Functions",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53480/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Кері функция f берген 9 мәнін бастапқы −2 аргументіне қайтарады. Амал OpenStax бөлімінің сақталған мәтінімен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Кері функцияның кестелік мәні",
+          "learningObjective": "Кері функцияның кестелік мәні ұғымын берілген функцияға қолдану.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v12-13",
+          "subjectId": "mathematics",
+          "topicId": "v12-inverse-function",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қай ережеде екі әртүрлі кіріс бірдей нәтиже бере алмайды?",
+          "answers": [
+            "f(x) = x²",
+            "f(x) = √(x²)",
+            "f(x) = 5",
+            "f(x) = 7x − 3"
+          ],
+          "correctIndex": 3,
+          "explanation": "7x − 3 қатаң өседі. Кез келген екі түрлі x үшін 7x − 3 мәндері әртүрлі, ал қалған ережелерде мәндер қайталанады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 1 · 1.4 Inverse Functions",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53480/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "7x − 3 қатаң өседі. Кез келген екі түрлі x үшін 7x − 3 мәндері әртүрлі, ал қалған ережелерде мәндер қайталанады. Амал OpenStax бөлімінің сақталған мәтінімен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Әр шығысқа бір ғана аргумент",
+          "learningObjective": "Әр шығысқа бір ғана аргумент ұғымын берілген функцияға қолдану.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v12-14",
+          "subjectId": "mathematics",
+          "topicId": "v12-inverse-function",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "f(x) = (2x − 5)/3 болса, f⁻¹(y) өрнегін тап.",
+          "answers": [
+            "(3y − 5)/2",
+            "(2y + 5)/3",
+            "(3y + 5)/2",
+            "(5 − 3y)/2"
+          ],
+          "correctIndex": 2,
+          "explanation": "y = (2x − 5)/3 теңдеуінен 3y + 5 = 2x. Сондықтан x = (3y + 5)/2.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 1 · 1.4 Inverse Functions",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53480/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "y = (2x − 5)/3 теңдеуінен 3y + 5 = 2x. Сондықтан x = (3y + 5)/2. Амал OpenStax бөлімінің сақталған мәтінімен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Кері функцияның формуласы",
+          "learningObjective": "Кері функцияның формуласы ұғымын берілген функцияға қолдану.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v12-15",
+          "subjectId": "mathematics",
+          "topicId": "v12-inverse-function",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "f(x) = 2√x − 3 функциясы x ≥ 0 үшін берілген. Кері функцияның анықталу облысын тап.",
+          "answers": [
+            "[0; +∞)",
+            "[−3; +∞)",
+            "(−∞; −3]",
+            "(−3; +∞)"
+          ],
+          "correctIndex": 1,
+          "explanation": "√x ≥ 0 және кез келген теріс емес мәнді қабылдайды. f мәндер жиыны [−3; +∞), бұл — кері функцияның анықталу облысы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 1 · 1.4 Inverse Functions",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53480/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "√x ≥ 0 және кез келген теріс емес мәнді қабылдайды. f мәндер жиыны [−3; +∞), бұл — кері функцияның анықталу облысы. Амал OpenStax бөлімінің сақталған мәтінімен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Кері функцияның анықталу облысы",
+          "learningObjective": "Кері функцияның анықталу облысы ұғымын берілген функцияға қолдану.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v12-16",
+          "subjectId": "mathematics",
+          "topicId": "v12-inverse-function",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "f(x) = (x − 3)² + 1 функциясы x ≤ 3 облысында берілген. Кері функцияның формуласы мен облысын таңда.",
+          "answers": [
+            "f⁻¹(y) = 3 − √(y − 1), y ≥ 1",
+            "f⁻¹(y) = 3 + √(y − 1), y ≥ 1",
+            "f⁻¹(y) = 3 − √(1 − y), y ≤ 1",
+            "f⁻¹(y) = √(y − 1) − 3, y > 1"
+          ],
+          "correctIndex": 0,
+          "explanation": "y − 1 = (x − 3)², сондықтан y ≥ 1. x ≤ 3 болғанда x − 3 ≤ 0, демек x − 3 = −√(y − 1).",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 1 · 1.4 Inverse Functions",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53480/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "y − 1 = (x − 3)², сондықтан y ≥ 1. x ≤ 3 болғанда x − 3 ≤ 0, демек x − 3 = −√(y − 1). Амал OpenStax бөлімінің сақталған мәтінімен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Квадраттық тармақты кері айналдыру",
+          "learningObjective": "Квадраттық тармақты кері айналдыру ұғымын берілген функцияға қолдану.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        }
+      ]
+    },
+    {
+      "id": "v12-exponential-logarithmic",
+      "title": "Көрсеткіш пен логарифм байланысы",
+      "questions": [
+        {
+          "id": "mathematics-v12-17",
+          "subjectId": "mathematics",
+          "topicId": "v12-exponential-logarithmic",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Төрт модельдің қайсысында x артқан сайын, кез келген екі нақты x үшін шығыс кемиді?",
+          "answers": [
+            "y = 4ˣ",
+            "y = 2ˣ + 1",
+            "y = (1/4)ˣ",
+            "y = 5ˣ − 1"
+          ],
+          "correctIndex": 2,
+          "explanation": "0 < 1/4 < 1 болғандықтан көрсеткіш өскен сайын нәтиже кемиді. Қалған модельдердің негізі 1-ден үлкен.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 1 · 1.5 Exponential and Logarithmic Functions",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53481/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "0 < 1/4 < 1 болғандықтан көрсеткіш өскен сайын нәтиже кемиді. Қалған модельдердің негізі 1-ден үлкен. Амал OpenStax бөлімінің сақталған мәтінімен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Көрсеткіштік функцияның бағыты",
+          "learningObjective": "Көрсеткіштік функцияның бағыты ұғымын берілген функцияға қолдану.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v12-18",
+          "subjectId": "mathematics",
+          "topicId": "v12-exponential-logarithmic",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "x > 0 кезінде log₂(8x) − log₂x өрнегін ықшамда.",
+          "answers": [
+            "8",
+            "3",
+            "log₂(7x)",
+            "x + 3"
+          ],
+          "correctIndex": 1,
+          "explanation": "Логарифмдердің айырмасы log₂(8x/x) = log₂8. 2³ = 8 болғандықтан нәтиже 3.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 1 · 1.5 Exponential and Logarithmic Functions",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53481/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Логарифмдердің айырмасы log₂(8x/x) = log₂8. 2³ = 8 болғандықтан нәтиже 3. Амал OpenStax бөлімінің сақталған мәтінімен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Логарифмдерді біріктіру",
+          "learningObjective": "Логарифмдерді біріктіру ұғымын берілген функцияға қолдану.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v12-19",
+          "subjectId": "mathematics",
+          "topicId": "v12-exponential-logarithmic",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Өрнектің мәні кемінде 8 болуы керек: (1/2)^(2x − 1) ≥ 8. x үшін қай шарт орындалады?",
+          "answers": [
+            "x ≥ −1",
+            "x ≤ 2",
+            "x ≥ 2",
+            "x ≤ −1"
+          ],
+          "correctIndex": 3,
+          "explanation": "8 = (1/2)⁻³. Негіз 1-ден кіші болғандықтан, үлкен мәнге кіші көрсеткіш сәйкес келеді. 2x − 1 ≤ −3, яғни x ≤ −1.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 1 · 1.5 Exponential and Logarithmic Functions",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53481/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "8 = (1/2)⁻³. Негіз 1-ден кіші болғандықтан, үлкен мәнге кіші көрсеткіш сәйкес келеді. 2x − 1 ≤ −3, яғни x ≤ −1. Амал OpenStax бөлімінің сақталған мәтінімен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Кемімелі негіз және теңсіздіктің бағыты",
+          "learningObjective": "Кемімелі негіз және теңсіздіктің бағыты ұғымын берілген функцияға қолдану.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        },
+        {
+          "id": "mathematics-v12-20",
+          "subjectId": "mathematics",
+          "topicId": "v12-exponential-logarithmic",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "log₃(x − 1) мен log₃(x + 1) қосындысы 2-ге тең. Көбейтіндіні алғаннан кейін табылған мәндердің қайсысы екі логарифм үшін де жарамды?",
+          "answers": [
+            "x = √10",
+            "x = ±√10",
+            "x = 3",
+            "x = −√10"
+          ],
+          "correctIndex": 0,
+          "explanation": "Анықталу шарты x > 1. Қосынды log₃((x − 1)(x + 1)) болады, сондықтан x² − 1 = 9. Тек x = √10 шартты қанағаттандырады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax Calculus Volume 1 · 1.5 Exponential and Logarithmic Functions",
+            "url": "https://github.com/openstax/osbooks-calculus-bundle/blob/018da4da252bb9c56759e34396efea91852bcf5a/modules/m53481/index.cnxml"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-16",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Анықталу шарты x > 1. Қосынды log₃((x − 1)(x + 1)) болады, сондықтан x² − 1 = 9. Тек x = √10 шартты қанағаттандырады. Амал OpenStax бөлімінің сақталған мәтінімен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-16",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Логарифмдік шартта бөгде түбірді алып тастау",
+          "learningObjective": "Логарифмдік шартта бөгде түбірді алып тастау ұғымын берілген функцияға қолдану.",
+          "officialSection": "Математикалық модельдеу мен талдау"
+        }
+      ]
     }
   ]
 }

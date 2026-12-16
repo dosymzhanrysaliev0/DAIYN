@@ -295,7 +295,7 @@ export function fullExamSubjectReadiness(subject, bank, plan, options) {
   }
 }
 
-export const MAX_PRACTICE_VARIANT = 15;
+export const MAX_PRACTICE_VARIANT = 25;
 
 export function aggregateTopicPerformance(attempts) {
   const topics = new Map();
@@ -327,7 +327,7 @@ export function aggregateTopicPerformance(attempts) {
 }
 
 export function getWeakTopics(attempts, minimumQuestions = 3, thresholdPercent = 65) {
-  return aggregateTopicPerformance(attempts)
+  return aggregateTopicPerformance(attempts?.filter((attempt) => attempt.mode !== "review"))
     .filter((topic) => topic.questions >= minimumQuestions && topic.percent < thresholdPercent)
     .sort((left, right) => left.percent - right.percent || right.questions - left.questions);
 }
@@ -336,6 +336,83 @@ function addDays(dateKey, days) {
   const date = new Date(`${dateKey}T12:00:00Z`);
   date.setUTCDate(date.getUTCDate() + days);
   return date.toISOString().slice(0, 10);
+}
+
+export function comparableFullExamAttempts(attempts, subjectIds, maxExamPoints = 140) {
+  const scope = new Set(subjectIds);
+  if (scope.size !== 5) return [];
+  return attempts.filter((attempt) => {
+    if ((attempt.mode && attempt.mode !== "full-exam") || attempt.maxPoints !== maxExamPoints || attempt.total !== 120
+      || !Number.isInteger(attempt.points) || attempt.points < 0 || attempt.points > maxExamPoints) return false;
+    const recorded = new Set(attempt.bySubject?.map((subject) => subject.subjectId));
+    return recorded.size === scope.size && [...recorded].every((id) => scope.has(id));
+  }).sort((a, b) => b.date.localeCompare(a.date));
+}
+
+export function buildAdaptivePlan(progress, today, subjectIds, maxExamPoints = 140) {
+  const { examDate, targetScore, weeklyMinutes } = progress.studyProfile;
+  const daysLeft = examDate ? Math.round((Date.parse(examDate) - Date.parse(today)) / 86_400_000) : null;
+  const scope = new Set(subjectIds);
+  const baseline = comparableFullExamAttempts(progress.attempts, subjectIds, maxExamPoints)[0]?.points ?? null;
+  const scoreGap = baseline === null || targetScore === null ? null : Math.max(0, targetScore - baseline);
+  const learningAttempts = progress.attempts.filter((attempt) => attempt.mode !== "review");
+  const weak = getWeakTopics(learningAttempts).filter((topic) => scope.has(topic.subjectId));
+  const topicPerformance = aggregateTopicPerformance(learningAttempts);
+  const sampledCount = (id) => topicPerformance.filter((topic) => topic.subjectId === id).reduce((sum, topic) => sum + topic.questions, 0);
+  const leastPracticed = [...subjectIds].sort((left, right) => sampledCount(left) - sampledCount(right));
+  const horizon = daysLeft === null ? 7 : Math.max(0, Math.min(7, daysLeft));
+  const close = daysLeft !== null && daysLeft <= 14;
+  const block = close || scoreGap >= 20 ? 30 : 20;
+  const days = [];
+  let reviewPlanned = false;
+  let practiceDay = 0;
+  for (let offset = 0; offset < horizon; offset += 1) {
+    const date = addDays(today, offset);
+    const pendingMinutes = progress.tasks.filter((item) => item.date === date && !item.done).reduce((sum, item) => sum + item.minutes, 0);
+    const weekday = (new Date(date).getUTCDay() + 6) % 7;
+    const budget = weeklyMinutes?.[weekday] ?? progress.dailyGoalMinutes;
+    const minutes = Math.max(0, Math.min(block, budget - (progress.minutesByDate[date] || 0) - pendingMinutes));
+    if (!minutes) continue;
+    if (!reviewPlanned && progress.reviewItems.some((item) => item.dueAt <= date)) {
+      days.push({ date, minutes, action: "review" });
+      reviewPlanned = true;
+      continue;
+    }
+    const topic = weak.length ? weak[practiceDay % weak.length] : null;
+    const subjectId = topic?.subjectId || leastPracticed[practiceDay % leastPracticed.length];
+    if (subjectId) days.push({ date, minutes, action: topic ? "practice" : "diagnostic", subjectId, topicId: topic?.topicId, topic: topic?.topic });
+    practiceDay += 1;
+  }
+  return { daysLeft, baseline, scoreGap, days };
+}
+
+export function progressSeries(attempts, minutesByDate, today, range) {
+  const span = range === "month" ? 30 : 7;
+  const step = range === "month" ? 5 : 1;
+  const first = addDays(today, 1 - span);
+  const days = Array.from({ length: span }, (_, offset) => addDays(first, offset));
+  const buckets = days.filter((_, index) => index % step === 0).map((start, index) => ({
+    start, end: days[index * step + step - 1], minutes: 0, attempts: 0, percentSum: 0,
+  }));
+  const byDay = new Map(days.map((date, index) => [date, buckets[Math.floor(index / step)]]));
+  for (const [date, bucket] of byDay) bucket.minutes += minutesByDate[date] || 0;
+  for (const attempt of attempts) {
+    const bucket = byDay.get(attempt.date);
+    if (!bucket || !Number.isFinite(attempt.percent)) continue;
+    bucket.attempts += 1;
+    bucket.percentSum += attempt.percent;
+  }
+  return buckets.map(({ percentSum, ...bucket }) => ({
+    ...bucket, percent: bucket.attempts ? Math.round(percentSum / bucket.attempts) : null,
+  }));
+}
+
+export function attemptComparisonKey(attempt) {
+  const mode = attempt.mode || (attempt.total === 120 && attempt.maxPoints === 140 ? "full-exam"
+    : / · [0-9]+-нұсқа · 20 сұрақ$/.test(attempt.title) ? "subject-practice" : "legacy");
+  const ids = [...new Set((attempt.bySubject || []).map((item) => item.subjectId).filter(Boolean))].sort();
+  const scope = ids.length && ["subject-practice", "full-exam"].includes(mode) ? ids : attempt.title;
+  return JSON.stringify([mode, scope, attempt.total, attempt.maxPoints || attempt.total]);
 }
 
 export function scheduleSpacedReview(item, correct, reviewedAt) {
@@ -368,6 +445,47 @@ const LOCAL_PRACTICE_STATUSES = new Set(["approved", "source-verified"]);
 
 function eligiblePracticeStatuses(includeDevelopmentContent = false) {
   return includeDevelopmentContent ? LOCAL_PRACTICE_STATUSES : APPROVED_PRACTICE_STATUSES;
+}
+
+export function preparePersonalQuestions(subject, bank, { diagnostic = false, topicId = "", difficulty = "", includeDevelopmentContent = false } = {}, random = Math.random) {
+  const statuses = eligiblePracticeStatuses(includeDevelopmentContent);
+  const ids = new Set();
+  const prompts = new Set();
+  const candidates = withSubjectDetails(subject, bank).filter((question) => {
+    const prompt = normalizePrompt(question.prompt);
+    if (!statuses.has(question.reviewStatus) || !question.id || !prompt || ids.has(question.id) || prompts.has(prompt)
+      || (topicId && question.topicId !== topicId) || (difficulty && question.difficulty !== difficulty)) return false;
+    ids.add(question.id);
+    prompts.add(prompt);
+    return true;
+  });
+  if (!candidates.length) throw new RangeError("Бұл тақырып пен деңгейге жарамды сұрақ табылмады.");
+  if (!diagnostic) {
+    return balancedTopicSelection(candidates, Math.min(10, candidates.length), random).map((question) => shuffleAnswers(question, random));
+  }
+  const levels = Object.entries(difficultyQuotas(12)).map(([level, quota]) => {
+    const group = candidates.filter((question) => question.difficulty === level);
+    if (group.length < quota) throw new RangeError("Диагностикаға әр деңгейден жеткілікті сұрақ әзірге жоқ.");
+    return { group: shuffle(group, random), quota };
+  });
+  const topicCounts = new Map();
+  const selected = [];
+  for (const { group, quota } of levels) {
+    for (let index = 0; index < quota; index += 1) {
+      group.sort((a, b) => (topicCounts.get(a.topicId) || 0) - (topicCounts.get(b.topicId) || 0));
+      const question = group.shift();
+      selected.push(question);
+      topicCounts.set(question.topicId, (topicCounts.get(question.topicId) || 0) + 1);
+    }
+  }
+  return shuffle(selected, random).map((question) => shuffleAnswers(question, random));
+}
+
+export function diagnosticLevel(score, questionCount) {
+  if (questionCount - score.unanswered < Math.ceil(questionCount / 2)) return "Деңгейді бағалауға жауап аз";
+  if (score.percent >= 80) return "Осы іріктеменің басым бөлігі меңгерілген";
+  if (score.percent >= 60) return "Білімді бекіту қажет";
+  return "Негізгі тақырыптарды қайталау қажет";
 }
 
 export function getPracticeVariantCounts(bank, { includeDevelopmentContent = false } = {}) {

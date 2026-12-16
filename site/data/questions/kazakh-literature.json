@@ -8322,6 +8322,810 @@
           }
         }
       ]
+    },
+    {
+      "id": "kazakh-literature-v11-departure",
+      "title": "Кешіккен хабарландыру",
+      "questions": [
+        {
+          "id": "kazakh-literature-v11-departure-01",
+          "subjectId": "kazakh-literature",
+          "topicId": "kazakh-literature-v11-departure",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Станса кезекшісі дауысзорайтқышты қай кезде өшірді?",
+          "context": "Соңғы жолаушы вагонға мінгенде, станса кезекшісі дауысзорайтқышты өшірді. «Пойыз уақытында жөнелді» деген хабар ішке кірмей қалғандай, Айжанның ойында қайталана берді. Оның қолында қалаға оқуға кететін інісіне арнаған конверт бар еді. Күні бойы бір бетін қайта-қайта жазып, ақыры бос парақ салған. Үйге оралғанда конвертті үстелге қойып, телефонды алды. Інісі жауап бергенде, Айжан алғаш рет жазуға батпаған сөзін айтты: «Сен кетсең де, үйдің бір бөлмесі сенікі болып қалады».",
+          "contextId": "kazakh-literature-v11-departure",
+          "answers": [
+            "Соңғы жолаушы вагонға мінгенде",
+            "Жолаушылар перронға жиналғанда",
+            "Айжан үйден шыққанда",
+            "Інісі телефонға жауап бергенде"
+          ],
+          "correctIndex": 0,
+          "explanation": "Алғашқы сөйлемде кезекші дауысзорайтқышты соңғы жолаушы вагонға мінгенде өшіреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "«Кешіккен хабарландыру» авторлық үзіндісі · kazakh-literature-v11-departure. Жауап дереккөзі — сұрақпен бірге берілген үзінді. ҰТО сілтемесі бөлімге қатысты.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Соңғы жолаушы вагонға мінгенде» жауабы авторлық үзіндімен салыстырылды. Алғашқы сөйлемде кезекші дауысзорайтқышты соңғы жолаушы вагонға мінгенде өшіреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Кешіккен хабарландыру",
+          "learningObjective": "Оқиғаның бастапқы мезетін анықтау.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-v11-departure-02",
+          "subjectId": "kazakh-literature",
+          "topicId": "kazakh-literature-v11-departure",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Айжан інісіне арнап конвертке ақырында не салды?",
+          "context": "Соңғы жолаушы вагонға мінгенде, станса кезекшісі дауысзорайтқышты өшірді. «Пойыз уақытында жөнелді» деген хабар ішке кірмей қалғандай, Айжанның ойында қайталана берді. Оның қолында қалаға оқуға кететін інісіне арнаған конверт бар еді. Күні бойы бір бетін қайта-қайта жазып, ақыры бос парақ салған. Үйге оралғанда конвертті үстелге қойып, телефонды алды. Інісі жауап бергенде, Айжан алғаш рет жазуға батпаған сөзін айтты: «Сен кетсең де, үйдің бір бөлмесі сенікі болып қалады».",
+          "contextId": "kazakh-literature-v11-departure",
+          "answers": [
+            "Пойыз билетін",
+            "Бос парақты",
+            "Үйдің кілтін",
+            "Аяқталған хатты"
+          ],
+          "correctIndex": 1,
+          "explanation": "Айжан хатты бірнеше рет жазғанымен, соңында конвертке бос парақ салады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "«Кешіккен хабарландыру» авторлық үзіндісі · kazakh-literature-v11-departure. Жауап дереккөзі — сұрақпен бірге берілген үзінді. ҰТО сілтемесі бөлімге қатысты.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Бос парақты» жауабы авторлық үзіндімен салыстырылды. Айжан хатты бірнеше рет жазғанымен, соңында конвертке бос парақ салады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Кешіккен хабарландыру",
+          "learningObjective": "Сюжеттік заттың нақты белгісін табу.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-v11-departure-03",
+          "subjectId": "kazakh-literature",
+          "topicId": "kazakh-literature-v11-departure",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Оқиғаның соңында Айжан сөзін інісіне қалай жеткізді?",
+          "context": "Соңғы жолаушы вагонға мінгенде, станса кезекшісі дауысзорайтқышты өшірді. «Пойыз уақытында жөнелді» деген хабар ішке кірмей қалғандай, Айжанның ойында қайталана берді. Оның қолында қалаға оқуға кететін інісіне арнаған конверт бар еді. Күні бойы бір бетін қайта-қайта жазып, ақыры бос парақ салған. Үйге оралғанда конвертті үстелге қойып, телефонды алды. Інісі жауап бергенде, Айжан алғаш рет жазуға батпаған сөзін айтты: «Сен кетсең де, үйдің бір бөлмесі сенікі болып қалады».",
+          "contextId": "kazakh-literature-v11-departure",
+          "answers": [
+            "Конвертті поштаға берді",
+            "Кезекшіге жазба қалдырды",
+            "Телефонмен тікелей айтты",
+            "Үйдің есігіне қағаз ілді"
+          ],
+          "correctIndex": 2,
+          "explanation": "Үйге келген Айжан телефон соғып, інісі жауап бергенде ойын ауызша жеткізеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "«Кешіккен хабарландыру» авторлық үзіндісі · kazakh-literature-v11-departure. Жауап дереккөзі — сұрақпен бірге берілген үзінді. ҰТО сілтемесі бөлімге қатысты.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Телефонмен тікелей айтты» жауабы авторлық үзіндімен салыстырылды. Үйге келген Айжан телефон соғып, інісі жауап бергенде ойын ауызша жеткізеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Кешіккен хабарландыру",
+          "learningObjective": "Кейіпкер әрекетін үзіндіден табу.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-v11-departure-04",
+          "subjectId": "kazakh-literature",
+          "topicId": "kazakh-literature-v11-departure",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Айжанның ойында қайта естілген «Пойыз уақытында жөнелді» сөзі қандай қызмет атқарады?",
+          "context": "Соңғы жолаушы вагонға мінгенде, станса кезекшісі дауысзорайтқышты өшірді. «Пойыз уақытында жөнелді» деген хабар ішке кірмей қалғандай, Айжанның ойында қайталана берді. Оның қолында қалаға оқуға кететін інісіне арнаған конверт бар еді. Күні бойы бір бетін қайта-қайта жазып, ақыры бос парақ салған. Үйге оралғанда конвертті үстелге қойып, телефонды алды. Інісі жауап бергенде, Айжан алғаш рет жазуға батпаған сөзін айтты: «Сен кетсең де, үйдің бір бөлмесі сенікі болып қалады».",
+          "contextId": "kazakh-literature-v11-departure",
+          "answers": [
+            "Дауысзорайтқыштың қайта қосылғанын білдіреді",
+            "Інісінің пойызға үлгермей қалғанын аңғартады",
+            "Айжанның кейінгі әңгімесін алдын ала сөзбе-сөз береді",
+            "Ресми хабардың Айжан үшін әлі аяқталмаған оқиғамен байланысын көрсетеді"
+          ],
+          "correctIndex": 3,
+          "explanation": "Дауысзорайтқыш өшкен, бірақ хабар Айжанның ойында жалғасады. Інісіне айта алмай қалған сөзі оның бұл сәттен әлі арылмағанын көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "«Кешіккен хабарландыру» авторлық үзіндісі · kazakh-literature-v11-departure. Жауап дереккөзі — сұрақпен бірге берілген үзінді. ҰТО сілтемесі бөлімге қатысты.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Ресми хабардың Айжан үшін әлі аяқталмаған оқиғамен байланысын көрсетеді» жауабы авторлық үзіндімен салыстырылды. Дауысзорайтқыш өшкен, бірақ хабар Айжанның ойында жалғасады. Інісіне айта алмай қалған сөзі оның бұл сәттен әлі арылмағанын көрсетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Кешіккен хабарландыру",
+          "learningObjective": "Баяндаудағы қайталаудың қызметін түсіндіру.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-v11-departure-05",
+          "subjectId": "kazakh-literature",
+          "topicId": "kazakh-literature-v11-departure",
+          "difficulty": "hard",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Бос парақ пен соңғы репликаны бірге қарастырғанда, Айжанның ішкі кедергісі қалай ашылады?",
+          "context": "Соңғы жолаушы вагонға мінгенде, станса кезекшісі дауысзорайтқышты өшірді. «Пойыз уақытында жөнелді» деген хабар ішке кірмей қалғандай, Айжанның ойында қайталана берді. Оның қолында қалаға оқуға кететін інісіне арнаған конверт бар еді. Күні бойы бір бетін қайта-қайта жазып, ақыры бос парақ салған. Үйге оралғанда конвертті үстелге қойып, телефонды алды. Інісі жауап бергенде, Айжан алғаш рет жазуға батпаған сөзін айтты: «Сен кетсең де, үйдің бір бөлмесі сенікі болып қалады».",
+          "contextId": "kazakh-literature-v11-departure",
+          "answers": [
+            "Хат жазу оған ойын жеткізуге көмектеседі, ал қоңырау бұл ойды өзгертеді",
+            "Ол қоштасу сөзін қағазға түсіре алмайды, кейін оны үйдегі орнын сақтайтынын айтып жеткізеді",
+            "Ол інісіне маңызды құпияны айтқысы келеді, бірақ қоңырауда да жасырады",
+            "Ол інісінің шешімінен бас тартуын күтеді, кейін пойыздың жүру уақытын нақтылайды"
+          ],
+          "correctIndex": 1,
+          "explanation": "Бос парақ жазып жеткізе алмаған сөзді аңғартады. Соңғы репликада Айжан інісінің кетуін қабылдай отырып, оның үйдегі орны сақталатынын айтады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "«Кешіккен хабарландыру» авторлық үзіндісі · kazakh-literature-v11-departure. Жауап дереккөзі — сұрақпен бірге берілген үзінді. ҰТО сілтемесі бөлімге қатысты.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Ол қоштасу сөзін қағазға түсіре алмайды, кейін оны үйдегі орнын сақтайтынын айтып жеткізеді» жауабы авторлық үзіндімен салыстырылды. Бос парақ жазып жеткізе алмаған сөзді аңғартады. Соңғы репликада Айжан інісінің кетуін қабылдай отырып, оның үйдегі орны сақталатынын айтады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Кешіккен хабарландыру",
+          "learningObjective": "Заттық деталь мен финалдағы репликаны байланыстыру.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        }
+      ]
+    },
+    {
+      "id": "kazakh-literature-v11-rehearsal",
+      "title": "Бор сызығы",
+      "questions": [
+        {
+          "id": "kazakh-literature-v11-rehearsal-01",
+          "subjectId": "kazakh-literature",
+          "topicId": "kazakh-literature-v11-rehearsal",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Жанат Рауаннан өлеңді алғаш кімге қарап айтуды сұрады?",
+          "context": "Сахнада бор сызығы сызулы тұр.\nЖанат: Осы жерден өтсең, бәрі сені көреді.\nРауан: Көрсін. Тек күліп жібермесе болды.\nЖанат: Өлеңді маған қарап айт. Алғашқы жолынан кейін көзімді тайдырсам да, жалғастыр.\n[Рауан сызықты аттайды. Зал сілтідей тынады. Жанат жанарын төмен түсіреді.]\nРауан: Бірінші жолды енді қайталамаймын. Қалғанын тыңдаңдар.\n[Ол Жанатқа емес, залдың ең артқы қатарына қарайды.]",
+          "contextId": "kazakh-literature-v11-rehearsal",
+          "answers": [
+            "Залдың артқы қатарына",
+            "Өзіне қарап",
+            "Сахна шетіндегі көрерменге",
+            "Есіктің жанындағы адамға"
+          ],
+          "correctIndex": 1,
+          "explanation": "Жанаттың «Өлеңді маған қарап айт» деген репликасы нақты бағыт береді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "«Бор сызығы» авторлық үзіндісі · kazakh-literature-v11-rehearsal. Жауап дереккөзі — сұрақпен бірге берілген үзінді. ҰТО сілтемесі бөлімге қатысты.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Өзіне қарап» жауабы авторлық үзіндімен салыстырылды. Жанаттың «Өлеңді маған қарап айт» деген репликасы нақты бағыт береді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Бор сызығы",
+          "learningObjective": "Диалогтан нұсқауды табу.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-v11-rehearsal-02",
+          "subjectId": "kazakh-literature",
+          "topicId": "kazakh-literature-v11-rehearsal",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Рауан көрермендердің қандай реакциясынан қауіптенді?",
+          "context": "Сахнада бор сызығы сызулы тұр.\nЖанат: Осы жерден өтсең, бәрі сені көреді.\nРауан: Көрсін. Тек күліп жібермесе болды.\nЖанат: Өлеңді маған қарап айт. Алғашқы жолынан кейін көзімді тайдырсам да, жалғастыр.\n[Рауан сызықты аттайды. Зал сілтідей тынады. Жанат жанарын төмен түсіреді.]\nРауан: Бірінші жолды енді қайталамаймын. Қалғанын тыңдаңдар.\n[Ол Жанатқа емес, залдың ең артқы қатарына қарайды.]",
+          "contextId": "kazakh-literature-v11-rehearsal",
+          "answers": [
+            "Қол соғуынан",
+            "Залдан шығып кетуінен",
+            "Күлуінен",
+            "Үнсіз қалуынан"
+          ],
+          "correctIndex": 2,
+          "explanation": "Рауан «Тек күліп жібермесе болды» деп, өз қорқынышын тікелей айтады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "«Бор сызығы» авторлық үзіндісі · kazakh-literature-v11-rehearsal. Жауап дереккөзі — сұрақпен бірге берілген үзінді. ҰТО сілтемесі бөлімге қатысты.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Күлуінен» жауабы авторлық үзіндімен салыстырылды. Рауан «Тек күліп жібермесе болды» деп, өз қорқынышын тікелей айтады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Бор сызығы",
+          "learningObjective": "Репликадағы эмоциялық уәжді тану.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-v11-rehearsal-03",
+          "subjectId": "kazakh-literature",
+          "topicId": "kazakh-literature-v11-rehearsal",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Жанат жанарын төмен түсіргенде, залда қандай күй орнады?",
+          "context": "Сахнада бор сызығы сызулы тұр.\nЖанат: Осы жерден өтсең, бәрі сені көреді.\nРауан: Көрсін. Тек күліп жібермесе болды.\nЖанат: Өлеңді маған қарап айт. Алғашқы жолынан кейін көзімді тайдырсам да, жалғастыр.\n[Рауан сызықты аттайды. Зал сілтідей тынады. Жанат жанарын төмен түсіреді.]\nРауан: Бірінші жолды енді қайталамаймын. Қалғанын тыңдаңдар.\n[Ол Жанатқа емес, залдың ең артқы қатарына қарайды.]",
+          "contextId": "kazakh-literature-v11-rehearsal",
+          "answers": [
+            "Сөйлескен дауыстар күшейді",
+            "Біреу өлеңді іліп әкетті",
+            "Көрермендер күлді",
+            "Зал сілтідей тынды"
+          ],
+          "correctIndex": 3,
+          "explanation": "Бірінші ремарка сахнадағы қозғалыспен бірге залдың кенет үнсіз қалғанын көрсетеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "«Бор сызығы» авторлық үзіндісі · kazakh-literature-v11-rehearsal. Жауап дереккөзі — сұрақпен бірге берілген үзінді. ҰТО сілтемесі бөлімге қатысты.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Зал сілтідей тынды» жауабы авторлық үзіндімен салыстырылды. Бірінші ремарка сахнадағы қозғалыспен бірге залдың кенет үнсіз қалғанын көрсетеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Бор сызығы",
+          "learningObjective": "Ремаркадағы ахуалды ажырату.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-v11-rehearsal-04",
+          "subjectId": "kazakh-literature",
+          "topicId": "kazakh-literature-v11-rehearsal",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "«[Ол Жанатқа емес, залдың ең артқы қатарына қарайды.]» сөйлемі драмалық үзіндіде қалай берілген?",
+          "context": "Сахнада бор сызығы сызулы тұр.\nЖанат: Осы жерден өтсең, бәрі сені көреді.\nРауан: Көрсін. Тек күліп жібермесе болды.\nЖанат: Өлеңді маған қарап айт. Алғашқы жолынан кейін көзімді тайдырсам да, жалғастыр.\n[Рауан сызықты аттайды. Зал сілтідей тынады. Жанат жанарын төмен түсіреді.]\nРауан: Бірінші жолды енді қайталамаймын. Қалғанын тыңдаңдар.\n[Ол Жанатқа емес, залдың ең артқы қатарына қарайды.]",
+          "contextId": "kazakh-literature-v11-rehearsal",
+          "answers": [
+            "Сахналық әрекетті көрсететін ремарка ретінде",
+            "Рауанның залға айтқан репликасы ретінде",
+            "Жанаттың іштей ойлаған сөзі ретінде",
+            "Өлеңнің соңғы тармағы ретінде"
+          ],
+          "correctIndex": 0,
+          "explanation": "Жақшадағы сөйлем айтылатын сөз емес, орындаушының қайда қарауын көрсететін сахналық нұсқау.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "«Бор сызығы» авторлық үзіндісі · kazakh-literature-v11-rehearsal. Жауап дереккөзі — сұрақпен бірге берілген үзінді. ҰТО сілтемесі бөлімге қатысты.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Сахналық әрекетті көрсететін ремарка ретінде» жауабы авторлық үзіндімен салыстырылды. Жақшадағы сөйлем айтылатын сөз емес, орындаушының қайда қарауын көрсететін сахналық нұсқау."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Бор сызығы",
+          "learningObjective": "Ремарканы диалогтан ажырату.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-v11-rehearsal-05",
+          "subjectId": "kazakh-literature",
+          "topicId": "kazakh-literature-v11-rehearsal",
+          "difficulty": "hard",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Бор сызығын аттау мен соңында залға тура қарау Рауанның өзгерісін қалай ашады?",
+          "context": "Сахнада бор сызығы сызулы тұр.\nЖанат: Осы жерден өтсең, бәрі сені көреді.\nРауан: Көрсін. Тек күліп жібермесе болды.\nЖанат: Өлеңді маған қарап айт. Алғашқы жолынан кейін көзімді тайдырсам да, жалғастыр.\n[Рауан сызықты аттайды. Зал сілтідей тынады. Жанат жанарын төмен түсіреді.]\nРауан: Бірінші жолды енді қайталамаймын. Қалғанын тыңдаңдар.\n[Ол Жанатқа емес, залдың ең артқы қатарына қарайды.]",
+          "contextId": "kazakh-literature-v11-rehearsal",
+          "answers": [
+            "Рауан жатталған өлеңді басқа өлеңмен алмастырады",
+            "Рауан оны сахнаға шығарған адамнан көмек сұрауын жалғастырады",
+            "Рауан көрінуден сескенсе де сахнаға шығып, тірек іздеуден аудиторияға тура сөйлеуге көшеді",
+            "Рауан көрермендердің талабына жауап ретінде сахнадан кетуге дайындалады"
+          ],
+          "correctIndex": 2,
+          "explanation": "Сызықтан аттау оны залдың назарына шығарады. Ал соңында Жанаттан көзін алып, тыңдаушыларға өзі тікелей жүгінеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "«Бор сызығы» авторлық үзіндісі · kazakh-literature-v11-rehearsal. Жауап дереккөзі — сұрақпен бірге берілген үзінді. ҰТО сілтемесі бөлімге қатысты.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Рауан көрінуден сескенсе де сахнаға шығып, тірек іздеуден аудиторияға тура сөйлеуге көшеді» жауабы авторлық үзіндімен салыстырылды. Сызықтан аттау оны залдың назарына шығарады. Ал соңында Жанаттан көзін алып, тыңдаушыларға өзі тікелей жүгінеді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Бор сызығы",
+          "learningObjective": "Қимыл мен кеңістік деталі арқылы кейіпкердің өзгерісін түсіндіру.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        }
+      ]
+    },
+    {
+      "id": "kazakh-literature-v11-wind",
+      "title": "Желге қалған орын",
+      "questions": [
+        {
+          "id": "kazakh-literature-v11-wind-01",
+          "subjectId": "kazakh-literature",
+          "topicId": "kazakh-literature-v11-wind",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Өлеңдегі лирикалық кейіпкер терезеге қатысты қандай әрекет жасады?",
+          "context": "Жел парақты аударды,\nжел соңғы сөзді жұлып әкетті.\nҮстелде сияның орны кепті,\nал ақ шетінде бір жол күтіп тұр.\nМен терезені жаппадым: қайтқан жел\nайта алмаған сөзге дауыс болсын.",
+          "contextId": "kazakh-literature-v11-wind",
+          "answers": [
+            "Терезені жапты",
+            "Пердені тартып қойды",
+            "Терезені ашық қалдырды",
+            "Терезенің алдына парақ қойды"
+          ],
+          "correctIndex": 2,
+          "explanation": "«Мен терезені жаппадым» деген жол кейіпкердің оны ашық қалдырғанын айтады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "«Желге қалған орын» авторлық үзіндісі · kazakh-literature-v11-wind. Жауап дереккөзі — сұрақпен бірге берілген үзінді. ҰТО сілтемесі бөлімге қатысты.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Терезені ашық қалдырды» жауабы авторлық үзіндімен салыстырылды. «Мен терезені жаппадым» деген жол кейіпкердің оны ашық қалдырғанын айтады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Желге қалған орын",
+          "learningObjective": "Лирикалық кейіпкердің әрекетін табу.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-v11-wind-02",
+          "subjectId": "kazakh-literature",
+          "topicId": "kazakh-literature-v11-wind",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Алғашқы екі тармақ қай сөзден басталады?",
+          "context": "Жел парақты аударды,\nжел соңғы сөзді жұлып әкетті.\nҮстелде сияның орны кепті,\nал ақ шетінде бір жол күтіп тұр.\nМен терезені жаппадым: қайтқан жел\nайта алмаған сөзге дауыс болсын.",
+          "contextId": "kazakh-literature-v11-wind",
+          "answers": [
+            "Сөз",
+            "Парақ",
+            "Терезе",
+            "Жел"
+          ],
+          "correctIndex": 3,
+          "explanation": "Алғашқы екі тармақ та «жел» сөзінен басталады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "«Желге қалған орын» авторлық үзіндісі · kazakh-literature-v11-wind. Жауап дереккөзі — сұрақпен бірге берілген үзінді. ҰТО сілтемесі бөлімге қатысты.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Жел» жауабы авторлық үзіндімен салыстырылды. Алғашқы екі тармақ та «жел» сөзінен басталады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Желге қалған орын",
+          "learningObjective": "Тармақ басындағы қайталауды табу.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-v11-wind-03",
+          "subjectId": "kazakh-literature",
+          "topicId": "kazakh-literature-v11-wind",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "«Ақ шетінде бір жол күтіп тұр» тіркесінде қандай бейнелеу тәсілі анық көрінеді?",
+          "context": "Жел парақты аударды,\nжел соңғы сөзді жұлып әкетті.\nҮстелде сияның орны кепті,\nал ақ шетінде бір жол күтіп тұр.\nМен терезені жаппадым: қайтқан жел\nайта алмаған сөзге дауыс болсын.",
+          "contextId": "kazakh-literature-v11-wind",
+          "answers": [
+            "Кейіптеу",
+            "Теңеу",
+            "Әсірелеу",
+            "Литота"
+          ],
+          "correctIndex": 0,
+          "explanation": "Адамға тән күту әрекеті әлі жазылмаған жолға телінген.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "«Желге қалған орын» авторлық үзіндісі · kazakh-literature-v11-wind. Жауап дереккөзі — сұрақпен бірге берілген үзінді. ҰТО сілтемесі бөлімге қатысты.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Кейіптеу» жауабы авторлық үзіндімен салыстырылды. Адамға тән күту әрекеті әлі жазылмаған жолға телінген."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Желге қалған орын",
+          "learningObjective": "Адам әрекетін затқа телу арқылы жасалған кейіптеуді тану.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-v11-wind-04",
+          "subjectId": "kazakh-literature",
+          "topicId": "kazakh-literature-v11-wind",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "«Жел» сөзінің алғашқы екі тармақта қайталануы оқуға қандай әсер береді?",
+          "context": "Жел парақты аударды,\nжел соңғы сөзді жұлып әкетті.\nҮстелде сияның орны кепті,\nал ақ шетінде бір жол күтіп тұр.\nМен терезені жаппадым: қайтқан жел\nайта алмаған сөзге дауыс болсын.",
+          "contextId": "kazakh-literature-v11-wind",
+          "answers": [
+            "Оқиғаның әр тармағында жаңа баяндаушы пайда болғанын білдіреді",
+            "Қимылды үдетіп, екі әрекеттің де желден басталғанына назар аударады",
+            "Тармақтардың соңғы сөздерін ұйқастырады",
+            "Жазылған сөздер бірнеше параққа таралғанын көрсетеді"
+          ],
+          "correctIndex": 1,
+          "explanation": "Қайталанған бастау парақты аудару мен сөзді жұлып әкету қимылдарын бір ырғаққа біріктіреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "«Желге қалған орын» авторлық үзіндісі · kazakh-literature-v11-wind. Жауап дереккөзі — сұрақпен бірге берілген үзінді. ҰТО сілтемесі бөлімге қатысты.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Қимылды үдетіп, екі әрекеттің де желден басталғанына назар аударады» жауабы авторлық үзіндімен салыстырылды. Қайталанған бастау парақты аудару мен сөзді жұлып әкету қимылдарын бір ырғаққа біріктіреді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Желге қалған орын",
+          "learningObjective": "Анафораның ырғақ пен назарға ықпалын түсіндіру.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-v11-wind-05",
+          "subjectId": "kazakh-literature",
+          "topicId": "kazakh-literature-v11-wind",
+          "difficulty": "hard",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Өлеңнің басы мен соңын салыстырғанда, жел бейнесінің қызметі қалай өзгереді?",
+          "context": "Жел парақты аударды,\nжел соңғы сөзді жұлып әкетті.\nҮстелде сияның орны кепті,\nал ақ шетінде бір жол күтіп тұр.\nМен терезені жаппадым: қайтқан жел\nайта алмаған сөзге дауыс болсын.",
+          "contextId": "kazakh-literature-v11-wind",
+          "answers": [
+            "Жел бастапқыда терезені ашады, соңында терезені жабады",
+            "Жел әуелі сырттағы мезгілді көрсетеді, кейін уақытты өлшейді",
+            "Жел басында кейіпкердің дауысын жеткізеді, соңында оны өшіреді",
+            "Жел әуелі сөзді алып кетеді, соңында айтылмаған сөзге дауыс беру мүмкіндігіне айналады"
+          ],
+          "correctIndex": 3,
+          "explanation": "Алғашқы жолдарда жел сөзді жұлып әкетеді. Финалда кейіпкер сол желдің айтылмаған сөзге дауыс беруін тілейді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "«Желге қалған орын» авторлық үзіндісі · kazakh-literature-v11-wind. Жауап дереккөзі — сұрақпен бірге берілген үзінді. ҰТО сілтемесі бөлімге қатысты.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Жел әуелі сөзді алып кетеді, соңында айтылмаған сөзге дауыс беру мүмкіндігіне айналады» жауабы авторлық үзіндімен салыстырылды. Алғашқы жолдарда жел сөзді жұлып әкетеді. Финалда кейіпкер сол желдің айтылмаған сөзге дауыс беруін тілейді."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Желге қалған орын",
+          "learningObjective": "Бейненің қарама-қарсы екі қызметін өлең құрылымы арқылы түсіндіру.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        }
+      ]
+    },
+    {
+      "id": "kazakh-literature-v11-watch",
+      "title": "Он минут",
+      "questions": [
+        {
+          "id": "kazakh-literature-v11-watch-01",
+          "subjectId": "kazakh-literature",
+          "topicId": "kazakh-literature-v11-watch",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Сағаттың тілі қай мезетте тоқтап қалған?",
+          "context": "Кітап дүкенінің иесі сөренің үстіне тоқтаған сағат қойды. Сағаттың тілі үштен он минут асқан жерде тұр. Сол затты көрген сайын ол қақаған бір таңды есіне алатын: жарық өшіп, дүкен ашылмай қалғанда бір бала есік алдында он минут күткен. Дүкенші сыртқа шығып, баланың сұраған кітабын ақысын кейін әкелуге берді. Бүгін сол бала есейіп келіп, «Мен бұл жолы кітап алуға келген жоқпын» деді де, сөреге бір кітап қойды. Иесі оны қолына алғанша, қонақ шығып кетті. Мұқабада дүкеншінің бұрын көрмеген есімі тұрды. Ал ішкі бетте: «Бірінші әңгімемді сіз ашқан есіктің алдында ойладым» деп жазылыпты.",
+          "contextId": "kazakh-literature-v11-watch",
+          "answers": [
+            "Үшке он минут қалғанда",
+            "Үш сағат он минутта",
+            "Сағат төртте",
+            "Он сағат үш минутта"
+          ],
+          "correctIndex": 1,
+          "explanation": "Баяндаушы сағаттың тілі үштен он минут асқан жерде тұрғанын айтады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "«Он минут» авторлық үзіндісі · kazakh-literature-v11-watch. Жауап дереккөзі — сұрақпен бірге берілген үзінді. ҰТО сілтемесі бөлімге қатысты.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Үш сағат он минутта» жауабы авторлық үзіндімен салыстырылды. Баяндаушы сағаттың тілі үштен он минут асқан жерде тұрғанын айтады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Он минут",
+          "learningObjective": "Оқиғаны қоршап тұрған заттық детальды табу.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-v11-watch-02",
+          "subjectId": "kazakh-literature",
+          "topicId": "kazakh-literature-v11-watch",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Ертедегі оқиғада дүкеннің ашылмай қалуына не себеп болды?",
+          "context": "Кітап дүкенінің иесі сөренің үстіне тоқтаған сағат қойды. Сағаттың тілі үштен он минут асқан жерде тұр. Сол затты көрген сайын ол қақаған бір таңды есіне алатын: жарық өшіп, дүкен ашылмай қалғанда бір бала есік алдында он минут күткен. Дүкенші сыртқа шығып, баланың сұраған кітабын ақысын кейін әкелуге берді. Бүгін сол бала есейіп келіп, «Мен бұл жолы кітап алуға келген жоқпын» деді де, сөреге бір кітап қойды. Иесі оны қолына алғанша, қонақ шығып кетті. Мұқабада дүкеншінің бұрын көрмеген есімі тұрды. Ал ішкі бетте: «Бірінші әңгімемді сіз ашқан есіктің алдында ойладым» деп жазылыпты.",
+          "contextId": "kazakh-literature-v11-watch",
+          "answers": [
+            "Дүкен кілті табылмады",
+            "Бала тым ерте келді",
+            "Жарық өшіп қалды",
+            "Дүкенші кітаптарды санап жатты"
+          ],
+          "correctIndex": 2,
+          "explanation": "Шегіністегі сөйлемде жарық өшкендіктен дүкеннің ашылмағаны айтылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "«Он минут» авторлық үзіндісі · kazakh-literature-v11-watch. Жауап дереккөзі — сұрақпен бірге берілген үзінді. ҰТО сілтемесі бөлімге қатысты.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Жарық өшіп қалды» жауабы авторлық үзіндімен салыстырылды. Шегіністегі сөйлемде жарық өшкендіктен дүкеннің ашылмағаны айтылады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Он минут",
+          "learningObjective": "Шегініс ішіндегі себепті анықтау.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-v11-watch-03",
+          "subjectId": "kazakh-literature",
+          "topicId": "kazakh-literature-v11-watch",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Оқиғаның бүгінгі уақытынан өткенге ауысуы қай деталь арқылы басталады?",
+          "context": "Кітап дүкенінің иесі сөренің үстіне тоқтаған сағат қойды. Сағаттың тілі үштен он минут асқан жерде тұр. Сол затты көрген сайын ол қақаған бір таңды есіне алатын: жарық өшіп, дүкен ашылмай қалғанда бір бала есік алдында он минут күткен. Дүкенші сыртқа шығып, баланың сұраған кітабын ақысын кейін әкелуге берді. Бүгін сол бала есейіп келіп, «Мен бұл жолы кітап алуға келген жоқпын» деді де, сөреге бір кітап қойды. Иесі оны қолына алғанша, қонақ шығып кетті. Мұқабада дүкеншінің бұрын көрмеген есімі тұрды. Ал ішкі бетте: «Бірінші әңгімемді сіз ашқан есіктің алдында ойладым» деп жазылыпты.",
+          "contextId": "kazakh-literature-v11-watch",
+          "answers": [
+            "Сөреге қойылған жаңа кітап",
+            "Қонақтың есейген дауысы",
+            "Мұқабадағы бейтаныс есім",
+            "Сөредегі тоқтап қалған сағат"
+          ],
+          "correctIndex": 3,
+          "explanation": "Иесі тоқтаған сағатты көрген сайын қақаған таңды есіне түсіреді. Өткен оқиға осыдан кейін баяндалады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "«Он минут» авторлық үзіндісі · kazakh-literature-v11-watch. Жауап дереккөзі — сұрақпен бірге берілген үзінді. ҰТО сілтемесі бөлімге қатысты.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Сөредегі тоқтап қалған сағат» жауабы авторлық үзіндімен салыстырылды. Иесі тоқтаған сағатты көрген сайын қақаған таңды есіне түсіреді. Өткен оқиға осыдан кейін баяндалады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Он минут",
+          "learningObjective": "Ретроспекцияны қозғайтын детальды тану.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-v11-watch-04",
+          "subjectId": "kazakh-literature",
+          "topicId": "kazakh-literature-v11-watch",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Қонақтың «кітап алуға келген жоқпын» деген сөзіне келесі қай әрекеті сәйкес келеді?",
+          "context": "Кітап дүкенінің иесі сөренің үстіне тоқтаған сағат қойды. Сағаттың тілі үштен он минут асқан жерде тұр. Сол затты көрген сайын ол қақаған бір таңды есіне алатын: жарық өшіп, дүкен ашылмай қалғанда бір бала есік алдында он минут күткен. Дүкенші сыртқа шығып, баланың сұраған кітабын ақысын кейін әкелуге берді. Бүгін сол бала есейіп келіп, «Мен бұл жолы кітап алуға келген жоқпын» деді де, сөреге бір кітап қойды. Иесі оны қолына алғанша, қонақ шығып кетті. Мұқабада дүкеншінің бұрын көрмеген есімі тұрды. Ал ішкі бетте: «Бірінші әңгімемді сіз ашқан есіктің алдында ойладым» деп жазылыпты.",
+          "contextId": "kazakh-literature-v11-watch",
+          "answers": [
+            "Сөреге өзімен әкелген кітапты қойды",
+            "Бұрынғы кітабын дүкеншіден сұрады",
+            "Сағатты алып, есікке қарай беттеді",
+            "Дүкеншіден кітаптың бағасын сұрады"
+          ],
+          "correctIndex": 0,
+          "explanation": "Қонақ кітап сатып алудың орнына сөреде өзі әкелген кітапты қалдырады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "«Он минут» авторлық үзіндісі · kazakh-literature-v11-watch. Жауап дереккөзі — сұрақпен бірге берілген үзінді. ҰТО сілтемесі бөлімге қатысты.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Сөреге өзімен әкелген кітапты қойды» жауабы авторлық үзіндімен салыстырылды. Қонақ кітап сатып алудың орнына сөреде өзі әкелген кітапты қалдырады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Он минут",
+          "learningObjective": "Кейіпкердің сөзі мен әрекетін салыстыру.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        },
+        {
+          "id": "kazakh-literature-v11-watch-05",
+          "subjectId": "kazakh-literature",
+          "topicId": "kazakh-literature-v11-watch",
+          "difficulty": "hard",
+          "questionType": "context-single-choice",
+          "language": "kk",
+          "prompt": "Ішкі беттегі арнау өткендегі есік алдындағы күтудің мағынасын қалай толықтырады?",
+          "context": "Кітап дүкенінің иесі сөренің үстіне тоқтаған сағат қойды. Сағаттың тілі үштен он минут асқан жерде тұр. Сол затты көрген сайын ол қақаған бір таңды есіне алатын: жарық өшіп, дүкен ашылмай қалғанда бір бала есік алдында он минут күткен. Дүкенші сыртқа шығып, баланың сұраған кітабын ақысын кейін әкелуге берді. Бүгін сол бала есейіп келіп, «Мен бұл жолы кітап алуға келген жоқпын» деді де, сөреге бір кітап қойды. Иесі оны қолына алғанша, қонақ шығып кетті. Мұқабада дүкеншінің бұрын көрмеген есімі тұрды. Ал ішкі бетте: «Бірінші әңгімемді сіз ашқан есіктің алдында ойладым» деп жазылыпты.",
+          "contextId": "kazakh-literature-v11-watch",
+          "answers": [
+            "Бұрын дүкеннің ашылмауы баланың кітап оқуға қызығуын тоқтатқанын дәлелдейді",
+            "Күту бүгінде алғашқы әңгімеге бастау болған сәт ретінде көрінеді, ал ашылған есік дүкеншінің ықыласын еске салады",
+            "Дүкенші мен баланың содан бері бірге кітап жазғанын түсіндіреді",
+            "Сағаттың үштен он минут асқанда не себепті бұзылғанын анықтайды"
+          ],
+          "correctIndex": 1,
+          "explanation": "Есіктің алдында бала әңгімесін ойлады, кейін дүкенші оған кітап берді. Ересек қонақтың арнауы осы кездейсоқ кездесудің шығармашылық маңызын ашады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "«Он минут» авторлық үзіндісі · kazakh-literature-v11-watch. Жауап дереккөзі — сұрақпен бірге берілген үзінді. ҰТО сілтемесі бөлімге қатысты.",
+            "url": "https://testcenter.kz/wp-content/uploads/2026/04/30_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B-%D3%99%D0%B4%D0%B5%D0%B1%D0%B8%D0%B5%D1%82%D1%96.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "«Күту бүгінде алғашқы әңгімеге бастау болған сәт ретінде көрінеді, ал ашылған есік дүкеншінің ықыласын еске салады» жауабы авторлық үзіндімен салыстырылды. Есіктің алдында бала әңгімесін ойлады, кейін дүкенші оған кітап берді. Ересек қонақтың арнауы осы кездейсоқ кездесудің шығармашылық маңызын ашады."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Он минут",
+          "learningObjective": "Финалдың өткен эпизодқа жаңа мағына беруін түсіндіру.",
+          "officialSection": "Көркем шығарма үзіндісімен жұмыс"
+        }
+      ]
     }
   ]
 }

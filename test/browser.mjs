@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { checkMobileBrowser } from "./mobile-browser.mjs";
 import { spawn, spawnSync } from "node:child_process";
 import { mkdtemp, readFile, rm } from "node:fs/promises";
 import { createServer } from "node:net";
@@ -48,7 +49,7 @@ function run(command, args, env = process.env) {
   return child;
 }
 const preview = `http://127.0.0.1:${previewPort}`;
-const production = `http://daiyn.test:${productionPort}`;
+const production = `http://127.0.0.1:${productionPort}`;
 async function startServer(folder, port) {
   const server = run(process.execPath, ["scripts/serve.mjs", folder], { ...process.env, PORT: String(port) });
   await waitFor(() => fetch(`http://127.0.0.1:${port}/`).then((r) => r.ok, () => false), folder);
@@ -60,7 +61,7 @@ try {
   await startServer("dist", productionPort);
   run(chromium, [
     "--headless", ...(process.env.CHROMIUM_OUTER_SANDBOX === "1" ? ["--no-sandbox"] : []), "--no-proxy-server", "--remote-debugging-port=0", `--user-data-dir=${profile}`,
-    "--host-resolver-rules=MAP daiyn.test 127.0.0.1", "about:blank",
+    "about:blank",
   ]);
   const info = await waitFor(() => readFile(join(profile, "DevToolsActivePort"), "utf8").catch(() => null), "Chromium DevTools", 20_000);
   const targetsUrl = `http://127.0.0.1:${info.split("\n")[0]}/json/list`;
@@ -151,6 +152,11 @@ try {
   const start = selector("start-subject-practice");
   const prompt = ".question-prompt";
   await Promise.all([call("Runtime.enable"), call("Page.enable"), call("Network.enable")]);
+  await call("Page.navigate", { url: preview + "/?view=home" });
+  await waitForElement(".home-subject-catalog");
+  assert.equal(await evaluate("document.title"), "MEJE — ҰБТ дайындығы");
+  assert.equal(await count(".home-subject-catalog .subject-tile"), 16);
+  assert.ok(await evaluate("[...document.querySelectorAll('.home-subject-catalog .subject-tile')].every((card) => card.textContent.includes('20 сұрақ') && card.querySelectorAll('small').length === 1)"));
   await call("Page.navigate", { url: preview + "/?view=tests" });
   await waitForElement(mode);
   for (const [key, code, windowsVirtualKeyCode] of [["Tab", "Tab", 9], ["Enter", "Enter", 13]]) {
@@ -250,7 +256,11 @@ try {
   }
   await click('[data-view="progress"]');
   await waitForElement(".progress-chart-card");
-  assert.equal(await count(".trend-column"), 14, "interactive chart covers the last 14 days");
+  assert.equal(await count(".trend-column"), 7, "weekly chart shows seven days");
+  await click(selector("progress-range") + '[data-range="month"]');
+  assert.equal(await count(".trend-column"), 6, "monthly chart groups 30 days into five-day intervals");
+  await click(selector("progress-range") + '[data-range="week"]');
+  assert.match(await value("#history-comparison"), /пайыздық тармақ/);
   assert.ok(await count(".review-queue-item") > 0, "completed test mistakes are collected");
   assert.equal(await evaluate("JSON.parse(localStorage.getItem('daiyn-ubt-progress-v1')).reviewItems.length"), 100, "review collection remains within its documented bound");
   assert.equal(await count(".review-limit-note"), 1, "review collection limit is explained to the student");
@@ -335,8 +345,42 @@ try {
     && progress.reviewItems.length > 0,
   "newer local mirror recovers interrupted IndexedDB write");
   await click('[data-view="library"]');
-  await waitForElement('.book-card');
-  assert.equal(await count(".book-card"), 16, "library has a lesson for every subject");
+  await waitFor(async () => (await count(".book-card")) === 36, "library contains 36 lessons across all 16 subjects");
+  await evaluate(`(() => {
+    const subject = document.querySelector('[data-action="library-subject"]');
+    subject.value = 'Физика';
+    subject.dispatchEvent(new Event('change', { bubbles: true }));
+  })()`);
+  assert.equal(await count(".book-card"), 2);
+  assert.match(await value(".book-card h3"), /Қозғалыс/);
+  await evaluate(`(() => {
+    const search = document.querySelector('[data-action="library-search"]');
+    search.value = 'Бұндай материал жоқ';
+    search.dispatchEvent(new Event('input', { bubbles: true }));
+  })()`);
+  assert.equal(await count(".book-card"), 0);
+  assert.match(await value("#library-books"), /Материал табылмады/);
+  await evaluate(`(() => {
+    const search = document.querySelector('[data-action="library-search"]');
+    const subject = document.querySelector('[data-action="library-subject"]');
+    search.value = '';
+    subject.value = '';
+    search.dispatchEvent(new Event('input', { bubbles: true }));
+    subject.dispatchEvent(new Event('change', { bubbles: true }));
+  })()`);
+  assert.equal(await count(".book-card"), 36);
+  await evaluate(`(() => {
+    const search = document.querySelector('[data-action="library-search"]');
+    search.value = 'нигер жайылмасындағы';
+    search.dispatchEvent(new Event('input', { bubbles: true }));
+  })()`);
+  assert.equal(await count(".book-card"), 1, "search includes lesson body text");
+  assert.match(await value(".book-card h3"), /Сонгай/);
+  await evaluate(`(() => {
+    const search = document.querySelector('[data-action="library-search"]');
+    search.value = '';
+    search.dispatchEvent(new Event('input', { bubbles: true }));
+  })()`);
   await click('[data-action="read-material"][data-id="quadratics"]');
   assert.match(await value(".reader-card"), /Дискриминант/);
   assert.equal(await count('.reader-card a[href^="https://openstax.org/"]'), 1);
@@ -383,6 +427,15 @@ try {
   await waitForElement('[data-action="topic-flash-reveal"]');
   await click('[data-action="topic-flash-reveal"]');
   assert.ok(await count(".history-flashcard.revealed") === 1, "topic flashcards reveal their answers");
+  await evaluate(`(() => {
+    const filter = document.querySelector('[data-action="topic-flash-subject"]');
+    filter.value = "Дүниежүзі тарихы";
+    filter.dispatchEvent(new Event("change", { bubbles: true }));
+  })()`);
+  assert.equal(await count(".history-flashcard.revealed"), 0, "changing the card subject hides the previous answer");
+  assert.match(await value(".history-flashcard"), /Сонгай/);
+  await click('[data-action="topic-flash-reveal"]');
+  assert.match(await value(".history-flashcard"), /Сунни Әли/);
 
   await call("Page.navigate", { url: preview + "/?view=tests" });
   await waitForElement(mode);
@@ -499,6 +552,7 @@ try {
   await startServer("dist-preview", previewPort);
   console.log("Offline regression passed: full exam resumed from a stopped server, graded, and saved.");
   await click('[data-view="tests"]');
+  await click(selector("combo-choice") + `[data-index="${requestedCombo}"]`);
   await click(selector("start-full-exam"));
   await waitForElement(prompt);
   await waitForSavedProgress((progress) => progress?.activeTest?.mode === "full-exam", "new attempt saved");
@@ -565,20 +619,27 @@ try {
   await evaluate(`(() => {
     const form = document.querySelector('#study-profile-form');
     form.elements.targetScore.value = "115";
-    form.elements.profileCombo.value = "2";
+    form.elements.profileCombo.value = ${requestedCombo};
+    const exam = new Date();
+    exam.setDate(exam.getDate() + 21);
+    form.elements.examDate.value = exam.toLocaleDateString("en-CA");
     form.requestSubmit();
   })()`);
   await waitForSavedProgress((saved) => saved?.studyProfile?.targetScore === 115, "study profile target persisted");
-  assert.deepEqual((await readIndexedDBProgress()).studyProfile.profileSubjectIds, examConfig.profileCombos[2]);
+  assert.deepEqual((await readIndexedDBProgress()).studyProfile.profileSubjectIds, examConfig.profileCombos[requestedCombo]);
   await call("Page.reload");
   await waitForElement(selector("profile-start-combo"));
-  assert.equal(await evaluate("document.querySelector('#study-profile-form select').value"), "2");
-  assert.equal(await evaluate("document.querySelector('#study-profile-form input').value"), "115");
+  assert.equal(await evaluate("document.querySelector('#study-profile-form select').value"), String(requestedCombo));
+  assert.equal(await count("#profile-goal-progress meter"), 2, "the goal panel uses only the comparable full attempts");
+  assert.match(await value("#profile-goal-progress"), /-4 балл/);
+  assert.equal(await evaluate("document.querySelector('#profile-target-score').value"), "115");
+  assert.ok((await readIndexedDBProgress()).studyProfile.examDate, "exam date persists after reload");
   assert.equal(await count("#profile-summary-grid .progress-card"), 3, "the cabinet summarizes tests, average accuracy, and study time");
   assert.equal(await evaluate("document.querySelector('#profile-daily-goal').value"), "45", "the cabinet reuses the saved daily goal");
   assert.ok(await count("#profile-history .history-row") > 0, "the cabinet shows completed test history");
   await click('[data-view="schedule"]');
   await waitForElement("#add-task-form");
+  assert.match(await value("#adaptive-study-plan"), /Емтиханға 21 күн/);
   const plannedSubject = await evaluate("document.querySelector('#add-task-form').elements.subject.options[0].value");
   await evaluate(`(() => {
     const form = document.querySelector('#add-task-form');
@@ -593,42 +654,60 @@ try {
   await waitForElement("#profile-plan .profile-task");
   assert.ok((await value("#profile-plan")).includes(plannedSubject), "the cabinet shows a saved upcoming study task");
   await click(selector("profile-start-combo"));
-  await waitForElement(selector("combo-choice") + '[data-index="2"][aria-pressed="true"]');
+  await waitForElement(selector("combo-choice") + `[data-index="${requestedCombo}"][aria-pressed="true"]`);
 
-  for (const viewport of [{ width: 320, height: 568 }, { width: 390, height: 844 }, { width: 768, height: 1024 }, { width: 1440, height: 900 }]) {
-    await call("Emulation.setDeviceMetricsOverride", { width: viewport.width, height: viewport.height, deviceScaleFactor: 1, mobile: viewport.width < 821 });
-    await call("Page.navigate", { url: preview + "/?view=progress" });
-    await waitForElement(".progress-chart-card");
-    assert.equal(await evaluate("document.documentElement.scrollWidth <= innerWidth"), true, `progress horizontal overflow at ${viewport.width}px`);
-    await call("Page.navigate", { url: preview + "/?view=schedule" });
-    await waitForElement("#add-task-form");
-    assert.equal(await evaluate("document.documentElement.scrollWidth <= innerWidth"), true, `schedule horizontal overflow at ${viewport.width}px`);
-    await call("Page.navigate", { url: preview + "/?view=profile" });
-    await waitForElement("#study-profile-form");
-    assert.equal(await evaluate("document.documentElement.scrollWidth <= innerWidth"), true, `profile horizontal overflow at ${viewport.width}px`);
-    await call("Page.navigate", { url: preview + "/?view=auth" });
-    await waitForElement("#auth-page");
-    assert.equal(await evaluate("document.documentElement.scrollWidth <= innerWidth"), true, `auth horizontal overflow at ${viewport.width}px`);
-    await call("Page.navigate", { url: production + "/?view=tests" });
-    await waitForElement(mode);
-    assert.equal(await evaluate("document.documentElement.scrollWidth <= innerWidth"), true, `horizontal overflow at ${viewport.width}px`);
-  }
-  await click("[data-theme-toggle]");
-  const theme = await evaluate("document.documentElement.dataset.theme");
+  await click(mode);
+  await click('#personal-practice-form button[value="diagnostic"]');
+  await waitForElement(prompt);
+  assert.equal(await count(selector("go-question")), 12);
+  await click(selector("answer"));
+  await waitForSavedProgress((saved) => saved?.activeTest?.mode === "diagnostic" && Object.hasOwn(saved.activeTest.answers, "0"), "diagnostic answer saved");
+  await click('[data-view="home"]');
+  await click(selector("resume-test"));
+  assert.equal(await count(selector("answer") + '[aria-pressed="true"]'), 1);
   await call("Page.reload");
-  await waitForElement(mode);
-  assert.equal(await evaluate("document.documentElement.dataset.theme"), theme);
-  await call("Emulation.setDeviceMetricsOverride", { width: 390, height: 844, deviceScaleFactor: 1, mobile: true });
-  await call("Page.navigate", { url: preview + "/?view=auth" });
-  await waitForElement("#auth-page");
-  if (await evaluate("document.documentElement.dataset.theme") !== "dark") await click("[data-theme-toggle]");
-  await call("Page.reload");
-  await waitForElement("#auth-page");
-  assert.equal(await evaluate("document.documentElement.dataset.theme"), "dark");
-  assert.equal(await evaluate("document.documentElement.scrollWidth <= innerWidth"), true, "auth screen fits in the dark theme");
-  await call("Page.navigate", { url: preview + "/?view=profile" });
-  await waitForElement("#study-profile-form");
-  assert.equal(await evaluate("document.documentElement.scrollWidth <= innerWidth"), true, "profile screen fits in the dark theme");
+  await waitForElement(prompt);
+  assert.equal(await count(selector("answer") + '[aria-pressed="true"]'), 1);
+  await click(selector("finish-now"));
+  await click(selector("confirm-finish"));
+  await waitForElement(".result-hero");
+  assert.match(await value(".result-copy h2"), /жауап аз/);
+  await click('[data-view="tests"]');
+  await click(mode);
+  await evaluate(`(() => {
+    const subject = document.querySelector('#personal-practice-form [name="subject"]');
+    subject.value = "math-literacy";
+    subject.dispatchEvent(new Event("change", { bubbles: true }));
+    const form = document.querySelector('#personal-practice-form');
+    form.elements.topic.value = "percent-discounts";
+    form.elements.difficulty.value = "easy";
+    form.querySelector('button[value="personal-practice"]').click();
+  })()`);
+  await waitForElement(prompt);
+  const focusAttempt = await waitForSavedProgress((saved) => saved?.activeTest?.mode === "personal-practice" && saved.activeTest, "filtered practice saved");
+  assert.ok(focusAttempt.questions.every((item) => item.difficulty === "easy" && item.topicId === "percent-discounts"));
+  await click('[data-view="progress"]');
+  await click(selector("review-all"));
+  assert.match(await value("#toast"), /ашық тестті/);
+  await click('[data-view="home"]');
+  await click(selector("resume-test"));
+  await click(selector("finish-now"));
+  await click(selector("confirm-finish"));
+  await waitForElement(".result-hero");
+  await click('[data-view="progress"]');
+  const weak = await evaluate(`(() => {
+    const button = document.querySelector('[data-action="start-weak-topic"]');
+    return { subject: button.dataset.subject, topic: button.dataset.topic };
+  })()`);
+  await click(selector("start-weak-topic"));
+  await waitForElement(prompt);
+  const weakAttempt = await waitForSavedProgress((saved) => saved?.activeTest?.mode === "personal-practice" && saved.activeTest, "weak-topic practice saved");
+  assert.ok(weakAttempt.questions.every((item) => item.subjectId === weak.subject && item.topicId === weak.topic));
+  await click(selector("finish-now"));
+  await click(selector("confirm-finish"));
+  await waitForElement(".result-hero");
+
+  await checkMobileBrowser({ call, evaluate, preview, click, waitFor, waitForElement });
   await call("Page.navigate", { url: production + "/?view=tests" });
   await waitForElement(mode);
   await click(selector("test-mode") + '[data-mode="combo"]');
@@ -641,6 +720,9 @@ try {
   assert.equal(publicManifest.privatePreview, false);
   assert.equal(publicManifest.buildMode, "public");
   assert.equal(await count(selector("practice-variant") + ":enabled"), publicManifest.subjects[0].practice.approved.length);
+  if (publicManifest.subjects[0].approvedQuestionCount === 0) {
+    assert.equal(await count("#personal-practice-form button:enabled"), 0);
+  }
   for (const subject of publicManifest.subjects) {
     const status = await evaluate(`fetch(${JSON.stringify(`./data/${subject.file}`)}).then((response) => response.status)`);
     assert.equal(status, subject.approvedQuestionCount ? 200 : 404, `${subject.id} public JSON route`);

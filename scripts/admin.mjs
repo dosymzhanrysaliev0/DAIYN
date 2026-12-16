@@ -6,7 +6,7 @@ import { findDuplicatePrompts, normalizePrompt, validateQuestion } from "../site
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const manifestPath = path.join(root, "site/data/manifest.json");
 const today = new Date().toISOString().slice(0, 10);
-const usage = `Дайын · жергілікті сұрақ редакторы (сайт жинағына кірмейді)
+const usage = `MEJE · жергілікті сұрақ редакторы (сайт жинағына кірмейді)
 
   npm run admin -- list [subjectId]
   npm run admin -- show <questionId>

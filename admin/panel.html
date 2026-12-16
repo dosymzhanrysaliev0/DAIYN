@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <title>Дайын · Сұрақ редакторы</title>
+  <title>MEJE · Сұрақ редакторы</title>
   <link rel="stylesheet" href="./panel.css">
   <script type="module" src="./panel.js"></script>
 </head>
@@ -42,11 +42,12 @@
       </section>
       <section aria-labelledby="reports-title">
         <h2 id="reports-title">Қате туралы хабарлар</h2>
-        <p>Сайттан көшірілген хабардың ID, нұсқа және қате түрі оқылады.</p>
+        <p>Көшірілген мәтінді қой немесе хабар файлын таңда. Түсіндірме ашық сессияда ғана көрінеді.</p>
         <form id="report-form">
           <label>Көшірілген хабар <textarea id="report-text" rows="4" maxlength="1600" required></textarea></label>
           <button type="submit">Кезекке қосу</button>
         </form>
+        <label>Хабар файлы <input id="report-file" type="file" accept="text/plain,.txt"></label>
         <ul id="reports"></ul>
       </section>
       <section aria-labelledby="backup-title">

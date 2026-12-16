@@ -8365,6 +8365,810 @@
           }
         }
       ]
+    },
+    {
+      "id": "text-v11-rain-gauges",
+      "title": "Rain gauges",
+      "questions": [
+        {
+          "id": "english-v11-01",
+          "subjectId": "english",
+          "topicId": "text-v11-rain-gauges",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "Where was the gauge with the lower reading on Monday?",
+          "answers": [
+            "Under the trees",
+            "Near the wall",
+            "Beside the entrance",
+            "In the open"
+          ],
+          "correctIndex": 1,
+          "explanation": "The first reading was lower at the gauge by the wall.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "DAIYN original reading passage: Rain gauges · NTC English specification, Reading",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The first reading was lower at the gauge by the wall."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Original placement",
+          "learningObjective": "Apply the passage evidence to original placement.",
+          "officialSection": "Reading",
+          "context": "On Monday, Amina set two identical rain gauges in the school garden. She put one near a wall and the other in the open, then recorded both levels before anybody watered the garden. The gauge near the wall collected less. Amina did not immediately conclude that less rain had fallen there: the wall might have blocked drops blown by the wind. On Tuesday she exchanged the two containers but kept the sites unchanged. The lower reading appeared near the wall again. She wrote that the location seemed to matter and proposed a third site away from both the building and the trees.",
+          "contextId": "text-v11-rain-gauges"
+        },
+        {
+          "id": "english-v11-02",
+          "subjectId": "english",
+          "topicId": "text-v11-rain-gauges",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "What did Amina exchange on Tuesday?",
+          "answers": [
+            "The two containers",
+            "The two locations",
+            "Her notebook and the report",
+            "Monday’s readings"
+          ],
+          "correctIndex": 0,
+          "explanation": "She swapped the gauges while leaving the sites themselves unchanged.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "DAIYN original reading passage: Rain gauges · NTC English specification, Reading",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "She swapped the gauges while leaving the sites themselves unchanged."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Controlled change",
+          "learningObjective": "Apply the passage evidence to controlled change.",
+          "officialSection": "Reading",
+          "context": "On Monday, Amina set two identical rain gauges in the school garden. She put one near a wall and the other in the open, then recorded both levels before anybody watered the garden. The gauge near the wall collected less. Amina did not immediately conclude that less rain had fallen there: the wall might have blocked drops blown by the wind. On Tuesday she exchanged the two containers but kept the sites unchanged. The lower reading appeared near the wall again. She wrote that the location seemed to matter and proposed a third site away from both the building and the trees.",
+          "contextId": "text-v11-rain-gauges"
+        },
+        {
+          "id": "english-v11-03",
+          "subjectId": "english",
+          "topicId": "text-v11-rain-gauges",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "When did Amina read the gauges relative to watering?",
+          "answers": [
+            "During the watering",
+            "Immediately after watering",
+            "After she installed the third gauge",
+            "Before anybody watered the garden"
+          ],
+          "correctIndex": 3,
+          "explanation": "The passage states that she measured both levels before the garden was watered.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "DAIYN original reading passage: Rain gauges · NTC English specification, Reading",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The passage states that she measured both levels before the garden was watered."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Timing",
+          "learningObjective": "Apply the passage evidence to timing.",
+          "officialSection": "Reading",
+          "context": "On Monday, Amina set two identical rain gauges in the school garden. She put one near a wall and the other in the open, then recorded both levels before anybody watered the garden. The gauge near the wall collected less. Amina did not immediately conclude that less rain had fallen there: the wall might have blocked drops blown by the wind. On Tuesday she exchanged the two containers but kept the sites unchanged. The lower reading appeared near the wall again. She wrote that the location seemed to matter and proposed a third site away from both the building and the trees.",
+          "contextId": "text-v11-rain-gauges"
+        },
+        {
+          "id": "english-v11-11",
+          "subjectId": "english",
+          "topicId": "text-v11-rain-gauges",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "Which phrase best captures the caution in Amina’s written conclusion?",
+          "answers": [
+            "The wall caused every low reading.",
+            "The containers were certainly different.",
+            "The third site confirmed the result.",
+            "The location seemed to matter."
+          ],
+          "correctIndex": 3,
+          "explanation": "She said the location seemed to matter. Her final sentence describes a proposed test.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "DAIYN original reading passage: Rain gauges · NTC English specification, Reading",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "She said the location seemed to matter. Her final sentence describes a proposed test."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Cautious statement",
+          "learningObjective": "Apply the passage evidence to cautious statement.",
+          "officialSection": "Reading",
+          "context": "On Monday, Amina set two identical rain gauges in the school garden. She put one near a wall and the other in the open, then recorded both levels before anybody watered the garden. The gauge near the wall collected less. Amina did not immediately conclude that less rain had fallen there: the wall might have blocked drops blown by the wind. On Tuesday she exchanged the two containers but kept the sites unchanged. The lower reading appeared near the wall again. She wrote that the location seemed to matter and proposed a third site away from both the building and the trees.",
+          "contextId": "text-v11-rain-gauges"
+        },
+        {
+          "id": "english-v11-17",
+          "subjectId": "english",
+          "topicId": "text-v11-rain-gauges",
+          "difficulty": "hard",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "Which explanation does Tuesday’s result make less plausible?",
+          "answers": [
+            "The wall affected wind-driven drops.",
+            "One particular container always collected less.",
+            "The sites had different exposure.",
+            "Moving away from trees could change the reading."
+          ],
+          "correctIndex": 1,
+          "explanation": "The low reading stayed at the site after the containers were swapped. That weakens the container-specific explanation.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "DAIYN original reading passage: Rain gauges · NTC English specification, Reading",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The low reading stayed at the site after the containers were swapped. That weakens the container-specific explanation."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Distinguishing plausible causes",
+          "learningObjective": "Apply the passage evidence to distinguishing plausible causes.",
+          "officialSection": "Reading",
+          "context": "On Monday, Amina set two identical rain gauges in the school garden. She put one near a wall and the other in the open, then recorded both levels before anybody watered the garden. The gauge near the wall collected less. Amina did not immediately conclude that less rain had fallen there: the wall might have blocked drops blown by the wind. On Tuesday she exchanged the two containers but kept the sites unchanged. The lower reading appeared near the wall again. She wrote that the location seemed to matter and proposed a third site away from both the building and the trees.",
+          "contextId": "text-v11-rain-gauges"
+        }
+      ]
+    },
+    {
+      "id": "text-v11-repair-desk",
+      "title": "The repair desk",
+      "questions": [
+        {
+          "id": "english-v11-04",
+          "subjectId": "english",
+          "topicId": "text-v11-repair-desk",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "What did visitors describe when booking a slot?",
+          "answers": [
+            "The tools they already owned",
+            "The name of a volunteer",
+            "The item and its fault",
+            "The length of their last visit"
+          ],
+          "correctIndex": 2,
+          "explanation": "The form asked for the item and the fault, so the team could prepare.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "DAIYN original reading passage: The repair desk · NTC English specification, Reading",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The form asked for the item and the fault, so the team could prepare."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Information supplied",
+          "learningObjective": "Apply the passage evidence to information supplied.",
+          "officialSection": "Reading",
+          "context": "The library’s repair desk used to accept broken items without an appointment. On busy Saturdays, visitors sometimes waited outside while volunteers searched for spare parts. For one month the library tried booked time slots. Each visitor listed the item and its fault when choosing a slot. Volunteers used that information to lay out likely tools before opening. Walk-ins were still accepted if a slot was free. The waiting line became shorter, but the total number of repairs hardly changed. The manager decided to keep slots on Saturdays and leave quieter weekdays as they were, when the old system usually caused no delay.",
+          "contextId": "text-v11-repair-desk"
+        },
+        {
+          "id": "english-v11-05",
+          "subjectId": "english",
+          "topicId": "text-v11-repair-desk",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "When could a Saturday visitor still come without booking?",
+          "answers": [
+            "Whenever the waiting line was short",
+            "When a slot was free",
+            "Only before the library opened",
+            "Only with a spare part"
+          ],
+          "correctIndex": 1,
+          "explanation": "The library continued to accept walk-ins when there was a free slot.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "DAIYN original reading passage: The repair desk · NTC English specification, Reading",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The library continued to accept walk-ins when there was a free slot."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Exception",
+          "learningObjective": "Apply the passage evidence to exception.",
+          "officialSection": "Reading",
+          "context": "The library’s repair desk used to accept broken items without an appointment. On busy Saturdays, visitors sometimes waited outside while volunteers searched for spare parts. For one month the library tried booked time slots. Each visitor listed the item and its fault when choosing a slot. Volunteers used that information to lay out likely tools before opening. Walk-ins were still accepted if a slot was free. The waiting line became shorter, but the total number of repairs hardly changed. The manager decided to keep slots on Saturdays and leave quieter weekdays as they were, when the old system usually caused no delay.",
+          "contextId": "text-v11-repair-desk"
+        },
+        {
+          "id": "english-v11-06",
+          "subjectId": "english",
+          "topicId": "text-v11-repair-desk",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "Which changed noticeably during the trial?",
+          "answers": [
+            "The length of the waiting line",
+            "The number of volunteers",
+            "The number of repairs",
+            "The price of tools"
+          ],
+          "correctIndex": 0,
+          "explanation": "The line shortened, while the number of repairs hardly changed.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "DAIYN original reading passage: The repair desk · NTC English specification, Reading",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The line shortened, while the number of repairs hardly changed."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Comparison of outcomes",
+          "learningObjective": "Apply the passage evidence to comparison of outcomes.",
+          "officialSection": "Reading",
+          "context": "The library’s repair desk used to accept broken items without an appointment. On busy Saturdays, visitors sometimes waited outside while volunteers searched for spare parts. For one month the library tried booked time slots. Each visitor listed the item and its fault when choosing a slot. Volunteers used that information to lay out likely tools before opening. Walk-ins were still accepted if a slot was free. The waiting line became shorter, but the total number of repairs hardly changed. The manager decided to keep slots on Saturdays and leave quieter weekdays as they were, when the old system usually caused no delay.",
+          "contextId": "text-v11-repair-desk"
+        },
+        {
+          "id": "english-v11-12",
+          "subjectId": "english",
+          "topicId": "text-v11-repair-desk",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "Why did the manager keep the original weekday system?",
+          "answers": [
+            "The booking system was unavailable on weekdays.",
+            "Visitors never needed repairs on weekdays.",
+            "It usually caused little or no delay on weekdays.",
+            "Higher repair prices had solved the problem."
+          ],
+          "correctIndex": 2,
+          "explanation": "The passage describes weekday traffic as quieter and says the previous system usually caused no delay.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "DAIYN original reading passage: The repair desk · NTC English specification, Reading",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The passage describes weekday traffic as quieter and says the previous system usually caused no delay."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Decision and reason",
+          "learningObjective": "Apply the passage evidence to decision and reason.",
+          "officialSection": "Reading",
+          "context": "The library’s repair desk used to accept broken items without an appointment. On busy Saturdays, visitors sometimes waited outside while volunteers searched for spare parts. For one month the library tried booked time slots. Each visitor listed the item and its fault when choosing a slot. Volunteers used that information to lay out likely tools before opening. Walk-ins were still accepted if a slot was free. The waiting line became shorter, but the total number of repairs hardly changed. The manager decided to keep slots on Saturdays and leave quieter weekdays as they were, when the old system usually caused no delay.",
+          "contextId": "text-v11-repair-desk"
+        },
+        {
+          "id": "english-v11-18",
+          "subjectId": "english",
+          "topicId": "text-v11-repair-desk",
+          "difficulty": "hard",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "Which claim would go beyond the evidence from the trial?",
+          "answers": [
+            "Booking increased the desk’s repair capacity substantially.",
+            "Booking provided useful details before visits.",
+            "The waiting line became shorter during the trial.",
+            "The manager chose different arrangements for different days."
+          ],
+          "correctIndex": 0,
+          "explanation": "The trial reported a noticeably shorter line but almost no change in repair totals, so a large capacity increase is unsupported.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "DAIYN original reading passage: The repair desk · NTC English specification, Reading",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The trial reported a noticeably shorter line but almost no change in repair totals, so a large capacity increase is unsupported."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Conclusion bounded by evidence",
+          "learningObjective": "Apply the passage evidence to conclusion bounded by evidence.",
+          "officialSection": "Reading",
+          "context": "The library’s repair desk used to accept broken items without an appointment. On busy Saturdays, visitors sometimes waited outside while volunteers searched for spare parts. For one month the library tried booked time slots. Each visitor listed the item and its fault when choosing a slot. Volunteers used that information to lay out likely tools before opening. Walk-ins were still accepted if a slot was free. The waiting line became shorter, but the total number of repairs hardly changed. The manager decided to keep slots on Saturdays and leave quieter weekdays as they were, when the old system usually caused no delay.",
+          "contextId": "text-v11-repair-desk"
+        }
+      ]
+    },
+    {
+      "id": "text-v11-route-notice",
+      "title": "A route notice",
+      "questions": [
+        {
+          "id": "english-v11-07",
+          "subjectId": "english",
+          "topicId": "text-v11-route-notice",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "What made the town move the bus stop temporarily?",
+          "answers": [
+            "The bakery opened a branch.",
+            "The park changed its entrance.",
+            "Passengers requested a faster bus.",
+            "Construction closed the riverside road."
+          ],
+          "correctIndex": 3,
+          "explanation": "The route change was a response to construction that closed the riverside road.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "DAIYN original reading passage: A route notice · NTC English specification, Reading",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The route change was a response to construction that closed the riverside road."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Reason for rerouting",
+          "learningObjective": "Apply the passage evidence to reason for rerouting.",
+          "officialSection": "Reading",
+          "context": "The town changed one bus route when construction closed the riverside road. At first, a notice at the old stop listed the temporary stop by street name. Several passengers said they knew the street but could not find the stop among its four corners. A driver suggested adding a landmark. The new notice said, ‘Wait outside the bakery, facing the park.’ It also kept the street name and a link to the route map. During the following week, drivers reported fewer passengers waiting on the wrong side of the road. The route was unchanged during that week.",
+          "contextId": "text-v11-route-notice"
+        },
+        {
+          "id": "english-v11-08",
+          "subjectId": "english",
+          "topicId": "text-v11-route-notice",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "Which landmark was added to help people find the temporary stop?",
+          "answers": [
+            "The bridge",
+            "The town hall",
+            "The bakery",
+            "The river steps"
+          ],
+          "correctIndex": 2,
+          "explanation": "The amended notice tells passengers to wait outside the bakery.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "DAIYN original reading passage: A route notice · NTC English specification, Reading",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The amended notice tells passengers to wait outside the bakery."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Orientation cue",
+          "learningObjective": "Apply the passage evidence to orientation cue.",
+          "officialSection": "Reading",
+          "context": "The town changed one bus route when construction closed the riverside road. At first, a notice at the old stop listed the temporary stop by street name. Several passengers said they knew the street but could not find the stop among its four corners. A driver suggested adding a landmark. The new notice said, ‘Wait outside the bakery, facing the park.’ It also kept the street name and a link to the route map. During the following week, drivers reported fewer passengers waiting on the wrong side of the road. The route was unchanged during that week.",
+          "contextId": "text-v11-route-notice"
+        },
+        {
+          "id": "english-v11-13",
+          "subjectId": "english",
+          "topicId": "text-v11-route-notice",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "Why was the street name alone insufficient for some passengers?",
+          "answers": [
+            "It referred to a road that had been demolished.",
+            "It did not distinguish between the corners of the street.",
+            "It directed users to a different town.",
+            "The passengers could not tell which bus route served the street."
+          ],
+          "correctIndex": 1,
+          "explanation": "The passengers knew the street but needed information about the precise corner.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "DAIYN original reading passage: A route notice · NTC English specification, Reading",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The passengers knew the street but needed information about the precise corner."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Problem identification",
+          "learningObjective": "Apply the passage evidence to problem identification.",
+          "officialSection": "Reading",
+          "context": "The town changed one bus route when construction closed the riverside road. At first, a notice at the old stop listed the temporary stop by street name. Several passengers said they knew the street but could not find the stop among its four corners. A driver suggested adding a landmark. The new notice said, ‘Wait outside the bakery, facing the park.’ It also kept the street name and a link to the route map. During the following week, drivers reported fewer passengers waiting on the wrong side of the road. The route was unchanged during that week.",
+          "contextId": "text-v11-route-notice"
+        },
+        {
+          "id": "english-v11-14",
+          "subjectId": "english",
+          "topicId": "text-v11-route-notice",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "How did the second notice treat the information in the first one?",
+          "answers": [
+            "It added a landmark and kept the street name.",
+            "It replaced the street name with the map link.",
+            "It removed the route map and named only the bakery.",
+            "It changed the temporary stop to another street."
+          ],
+          "correctIndex": 0,
+          "explanation": "The new sign kept the street name and route-map link while adding the landmark and direction.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "DAIYN original reading passage: A route notice · NTC English specification, Reading",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The new sign kept the street name and route-map link while adding the landmark and direction."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Revision strategy",
+          "learningObjective": "Apply the passage evidence to revision strategy.",
+          "officialSection": "Reading",
+          "context": "The town changed one bus route when construction closed the riverside road. At first, a notice at the old stop listed the temporary stop by street name. Several passengers said they knew the street but could not find the stop among its four corners. A driver suggested adding a landmark. The new notice said, ‘Wait outside the bakery, facing the park.’ It also kept the street name and a link to the route map. During the following week, drivers reported fewer passengers waiting on the wrong side of the road. The route was unchanged during that week.",
+          "contextId": "text-v11-route-notice"
+        },
+        {
+          "id": "english-v11-19",
+          "subjectId": "english",
+          "topicId": "text-v11-route-notice",
+          "difficulty": "hard",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "Which detail makes a route change an unlikely explanation for the improvement that week?",
+          "answers": [
+            "The passengers had originally read a street name.",
+            "The driver mentioned a landmark.",
+            "The bakery faced the park.",
+            "The route stayed the same while the revised notice was used."
+          ],
+          "correctIndex": 3,
+          "explanation": "The text explicitly holds the route constant during the week with fewer passengers on the wrong side.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "DAIYN original reading passage: A route notice · NTC English specification, Reading",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The text explicitly holds the route constant during the week with fewer passengers on the wrong side."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Alternative explanation",
+          "learningObjective": "Apply the passage evidence to alternative explanation.",
+          "officialSection": "Reading",
+          "context": "The town changed one bus route when construction closed the riverside road. At first, a notice at the old stop listed the temporary stop by street name. Several passengers said they knew the street but could not find the stop among its four corners. A driver suggested adding a landmark. The new notice said, ‘Wait outside the bakery, facing the park.’ It also kept the street name and a link to the route map. During the following week, drivers reported fewer passengers waiting on the wrong side of the road. The route was unchanged during that week.",
+          "contextId": "text-v11-route-notice"
+        }
+      ]
+    },
+    {
+      "id": "text-v11-warm-hall",
+      "title": "The warm hall",
+      "questions": [
+        {
+          "id": "english-v11-09",
+          "subjectId": "english",
+          "topicId": "text-v11-warm-hall",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "How many people could sit in the hall when chairs were put in rows?",
+          "answers": [
+            "Thirty",
+            "Fifty",
+            "Forty",
+            "Twenty"
+          ],
+          "correctIndex": 1,
+          "explanation": "The first sentence gives a capacity of fifty for rows.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "DAIYN original reading passage: The warm hall · NTC English specification, Reading",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The first sentence gives a capacity of fifty for rows."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Capacity figures",
+          "learningObjective": "Apply the passage evidence to capacity figures.",
+          "officialSection": "Reading",
+          "context": "For a winter meeting, the community hall could seat either thirty people at round tables or fifty in rows. The organiser expected about forty and arranged rows. Two volunteers argued that the round tables would make small-group discussion easier. Instead of changing the seating, the organiser moved the discussion to the final twenty minutes and invited people to turn their chairs into groups of five. The survey afterwards found that most people could hear the opening talk, but the groups nearest the entrance struggled to hear one another whenever the door was opened.",
+          "contextId": "text-v11-warm-hall"
+        },
+        {
+          "id": "english-v11-10",
+          "subjectId": "english",
+          "topicId": "text-v11-warm-hall",
+          "difficulty": "easy",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "How many people did the organiser suggest for each discussion group?",
+          "answers": [
+            "Five",
+            "Three",
+            "Ten",
+            "Twenty"
+          ],
+          "correctIndex": 0,
+          "explanation": "The organiser invited people to form groups of five.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "DAIYN original reading passage: The warm hall · NTC English specification, Reading",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The organiser invited people to form groups of five."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Group size",
+          "learningObjective": "Apply the passage evidence to group size.",
+          "officialSection": "Reading",
+          "context": "For a winter meeting, the community hall could seat either thirty people at round tables or fifty in rows. The organiser expected about forty and arranged rows. Two volunteers argued that the round tables would make small-group discussion easier. Instead of changing the seating, the organiser moved the discussion to the final twenty minutes and invited people to turn their chairs into groups of five. The survey afterwards found that most people could hear the opening talk, but the groups nearest the entrance struggled to hear one another whenever the door was opened.",
+          "contextId": "text-v11-warm-hall"
+        },
+        {
+          "id": "english-v11-15",
+          "subjectId": "english",
+          "topicId": "text-v11-warm-hall",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "Why were round tables rejected for the expected attendance?",
+          "answers": [
+            "They gave the audience a worse view of the door.",
+            "The survey showed that nobody wanted discussions.",
+            "There was too little time to move any chairs.",
+            "Their seating capacity was below the expected number."
+          ],
+          "correctIndex": 3,
+          "explanation": "The organiser expected about forty people, while round tables could seat only thirty.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "DAIYN original reading passage: The warm hall · NTC English specification, Reading",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The organiser expected about forty people, while round tables could seat only thirty."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Competing priorities",
+          "learningObjective": "Apply the passage evidence to competing priorities.",
+          "officialSection": "Reading",
+          "context": "For a winter meeting, the community hall could seat either thirty people at round tables or fifty in rows. The organiser expected about forty and arranged rows. Two volunteers argued that the round tables would make small-group discussion easier. Instead of changing the seating, the organiser moved the discussion to the final twenty minutes and invited people to turn their chairs into groups of five. The survey afterwards found that most people could hear the opening talk, but the groups nearest the entrance struggled to hear one another whenever the door was opened.",
+          "contextId": "text-v11-warm-hall"
+        },
+        {
+          "id": "english-v11-16",
+          "subjectId": "english",
+          "topicId": "text-v11-warm-hall",
+          "difficulty": "medium",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "Which observation applies to the opening talk, rather than the later group work?",
+          "answers": [
+            "People near the entrance could not hear one another.",
+            "Chairs were turned into groups of five.",
+            "Most people could hear it.",
+            "An open door disrupted conversations."
+          ],
+          "correctIndex": 2,
+          "explanation": "The survey reports that the opening talk was audible to most people. It identifies the entrance noise as a problem for the later groups.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "DAIYN original reading passage: The warm hall · NTC English specification, Reading",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The survey reports that the opening talk was audible to most people. It identifies the entrance noise as a problem for the later groups."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "What the survey covered",
+          "learningObjective": "Apply the passage evidence to what the survey covered.",
+          "officialSection": "Reading",
+          "context": "For a winter meeting, the community hall could seat either thirty people at round tables or fifty in rows. The organiser expected about forty and arranged rows. Two volunteers argued that the round tables would make small-group discussion easier. Instead of changing the seating, the organiser moved the discussion to the final twenty minutes and invited people to turn their chairs into groups of five. The survey afterwards found that most people could hear the opening talk, but the groups nearest the entrance struggled to hear one another whenever the door was opened.",
+          "contextId": "text-v11-warm-hall"
+        },
+        {
+          "id": "english-v11-20",
+          "subjectId": "english",
+          "topicId": "text-v11-warm-hall",
+          "difficulty": "hard",
+          "questionType": "context-single-choice",
+          "language": "en",
+          "prompt": "Which adjustment addresses the problem reported in the survey while keeping room for about forty attendees?",
+          "answers": [
+            "Use only round tables throughout the meeting.",
+            "Cancel the opening talk and make every group sit by the entrance.",
+            "Keep rows for the talk and move the entrance-side discussion groups farther away.",
+            "Reduce the number of chairs to thirty and keep the door open."
+          ],
+          "correctIndex": 2,
+          "explanation": "The issue was local to the entrance during discussion. Retaining rows preserves capacity, while moving the affected groups targets the reported problem.",
+          "author": "DAIYN редакциясы",
+          "source": {
+            "type": "original",
+            "reference": "DAIYN original reading passage: The warm hall · NTC English specification, Reading",
+            "url": "https://new.testcenter.kz/wp-content/uploads/2025/10/24_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BA%D0%B0%D0%B7.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-14",
+            "method": "model-assisted-source-comparison",
+            "checkedClaim": "The issue was local to the entrance during discussion. Retaining rows preserves capacity, while moving the affected groups targets the reported problem."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-14",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Targeted change",
+          "learningObjective": "Apply the passage evidence to targeted change.",
+          "officialSection": "Reading",
+          "context": "For a winter meeting, the community hall could seat either thirty people at round tables or fifty in rows. The organiser expected about forty and arranged rows. Two volunteers argued that the round tables would make small-group discussion easier. Instead of changing the seating, the organiser moved the discussion to the final twenty minutes and invited people to turn their chairs into groups of five. The survey afterwards found that most people could hear the opening talk, but the groups nearest the entrance struggled to hear one another whenever the door was opened.",
+          "contextId": "text-v11-warm-hall"
+        }
+      ]
     }
   ]
 }

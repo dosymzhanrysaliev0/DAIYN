@@ -37,7 +37,7 @@ try {
   for (const subject of subjects) {
     await page.locator("#subject").selectOption(subject.id);
     assert.match(await page.locator("#variants").textContent(), /1-нұсқа:/);
-    assert.match(await page.locator("#variants").textContent(), /15-нұсқа:/);
+    assert.match(await page.locator("#variants").textContent(), /25-нұсқа:/);
     assert.match(await page.locator("#expert-queue-summary").textContent(), /жазба/);
     assert.match(await page.locator("#similarity-summary").textContent(), /Dice trigram/);
   }
@@ -80,10 +80,10 @@ try {
   assert.equal(record.correctIndex, editedCorrectIndex, "the answer key is editable");
   assert.equal(record.explanation, "Түзетілген уақытша түсіндірме.");
   assert.equal(record.source.reference, editedSource.reference, "source details are editable");
-  await page.locator("#variant").selectOption("15");
+  await page.locator("#variant").selectOption("25");
   await question.fill(JSON.stringify({ ...record, explanation: "Үш саны — осы есептің дұрыс жауабы." }));
   await save();
-  assert.equal(JSON.parse(await question.inputValue()).practiceVariant, 15);
+  assert.equal(JSON.parse(await question.inputValue()).practiceVariant, 25);
   dismissNextConfirmation = true;
   await page.locator("#delete-question").click();
   assert.equal(JSON.parse(await question.inputValue()).id, draft.id, "canceling deletion keeps the disposable record");
@@ -95,10 +95,15 @@ try {
   await page.locator("#report-text").fill("ID: admin-test-item\nНұсқа: 2\nҚате түрі: Сұрақ түсініксіз\nТүсіндірме: сақталмайтын сынақ.");
   await page.locator("#report-form button[type=submit]").click();
   assert.match(await page.locator("#reports").textContent(), /admin-test-item/);
+  assert.match(await page.locator("#reports").textContent(), /сақталмайтын сынақ/);
+  await page.locator("#reports").getByRole("button", { name: "Сұрақты ашу" }).click();
+  assert.equal(JSON.parse(await question.inputValue()).id, draft.id);
+  await page.locator("#reports").getByRole("button", { name: "Қаралды деп белгілеу" }).click();
   const [download] = await Promise.all([page.waitForEvent("download"), page.locator("#export").click()]);
   const backupFile = await download.path();
   const backup = JSON.parse(await readFile(backupFile, "utf8"));
   assert.equal(backup.reports.length, 1);
+  assert.equal(backup.reports[0].handled, true);
   assert.equal(Object.hasOwn(backup.reports[0], "description"), false, "student free text is not retained");
   await page.locator("#delete-question").click();
   await page.locator("#import").setInputFiles(backupFile);

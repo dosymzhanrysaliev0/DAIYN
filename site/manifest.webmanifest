@@ -1,10 +1,10 @@
 {
-  "name": "Дайын — тегін ҰБТ дайындығы",
-  "short_name": "Дайын",
+  "name": "MEJE — ҰБТ дайындығы",
+  "short_name": "MEJE",
   "lang": "kk",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#f5f7f8",
-  "theme_color": "#f5f7f8",
-  "icons": [{ "src": "./favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+  "background_color": "#101114",
+  "theme_color": "#101114",
+  "icons": [{ "src": "./meje-icon.svg", "sizes": "192x192 512x512", "type": "image/svg+xml", "purpose": "any maskable" }]
 }

@@ -1,4 +1,4 @@
-import { MAX_PRACTICE_VARIANT, getMatchingOptions, scoreTest } from "./core.js?v=12";
+import { MAX_PRACTICE_VARIANT, getMatchingOptions, scoreTest } from "./core.js?v=18";
 
 const DATABASE = "daiyn-ubt-progress";
 const DATABASE_VERSION = 1;
@@ -8,6 +8,7 @@ const LEGACY_KEY = "daiyn-ubt-progress-v1";
 const MAX_IMPORT_BYTES = 5_000_000;
 const MAX_TASKS = 200;
 const MAX_REVIEW_ITEMS = 100;
+const TEST_MODES = new Set(["combo", "single", "single-demo", "subject-practice", "full-exam", "review", "diagnostic", "personal-practice"]);
 const REPORT_ERROR_TYPES = new Set(["answer-key", "question-wording", "answer-options", "explanation", "other"]);
 let lastSaveRevision = 0;
 
@@ -17,10 +18,15 @@ export function emptyProgress() {
 
 export function normalizeProgress(value) { return cleanProgress(value); }
 
+export function isValidWeeklyMinutes(minutes) {
+  return Array.isArray(minutes) && minutes.length === 7 && minutes.every((value) =>
+    value === null || (Number.isInteger(value) && value >= 0 && value <= 240 && value % 5 === 0));
+}
+
 function cleanProgress(value) {
   const empty = emptyProgress();
   if (!value || typeof value !== "object" || Array.isArray(value)) return empty;
-  const attempts = Array.isArray(value.attempts) ? value.attempts.filter(isValidAttempt).map((item) => ({ id: item.id, title: item.title, date: item.date, correct: item.correct, partial: item.partial || 0, points: item.points || 0, maxPoints: item.maxPoints || item.total, percent: item.percent, total: item.total, elapsedMinutes: item.elapsedMinutes || 0, bySubject: cleanStats(item.bySubject), byTopic: cleanStats(item.byTopic) })) : [];
+  const attempts = Array.isArray(value.attempts) ? value.attempts.filter(isValidAttempt).map((item) => ({ id: item.id, mode: TEST_MODES.has(item.mode) ? item.mode : undefined, title: item.title, date: item.date, correct: item.correct, partial: item.partial || 0, points: item.points || 0, maxPoints: item.maxPoints || item.total, percent: item.percent, total: item.total, elapsedMinutes: item.elapsedMinutes || 0, bySubject: cleanStats(item.bySubject), byTopic: cleanStats(item.byTopic) })) : [];
   const tasks = Array.isArray(value.tasks) ? value.tasks.slice(0, MAX_TASKS).filter(isValidTask).map((item) => ({ id: item.id, date: item.date, subject: item.subject, minutes: item.minutes, done: item.done })) : [];
   const checks = isRecord(value.checks) ? Object.fromEntries(Object.entries(value.checks).slice(0, 500).filter(([, flag]) => typeof flag === "boolean")) : {};
   const minutesByDate = isRecord(value.minutesByDate) ? Object.fromEntries(Object.entries(value.minutesByDate).slice(0, 400).filter(([date, minutes]) => isDateKey(date) && Number.isFinite(minutes) && minutes >= 0 && minutes <= 1440)) : {};
@@ -33,6 +39,8 @@ function cleanProgress(value) {
   const pair = profile.profileSubjectIds;
   const profileSubjectIds = Array.isArray(pair) && pair.length === 2 && pair.every(isSafeId) && pair[0] !== pair[1] ? [...pair] : [];
   const studyProfile = { targetScore, profileSubjectIds };
+  if (Object.hasOwn(profile, "examDate")) studyProfile.examDate = isDateKey(profile.examDate) ? profile.examDate : null;
+  if (isValidWeeklyMinutes(profile.weeklyMinutes)) studyProfile.weeklyMinutes = [...profile.weeklyMinutes];
   const activeTest = sanitizeTest(value.activeTest, false);
   const latestResult = sanitizeTest(value.latestResult, true);
   return { schemaVersion: 3, attempts, checks, tasks, minutesByDate, readMaterials, reports, reviewItems, dailyGoalMinutes, studyProfile, activeTest, latestResult };
@@ -65,7 +73,7 @@ function cleanReviewItems(value) {
 }
 
 function isRecord(value) { return Boolean(value) && typeof value === "object" && !Array.isArray(value); }
-function isDateKey(value) {
+export function isDateKey(value) {
   if (typeof value !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
   const date = new Date(`${value}T12:00:00Z`);
   return !Number.isNaN(date.valueOf()) && date.toISOString().slice(0, 10) === value;
@@ -76,12 +84,13 @@ function isValidTask(item) { return isRecord(item) && isSafeId(item.id) && isDat
 function cleanStats(items) { return Array.isArray(items) ? items.filter((item) => isRecord(item) && typeof item.subject === "string" && item.subject.length <= 160 && Number.isFinite(item.points) && Number.isFinite(item.maxPoints) && item.maxPoints > 0).slice(0, 120).map((item) => ({ subject: item.subject, subjectId: typeof item.subjectId === "string" ? item.subjectId.slice(0, 120) : "", topic: typeof item.topic === "string" ? item.topic.slice(0, 200) : "", topicId: typeof item.topicId === "string" ? item.topicId.slice(0, 120) : "", points: item.points, maxPoints: item.maxPoints, correct: Number(item.correct) || 0, partial: Number(item.partial) || 0, incorrect: Number(item.incorrect) || 0, unanswered: Number(item.unanswered) || 0, total: Number(item.total) || 0 })) : []; }
 function sanitizeTest(test, requireFinished) {
   if (!isRecord(test) || !Array.isArray(test.questions) || !test.questions.length || test.questions.length > 120) return null;
-  if (typeof test.title !== "string" || test.title.length > 200 || !Number.isFinite(test.startedAt) || !Number.isFinite(test.endsAt) || Math.abs(test.startedAt) > 8.64e15 || Math.abs(test.endsAt) > 8.64e15 || !["combo", "single", "single-demo", "subject-practice", "full-exam", "review"].includes(test.mode) || (requireFinished && test.finished !== true)) return null;
+  if (typeof test.title !== "string" || test.title.length > 200 || !Number.isFinite(test.startedAt) || !Number.isFinite(test.endsAt) || Math.abs(test.startedAt) > 8.64e15 || Math.abs(test.endsAt) > 8.64e15 || !TEST_MODES.has(test.mode) || (requireFinished && test.finished !== true)) return null;
   const allowedTypes = new Set(["single-choice", "context-single-choice", "multiple-select", "matching"]);
   const questions = [];
   for (const input of test.questions) {
     if (!isRecord(input) || !isSafeId(input.id) || typeof input.prompt !== "string" || input.prompt.length > 5000 || !allowedTypes.has(input.questionType) || !isSafeId(input.subjectId) || typeof input.subject !== "string" || input.subject.length > 160) return null;
     const question = { id: input.id, subjectId: input.subjectId, subject: input.subject, topicId: typeof input.topicId === "string" ? input.topicId.slice(0, 120) : "untagged", topicTitle: typeof input.topicTitle === "string" ? input.topicTitle.slice(0, 200) : "Тақырып", difficulty: ["easy", "medium", "hard"].includes(input.difficulty) ? input.difficulty : "medium", questionType: input.questionType, prompt: input.prompt, maxPoints: Number.isInteger(input.maxPoints) && input.maxPoints >= 1 && input.maxPoints <= 10 ? input.maxPoints : 1 };
+    if (Number.isSafeInteger(input.version) && input.version > 0) question.version = input.version;
     if (typeof input.context === "string") question.context = input.context.slice(0, 12000);
     if (isSafeId(input.contextId)) question.contextId = input.contextId;
     if (["draft", "auto-validated", "source-verified", "reviewed", "approved", "rejected"].includes(input.reviewStatus)) question.reviewStatus = input.reviewStatus;
@@ -266,7 +275,7 @@ export async function importSavedProgress(input) {
     if (new Blob([input]).size > MAX_IMPORT_BYTES) throw new RangeError("Файл 5 МБ-тан үлкен.");
     parsed = JSON.parse(input);
   }
-  if (!isRecord(parsed) || parsed.format !== "daiyn-ubt-progress" || ![1, 2, 3].includes(parsed.schemaVersion) || !isRecord(parsed.data)) throw new TypeError("Бұл файл Дайын деректерінің танылатын көшірмесі емес.");
+  if (!isRecord(parsed) || parsed.format !== "daiyn-ubt-progress" || ![1, 2, 3].includes(parsed.schemaVersion) || !isRecord(parsed.data)) throw new TypeError("Бұл файл MEJE деректерінің танылатын көшірмесі емес.");
   const incoming = cleanProgress(parsed.data);
   const existing = await loadSavedProgress();
   const hasImportedDailyGoal = Number.isInteger(parsed.data.dailyGoalMinutes)
@@ -283,7 +292,7 @@ export async function importSavedProgress(input) {
     reports: [...existing.reports, ...incoming.reports].slice(-500),
     reviewItems: [...new Map([...existing.reviewItems, ...incoming.reviewItems].map((item) => [item.id, item])).values()].slice(-MAX_REVIEW_ITEMS),
     dailyGoalMinutes: hasImportedDailyGoal ? incoming.dailyGoalMinutes : existing.dailyGoalMinutes,
-    studyProfile: isRecord(parsed.data.studyProfile) ? incoming.studyProfile : existing.studyProfile,
+    studyProfile: isRecord(parsed.data.studyProfile) ? { ...existing.studyProfile, ...incoming.studyProfile } : existing.studyProfile,
     activeTest: incoming.activeTest || existing.activeTest,
     latestResult: incoming.latestResult || existing.latestResult,
   });

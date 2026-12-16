@@ -4,8 +4,8 @@ import { readFile } from "node:fs/promises";
 import { runInNewContext } from "node:vm";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { aggregateTopicPerformance, difficultyQuotas, findDuplicatePrompts, findAnswerPositionImbalances, fullExamSubjectReadiness, getPracticeVariantCounts, getWeakTopics, gradeQuestion, isPrivateExamPreview, isValidPracticeSelection, prepareFullExamQuestions, preparePracticeQuestions, prepareSubjectQuestions, prepareTestQuestions, resolvePracticeMode, scheduleSpacedReview, scoreTest, shuffle, validateExamConfiguration, validateQuestion } from "../site/core.js";
-import { importSavedProgress, loadSavedProgress, normalizeProgress, saveSavedProgress } from "../site/progress-store.js";
+import { comparableFullExamAttempts, progressSeries, attemptComparisonKey, buildAdaptivePlan, preparePersonalQuestions, diagnosticLevel, aggregateTopicPerformance, difficultyQuotas, findDuplicatePrompts, findAnswerPositionImbalances, fullExamSubjectReadiness, getPracticeVariantCounts, getWeakTopics, gradeQuestion, isPrivateExamPreview, isValidPracticeSelection, prepareFullExamQuestions, preparePracticeQuestions, prepareSubjectQuestions, prepareTestQuestions, resolvePracticeMode, scheduleSpacedReview, scoreTest, shuffle, validateExamConfiguration, validateQuestion } from "../site/core.js";
+import { emptyProgress, importSavedProgress, loadSavedProgress, normalizeProgress, saveSavedProgress } from "../site/progress-store.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const json = async (name) => JSON.parse(await readFile(path.join(root, name), "utf8"));
@@ -180,10 +180,10 @@ test("one-subject practice does not repeat drafts or duplicate prompts to reach 
   assert.throws(() => preparePracticeQuestions(subject, bank, 19, () => 0.42), /дәл 20 сұрақтан/);
 });
 
-test("fifteen local practice variants each require 20 unique questions and the 10/6/4 split", () => {
+test("twenty-five local practice variants each require 20 unique questions and the 10/6/4 split", () => {
   const subject = { id: "math-literacy", name: "Математикалық сауаттылық" };
   const questions = [];
-  for (let variant = 1; variant <= 15; variant += 1) {
+  for (let variant = 1; variant <= 25; variant += 1) {
     for (let index = 0; index < 20; index += 1) {
       questions.push({
         id: `variant-${variant}-question-${index + 1}`, practiceVariant: variant, topicId: "topic-one",
@@ -195,16 +195,16 @@ test("fifteen local practice variants each require 20 unique questions and the 1
   }
   const bank = { subjectId: subject.id, topics: [{ id: "topic-one", title: "Үлгі тақырып", questions }] };
   const variants = getPracticeVariantCounts(bank, { includeDevelopmentContent: true });
-  assert.equal(variants.length, 15);
-  assert.deepEqual(variants.map((item) => item.ready), Array(15).fill(true));
+  assert.equal(variants.length, 25);
+  assert.deepEqual(variants.map((item) => item.ready), Array(25).fill(true));
   assert.equal(getPracticeVariantCounts(bank).filter((item) => item.ready).length, 0);
-  const selected = preparePracticeQuestions(subject, bank, 20, () => 0.42, { includeDevelopmentContent: true, variant: 15 });
+  const selected = preparePracticeQuestions(subject, bank, 20, () => 0.42, { includeDevelopmentContent: true, variant: 25 });
   assert.equal(selected.length, 20);
-  assert.equal(selected.every((item) => item.practiceVariant === 15), true);
-  assert.equal(isValidPracticeSelection(subject, bank, selected, { includeDevelopmentContent: true, variant: 15 }), true);
-  assert.throws(() => preparePracticeQuestions(subject, bank, 20, () => 0.42, { variant: 15 }), /20 бірегей/);
-  questions.find((item) => item.practiceVariant === 15).reviewStatus = "auto-validated";
-  assert.equal(getPracticeVariantCounts(bank, { includeDevelopmentContent: true })[14].ready, false);
+  assert.equal(selected.every((item) => item.practiceVariant === 25), true);
+  assert.equal(isValidPracticeSelection(subject, bank, selected, { includeDevelopmentContent: true, variant: 25 }), true);
+  assert.throws(() => preparePracticeQuestions(subject, bank, 20, () => 0.42, { variant: 25 }), /20 бірегей/);
+  questions.find((item) => item.practiceVariant === 25).reviewStatus = "auto-validated";
+  assert.equal(getPracticeVariantCounts(bank, { includeDevelopmentContent: true })[24].ready, false);
 });
 
 test("full exam builder assembles a 120 question, 140 point combo", async () => {
@@ -364,9 +364,9 @@ test("source-verified status records the exact check without inventing a human r
   const question = { id: "q", subjectId: "s", topicId: "t", difficulty: "easy", questionType: "single-choice", language: "kk", prompt: "Сұрақ?", answers: ["Дұрыс", "Қате"], correctIndex: 0, explanation: "Есеппен тексерілді.", author: "Daiyn оқу материалы", source: { type: "original", reference: "OpenStax Algebra, 1.2", url: "https://openstax.org/books/algebra-and-trigonometry-2e/pages/1-2-exponents-and-scientific-notation" }, sourceVerification: { checkedAt: "2026-12-07", method: "calculation-and-source-comparison", checkedClaim: "Дәреже қасиеті мен есептелген мән дереккөздегі ережемен салыстырылды." }, reviewStatus: "source-verified", subtopic: "Дәреже", learningObjective: "Дәреже қасиетін қолдану", officialSection: "Сандар", practiceVariant: 1, version: 1, updatedAt: "2026-12-07", license: "Internal original item; rights review pending", maxPoints: 1 };
   const errors = validateQuestion(question, "s", new Set(["t"]));
   assert.deepEqual(errors, []);
-  assert.deepEqual(validateQuestion({ ...question, practiceVariant: 15 }, "s", new Set(["t"])), []);
-  assert.ok(validateQuestion({ ...question, practiceVariant: 16 }, "s", new Set(["t"]))
-    .some((message) => message.includes("practiceVariant 1–15")));
+  assert.deepEqual(validateQuestion({ ...question, practiceVariant: 25 }, "s", new Set(["t"])), []);
+  assert.ok(validateQuestion({ ...question, practiceVariant: 26 }, "s", new Set(["t"]))
+    .some((message) => message.includes("practiceVariant 1–25")));
   assert.equal("reviewerId" in question, false);
   assert.ok(validateQuestion({ ...question, sourceVerification: undefined }, "s", new Set(["t"])).some((message) => message.includes("source-verified мәртебесіне")));
 });
@@ -428,9 +428,10 @@ test("all manifest question banks validate and preserve their real review status
     assert.equal(subject.questionCount, questions.length);
     assert.equal(subject.approvedQuestionCount, 0);
     const checkedVariants = getPracticeVariantCounts(bank, { includeDevelopmentContent: true });
-    const expectedVariants = ["math-literacy", "reading-literacy", "mathematics", "physics", "geography", "chemistry", "biology"].includes(subject.id)
+    const expectedVariants = ["math-literacy", "reading-literacy", "mathematics", "physics", "geography", "chemistry", "biology", "informatics", "kazakhstan-history", "world-history", "english", "kazakh-language", "kazakh-literature", "russian-language", "russian-literature"].includes(subject.id)
       ? [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
       : [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+    if (["math-literacy", "reading-literacy", "kazakhstan-history", "mathematics"].includes(subject.id)) expectedVariants.push(12);
     assert.deepEqual(checkedVariants.filter((variant) => variant.ready).map((variant) => variant.variant), expectedVariants, subject.id);
     if (subject.id === "reading-literacy") {
       const variantEleven = questions.filter((question) => question.practiceVariant === 11);
@@ -583,7 +584,7 @@ test("all manifest question banks validate and preserve their real review status
     return sections.includes(question.officialSection) && question.subtopic && question.learningObjective;
   }));
   assert.equal(sourceVerified, count - drafts);
-  assert.equal(practiceQuestions, 3340);
+  assert.equal(practiceQuestions, 3580);
   for (const combo of config.profileCombos) {
     const exam = prepareFullExamQuestions(manifest.subjects, banks, config, combo, () => 0.43, { includeSourceVerified: true });
     assert.equal(exam.length, 120, combo.join(" + "));
@@ -610,9 +611,9 @@ test("all manifest question banks validate and preserve their real review status
     }
   }
   const variants = getPracticeVariantCounts(mathBank, { includeDevelopmentContent: true });
-  assert.equal(variants.length, 15);
-  assert.deepEqual(variants.slice(0, 11).map((variant) => variant.ready), Array(11).fill(true));
-  assert.deepEqual(variants.slice(11).map((variant) => variant.ready), Array(4).fill(false));
+  assert.equal(variants.length, 25);
+  assert.deepEqual(variants.slice(0, 12).map((variant) => variant.ready), Array(12).fill(true));
+  assert.deepEqual(variants.slice(12).map((variant) => variant.ready), Array(13).fill(false));
   for (const variant of variants.filter((entry) => entry.ready)) {
     const prepared = preparePracticeQuestions({ id: "math-literacy", name: "Математикалық сауаттылық" }, mathBank, 20, () => 0.31, { includeDevelopmentContent: true, variant: variant.variant });
     assert.equal(prepared.length, 20);
@@ -916,4 +917,92 @@ test("every navigation button points to a rendered page", async () => {
   const viewMap = source.match(/const views = \{([^}]+)\}/)?.[1] || "";
   const pages = new Set([...viewMap.matchAll(/([a-z-]+):\s*[a-zA-Z]+View/g)].map((match) => match[1]));
   for (const view of buttons) assert.ok(pages.has(view), `missing page for ${view}`);
+});
+
+test("personal practice respects difficulty, topic and preview eligibility", async () => {
+  const subject = { id: "mathematics", name: "Математика" };
+  const bank = await json("site/data/questions/mathematics.json");
+  const quiz = preparePersonalQuestions(subject, bank, { diagnostic: true, includeDevelopmentContent: true }, () => 0.25);
+  assert.equal(quiz.length, 12);
+  assert.equal(new Set(quiz.map((item) => item.id)).size, 12);
+  assert.ok(new Set(quiz.map((item) => item.topicId)).size > 3);
+  for (const [difficulty, count] of Object.entries(difficultyQuotas(12))) {
+    assert.equal(quiz.filter((item) => item.difficulty === difficulty).length, count);
+  }
+  for (const question of quiz.filter((item) => item.questionType.endsWith("single-choice"))) {
+    const original = bank.topics.flatMap((topic) => topic.questions).find((item) => item.id === question.id);
+    assert.equal(question.answers[question.correctIndex], original.answers[original.correctIndex]);
+  }
+  const first = quiz[0];
+  const focused = preparePersonalQuestions(subject, bank, { topicId: first.topicId, difficulty: first.difficulty, includeDevelopmentContent: true });
+  assert.ok(focused.length > 0 && focused.length <= 10);
+  assert.ok(focused.every((item) => item.topicId === first.topicId && item.difficulty === first.difficulty));
+  assert.throws(() => preparePersonalQuestions(subject, bank), RangeError);
+  assert.match(diagnosticLevel({ percent: 0, unanswered: 12 }, 12), /жауап аз/);
+  assert.match(diagnosticLevel({ percent: 83, unanswered: 0 }, 12), /меңгерілген/);
+});
+
+test("adaptive plan respects exam date, score gap, due items and time already scheduled", () => {
+  const subjects = ["a", "b", "c", "d", "e"];
+  const progress = {
+    ...emptyProgress(),
+    studyProfile: { examDate: "2026-12-17", targetScore: 110, profileSubjectIds: ["d", "e"] },
+    attempts: [{ mode: "full-exam", date: "2026-12-13", total: 120, points: 80, maxPoints: 140,
+      bySubject: subjects.map((subjectId) => ({ subjectId })),
+      byTopic: [{ subjectId: "d", topicId: "angles", topic: "Angles", total: 6, points: 2, maxPoints: 6 }] }],
+    reviewItems: [{ dueAt: "2026-12-14", question: { subjectId: "d" } }],
+    minutesByDate: { "2026-12-14": 10 },
+    tasks: [{ date: "2026-12-15", minutes: 20, done: false }],
+  };
+  const plan = buildAdaptivePlan(progress, "2026-12-14", subjects);
+  assert.equal(plan.daysLeft, 3);
+  assert.equal(plan.scoreGap, 30);
+  assert.deepEqual(plan.days.map(({ date, minutes, action }) => [date, minutes, action]), [
+    ["2026-12-14", 20, "review"], ["2026-12-15", 10, "practice"], ["2026-12-16", 30, "practice"],
+  ]);
+  assert.equal(plan.days[1].topicId, "angles");
+  assert.deepEqual(buildAdaptivePlan(progress, "2026-12-17", subjects).days, []);
+  assert.equal(buildAdaptivePlan(progress, "2026-12-14", ["a", "b", "c", "d", "f"]).baseline, null);
+  assert.equal(normalizeProgress(progress).studyProfile.examDate, "2026-12-17");
+  assert.equal(normalizeProgress({ studyProfile: { examDate: "2026-02-30" } }).studyProfile.examDate, null);
+  const availability = [0, 25, 15, null, 30, 45, 0];
+  progress.studyProfile.weeklyMinutes = availability;
+  assert.deepEqual(normalizeProgress(progress).studyProfile.weeklyMinutes, availability);
+  assert.equal(normalizeProgress({ studyProfile: { weeklyMinutes: [0, 1, 0, 0, 0, 0, 0] } }).studyProfile.weeklyMinutes, undefined);
+  assert.deepEqual(buildAdaptivePlan(progress, "2026-12-14", subjects).days.map(({ date, minutes, action }) => [date, minutes, action]), [
+    ["2026-12-15", 5, "review"], ["2026-12-16", 15, "practice"],
+  ]);
+});
+
+test("weekly and monthly progress distinguish zero scores from absent attempts", () => {
+  const attempts = [{ date: "2026-12-14", percent: 0 }, { date: "2026-12-14", percent: 90 }, { date: "2026-11-15", percent: 90 }];
+  const week = progressSeries(attempts, { "2026-12-14": 30 }, "2026-12-14", "week");
+  assert.equal(week.length, 7);
+  assert.equal(week[0].percent, null);
+  assert.deepEqual(week.at(-1), { start: "2026-12-14", end: "2026-12-14", minutes: 30, attempts: 2, percent: 45 });
+  const month = progressSeries(attempts, {}, "2026-12-14", "month");
+  assert.equal(month.length, 6);
+  assert.equal(month[0].start, "2026-11-15");
+  assert.equal(month[0].percent, 90);
+  assert.equal(progressSeries([{ date: "2026-12-14", percent: 0 }], {}, "2026-12-14", "week").at(-1).percent, 0);
+});
+
+test("results comparison requires a shared scope, format and score scale", () => {
+  const base = { mode: "subject-practice", title: "Математика · 1-нұсқа · 20 сұрақ", total: 20, maxPoints: 20, bySubject: [{ subjectId: "mathematics" }] };
+  assert.equal(attemptComparisonKey(base), attemptComparisonKey({ ...base, mode: undefined, title: "Математика · 2-нұсқа · 20 сұрақ" }));
+  assert.notEqual(attemptComparisonKey(base), attemptComparisonKey({ ...base, bySubject: [{ subjectId: "physics" }] }));
+  assert.notEqual(attemptComparisonKey(base), attemptComparisonKey({ ...base, maxPoints: 30 }));
+  assert.notEqual(attemptComparisonKey(base), attemptComparisonKey({ ...base, mode: "personal-practice" }));
+});
+
+test("goal progress includes only full exams with the selected five subjects", () => {
+  const scope = ["a", "b", "c", "d", "e"];
+  const record = { mode: "full-exam", points: 87, maxPoints: 140, total: 120, date: "2026-12-14",
+    bySubject: scope.map((subjectId) => ({ subjectId })) };
+  const prior = { ...record, mode: undefined, date: "2026-12-12", points: 73 };
+  assert.deepEqual(comparableFullExamAttempts([
+    prior, { ...record, mode: "diagnostic" }, record, { ...record, points: 142 },
+    { ...record, bySubject: [...record.bySubject.slice(0, 4), { subjectId: "x" }] },
+  ], scope).map((attempt) => attempt.points), [87, 73]);
+  assert.deepEqual(comparableFullExamAttempts([record], scope.slice(0, 3)), []);
 });
