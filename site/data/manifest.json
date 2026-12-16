@@ -549,7 +549,7 @@
       "name": "Қазақстан тарихы",
       "icon": "⌁",
       "mandatory": true,
-      "questionCount": 225,
+      "questionCount": 245,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakhstan-history.json",
       "topics": [
@@ -687,6 +687,16 @@
           "id": "v11-soviet-society",
           "title": "Кеңестік Қазақстанның ғылымы, мәдениеті және қоғамы",
           "questionCount": 19
+        },
+        {
+          "id": "v12-independence-institutions",
+          "title": "Тәуелсіздіктің алғашқы жылдарындағы институттар",
+          "questionCount": 11
+        },
+        {
+          "id": "v12-public-international",
+          "title": "Тәуелсіз Қазақстанның қоғамдық және халықаралық оқиғалары",
+          "questionCount": 9
         }
       ],
       "approvedBreakdown": {
@@ -708,7 +718,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 225
+      "availableQuestionCount": 245
     },
     {
       "id": "mathematics",
