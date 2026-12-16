@@ -725,7 +725,7 @@
       "name": "Математика",
       "icon": "∑",
       "mandatory": false,
-      "questionCount": 239,
+      "questionCount": 259,
       "approvedQuestionCount": 0,
       "file": "./questions/mathematics.json",
       "topics": [
@@ -888,6 +888,26 @@
           "id": "v11-oblique-triangles",
           "title": "Сүйір және доғал бұрышты үшбұрыштар",
           "questionCount": 20
+        },
+        {
+          "id": "v12-function-composition",
+          "title": "Функция ережесі және композиция",
+          "questionCount": 6
+        },
+        {
+          "id": "v12-graph-transformations",
+          "title": "Функция графигін түрлендіру",
+          "questionCount": 5
+        },
+        {
+          "id": "v12-inverse-function",
+          "title": "Кері функция және бірмәнділік",
+          "questionCount": 5
+        },
+        {
+          "id": "v12-exponential-logarithmic",
+          "title": "Көрсеткіш пен логарифм байланысы",
+          "questionCount": 4
         }
       ],
       "approvedBreakdown": {
@@ -909,7 +929,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 239
+      "availableQuestionCount": 259
     },
     {
       "id": "physics",
