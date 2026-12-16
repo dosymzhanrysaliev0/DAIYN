@@ -431,7 +431,7 @@ test("all manifest question banks validate and preserve their real review status
     const expectedVariants = ["math-literacy", "reading-literacy", "mathematics", "physics", "geography", "chemistry", "biology", "informatics", "kazakhstan-history", "world-history", "english", "kazakh-language", "kazakh-literature", "russian-language", "russian-literature"].includes(subject.id)
       ? [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
       : [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
-    if (subject.id === "math-literacy") expectedVariants.push(12);
+    if (["math-literacy", "reading-literacy"].includes(subject.id)) expectedVariants.push(12);
     assert.deepEqual(checkedVariants.filter((variant) => variant.ready).map((variant) => variant.variant), expectedVariants, subject.id);
     if (subject.id === "reading-literacy") {
       const variantEleven = questions.filter((question) => question.practiceVariant === 11);
@@ -584,7 +584,7 @@ test("all manifest question banks validate and preserve their real review status
     return sections.includes(question.officialSection) && question.subtopic && question.learningObjective;
   }));
   assert.equal(sourceVerified, count - drafts);
-  assert.equal(practiceQuestions, 3520);
+  assert.equal(practiceQuestions, 3540);
   for (const combo of config.profileCombos) {
     const exam = prepareFullExamQuestions(manifest.subjects, banks, config, combo, () => 0.43, { includeSourceVerified: true });
     assert.equal(exam.length, 120, combo.join(" + "));

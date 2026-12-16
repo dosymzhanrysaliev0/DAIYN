@@ -223,7 +223,7 @@
       "name": "Оқу сауаттылығы",
       "icon": "¶",
       "mandatory": true,
-      "questionCount": 224,
+      "questionCount": 244,
       "approvedQuestionCount": 0,
       "file": "./questions/reading-literacy.json",
       "topics": [
@@ -501,6 +501,26 @@
           "id": "text-v11-neighborhood-observation",
           "title": "Аудандық ашық дерек байқауы",
           "questionCount": 5
+        },
+        {
+          "id": "reading-literacy-v12-night-sky",
+          "title": "Екі бақылау кеші",
+          "questionCount": 5
+        },
+        {
+          "id": "reading-literacy-v12-shared-mill",
+          "title": "Ауладағы диірмен тас",
+          "questionCount": 5
+        },
+        {
+          "id": "reading-literacy-v12-course-envelopes",
+          "title": "Таңдау парағы",
+          "questionCount": 5
+        },
+        {
+          "id": "reading-literacy-v12-winter-shrubs",
+          "title": "Қар басқан бұталар",
+          "questionCount": 5
         }
       ],
       "approvedBreakdown": {
@@ -522,7 +542,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 224
+      "availableQuestionCount": 244
     },
     {
       "id": "kazakhstan-history",

@@ -7720,189 +7720,64 @@
       "title": "Сандық талқылау",
       "questions": [
         {
-          "id": "math-literacy-v11-01",
-          "subjectId": "math-literacy",
-          "topicId": "v11-numeric-reasoning",
-          "practiceVariant": 11,
-          "difficulty": "easy",
-          "questionType": "single-choice",
-          "language": "kk",
+          "id": "math-literacy-v11-01", "subjectId": "math-literacy", "topicId": "v11-numeric-reasoning", "practiceVariant": 11,
+          "difficulty": "easy", "questionType": "single-choice", "language": "kk",
           "prompt": "Қоймадағы жүктің массасы 18,6 кг еді. Одан 4,75 кг алынып, кейін 2,4 кг қосылды. Жүктің соңғы массасы қанша?",
-          "answers": [
-            "16,25 кг",
-            "16,35 кг",
-            "20,15 кг",
-            "15,85 кг"
-          ],
-          "correctIndex": 0,
+          "answers": ["16,25 кг", "16,35 кг", "20,15 кг", "15,85 кг"], "correctIndex": 0,
           "explanation": "18,60 − 4,75 + 2,40 = 16,25 кг.",
-          "subtopic": "Ондық бөлшектерді қосу және азайту",
-          "learningObjective": "Өлшем бірлігі бірдей ондық шамалардың өзгерісін есептеу",
-          "officialSection": "Сандық талқылау",
+          "subtopic": "Ондық бөлшектерді қосу және азайту", "learningObjective": "Өлшем бірлігі бірдей ондық шамалардың өзгерісін есептеу", "officialSection": "Сандық талқылау",
           "author": "DAIYN авторлық жоба (AI көмегімен құрастырылды; адам сараптамасы қажет)",
-          "source": {
-            "type": "original",
-            "reference": "OpenStax Prealgebra 2e, 5.2 Decimal Operations",
-            "url": "https://openstax.org/books/prealgebra-2e/pages/5-2-decimal-operations"
-          },
-          "sourceVerification": {
-            "checkedAt": "2026-12-14",
-            "method": "calculation-and-source-comparison",
-            "checkedClaim": "Дереккөз ондық бөлшектердің үтірлерін туралап қосу/азайтуды көрсетеді. 18.60−4.75+2.40=16.25 кг."
-          },
-          "reviewStatus": "source-verified",
-          "version": 1,
-          "updatedAt": "2026-12-14",
-          "license": "unresolved; авторлық құқық сараптамасы қажет",
-          "maxPoints": 1
+          "source": {"type": "original", "reference": "OpenStax Prealgebra 2e, 5.2 Decimal Operations", "url": "https://openstax.org/books/prealgebra-2e/pages/5-2-decimal-operations"},
+          "sourceVerification": {"checkedAt": "2026-12-14", "method": "calculation-and-source-comparison", "checkedClaim": "Дереккөз ондық бөлшектердің үтірлерін туралап қосу/азайтуды көрсетеді. 18.60−4.75+2.40=16.25 кг."},
+          "reviewStatus": "source-verified", "version": 1, "updatedAt": "2026-12-14", "license": "unresolved; авторлық құқық сараптамасы қажет", "maxPoints": 1
         },
         {
-          "id": "math-literacy-v11-02",
-          "subjectId": "math-literacy",
-          "topicId": "v11-numeric-reasoning",
-          "practiceVariant": 11,
-          "difficulty": "easy",
-          "questionType": "single-choice",
-          "language": "kk",
+          "id": "math-literacy-v11-02", "subjectId": "math-literacy", "topicId": "v11-numeric-reasoning", "practiceVariant": 11,
+          "difficulty": "easy", "questionType": "single-choice", "language": "kk",
           "prompt": "Мозаикада 18 ақ және 30 көк тақтайша бар. Ақ тақтайшалар санының барлық тақтайша санына қатынасын ықшамда.",
-          "answers": [
-            "3:8",
-            "3:5",
-            "5:8",
-            "8:3"
-          ],
-          "correctIndex": 0,
+          "answers": ["3:8", "3:5", "5:8", "8:3"], "correctIndex": 0,
           "explanation": "Барлығы 48 тақтайша. 18:48 қатынасын 6-ға қысқартсақ, 3:8 болады.",
-          "subtopic": "Қатынасты ықшамдау",
-          "learningObjective": "Бір өлшемдегі екі шаманың қатынасын қысқартылған түрде жазу",
-          "officialSection": "Сандық талқылау",
+          "subtopic": "Қатынасты ықшамдау", "learningObjective": "Бір өлшемдегі екі шаманың қатынасын қысқартылған түрде жазу", "officialSection": "Сандық талқылау",
           "author": "DAIYN авторлық жоба (AI көмегімен құрастырылды; адам сараптамасы қажет)",
-          "source": {
-            "type": "original",
-            "reference": "OpenStax Prealgebra 2e, 5.6 Ratios and Rate",
-            "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate"
-          },
-          "sourceVerification": {
-            "checkedAt": "2026-12-14",
-            "method": "calculation-and-source-comparison",
-            "checkedClaim": "Дереккөз қатынасты бөлшек ретінде жазып, ортақ көбейткішке бөліп ықшамдайды. 18/(18+30)=18/48=3/8."
-          },
-          "reviewStatus": "source-verified",
-          "version": 1,
-          "updatedAt": "2026-12-14",
-          "license": "unresolved; авторлық құқық сараптамасы қажет",
-          "maxPoints": 1
+          "source": {"type": "original", "reference": "OpenStax Prealgebra 2e, 5.6 Ratios and Rate", "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate"},
+          "sourceVerification": {"checkedAt": "2026-12-14", "method": "calculation-and-source-comparison", "checkedClaim": "Дереккөз қатынасты бөлшек ретінде жазып, ортақ көбейткішке бөліп ықшамдайды. 18/(18+30)=18/48=3/8."},
+          "reviewStatus": "source-verified", "version": 1, "updatedAt": "2026-12-14", "license": "unresolved; авторлық құқық сараптамасы қажет", "maxPoints": 1
         },
         {
-          "id": "math-literacy-v11-03",
-          "subjectId": "math-literacy",
-          "topicId": "v11-numeric-reasoning",
-          "practiceVariant": 11,
-          "difficulty": "easy",
-          "questionType": "single-choice",
-          "language": "kk",
+          "id": "math-literacy-v11-03", "subjectId": "math-literacy", "topicId": "v11-numeric-reasoning", "practiceVariant": 11,
+          "difficulty": "easy", "questionType": "single-choice", "language": "kk",
           "prompt": "Көлемі 85 л аквариумға су оның сыйымдылығының 2/5 бөлігіне дейін құйылды. Аквариумда неше литр су бар?",
-          "answers": [
-            "34 л",
-            "30 л",
-            "42,5 л",
-            "51 л"
-          ],
-          "correctIndex": 0,
+          "answers": ["34 л", "30 л", "42,5 л", "51 л"], "correctIndex": 0,
           "explanation": "85 × 2/5 = 17 × 2 = 34 л.",
-          "subtopic": "Санның бөлшек бөлігін табу",
-          "learningObjective": "Бөлшек арқылы берілген үлесті бүтін шамадан есептеу",
-          "officialSection": "Сандық талқылау",
+          "subtopic": "Санның бөлшек бөлігін табу", "learningObjective": "Бөлшек арқылы берілген үлесті бүтін шамадан есептеу", "officialSection": "Сандық талқылау",
           "author": "DAIYN авторлық жоба (AI көмегімен құрастырылды; адам сараптамасы қажет)",
-          "source": {
-            "type": "original",
-            "reference": "OpenStax Prealgebra 2e, 4.2 Multiply and Divide Fractions",
-            "url": "https://openstax.org/books/prealgebra-2e/pages/4-2-multiply-and-divide-fractions"
-          },
-          "sourceVerification": {
-            "checkedAt": "2026-12-14",
-            "method": "calculation-and-source-comparison",
-            "checkedClaim": "Дереккөз бөлшектерді көбейту ережесін береді. 85×2/5=34 л."
-          },
-          "reviewStatus": "source-verified",
-          "version": 1,
-          "updatedAt": "2026-12-14",
-          "license": "unresolved; авторлық құқық сараптамасы қажет",
-          "maxPoints": 1
+          "source": {"type": "original", "reference": "OpenStax Prealgebra 2e, 4.2 Multiply and Divide Fractions", "url": "https://openstax.org/books/prealgebra-2e/pages/4-2-multiply-and-divide-fractions"},
+          "sourceVerification": {"checkedAt": "2026-12-14", "method": "calculation-and-source-comparison", "checkedClaim": "Дереккөз бөлшектерді көбейту ережесін береді. 85×2/5=34 л."},
+          "reviewStatus": "source-verified", "version": 1, "updatedAt": "2026-12-14", "license": "unresolved; авторлық құқық сараптамасы қажет", "maxPoints": 1
         },
         {
-          "id": "math-literacy-v11-04",
-          "subjectId": "math-literacy",
-          "topicId": "v11-numeric-reasoning",
-          "practiceVariant": 11,
-          "difficulty": "medium",
-          "questionType": "single-choice",
-          "language": "kk",
+          "id": "math-literacy-v11-04", "subjectId": "math-literacy", "topicId": "v11-numeric-reasoning", "practiceVariant": 11,
+          "difficulty": "medium", "questionType": "single-choice", "language": "kk",
           "prompt": "Көлік 180 км жолға 12,6 л жанармай жұмсады. Осындай шығын тұрақты болса, 100 км-ге шаққандағы шығын неше литр?",
-          "answers": [
-            "6 л",
-            "6,3 л",
-            "7 л",
-            "70 л"
-          ],
-          "correctIndex": 2,
+          "answers": ["6 л", "6,3 л", "7 л", "70 л"], "correctIndex": 2,
           "explanation": "100 км-ге шақтау: 12,6/180 × 100 = 7 л.",
-          "subtopic": "Бірлікке шаққандағы шығын",
-          "learningObjective": "Берілген қатынастан 100 бірлікке сәйкес мәнді есептеу",
-          "officialSection": "Сандық талқылау",
+          "subtopic": "Бірлікке шаққандағы шығын", "learningObjective": "Берілген қатынастан 100 бірлікке сәйкес мәнді есептеу", "officialSection": "Сандық талқылау",
           "author": "DAIYN авторлық жоба (AI көмегімен құрастырылды; адам сараптамасы қажет)",
-          "source": {
-            "type": "original",
-            "reference": "OpenStax Prealgebra 2e, 5.6 Ratios and Rate",
-            "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate"
-          },
-          "sourceVerification": {
-            "checkedAt": "2026-12-14",
-            "method": "calculation-and-source-comparison",
-            "checkedClaim": "Дереккөз бірлік мөлшерді қатынас арқылы есептеуді түсіндіреді. 12.6/180×100=7 л/100 км."
-          },
-          "reviewStatus": "source-verified",
-          "version": 1,
-          "updatedAt": "2026-12-14",
-          "license": "unresolved; авторлық құқық сараптамасы қажет",
-          "maxPoints": 1
+          "source": {"type": "original", "reference": "OpenStax Prealgebra 2e, 5.6 Ratios and Rate", "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate"},
+          "sourceVerification": {"checkedAt": "2026-12-14", "method": "calculation-and-source-comparison", "checkedClaim": "Дереккөз бірлік мөлшерді қатынас арқылы есептеуді түсіндіреді. 12.6/180×100=7 л/100 км."},
+          "reviewStatus": "source-verified", "version": 1, "updatedAt": "2026-12-14", "license": "unresolved; авторлық құқық сараптамасы қажет", "maxPoints": 1
         },
         {
-          "id": "math-literacy-v11-05",
-          "subjectId": "math-literacy",
-          "topicId": "v11-numeric-reasoning",
-          "practiceVariant": 11,
-          "difficulty": "hard",
-          "questionType": "single-choice",
-          "language": "kk",
+          "id": "math-literacy-v11-05", "subjectId": "math-literacy", "topicId": "v11-numeric-reasoning", "practiceVariant": 11,
+          "difficulty": "hard", "questionType": "single-choice", "language": "kk",
           "prompt": "Ыдыс өз сыйымдылығының 4/5 бөлігіне дейін толған еді. Одан 12 л су алынған соң 28 л қалды. Ыдыстың толық сыйымдылығы қанша?",
-          "answers": [
-            "40 л",
-            "45 л",
-            "50 л",
-            "60 л"
-          ],
-          "correctIndex": 2,
+          "answers": ["40 л", "45 л", "50 л", "60 л"], "correctIndex": 2,
           "explanation": "Бастапқы су көлемі 28+12=40 л. Бұл сыйымдылықтың 4/5 бөлігі, сондықтан 40÷(4/5)=50 л.",
-          "subtopic": "Бөлшек үлесі бойынша бүтінді табу",
-          "learningObjective": "Бүтін шаманың белгілі бөлшек үлесі мен өзгерісі арқылы бастапқы мәнді табу",
-          "officialSection": "Сандық талқылау",
+          "subtopic": "Бөлшек үлесі бойынша бүтінді табу", "learningObjective": "Бүтін шаманың белгілі бөлшек үлесі мен өзгерісі арқылы бастапқы мәнді табу", "officialSection": "Сандық талқылау",
           "author": "DAIYN авторлық жоба (AI көмегімен құрастырылды; адам сараптамасы қажет)",
-          "source": {
-            "type": "original",
-            "reference": "OpenStax Prealgebra 2e, 4.2 Multiply and Divide Fractions",
-            "url": "https://openstax.org/books/prealgebra-2e/pages/4-2-multiply-and-divide-fractions"
-          },
-          "sourceVerification": {
-            "checkedAt": "2026-12-14",
-            "method": "calculation-and-source-comparison",
-            "checkedClaim": "Бөлшекке бөлу кері бөлшекке көбейтуге тең. 28+12=40 л; 40÷(4/5)=50 л."
-          },
-          "reviewStatus": "source-verified",
-          "version": 1,
-          "updatedAt": "2026-12-14",
-          "license": "unresolved; авторлық құқық сараптамасы қажет",
-          "maxPoints": 1
+          "source": {"type": "original", "reference": "OpenStax Prealgebra 2e, 4.2 Multiply and Divide Fractions", "url": "https://openstax.org/books/prealgebra-2e/pages/4-2-multiply-and-divide-fractions"},
+          "sourceVerification": {"checkedAt": "2026-12-14", "method": "calculation-and-source-comparison", "checkedClaim": "Бөлшекке бөлу кері бөлшекке көбейтуге тең. 28+12=40 л; 40÷(4/5)=50 л."},
+          "reviewStatus": "source-verified", "version": 1, "updatedAt": "2026-12-14", "license": "unresolved; авторлық құқық сараптамасы қажет", "maxPoints": 1
         }
       ]
     },
@@ -7911,189 +7786,64 @@
       "title": "Анықсыздық",
       "questions": [
         {
-          "id": "math-literacy-v11-06",
-          "subjectId": "math-literacy",
-          "topicId": "v11-uncertainty",
-          "practiceVariant": 11,
-          "difficulty": "easy",
-          "questionType": "single-choice",
-          "language": "kk",
+          "id": "math-literacy-v11-06", "subjectId": "math-literacy", "topicId": "v11-uncertainty", "practiceVariant": 11,
+          "difficulty": "easy", "questionType": "single-choice", "language": "kk",
           "prompt": "1-ден 10-ға дейінгі бүтін сандардың бірі тең ықтималдықпен таңдалады. Таңдалған санның 3-ке еселі болу ықтималдығы қандай?",
-          "answers": [
-            "1/10",
-            "2/10",
-            "3/10",
-            "1/2"
-          ],
-          "correctIndex": 2,
+          "answers": ["1/10", "2/10", "3/10", "1/2"], "correctIndex": 2,
           "explanation": "3, 6 және 9 — шартқа сай үш нәтиже. Ықтималдық 3/10.",
-          "subtopic": "Тең мүмкіндікті нәтижелер",
-          "learningObjective": "Қолайлы нәтижелер үлесінен оқиға ықтималдығын табу",
-          "officialSection": "Анықсыздық",
+          "subtopic": "Тең мүмкіндікті нәтижелер", "learningObjective": "Қолайлы нәтижелер үлесінен оқиға ықтималдығын табу", "officialSection": "Анықсыздық",
           "author": "DAIYN авторлық жоба (AI көмегімен құрастырылды; адам сараптамасы қажет)",
-          "source": {
-            "type": "original",
-            "reference": "OpenStax Introductory Statistics 2e, 3.1 Terminology",
-            "url": "https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology"
-          },
-          "sourceVerification": {
-            "checkedAt": "2026-12-14",
-            "method": "calculation-and-source-comparison",
-            "checkedClaim": "Тең ықтималды нәтижелерде P(A)=қолайлы нәтижелер/барлық нәтижелер. 3/10 нәтижесі 0 мен 1 аралығында."
-          },
-          "reviewStatus": "source-verified",
-          "version": 1,
-          "updatedAt": "2026-12-14",
-          "license": "unresolved; авторлық құқық сараптамасы қажет",
-          "maxPoints": 1
+          "source": {"type": "original", "reference": "OpenStax Introductory Statistics 2e, 3.1 Terminology", "url": "https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology"},
+          "sourceVerification": {"checkedAt": "2026-12-14", "method": "calculation-and-source-comparison", "checkedClaim": "Тең ықтималды нәтижелерде P(A)=қолайлы нәтижелер/барлық нәтижелер. 3/10 нәтижесі 0 мен 1 аралығында."},
+          "reviewStatus": "source-verified", "version": 1, "updatedAt": "2026-12-14", "license": "unresolved; авторлық құқық сараптамасы қажет", "maxPoints": 1
         },
         {
-          "id": "math-literacy-v11-07",
-          "subjectId": "math-literacy",
-          "topicId": "v11-uncertainty",
-          "practiceVariant": 11,
-          "difficulty": "easy",
-          "questionType": "single-choice",
-          "language": "kk",
+          "id": "math-literacy-v11-07", "subjectId": "math-literacy", "topicId": "v11-uncertainty", "practiceVariant": 11,
+          "difficulty": "easy", "questionType": "single-choice", "language": "kk",
           "prompt": "Күнделікті жол жүру уақыты 8, 9, 10, 11, 12 және 70 минут болды. Әдеттегі уақытты сипаттау үшін қай көрсеткіш орындырақ?",
-          "answers": [
-            "Ауқым",
-            "Медиана",
-            "Ең үлкен мән",
-            "Арифметикалық орта"
-          ],
-          "correctIndex": 1,
+          "answers": ["Ауқым", "Медиана", "Ең үлкен мән", "Арифметикалық орта"], "correctIndex": 1,
           "explanation": "70 минут — қалған мәндерден алшақ. Қатардың медианасы (10+11)/2=10,5 минут; шеткі мән орташаға қатты әсер етеді.",
-          "subtopic": "Шеткі мәні бар деректердің орталығы",
-          "learningObjective": "Шеткі мәннің әсерін ескеріп, деректер орталығын сипаттайтын өлшемді таңдау",
-          "officialSection": "Анықсыздық",
+          "subtopic": "Шеткі мәні бар деректердің орталығы", "learningObjective": "Шеткі мәннің әсерін ескеріп, деректер орталығын сипаттайтын өлшемді таңдау", "officialSection": "Анықсыздық",
           "author": "DAIYN авторлық жоба (AI көмегімен құрастырылды; адам сараптамасы қажет)",
-          "source": {
-            "type": "original",
-            "reference": "OpenStax Introductory Statistics 2e, 2.5 Measures of the Center of the Data",
-            "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data"
-          },
-          "sourceVerification": {
-            "checkedAt": "2026-12-14",
-            "method": "calculation-and-source-comparison",
-            "checkedClaim": "Дереккөз шеткі мәндер болғанда медиана нақты шеткі мәндерден азырақ әсерленетінін айтады. Медиана 10.5."
-          },
-          "reviewStatus": "source-verified",
-          "version": 1,
-          "updatedAt": "2026-12-14",
-          "license": "unresolved; авторлық құқық сараптамасы қажет",
-          "maxPoints": 1
+          "source": {"type": "original", "reference": "OpenStax Introductory Statistics 2e, 2.5 Measures of the Center of the Data", "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data"},
+          "sourceVerification": {"checkedAt": "2026-12-14", "method": "calculation-and-source-comparison", "checkedClaim": "Дереккөз шеткі мәндер болғанда медиана нақты шеткі мәндерден азырақ әсерленетінін айтады. Медиана 10.5."},
+          "reviewStatus": "source-verified", "version": 1, "updatedAt": "2026-12-14", "license": "unresolved; авторлық құқық сараптамасы қажет", "maxPoints": 1
         },
         {
-          "id": "math-literacy-v11-08",
-          "subjectId": "math-literacy",
-          "topicId": "v11-uncertainty",
-          "practiceVariant": 11,
-          "difficulty": "medium",
-          "questionType": "single-choice",
-          "language": "kk",
+          "id": "math-literacy-v11-08", "subjectId": "math-literacy", "topicId": "v11-uncertainty", "practiceVariant": 11,
+          "difficulty": "medium", "questionType": "single-choice", "language": "kk",
           "prompt": "Сегіз күнде тіркелген өтініш саны өсу ретімен берілген: 6, 8, 9, 12, 15, 17, 20, 24. Осы деректердің медианасы нешеге тең?",
-          "answers": [
-            "12",
-            "13",
-            "13,5",
-            "15"
-          ],
-          "correctIndex": 2,
+          "answers": ["12", "13", "13,5", "15"], "correctIndex": 2,
           "explanation": "Сегіз мән болғандықтан, медиана — төртінші және бесінші мәндердің орташа саны: (12+15)/2=13,5.",
-          "subtopic": "Жұп көлемді деректердің медианасы",
-          "learningObjective": "Реттелген жұп көлемді деректер қатарынан медиананы есептеу",
-          "officialSection": "Анықсыздық",
+          "subtopic": "Жұп көлемді деректердің медианасы", "learningObjective": "Реттелген жұп көлемді деректер қатарынан медиананы есептеу", "officialSection": "Анықсыздық",
           "author": "DAIYN авторлық жоба (AI көмегімен құрастырылды; адам сараптамасы қажет)",
-          "source": {
-            "type": "original",
-            "reference": "OpenStax Introductory Statistics 2e, 2.5 Measures of the Center of the Data",
-            "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data"
-          },
-          "sourceVerification": {
-            "checkedAt": "2026-12-14",
-            "method": "calculation-and-source-comparison",
-            "checkedClaim": "Дереккөз жұп көлемді реттелген қатарда екі ортаңғы мәннің орташасын алуды көрсетеді. (12+15)/2=13.5."
-          },
-          "reviewStatus": "source-verified",
-          "version": 1,
-          "updatedAt": "2026-12-14",
-          "license": "unresolved; авторлық құқық сараптамасы қажет",
-          "maxPoints": 1
+          "source": {"type": "original", "reference": "OpenStax Introductory Statistics 2e, 2.5 Measures of the Center of the Data", "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data"},
+          "sourceVerification": {"checkedAt": "2026-12-14", "method": "calculation-and-source-comparison", "checkedClaim": "Дереккөз жұп көлемді реттелген қатарда екі ортаңғы мәннің орташасын алуды көрсетеді. (12+15)/2=13.5."},
+          "reviewStatus": "source-verified", "version": 1, "updatedAt": "2026-12-14", "license": "unresolved; авторлық құқық сараптамасы қажет", "maxPoints": 1
         },
         {
-          "id": "math-literacy-v11-09",
-          "subjectId": "math-literacy",
-          "topicId": "v11-uncertainty",
-          "practiceVariant": 11,
-          "difficulty": "medium",
-          "questionType": "single-choice",
-          "language": "kk",
+          "id": "math-literacy-v11-09", "subjectId": "math-literacy", "topicId": "v11-uncertainty", "practiceVariant": 11,
+          "difficulty": "medium", "questionType": "single-choice", "language": "kk",
           "prompt": "24 қатысушының 13-і робототехникаға, 11-і сурет үйірмесіне жазылған. 5 қатысушы екі үйірмеге де қатысады. Кездейсоқ таңдалған адамның кемінде бір үйірмеге қатысу ықтималдығы қандай?",
-          "answers": [
-            "19/24",
-            "24/24",
-            "13/24",
-            "1/4"
-          ],
-          "correctIndex": 0,
+          "answers": ["19/24", "24/24", "13/24", "1/4"], "correctIndex": 0,
           "explanation": "Ортақ 5 қатысушыны екі рет санамау керек: (13+11−5)/24=19/24.",
-          "subtopic": "Қиылысатын оқиғалардың бірігуі",
-          "learningObjective": "Ортақ нәтижені шегеріп, кемінде бір оқиғаның ықтималдығын табу",
-          "officialSection": "Анықсыздық",
+          "subtopic": "Қиылысатын оқиғалардың бірігуі", "learningObjective": "Ортақ нәтижені шегеріп, кемінде бір оқиғаның ықтималдығын табу", "officialSection": "Анықсыздық",
           "author": "DAIYN авторлық жоба (AI көмегімен құрастырылды; адам сараптамасы қажет)",
-          "source": {
-            "type": "original",
-            "reference": "OpenStax Introductory Statistics 2e, 3.3 Two Basic Rules of Probability",
-            "url": "https://openstax.org/books/introductory-statistics-2e/pages/3-3-two-basic-rules-of-probability"
-          },
-          "sourceVerification": {
-            "checkedAt": "2026-12-14",
-            "method": "calculation-and-source-comparison",
-            "checkedClaim": "Қосу ережесі P(A OR B)=P(A)+P(B)-P(A AND B). Қолайлы адам саны 13+11−5=19, ықтималдық 19/24."
-          },
-          "reviewStatus": "source-verified",
-          "version": 1,
-          "updatedAt": "2026-12-14",
-          "license": "unresolved; авторлық құқық сараптамасы қажет",
-          "maxPoints": 1
+          "source": {"type": "original", "reference": "OpenStax Introductory Statistics 2e, 3.3 Two Basic Rules of Probability", "url": "https://openstax.org/books/introductory-statistics-2e/pages/3-3-two-basic-rules-of-probability"},
+          "sourceVerification": {"checkedAt": "2026-12-14", "method": "calculation-and-source-comparison", "checkedClaim": "Қосу ережесі P(A OR B)=P(A)+P(B)-P(A AND B). Қолайлы адам саны 13+11−5=19, ықтималдық 19/24."},
+          "reviewStatus": "source-verified", "version": 1, "updatedAt": "2026-12-14", "license": "unresolved; авторлық құқық сараптамасы қажет", "maxPoints": 1
         },
         {
-          "id": "math-literacy-v11-10",
-          "subjectId": "math-literacy",
-          "topicId": "v11-uncertainty",
-          "practiceVariant": 11,
-          "difficulty": "hard",
-          "questionType": "single-choice",
-          "language": "kk",
+          "id": "math-literacy-v11-10", "subjectId": "math-literacy", "topicId": "v11-uncertainty", "practiceVariant": 11,
+          "difficulty": "hard", "questionType": "single-choice", "language": "kk",
           "prompt": "Әділ алты қырлы текше лақтырылып, A–D әріптері бар төрт секторлы тілше айналдырылады. Текшеде жұп сан шығу немесе текшеде 5 түсіп, тілше A секторына тоқтау оқиғаларының кемінде бірі орындалу ықтималдығы қандай?",
-          "answers": [
-            "1/2",
-            "13/24",
-            "7/12",
-            "5/24"
-          ],
-          "correctIndex": 1,
+          "answers": ["1/2", "13/24", "7/12", "5/24"], "correctIndex": 1,
           "explanation": "6×4=24 тең мүмкіндікті жұп нәтиже бар. Жұп санға 12 нәтиже, ал (5,A) шартына тағы бір нәтиже сай; (12+1)/24=13/24.",
-          "subtopic": "Құрама тәжірибедегі оқиғалар",
-          "learningObjective": "Екі тәжірибенің нәтижелер кеңістігін санап, қиылыспайтын оқиғалардың бірігуін есептеу",
-          "officialSection": "Анықсыздық",
+          "subtopic": "Құрама тәжірибедегі оқиғалар", "learningObjective": "Екі тәжірибенің нәтижелер кеңістігін санап, қиылыспайтын оқиғалардың бірігуін есептеу", "officialSection": "Анықсыздық",
           "author": "DAIYN авторлық жоба (AI көмегімен құрастырылды; адам сараптамасы қажет)",
-          "source": {
-            "type": "original",
-            "reference": "OpenStax Introductory Statistics 2e, 3.3 Two Basic Rules of Probability",
-            "url": "https://openstax.org/books/introductory-statistics-2e/pages/3-3-two-basic-rules-of-probability"
-          },
-          "sourceVerification": {
-            "checkedAt": "2026-12-14",
-            "method": "calculation-and-source-comparison",
-            "checkedClaim": "24 тең ықтималды нәтиже бар; жұп санға 12, ал (5,A)-ға 1 нәтиже сәйкес. Қиылыспайтын оқиғалар үшін ықтималдықтар қосылып, 13/24 шығады."
-          },
-          "reviewStatus": "source-verified",
-          "version": 1,
-          "updatedAt": "2026-12-14",
-          "license": "unresolved; авторлық құқық сараптамасы қажет",
-          "maxPoints": 1
+          "source": {"type": "original", "reference": "OpenStax Introductory Statistics 2e, 3.3 Two Basic Rules of Probability", "url": "https://openstax.org/books/introductory-statistics-2e/pages/3-3-two-basic-rules-of-probability"},
+          "sourceVerification": {"checkedAt": "2026-12-14", "method": "calculation-and-source-comparison", "checkedClaim": "24 тең ықтималды нәтиже бар; жұп санға 12, ал (5,A)-ға 1 нәтиже сәйкес. Қиылыспайтын оқиғалар үшін ықтималдықтар қосылып, 13/24 шығады."},
+          "reviewStatus": "source-verified", "version": 1, "updatedAt": "2026-12-14", "license": "unresolved; авторлық құқық сараптамасы қажет", "maxPoints": 1
         }
       ]
     },
@@ -8102,189 +7852,64 @@
       "title": "Өзгерістер мен тәуелділіктер",
       "questions": [
         {
-          "id": "math-literacy-v11-11",
-          "subjectId": "math-literacy",
-          "topicId": "v11-dependencies",
-          "practiceVariant": 11,
-          "difficulty": "easy",
-          "questionType": "single-choice",
-          "language": "kk",
+          "id": "math-literacy-v11-11", "subjectId": "math-literacy", "topicId": "v11-dependencies", "practiceVariant": 11,
+          "difficulty": "easy", "questionType": "single-choice", "language": "kk",
           "prompt": "Жаяу жүргінші жолы көлденең бағытта 36 м жүргенде 9 м биіктейді. Биіктеудің көлденең қашықтыққа қатынасы қандай?",
-          "answers": [
-            "1/4",
-            "1/3",
-            "4",
-            "2/9"
-          ],
-          "correctIndex": 0,
+          "answers": ["1/4", "1/3", "4", "2/9"], "correctIndex": 0,
           "explanation": "Көлбеулік коэффициенті тік өзгерісті көлденең өзгеріске бөлу арқылы табылады: 9/36=1/4.",
-          "subtopic": "Көлбеулікті тік және көлденең өзгерістен табу",
-          "learningObjective": "Екі шаманың өзгерісі берілгенде олардың қатынасын есептеу",
-          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "subtopic": "Көлбеулікті тік және көлденең өзгерістен табу", "learningObjective": "Екі шаманың өзгерісі берілгенде олардың қатынасын есептеу", "officialSection": "Өзгерістер мен тәуелділіктер",
           "author": "DAIYN авторлық жоба (AI көмегімен құрастырылды; адам сараптамасы қажет)",
-          "source": {
-            "type": "original",
-            "reference": "OpenStax Prealgebra 2e, 11.4 Understand Slope of a Line",
-            "url": "https://openstax.org/books/prealgebra-2e/pages/11-4-understand-slope-of-a-line"
-          },
-          "sourceVerification": {
-            "checkedAt": "2026-12-14",
-            "method": "calculation-and-source-comparison",
-            "checkedClaim": "Дереккөз көлбеулікті rise/run деп анықтайды. 9 м/36 м=1/4."
-          },
-          "reviewStatus": "source-verified",
-          "version": 1,
-          "updatedAt": "2026-12-14",
-          "license": "unresolved; авторлық құқық сараптамасы қажет",
-          "maxPoints": 1
+          "source": {"type": "original", "reference": "OpenStax Prealgebra 2e, 11.4 Understand Slope of a Line", "url": "https://openstax.org/books/prealgebra-2e/pages/11-4-understand-slope-of-a-line"},
+          "sourceVerification": {"checkedAt": "2026-12-14", "method": "calculation-and-source-comparison", "checkedClaim": "Дереккөз көлбеулікті rise/run деп анықтайды. 9 м/36 м=1/4."},
+          "reviewStatus": "source-verified", "version": 1, "updatedAt": "2026-12-14", "license": "unresolved; авторлық құқық сараптамасы қажет", "maxPoints": 1
         },
         {
-          "id": "math-literacy-v11-12",
-          "subjectId": "math-literacy",
-          "topicId": "v11-dependencies",
-          "practiceVariant": 11,
-          "difficulty": "easy",
-          "questionType": "single-choice",
-          "language": "kk",
+          "id": "math-literacy-v11-12", "subjectId": "math-literacy", "topicId": "v11-dependencies", "practiceVariant": 11,
+          "difficulty": "easy", "questionType": "single-choice", "language": "kk",
           "prompt": "Бірдей 14 шам бірге 42 Вт қуат тұтынады. Осындай 6 шамның қуаты қанша болады?",
-          "answers": [
-            "12 Вт",
-            "18 Вт",
-            "24 Вт",
-            "36 Вт"
-          ],
-          "correctIndex": 1,
+          "answers": ["12 Вт", "18 Вт", "24 Вт", "36 Вт"], "correctIndex": 1,
           "explanation": "Бір шамның қуаты 42/14=3 Вт. Алты шам: 6×3=18 Вт.",
-          "subtopic": "Тура пропорционал тәуелділік",
-          "learningObjective": "Бірдей бірліктер саны өзгергенде жалпы шамның тура пропорционал өзгерісін есептеу",
-          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "subtopic": "Тура пропорционал тәуелділік", "learningObjective": "Бірдей бірліктер саны өзгергенде жалпы шамның тура пропорционал өзгерісін есептеу", "officialSection": "Өзгерістер мен тәуелділіктер",
           "author": "DAIYN авторлық жоба (AI көмегімен құрастырылды; адам сараптамасы қажет)",
-          "source": {
-            "type": "original",
-            "reference": "OpenStax Prealgebra 2e, 6.5 Solve Proportions and their Applications",
-            "url": "https://openstax.org/books/prealgebra-2e/pages/6-5-solve-proportions-and-their-applications"
-          },
-          "sourceVerification": {
-            "checkedAt": "2026-12-14",
-            "method": "calculation-and-source-comparison",
-            "checkedClaim": "Дереккөз тең қатынастарды пропорция ретінде модельдейді. 42/14=3 Вт/шам; 3×6=18 Вт."
-          },
-          "reviewStatus": "source-verified",
-          "version": 1,
-          "updatedAt": "2026-12-14",
-          "license": "unresolved; авторлық құқық сараптамасы қажет",
-          "maxPoints": 1
+          "source": {"type": "original", "reference": "OpenStax Prealgebra 2e, 6.5 Solve Proportions and their Applications", "url": "https://openstax.org/books/prealgebra-2e/pages/6-5-solve-proportions-and-their-applications"},
+          "sourceVerification": {"checkedAt": "2026-12-14", "method": "calculation-and-source-comparison", "checkedClaim": "Дереккөз тең қатынастарды пропорция ретінде модельдейді. 42/14=3 Вт/шам; 3×6=18 Вт."},
+          "reviewStatus": "source-verified", "version": 1, "updatedAt": "2026-12-14", "license": "unresolved; авторлық құқық сараптамасы қажет", "maxPoints": 1
         },
         {
-          "id": "math-literacy-v11-13",
-          "subjectId": "math-literacy",
-          "topicId": "v11-dependencies",
-          "practiceVariant": 11,
-          "difficulty": "easy",
-          "questionType": "single-choice",
-          "language": "kk",
+          "id": "math-literacy-v11-13", "subjectId": "math-literacy", "topicId": "v11-dependencies", "practiceVariant": 11,
+          "difficulty": "easy", "questionType": "single-choice", "language": "kk",
           "prompt": "Өндірілген заттардың жалпы массасы M килограммен M=120+35t формуласымен есептеледі. Мұндағы t — жұмыс сағаты. 8 сағаттан кейінгі масса қанша?",
-          "answers": [
-            "280 кг",
-            "400 кг",
-            "960 кг",
-            "1 080 кг"
-          ],
-          "correctIndex": 1,
+          "answers": ["280 кг", "400 кг", "960 кг", "1 080 кг"], "correctIndex": 1,
           "explanation": "t орнына 8 қоямыз: M=120+35×8=120+280=400 кг.",
-          "subtopic": "Сызықтық формуладағы мәнді есептеу",
-          "learningObjective": "Айнымалысы берілген сызықтық өрнекке мән қойып, нәтижесін есептеу",
-          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "subtopic": "Сызықтық формуладағы мәнді есептеу", "learningObjective": "Айнымалысы берілген сызықтық өрнекке мән қойып, нәтижесін есептеу", "officialSection": "Өзгерістер мен тәуелділіктер",
           "author": "DAIYN авторлық жоба (AI көмегімен құрастырылды; адам сараптамасы қажет)",
-          "source": {
-            "type": "original",
-            "reference": "OpenStax Prealgebra 2e, 2.2 Evaluate, Simplify, and Translate Expressions",
-            "url": "https://openstax.org/books/prealgebra-2e/pages/2-2-evaluate-simplify-and-translate-expressions"
-          },
-          "sourceVerification": {
-            "checkedAt": "2026-12-14",
-            "method": "calculation-and-source-comparison",
-            "checkedClaim": "Дереккөз айнымалының орнына сан қойып, амалдардың ретімен есептеуді сипаттайды. 120+35×8=400 кг."
-          },
-          "reviewStatus": "source-verified",
-          "version": 1,
-          "updatedAt": "2026-12-14",
-          "license": "unresolved; авторлық құқық сараптамасы қажет",
-          "maxPoints": 1
+          "source": {"type": "original", "reference": "OpenStax Prealgebra 2e, 2.2 Evaluate, Simplify, and Translate Expressions", "url": "https://openstax.org/books/prealgebra-2e/pages/2-2-evaluate-simplify-and-translate-expressions"},
+          "sourceVerification": {"checkedAt": "2026-12-14", "method": "calculation-and-source-comparison", "checkedClaim": "Дереккөз айнымалының орнына сан қойып, амалдардың ретімен есептеуді сипаттайды. 120+35×8=400 кг."},
+          "reviewStatus": "source-verified", "version": 1, "updatedAt": "2026-12-14", "license": "unresolved; авторлық құқық сараптамасы қажет", "maxPoints": 1
         },
         {
-          "id": "math-literacy-v11-14",
-          "subjectId": "math-literacy",
-          "topicId": "v11-dependencies",
-          "practiceVariant": 11,
-          "difficulty": "medium",
-          "questionType": "single-choice",
-          "language": "kk",
+          "id": "math-literacy-v11-14", "subjectId": "math-literacy", "topicId": "v11-dependencies", "practiceVariant": 11,
+          "difficulty": "medium", "questionType": "single-choice", "language": "kk",
           "prompt": "Екі шеберхананың төлемі x тапсырыс санына тәуелді. Біріншісі 1 400 ₸ тұрақты ақы және әр тапсырысқа 600 ₸, екіншісі 2 600 ₸ тұрақты ақы және әр тапсырысқа 360 ₸ алады. Төлемдері қай тапсырыс санында тең?",
-          "answers": [
-            "4",
-            "5",
-            "6",
-            "8"
-          ],
-          "correctIndex": 1,
+          "answers": ["4", "5", "6", "8"], "correctIndex": 1,
           "explanation": "1 400+600x=2 600+360x теңдеуінен 240x=1 200, сондықтан x=5.",
-          "subtopic": "Екі сызықтық төлемнің теңесуі",
-          "learningObjective": "Екі сызықтық тәуелділікті теңестіріп, қиылысу мәнін табу",
-          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "subtopic": "Екі сызықтық төлемнің теңесуі", "learningObjective": "Екі сызықтық тәуелділікті теңестіріп, қиылысу мәнін табу", "officialSection": "Өзгерістер мен тәуелділіктер",
           "author": "DAIYN авторлық жоба (AI көмегімен құрастырылды; адам сараптамасы қажет)",
-          "source": {
-            "type": "original",
-            "reference": "OpenStax Prealgebra 2e, 8.3 Solve Equations with Variables and Constants on Both Sides",
-            "url": "https://openstax.org/books/prealgebra-2e/pages/8-3-solve-equations-with-variables-and-constants-on-both-sides"
-          },
-          "sourceVerification": {
-            "checkedAt": "2026-12-14",
-            "method": "calculation-and-source-comparison",
-            "checkedClaim": "Дереккөз айнымалы мен тұрақты мүшелер теңдеудің екі жағында болатын теңдеулерді шешуді көрсетеді. Теңдеуден x=5."
-          },
-          "reviewStatus": "source-verified",
-          "version": 1,
-          "updatedAt": "2026-12-14",
-          "license": "unresolved; авторлық құқық сараптамасы қажет",
-          "maxPoints": 1
+          "source": {"type": "original", "reference": "OpenStax Prealgebra 2e, 8.3 Solve Equations with Variables and Constants on Both Sides", "url": "https://openstax.org/books/prealgebra-2e/pages/8-3-solve-equations-with-variables-and-constants-on-both-sides"},
+          "sourceVerification": {"checkedAt": "2026-12-14", "method": "calculation-and-source-comparison", "checkedClaim": "Дереккөз айнымалы мен тұрақты мүшелер теңдеудің екі жағында болатын теңдеулерді шешуді көрсетеді. Теңдеуден x=5."},
+          "reviewStatus": "source-verified", "version": 1, "updatedAt": "2026-12-14", "license": "unresolved; авторлық құқық сараптамасы қажет", "maxPoints": 1
         },
         {
-          "id": "math-literacy-v11-15",
-          "subjectId": "math-literacy",
-          "topicId": "v11-dependencies",
-          "practiceVariant": 11,
-          "difficulty": "hard",
-          "questionType": "single-choice",
-          "language": "kk",
+          "id": "math-literacy-v11-15", "subjectId": "math-literacy", "topicId": "v11-dependencies", "practiceVariant": 11,
+          "difficulty": "hard", "questionType": "single-choice", "language": "kk",
           "prompt": "Залда барлығы 12 үстел бар: әр үстел не 4, не 6 орындық. Барлық үстелде 58 орын болса, 6 орындық үстел нешеу?",
-          "answers": [
-            "4",
-            "5",
-            "6",
-            "7"
-          ],
-          "correctIndex": 1,
+          "answers": ["4", "5", "6", "7"], "correctIndex": 1,
           "explanation": "x — 6 орындық үстел саны: 6x+4(12−x)=58. Бұдан 48+2x=58, демек x=5.",
-          "subtopic": "Екі түрлі бірлік санынан теңдеу құру",
-          "learningObjective": "Белгісіз бірліктер санына қатысты тәуелділікті теңдеу арқылы модельдеу",
-          "officialSection": "Өзгерістер мен тәуелділіктер",
+          "subtopic": "Екі түрлі бірлік санынан теңдеу құру", "learningObjective": "Белгісіз бірліктер санына қатысты тәуелділікті теңдеу арқылы модельдеу", "officialSection": "Өзгерістер мен тәуелділіктер",
           "author": "DAIYN авторлық жоба (AI көмегімен құрастырылды; адам сараптамасы қажет)",
-          "source": {
-            "type": "original",
-            "reference": "OpenStax Prealgebra 2e, 8.3 Solve Equations with Variables and Constants on Both Sides",
-            "url": "https://openstax.org/books/prealgebra-2e/pages/8-3-solve-equations-with-variables-and-constants-on-both-sides"
-          },
-          "sourceVerification": {
-            "checkedAt": "2026-12-14",
-            "method": "calculation-and-source-comparison",
-            "checkedClaim": "Модель 6x+4(12−x)=58, одан x=5. Орнына қойып тексеру: 5×6+7×4=58."
-          },
-          "reviewStatus": "source-verified",
-          "version": 1,
-          "updatedAt": "2026-12-14",
-          "license": "unresolved; авторлық құқық сараптамасы қажет",
-          "maxPoints": 1
+          "source": {"type": "original", "reference": "OpenStax Prealgebra 2e, 8.3 Solve Equations with Variables and Constants on Both Sides", "url": "https://openstax.org/books/prealgebra-2e/pages/8-3-solve-equations-with-variables-and-constants-on-both-sides"},
+          "sourceVerification": {"checkedAt": "2026-12-14", "method": "calculation-and-source-comparison", "checkedClaim": "Модель 6x+4(12−x)=58, одан x=5. Орнына қойып тексеру: 5×6+7×4=58."},
+          "reviewStatus": "source-verified", "version": 1, "updatedAt": "2026-12-14", "license": "unresolved; авторлық құқық сараптамасы қажет", "maxPoints": 1
         }
       ]
     },
@@ -8293,189 +7918,64 @@
       "title": "Кеңістік пен форма",
       "questions": [
         {
-          "id": "math-literacy-v11-16",
-          "subjectId": "math-literacy",
-          "topicId": "v11-space-and-shape",
-          "practiceVariant": 11,
-          "difficulty": "easy",
-          "questionType": "single-choice",
-          "language": "kk",
+          "id": "math-literacy-v11-16", "subjectId": "math-literacy", "topicId": "v11-space-and-shape", "practiceVariant": 11,
+          "difficulty": "easy", "questionType": "single-choice", "language": "kk",
           "prompt": "Түзу бойындағы екі іргелес бұрыштың біреуі 118° болса, екінші бұрыш неше градус?",
-          "answers": [
-            "52°",
-            "62°",
-            "72°",
-            "118°"
-          ],
-          "correctIndex": 1,
+          "answers": ["52°", "62°", "72°", "118°"], "correctIndex": 1,
           "explanation": "Түзу бұрыш 180°-қа тең: 180°−118°=62°.",
-          "subtopic": "Сыбайлас бұрыштар",
-          "learningObjective": "Түзу бұрышты құрайтын іргелес бұрыштардың қосындысын пайдалану",
-          "officialSection": "Кеңістік пен форма",
+          "subtopic": "Сыбайлас бұрыштар", "learningObjective": "Түзу бұрышты құрайтын іргелес бұрыштардың қосындысын пайдалану", "officialSection": "Кеңістік пен форма",
           "author": "DAIYN авторлық жоба (AI көмегімен құрастырылды; адам сараптамасы қажет)",
-          "source": {
-            "type": "original",
-            "reference": "OpenStax Prealgebra 2e, 9.3 Use Properties of Angles, Triangles, and the Pythagorean Theorem",
-            "url": "https://openstax.org/books/prealgebra-2e/pages/9-3-use-properties-of-angles-triangles-and-the-pythagorean-theorem"
-          },
-          "sourceVerification": {
-            "checkedAt": "2026-12-14",
-            "method": "calculation-and-source-comparison",
-            "checkedClaim": "Дереккөз сыбайлас бұрыштардың қосындысы 180° екенін анықтайды. 180°−118°=62°."
-          },
-          "reviewStatus": "source-verified",
-          "version": 1,
-          "updatedAt": "2026-12-14",
-          "license": "unresolved; авторлық құқық сараптамасы қажет",
-          "maxPoints": 1
+          "source": {"type": "original", "reference": "OpenStax Prealgebra 2e, 9.3 Use Properties of Angles, Triangles, and the Pythagorean Theorem", "url": "https://openstax.org/books/prealgebra-2e/pages/9-3-use-properties-of-angles-triangles-and-the-pythagorean-theorem"},
+          "sourceVerification": {"checkedAt": "2026-12-14", "method": "calculation-and-source-comparison", "checkedClaim": "Дереккөз сыбайлас бұрыштардың қосындысы 180° екенін анықтайды. 180°−118°=62°."},
+          "reviewStatus": "source-verified", "version": 1, "updatedAt": "2026-12-14", "license": "unresolved; авторлық құқық сараптамасы қажет", "maxPoints": 1
         },
         {
-          "id": "math-literacy-v11-17",
-          "subjectId": "math-literacy",
-          "topicId": "v11-space-and-shape",
-          "practiceVariant": 11,
-          "difficulty": "easy",
-          "questionType": "single-choice",
-          "language": "kk",
+          "id": "math-literacy-v11-17", "subjectId": "math-literacy", "topicId": "v11-space-and-shape", "practiceVariant": 11,
+          "difficulty": "easy", "questionType": "single-choice", "language": "kk",
           "prompt": "Координаталық жазықтықта P(−4; 3) нүктесі қай ширекте орналасады?",
-          "answers": [
-            "I ширек",
-            "II ширек",
-            "III ширек",
-            "IV ширек"
-          ],
-          "correctIndex": 1,
+          "answers": ["I ширек", "II ширек", "III ширек", "IV ширек"], "correctIndex": 1,
           "explanation": "x координатасы теріс, y координатасы оң; демек нүкте II ширекте орналасқан.",
-          "subtopic": "Координаталық жазықтықтағы ширек",
-          "learningObjective": "Координаталар таңбалары бойынша нүктенің ширегін анықтау",
-          "officialSection": "Кеңістік пен форма",
+          "subtopic": "Координаталық жазықтықтағы ширек", "learningObjective": "Координаталар таңбалары бойынша нүктенің ширегін анықтау", "officialSection": "Кеңістік пен форма",
           "author": "DAIYN авторлық жоба (AI көмегімен құрастырылды; адам сараптамасы қажет)",
-          "source": {
-            "type": "original",
-            "reference": "OpenStax Prealgebra 2e, 11.1 Use the Rectangular Coordinate System",
-            "url": "https://openstax.org/books/prealgebra-2e/pages/11-1-use-the-rectangular-coordinate-system"
-          },
-          "sourceVerification": {
-            "checkedAt": "2026-12-14",
-            "method": "calculation-and-source-comparison",
-            "checkedClaim": "Дереккөз ширектерді x және y осьтеріндегі координата таңбаларымен анықтайды. (−4,3) II ширекте."
-          },
-          "reviewStatus": "source-verified",
-          "version": 1,
-          "updatedAt": "2026-12-14",
-          "license": "unresolved; авторлық құқық сараптамасы қажет",
-          "maxPoints": 1
+          "source": {"type": "original", "reference": "OpenStax Prealgebra 2e, 11.1 Use the Rectangular Coordinate System", "url": "https://openstax.org/books/prealgebra-2e/pages/11-1-use-the-rectangular-coordinate-system"},
+          "sourceVerification": {"checkedAt": "2026-12-14", "method": "calculation-and-source-comparison", "checkedClaim": "Дереккөз ширектерді x және y осьтеріндегі координата таңбаларымен анықтайды. (−4,3) II ширекте."},
+          "reviewStatus": "source-verified", "version": 1, "updatedAt": "2026-12-14", "license": "unresolved; авторлық құқық сараптамасы қажет", "maxPoints": 1
         },
         {
-          "id": "math-literacy-v11-18",
-          "subjectId": "math-literacy",
-          "topicId": "v11-space-and-shape",
-          "practiceVariant": 11,
-          "difficulty": "medium",
-          "questionType": "single-choice",
-          "language": "kk",
+          "id": "math-literacy-v11-18", "subjectId": "math-literacy", "topicId": "v11-space-and-shape", "practiceVariant": 11,
+          "difficulty": "medium", "questionType": "single-choice", "language": "kk",
           "prompt": "Трапеция тәрізді алаңның параллель қабырғалары 8 м және 14 м, ал биіктігі 5 м. Алаңның ауданы қанша?",
-          "answers": [
-            "45 м²",
-            "50 м²",
-            "55 м²",
-            "70 м²"
-          ],
-          "correctIndex": 2,
+          "answers": ["45 м²", "50 м²", "55 м²", "70 м²"], "correctIndex": 2,
           "explanation": "Трапеция ауданы параллель қабырғалар қосындысының жартысын биіктікке көбейту арқылы табылады: (8+14)×5/2=55 м².",
-          "subtopic": "Трапеция ауданы",
-          "learningObjective": "Трапецияның параллель қабырғалары мен биіктігі арқылы ауданын есептеу",
-          "officialSection": "Кеңістік пен форма",
+          "subtopic": "Трапеция ауданы", "learningObjective": "Трапецияның параллель қабырғалары мен биіктігі арқылы ауданын есептеу", "officialSection": "Кеңістік пен форма",
           "author": "DAIYN авторлық жоба (AI көмегімен құрастырылды; адам сараптамасы қажет)",
-          "source": {
-            "type": "original",
-            "reference": "OpenStax Prealgebra 2e, 9.4 Use Properties of Rectangles, Triangles, and Trapezoids",
-            "url": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
-          },
-          "sourceVerification": {
-            "checkedAt": "2026-12-14",
-            "method": "calculation-and-source-comparison",
-            "checkedClaim": "Дереккөз трапецияның геометриялық қасиеттері мен ауданын есептеуді қамтиды. (8+14)×5/2=55 м²."
-          },
-          "reviewStatus": "source-verified",
-          "version": 1,
-          "updatedAt": "2026-12-14",
-          "license": "unresolved; авторлық құқық сараптамасы қажет",
-          "maxPoints": 1
+          "source": {"type": "original", "reference": "OpenStax Prealgebra 2e, 9.4 Use Properties of Rectangles, Triangles, and Trapezoids", "url": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"},
+          "sourceVerification": {"checkedAt": "2026-12-14", "method": "calculation-and-source-comparison", "checkedClaim": "Дереккөз трапецияның геометриялық қасиеттері мен ауданын есептеуді қамтиды. (8+14)×5/2=55 м²."},
+          "reviewStatus": "source-verified", "version": 1, "updatedAt": "2026-12-14", "license": "unresolved; авторлық құқық сараптамасы қажет", "maxPoints": 1
         },
         {
-          "id": "math-literacy-v11-19",
-          "subjectId": "math-literacy",
-          "topicId": "v11-space-and-shape",
-          "practiceVariant": 11,
-          "difficulty": "medium",
-          "questionType": "single-choice",
-          "language": "kk",
+          "id": "math-literacy-v11-19", "subjectId": "math-literacy", "topicId": "v11-space-and-shape", "practiceVariant": 11,
+          "difficulty": "medium", "questionType": "single-choice", "language": "kk",
           "prompt": "Тікбұрышты үшбұрыштың катеттері 9 см және 12 см. Гипотенузасының ұзындығы қанша?",
-          "answers": [
-            "13 см",
-            "14 см",
-            "15 см",
-            "21 см"
-          ],
-          "correctIndex": 2,
+          "answers": ["13 см", "14 см", "15 см", "21 см"], "correctIndex": 2,
           "explanation": "Пифагор теоремасы бойынша гипотенузаның квадраты 9²+12²=225. Оның оң квадрат түбірі 15 см.",
-          "subtopic": "Пифагор теоремасы",
-          "learningObjective": "Катеттері берілген тікбұрышты үшбұрыштың гипотенузасын есептеу",
-          "officialSection": "Кеңістік пен форма",
+          "subtopic": "Пифагор теоремасы", "learningObjective": "Катеттері берілген тікбұрышты үшбұрыштың гипотенузасын есептеу", "officialSection": "Кеңістік пен форма",
           "author": "DAIYN авторлық жоба (AI көмегімен құрастырылды; адам сараптамасы қажет)",
-          "source": {
-            "type": "original",
-            "reference": "OpenStax Prealgebra 2e, 9.3 Use Properties of Angles, Triangles, and the Pythagorean Theorem",
-            "url": "https://openstax.org/books/prealgebra-2e/pages/9-3-use-properties-of-angles-triangles-and-the-pythagorean-theorem"
-          },
-          "sourceVerification": {
-            "checkedAt": "2026-12-14",
-            "method": "calculation-and-source-comparison",
-            "checkedClaim": "Дереккөз Пифагор теоремасын тікбұрышты үшбұрышқа қолданады. 9²+12²=225, √225=15 см."
-          },
-          "reviewStatus": "source-verified",
-          "version": 1,
-          "updatedAt": "2026-12-14",
-          "license": "unresolved; авторлық құқық сараптамасы қажет",
-          "maxPoints": 1
+          "source": {"type": "original", "reference": "OpenStax Prealgebra 2e, 9.3 Use Properties of Angles, Triangles, and the Pythagorean Theorem", "url": "https://openstax.org/books/prealgebra-2e/pages/9-3-use-properties-of-angles-triangles-and-the-pythagorean-theorem"},
+          "sourceVerification": {"checkedAt": "2026-12-14", "method": "calculation-and-source-comparison", "checkedClaim": "Дереккөз Пифагор теоремасын тікбұрышты үшбұрышқа қолданады. 9²+12²=225, √225=15 см."},
+          "reviewStatus": "source-verified", "version": 1, "updatedAt": "2026-12-14", "license": "unresolved; авторлық құқық сараптамасы қажет", "maxPoints": 1
         },
         {
-          "id": "math-literacy-v11-20",
-          "subjectId": "math-literacy",
-          "topicId": "v11-space-and-shape",
-          "practiceVariant": 11,
-          "difficulty": "hard",
-          "questionType": "single-choice",
-          "language": "kk",
+          "id": "math-literacy-v11-20", "subjectId": "math-literacy", "topicId": "v11-space-and-shape", "practiceVariant": 11,
+          "difficulty": "hard", "questionType": "single-choice", "language": "kk",
           "prompt": "Тік төртбұрыш пішінді көрме панносының өлшемі 18 м × 12 м. Оның ішінен табаны 8 м, биіктігі 5 м үшбұрыш пішінді бөлік боялмайды. Боялатын аудан қанша?",
-          "answers": [
-            "176 м²",
-            "196 м²",
-            "200 м²",
-            "216 м²"
-          ],
-          "correctIndex": 1,
+          "answers": ["176 м²", "196 м²", "200 м²", "216 м²"], "correctIndex": 1,
           "explanation": "Панно ауданы 18×12=216 м². Боялмайтын үшбұрыш ауданы 8×5/2=20 м². Қалған аудан 216−20=196 м².",
-          "subtopic": "Құрама фигураның ауданы",
-          "learningObjective": "Тік төртбұрыш ауданынан үшбұрыш ауданын алып тастау",
-          "officialSection": "Кеңістік пен форма",
+          "subtopic": "Құрама фигураның ауданы", "learningObjective": "Тік төртбұрыш ауданынан үшбұрыш ауданын алып тастау", "officialSection": "Кеңістік пен форма",
           "author": "DAIYN авторлық жоба (AI көмегімен құрастырылды; адам сараптамасы қажет)",
-          "source": {
-            "type": "original",
-            "reference": "OpenStax Prealgebra 2e, 9.4 Use Properties of Rectangles, Triangles, and Trapezoids",
-            "url": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
-          },
-          "sourceVerification": {
-            "checkedAt": "2026-12-14",
-            "method": "calculation-and-source-comparison",
-            "checkedClaim": "Дереккөз тік төртбұрыш пен үшбұрыш ауданын есептейді. 18×12−(8×5/2)=196 м²."
-          },
-          "reviewStatus": "source-verified",
-          "version": 1,
-          "updatedAt": "2026-12-14",
-          "license": "unresolved; авторлық құқық сараптамасы қажет",
-          "maxPoints": 1
+          "source": {"type": "original", "reference": "OpenStax Prealgebra 2e, 9.4 Use Properties of Rectangles, Triangles, and Trapezoids", "url": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"},
+          "sourceVerification": {"checkedAt": "2026-12-14", "method": "calculation-and-source-comparison", "checkedClaim": "Дереккөз тік төртбұрыш пен үшбұрыш ауданын есептейді. 18×12−(8×5/2)=196 м²."},
+          "reviewStatus": "source-verified", "version": 1, "updatedAt": "2026-12-14", "license": "unresolved; авторлық құқық сараптамасы қажет", "maxPoints": 1
         }
       ]
     },
