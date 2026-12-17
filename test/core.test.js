@@ -428,10 +428,13 @@ test("all manifest question banks validate and preserve their real review status
     assert.equal(subject.questionCount, questions.length);
     assert.equal(subject.approvedQuestionCount, 0);
     const checkedVariants = getPracticeVariantCounts(bank, { includeDevelopmentContent: true });
-    const expectedVariants = ["math-literacy", "reading-literacy", "mathematics", "physics", "geography", "chemistry", "biology", "informatics", "kazakhstan-history", "world-history", "english", "kazakh-language", "kazakh-literature", "russian-language", "russian-literature"].includes(subject.id)
-      ? [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
-      : [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
-    if (["math-literacy", "reading-literacy", "kazakhstan-history", "mathematics"].includes(subject.id)) expectedVariants.push(12);
+    const expectedVariantCount = {
+      "math-literacy": 20, mathematics: 20, physics: 18, chemistry: 18, informatics: 18,
+      biology: 16, geography: 16, english: 14, "kazakh-language": 14, "russian-language": 14,
+      "reading-literacy": 13, "kazakhstan-history": 13, "world-history": 12, law: 11,
+      "kazakh-literature": 12, "russian-literature": 12,
+    }[subject.id];
+    const expectedVariants = Array.from({ length: expectedVariantCount }, (_, index) => index + 1);
     assert.deepEqual(checkedVariants.filter((variant) => variant.ready).map((variant) => variant.variant), expectedVariants, subject.id);
     if (subject.id === "reading-literacy") {
       const variantEleven = questions.filter((question) => question.practiceVariant === 11);
@@ -584,7 +587,7 @@ test("all manifest question banks validate and preserve their real review status
     return sections.includes(question.officialSection) && question.subtopic && question.learningObjective;
   }));
   assert.equal(sourceVerified, count - drafts);
-  assert.equal(practiceQuestions, 3580);
+  assert.equal(practiceQuestions, 4820);
   for (const combo of config.profileCombos) {
     const exam = prepareFullExamQuestions(manifest.subjects, banks, config, combo, () => 0.43, { includeSourceVerified: true });
     assert.equal(exam.length, 120, combo.join(" + "));
@@ -612,8 +615,8 @@ test("all manifest question banks validate and preserve their real review status
   }
   const variants = getPracticeVariantCounts(mathBank, { includeDevelopmentContent: true });
   assert.equal(variants.length, 25);
-  assert.deepEqual(variants.slice(0, 12).map((variant) => variant.ready), Array(12).fill(true));
-  assert.deepEqual(variants.slice(12).map((variant) => variant.ready), Array(13).fill(false));
+  assert.deepEqual(variants.slice(0, 20).map((variant) => variant.ready), Array(20).fill(true));
+  assert.deepEqual(variants.slice(20).map((variant) => variant.ready), Array(5).fill(false));
   for (const variant of variants.filter((entry) => entry.ready)) {
     const prepared = preparePracticeQuestions({ id: "math-literacy", name: "Математикалық сауаттылық" }, mathBank, 20, () => 0.31, { includeDevelopmentContent: true, variant: variant.variant });
     assert.equal(prepared.length, 20);

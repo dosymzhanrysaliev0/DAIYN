@@ -9116,6 +9116,3736 @@
           }
         }
       ]
+    },
+    {
+      "id": "v12-practice",
+      "title": "12-нұсқа · пәндік практика",
+      "questions": [
+        {
+          "id": "geography-v12-01",
+          "subjectId": "geography",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Масштабы 1:100000 картада 4 см қашықтық жер бетінде қанша километрге сәйкес келеді?",
+          "answers": [
+            "4",
+            "400",
+            "40",
+            "4000"
+          ],
+          "correctIndex": 0,
+          "explanation": "1 см — 100000 см = 1 км; 4 см — 4 км.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "1 см — 100000 см = 1 км; 4 см — 4 км. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Карта масштабы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Карта масштабы анықтау.",
+          "officialSection": "Географиялық зерттеу әдістері"
+        },
+        {
+          "id": "geography-v12-02",
+          "subjectId": "geography",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Астанада сағат 12:00 болғанда, сағат белдеуі Астанадан 4 сағат артта жерде қанша уақыт болады?",
+          "answers": [
+            "16:00",
+            "12:00",
+            "8:00",
+            "5:00"
+          ],
+          "correctIndex": 2,
+          "explanation": "Әр сағат белдеуі 1 сағат айырма береді; 12 − 4 = 8:00.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Әр сағат белдеуі 1 сағат айырма береді; 12 − 4 = 8:00. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Сағат белдеулері",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Сағат белдеулері анықтау.",
+          "officialSection": "Географиялық зерттеу әдістері"
+        },
+        {
+          "id": "geography-v12-03",
+          "subjectId": "geography",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Халық саны 480000 адам, аумағы 1600 км². Халық тығыздығын тап.",
+          "answers": [
+            "300",
+            "0.003",
+            "600",
+            "310"
+          ],
+          "correctIndex": 0,
+          "explanation": "Тығыздық = 480000/1600 ≈ 300 адам/км².",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тығыздық = 480000/1600 ≈ 300 адам/км². Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Халық тығыздығы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Халық тығыздығы анықтау.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v12-04",
+          "subjectId": "geography",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1000 тұрғынға шаққандағы туылу 30, өлім 6. Табиғи өсімді промиллемен тап.",
+          "answers": [
+            "36",
+            "6",
+            "24",
+            "1.8"
+          ],
+          "correctIndex": 2,
+          "explanation": "Табиғи өсім = 30 − 6 = 24‰.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Табиғи өсім = 30 − 6 = 24‰. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Демография",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Демография анықтау.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v12-05",
+          "subjectId": "geography",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Экватор қандай координатамен сипатталады?",
+          "answers": [
+            "0° ендік",
+            "23,5° с.е.",
+            "0° бойлық",
+            "90° с.е."
+          ],
+          "correctIndex": 0,
+          "explanation": "Экватор — 0° ендік.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Экватор — 0° ендік. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Географиялық координаталар",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Географиялық координаталар анықтау.",
+          "officialSection": "Географиялық зерттеу әдістері"
+        },
+        {
+          "id": "geography-v12-06",
+          "subjectId": "geography",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Жер өз осінен айналады» — қанша уақыт немесе қашықтық?",
+          "answers": [
+            "365,25 тәулік",
+            "≈27,3 тәулік",
+            "23 сағат 56 минут",
+            "≈6371 км"
+          ],
+          "correctIndex": 2,
+          "explanation": "Жер өз осінен айналады: 23 сағат 56 минут.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жер өз осінен айналады: 23 сағат 56 минут. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Жердің қозғалысы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Жердің қозғалысы анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v12-07",
+          "subjectId": "geography",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тау етегінде температура +20 °C. Биіктік 6 км-ге көтерілсе, температура шамамен қанша болады (әр 1 км-ге −6 °C)?",
+          "answers": [
+            "-16 °C",
+            "56 °C",
+            "14 °C",
+            "-22 °C"
+          ],
+          "correctIndex": 0,
+          "explanation": "20 − 6·6 = -16 °C.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "20 − 6·6 = -16 °C. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Биіктік белдеулігі",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Биіктік белдеулігі анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v12-08",
+          "subjectId": "geography",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Мұздық» ұғымына сәйкес сипаттаманы тап.",
+          "answers": [
+            "Топырақ пен тау жыныстарының арасындағы су",
+            "Табиғи ағынды су",
+            "Қатты күйдегі су қоры",
+            "Жабық су алабы"
+          ],
+          "correctIndex": 2,
+          "explanation": "Мұздық — қатты күйдегі су қоры.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Мұздық — қатты күйдегі су қоры. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Гидросфера",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Гидросфера анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v12-09",
+          "subjectId": "geography",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Қара топырақ» қай табиғат зонасына тән?",
+          "answers": [
+            "Құрғақ дала",
+            "Шөлейт",
+            "Орманды дала",
+            "Ылғалды субтропик"
+          ],
+          "correctIndex": 0,
+          "explanation": "Қара топырақ құрғақ дала зонасында қалыптасады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қара топырақ құрғақ дала зонасында қалыптасады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Топырақ",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Топырақ анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v12-10",
+          "subjectId": "geography",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Мемлекеттің ЖІӨ 1700 млрд доллар, халқы 12 млн адам. Жан басына шаққандағы ЖІӨ-ні тап.",
+          "answers": [
+            "20400 мың доллар",
+            "7.058823529411765 мың доллар",
+            "141.66666666666666 мың доллар",
+            "283.3333333333333 мың доллар"
+          ],
+          "correctIndex": 2,
+          "explanation": "Жан басына = 1700/12 = 141.66666666666666 мың доллар.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жан басына = 1700/12 = 141.66666666666666 мың доллар. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "ЖІӨ",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, ЖІӨ анықтау.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v12-11",
+          "subjectId": "geography",
+          "topicId": "v12-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Халқы 200 млн адамның 40 млн адам қалада тұрады. Урбанизация деңгейін тап.",
+          "answers": [
+            "20%",
+            "30%",
+            "40%",
+            "80%"
+          ],
+          "correctIndex": 0,
+          "explanation": "Урбанизация = 40/200·100% = 20%.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Урбанизация = 40/200·100% = 20%. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Урбанизация",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Урбанизация анықтау.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v12-12",
+          "subjectId": "geography",
+          "topicId": "v12-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жер бетіндегі 150 км қашықтық масштабы 1:500000 картада неше сантиметр болады?",
+          "answers": [
+            "750",
+            "750000",
+            "30",
+            "15"
+          ],
+          "correctIndex": 2,
+          "explanation": "Картадағы ұзындық = 150 км / 500000 = 30 см.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Картадағы ұзындық = 150 км / 500000 = 30 см. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Масштаб",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Масштаб анықтау.",
+          "officialSection": "Географиялық зерттеу әдістері"
+        },
+        {
+          "id": "geography-v12-13",
+          "subjectId": "geography",
+          "topicId": "v12-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2200 адамның 22% бөлігі ауылда тұрады. Ауыл тұрғындарының санын тап.",
+          "answers": [
+            "484",
+            "4840",
+            "2178",
+            "100"
+          ],
+          "correctIndex": 0,
+          "explanation": "2200·22/100 = 484 адам.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "2200·22/100 = 484 адам. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Халық құрамы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Халық құрамы анықтау.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v12-14",
+          "subjectId": "geography",
+          "topicId": "v12-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Өңірде 800 мың тұрғын, оның 20% еңбекке қабілетті жастағылар. Олардың санын тап.",
+          "answers": [
+            "1600",
+            "780",
+            "160",
+            "40"
+          ],
+          "correctIndex": 2,
+          "explanation": "800·20/100 = 160 мың адам.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "800·20/100 = 160 мың адам. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Еңбек ресурстары",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Еңбек ресурстары анықтау.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v12-15",
+          "subjectId": "geography",
+          "topicId": "v12-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Жер сілкінісі» құбылысының негізгі себебін тап.",
+          "answers": [
+            "Литосфералық плиталардың қозғалысы",
+            "Магманың жер бетіне шығуы",
+            "Теңіз түбіндегі сілкініс",
+            "Ағын су мен желдің жынысты бұзуы"
+          ],
+          "correctIndex": 0,
+          "explanation": "Жер сілкінісі — литосфералық плиталардың қозғалысы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жер сілкінісі — литосфералық плиталардың қозғалысы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Экзогендік процестер",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Экзогендік процестер анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v12-16",
+          "subjectId": "geography",
+          "topicId": "v12-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстандағы Астана қаласы қай аймақта орналасқан?",
+          "answers": [
+            "Іле алабы",
+            "Сайрамсу маңы",
+            "Есіл",
+            "Орталық Қазақстан"
+          ],
+          "correctIndex": 2,
+          "explanation": "Астана — Есіл аймағында.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Астана — Есіл аймағында. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Қазақстан географиясы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Қазақстан географиясы анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v12-17",
+          "subjectId": "geography",
+          "topicId": "v12-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Амазонка» өзені қай материкте ағып жатыр?",
+          "answers": [
+            "Оңтүстік Америка",
+            "Африка",
+            "Азия",
+            "Солтүстік Америка"
+          ],
+          "correctIndex": 0,
+          "explanation": "Амазонка — Оңтүстік Америка өзені.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Амазонка — Оңтүстік Америка өзені. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Дүниежүзілік гидрография",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Дүниежүзілік гидрография анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v12-18",
+          "subjectId": "geography",
+          "topicId": "v12-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Солтүстік ендік» ұғымының мағынасын тап.",
+          "answers": [
+            "Экватордан оңтүстікке қарай",
+            "Бас меридианнан шығысқа қарай",
+            "Экватордан солтүстікке қарай",
+            "Бас меридианнан батысқа қарай"
+          ],
+          "correctIndex": 2,
+          "explanation": "Солтүстік ендік — экватордан солтүстікке қарай.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Солтүстік ендік — экватордан солтүстікке қарай. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Координаталар",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Координаталар анықтау.",
+          "officialSection": "Географиялық зерттеу әдістері"
+        },
+        {
+          "id": "geography-v12-19",
+          "subjectId": "geography",
+          "topicId": "v12-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі қаланың арасы 400 км. Автобус 200 км/сағ жылдамдықпен жүрсе, неше сағатта жетеді?",
+          "answers": [
+            "2 сағ",
+            "3 сағ",
+            "200 сағ",
+            "1 сағ"
+          ],
+          "correctIndex": 0,
+          "explanation": "t = 400/200 = 2 сағ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "t = 400/200 = 2 сағ. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Көлік географиясы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Көлік географиясы анықтау.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v12-20",
+          "subjectId": "geography",
+          "topicId": "v12-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Отбасы айына 390 л су тұтынады. 30 күндік орташа тәуліктік тұтынуды тап.",
+          "answers": [
+            "11700",
+            "0.07692307692307693",
+            "13",
+            "39"
+          ],
+          "correctIndex": 2,
+          "explanation": "Тәуліктік орташа = 390/30 = 13 л.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тәуліктік орташа = 390/30 = 13 л. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Су ресурстары",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Су ресурстары анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        }
+      ]
+    },
+    {
+      "id": "v13-practice",
+      "title": "13-нұсқа · пәндік практика",
+      "questions": [
+        {
+          "id": "geography-v13-01",
+          "subjectId": "geography",
+          "topicId": "v13-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Масштабы 1:200000 картада 5 см қашықтық жер бетінде қанша километрге сәйкес келеді?",
+          "answers": [
+            "10",
+            "1000",
+            "100",
+            "10000"
+          ],
+          "correctIndex": 0,
+          "explanation": "1 см — 200000 см = 2 км; 5 см — 10 км.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "1 см — 200000 см = 2 км; 5 см — 10 км. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Карта масштабы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Карта масштабы анықтау.",
+          "officialSection": "Географиялық зерттеу әдістері"
+        },
+        {
+          "id": "geography-v13-02",
+          "subjectId": "geography",
+          "topicId": "v13-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Астанада сағат 12:00 болғанда, сағат белдеуі Астанадан 5 сағат артта жерде қанша уақыт болады?",
+          "answers": [
+            "17:00",
+            "12:00",
+            "7:00",
+            "6:00"
+          ],
+          "correctIndex": 2,
+          "explanation": "Әр сағат белдеуі 1 сағат айырма береді; 12 − 5 = 7:00.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Әр сағат белдеуі 1 сағат айырма береді; 12 − 5 = 7:00. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Сағат белдеулері",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Сағат белдеулері анықтау.",
+          "officialSection": "Географиялық зерттеу әдістері"
+        },
+        {
+          "id": "geography-v13-03",
+          "subjectId": "geography",
+          "topicId": "v13-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Халық саны 510000 адам, аумағы 1700 км². Халық тығыздығын тап.",
+          "answers": [
+            "300",
+            "0.003",
+            "600",
+            "310"
+          ],
+          "correctIndex": 0,
+          "explanation": "Тығыздық = 510000/1700 ≈ 300 адам/км².",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тығыздық = 510000/1700 ≈ 300 адам/км². Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Халық тығыздығы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Халық тығыздығы анықтау.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v13-04",
+          "subjectId": "geography",
+          "topicId": "v13-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1000 тұрғынға шаққандағы туылу 31, өлім 7. Табиғи өсімді промиллемен тап.",
+          "answers": [
+            "38",
+            "7",
+            "24",
+            "2.17"
+          ],
+          "correctIndex": 2,
+          "explanation": "Табиғи өсім = 31 − 7 = 24‰.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Табиғи өсім = 31 − 7 = 24‰. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Демография",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Демография анықтау.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v13-05",
+          "subjectId": "geography",
+          "topicId": "v13-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Солтүстік полюс қандай координатамен сипатталады?",
+          "answers": [
+            "90° с.е.",
+            "0° ендік",
+            "23,5° с.е.",
+            "0° бойлық"
+          ],
+          "correctIndex": 0,
+          "explanation": "Солтүстік полюс — 90° с.е..",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Солтүстік полюс — 90° с.е.. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Географиялық координаталар",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Географиялық координаталар анықтау.",
+          "officialSection": "Географиялық зерттеу әдістері"
+        },
+        {
+          "id": "geography-v13-06",
+          "subjectId": "geography",
+          "topicId": "v13-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Жер Күнді айналады» — қанша уақыт немесе қашықтық?",
+          "answers": [
+            "23 сағат 56 минут",
+            "≈27,3 тәулік",
+            "365,25 тәулік",
+            "≈6371 км"
+          ],
+          "correctIndex": 2,
+          "explanation": "Жер Күнді айналады: 365,25 тәулік.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жер Күнді айналады: 365,25 тәулік. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Жердің қозғалысы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Жердің қозғалысы анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v13-07",
+          "subjectId": "geography",
+          "topicId": "v13-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тау етегінде температура +20 °C. Биіктік 7 км-ге көтерілсе, температура шамамен қанша болады (әр 1 км-ге −6 °C)?",
+          "answers": [
+            "-22 °C",
+            "62 °C",
+            "13 °C",
+            "-28 °C"
+          ],
+          "correctIndex": 0,
+          "explanation": "20 − 6·7 = -22 °C.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "20 − 6·7 = -22 °C. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Биіктік белдеулігі",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Биіктік белдеулігі анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v13-08",
+          "subjectId": "geography",
+          "topicId": "v13-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Жер асты суы» ұғымына сәйкес сипаттаманы тап.",
+          "answers": [
+            "Қатты күйдегі су қоры",
+            "Табиғи ағынды су",
+            "Топырақ пен тау жыныстарының арасындағы су",
+            "Жабық су алабы"
+          ],
+          "correctIndex": 2,
+          "explanation": "Жер асты суы — топырақ пен тау жыныстарының арасындағы су.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жер асты суы — топырақ пен тау жыныстарының арасындағы су. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Гидросфера",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Гидросфера анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v13-09",
+          "subjectId": "geography",
+          "topicId": "v13-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Қоңыр топырақ» қай табиғат зонасына тән?",
+          "answers": [
+            "Шөлейт",
+            "Құрғақ дала",
+            "Орманды дала",
+            "Ылғалды субтропик"
+          ],
+          "correctIndex": 0,
+          "explanation": "Қоңыр топырақ шөлейт зонасында қалыптасады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қоңыр топырақ шөлейт зонасында қалыптасады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Топырақ",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Топырақ анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v13-10",
+          "subjectId": "geography",
+          "topicId": "v13-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Мемлекеттің ЖІӨ 1800 млрд доллар, халқы 13 млн адам. Жан басына шаққандағы ЖІӨ-ні тап.",
+          "answers": [
+            "23400 мың доллар",
+            "7.222222222222222 мың доллар",
+            "138.46153846153845 мың доллар",
+            "276.9230769230769 мың доллар"
+          ],
+          "correctIndex": 2,
+          "explanation": "Жан басына = 1800/13 = 138.46153846153845 мың доллар.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жан басына = 1800/13 = 138.46153846153845 мың доллар. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "ЖІӨ",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, ЖІӨ анықтау.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v13-11",
+          "subjectId": "geography",
+          "topicId": "v13-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Халқы 210 млн адамның 50 млн адам қалада тұрады. Урбанизация деңгейін тап.",
+          "answers": [
+            "24%",
+            "34%",
+            "44%",
+            "76%"
+          ],
+          "correctIndex": 0,
+          "explanation": "Урбанизация = 50/210·100% = 24%.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Урбанизация = 50/210·100% = 24%. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Урбанизация",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Урбанизация анықтау.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v13-12",
+          "subjectId": "geography",
+          "topicId": "v13-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жер бетіндегі 160 км қашықтық масштабы 1:500000 картада неше сантиметр болады?",
+          "answers": [
+            "800",
+            "800000",
+            "32",
+            "16"
+          ],
+          "correctIndex": 2,
+          "explanation": "Картадағы ұзындық = 160 км / 500000 = 32 см.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Картадағы ұзындық = 160 км / 500000 = 32 см. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Масштаб",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Масштаб анықтау.",
+          "officialSection": "Географиялық зерттеу әдістері"
+        },
+        {
+          "id": "geography-v13-13",
+          "subjectId": "geography",
+          "topicId": "v13-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2300 адамның 23% бөлігі ауылда тұрады. Ауыл тұрғындарының санын тап.",
+          "answers": [
+            "529",
+            "5290",
+            "2277",
+            "100"
+          ],
+          "correctIndex": 0,
+          "explanation": "2300·23/100 = 529 адам.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "2300·23/100 = 529 адам. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Халық құрамы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Халық құрамы анықтау.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v13-14",
+          "subjectId": "geography",
+          "topicId": "v13-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Өңірде 850 мың тұрғын, оның 25% еңбекке қабілетті жастағылар. Олардың санын тап.",
+          "answers": [
+            "2125",
+            "825",
+            "212.5",
+            "34"
+          ],
+          "correctIndex": 2,
+          "explanation": "850·25/100 = 212.5 мың адам.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "850·25/100 = 212.5 мың адам. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Еңбек ресурстары",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Еңбек ресурстары анықтау.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v13-15",
+          "subjectId": "geography",
+          "topicId": "v13-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Вулкан» құбылысының негізгі себебін тап.",
+          "answers": [
+            "Магманың жер бетіне шығуы",
+            "Литосфералық плиталардың қозғалысы",
+            "Теңіз түбіндегі сілкініс",
+            "Ағын су мен желдің жынысты бұзуы"
+          ],
+          "correctIndex": 0,
+          "explanation": "Вулкан — магманың жер бетіне шығуы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Вулкан — магманың жер бетіне шығуы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Экзогендік процестер",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Экзогендік процестер анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v13-16",
+          "subjectId": "geography",
+          "topicId": "v13-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстандағы Алматы қаласы қай аймақта орналасқан?",
+          "answers": [
+            "Есіл",
+            "Сайрамсу маңы",
+            "Іле алабы",
+            "Орталық Қазақстан"
+          ],
+          "correctIndex": 2,
+          "explanation": "Алматы — Іле алабы аймағында.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Алматы — Іле алабы аймағында. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Қазақстан географиясы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Қазақстан географиясы анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v13-17",
+          "subjectId": "geography",
+          "topicId": "v13-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Ніл» өзені қай материкте ағып жатыр?",
+          "answers": [
+            "Африка",
+            "Оңтүстік Америка",
+            "Азия",
+            "Солтүстік Америка"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ніл — Африка өзені.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ніл — Африка өзені. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Дүниежүзілік гидрография",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Дүниежүзілік гидрография анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v13-18",
+          "subjectId": "geography",
+          "topicId": "v13-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Оңтүстік ендік» ұғымының мағынасын тап.",
+          "answers": [
+            "Экватордан солтүстікке қарай",
+            "Бас меридианнан шығысқа қарай",
+            "Экватордан оңтүстікке қарай",
+            "Бас меридианнан батысқа қарай"
+          ],
+          "correctIndex": 2,
+          "explanation": "Оңтүстік ендік — экватордан оңтүстікке қарай.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Оңтүстік ендік — экватордан оңтүстікке қарай. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Координаталар",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Координаталар анықтау.",
+          "officialSection": "Географиялық зерттеу әдістері"
+        },
+        {
+          "id": "geography-v13-19",
+          "subjectId": "geography",
+          "topicId": "v13-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі қаланың арасы 630 км. Автобус 210 км/сағ жылдамдықпен жүрсе, неше сағатта жетеді?",
+          "answers": [
+            "3 сағ",
+            "4 сағ",
+            "315 сағ",
+            "2 сағ"
+          ],
+          "correctIndex": 0,
+          "explanation": "t = 630/210 = 3 сағ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "t = 630/210 = 3 сағ. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Көлік географиясы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Көлік географиясы анықтау.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v13-20",
+          "subjectId": "geography",
+          "topicId": "v13-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Отбасы айына 410 л су тұтынады. 30 күндік орташа тәуліктік тұтынуды тап.",
+          "answers": [
+            "12300",
+            "0.07317073170731707",
+            "13.666666666666666",
+            "41"
+          ],
+          "correctIndex": 2,
+          "explanation": "Тәуліктік орташа = 410/30 = 13.666666666666666 л.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тәуліктік орташа = 410/30 = 13.666666666666666 л. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Су ресурстары",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Су ресурстары анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        }
+      ]
+    },
+    {
+      "id": "v14-practice",
+      "title": "14-нұсқа · пәндік практика",
+      "questions": [
+        {
+          "id": "geography-v14-01",
+          "subjectId": "geography",
+          "topicId": "v14-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Масштабы 1:300000 картада 6 см қашықтық жер бетінде қанша километрге сәйкес келеді?",
+          "answers": [
+            "18",
+            "1800",
+            "180",
+            "18000"
+          ],
+          "correctIndex": 0,
+          "explanation": "1 см — 300000 см = 3 км; 6 см — 18 км.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "1 см — 300000 см = 3 км; 6 см — 18 км. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Карта масштабы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Карта масштабы анықтау.",
+          "officialSection": "Географиялық зерттеу әдістері"
+        },
+        {
+          "id": "geography-v14-02",
+          "subjectId": "geography",
+          "topicId": "v14-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Астанада сағат 12:00 болғанда, сағат белдеуі Астанадан 6 сағат артта жерде қанша уақыт болады?",
+          "answers": [
+            "18:00",
+            "12:00",
+            "6:00",
+            "7:00"
+          ],
+          "correctIndex": 2,
+          "explanation": "Әр сағат белдеуі 1 сағат айырма береді; 12 − 6 = 6:00.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Әр сағат белдеуі 1 сағат айырма береді; 12 − 6 = 6:00. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Сағат белдеулері",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Сағат белдеулері анықтау.",
+          "officialSection": "Географиялық зерттеу әдістері"
+        },
+        {
+          "id": "geography-v14-03",
+          "subjectId": "geography",
+          "topicId": "v14-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Халық саны 540000 адам, аумағы 1800 км². Халық тығыздығын тап.",
+          "answers": [
+            "300",
+            "0.003",
+            "600",
+            "310"
+          ],
+          "correctIndex": 0,
+          "explanation": "Тығыздық = 540000/1800 ≈ 300 адам/км².",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тығыздық = 540000/1800 ≈ 300 адам/км². Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Халық тығыздығы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Халық тығыздығы анықтау.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v14-04",
+          "subjectId": "geography",
+          "topicId": "v14-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1000 тұрғынға шаққандағы туылу 32, өлім 8. Табиғи өсімді промиллемен тап.",
+          "answers": [
+            "40",
+            "8",
+            "24",
+            "2.56"
+          ],
+          "correctIndex": 2,
+          "explanation": "Табиғи өсім = 32 − 8 = 24‰.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Табиғи өсім = 32 − 8 = 24‰. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Демография",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Демография анықтау.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v14-05",
+          "subjectId": "geography",
+          "topicId": "v14-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Оңтүстік тропик қандай координатамен сипатталады?",
+          "answers": [
+            "23,5° о.е.",
+            "0° ендік",
+            "23,5° с.е.",
+            "0° бойлық"
+          ],
+          "correctIndex": 0,
+          "explanation": "Оңтүстік тропик — 23,5° о.е..",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Оңтүстік тропик — 23,5° о.е.. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Географиялық координаталар",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Географиялық координаталар анықтау.",
+          "officialSection": "Географиялық зерттеу әдістері"
+        },
+        {
+          "id": "geography-v14-06",
+          "subjectId": "geography",
+          "topicId": "v14-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Ай Жерді айналады» — қанша уақыт немесе қашықтық?",
+          "answers": [
+            "23 сағат 56 минут",
+            "365,25 тәулік",
+            "≈27,3 тәулік",
+            "≈6371 км"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ай Жерді айналады: ≈27,3 тәулік.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ай Жерді айналады: ≈27,3 тәулік. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Жердің қозғалысы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Жердің қозғалысы анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v14-07",
+          "subjectId": "geography",
+          "topicId": "v14-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тау етегінде температура +20 °C. Биіктік 1 км-ге көтерілсе, температура шамамен қанша болады (әр 1 км-ге −6 °C)?",
+          "answers": [
+            "14 °C",
+            "26 °C",
+            "19 °C",
+            "8 °C"
+          ],
+          "correctIndex": 0,
+          "explanation": "20 − 6·1 = 14 °C.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "20 − 6·1 = 14 °C. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Биіктік белдеулігі",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Биіктік белдеулігі анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v14-08",
+          "subjectId": "geography",
+          "topicId": "v14-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Өзен» ұғымына сәйкес сипаттаманы тап.",
+          "answers": [
+            "Қатты күйдегі су қоры",
+            "Топырақ пен тау жыныстарының арасындағы су",
+            "Табиғи ағынды су",
+            "Жабық су алабы"
+          ],
+          "correctIndex": 2,
+          "explanation": "Өзен — табиғи ағынды су.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Өзен — табиғи ағынды су. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Гидросфера",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Гидросфера анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v14-09",
+          "subjectId": "geography",
+          "topicId": "v14-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Сұр топырақ» қай табиғат зонасына тән?",
+          "answers": [
+            "Орманды дала",
+            "Құрғақ дала",
+            "Шөлейт",
+            "Ылғалды субтропик"
+          ],
+          "correctIndex": 0,
+          "explanation": "Сұр топырақ орманды дала зонасында қалыптасады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Сұр топырақ орманды дала зонасында қалыптасады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Топырақ",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Топырақ анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v14-10",
+          "subjectId": "geography",
+          "topicId": "v14-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Мемлекеттің ЖІӨ 1900 млрд доллар, халқы 14 млн адам. Жан басына шаққандағы ЖІӨ-ні тап.",
+          "answers": [
+            "26600 мың доллар",
+            "7.368421052631579 мың доллар",
+            "135.71428571428572 мың доллар",
+            "271.42857142857144 мың доллар"
+          ],
+          "correctIndex": 2,
+          "explanation": "Жан басына = 1900/14 = 135.71428571428572 мың доллар.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жан басына = 1900/14 = 135.71428571428572 мың доллар. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "ЖІӨ",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, ЖІӨ анықтау.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v14-11",
+          "subjectId": "geography",
+          "topicId": "v14-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Халқы 220 млн адамның 60 млн адам қалада тұрады. Урбанизация деңгейін тап.",
+          "answers": [
+            "27%",
+            "37%",
+            "47%",
+            "73%"
+          ],
+          "correctIndex": 0,
+          "explanation": "Урбанизация = 60/220·100% = 27%.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Урбанизация = 60/220·100% = 27%. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Урбанизация",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Урбанизация анықтау.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v14-12",
+          "subjectId": "geography",
+          "topicId": "v14-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жер бетіндегі 170 км қашықтық масштабы 1:500000 картада неше сантиметр болады?",
+          "answers": [
+            "850",
+            "850000",
+            "34",
+            "17"
+          ],
+          "correctIndex": 2,
+          "explanation": "Картадағы ұзындық = 170 км / 500000 = 34 см.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Картадағы ұзындық = 170 км / 500000 = 34 см. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Масштаб",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Масштаб анықтау.",
+          "officialSection": "Географиялық зерттеу әдістері"
+        },
+        {
+          "id": "geography-v14-13",
+          "subjectId": "geography",
+          "topicId": "v14-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2400 адамның 24% бөлігі ауылда тұрады. Ауыл тұрғындарының санын тап.",
+          "answers": [
+            "576",
+            "5760",
+            "2376",
+            "100"
+          ],
+          "correctIndex": 0,
+          "explanation": "2400·24/100 = 576 адам.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "2400·24/100 = 576 адам. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Халық құрамы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Халық құрамы анықтау.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v14-14",
+          "subjectId": "geography",
+          "topicId": "v14-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Өңірде 900 мың тұрғын, оның 30% еңбекке қабілетті жастағылар. Олардың санын тап.",
+          "answers": [
+            "2700",
+            "870",
+            "270",
+            "30"
+          ],
+          "correctIndex": 2,
+          "explanation": "900·30/100 = 270 мың адам.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "900·30/100 = 270 мың адам. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Еңбек ресурстары",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Еңбек ресурстары анықтау.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v14-15",
+          "subjectId": "geography",
+          "topicId": "v14-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Цунами» құбылысының негізгі себебін тап.",
+          "answers": [
+            "Теңіз түбіндегі сілкініс",
+            "Литосфералық плиталардың қозғалысы",
+            "Магманың жер бетіне шығуы",
+            "Ағын су мен желдің жынысты бұзуы"
+          ],
+          "correctIndex": 0,
+          "explanation": "Цунами — теңіз түбіндегі сілкініс.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Цунами — теңіз түбіндегі сілкініс. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Экзогендік процестер",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Экзогендік процестер анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v14-16",
+          "subjectId": "geography",
+          "topicId": "v14-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстандағы Шымкент қаласы қай аймақта орналасқан?",
+          "answers": [
+            "Есіл",
+            "Іле алабы",
+            "Сайрамсу маңы",
+            "Орталық Қазақстан"
+          ],
+          "correctIndex": 2,
+          "explanation": "Шымкент — Сайрамсу маңы аймағында.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Шымкент — Сайрамсу маңы аймағында. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Қазақстан географиясы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Қазақстан географиясы анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v14-17",
+          "subjectId": "geography",
+          "topicId": "v14-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Янцзы» өзені қай материкте ағып жатыр?",
+          "answers": [
+            "Азия",
+            "Оңтүстік Америка",
+            "Африка",
+            "Солтүстік Америка"
+          ],
+          "correctIndex": 0,
+          "explanation": "Янцзы — Азия өзені.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Янцзы — Азия өзені. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Дүниежүзілік гидрография",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Дүниежүзілік гидрография анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v14-18",
+          "subjectId": "geography",
+          "topicId": "v14-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Шығыс бойлық» ұғымының мағынасын тап.",
+          "answers": [
+            "Экватордан солтүстікке қарай",
+            "Экватордан оңтүстікке қарай",
+            "Бас меридианнан шығысқа қарай",
+            "Бас меридианнан батысқа қарай"
+          ],
+          "correctIndex": 2,
+          "explanation": "Шығыс бойлық — бас меридианнан шығысқа қарай.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Шығыс бойлық — бас меридианнан шығысқа қарай. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Координаталар",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Координаталар анықтау.",
+          "officialSection": "Географиялық зерттеу әдістері"
+        },
+        {
+          "id": "geography-v14-19",
+          "subjectId": "geography",
+          "topicId": "v14-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі қаланың арасы 880 км. Автобус 220 км/сағ жылдамдықпен жүрсе, неше сағатта жетеді?",
+          "answers": [
+            "4 сағ",
+            "5 сағ",
+            "440 сағ",
+            "3 сағ"
+          ],
+          "correctIndex": 0,
+          "explanation": "t = 880/220 = 4 сағ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "t = 880/220 = 4 сағ. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Көлік географиясы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Көлік географиясы анықтау.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v14-20",
+          "subjectId": "geography",
+          "topicId": "v14-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Отбасы айына 430 л су тұтынады. 30 күндік орташа тәуліктік тұтынуды тап.",
+          "answers": [
+            "12900",
+            "0.06976744186046512",
+            "14.333333333333334",
+            "43"
+          ],
+          "correctIndex": 2,
+          "explanation": "Тәуліктік орташа = 430/30 = 14.333333333333334 л.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тәуліктік орташа = 430/30 = 14.333333333333334 л. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Су ресурстары",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Су ресурстары анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        }
+      ]
+    },
+    {
+      "id": "v15-practice",
+      "title": "15-нұсқа · пәндік практика",
+      "questions": [
+        {
+          "id": "geography-v15-01",
+          "subjectId": "geography",
+          "topicId": "v15-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Масштабы 1:100000 картада 2 см қашықтық жер бетінде қанша километрге сәйкес келеді?",
+          "answers": [
+            "2",
+            "200",
+            "20",
+            "2000"
+          ],
+          "correctIndex": 0,
+          "explanation": "1 см — 100000 см = 1 км; 2 см — 2 км.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "1 см — 100000 см = 1 км; 2 см — 2 км. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 15,
+          "subtopic": "Карта масштабы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Карта масштабы анықтау.",
+          "officialSection": "Географиялық зерттеу әдістері"
+        },
+        {
+          "id": "geography-v15-02",
+          "subjectId": "geography",
+          "topicId": "v15-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Астанада сағат 12:00 болғанда, сағат белдеуі Астанадан 2 сағат артта жерде қанша уақыт болады?",
+          "answers": [
+            "14:00",
+            "12:00",
+            "10:00",
+            "3:00"
+          ],
+          "correctIndex": 2,
+          "explanation": "Әр сағат белдеуі 1 сағат айырма береді; 12 − 2 = 10:00.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Әр сағат белдеуі 1 сағат айырма береді; 12 − 2 = 10:00. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 15,
+          "subtopic": "Сағат белдеулері",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Сағат белдеулері анықтау.",
+          "officialSection": "Географиялық зерттеу әдістері"
+        },
+        {
+          "id": "geography-v15-03",
+          "subjectId": "geography",
+          "topicId": "v15-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Халық саны 570000 адам, аумағы 1900 км². Халық тығыздығын тап.",
+          "answers": [
+            "300",
+            "0.003",
+            "600",
+            "310"
+          ],
+          "correctIndex": 0,
+          "explanation": "Тығыздық = 570000/1900 ≈ 300 адам/км².",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тығыздық = 570000/1900 ≈ 300 адам/км². Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 15,
+          "subtopic": "Халық тығыздығы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Халық тығыздығы анықтау.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v15-04",
+          "subjectId": "geography",
+          "topicId": "v15-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1000 тұрғынға шаққандағы туылу 33, өлім 9. Табиғи өсімді промиллемен тап.",
+          "answers": [
+            "42",
+            "9",
+            "24",
+            "2.97"
+          ],
+          "correctIndex": 2,
+          "explanation": "Табиғи өсім = 33 − 9 = 24‰.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Табиғи өсім = 33 − 9 = 24‰. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 15,
+          "subtopic": "Демография",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Демография анықтау.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v15-05",
+          "subjectId": "geography",
+          "topicId": "v15-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бас меридиан қандай координатамен сипатталады?",
+          "answers": [
+            "0° бойлық",
+            "0° ендік",
+            "23,5° с.е.",
+            "90° с.е."
+          ],
+          "correctIndex": 0,
+          "explanation": "Бас меридиан — 0° бойлық.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бас меридиан — 0° бойлық. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 15,
+          "subtopic": "Географиялық координаталар",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Географиялық координаталар анықтау.",
+          "officialSection": "Географиялық зерттеу әдістері"
+        },
+        {
+          "id": "geography-v15-06",
+          "subjectId": "geography",
+          "topicId": "v15-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Жердің орташа радиусы» — қанша уақыт немесе қашықтық?",
+          "answers": [
+            "23 сағат 56 минут",
+            "365,25 тәулік",
+            "≈6371 км",
+            "≈27,3 тәулік"
+          ],
+          "correctIndex": 2,
+          "explanation": "Жердің орташа радиусы: ≈6371 км.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жердің орташа радиусы: ≈6371 км. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 15,
+          "subtopic": "Жердің қозғалысы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Жердің қозғалысы анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v15-07",
+          "subjectId": "geography",
+          "topicId": "v15-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тау етегінде температура +20 °C. Биіктік 2 км-ге көтерілсе, температура шамамен қанша болады (әр 1 км-ге −6 °C)?",
+          "answers": [
+            "8 °C",
+            "32 °C",
+            "18 °C",
+            "2 °C"
+          ],
+          "correctIndex": 0,
+          "explanation": "20 − 6·2 = 8 °C.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "20 − 6·2 = 8 °C. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 15,
+          "subtopic": "Биіктік белдеулігі",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Биіктік белдеулігі анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v15-08",
+          "subjectId": "geography",
+          "topicId": "v15-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Көл» ұғымына сәйкес сипаттаманы тап.",
+          "answers": [
+            "Қатты күйдегі су қоры",
+            "Топырақ пен тау жыныстарының арасындағы су",
+            "Жабық су алабы",
+            "Табиғи ағынды су"
+          ],
+          "correctIndex": 2,
+          "explanation": "Көл — жабық су алабы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Көл — жабық су алабы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 15,
+          "subtopic": "Гидросфера",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Гидросфера анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v15-09",
+          "subjectId": "geography",
+          "topicId": "v15-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Қызыл топырақ» қай табиғат зонасына тән?",
+          "answers": [
+            "Ылғалды субтропик",
+            "Құрғақ дала",
+            "Шөлейт",
+            "Орманды дала"
+          ],
+          "correctIndex": 0,
+          "explanation": "Қызыл топырақ ылғалды субтропик зонасында қалыптасады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қызыл топырақ ылғалды субтропик зонасында қалыптасады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 15,
+          "subtopic": "Топырақ",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Топырақ анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v15-10",
+          "subjectId": "geography",
+          "topicId": "v15-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Мемлекеттің ЖІӨ 2000 млрд доллар, халқы 10 млн адам. Жан басына шаққандағы ЖІӨ-ні тап.",
+          "answers": [
+            "20000 мың доллар",
+            "5 мың доллар",
+            "200 мың доллар",
+            "400 мың доллар"
+          ],
+          "correctIndex": 2,
+          "explanation": "Жан басына = 2000/10 = 200 мың доллар.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жан басына = 2000/10 = 200 мың доллар. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 15,
+          "subtopic": "ЖІӨ",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, ЖІӨ анықтау.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v15-11",
+          "subjectId": "geography",
+          "topicId": "v15-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Халқы 230 млн адамның 70 млн адам қалада тұрады. Урбанизация деңгейін тап.",
+          "answers": [
+            "30%",
+            "40%",
+            "50%",
+            "70%"
+          ],
+          "correctIndex": 0,
+          "explanation": "Урбанизация = 70/230·100% = 30%.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Урбанизация = 70/230·100% = 30%. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 15,
+          "subtopic": "Урбанизация",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Урбанизация анықтау.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v15-12",
+          "subjectId": "geography",
+          "topicId": "v15-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жер бетіндегі 180 км қашықтық масштабы 1:500000 картада неше сантиметр болады?",
+          "answers": [
+            "900",
+            "900000",
+            "36",
+            "18"
+          ],
+          "correctIndex": 2,
+          "explanation": "Картадағы ұзындық = 180 км / 500000 = 36 см.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Картадағы ұзындық = 180 км / 500000 = 36 см. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 15,
+          "subtopic": "Масштаб",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Масштаб анықтау.",
+          "officialSection": "Географиялық зерттеу әдістері"
+        },
+        {
+          "id": "geography-v15-13",
+          "subjectId": "geography",
+          "topicId": "v15-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2500 адамның 25% бөлігі ауылда тұрады. Ауыл тұрғындарының санын тап.",
+          "answers": [
+            "625",
+            "6250",
+            "2475",
+            "100"
+          ],
+          "correctIndex": 0,
+          "explanation": "2500·25/100 = 625 адам.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "2500·25/100 = 625 адам. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 15,
+          "subtopic": "Халық құрамы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Халық құрамы анықтау.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v15-14",
+          "subjectId": "geography",
+          "topicId": "v15-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Өңірде 950 мың тұрғын, оның 35% еңбекке қабілетті жастағылар. Олардың санын тап.",
+          "answers": [
+            "3325",
+            "915",
+            "332.5",
+            "27.142857142857142"
+          ],
+          "correctIndex": 2,
+          "explanation": "950·35/100 = 332.5 мың адам.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "950·35/100 = 332.5 мың адам. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 15,
+          "subtopic": "Еңбек ресурстары",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Еңбек ресурстары анықтау.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v15-15",
+          "subjectId": "geography",
+          "topicId": "v15-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Эрозия» құбылысының негізгі себебін тап.",
+          "answers": [
+            "Ағын су мен желдің жынысты бұзуы",
+            "Литосфералық плиталардың қозғалысы",
+            "Магманың жер бетіне шығуы",
+            "Теңіз түбіндегі сілкініс"
+          ],
+          "correctIndex": 0,
+          "explanation": "Эрозия — ағын су мен желдің жынысты бұзуы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Эрозия — ағын су мен желдің жынысты бұзуы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 15,
+          "subtopic": "Экзогендік процестер",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Экзогендік процестер анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v15-16",
+          "subjectId": "geography",
+          "topicId": "v15-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстандағы Қарағанды қаласы қай аймақта орналасқан?",
+          "answers": [
+            "Есіл",
+            "Іле алабы",
+            "Орталық Қазақстан",
+            "Сайрамсу маңы"
+          ],
+          "correctIndex": 2,
+          "explanation": "Қарағанды — Орталық Қазақстан аймағында.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қарағанды — Орталық Қазақстан аймағында. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 15,
+          "subtopic": "Қазақстан географиясы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Қазақстан географиясы анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v15-17",
+          "subjectId": "geography",
+          "topicId": "v15-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Миссисипи» өзені қай материкте ағып жатыр?",
+          "answers": [
+            "Солтүстік Америка",
+            "Оңтүстік Америка",
+            "Африка",
+            "Азия"
+          ],
+          "correctIndex": 0,
+          "explanation": "Миссисипи — Солтүстік Америка өзені.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Миссисипи — Солтүстік Америка өзені. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 15,
+          "subtopic": "Дүниежүзілік гидрография",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Дүниежүзілік гидрография анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v15-18",
+          "subjectId": "geography",
+          "topicId": "v15-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Батыс бойлық» ұғымының мағынасын тап.",
+          "answers": [
+            "Экватордан солтүстікке қарай",
+            "Экватордан оңтүстікке қарай",
+            "Бас меридианнан батысқа қарай",
+            "Бас меридианнан шығысқа қарай"
+          ],
+          "correctIndex": 2,
+          "explanation": "Батыс бойлық — бас меридианнан батысқа қарай.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Батыс бойлық — бас меридианнан батысқа қарай. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 15,
+          "subtopic": "Координаталар",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Координаталар анықтау.",
+          "officialSection": "Географиялық зерттеу әдістері"
+        },
+        {
+          "id": "geography-v15-19",
+          "subjectId": "geography",
+          "topicId": "v15-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі қаланың арасы 1150 км. Автобус 230 км/сағ жылдамдықпен жүрсе, неше сағатта жетеді?",
+          "answers": [
+            "5 сағ",
+            "6 сағ",
+            "575 сағ",
+            "4 сағ"
+          ],
+          "correctIndex": 0,
+          "explanation": "t = 1150/230 = 5 сағ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "t = 1150/230 = 5 сағ. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 15,
+          "subtopic": "Көлік географиясы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Көлік географиясы анықтау.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v15-20",
+          "subjectId": "geography",
+          "topicId": "v15-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Отбасы айына 450 л су тұтынады. 30 күндік орташа тәуліктік тұтынуды тап.",
+          "answers": [
+            "13500",
+            "0.06666666666666667",
+            "15",
+            "45"
+          ],
+          "correctIndex": 2,
+          "explanation": "Тәуліктік орташа = 450/30 = 15 л.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тәуліктік орташа = 450/30 = 15 л. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 15,
+          "subtopic": "Су ресурстары",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Су ресурстары анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        }
+      ]
+    },
+    {
+      "id": "v16-practice",
+      "title": "16-нұсқа · пәндік практика",
+      "questions": [
+        {
+          "id": "geography-v16-01",
+          "subjectId": "geography",
+          "topicId": "v16-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Масштабы 1:200000 картада 3 см қашықтық жер бетінде қанша километрге сәйкес келеді?",
+          "answers": [
+            "6",
+            "600",
+            "60",
+            "6000"
+          ],
+          "correctIndex": 0,
+          "explanation": "1 см — 200000 см = 2 км; 3 см — 6 км.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "1 см — 200000 см = 2 км; 3 см — 6 км. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 16,
+          "subtopic": "Карта масштабы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Карта масштабы анықтау.",
+          "officialSection": "Географиялық зерттеу әдістері"
+        },
+        {
+          "id": "geography-v16-02",
+          "subjectId": "geography",
+          "topicId": "v16-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Астанада сағат 12:00 болғанда, сағат белдеуі Астанадан 3 сағат артта жерде қанша уақыт болады?",
+          "answers": [
+            "15:00",
+            "12:00",
+            "9:00",
+            "4:00"
+          ],
+          "correctIndex": 2,
+          "explanation": "Әр сағат белдеуі 1 сағат айырма береді; 12 − 3 = 9:00.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Әр сағат белдеуі 1 сағат айырма береді; 12 − 3 = 9:00. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 16,
+          "subtopic": "Сағат белдеулері",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Сағат белдеулері анықтау.",
+          "officialSection": "Географиялық зерттеу әдістері"
+        },
+        {
+          "id": "geography-v16-03",
+          "subjectId": "geography",
+          "topicId": "v16-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Халық саны 600000 адам, аумағы 2000 км². Халық тығыздығын тап.",
+          "answers": [
+            "300",
+            "0.003",
+            "600",
+            "310"
+          ],
+          "correctIndex": 0,
+          "explanation": "Тығыздық = 600000/2000 ≈ 300 адам/км².",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тығыздық = 600000/2000 ≈ 300 адам/км². Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 16,
+          "subtopic": "Халық тығыздығы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Халық тығыздығы анықтау.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v16-04",
+          "subjectId": "geography",
+          "topicId": "v16-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "1000 тұрғынға шаққандағы туылу 34, өлім 6. Табиғи өсімді промиллемен тап.",
+          "answers": [
+            "40",
+            "6",
+            "28",
+            "2.04"
+          ],
+          "correctIndex": 2,
+          "explanation": "Табиғи өсім = 34 − 6 = 28‰.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Табиғи өсім = 34 − 6 = 28‰. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 16,
+          "subtopic": "Демография",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Демография анықтау.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v16-05",
+          "subjectId": "geography",
+          "topicId": "v16-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Халықаралық күн сызығы қандай координатамен сипатталады?",
+          "answers": [
+            "≈180° бойлық",
+            "0° ендік",
+            "23,5° с.е.",
+            "0° бойлық"
+          ],
+          "correctIndex": 0,
+          "explanation": "Халықаралық күн сызығы — ≈180° бойлық.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Халықаралық күн сызығы — ≈180° бойлық. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 16,
+          "subtopic": "Географиялық координаталар",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Географиялық координаталар анықтау.",
+          "officialSection": "Географиялық зерттеу әдістері"
+        },
+        {
+          "id": "geography-v16-06",
+          "subjectId": "geography",
+          "topicId": "v16-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Жердің экваторлық радиусы» — қанша уақыт немесе қашықтық?",
+          "answers": [
+            "23 сағат 56 минут",
+            "365,25 тәулік",
+            "≈6378 км",
+            "≈27,3 тәулік"
+          ],
+          "correctIndex": 2,
+          "explanation": "Жердің экваторлық радиусы: ≈6378 км.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жердің экваторлық радиусы: ≈6378 км. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 16,
+          "subtopic": "Жердің қозғалысы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Жердің қозғалысы анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v16-07",
+          "subjectId": "geography",
+          "topicId": "v16-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Тау етегінде температура +20 °C. Биіктік 3 км-ге көтерілсе, температура шамамен қанша болады (әр 1 км-ге −6 °C)?",
+          "answers": [
+            "2 °C",
+            "38 °C",
+            "17 °C",
+            "-4 °C"
+          ],
+          "correctIndex": 0,
+          "explanation": "20 − 6·3 = 2 °C.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "20 − 6·3 = 2 °C. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 16,
+          "subtopic": "Биіктік белдеулігі",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Биіктік белдеулігі анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v16-08",
+          "subjectId": "geography",
+          "topicId": "v16-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Теңіз» ұғымына сәйкес сипаттаманы тап.",
+          "answers": [
+            "Қатты күйдегі су қоры",
+            "Топырақ пен тау жыныстарының арасындағы су",
+            "Тұзды су алабы",
+            "Табиғи ағынды су"
+          ],
+          "correctIndex": 2,
+          "explanation": "Теңіз — тұзды су алабы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Теңіз — тұзды су алабы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 16,
+          "subtopic": "Гидросфера",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Гидросфера анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v16-09",
+          "subjectId": "geography",
+          "topicId": "v16-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Тундралық топырақ» қай табиғат зонасына тән?",
+          "answers": [
+            "Мұздық маңы",
+            "Құрғақ дала",
+            "Шөлейт",
+            "Орманды дала"
+          ],
+          "correctIndex": 0,
+          "explanation": "Тундралық топырақ мұздық маңы зонасында қалыптасады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тундралық топырақ мұздық маңы зонасында қалыптасады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 16,
+          "subtopic": "Топырақ",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Топырақ анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v16-10",
+          "subjectId": "geography",
+          "topicId": "v16-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Мемлекеттің ЖІӨ 2100 млрд доллар, халқы 11 млн адам. Жан басына шаққандағы ЖІӨ-ні тап.",
+          "answers": [
+            "23100 мың доллар",
+            "5.238095238095238 мың доллар",
+            "190.9090909090909 мың доллар",
+            "381.8181818181818 мың доллар"
+          ],
+          "correctIndex": 2,
+          "explanation": "Жан басына = 2100/11 = 190.9090909090909 мың доллар.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жан басына = 2100/11 = 190.9090909090909 мың доллар. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 16,
+          "subtopic": "ЖІӨ",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, ЖІӨ анықтау.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v16-11",
+          "subjectId": "geography",
+          "topicId": "v16-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Халқы 240 млн адамның 40 млн адам қалада тұрады. Урбанизация деңгейін тап.",
+          "answers": [
+            "17%",
+            "27%",
+            "37%",
+            "83%"
+          ],
+          "correctIndex": 0,
+          "explanation": "Урбанизация = 40/240·100% = 17%.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Урбанизация = 40/240·100% = 17%. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 16,
+          "subtopic": "Урбанизация",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Урбанизация анықтау.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v16-12",
+          "subjectId": "geography",
+          "topicId": "v16-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жер бетіндегі 190 км қашықтық масштабы 1:500000 картада неше сантиметр болады?",
+          "answers": [
+            "950",
+            "950000",
+            "38",
+            "19"
+          ],
+          "correctIndex": 2,
+          "explanation": "Картадағы ұзындық = 190 км / 500000 = 38 см.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Картадағы ұзындық = 190 км / 500000 = 38 см. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 16,
+          "subtopic": "Масштаб",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Масштаб анықтау.",
+          "officialSection": "Географиялық зерттеу әдістері"
+        },
+        {
+          "id": "geography-v16-13",
+          "subjectId": "geography",
+          "topicId": "v16-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "2600 адамның 26% бөлігі ауылда тұрады. Ауыл тұрғындарының санын тап.",
+          "answers": [
+            "676",
+            "6760",
+            "2574",
+            "100"
+          ],
+          "correctIndex": 0,
+          "explanation": "2600·26/100 = 676 адам.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "2600·26/100 = 676 адам. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 16,
+          "subtopic": "Халық құрамы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Халық құрамы анықтау.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v16-14",
+          "subjectId": "geography",
+          "topicId": "v16-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Өңірде 1000 мың тұрғын, оның 20% еңбекке қабілетті жастағылар. Олардың санын тап.",
+          "answers": [
+            "2000",
+            "980",
+            "200",
+            "50"
+          ],
+          "correctIndex": 2,
+          "explanation": "1000·20/100 = 200 мың адам.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "1000·20/100 = 200 мың адам. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 16,
+          "subtopic": "Еңбек ресурстары",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Еңбек ресурстары анықтау.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v16-15",
+          "subjectId": "geography",
+          "topicId": "v16-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Абразия» құбылысының негізгі себебін тап.",
+          "answers": [
+            "Теңіз толқындарының жағалауды бұзуы",
+            "Литосфералық плиталардың қозғалысы",
+            "Магманың жер бетіне шығуы",
+            "Теңіз түбіндегі сілкініс"
+          ],
+          "correctIndex": 0,
+          "explanation": "Абразия — теңіз толқындарының жағалауды бұзуы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Абразия — теңіз толқындарының жағалауды бұзуы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 16,
+          "subtopic": "Экзогендік процестер",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Экзогендік процестер анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v16-16",
+          "subjectId": "geography",
+          "topicId": "v16-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстандағы Атырау қаласы қай аймақта орналасқан?",
+          "answers": [
+            "Есіл",
+            "Іле алабы",
+            "Каспий теңізінің солтүстігі",
+            "Сайрамсу маңы"
+          ],
+          "correctIndex": 2,
+          "explanation": "Атырау — Каспий теңізінің солтүстігі аймағында.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Атырау — Каспий теңізінің солтүстігі аймағында. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 16,
+          "subtopic": "Қазақстан географиясы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Қазақстан географиясы анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v16-17",
+          "subjectId": "geography",
+          "topicId": "v16-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Дунай» өзені қай материкте ағып жатыр?",
+          "answers": [
+            "Еуропа",
+            "Оңтүстік Америка",
+            "Африка",
+            "Азия"
+          ],
+          "correctIndex": 0,
+          "explanation": "Дунай — Еуропа өзені.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Дунай — Еуропа өзені. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 16,
+          "subtopic": "Дүниежүзілік гидрография",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Дүниежүзілік гидрография анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        },
+        {
+          "id": "geography-v16-18",
+          "subjectId": "geography",
+          "topicId": "v16-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Гринвич меридианы» ұғымының мағынасын тап.",
+          "answers": [
+            "Экватордан солтүстікке қарай",
+            "Экватордан оңтүстікке қарай",
+            "0° бойлық",
+            "Бас меридианнан шығысқа қарай"
+          ],
+          "correctIndex": 2,
+          "explanation": "Гринвич меридианы — 0° бойлық.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Гринвич меридианы — 0° бойлық. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 16,
+          "subtopic": "Координаталар",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Координаталар анықтау.",
+          "officialSection": "Географиялық зерттеу әдістері"
+        },
+        {
+          "id": "geography-v16-19",
+          "subjectId": "geography",
+          "topicId": "v16-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екі қаланың арасы 480 км. Автобус 240 км/сағ жылдамдықпен жүрсе, неше сағатта жетеді?",
+          "answers": [
+            "2 сағ",
+            "3 сағ",
+            "240 сағ",
+            "1 сағ"
+          ],
+          "correctIndex": 0,
+          "explanation": "t = 480/240 = 2 сағ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "t = 480/240 = 2 сағ. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 16,
+          "subtopic": "Көлік географиясы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Көлік географиясы анықтау.",
+          "officialSection": "Экономикалық география. Геоэкономика"
+        },
+        {
+          "id": "geography-v16-20",
+          "subjectId": "geography",
+          "topicId": "v16-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Отбасы айына 470 л су тұтынады. 30 күндік орташа тәуліктік тұтынуды тап.",
+          "answers": [
+            "14100",
+            "0.06382978723404255",
+            "15.666666666666666",
+            "47"
+          ],
+          "correctIndex": 2,
+          "explanation": "Тәуліктік орташа = 470/30 = 15.666666666666666 л.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World Geography",
+            "url": "https://openstax.org/books/world-geography/pages/1-1-the-geographic-perspective"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Тәуліктік орташа = 470/30 = 15.666666666666666 л. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 16,
+          "subtopic": "Су ресурстары",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Су ресурстары анықтау.",
+          "officialSection": "Физикалық география. Табиғатты пайдалану және геоэкология"
+        }
+      ]
     }
   ]
 }

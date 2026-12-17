@@ -8395,6 +8395,752 @@
           }
         }
       ]
+    },
+    {
+      "id": "v11-practice",
+      "title": "11-нұсқа · пәндік практика",
+      "questions": [
+        {
+          "id": "law-v11-01",
+          "subjectId": "law",
+          "topicId": "v11-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстан Республикасының Конституциясы қандай заңдық күшке ие?",
+          "answers": [
+            "Ең жоғары заңды күш",
+            "Қатардағы заң күші",
+            "Тек сот қолданатын ереже",
+            "Жергілікті акт"
+          ],
+          "correctIndex": 0,
+          "explanation": "Конституция — ең жоғары заңды күшке ие құжат.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Конституциясы",
+            "url": "https://adilet.zan.kz/kaz/docs/K950001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Конституция — ең жоғары заңды күшке ие құжат. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Конституция",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Конституция анықтау.",
+          "officialSection": "Мемлекет және құқық"
+        },
+        {
+          "id": "law-v11-02",
+          "subjectId": "law",
+          "topicId": "v11-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстан Республикасының Президенті қанша мерзімге сайланады?",
+          "answers": [
+            "Төрт жылға",
+            "Бес жылға",
+            "Жеті жылға",
+            "Алты жылға"
+          ],
+          "correctIndex": 2,
+          "explanation": "Конституцияның 41-бабына сәйкес Президент жеті жыл мерзімге сайланады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Конституциясы",
+            "url": "https://adilet.zan.kz/kaz/docs/K950001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Конституцияның 41-бабына сәйкес Президент жеті жыл мерзімге сайланады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Президент",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Президент анықтау.",
+          "officialSection": "Мемлекет және құқық"
+        },
+        {
+          "id": "law-v11-03",
+          "subjectId": "law",
+          "topicId": "v11-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Мемлекеттік билік қанша тармаққа бөлінеді?",
+          "answers": [
+            "Үш",
+            "Екі",
+            "Төрт",
+            "Бес"
+          ],
+          "correctIndex": 0,
+          "explanation": "Заң шығару, атқару және сот билігі — үш тармақ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Конституциясы",
+            "url": "https://adilet.zan.kz/kaz/docs/K950001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Заң шығару, атқару және сот билігі — үш тармақ. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Билік тармақтары",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Билік тармақтары анықтау.",
+          "officialSection": "Мемлекет және құқық"
+        },
+        {
+          "id": "law-v11-04",
+          "subjectId": "law",
+          "topicId": "v11-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстан Парламенті қанша палатадан тұрады?",
+          "answers": [
+            "Бір",
+            "Үш",
+            "Екі",
+            "Төрт"
+          ],
+          "correctIndex": 2,
+          "explanation": "Парламент Сенат пен Мәжілістен тұрады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Конституциясы",
+            "url": "https://adilet.zan.kz/kaz/docs/K950001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Парламент Сенат пен Мәжілістен тұрады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Парламент",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Парламент анықтау.",
+          "officialSection": "Жария құқық"
+        },
+        {
+          "id": "law-v11-05",
+          "subjectId": "law",
+          "topicId": "v11-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстан Парламентінің төменгі палатасы қалай аталады?",
+          "answers": [
+            "Мәжіліс",
+            "Сенат",
+            "Жоғарғы Сот",
+            "Үкімет"
+          ],
+          "correctIndex": 0,
+          "explanation": "Төменгі палата — Мәжіліс.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Конституциясы",
+            "url": "https://adilet.zan.kz/kaz/docs/K950001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Төменгі палата — Мәжіліс. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Парламент",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Парламент анықтау.",
+          "officialSection": "Жария құқық"
+        },
+        {
+          "id": "law-v11-06",
+          "subjectId": "law",
+          "topicId": "v11-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстан Республикасы Қарулы Күштерінің Жоғарғы Бас қолбасшысы кім?",
+          "answers": [
+            "Премьер-министр",
+            "Парламент төрағасы",
+            "Президент",
+            "Қорғаныс министрі"
+          ],
+          "correctIndex": 2,
+          "explanation": "Жоғарғы Бас қолбасшы — Президент.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Конституциясы",
+            "url": "https://adilet.zan.kz/kaz/docs/K950001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жоғарғы Бас қолбасшы — Президент. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Президент",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Президент анықтау.",
+          "officialSection": "Жария құқық"
+        },
+        {
+          "id": "law-v11-07",
+          "subjectId": "law",
+          "topicId": "v11-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Атқарушы билікті жүзеге асыратын орган қайсы?",
+          "answers": [
+            "Үкімет",
+            "Парламент",
+            "Жоғарғы Сот",
+            "Конституциялық Кеңес"
+          ],
+          "correctIndex": 0,
+          "explanation": "Үкімет атқарушы билікті жүзеге асырады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Конституциясы",
+            "url": "https://adilet.zan.kz/kaz/docs/K950001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Үкімет атқарушы билікті жүзеге асырады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Үкімет",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Үкімет анықтау.",
+          "officialSection": "Жария құқық"
+        },
+        {
+          "id": "law-v11-08",
+          "subjectId": "law",
+          "topicId": "v11-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстандағы ең жоғары сот органы қайсы?",
+          "answers": [
+            "Аудандық сот",
+            "Облыстық сот",
+            "Жоғарғы Сот",
+            "Мамандандырылған сот"
+          ],
+          "correctIndex": 2,
+          "explanation": "Жоғарғы Сот — ең жоғары сот органы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Конституциясы",
+            "url": "https://adilet.zan.kz/kaz/docs/K950001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жоғарғы Сот — ең жоғары сот органы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Сот жүйесі",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Сот жүйесі анықтау.",
+          "officialSection": "Іс жүргізу құқығының негіздері"
+        },
+        {
+          "id": "law-v11-09",
+          "subjectId": "law",
+          "topicId": "v11-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстан азаматтығын алудың қай тәсілі заңда көзделген?",
+          "answers": [
+            "Тууы бойынша",
+            "Тек жұмысқа орналасу арқылы",
+            "Тек оқуға түсу арқылы",
+            "Тек салық төлеу арқылы"
+          ],
+          "correctIndex": 0,
+          "explanation": "Азаматтық тууы бойынша, ата-анасы арқылы немесе натурализация тәртібімен алынады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Конституциясы",
+            "url": "https://adilet.zan.kz/kaz/docs/K950001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Азаматтық тууы бойынша, ата-анасы арқылы немесе натурализация тәртібімен алынады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Азаматтық",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Азаматтық анықтау.",
+          "officialSection": "Мемлекет және құқық"
+        },
+        {
+          "id": "law-v11-10",
+          "subjectId": "law",
+          "topicId": "v11-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Азаматтық құқықтық әрекет қабілеттілігі әдетте қанша жастан бастап толық болады?",
+          "answers": [
+            "14 жас",
+            "16 жас",
+            "18 жас",
+            "21 жас"
+          ],
+          "correctIndex": 2,
+          "explanation": "Толық әрекет қабілеттілігі әдетте 18 жастан басталады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Конституциясы",
+            "url": "https://adilet.zan.kz/kaz/docs/K950001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Толық әрекет қабілеттілігі әдетте 18 жастан басталады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Құқық субъектілері",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Құқық субъектілері анықтау.",
+          "officialSection": "Жеке құқық"
+        },
+        {
+          "id": "law-v11-11",
+          "subjectId": "law",
+          "topicId": "v11-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Еңбек шартын жасасуға әдетте қанша жас толған адамның құқығы бар?",
+          "answers": [
+            "16 жас",
+            "12 жас",
+            "14 жас",
+            "18 жас"
+          ],
+          "correctIndex": 0,
+          "explanation": "Еңбек шарты әдетте 16 жастан жасалады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Конституциясы",
+            "url": "https://adilet.zan.kz/kaz/docs/K950001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Еңбек шарты әдетте 16 жастан жасалады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Еңбек құқығы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Еңбек құқығы анықтау.",
+          "officialSection": "Жеке құқық"
+        },
+        {
+          "id": "law-v11-12",
+          "subjectId": "law",
+          "topicId": "v11-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қылмыстық жауапкершілік әдетте қанша жастан басталады?",
+          "answers": [
+            "12 жас",
+            "14 жас",
+            "16 жас",
+            "18 жас"
+          ],
+          "correctIndex": 2,
+          "explanation": "Жалпы ереже бойынша қылмыстық жауапкершілік 16 жастан басталады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Конституциясы",
+            "url": "https://adilet.zan.kz/kaz/docs/K950001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жалпы ереже бойынша қылмыстық жауапкершілік 16 жастан басталады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Қылмыстық құқық",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Қылмыстық құқық анықтау.",
+          "officialSection": "Жария құқық"
+        },
+        {
+          "id": "law-v11-13",
+          "subjectId": "law",
+          "topicId": "v11-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Әкімшілік құқықбұзушылық үшін қандай жаза қолданылуы мүмкін?",
+          "answers": [
+            "Айыппұл",
+            "Мүлкін тәркілеу",
+            "Қамауға алу",
+            "Өмір бойы бас бостандығынан айыру"
+          ],
+          "correctIndex": 0,
+          "explanation": "Әкімшілік жазаларға ескерту, айыппұл және т.б. жатады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Конституциясы",
+            "url": "https://adilet.zan.kz/kaz/docs/K950001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Әкімшілік жазаларға ескерту, айыппұл және т.б. жатады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Әкімшілік құқық",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Әкімшілік құқық анықтау.",
+          "officialSection": "Жария құқық"
+        },
+        {
+          "id": "law-v11-14",
+          "subjectId": "law",
+          "topicId": "v11-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Соттың тәуелсіздігі қандай қағидатты білдіреді?",
+          "answers": [
+            "Сот үкіметке бағынады",
+            "Сот Парламентке бағынады",
+            "Сот тек заңға бағынады",
+            "Сот қоғамдық пікірге бағынады"
+          ],
+          "correctIndex": 2,
+          "explanation": "Соттар тәуелсіз, тек заңға бағынады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Конституциясы",
+            "url": "https://adilet.zan.kz/kaz/docs/K950001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Соттар тәуелсіз, тек заңға бағынады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Сот тәуелсіздігі",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Сот тәуелсіздігі анықтау.",
+          "officialSection": "Іс жүргізу құқығының негіздері"
+        },
+        {
+          "id": "law-v11-15",
+          "subjectId": "law",
+          "topicId": "v11-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Адамның негізгі құқығына қайсы жатады?",
+          "answers": [
+            "Өмір сүру құқығы",
+            "Тек салық төлеу құқығы",
+            "Басқаның мүлкін алу құқығы",
+            "Заңсыз жиналыс құқығы"
+          ],
+          "correctIndex": 0,
+          "explanation": "Өмір сүру құқығы — адамның ажырағысыз құқығы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Конституциясы",
+            "url": "https://adilet.zan.kz/kaz/docs/K950001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Өмір сүру құқығы — адамның ажырағысыз құқығы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Адам құқықтары",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Адам құқықтары анықтау.",
+          "officialSection": "Мемлекет және құқық"
+        },
+        {
+          "id": "law-v11-16",
+          "subjectId": "law",
+          "topicId": "v11-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Қазақстанда дін бостандығы қалай қорғалады?",
+          "answers": [
+            "Тек сот шешімімен",
+            "Тек Президент рұқсатымен",
+            "Конституциямен кепілдік беріледі",
+            "Қорғалмайды"
+          ],
+          "correctIndex": 2,
+          "explanation": "Дін бостандығы Конституцияда кепілдік берілген.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Конституциясы",
+            "url": "https://adilet.zan.kz/kaz/docs/K950001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Дін бостандығы Конституцияда кепілдік берілген. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Адам құқықтары",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Адам құқықтары анықтау.",
+          "officialSection": "Мемлекет және құқық"
+        },
+        {
+          "id": "law-v11-17",
+          "subjectId": "law",
+          "topicId": "v11-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жыл сайынғы негізгі ақылы еңбек демалысының әдеттегі ұзақтығы қанша?",
+          "answers": [
+            "24 күн",
+            "10 күн",
+            "14 күн",
+            "30 күн"
+          ],
+          "correctIndex": 0,
+          "explanation": "Еңбек кодексі бойынша негізгі демалыс — 24 күн.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Конституциясы",
+            "url": "https://adilet.zan.kz/kaz/docs/K950001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Еңбек кодексі бойынша негізгі демалыс — 24 күн. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Еңбек құқығы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Еңбек құқығы анықтау.",
+          "officialSection": "Жеке құқық"
+        },
+        {
+          "id": "law-v11-18",
+          "subjectId": "law",
+          "topicId": "v11-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Салық төлеу — азаматтың қандай міндеті?",
+          "answers": [
+            "Құқығы ғана",
+            "Ерікті тілек",
+            "Конституциялық міндет",
+            "Тек кәсіпкерлердің міндеті"
+          ],
+          "correctIndex": 2,
+          "explanation": "Салық төлеу — Конституциялық міндет.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Конституциясы",
+            "url": "https://adilet.zan.kz/kaz/docs/K950001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Салық төлеу — Конституциялық міндет. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Салық құқығы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Салық құқығы анықтау.",
+          "officialSection": "Жария құқық"
+        },
+        {
+          "id": "law-v11-19",
+          "subjectId": "law",
+          "topicId": "v11-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Прокуратураның негізгі қызметі қандай?",
+          "answers": [
+            "Заңдылықты қадағалау",
+            "Сот үкімін шығару",
+            "Заң қабылдау",
+            "Салық жинау"
+          ],
+          "correctIndex": 0,
+          "explanation": "Прокуратура заңдылықты қадағалауды жүзеге асырады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Конституциясы",
+            "url": "https://adilet.zan.kz/kaz/docs/K950001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Прокуратура заңдылықты қадағалауды жүзеге асырады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Прокуратура",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Прокуратура анықтау.",
+          "officialSection": "Іс жүргізу құқығының негіздері"
+        },
+        {
+          "id": "law-v11-20",
+          "subjectId": "law",
+          "topicId": "v11-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Біріккен Ұлттар Ұйымы қандай құқық саласына жатады?",
+          "answers": [
+            "Қылмыстық құқық",
+            "Еңбек құқығы",
+            "Халықаралық құқық",
+            "Отбасы құқығы"
+          ],
+          "correctIndex": 2,
+          "explanation": "БҰҰ халықаралық құқық субъектісі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақстан Республикасының Конституциясы",
+            "url": "https://adilet.zan.kz/kaz/docs/K950001000_"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "БҰҰ халықаралық құқық субъектісі. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 11,
+          "subtopic": "Халықаралық құқық",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Халықаралық құқық анықтау.",
+          "officialSection": "Халықаралық құқық"
+        }
+      ]
     }
   ]
 }

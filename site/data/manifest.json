@@ -11,7 +11,7 @@
       "name": "Математикалық сауаттылық",
       "icon": "%",
       "mandatory": true,
-      "questionCount": 245,
+      "questionCount": 405,
       "approvedQuestionCount": 0,
       "file": "./questions/math-literacy.json",
       "topics": [
@@ -194,6 +194,46 @@
           "id": "v12-measure",
           "title": "Фигура және кеңістік",
           "questionCount": 5
+        },
+        {
+          "id": "v13-practice",
+          "title": "13-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v14-practice",
+          "title": "14-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v15-practice",
+          "title": "15-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v16-practice",
+          "title": "16-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v17-practice",
+          "title": "17-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v18-practice",
+          "title": "18-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v19-practice",
+          "title": "19-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v20-practice",
+          "title": "20-нұсқа · пәндік практика",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -215,7 +255,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 245,
+      "availableQuestionCount": 405,
       "sourceVerifiedQuestionCount": 221
     },
     {
@@ -223,7 +263,7 @@
       "name": "Оқу сауаттылығы",
       "icon": "¶",
       "mandatory": true,
-      "questionCount": 244,
+      "questionCount": 264,
       "approvedQuestionCount": 0,
       "file": "./questions/reading-literacy.json",
       "topics": [
@@ -521,6 +561,11 @@
           "id": "reading-literacy-v12-winter-shrubs",
           "title": "Қар басқан бұталар",
           "questionCount": 5
+        },
+        {
+          "id": "v13-practice",
+          "title": "13-нұсқа · пәндік практика",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -542,14 +587,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 244
+      "availableQuestionCount": 264
     },
     {
       "id": "kazakhstan-history",
       "name": "Қазақстан тарихы",
       "icon": "⌁",
       "mandatory": true,
-      "questionCount": 245,
+      "questionCount": 265,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakhstan-history.json",
       "topics": [
@@ -697,6 +742,11 @@
           "id": "v12-public-international",
           "title": "Тәуелсіз Қазақстанның қоғамдық және халықаралық оқиғалары",
           "questionCount": 9
+        },
+        {
+          "id": "v13-practice",
+          "title": "13-нұсқа · пәндік практика",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -718,14 +768,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 245
+      "availableQuestionCount": 265
     },
     {
       "id": "mathematics",
       "name": "Математика",
       "icon": "∑",
       "mandatory": false,
-      "questionCount": 259,
+      "questionCount": 419,
       "approvedQuestionCount": 0,
       "file": "./questions/mathematics.json",
       "topics": [
@@ -908,6 +958,46 @@
           "id": "v12-exponential-logarithmic",
           "title": "Көрсеткіш пен логарифм байланысы",
           "questionCount": 4
+        },
+        {
+          "id": "v13-practice",
+          "title": "13-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v14-practice",
+          "title": "14-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v15-practice",
+          "title": "15-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v16-practice",
+          "title": "16-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v17-practice",
+          "title": "17-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v18-practice",
+          "title": "18-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v19-practice",
+          "title": "19-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v20-practice",
+          "title": "20-нұсқа · пәндік практика",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -929,14 +1019,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 259
+      "availableQuestionCount": 419
     },
     {
       "id": "physics",
       "name": "Физика",
       "icon": "ƒ",
       "mandatory": false,
-      "questionCount": 239,
+      "questionCount": 379,
       "approvedQuestionCount": 0,
       "file": "./questions/physics.json",
       "topics": [
@@ -1044,6 +1134,41 @@
           "id": "v11-electromagnetic-waves",
           "title": "Электромагниттік толқындар",
           "questionCount": 6
+        },
+        {
+          "id": "v12-practice",
+          "title": "12-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v13-practice",
+          "title": "13-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v14-practice",
+          "title": "14-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v15-practice",
+          "title": "15-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v16-practice",
+          "title": "16-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v17-practice",
+          "title": "17-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v18-practice",
+          "title": "18-нұсқа · пәндік практика",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -1065,14 +1190,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 239
+      "availableQuestionCount": 379
     },
     {
       "id": "informatics",
       "name": "Информатика",
       "icon": "01",
       "mandatory": false,
-      "questionCount": 239,
+      "questionCount": 379,
       "approvedQuestionCount": 0,
       "file": "./questions/informatics.json",
       "topics": [
@@ -1165,6 +1290,41 @@
           "id": "csv-data-processing",
           "title": "Python тілінде CSV деректерін өңдеу",
           "questionCount": 20
+        },
+        {
+          "id": "v12-practice",
+          "title": "12-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v13-practice",
+          "title": "13-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v14-practice",
+          "title": "14-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v15-practice",
+          "title": "15-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v16-practice",
+          "title": "16-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v17-practice",
+          "title": "17-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v18-practice",
+          "title": "18-нұсқа · пәндік практика",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -1186,14 +1346,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 239
+      "availableQuestionCount": 379
     },
     {
       "id": "geography",
       "name": "География",
       "icon": "◎",
       "mandatory": false,
-      "questionCount": 239,
+      "questionCount": 339,
       "approvedQuestionCount": 0,
       "file": "./questions/geography.json",
       "topics": [
@@ -1316,6 +1476,31 @@
           "id": "v11-tide-observations",
           "title": "Жағалаудағы су деңгейін бақылау",
           "questionCount": 6
+        },
+        {
+          "id": "v12-practice",
+          "title": "12-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v13-practice",
+          "title": "13-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v14-practice",
+          "title": "14-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v15-practice",
+          "title": "15-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v16-practice",
+          "title": "16-нұсқа · пәндік практика",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -1337,14 +1522,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 239
+      "availableQuestionCount": 339
     },
     {
       "id": "biology",
       "name": "Биология",
       "icon": "◉",
       "mandatory": false,
-      "questionCount": 239,
+      "questionCount": 339,
       "approvedQuestionCount": 0,
       "file": "./questions/biology.json",
       "topics": [
@@ -1452,6 +1637,31 @@
           "id": "v11-population-demography",
           "title": "Демография және тіршілік кестелері",
           "questionCount": 6
+        },
+        {
+          "id": "v12-practice",
+          "title": "12-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v13-practice",
+          "title": "13-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v14-practice",
+          "title": "14-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v15-practice",
+          "title": "15-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v16-practice",
+          "title": "16-нұсқа · пәндік практика",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -1473,14 +1683,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 239
+      "availableQuestionCount": 339
     },
     {
       "id": "chemistry",
       "name": "Химия",
       "icon": "⚗",
       "mandatory": false,
-      "questionCount": 239,
+      "questionCount": 379,
       "approvedQuestionCount": 0,
       "file": "./questions/chemistry.json",
       "topics": [
@@ -1643,6 +1853,41 @@
           "id": "v11-radioisotope-applications",
           "title": "Радиоизотоптарды қолдану",
           "questionCount": 6
+        },
+        {
+          "id": "v12-practice",
+          "title": "12-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v13-practice",
+          "title": "13-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v14-practice",
+          "title": "14-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v15-practice",
+          "title": "15-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v16-practice",
+          "title": "16-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v17-practice",
+          "title": "17-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v18-practice",
+          "title": "18-нұсқа · пәндік практика",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -1664,14 +1909,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 239
+      "availableQuestionCount": 379
     },
     {
       "id": "world-history",
       "name": "Дүниежүзі тарихы",
       "icon": "⌛",
       "mandatory": false,
-      "questionCount": 239,
+      "questionCount": 259,
       "approvedQuestionCount": 0,
       "file": "./questions/world-history.json",
       "topics": [
@@ -1814,6 +2059,11 @@
           "id": "v11-atlantic-connections",
           "title": "Батыс Африка және Атлант байланыстары",
           "questionCount": 2
+        },
+        {
+          "id": "v12-practice",
+          "title": "12-нұсқа · пәндік практика",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -1835,14 +2085,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 239
+      "availableQuestionCount": 259
     },
     {
       "id": "law",
       "name": "Құқық негіздері",
       "icon": "§",
       "mandatory": false,
-      "questionCount": 219,
+      "questionCount": 239,
       "approvedQuestionCount": 0,
       "file": "./questions/law.json",
       "topics": [
@@ -1980,6 +2230,11 @@
           "id": "law-full-exam-environment",
           "title": "Экологиялық құқық және ақпаратқа қол жеткізу",
           "questionCount": 15
+        },
+        {
+          "id": "v11-practice",
+          "title": "11-нұсқа · пәндік практика",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -2001,14 +2256,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 219
+      "availableQuestionCount": 239
     },
     {
       "id": "english",
       "name": "Ағылшын тілі",
       "icon": "A",
       "mandatory": false,
-      "questionCount": 234,
+      "questionCount": 294,
       "approvedQuestionCount": 0,
       "file": "./questions/english.json",
       "topics": [
@@ -2201,6 +2456,21 @@
           "id": "text-v11-warm-hall",
           "title": "The warm hall",
           "questionCount": 5
+        },
+        {
+          "id": "v12-practice",
+          "title": "12-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v13-practice",
+          "title": "13-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v14-practice",
+          "title": "14-нұсқа · пәндік практика",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -2222,14 +2492,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 234
+      "availableQuestionCount": 294
     },
     {
       "id": "kazakh-language",
       "name": "Қазақ тілі",
       "icon": "Қ",
       "mandatory": false,
-      "questionCount": 234,
+      "questionCount": 294,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakh-language.json",
       "topics": [
@@ -2377,6 +2647,21 @@
           "id": "text-v11-exhibit-voice",
           "title": "Диктордың үні",
           "questionCount": 5
+        },
+        {
+          "id": "v12-practice",
+          "title": "12-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v13-practice",
+          "title": "13-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v14-practice",
+          "title": "14-нұсқа · пәндік практика",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -2398,14 +2683,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 234
+      "availableQuestionCount": 294
     },
     {
       "id": "kazakh-literature",
       "name": "Қазақ әдебиеті",
       "icon": "Ә",
       "mandatory": false,
-      "questionCount": 234,
+      "questionCount": 254,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakh-literature.json",
       "topics": [
@@ -2563,6 +2848,11 @@
           "id": "kazakh-literature-v11-watch",
           "title": "Он минут",
           "questionCount": 5
+        },
+        {
+          "id": "v12-practice",
+          "title": "12-нұсқа · пәндік практика",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -2584,14 +2874,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 234
+      "availableQuestionCount": 254
     },
     {
       "id": "russian-language",
       "name": "Орыс тілі",
       "icon": "Я",
       "mandatory": false,
-      "questionCount": 234,
+      "questionCount": 294,
       "approvedQuestionCount": 0,
       "file": "./questions/russian-language.json",
       "topics": [
@@ -2739,6 +3029,21 @@
           "id": "russian-language-v11-ice",
           "title": "Спор о подписи",
           "questionCount": 5
+        },
+        {
+          "id": "v12-practice",
+          "title": "12-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v13-practice",
+          "title": "13-нұсқа · пәндік практика",
+          "questionCount": 20
+        },
+        {
+          "id": "v14-practice",
+          "title": "14-нұсқа · пәндік практика",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -2760,14 +3065,14 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 234
+      "availableQuestionCount": 294
     },
     {
       "id": "russian-literature",
       "name": "Орыс әдебиеті",
       "icon": "Л",
       "mandatory": false,
-      "questionCount": 234,
+      "questionCount": 254,
       "approvedQuestionCount": 0,
       "file": "./questions/russian-literature.json",
       "topics": [
@@ -2955,6 +3260,11 @@
           "id": "russian-literature-v11-lamp",
           "title": "До поднятия занавеса",
           "questionCount": 5
+        },
+        {
+          "id": "v12-practice",
+          "title": "12-нұсқа · пәндік практика",
+          "questionCount": 20
         }
       ],
       "approvedBreakdown": {
@@ -2976,7 +3286,7 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 234
+      "availableQuestionCount": 254
     }
   ],
   "combos": [

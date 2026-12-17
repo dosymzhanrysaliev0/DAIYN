@@ -9126,6 +9126,752 @@
           "officialSection": "Көркем шығарма үзіндісімен жұмыс"
         }
       ]
+    },
+    {
+      "id": "v12-practice",
+      "title": "12-нұсқа · пәндік практика",
+      "questions": [
+        {
+          "id": "kazakh-literature-v12-01",
+          "subjectId": "kazakh-literature",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Қара сөздер» шығармасының авторы кім?",
+          "answers": [
+            "Абай Құнанбайұлы",
+            "Мұхтар Әуезов",
+            "Ыбырай Алтынсарин",
+            "Мағжан Жұмабаев"
+          ],
+          "correctIndex": 0,
+          "explanation": "«Қара сөздер» — Абай Құнанбайұлының туындысы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әдебиет порталы",
+            "url": "https://adebiportal.kz/kz"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "«Қара сөздер» — Абай Құнанбайұлының туындысы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Абай",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Абай анықтау.",
+          "officialSection": "ХІХ ғасыр әдебиеті"
+        },
+        {
+          "id": "kazakh-literature-v12-02",
+          "subjectId": "kazakh-literature",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Абайдың «Қара сөздері» қанша сөзден тұрады?",
+          "answers": [
+            "30",
+            "35",
+            "45",
+            "50"
+          ],
+          "correctIndex": 2,
+          "explanation": "Абайдың 45 қара сөзі бар.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әдебиет порталы",
+            "url": "https://adebiportal.kz/kz"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Абайдың 45 қара сөзі бар. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Абай",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Абай анықтау.",
+          "officialSection": "ХІХ ғасыр әдебиеті"
+        },
+        {
+          "id": "kazakh-literature-v12-03",
+          "subjectId": "kazakh-literature",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Еңлік-Кебек» трагедиясының авторы кім?",
+          "answers": [
+            "Мұхтар Әуезов",
+            "Жүсіпбек Аймауытов",
+            "Бейімбет Майлин",
+            "Сәкен Сейфуллин"
+          ],
+          "correctIndex": 0,
+          "explanation": "«Еңлік-Кебек» — Мұхтар Әуезовтің шығармасы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әдебиет порталы",
+            "url": "https://adebiportal.kz/kz"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "«Еңлік-Кебек» — Мұхтар Әуезовтің шығармасы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Драматургия",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Драматургия анықтау.",
+          "officialSection": "ХХ ғасырдың бірінші жартысындағы әдебиет"
+        },
+        {
+          "id": "kazakh-literature-v12-04",
+          "subjectId": "kazakh-literature",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Абай жолы» роман-эпопеясы қанша кітаптан тұрады?",
+          "answers": [
+            "Екі кітаптан",
+            "Үш кітаптан",
+            "Төрт кітаптан",
+            "Бес кітаптан"
+          ],
+          "correctIndex": 2,
+          "explanation": "«Абай жолы» роман-эпопеясы төрт кітаптан тұрады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әдебиет порталы",
+            "url": "https://adebiportal.kz/kz"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "«Абай жолы» роман-эпопеясы төрт кітаптан тұрады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Прозалық шығармалар",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Прозалық шығармалар анықтау.",
+          "officialSection": "ХХ ғасырдың бірінші жартысындағы әдебиет"
+        },
+        {
+          "id": "kazakh-literature-v12-05",
+          "subjectId": "kazakh-literature",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Қан мен тер» роман-трилогиясының авторы кім?",
+          "answers": [
+            "Әбдіжәміл Нұрпейісов",
+            "Мұхтар Әуезов",
+            "Ілияс Есенберлин",
+            "Төлен Әбдіков"
+          ],
+          "correctIndex": 0,
+          "explanation": "«Қан мен тер» — Әбдіжәміл Нұрпейісовтің шығармасы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әдебиет порталы",
+            "url": "https://adebiportal.kz/kz"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "«Қан мен тер» — Әбдіжәміл Нұрпейісовтің шығармасы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Прозалық шығармалар",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Прозалық шығармалар анықтау.",
+          "officialSection": "ХХ ғасырдың екінші жартысындағы әдебиет"
+        },
+        {
+          "id": "kazakh-literature-v12-06",
+          "subjectId": "kazakh-literature",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Көшпенділер» трилогиясының авторы кім?",
+          "answers": [
+            "Мұхтар Әуезов",
+            "Әбдіжәміл Нұрпейісов",
+            "Ілияс Есенберлин",
+            "Смағұл Елубай"
+          ],
+          "correctIndex": 2,
+          "explanation": "«Көшпенділер» — Ілияс Есенберлиннің трилогиясы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әдебиет порталы",
+            "url": "https://adebiportal.kz/kz"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "«Көшпенділер» — Ілияс Есенберлиннің трилогиясы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Тарихи роман",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Тарихи роман анықтау.",
+          "officialSection": "ХХ ғасырдың екінші жартысындағы әдебиет"
+        },
+        {
+          "id": "kazakh-literature-v12-07",
+          "subjectId": "kazakh-literature",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Бақытсыз Жамал» романының авторы кім?",
+          "answers": [
+            "Міржақып Дулатов",
+            "Ахмет Байтұрсынұлы",
+            "Бейімбет Майлин",
+            "Жүсіпбек Аймауытов"
+          ],
+          "correctIndex": 0,
+          "explanation": "«Бақытсыз Жамал» — Міржақып Дулатовтың романы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әдебиет порталы",
+            "url": "https://adebiportal.kz/kz"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "«Бақытсыз Жамал» — Міржақып Дулатовтың романы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Прозалық шығармалар",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Прозалық шығармалар анықтау.",
+          "officialSection": "ХХ ғасырдың бірінші жартысындағы әдебиет"
+        },
+        {
+          "id": "kazakh-literature-v12-08",
+          "subjectId": "kazakh-literature",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Шұғаның белгісі» әңгімесінің авторы кім?",
+          "answers": [
+            "Міржақып Дулатов",
+            "Жүсіпбек Аймауытов",
+            "Бейімбет Майлин",
+            "Мұхтар Әуезов"
+          ],
+          "correctIndex": 2,
+          "explanation": "«Шұғаның белгісі» — Бейімбет Майлиннің әңгімесі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әдебиет порталы",
+            "url": "https://adebiportal.kz/kz"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "«Шұғаның белгісі» — Бейімбет Майлиннің әңгімесі. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Прозалық шығармалар",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Прозалық шығармалар анықтау.",
+          "officialSection": "ХХ ғасырдың бірінші жартысындағы әдебиет"
+        },
+        {
+          "id": "kazakh-literature-v12-09",
+          "subjectId": "kazakh-literature",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Ақбілек» романының авторы кім?",
+          "answers": [
+            "Жүсіпбек Аймауытов",
+            "Бейімбет Майлин",
+            "Сәкен Сейфуллин",
+            "Міржақып Дулатов"
+          ],
+          "correctIndex": 0,
+          "explanation": "«Ақбілек» — Жүсіпбек Аймауытовтің романы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әдебиет порталы",
+            "url": "https://adebiportal.kz/kz"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "«Ақбілек» — Жүсіпбек Аймауытовтің романы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Прозалық шығармалар",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Прозалық шығармалар анықтау.",
+          "officialSection": "ХХ ғасырдың бірінші жартысындағы әдебиет"
+        },
+        {
+          "id": "kazakh-literature-v12-10",
+          "subjectId": "kazakh-literature",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Оян, қазақ!» өлеңдер жинағының авторы кім?",
+          "answers": [
+            "Ахмет Байтұрсынұлы",
+            "Мағжан Жұмабаев",
+            "Міржақып Дулатов",
+            "Сұлтанмахмұт Торайғыров"
+          ],
+          "correctIndex": 2,
+          "explanation": "«Оян, қазақ!» — Міржақып Дулатовтың жинағы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әдебиет порталы",
+            "url": "https://adebiportal.kz/kz"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "«Оян, қазақ!» — Міржақып Дулатовтың жинағы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Азаттық идеясы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Азаттық идеясы анықтау.",
+          "officialSection": "ХХ ғасырдың бірінші жартысындағы әдебиет"
+        },
+        {
+          "id": "kazakh-literature-v12-11",
+          "subjectId": "kazakh-literature",
+          "topicId": "v12-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Маса» өлеңдер жинағының авторы кім?",
+          "answers": [
+            "Ахмет Байтұрсынұлы",
+            "Міржақып Дулатов",
+            "Абай Құнанбайұлы",
+            "Шәкәрім Құдайбердіұлы"
+          ],
+          "correctIndex": 0,
+          "explanation": "«Маса» — Ахмет Байтұрсынұлының жинағы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әдебиет порталы",
+            "url": "https://adebiportal.kz/kz"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "«Маса» — Ахмет Байтұрсынұлының жинағы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Азаттық идеясы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Азаттық идеясы анықтау.",
+          "officialSection": "ХХ ғасырдың бірінші жартысындағы әдебиет"
+        },
+        {
+          "id": "kazakh-literature-v12-12",
+          "subjectId": "kazakh-literature",
+          "topicId": "v12-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Қырық мысал» жинағын қазақ тіліне аударған ақын кім?",
+          "answers": [
+            "Ыбырай Алтынсарин",
+            "Абай Құнанбайұлы",
+            "Ахмет Байтұрсынұлы",
+            "Мағжан Жұмабаев"
+          ],
+          "correctIndex": 2,
+          "explanation": "«Қырық мысал» — Ахмет Байтұрсынұлының аудармасы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әдебиет порталы",
+            "url": "https://adebiportal.kz/kz"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "«Қырық мысал» — Ахмет Байтұрсынұлының аудармасы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Аударма",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Аударма анықтау.",
+          "officialSection": "ХХ ғасырдың бірінші жартысындағы әдебиет"
+        },
+        {
+          "id": "kazakh-literature-v12-13",
+          "subjectId": "kazakh-literature",
+          "topicId": "v12-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Қобыланды батыр» жыры қай жанрға жатады?",
+          "answers": [
+            "Батырлар жыры",
+            "Лиро-эпостық жыр",
+            "Мақал-мәтел",
+            "Ертегі"
+          ],
+          "correctIndex": 0,
+          "explanation": "«Қобыланды батыр» — батырлар жыры.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әдебиет порталы",
+            "url": "https://adebiportal.kz/kz"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "«Қобыланды батыр» — батырлар жыры. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Батырлар жыры",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Батырлар жыры анықтау.",
+          "officialSection": "Халық ауыз әдебиеті"
+        },
+        {
+          "id": "kazakh-literature-v12-14",
+          "subjectId": "kazakh-literature",
+          "topicId": "v12-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Қозы Көрпеш – Баян Сұлу» жыры қай жанрға жатады?",
+          "answers": [
+            "Батырлар жыры",
+            "Аңыз",
+            "Лиро-эпостық жыр",
+            "Шешендік сөз"
+          ],
+          "correctIndex": 2,
+          "explanation": "«Қозы Көрпеш – Баян Сұлу» — лиро-эпостық жыр.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әдебиет порталы",
+            "url": "https://adebiportal.kz/kz"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "«Қозы Көрпеш – Баян Сұлу» — лиро-эпостық жыр. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Лиро-эпостық жырлар",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Лиро-эпостық жырлар анықтау.",
+          "officialSection": "Халық ауыз әдебиеті"
+        },
+        {
+          "id": "kazakh-literature-v12-15",
+          "subjectId": "kazakh-literature",
+          "topicId": "v12-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Айман-Шолпан» жыры қай жанрға жатады?",
+          "answers": [
+            "Лиро-эпостық жыр",
+            "Батырлар жыры",
+            "Ертегі",
+            "Айтыс"
+          ],
+          "correctIndex": 0,
+          "explanation": "«Айман-Шолпан» — лиро-эпостық жыр.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әдебиет порталы",
+            "url": "https://adebiportal.kz/kz"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "«Айман-Шолпан» — лиро-эпостық жыр. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Лиро-эпостық жырлар",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Лиро-эпостық жырлар анықтау.",
+          "officialSection": "Халық ауыз әдебиеті"
+        },
+        {
+          "id": "kazakh-literature-v12-16",
+          "subjectId": "kazakh-literature",
+          "topicId": "v12-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Ер Тарғын» жыры қай жанрға жатады?",
+          "answers": [
+            "Лиро-эпостық жыр",
+            "Аңыз",
+            "Батырлар жыры",
+            "Мақал-мәтел"
+          ],
+          "correctIndex": 2,
+          "explanation": "«Ер Тарғын» — батырлар жыры.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әдебиет порталы",
+            "url": "https://adebiportal.kz/kz"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "«Ер Тарғын» — батырлар жыры. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Батырлар жыры",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Батырлар жыры анықтау.",
+          "officialSection": "Халық ауыз әдебиеті"
+        },
+        {
+          "id": "kazakh-literature-v12-17",
+          "subjectId": "kazakh-literature",
+          "topicId": "v12-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Әке мен бала» әңгімесінің авторы кім?",
+          "answers": [
+            "Ыбырай Алтынсарин",
+            "Абай Құнанбайұлы",
+            "Ахмет Байтұрсынұлы",
+            "Міржақып Дулатов"
+          ],
+          "correctIndex": 0,
+          "explanation": "«Әке мен бала» — Ыбырай Алтынсариннің әңгімесі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әдебиет порталы",
+            "url": "https://adebiportal.kz/kz"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "«Әке мен бала» — Ыбырай Алтынсариннің әңгімесі. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Ағартушылық",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Ағартушылық анықтау.",
+          "officialSection": "ХІХ ғасыр әдебиеті"
+        },
+        {
+          "id": "kazakh-literature-v12-18",
+          "subjectId": "kazakh-literature",
+          "topicId": "v12-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Қазақ хрестоматиясы» оқулығын құрастырған кім?",
+          "answers": [
+            "Абай Құнанбайұлы",
+            "Шоқан Уәлиханов",
+            "Ыбырай Алтынсарин",
+            "Ахмет Байтұрсынұлы"
+          ],
+          "correctIndex": 2,
+          "explanation": "«Қазақ хрестоматиясын» Ыбырай Алтынсарин құрастырған.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әдебиет порталы",
+            "url": "https://adebiportal.kz/kz"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "«Қазақ хрестоматиясын» Ыбырай Алтынсарин құрастырған. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Ағартушылық",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Ағартушылық анықтау.",
+          "officialSection": "ХІХ ғасыр әдебиеті"
+        },
+        {
+          "id": "kazakh-literature-v12-19",
+          "subjectId": "kazakh-literature",
+          "topicId": "v12-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Сегіз аяқ» өлеңінің авторы кім?",
+          "answers": [
+            "Абай Құнанбайұлы",
+            "Шәкәрім Құдайбердіұлы",
+            "Мағжан Жұмабаев",
+            "Сұлтанмахмұт Торайғыров"
+          ],
+          "correctIndex": 0,
+          "explanation": "«Сегіз аяқ» — Абайдың өлеңі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әдебиет порталы",
+            "url": "https://adebiportal.kz/kz"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "«Сегіз аяқ» — Абайдың өлеңі. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Абай",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Абай анықтау.",
+          "officialSection": "ХІХ ғасыр әдебиеті"
+        },
+        {
+          "id": "kazakh-literature-v12-20",
+          "subjectId": "kazakh-literature",
+          "topicId": "v12-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Жаз» өлеңінің авторы кім?",
+          "answers": [
+            "Ыбырай Алтынсарин",
+            "Ахмет Байтұрсынұлы",
+            "Абай Құнанбайұлы",
+            "Міржақып Дулатов"
+          ],
+          "correctIndex": 2,
+          "explanation": "«Жаз» — Абай Құнанбайұлының өлеңі.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Әдебиет порталы",
+            "url": "https://adebiportal.kz/kz"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "«Жаз» — Абай Құнанбайұлының өлеңі. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Абай",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Абай анықтау.",
+          "officialSection": "ХІХ ғасыр әдебиеті"
+        }
+      ]
     }
   ]
 }

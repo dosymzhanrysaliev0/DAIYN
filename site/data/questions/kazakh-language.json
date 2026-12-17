@@ -9116,6 +9116,2244 @@
           "contextId": "text-v11-exhibit-voice"
         }
       ]
+    },
+    {
+      "id": "v12-practice",
+      "title": "12-нұсқа · пәндік практика",
+      "questions": [
+        {
+          "id": "kazakh-language-v12-01",
+          "subjectId": "kazakh-language",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«мектеп» сөзі қай сөз табына жатады?",
+          "answers": [
+            "Зат есім",
+            "Етістік",
+            "Сын есім",
+            "Үстеу"
+          ],
+          "correctIndex": 0,
+          "explanation": "мектеп — зат есім.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "мектеп — зат есім. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Сөз таптары",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Сөз таптары анықтау.",
+          "officialSection": "Грамматикалық норма: морфология және сөзжасам"
+        },
+        {
+          "id": "kazakh-language-v12-02",
+          "subjectId": "kazakh-language",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«білім алушы» мағынасындағы сөздің дұрыс жазылған нұсқасын тап.",
+          "answers": [
+            "оқущы",
+            "оқыушы",
+            "оқушы",
+            "оқуш"
+          ],
+          "correctIndex": 2,
+          "explanation": "Дұрыс жазылуы: оқушы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Дұрыс жазылуы: оқушы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Орфография",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Орфография анықтау.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма"
+        },
+        {
+          "id": "kazakh-language-v12-03",
+          "subjectId": "kazakh-language",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«мектепке» сөзі қай септікте тұр?",
+          "answers": [
+            "Барыс септік",
+            "Атау септік",
+            "Ілік септік",
+            "Табыс септік"
+          ],
+          "correctIndex": 0,
+          "explanation": "мектепке — барыс септік жалғауы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "мектепке — барыс септік жалғауы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Септік жалғаулары",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Септік жалғаулары анықтау.",
+          "officialSection": "Грамматикалық норма: морфология және сөзжасам"
+        },
+        {
+          "id": "kazakh-language-v12-04",
+          "subjectId": "kazakh-language",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«барды» етістігі қай шақты білдіреді?",
+          "answers": [
+            "Осы шақ",
+            "Келер шақ",
+            "Өткен шақ",
+            "Шаққа жатпайды"
+          ],
+          "correctIndex": 2,
+          "explanation": "барды — өткен шақ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "барды — өткен шақ. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Етістіктің шақтары",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Етістіктің шақтары анықтау.",
+          "officialSection": "Грамматикалық норма: морфология және сөзжасам"
+        },
+        {
+          "id": "kazakh-language-v12-05",
+          "subjectId": "kazakh-language",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«әсем» сөзінің синонимін тап.",
+          "answers": [
+            "көрікті",
+            "жай",
+            "қайғы",
+            "баяу"
+          ],
+          "correctIndex": 0,
+          "explanation": "әсем және көрікті — мағыналас сөздер.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "әсем және көрікті — мағыналас сөздер. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Синоним",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Синоним анықтау.",
+          "officialSection": "Лексикалық норма"
+        },
+        {
+          "id": "kazakh-language-v12-06",
+          "subjectId": "kazakh-language",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«үлкен» сөзінің антонимін тап.",
+          "answers": [
+            "жоғары",
+            "жылдам",
+            "кіші",
+            "ашық"
+          ],
+          "correctIndex": 2,
+          "explanation": "үлкен — кіші сөздері мағынасы қарама-қарсы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "үлкен — кіші сөздері мағынасы қарама-қарсы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Антоним",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Антоним анықтау.",
+          "officialSection": "Лексикалық норма"
+        },
+        {
+          "id": "kazakh-language-v12-07",
+          "subjectId": "kazakh-language",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«алма, алмұрт және өрік» мысалындағы тыныс белгісінің қызметін анықта.",
+          "answers": [
+            "Біртекті мүшелерді ажыратады",
+            "Тире қойылады",
+            "Қарсылықты байланыстырады",
+            "Шартты бағыныңқыны бөледі"
+          ],
+          "correctIndex": 0,
+          "explanation": "алма, алмұрт және өрік: біртекті мүшелерді ажыратады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "алма, алмұрт және өрік: біртекті мүшелерді ажыратады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Тыныс белгілері",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Тыныс белгілері анықтау.",
+          "officialSection": "Пунктуациялық норма"
+        },
+        {
+          "id": "kazakh-language-v12-08",
+          "subjectId": "kazakh-language",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Оқушы кітап оқыды.» сөйлемінің бастауышын тап.",
+          "answers": [
+            "кітап",
+            "сабақ",
+            "Оқушы",
+            "алаңда"
+          ],
+          "correctIndex": 2,
+          "explanation": "Оқушы кітап оқыды. Бастауыш — Оқушы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Оқушы кітап оқыды. Бастауыш — Оқушы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Сөйлем мүшелері",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Сөйлем мүшелері анықтау.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        },
+        {
+          "id": "kazakh-language-v12-09",
+          "subjectId": "kazakh-language",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Оқушы кітап оқыды.» сөйлемінің баяндауышын тап.",
+          "answers": [
+            "оқыды",
+            "кітап",
+            "сабақ",
+            "ойнады"
+          ],
+          "correctIndex": 0,
+          "explanation": "Оқушы кітап оқыды. Баяндауыш — оқыды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Оқушы кітап оқыды. Баяндауыш — оқыды. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Сөйлем мүшелері",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Сөйлем мүшелері анықтау.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        },
+        {
+          "id": "kazakh-language-v12-10",
+          "subjectId": "kazakh-language",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«оқушыларға» сөзінде неше қосымша бар?",
+          "answers": [
+            "1",
+            "3",
+            "2",
+            "4"
+          ],
+          "correctIndex": 2,
+          "explanation": "оқушыларға сөзінде түбірден кейін 2 қосымша бар.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "оқушыларға сөзінде түбірден кейін 2 қосымша бар. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Сөзжасам",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Сөзжасам анықтау.",
+          "officialSection": "Грамматикалық норма: морфология және сөзжасам"
+        },
+        {
+          "id": "kazakh-language-v12-11",
+          "subjectId": "kazakh-language",
+          "topicId": "v12-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«мектеп» сөзінде неше буын бар?",
+          "answers": [
+            "2",
+            "3",
+            "1",
+            "4"
+          ],
+          "correctIndex": 0,
+          "explanation": "мектеп сөзі 2 буыннан тұрады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "мектеп сөзі 2 буыннан тұрады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Буын",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Буын анықтау.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма"
+        },
+        {
+          "id": "kazakh-language-v12-12",
+          "subjectId": "kazakh-language",
+          "topicId": "v12-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Күн ашық.» сөйлемі қай түрге жатады?",
+          "answers": [
+            "Сұраулы",
+            "Лепті",
+            "хабарлы",
+            "Бұйрықты"
+          ],
+          "correctIndex": 2,
+          "explanation": "Күн ашық. — хабарлы сөйлем.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Күн ашық. — хабарлы сөйлем. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Сөйлем түрлері",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Сөйлем түрлері анықтау.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        },
+        {
+          "id": "kazakh-language-v12-13",
+          "subjectId": "kazakh-language",
+          "topicId": "v12-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Күн шықты, құстар сайрады.» сөйлемінің құрылымын анықта.",
+          "answers": [
+            "Құрмалас сөйлем",
+            "Қарапайым сөйлем",
+            "Толымсыз сөйлем",
+            "Атаулы сөйлем"
+          ],
+          "correctIndex": 0,
+          "explanation": "Күн шықты, құстар сайрады. — құрмалас сөйлем.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Күн шықты, құстар сайрады. — құрмалас сөйлем. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Сөйлем құрылымы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Сөйлем құрылымы анықтау.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        },
+        {
+          "id": "kazakh-language-v12-14",
+          "subjectId": "kazakh-language",
+          "topicId": "v12-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Ер еңбегі — елдің мерейі.» мақалының негізгі мағынасын тап.",
+          "answers": [
+            "Отанды сүюге үйретеді",
+            "Білімнің құндылығын айтады",
+            "Еңбектің қадірін білдіреді",
+            "Денсаулықтың қадірін білдіреді"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ер еңбегі — елдің мерейі. — еңбектің қадірін білдіреді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ер еңбегі — елдің мерейі. — еңбектің қадірін білдіреді. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Мақал-мәтел",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Мақал-мәтел анықтау.",
+          "officialSection": "Лексикалық норма"
+        },
+        {
+          "id": "kazakh-language-v12-15",
+          "subjectId": "kazakh-language",
+          "topicId": "v12-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«асық» сөзінің омонимдік қолданысын көрсететін сипаттаманы тап.",
+          "answers": [
+            "Ойын құралы және буын",
+            "Тек бір мағынасы бар",
+            "Синонимі жоқ",
+            "Антонимі жоқ"
+          ],
+          "correctIndex": 0,
+          "explanation": "асық — бірнеше мағынада қолданылатын сөз: ойын құралы және буын.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "асық — бірнеше мағынада қолданылатын сөз: ойын құралы және буын. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Омоним",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Омоним анықтау.",
+          "officialSection": "Лексикалық норма"
+        },
+        {
+          "id": "kazakh-language-v12-16",
+          "subjectId": "kazakh-language",
+          "topicId": "v12-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Қолы ашық» фразеологизмінің мағынасын тап.",
+          "answers": [
+            "Білімді",
+            "Сөзінде тұратын",
+            "Жомарт",
+            "Көңілі көтерілді"
+          ],
+          "correctIndex": 2,
+          "explanation": "Қолы ашық — жомарт.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қолы ашық — жомарт. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Фразеологизм",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Фразеологизм анықтау.",
+          "officialSection": "Лексикалық норма"
+        },
+        {
+          "id": "kazakh-language-v12-17",
+          "subjectId": "kazakh-language",
+          "topicId": "v12-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«қол қою» тіркесінің дұрыс жазылған нұсқасын тап.",
+          "answers": [
+            "Қол қою",
+            "Қолқою",
+            "Қолқояды",
+            "Қолқой"
+          ],
+          "correctIndex": 0,
+          "explanation": "«Қол қою» бөлек жазылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "«Қол қою» бөлек жазылады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Сөздердің жазылуы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Сөздердің жазылуы анықтау.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма"
+        },
+        {
+          "id": "kazakh-language-v12-18",
+          "subjectId": "kazakh-language",
+          "topicId": "v12-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Менің досым бар.» сөйлеміндегі бастауышты тап.",
+          "answers": [
+            "ашық",
+            "мектепке",
+            "досым",
+            "бар"
+          ],
+          "correctIndex": 2,
+          "explanation": "Менің досым бар. Бастауыш — досым.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Менің досым бар. Бастауыш — досым. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Бастауыш",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Бастауыш анықтау.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        },
+        {
+          "id": "kazakh-language-v12-19",
+          "subjectId": "kazakh-language",
+          "topicId": "v12-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«мектеп» сөзін буынға бөліп тасымалдаудың дұрыс нұсқасын тап.",
+          "answers": [
+            "мек-теп",
+            "мекте-п",
+            "ме-ктеп",
+            "мект-еп"
+          ],
+          "correctIndex": 0,
+          "explanation": "мектеп сөзі былай тасымалданады: мек-теп.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "мектеп сөзі былай тасымалданады: мек-теп. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Буынға бөлу",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Буынға бөлу анықтау.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма"
+        },
+        {
+          "id": "kazakh-language-v12-20",
+          "subjectId": "kazakh-language",
+          "topicId": "v12-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Жаңа кітап үстелде жатыр.» сөйлеміндегі анықтауышты тап.",
+          "answers": [
+            "кітап",
+            "үстелде",
+            "Жаңа",
+            "жатыр"
+          ],
+          "correctIndex": 2,
+          "explanation": "Жаңа кітап үстелде жатыр. Анықтауыш — Жаңа.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Жаңа кітап үстелде жатыр. Анықтауыш — Жаңа. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Сөйлем мүшелері",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Сөйлем мүшелері анықтау.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        }
+      ]
+    },
+    {
+      "id": "v13-practice",
+      "title": "13-нұсқа · пәндік практика",
+      "questions": [
+        {
+          "id": "kazakh-language-v13-01",
+          "subjectId": "kazakh-language",
+          "topicId": "v13-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«жүгірді» сөзі қай сөз табына жатады?",
+          "answers": [
+            "Етістік",
+            "Зат есім",
+            "Сын есім",
+            "Үстеу"
+          ],
+          "correctIndex": 0,
+          "explanation": "жүгірді — етістік.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "жүгірді — етістік. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Сөз таптары",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Сөз таптары анықтау.",
+          "officialSection": "Грамматикалық норма: морфология және сөзжасам"
+        },
+        {
+          "id": "kazakh-language-v13-02",
+          "subjectId": "kazakh-language",
+          "topicId": "v13-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«дәріс беретін адам» мағынасындағы сөздің дұрыс жазылған нұсқасын тап.",
+          "answers": [
+            "мұғалим",
+            "мұгалім",
+            "мұғалім",
+            "мұғалм"
+          ],
+          "correctIndex": 2,
+          "explanation": "Дұрыс жазылуы: мұғалім.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Дұрыс жазылуы: мұғалім. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Орфография",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Орфография анықтау.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма"
+        },
+        {
+          "id": "kazakh-language-v13-03",
+          "subjectId": "kazakh-language",
+          "topicId": "v13-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«мектепті» сөзі қай септікте тұр?",
+          "answers": [
+            "Табыс септік",
+            "Атау септік",
+            "Ілік септік",
+            "Барыс септік"
+          ],
+          "correctIndex": 0,
+          "explanation": "мектепті — табыс септік жалғауы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "мектепті — табыс септік жалғауы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Септік жалғаулары",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Септік жалғаулары анықтау.",
+          "officialSection": "Грамматикалық норма: морфология және сөзжасам"
+        },
+        {
+          "id": "kazakh-language-v13-04",
+          "subjectId": "kazakh-language",
+          "topicId": "v13-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«барады» етістігі қай шақты білдіреді?",
+          "answers": [
+            "Өткен шақ",
+            "Келер шақ",
+            "Осы шақ",
+            "Шаққа жатпайды"
+          ],
+          "correctIndex": 2,
+          "explanation": "барады — осы шақ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "барады — осы шақ. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Етістіктің шақтары",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Етістіктің шақтары анықтау.",
+          "officialSection": "Грамматикалық норма: морфология және сөзжасам"
+        },
+        {
+          "id": "kazakh-language-v13-05",
+          "subjectId": "kazakh-language",
+          "topicId": "v13-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«батыр» сөзінің синонимін тап.",
+          "answers": [
+            "ержүрек",
+            "жай",
+            "қайғы",
+            "баяу"
+          ],
+          "correctIndex": 0,
+          "explanation": "батыр және ержүрек — мағыналас сөздер.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "батыр және ержүрек — мағыналас сөздер. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Синоним",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Синоним анықтау.",
+          "officialSection": "Лексикалық норма"
+        },
+        {
+          "id": "kazakh-language-v13-06",
+          "subjectId": "kazakh-language",
+          "topicId": "v13-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«жоғары» сөзінің антонимін тап.",
+          "answers": [
+            "үлкен",
+            "жылдам",
+            "төмен",
+            "ашық"
+          ],
+          "correctIndex": 2,
+          "explanation": "жоғары — төмен сөздері мағынасы қарама-қарсы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "жоғары — төмен сөздері мағынасы қарама-қарсы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Антоним",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Антоним анықтау.",
+          "officialSection": "Лексикалық норма"
+        },
+        {
+          "id": "kazakh-language-v13-07",
+          "subjectId": "kazakh-language",
+          "topicId": "v13-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«оқушы, мұғалім, ата-ана» мысалындағы тыныс белгісінің қызметін анықта.",
+          "answers": [
+            "Тізбектелген мүшелерді ажыратады",
+            "Біртекті мүшелерді ажыратады",
+            "Тире қойылады",
+            "Қарсылықты байланыстырады"
+          ],
+          "correctIndex": 0,
+          "explanation": "оқушы, мұғалім, ата-ана: тізбектелген мүшелерді ажыратады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "оқушы, мұғалім, ата-ана: тізбектелген мүшелерді ажыратады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Тыныс белгілері",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Тыныс белгілері анықтау.",
+          "officialSection": "Пунктуациялық норма"
+        },
+        {
+          "id": "kazakh-language-v13-08",
+          "subjectId": "kazakh-language",
+          "topicId": "v13-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Мұғалім сабақ бастады.» сөйлемінің бастауышын тап.",
+          "answers": [
+            "кітап",
+            "сабақ",
+            "Мұғалім",
+            "алаңда"
+          ],
+          "correctIndex": 2,
+          "explanation": "Мұғалім сабақ бастады. Бастауыш — Мұғалім.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Мұғалім сабақ бастады. Бастауыш — Мұғалім. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Сөйлем мүшелері",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Сөйлем мүшелері анықтау.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        },
+        {
+          "id": "kazakh-language-v13-09",
+          "subjectId": "kazakh-language",
+          "topicId": "v13-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Мұғалім сабақ бастады.» сөйлемінің баяндауышын тап.",
+          "answers": [
+            "бастады",
+            "кітап",
+            "сабақ",
+            "ойнады"
+          ],
+          "correctIndex": 0,
+          "explanation": "Мұғалім сабақ бастады. Баяндауыш — бастады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Мұғалім сабақ бастады. Баяндауыш — бастады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Сөйлем мүшелері",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Сөйлем мүшелері анықтау.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        },
+        {
+          "id": "kazakh-language-v13-10",
+          "subjectId": "kazakh-language",
+          "topicId": "v13-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«мектептерде» сөзінде неше қосымша бар?",
+          "answers": [
+            "1",
+            "3",
+            "2",
+            "4"
+          ],
+          "correctIndex": 2,
+          "explanation": "мектептерде сөзінде түбірден кейін 2 қосымша бар.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "мектептерде сөзінде түбірден кейін 2 қосымша бар. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Сөзжасам",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Сөзжасам анықтау.",
+          "officialSection": "Грамматикалық норма: морфология және сөзжасам"
+        },
+        {
+          "id": "kazakh-language-v13-11",
+          "subjectId": "kazakh-language",
+          "topicId": "v13-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«кітапхана» сөзінде неше буын бар?",
+          "answers": [
+            "4",
+            "5",
+            "3",
+            "6"
+          ],
+          "correctIndex": 0,
+          "explanation": "кітапхана сөзі 4 буыннан тұрады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "кітапхана сөзі 4 буыннан тұрады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Буын",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Буын анықтау.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма"
+        },
+        {
+          "id": "kazakh-language-v13-12",
+          "subjectId": "kazakh-language",
+          "topicId": "v13-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Сен келдің бе?» сөйлемі қай түрге жатады?",
+          "answers": [
+            "Хабарлы",
+            "Лепті",
+            "сұраулы",
+            "Бұйрықты"
+          ],
+          "correctIndex": 2,
+          "explanation": "Сен келдің бе? — сұраулы сөйлем.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Сен келдің бе? — сұраулы сөйлем. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Сөйлем түрлері",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Сөйлем түрлері анықтау.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        },
+        {
+          "id": "kazakh-language-v13-13",
+          "subjectId": "kazakh-language",
+          "topicId": "v13-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Оқушы кітап оқыды.» сөйлемінің құрылымын анықта.",
+          "answers": [
+            "Қарапайым сөйлем",
+            "Құрмалас сөйлем",
+            "Толымсыз сөйлем",
+            "Атаулы сөйлем"
+          ],
+          "correctIndex": 0,
+          "explanation": "Оқушы кітап оқыды. — қарапайым сөйлем.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Оқушы кітап оқыды. — қарапайым сөйлем. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Сөйлем құрылымы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Сөйлем құрылымы анықтау.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        },
+        {
+          "id": "kazakh-language-v13-14",
+          "subjectId": "kazakh-language",
+          "topicId": "v13-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Отан оттан да ыстық.» мақалының негізгі мағынасын тап.",
+          "answers": [
+            "Еңбектің қадірін білдіреді",
+            "Білімнің құндылығын айтады",
+            "Отанды сүюге үйретеді",
+            "Денсаулықтың қадірін білдіреді"
+          ],
+          "correctIndex": 2,
+          "explanation": "Отан оттан да ыстық. — отанды сүюге үйретеді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Отан оттан да ыстық. — отанды сүюге үйретеді. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Мақал-мәтел",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Мақал-мәтел анықтау.",
+          "officialSection": "Лексикалық норма"
+        },
+        {
+          "id": "kazakh-language-v13-15",
+          "subjectId": "kazakh-language",
+          "topicId": "v13-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«қалам» сөзінің омонимдік қолданысын көрсететін сипаттаманы тап.",
+          "answers": [
+            "Жазу құралы және өзге мағына",
+            "Тек бір мағынасы бар",
+            "Синонимі жоқ",
+            "Антонимі жоқ"
+          ],
+          "correctIndex": 0,
+          "explanation": "қалам — бірнеше мағынада қолданылатын сөз: жазу құралы және өзге мағына.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "қалам — бірнеше мағынада қолданылатын сөз: жазу құралы және өзге мағына. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Омоним",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Омоним анықтау.",
+          "officialSection": "Лексикалық норма"
+        },
+        {
+          "id": "kazakh-language-v13-16",
+          "subjectId": "kazakh-language",
+          "topicId": "v13-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Көзі ашық» фразеологизмінің мағынасын тап.",
+          "answers": [
+            "Жомарт",
+            "Сөзінде тұратын",
+            "Білімді",
+            "Көңілі көтерілді"
+          ],
+          "correctIndex": 2,
+          "explanation": "Көзі ашық — білімді.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Көзі ашық — білімді. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Фразеологизм",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Фразеологизм анықтау.",
+          "officialSection": "Лексикалық норма"
+        },
+        {
+          "id": "kazakh-language-v13-17",
+          "subjectId": "kazakh-language",
+          "topicId": "v13-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«бас қосу» тіркесінің дұрыс жазылған нұсқасын тап.",
+          "answers": [
+            "Бас қосу",
+            "Басқосу",
+            "Басқосады",
+            "Басқос"
+          ],
+          "correctIndex": 0,
+          "explanation": "«Бас қосу» бөлек жазылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "«Бас қосу» бөлек жазылады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Сөздердің жазылуы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Сөздердің жазылуы анықтау.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма"
+        },
+        {
+          "id": "kazakh-language-v13-18",
+          "subjectId": "kazakh-language",
+          "topicId": "v13-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Ол кеше қалаға барды.» сөйлеміндегі бастауышты тап.",
+          "answers": [
+            "ашық",
+            "мектепке",
+            "Ол",
+            "бар"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ол кеше қалаға барды. Бастауыш — Ол.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ол кеше қалаға барды. Бастауыш — Ол. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Бастауыш",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Бастауыш анықтау.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        },
+        {
+          "id": "kazakh-language-v13-19",
+          "subjectId": "kazakh-language",
+          "topicId": "v13-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«оқушы» сөзін буынға бөліп тасымалдаудың дұрыс нұсқасын тап.",
+          "answers": [
+            "о-қу-шы",
+            "оқ-ушы",
+            "оқуш-ы",
+            "о-қушы"
+          ],
+          "correctIndex": 0,
+          "explanation": "оқушы сөзі былай тасымалданады: о-қу-шы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "оқушы сөзі былай тасымалданады: о-қу-шы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Буынға бөлу",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Буынға бөлу анықтау.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма"
+        },
+        {
+          "id": "kazakh-language-v13-20",
+          "subjectId": "kazakh-language",
+          "topicId": "v13-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Үлкен үй көлдің жағасында тұр.» сөйлеміндегі анықтауышты тап.",
+          "answers": [
+            "үй",
+            "көлдің",
+            "Үлкен",
+            "тұр"
+          ],
+          "correctIndex": 2,
+          "explanation": "Үлкен үй көлдің жағасында тұр. Анықтауыш — Үлкен.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Үлкен үй көлдің жағасында тұр. Анықтауыш — Үлкен. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Сөйлем мүшелері",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Сөйлем мүшелері анықтау.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        }
+      ]
+    },
+    {
+      "id": "v14-practice",
+      "title": "14-нұсқа · пәндік практика",
+      "questions": [
+        {
+          "id": "kazakh-language-v14-01",
+          "subjectId": "kazakh-language",
+          "topicId": "v14-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«көк» сөзі қай сөз табына жатады?",
+          "answers": [
+            "Сын есім",
+            "Зат есім",
+            "Етістік",
+            "Үстеу"
+          ],
+          "correctIndex": 0,
+          "explanation": "көк — сын есім.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "көк — сын есім. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Сөз таптары",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Сөз таптары анықтау.",
+          "officialSection": "Грамматикалық норма: морфология және сөзжасам"
+        },
+        {
+          "id": "kazakh-language-v14-02",
+          "subjectId": "kazakh-language",
+          "topicId": "v14-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«жазу құралы» мағынасындағы сөздің дұрыс жазылған нұсқасын тап.",
+          "answers": [
+            "дәптір",
+            "дәптерь",
+            "дәптер",
+            "оқушы"
+          ],
+          "correctIndex": 2,
+          "explanation": "Дұрыс жазылуы: дәптер.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Дұрыс жазылуы: дәптер. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Орфография",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Орфография анықтау.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма"
+        },
+        {
+          "id": "kazakh-language-v14-03",
+          "subjectId": "kazakh-language",
+          "topicId": "v14-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«мектептен» сөзі қай септікте тұр?",
+          "answers": [
+            "Шығыс септік",
+            "Атау септік",
+            "Ілік септік",
+            "Барыс септік"
+          ],
+          "correctIndex": 0,
+          "explanation": "мектептен — шығыс септік жалғауы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "мектептен — шығыс септік жалғауы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Септік жалғаулары",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Септік жалғаулары анықтау.",
+          "officialSection": "Грамматикалық норма: морфология және сөзжасам"
+        },
+        {
+          "id": "kazakh-language-v14-04",
+          "subjectId": "kazakh-language",
+          "topicId": "v14-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«бармақ» етістігі қай шақты білдіреді?",
+          "answers": [
+            "Өткен шақ",
+            "Осы шақ",
+            "Келер шақ",
+            "Шаққа жатпайды"
+          ],
+          "correctIndex": 2,
+          "explanation": "бармақ — келер шақ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "бармақ — келер шақ. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Етістіктің шақтары",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Етістіктің шақтары анықтау.",
+          "officialSection": "Грамматикалық норма: морфология және сөзжасам"
+        },
+        {
+          "id": "kazakh-language-v14-05",
+          "subjectId": "kazakh-language",
+          "topicId": "v14-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«ақылды» сөзінің синонимін тап.",
+          "answers": [
+            "дана",
+            "жай",
+            "қайғы",
+            "баяу"
+          ],
+          "correctIndex": 0,
+          "explanation": "ақылды және дана — мағыналас сөздер.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "ақылды және дана — мағыналас сөздер. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Синоним",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Синоним анықтау.",
+          "officialSection": "Лексикалық норма"
+        },
+        {
+          "id": "kazakh-language-v14-06",
+          "subjectId": "kazakh-language",
+          "topicId": "v14-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«жылдам» сөзінің антонимін тап.",
+          "answers": [
+            "үлкен",
+            "жоғары",
+            "баяу",
+            "ашық"
+          ],
+          "correctIndex": 2,
+          "explanation": "жылдам — баяу сөздері мағынасы қарама-қарсы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "жылдам — баяу сөздері мағынасы қарама-қарсы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Антоним",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Антоним анықтау.",
+          "officialSection": "Лексикалық норма"
+        },
+        {
+          "id": "kazakh-language-v14-07",
+          "subjectId": "kazakh-language",
+          "topicId": "v14-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Астана — елорда» мысалындағы тыныс белгісінің қызметін анықта.",
+          "answers": [
+            "Тире қойылады",
+            "Біртекті мүшелерді ажыратады",
+            "Қарсылықты байланыстырады",
+            "Шартты бағыныңқыны бөледі"
+          ],
+          "correctIndex": 0,
+          "explanation": "Астана — елорда: тире қойылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Астана — елорда: тире қойылады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Тыныс белгілері",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Тыныс белгілері анықтау.",
+          "officialSection": "Пунктуациялық норма"
+        },
+        {
+          "id": "kazakh-language-v14-08",
+          "subjectId": "kazakh-language",
+          "topicId": "v14-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Балалар алаңда ойнады.» сөйлемінің бастауышын тап.",
+          "answers": [
+            "кітап",
+            "сабақ",
+            "Балалар",
+            "алаңда"
+          ],
+          "correctIndex": 2,
+          "explanation": "Балалар алаңда ойнады. Бастауыш — Балалар.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Балалар алаңда ойнады. Бастауыш — Балалар. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Сөйлем мүшелері",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Сөйлем мүшелері анықтау.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        },
+        {
+          "id": "kazakh-language-v14-09",
+          "subjectId": "kazakh-language",
+          "topicId": "v14-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Балалар алаңда ойнады.» сөйлемінің баяндауышын тап.",
+          "answers": [
+            "ойнады",
+            "кітап",
+            "сабақ",
+            "болды"
+          ],
+          "correctIndex": 0,
+          "explanation": "Балалар алаңда ойнады. Баяндауыш — ойнады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Балалар алаңда ойнады. Баяндауыш — ойнады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Сөйлем мүшелері",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Сөйлем мүшелері анықтау.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        },
+        {
+          "id": "kazakh-language-v14-10",
+          "subjectId": "kazakh-language",
+          "topicId": "v14-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«кітапханадан» сөзінде неше қосымша бар?",
+          "answers": [
+            "1",
+            "3",
+            "2",
+            "4"
+          ],
+          "correctIndex": 2,
+          "explanation": "кітапханадан сөзінде түбірден кейін 2 қосымша бар.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "кітапханадан сөзінде түбірден кейін 2 қосымша бар. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Сөзжасам",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Сөзжасам анықтау.",
+          "officialSection": "Грамматикалық норма: морфология және сөзжасам"
+        },
+        {
+          "id": "kazakh-language-v14-11",
+          "subjectId": "kazakh-language",
+          "topicId": "v14-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«оқушы» сөзінде неше буын бар?",
+          "answers": [
+            "3",
+            "4",
+            "2",
+            "5"
+          ],
+          "correctIndex": 0,
+          "explanation": "оқушы сөзі 3 буыннан тұрады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "оқушы сөзі 3 буыннан тұрады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Буын",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Буын анықтау.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма"
+        },
+        {
+          "id": "kazakh-language-v14-12",
+          "subjectId": "kazakh-language",
+          "topicId": "v14-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Қандай әсем!» сөйлемі қай түрге жатады?",
+          "answers": [
+            "Хабарлы",
+            "Сұраулы",
+            "лепті",
+            "Бұйрықты"
+          ],
+          "correctIndex": 2,
+          "explanation": "Қандай әсем! — лепті сөйлем.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қандай әсем! — лепті сөйлем. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Сөйлем түрлері",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Сөйлем түрлері анықтау.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        },
+        {
+          "id": "kazakh-language-v14-13",
+          "subjectId": "kazakh-language",
+          "topicId": "v14-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Мен келдім, бірақ ол кетті.» сөйлемінің құрылымын анықта.",
+          "answers": [
+            "Құрмалас сөйлем",
+            "Қарапайым сөйлем",
+            "Толымсыз сөйлем",
+            "Атаулы сөйлем"
+          ],
+          "correctIndex": 0,
+          "explanation": "Мен келдім, бірақ ол кетті. — құрмалас сөйлем.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Мен келдім, бірақ ол кетті. — құрмалас сөйлем. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Сөйлем құрылымы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Сөйлем құрылымы анықтау.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        },
+        {
+          "id": "kazakh-language-v14-14",
+          "subjectId": "kazakh-language",
+          "topicId": "v14-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Білім — қазына.» мақалының негізгі мағынасын тап.",
+          "answers": [
+            "Еңбектің қадірін білдіреді",
+            "Отанды сүюге үйретеді",
+            "Білімнің құндылығын айтады",
+            "Денсаулықтың қадірін білдіреді"
+          ],
+          "correctIndex": 2,
+          "explanation": "Білім — қазына. — білімнің құндылығын айтады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Білім — қазына. — білімнің құндылығын айтады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Мақал-мәтел",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Мақал-мәтел анықтау.",
+          "officialSection": "Лексикалық норма"
+        },
+        {
+          "id": "kazakh-language-v14-15",
+          "subjectId": "kazakh-language",
+          "topicId": "v14-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«жем» сөзінің омонимдік қолданысын көрсететін сипаттаманы тап.",
+          "answers": [
+            "Тағам және аты",
+            "Тек бір мағынасы бар",
+            "Синонимі жоқ",
+            "Антонимі жоқ"
+          ],
+          "correctIndex": 0,
+          "explanation": "жем — бірнеше мағынада қолданылатын сөз: тағам және аты.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "жем — бірнеше мағынада қолданылатын сөз: тағам және аты. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Омоним",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Омоним анықтау.",
+          "officialSection": "Лексикалық норма"
+        },
+        {
+          "id": "kazakh-language-v14-16",
+          "subjectId": "kazakh-language",
+          "topicId": "v14-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Аузы берік» фразеологизмінің мағынасын тап.",
+          "answers": [
+            "Жомарт",
+            "Білімді",
+            "Сөзінде тұратын",
+            "Көңілі көтерілді"
+          ],
+          "correctIndex": 2,
+          "explanation": "Аузы берік — сөзінде тұратын.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Аузы берік — сөзінде тұратын. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Фразеологизм",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Фразеологизм анықтау.",
+          "officialSection": "Лексикалық норма"
+        },
+        {
+          "id": "kazakh-language-v14-17",
+          "subjectId": "kazakh-language",
+          "topicId": "v14-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«көз жеткізу» тіркесінің дұрыс жазылған нұсқасын тап.",
+          "answers": [
+            "Көз жеткізу",
+            "Көзжеткізу",
+            "Көзжеткізеді",
+            "Көзжеткіз"
+          ],
+          "correctIndex": 0,
+          "explanation": "«Көз жеткізу» бөлек жазылады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "«Көз жеткізу» бөлек жазылады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Сөздердің жазылуы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Сөздердің жазылуы анықтау.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма"
+        },
+        {
+          "id": "kazakh-language-v14-18",
+          "subjectId": "kazakh-language",
+          "topicId": "v14-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Біздің сынып жеңді.» сөйлеміндегі бастауышты тап.",
+          "answers": [
+            "ашық",
+            "мектепке",
+            "сынып",
+            "бар"
+          ],
+          "correctIndex": 2,
+          "explanation": "Біздің сынып жеңді. Бастауыш — сынып.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Біздің сынып жеңді. Бастауыш — сынып. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Бастауыш",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Бастауыш анықтау.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        },
+        {
+          "id": "kazakh-language-v14-19",
+          "subjectId": "kazakh-language",
+          "topicId": "v14-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«мұғалім» сөзін буынға бөліп тасымалдаудың дұрыс нұсқасын тап.",
+          "answers": [
+            "мұ-ға-лім",
+            "мұғ-алім",
+            "мұ-ғал-ім",
+            "мұғал-ім"
+          ],
+          "correctIndex": 0,
+          "explanation": "мұғалім сөзі былай тасымалданады: мұ-ға-лім.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "мұғалім сөзі былай тасымалданады: мұ-ға-лім. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Буынға бөлу",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Буынға бөлу анықтау.",
+          "officialSection": "Орфографиялық және орфоэпиялық норма"
+        },
+        {
+          "id": "kazakh-language-v14-20",
+          "subjectId": "kazakh-language",
+          "topicId": "v14-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Қызыл алма ағашта өсіп тұр.» сөйлеміндегі анықтауышты тап.",
+          "answers": [
+            "алма",
+            "ағашта",
+            "Қызыл",
+            "тұр"
+          ],
+          "correctIndex": 2,
+          "explanation": "Қызыл алма ағашта өсіп тұр. Анықтауыш — Қызыл.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Қазақ тілінің емле ережелері",
+            "url": "https://emle.kz/themes/emle/pdf/kazakh-orthography-main-rules.pdf"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қызыл алма ағашта өсіп тұр. Анықтауыш — Қызыл. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Сөйлем мүшелері",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Сөйлем мүшелері анықтау.",
+          "officialSection": "Грамматикалық норма: синтаксис"
+        }
+      ]
     }
   ]
 }

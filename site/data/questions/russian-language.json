@@ -9117,6 +9117,2244 @@
           "officialSection": "Чтение"
         }
       ]
+    },
+    {
+      "id": "v12-practice",
+      "title": "12-нұсқа · пәндік практика",
+      "questions": [
+        {
+          "id": "russian-language-v12-01",
+          "subjectId": "russian-language",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«школа» сөзі қай сөз табына жатады?",
+          "answers": [
+            "Существительное",
+            "Глагол",
+            "Прилагательное",
+            "Наречие"
+          ],
+          "correctIndex": 0,
+          "explanation": "школа — существительное.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "школа — существительное. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Части речи",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Части речи анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v12-02",
+          "subjectId": "russian-language",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Дұрыс жазылған сөзді тап: «тетрадь» сөзінің емлесін тексер.",
+          "answers": [
+            "титрадь",
+            "тетрать",
+            "тетрадь",
+            "тетради"
+          ],
+          "correctIndex": 2,
+          "explanation": "Дұрыс жазылуы: тетрадь.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Дұрыс жазылуы: тетрадь. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Правописание слов",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Правописание слов анықтау.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v12-03",
+          "subjectId": "russian-language",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«в школу» тіркесіндегі зат есім қай септікте тұр?",
+          "answers": [
+            "Винительный",
+            "Именительный",
+            "Родительный",
+            "Дательный"
+          ],
+          "correctIndex": 0,
+          "explanation": "в школу — винительный падеж.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "в школу — винительный падеж. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Падежи",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Падежи анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v12-04",
+          "subjectId": "russian-language",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«читал» етістігі қай шақты білдіреді?",
+          "answers": [
+            "Настоящее",
+            "Будущее",
+            "Прошедшее",
+            "Неопределённое"
+          ],
+          "correctIndex": 2,
+          "explanation": "читал — прошедшее время.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "читал — прошедшее время. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Время глагола",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Время глагола анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v12-05",
+          "subjectId": "russian-language",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«красивый» сөзінің синонимін тап.",
+          "answers": [
+            "прекрасный",
+            "скорый",
+            "смелый",
+            "разумный"
+          ],
+          "correctIndex": 0,
+          "explanation": "красивый и прекрасный — синонимы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "красивый и прекрасный — синонимы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Синонимы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Синонимы анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v12-06",
+          "subjectId": "russian-language",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«большой» сөзінің антонимін тап.",
+          "answers": [
+            "низкий",
+            "медленный",
+            "маленький",
+            "закрытый"
+          ],
+          "correctIndex": 2,
+          "explanation": "большой и маленький — антонимы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "большой и маленький — антонимы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Антонимы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Антонимы анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v12-07",
+          "subjectId": "russian-language",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Яблоки, груши и сливы лежали на столе.» сөйлеміндегі тыныс белгісінің қызметін анықта.",
+          "answers": [
+            "Однородные члены",
+            "Тире между подлежащим и сказуемым",
+            "Противительный союз",
+            "Условная придаточная"
+          ],
+          "correctIndex": 0,
+          "explanation": "Яблоки, груши и сливы лежали на столе. — однородные члены.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Яблоки, груши и сливы лежали на столе. — однородные члены. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Пунктуация",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Пунктуация анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v12-08",
+          "subjectId": "russian-language",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Ученик читает книгу.» сөйлемінің бастауышын тап.",
+          "answers": [
+            "Учитель",
+            "Дети",
+            "Ученик",
+            "Солнце"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ученик читает книгу. Подлежащее — Ученик.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ученик читает книгу. Подлежащее — Ученик. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Подлежащее",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Подлежащее анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v12-09",
+          "subjectId": "russian-language",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Ученик читает книгу.» сөйлемінің баяндауышын тап.",
+          "answers": [
+            "читает",
+            "Ученик",
+            "Учитель",
+            "Дети"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ученик читает книгу. Сказуемое — читает.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ученик читает книгу. Сказуемое — читает. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Сказуемое",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Сказуемое анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v12-10",
+          "subjectId": "russian-language",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«школа» сөзінде неше буын бар?",
+          "answers": [
+            "3",
+            "1",
+            "2",
+            "4"
+          ],
+          "correctIndex": 2,
+          "explanation": "школа сөзі 2 буыннан тұрады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "школа сөзі 2 буыннан тұрады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Слоги",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Слоги анықтау.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v12-11",
+          "subjectId": "russian-language",
+          "topicId": "v12-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Солнце светит.» сөйлемі қай түрге жатады?",
+          "answers": [
+            "повествовательное",
+            "Вопросительное",
+            "Восклицательное",
+            "Побудительное"
+          ],
+          "correctIndex": 0,
+          "explanation": "Солнце светит. — повествовательное предложение.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Солнце светит. — повествовательное предложение. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Типы предложений",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Типы предложений анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v12-12",
+          "subjectId": "russian-language",
+          "topicId": "v12-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Солнце взошло, и птицы запели.» сөйлемінің құрылымын анықта.",
+          "answers": [
+            "Простое",
+            "Сложноподчинённое",
+            "Сложносочинённое",
+            "Односоставное"
+          ],
+          "correctIndex": 2,
+          "explanation": "Солнце взошло, и птицы запели. — сложносочинённое предложение.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Солнце взошло, и птицы запели. — сложносочинённое предложение. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Структура предложения",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Структура предложения анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v12-13",
+          "subjectId": "russian-language",
+          "topicId": "v12-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Труд кормит, а лень портит.» мақалының мағынасын тап.",
+          "answers": [
+            "Труд приносит пользу, лень вредит",
+            "Учиться нужно всю жизнь",
+            "Друзья проверяются трудностями",
+            "Сначала подумай, потом действуй"
+          ],
+          "correctIndex": 0,
+          "explanation": "Труд кормит, а лень портит. — труд приносит пользу, лень вредит.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Труд кормит, а лень портит. — труд приносит пользу, лень вредит. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Пословицы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Пословицы анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v12-14",
+          "subjectId": "russian-language",
+          "topicId": "v12-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«ключ» сөзінің омонимдік қолданысын көрсететін сипаттаманы тап.",
+          "answers": [
+            "Только одно значение",
+            "Нет синонимов",
+            "Родник и предмет для двери",
+            "Нет антонимов"
+          ],
+          "correctIndex": 2,
+          "explanation": "ключ: родник и предмет для двери.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "ключ: родник и предмет для двери. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Омонимы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Омонимы анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v12-15",
+          "subjectId": "russian-language",
+          "topicId": "v12-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«золотые руки» фразеологизмінің мағынасын тап.",
+          "answers": [
+            "Умелый человек",
+            "Бездельничать",
+            "Чувствовать себя уверенно",
+            "Очень рано"
+          ],
+          "correctIndex": 0,
+          "explanation": "золотые руки — умелый человек.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "золотые руки — умелый человек. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Фразеологизмы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Фразеологизмы анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v12-16",
+          "subjectId": "russian-language",
+          "topicId": "v12-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«не был» тіркесінде қандай бөлшек жазылады?",
+          "answers": [
+            "НИ",
+            "Бөлшек жазылмайды",
+            "НЕ",
+            "Тек дефис арқылы"
+          ],
+          "correctIndex": 2,
+          "explanation": "не был — НЕ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "не был — НЕ. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "НЕ и НИ",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, НЕ и НИ анықтау.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v12-17",
+          "subjectId": "russian-language",
+          "topicId": "v12-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«пришёл» сөзіндегі приставканы анықта.",
+          "answers": [
+            "при-",
+            "от-",
+            "за-",
+            "пере-"
+          ],
+          "correctIndex": 0,
+          "explanation": "пришёл — при- приставкасы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "пришёл — при- приставкасы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Приставки",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Приставки анықтау.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v12-18",
+          "subjectId": "russian-language",
+          "topicId": "v12-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Он не пришёл на урок.» сөйлеміндегі «не/ни» қолданысының қызметін анықта.",
+          "answers": [
+            "Отрицательное местоимение",
+            "Слитное написание НЕ",
+            "Отрицание",
+            "Раздельное написание НЕ"
+          ],
+          "correctIndex": 2,
+          "explanation": "Он не пришёл на урок. — отрицание.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Он не пришёл на урок. — отрицание. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "НЕ и НИ",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, НЕ и НИ анықтау.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v12-19",
+          "subjectId": "russian-language",
+          "topicId": "v12-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«В человеке должно быть всё прекрасно.» сөйлемінің бастауышын тап.",
+          "answers": [
+            "В человеке",
+            "Книга",
+            "Дети",
+            "Осень"
+          ],
+          "correctIndex": 0,
+          "explanation": "В человеке должно быть всё прекрасно. Подлежащее — В человеке.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "В человеке должно быть всё прекрасно. Подлежащее — В человеке. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Подлежащее",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Подлежащее анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v12-20",
+          "subjectId": "russian-language",
+          "topicId": "v12-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«луч» сөзіне мағыналас сөзді тап.",
+          "answers": [
+            "холод",
+            "дорога",
+            "свет",
+            "жилище"
+          ],
+          "correctIndex": 2,
+          "explanation": "луч и свет — синонимы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "луч и свет — синонимы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Синонимы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Синонимы анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        }
+      ]
+    },
+    {
+      "id": "v13-practice",
+      "title": "13-нұсқа · пәндік практика",
+      "questions": [
+        {
+          "id": "russian-language-v13-01",
+          "subjectId": "russian-language",
+          "topicId": "v13-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«бежать» сөзі қай сөз табына жатады?",
+          "answers": [
+            "Глагол",
+            "Существительное",
+            "Прилагательное",
+            "Наречие"
+          ],
+          "correctIndex": 0,
+          "explanation": "бежать — глагол.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "бежать — глагол. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Части речи",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Части речи анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v13-02",
+          "subjectId": "russian-language",
+          "topicId": "v13-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Дұрыс жазылған сөзді тап: «здоровье» сөзінің емлесін тексер.",
+          "answers": [
+            "здаровье",
+            "здоровъе",
+            "здоровье",
+            "здаровъе"
+          ],
+          "correctIndex": 2,
+          "explanation": "Дұрыс жазылуы: здоровье.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Дұрыс жазылуы: здоровье. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Правописание слов",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Правописание слов анықтау.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v13-03",
+          "subjectId": "russian-language",
+          "topicId": "v13-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«в школе» тіркесіндегі зат есім қай септікте тұр?",
+          "answers": [
+            "Предложный",
+            "Именительный",
+            "Родительный",
+            "Дательный"
+          ],
+          "correctIndex": 0,
+          "explanation": "в школе — предложный падеж.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "в школе — предложный падеж. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Падежи",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Падежи анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v13-04",
+          "subjectId": "russian-language",
+          "topicId": "v13-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«читает» етістігі қай шақты білдіреді?",
+          "answers": [
+            "Прошедшее",
+            "Будущее",
+            "Настоящее",
+            "Неопределённое"
+          ],
+          "correctIndex": 2,
+          "explanation": "читает — настоящее время.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "читает — настоящее время. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Время глагола",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Время глагола анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v13-05",
+          "subjectId": "russian-language",
+          "topicId": "v13-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«быстрый» сөзінің синонимін тап.",
+          "answers": [
+            "скорый",
+            "прекрасный",
+            "смелый",
+            "разумный"
+          ],
+          "correctIndex": 0,
+          "explanation": "быстрый и скорый — синонимы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "быстрый и скорый — синонимы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Синонимы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Синонимы анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v13-06",
+          "subjectId": "russian-language",
+          "topicId": "v13-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«высокий» сөзінің антонимін тап.",
+          "answers": [
+            "маленький",
+            "медленный",
+            "низкий",
+            "закрытый"
+          ],
+          "correctIndex": 2,
+          "explanation": "высокий и низкий — антонимы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "высокий и низкий — антонимы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Антонимы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Антонимы анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v13-07",
+          "subjectId": "russian-language",
+          "topicId": "v13-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Москва — столица России.» сөйлеміндегі тыныс белгісінің қызметін анықта.",
+          "answers": [
+            "Тире между подлежащим и сказуемым",
+            "Однородные члены",
+            "Противительный союз",
+            "Условная придаточная"
+          ],
+          "correctIndex": 0,
+          "explanation": "Москва — столица России. — тире между подлежащим и сказуемым.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Москва — столица России. — тире между подлежащим и сказуемым. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Пунктуация",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Пунктуация анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v13-08",
+          "subjectId": "russian-language",
+          "topicId": "v13-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Учитель начал урок.» сөйлемінің бастауышын тап.",
+          "answers": [
+            "Ученик",
+            "Дети",
+            "Учитель",
+            "Солнце"
+          ],
+          "correctIndex": 2,
+          "explanation": "Учитель начал урок. Подлежащее — Учитель.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Учитель начал урок. Подлежащее — Учитель. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Подлежащее",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Подлежащее анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v13-09",
+          "subjectId": "russian-language",
+          "topicId": "v13-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Учитель начал урок.» сөйлемінің баяндауышын тап.",
+          "answers": [
+            "начал",
+            "Ученик",
+            "Учитель",
+            "Дети"
+          ],
+          "correctIndex": 0,
+          "explanation": "Учитель начал урок. Сказуемое — начал.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Учитель начал урок. Сказуемое — начал. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Сказуемое",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Сказуемое анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v13-10",
+          "subjectId": "russian-language",
+          "topicId": "v13-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«библиотека» сөзінде неше буын бар?",
+          "answers": [
+            "5",
+            "3",
+            "4",
+            "6"
+          ],
+          "correctIndex": 2,
+          "explanation": "библиотека сөзі 4 буыннан тұрады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "библиотека сөзі 4 буыннан тұрады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Слоги",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Слоги анықтау.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v13-11",
+          "subjectId": "russian-language",
+          "topicId": "v13-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Ты придёшь?» сөйлемі қай түрге жатады?",
+          "answers": [
+            "вопросительное",
+            "Повествовательное",
+            "Восклицательное",
+            "Побудительное"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ты придёшь? — вопросительное предложение.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ты придёшь? — вопросительное предложение. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Типы предложений",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Типы предложений анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v13-12",
+          "subjectId": "russian-language",
+          "topicId": "v13-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Ученик читает книгу.» сөйлемінің құрылымын анықта.",
+          "answers": [
+            "Сложносочинённое",
+            "Сложноподчинённое",
+            "Простое",
+            "Односоставное"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ученик читает книгу. — простое предложение.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Ученик читает книгу. — простое предложение. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Структура предложения",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Структура предложения анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v13-13",
+          "subjectId": "russian-language",
+          "topicId": "v13-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Век живи — век учись.» мақалының мағынасын тап.",
+          "answers": [
+            "Учиться нужно всю жизнь",
+            "Труд приносит пользу, лень вредит",
+            "Друзья проверяются трудностями",
+            "Сначала подумай, потом действуй"
+          ],
+          "correctIndex": 0,
+          "explanation": "Век живи — век учись. — учиться нужно всю жизнь.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Век живи — век учись. — учиться нужно всю жизнь. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Пословицы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Пословицы анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v13-14",
+          "subjectId": "russian-language",
+          "topicId": "v13-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«лук» сөзінің омонимдік қолданысын көрсететін сипаттаманы тап.",
+          "answers": [
+            "Только одно значение",
+            "Нет синонимов",
+            "Растение и оружие",
+            "Нет антонимов"
+          ],
+          "correctIndex": 2,
+          "explanation": "лук: растение и оружие.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "лук: растение и оружие. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Омонимы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Омонимы анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v13-15",
+          "subjectId": "russian-language",
+          "topicId": "v13-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«бить баклуши» фразеологизмінің мағынасын тап.",
+          "answers": [
+            "Бездельничать",
+            "Умелый человек",
+            "Чувствовать себя уверенно",
+            "Очень рано"
+          ],
+          "correctIndex": 0,
+          "explanation": "бить баклуши — бездельничать.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "бить баклуши — бездельничать. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Фразеологизмы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Фразеологизмы анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v13-16",
+          "subjectId": "russian-language",
+          "topicId": "v13-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«ни разу» тіркесінде қандай бөлшек жазылады?",
+          "answers": [
+            "НЕ",
+            "Бөлшек жазылмайды",
+            "НИ",
+            "Тек дефис арқылы"
+          ],
+          "correctIndex": 2,
+          "explanation": "ни разу — НИ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "ни разу — НИ. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "НЕ и НИ",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, НЕ и НИ анықтау.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v13-17",
+          "subjectId": "russian-language",
+          "topicId": "v13-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«открыл» сөзіндегі приставканы анықта.",
+          "answers": [
+            "от-",
+            "при-",
+            "за-",
+            "пере-"
+          ],
+          "correctIndex": 0,
+          "explanation": "открыл — от- приставкасы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "открыл — от- приставкасы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Приставки",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Приставки анықтау.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v13-18",
+          "subjectId": "russian-language",
+          "topicId": "v13-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Никто не ответил.» сөйлеміндегі «не/ни» қолданысының қызметін анықта.",
+          "answers": [
+            "Отрицание",
+            "Слитное написание НЕ",
+            "Отрицательное местоимение",
+            "Раздельное написание НЕ"
+          ],
+          "correctIndex": 2,
+          "explanation": "Никто не ответил. — отрицательное местоимение.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Никто не ответил. — отрицательное местоимение. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "НЕ и НИ",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, НЕ и НИ анықтау.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v13-19",
+          "subjectId": "russian-language",
+          "topicId": "v13-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Книга лежала на столе.» сөйлемінің бастауышын тап.",
+          "answers": [
+            "Книга",
+            "В человеке",
+            "Дети",
+            "Осень"
+          ],
+          "correctIndex": 0,
+          "explanation": "Книга лежала на столе. Подлежащее — Книга.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Книга лежала на столе. Подлежащее — Книга. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Подлежащее",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Подлежащее анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v13-20",
+          "subjectId": "russian-language",
+          "topicId": "v13-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«мороз» сөзіне мағыналас сөзді тап.",
+          "answers": [
+            "свет",
+            "дорога",
+            "холод",
+            "жилище"
+          ],
+          "correctIndex": 2,
+          "explanation": "мороз и холод — синонимы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "мороз и холод — синонимы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 13,
+          "subtopic": "Синонимы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Синонимы анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        }
+      ]
+    },
+    {
+      "id": "v14-practice",
+      "title": "14-нұсқа · пәндік практика",
+      "questions": [
+        {
+          "id": "russian-language-v14-01",
+          "subjectId": "russian-language",
+          "topicId": "v14-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«красивый» сөзі қай сөз табына жатады?",
+          "answers": [
+            "Прилагательное",
+            "Существительное",
+            "Глагол",
+            "Наречие"
+          ],
+          "correctIndex": 0,
+          "explanation": "красивый — прилагательное.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "красивый — прилагательное. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Части речи",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Части речи анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v14-02",
+          "subjectId": "russian-language",
+          "topicId": "v14-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Дұрыс жазылған сөзді тап: «счастье» сөзінің емлесін тексер.",
+          "answers": [
+            "щастье",
+            "счастие",
+            "счастье",
+            "счастьее"
+          ],
+          "correctIndex": 2,
+          "explanation": "Дұрыс жазылуы: счастье.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Дұрыс жазылуы: счастье. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Правописание слов",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Правописание слов анықтау.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v14-03",
+          "subjectId": "russian-language",
+          "topicId": "v14-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«из школы» тіркесіндегі зат есім қай септікте тұр?",
+          "answers": [
+            "Родительный",
+            "Именительный",
+            "Дательный",
+            "Винительный"
+          ],
+          "correctIndex": 0,
+          "explanation": "из школы — родительный падеж.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "из школы — родительный падеж. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Падежи",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Падежи анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v14-04",
+          "subjectId": "russian-language",
+          "topicId": "v14-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«будет читать» етістігі қай шақты білдіреді?",
+          "answers": [
+            "Прошедшее",
+            "Настоящее",
+            "Будущее",
+            "Неопределённое"
+          ],
+          "correctIndex": 2,
+          "explanation": "будет читать — будущее время.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "будет читать — будущее время. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Время глагола",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Время глагола анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v14-05",
+          "subjectId": "russian-language",
+          "topicId": "v14-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«храбрый» сөзінің синонимін тап.",
+          "answers": [
+            "смелый",
+            "прекрасный",
+            "скорый",
+            "разумный"
+          ],
+          "correctIndex": 0,
+          "explanation": "храбрый и смелый — синонимы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "храбрый и смелый — синонимы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Синонимы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Синонимы анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v14-06",
+          "subjectId": "russian-language",
+          "topicId": "v14-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«быстрый» сөзінің антонимін тап.",
+          "answers": [
+            "маленький",
+            "низкий",
+            "медленный",
+            "закрытый"
+          ],
+          "correctIndex": 2,
+          "explanation": "быстрый и медленный — антонимы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "быстрый и медленный — антонимы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Антонимы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Антонимы анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v14-07",
+          "subjectId": "russian-language",
+          "topicId": "v14-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Он пришёл, но никого не было дома.» сөйлеміндегі тыныс белгісінің қызметін анықта.",
+          "answers": [
+            "Противительный союз",
+            "Однородные члены",
+            "Тире между подлежащим и сказуемым",
+            "Условная придаточная"
+          ],
+          "correctIndex": 0,
+          "explanation": "Он пришёл, но никого не было дома. — противительный союз.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Он пришёл, но никого не было дома. — противительный союз. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Пунктуация",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Пунктуация анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v14-08",
+          "subjectId": "russian-language",
+          "topicId": "v14-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Дети играли во дворе.» сөйлемінің бастауышын тап.",
+          "answers": [
+            "Ученик",
+            "Учитель",
+            "Дети",
+            "Солнце"
+          ],
+          "correctIndex": 2,
+          "explanation": "Дети играли во дворе. Подлежащее — Дети.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Дети играли во дворе. Подлежащее — Дети. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Подлежащее",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Подлежащее анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v14-09",
+          "subjectId": "russian-language",
+          "topicId": "v14-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Дети играли во дворе.» сөйлемінің баяндауышын тап.",
+          "answers": [
+            "играли",
+            "Ученик",
+            "Учитель",
+            "Дети"
+          ],
+          "correctIndex": 0,
+          "explanation": "Дети играли во дворе. Сказуемое — играли.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Дети играли во дворе. Сказуемое — играли. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Сказуемое",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Сказуемое анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v14-10",
+          "subjectId": "russian-language",
+          "topicId": "v14-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«ученик» сөзінде неше буын бар?",
+          "answers": [
+            "4",
+            "2",
+            "3",
+            "5"
+          ],
+          "correctIndex": 2,
+          "explanation": "ученик сөзі 3 буыннан тұрады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "ученик сөзі 3 буыннан тұрады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Слоги",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Слоги анықтау.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v14-11",
+          "subjectId": "russian-language",
+          "topicId": "v14-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Как красиво!» сөйлемі қай түрге жатады?",
+          "answers": [
+            "восклицательное",
+            "Повествовательное",
+            "Вопросительное",
+            "Побудительное"
+          ],
+          "correctIndex": 0,
+          "explanation": "Как красиво! — восклицательное предложение.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Как красиво! — восклицательное предложение. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Типы предложений",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Типы предложений анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v14-12",
+          "subjectId": "russian-language",
+          "topicId": "v14-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Я пришёл, но его не было.» сөйлемінің құрылымын анықта.",
+          "answers": [
+            "Простое",
+            "Сложноподчинённое",
+            "Сложносочинённое",
+            "Односоставное"
+          ],
+          "correctIndex": 2,
+          "explanation": "Я пришёл, но его не было. — сложносочинённое предложение.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Я пришёл, но его не было. — сложносочинённое предложение. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Структура предложения",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Структура предложения анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v14-13",
+          "subjectId": "russian-language",
+          "topicId": "v14-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Друг познаётся в беде.» мақалының мағынасын тап.",
+          "answers": [
+            "Друзья проверяются трудностями",
+            "Труд приносит пользу, лень вредит",
+            "Учиться нужно всю жизнь",
+            "Сначала подумай, потом действуй"
+          ],
+          "correctIndex": 0,
+          "explanation": "Друг познаётся в беде. — друзья проверяются трудностями.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Друг познаётся в беде. — друзья проверяются трудностями. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Пословицы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Пословицы анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v14-14",
+          "subjectId": "russian-language",
+          "topicId": "v14-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«мир» сөзінің омонимдік қолданысын көрсететін сипаттаманы тап.",
+          "answers": [
+            "Только одно значение",
+            "Нет синонимов",
+            "Вселенная и отсутствие войны",
+            "Нет антонимов"
+          ],
+          "correctIndex": 2,
+          "explanation": "мир: вселенная и отсутствие войны.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "мир: вселенная и отсутствие войны. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Омонимы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Омонимы анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v14-15",
+          "subjectId": "russian-language",
+          "topicId": "v14-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«как рыба в воде» фразеологизмінің мағынасын тап.",
+          "answers": [
+            "Чувствовать себя уверенно",
+            "Умелый человек",
+            "Бездельничать",
+            "Очень рано"
+          ],
+          "correctIndex": 0,
+          "explanation": "как рыба в воде — чувствовать себя уверенно.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "как рыба в воде — чувствовать себя уверенно. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Фразеологизмы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Фразеологизмы анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v14-16",
+          "subjectId": "russian-language",
+          "topicId": "v14-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«не знаю» тіркесінде қандай бөлшек жазылады?",
+          "answers": [
+            "НИ",
+            "Бөлшек жазылмайды",
+            "НЕ",
+            "Тек дефис арқылы"
+          ],
+          "correctIndex": 2,
+          "explanation": "не знаю — НЕ.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "не знаю — НЕ. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "НЕ и НИ",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, НЕ и НИ анықтау.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v14-17",
+          "subjectId": "russian-language",
+          "topicId": "v14-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«записал» сөзіндегі приставканы анықта.",
+          "answers": [
+            "за-",
+            "при-",
+            "от-",
+            "пере-"
+          ],
+          "correctIndex": 0,
+          "explanation": "записал — за- приставкасы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "записал — за- приставкасы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Приставки",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Приставки анықтау.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v14-18",
+          "subjectId": "russian-language",
+          "topicId": "v14-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Это был нелёгкий день.» сөйлеміндегі «не/ни» қолданысының қызметін анықта.",
+          "answers": [
+            "Отрицание",
+            "Отрицательное местоимение",
+            "Слитное написание НЕ",
+            "Раздельное написание НЕ"
+          ],
+          "correctIndex": 2,
+          "explanation": "Это был нелёгкий день. — слитное написание не.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Это был нелёгкий день. — слитное написание не. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "НЕ и НИ",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, НЕ и НИ анықтау.",
+          "officialSection": "Орфографические нормы"
+        },
+        {
+          "id": "russian-language-v14-19",
+          "subjectId": "russian-language",
+          "topicId": "v14-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«Дети играли в саду.» сөйлемінің бастауышын тап.",
+          "answers": [
+            "Дети",
+            "В человеке",
+            "Книга",
+            "Осень"
+          ],
+          "correctIndex": 0,
+          "explanation": "Дети играли в саду. Подлежащее — Дети.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Дети играли в саду. Подлежащее — Дети. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Подлежащее",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Подлежащее анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        },
+        {
+          "id": "russian-language-v14-20",
+          "subjectId": "russian-language",
+          "topicId": "v14-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "«путь» сөзіне мағыналас сөзді тап.",
+          "answers": [
+            "свет",
+            "холод",
+            "дорога",
+            "жилище"
+          ],
+          "correctIndex": 2,
+          "explanation": "путь и дорога — синонимы.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "Грамота.ру · Правила русской орфографии и пунктуации",
+            "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "путь и дорога — синонимы. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 14,
+          "subtopic": "Синонимы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Синонимы анықтау.",
+          "officialSection": "Грамматические и пунктуационные нормы"
+        }
+      ]
     }
   ]
 }

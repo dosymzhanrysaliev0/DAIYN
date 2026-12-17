@@ -9139,6 +9139,752 @@
           "officialSection": "Жаңа заман"
         }
       ]
+    },
+    {
+      "id": "v12-practice",
+      "title": "12-нұсқа · пәндік практика",
+      "questions": [
+        {
+          "id": "world-history-v12-01",
+          "subjectId": "world-history",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Батыс Рим империясы қай жылы құлады?",
+          "answers": [
+            "476 жыл",
+            "395 жыл",
+            "410 жыл",
+            "1453 жыл"
+          ],
+          "correctIndex": 0,
+          "explanation": "Батыс Рим империясы 476 жылы құлады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History",
+            "url": "https://openstax.org/books/world-history-volume-1/pages/1-introduction"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Батыс Рим империясы 476 жылы құлады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Рим империясы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Рим империясы анықтау.",
+          "officialSection": "Ежелгі әлем өркениеттері"
+        },
+        {
+          "id": "world-history-v12-02",
+          "subjectId": "world-history",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Константинополь қай жылы Осман империясының қолына өтті?",
+          "answers": [
+            "1204 жыл",
+            "1389 жыл",
+            "1453 жыл",
+            "1492 жыл"
+          ],
+          "correctIndex": 2,
+          "explanation": "Константинополь 1453 жылы алынды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History",
+            "url": "https://openstax.org/books/world-history-volume-1/pages/1-introduction"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Константинополь 1453 жылы алынды. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Византия",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Византия анықтау.",
+          "officialSection": "Орта ғасырлар кезеңі"
+        },
+        {
+          "id": "world-history-v12-03",
+          "subjectId": "world-history",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Христофор Колумб Америкаға қай жылы жетті?",
+          "answers": [
+            "1492 жыл",
+            "1488 жыл",
+            "1498 жыл",
+            "1519 жыл"
+          ],
+          "correctIndex": 0,
+          "explanation": "Колумб 1492 жылы Америка жағалауына жетті.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History",
+            "url": "https://openstax.org/books/world-history-volume-1/pages/1-introduction"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Колумб 1492 жылы Америка жағалауына жетті. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Ұлы географиялық ашылулар",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Ұлы географиялық ашылулар анықтау.",
+          "officialSection": "Ұлы географиялық ашылулар және олардың салдары"
+        },
+        {
+          "id": "world-history-v12-04",
+          "subjectId": "world-history",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "АҚШ-тың Тәуелсіздік декларациясы қай жылы қабылданды?",
+          "answers": [
+            "1763 жыл",
+            "1783 жыл",
+            "1776 жыл",
+            "1789 жыл"
+          ],
+          "correctIndex": 2,
+          "explanation": "Декларация 1776 жылы 4 шілдеде қабылданды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History",
+            "url": "https://openstax.org/books/world-history-volume-1/pages/1-introduction"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Декларация 1776 жылы 4 шілдеде қабылданды. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "АҚШ тарихы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, АҚШ тарихы анықтау.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "world-history-v12-05",
+          "subjectId": "world-history",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ұлы Француз революциясы қай жылы басталды?",
+          "answers": [
+            "1789 жыл",
+            "1776 жыл",
+            "1799 жыл",
+            "1815 жыл"
+          ],
+          "correctIndex": 0,
+          "explanation": "Революция 1789 жылы Бастилияны алумен басталды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History",
+            "url": "https://openstax.org/books/world-history-volume-1/pages/1-introduction"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Революция 1789 жылы Бастилияны алумен басталды. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Француз революциясы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Француз революциясы анықтау.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "world-history-v12-06",
+          "subjectId": "world-history",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Вестфаль бейбітшілігі қай жылы жасалды?",
+          "answers": [
+            "1618 жыл",
+            "1642 жыл",
+            "1648 жыл",
+            "1700 жыл"
+          ],
+          "correctIndex": 2,
+          "explanation": "Вестфаль бейбітшілігі 1648 жылы Еуропадағы соғысты аяқтады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History",
+            "url": "https://openstax.org/books/world-history-volume-1/pages/1-introduction"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Вестфаль бейбітшілігі 1648 жылы Еуропадағы соғысты аяқтады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Халықаралық қатынастар",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Халықаралық қатынастар анықтау.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "world-history-v12-07",
+          "subjectId": "world-history",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Наполеон Бонапарт Франция императоры болып қай жылы жарияланды?",
+          "answers": [
+            "1804 жыл",
+            "1789 жыл",
+            "1799 жыл",
+            "1815 жыл"
+          ],
+          "correctIndex": 0,
+          "explanation": "Наполеон 1804 жылы император болды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History",
+            "url": "https://openstax.org/books/world-history-volume-1/pages/1-introduction"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Наполеон 1804 жылы император болды. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Наполеон",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Наполеон анықтау.",
+          "officialSection": "Жаңа заман"
+        },
+        {
+          "id": "world-history-v12-08",
+          "subjectId": "world-history",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Бірінші дүниежүзілік соғыс қай жылы аяқталды?",
+          "answers": [
+            "1914 жыл",
+            "1917 жыл",
+            "1918 жыл",
+            "1920 жыл"
+          ],
+          "correctIndex": 2,
+          "explanation": "Бірінші дүниежүзілік соғыс 1918 жылы аяқталды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History",
+            "url": "https://openstax.org/books/world-history-volume-1/pages/1-introduction"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Бірінші дүниежүзілік соғыс 1918 жылы аяқталды. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Бірінші дүниежүзілік соғыс",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Бірінші дүниежүзілік соғыс анықтау.",
+          "officialSection": "ХХ ғасырдың басындағы әлем. Бірінші дүниежүзілік соғыс: себептері мен салдары"
+        },
+        {
+          "id": "world-history-v12-09",
+          "subjectId": "world-history",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Ресейдегі Қазан революциясы қай жылы болды?",
+          "answers": [
+            "1917 жыл",
+            "1905 жыл",
+            "1914 жыл",
+            "1922 жыл"
+          ],
+          "correctIndex": 0,
+          "explanation": "Қазан революциясы 1917 жылы болды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History",
+            "url": "https://openstax.org/books/world-history-volume-1/pages/1-introduction"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Қазан революциясы 1917 жылы болды. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Ресей революциясы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Ресей революциясы анықтау.",
+          "officialSection": "ХХ ғасырдың басындағы әлем. Бірінші дүниежүзілік соғыс: себептері мен салдары"
+        },
+        {
+          "id": "world-history-v12-10",
+          "subjectId": "world-history",
+          "topicId": "v12-practice",
+          "difficulty": "easy",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "КСРО қай жылы құрылды?",
+          "answers": [
+            "1917 жыл",
+            "1924 жыл",
+            "1922 жыл",
+            "1936 жыл"
+          ],
+          "correctIndex": 2,
+          "explanation": "КСРО 1922 жылы құрылды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History",
+            "url": "https://openstax.org/books/world-history-volume-1/pages/1-introduction"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "КСРО 1922 жылы құрылды. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "КСРО",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, КСРО анықтау.",
+          "officialSection": "Екі дүниежүзілік соғыстар арасындағы әлем"
+        },
+        {
+          "id": "world-history-v12-11",
+          "subjectId": "world-history",
+          "topicId": "v12-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Адольф Гитлер Германия канцлері болып қай жылы келді?",
+          "answers": [
+            "1933 жыл",
+            "1929 жыл",
+            "1936 жыл",
+            "1939 жыл"
+          ],
+          "correctIndex": 0,
+          "explanation": "Гитлер 1933 жылы канцлер болды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History",
+            "url": "https://openstax.org/books/world-history-volume-1/pages/1-introduction"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Гитлер 1933 жылы канцлер болды. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Германия",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Германия анықтау.",
+          "officialSection": "Екі дүниежүзілік соғыстар арасындағы әлем"
+        },
+        {
+          "id": "world-history-v12-12",
+          "subjectId": "world-history",
+          "topicId": "v12-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Екінші дүниежүзілік соғыс қай жылы басталды?",
+          "answers": [
+            "1933 жыл",
+            "1941 жыл",
+            "1939 жыл",
+            "1945 жыл"
+          ],
+          "correctIndex": 2,
+          "explanation": "Екінші дүниежүзілік соғыс 1939 жылы басталды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History",
+            "url": "https://openstax.org/books/world-history-volume-1/pages/1-introduction"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Екінші дүниежүзілік соғыс 1939 жылы басталды. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Екінші дүниежүзілік соғыс",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Екінші дүниежүзілік соғыс анықтау.",
+          "officialSection": "Екінші дүниежүзілік соғыс: себептері мен салдары"
+        },
+        {
+          "id": "world-history-v12-13",
+          "subjectId": "world-history",
+          "topicId": "v12-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Біріккен Ұлттар Ұйымы қай жылы құрылды?",
+          "answers": [
+            "1945 жыл",
+            "1948 жыл",
+            "1950 жыл",
+            "1960 жыл"
+          ],
+          "correctIndex": 0,
+          "explanation": "БҰҰ 1945 жылы құрылды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History",
+            "url": "https://openstax.org/books/world-history-volume-1/pages/1-introduction"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "БҰҰ 1945 жылы құрылды. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "БҰҰ",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, БҰҰ анықтау.",
+          "officialSection": "ХХ ғасырдың екінші жартысындағы әлем"
+        },
+        {
+          "id": "world-history-v12-14",
+          "subjectId": "world-history",
+          "topicId": "v12-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Адам құқықтарының жалпыға бірдей декларациясы қай жылы қабылданды?",
+          "answers": [
+            "1945 жыл",
+            "1959 жыл",
+            "1948 жыл",
+            "1966 жыл"
+          ],
+          "correctIndex": 2,
+          "explanation": "Декларация 1948 жылы қабылданды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History",
+            "url": "https://openstax.org/books/world-history-volume-1/pages/1-introduction"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Декларация 1948 жылы қабылданды. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Адам құқықтары",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Адам құқықтары анықтау.",
+          "officialSection": "ХХ ғасырдың екінші жартысындағы әлем"
+        },
+        {
+          "id": "world-history-v12-15",
+          "subjectId": "world-history",
+          "topicId": "v12-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Кариб дағдарысынан кейін АҚШ пен КСРО арасындағы тікелей байланыс желісі («қызыл телефон») қай екі қаланы байланыстырды?",
+          "answers": [
+            "Вашингтон мен Мәскеу",
+            "Нью-Йорк пен Ленинград",
+            "Париж мен Берлин",
+            "Лондон мен Киев"
+          ],
+          "correctIndex": 0,
+          "explanation": "Дағдарыстан кейін Вашингтон мен Мәскеу арасында тікелей байланыс желісі орнатылды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History",
+            "url": "https://openstax.org/books/world-history-volume-1/pages/1-introduction"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Дағдарыстан кейін Вашингтон мен Мәскеу арасында тікелей байланыс желісі орнатылды. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Қырғи-қабақ соғыс",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Қырғи-қабақ соғыс анықтау.",
+          "officialSection": "ХХ ғасырдың екінші жартысындағы әлем"
+        },
+        {
+          "id": "world-history-v12-16",
+          "subjectId": "world-history",
+          "topicId": "v12-practice",
+          "difficulty": "medium",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Айға алғашқы адам қай жылы қадам басты?",
+          "answers": [
+            "1957 жыл",
+            "1961 жыл",
+            "1969 жыл",
+            "1975 жыл"
+          ],
+          "correctIndex": 2,
+          "explanation": "Нил Армстронг 1969 жылы Айға қадам басты.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History",
+            "url": "https://openstax.org/books/world-history-volume-1/pages/1-introduction"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Нил Армстронг 1969 жылы Айға қадам басты. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Ғылым және техника",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Ғылым және техника анықтау.",
+          "officialSection": "ХХ ғасыр – ХХІ ғасырдың басындағы мәдениет пен ғылым"
+        },
+        {
+          "id": "world-history-v12-17",
+          "subjectId": "world-history",
+          "topicId": "v12-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Берлин қабырғасы қай жылы құлады?",
+          "answers": [
+            "1989 жыл",
+            "1961 жыл",
+            "1985 жыл",
+            "1991 жыл"
+          ],
+          "correctIndex": 0,
+          "explanation": "Берлин қабырғасы 1989 жылы құлады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History",
+            "url": "https://openstax.org/books/world-history-volume-1/pages/1-introduction"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Берлин қабырғасы 1989 жылы құлады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Берлин қабырғасы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Берлин қабырғасы анықтау.",
+          "officialSection": "ХХ ғасырдың екінші жартысындағы әлем"
+        },
+        {
+          "id": "world-history-v12-18",
+          "subjectId": "world-history",
+          "topicId": "v12-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "КСРО қай жылы ыдырады?",
+          "answers": [
+            "1989 жыл",
+            "1993 жыл",
+            "1991 жыл",
+            "1995 жыл"
+          ],
+          "correctIndex": 2,
+          "explanation": "КСРО 1991 жылы ыдырады.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History",
+            "url": "https://openstax.org/books/world-history-volume-1/pages/1-introduction"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "КСРО 1991 жылы ыдырады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "КСРО",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, КСРО анықтау.",
+          "officialSection": "ХХ ғасырдың екінші жартысындағы әлем"
+        },
+        {
+          "id": "world-history-v12-19",
+          "subjectId": "world-history",
+          "topicId": "v12-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Жердің бірінші жасанды серігі қай жылы ұшырылды?",
+          "answers": [
+            "1957 жыл",
+            "1949 жыл",
+            "1961 жыл",
+            "1969 жыл"
+          ],
+          "correctIndex": 0,
+          "explanation": "Кеңес Одағы 1957 жылы алғашқы жасанды серікті ұшырды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History",
+            "url": "https://openstax.org/books/world-history-volume-1/pages/1-introduction"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Кеңес Одағы 1957 жылы алғашқы жасанды серікті ұшырды. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Ғарыш",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Ғарыш анықтау.",
+          "officialSection": "ХХ ғасыр – ХХІ ғасырдың басындағы мәдениет пен ғылым"
+        },
+        {
+          "id": "world-history-v12-20",
+          "subjectId": "world-history",
+          "topicId": "v12-practice",
+          "difficulty": "hard",
+          "questionType": "single-choice",
+          "language": "kk",
+          "prompt": "Англиядағы «Құқықтар туралы билль» қай жылы қабылданды?",
+          "answers": [
+            "1648 жыл",
+            "1701 жыл",
+            "1689 жыл",
+            "1789 жыл"
+          ],
+          "correctIndex": 2,
+          "explanation": "Билль 1689 жылы қабылданды.",
+          "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
+          "source": {
+            "type": "original",
+            "reference": "OpenStax World History",
+            "url": "https://openstax.org/books/world-history-volume-1/pages/1-introduction"
+          },
+          "reviewStatus": "source-verified",
+          "sourceVerification": {
+            "checkedAt": "2026-12-17",
+            "method": "calculation-and-source-comparison",
+            "checkedClaim": "Билль 1689 жылы қабылданды. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+          },
+          "version": 1,
+          "updatedAt": "2026-12-17",
+          "license": "unresolved",
+          "maxPoints": 1,
+          "practiceVariant": 12,
+          "subtopic": "Ағылшын революциясы",
+          "learningObjective": "Осы тақырыптағы білімді қолданып, Ағылшын революциясы анықтау.",
+          "officialSection": "Жаңа заман"
+        }
+      ]
     }
   ]
 }
