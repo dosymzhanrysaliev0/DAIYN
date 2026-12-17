@@ -9180,16 +9180,16 @@
           "topicId": "v12-practice",
           "difficulty": "easy",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Бос орынға дұрыс нұсқаны қой: My sister ___ the piano well.",
+          "language": "en",
+          "prompt": "Choose the correct Present Simple form: \"My sister ___ the piano well.\"",
           "answers": [
             "plays",
-            "go",
-            "going",
-            "went"
+            "play",
+            "playing",
+            "played"
           ],
           "correctIndex": 0,
-          "explanation": "Present Simple, 3-жеке дарақ: plays.",
+          "explanation": "Present Simple with a third-person singular subject takes \"plays\".",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -9200,7 +9200,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Present Simple, 3-жеке дарақ: plays. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "Present Simple with a third-person singular subject takes \"plays\". This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -9208,7 +9208,7 @@
           "maxPoints": 1,
           "practiceVariant": 12,
           "subtopic": "Present Simple",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Present Simple анықтау.",
+          "learningObjective": "Apply knowledge of Present Simple to identify the correct answer.",
           "officialSection": "Syntax"
         },
         {
@@ -9217,16 +9217,16 @@
           "topicId": "v12-practice",
           "difficulty": "easy",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Past Simple формасын қой: I ___ my grandmother last week.",
+          "language": "en",
+          "prompt": "Choose the correct Past Simple form: \"I ___ my grandmother last week.\"",
           "answers": [
-            "buy",
-            "come",
+            "visit",
             "visited",
-            "watch"
+            "visits",
+            "visiting"
           ],
-          "correctIndex": 2,
-          "explanation": "Past Simple: visited.",
+          "correctIndex": 1,
+          "explanation": "The sentence refers to the past; \"visited\" is the Past Simple form.",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -9237,7 +9237,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Past Simple: visited. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "The sentence refers to the past; \"visited\" is the Past Simple form. This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -9245,7 +9245,7 @@
           "maxPoints": 1,
           "practiceVariant": 12,
           "subtopic": "Past Simple",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Past Simple анықтау.",
+          "learningObjective": "Apply knowledge of Past Simple to identify the correct answer.",
           "officialSection": "Syntax"
         },
         {
@@ -9254,16 +9254,16 @@
           "topicId": "v12-practice",
           "difficulty": "easy",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Present Perfect формасын қой: She ___ in this city since 2020.",
+          "language": "en",
+          "prompt": "Choose the correct Present Perfect form: \"She ___ in this city since 2020.\"",
           "answers": [
+            "lives",
+            "lived",
             "has lived",
-            "saw",
-            "didn't finish",
-            "went"
+            "is living"
           ],
-          "correctIndex": 0,
-          "explanation": "Present Perfect: has lived.",
+          "correctIndex": 2,
+          "explanation": "The sentence connects the past with the present; \"has lived\" is the correct Present Perfect form.",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -9274,7 +9274,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Present Perfect: has lived. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "The sentence connects the past with the present; \"has lived\" is the correct Present Perfect form. This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -9282,7 +9282,7 @@
           "maxPoints": 1,
           "practiceVariant": 12,
           "subtopic": "Present Perfect",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Present Perfect анықтау.",
+          "learningObjective": "Apply knowledge of Present Perfect to identify the correct answer.",
           "officialSection": "Syntax"
         },
         {
@@ -9291,16 +9291,16 @@
           "topicId": "v12-practice",
           "difficulty": "easy",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Дұрыс салыстырмалы/асырмалы форманы тап: The red car is ___ than the blue one.",
+          "language": "en",
+          "prompt": "Choose the correct comparative or superlative form: \"The red car is ___ than the blue one.\"",
           "answers": [
-            "interesting",
-            "hot",
-            "faster",
-            "heavy"
+            "fast",
+            "fastest",
+            "more fast",
+            "faster"
           ],
-          "correctIndex": 2,
-          "explanation": "Сөздің дұрыс формасы: faster.",
+          "correctIndex": 3,
+          "explanation": "The sentence requires the form \"faster\".",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -9311,7 +9311,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Сөздің дұрыс формасы: faster. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "The sentence requires the form \"faster\". This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -9319,7 +9319,7 @@
           "maxPoints": 1,
           "practiceVariant": 12,
           "subtopic": "Comparatives",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Comparatives анықтау.",
+          "learningObjective": "Apply knowledge of Comparatives to identify the correct answer.",
           "officialSection": "Morphology"
         },
         {
@@ -9328,16 +9328,16 @@
           "topicId": "v12-practice",
           "difficulty": "easy",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Модальді етістіктің дұрыс формасын тап: You ___ use your phone during the exam.",
+          "language": "en",
+          "prompt": "Choose the correct modal verb: \"You ___ use your phone during the exam.\"",
           "answers": [
             "mustn't",
-            "must",
             "don't have to",
-            "May"
+            "must",
+            "have to"
           ],
           "correctIndex": 0,
-          "explanation": "Мұнда mustn't қолданылады.",
+          "explanation": "\"mustn't\" is correct here. The sentence states a prohibition.",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -9348,7 +9348,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Мұнда mustn't қолданылады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "\"mustn't\" is correct here. The sentence states a prohibition. This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -9356,7 +9356,7 @@
           "maxPoints": 1,
           "practiceVariant": 12,
           "subtopic": "Modals",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Modals анықтау.",
+          "learningObjective": "Apply knowledge of Modals to identify the correct answer.",
           "officialSection": "Morphology"
         },
         {
@@ -9365,16 +9365,16 @@
           "topicId": "v12-practice",
           "difficulty": "easy",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Салыстырмалы есімдікті тап: The pen ___ you gave me writes well.",
+          "language": "en",
+          "prompt": "Choose the correct relative pronoun: \"The pen ___ you gave me writes well.\"",
           "answers": [
             "who",
-            "whose",
             "which",
+            "whose",
             "where"
           ],
-          "correctIndex": 2,
-          "explanation": "Мұнда which қолданылады.",
+          "correctIndex": 1,
+          "explanation": "\"which\" correctly introduces the relative clause.",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -9385,7 +9385,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Мұнда which қолданылады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "\"which\" correctly introduces the relative clause. This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -9393,7 +9393,7 @@
           "maxPoints": 1,
           "practiceVariant": 12,
           "subtopic": "Relative clauses",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Relative clauses анықтау.",
+          "learningObjective": "Apply knowledge of Relative clauses to identify the correct answer.",
           "officialSection": "Syntax"
         },
         {
@@ -9402,16 +9402,16 @@
           "topicId": "v12-practice",
           "difficulty": "easy",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Passive Voice формасын қой: The song ___ by many people.",
+          "language": "en",
+          "prompt": "Choose the correct passive form: \"The song ___ by many people.\"",
           "answers": [
+            "loved",
+            "loves",
             "is loved",
-            "sent",
-            "cleaned",
-            "built"
+            "was loving"
           ],
-          "correctIndex": 0,
-          "explanation": "Passive: is loved.",
+          "correctIndex": 2,
+          "explanation": "The passive voice is formed correctly as \"is loved\".",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -9422,7 +9422,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Passive: is loved. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "The passive voice is formed correctly as \"is loved\". This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -9430,7 +9430,7 @@
           "maxPoints": 1,
           "practiceVariant": 12,
           "subtopic": "Passive voice",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Passive voice анықтау.",
+          "learningObjective": "Apply knowledge of Passive voice to identify the correct answer.",
           "officialSection": "Syntax"
         },
         {
@@ -9439,16 +9439,16 @@
           "topicId": "v12-practice",
           "difficulty": "easy",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Шартты сөйлемнің дұрыс формасын тап: If he were taller, he ___ basketball.",
+          "language": "en",
+          "prompt": "Choose the correct conditional form: \"If he were taller, he ___ basketball.\"",
           "answers": [
-            "stay",
-            "read",
-            "could play",
-            "pass"
+            "play",
+            "can play",
+            "will play",
+            "could play"
           ],
-          "correctIndex": 2,
-          "explanation": "Шартты сөйлем: could play.",
+          "correctIndex": 3,
+          "explanation": "The conditional sentence requires \"could play\".",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -9459,7 +9459,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Шартты сөйлем: could play. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "The conditional sentence requires \"could play\". This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -9467,7 +9467,7 @@
           "maxPoints": 1,
           "practiceVariant": 12,
           "subtopic": "Conditionals",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Conditionals анықтау.",
+          "learningObjective": "Apply knowledge of Conditionals to identify the correct answer.",
           "officialSection": "Syntax"
         },
         {
@@ -9476,8 +9476,8 @@
           "topicId": "v12-practice",
           "difficulty": "easy",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Дұрыс предлогты тап: This book belongs ___ me.",
+          "language": "en",
+          "prompt": "Choose the correct preposition: \"This book belongs ___ me.\"",
           "answers": [
             "to",
             "in",
@@ -9485,7 +9485,7 @@
             "of"
           ],
           "correctIndex": 0,
-          "explanation": "Дұрыс предлог: to.",
+          "explanation": "The correct preposition in this sentence is \"to\".",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -9496,7 +9496,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Дұрыс предлог: to. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "The correct preposition in this sentence is \"to\". This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -9504,7 +9504,7 @@
           "maxPoints": 1,
           "practiceVariant": 12,
           "subtopic": "Prepositions",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Prepositions анықтау.",
+          "learningObjective": "Apply knowledge of Prepositions to identify the correct answer.",
           "officialSection": "Morphology"
         },
         {
@@ -9513,16 +9513,16 @@
           "topicId": "v12-practice",
           "difficulty": "easy",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Артикль не анықтауышты тап: We need ___ information about the course.",
+          "language": "en",
+          "prompt": "Choose the correct article or quantifier: \"We need ___ information about the course.\"",
           "answers": [
             "a",
-            "an",
             "some",
+            "an",
             "the"
           ],
-          "correctIndex": 2,
-          "explanation": "Дұрыс нұсқа: some.",
+          "correctIndex": 1,
+          "explanation": "The correct option in this sentence is \"some\".",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -9533,7 +9533,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Дұрыс нұсқа: some. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "The correct option in this sentence is \"some\". This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -9541,7 +9541,7 @@
           "maxPoints": 1,
           "practiceVariant": 12,
           "subtopic": "Articles and quantifiers",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Articles and quantifiers анықтау.",
+          "learningObjective": "Apply knowledge of Articles and quantifiers to identify the correct answer.",
           "officialSection": "Morphology"
         },
         {
@@ -9550,16 +9550,16 @@
           "topicId": "v12-practice",
           "difficulty": "medium",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "«mouse» сөзінің көптік түрін тап.",
+          "language": "en",
+          "prompt": "What is the plural of \"mouse\"?",
           "answers": [
+            "mouses",
+            "mices",
             "mice",
-            "childs",
-            "mans",
-            "tooths"
+            "mouse"
           ],
-          "correctIndex": 0,
-          "explanation": "mouse → mice.",
+          "correctIndex": 2,
+          "explanation": "The plural of \"mouse\" is \"mice\".",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -9570,7 +9570,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "mouse → mice. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "The plural of \"mouse\" is \"mice\". This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -9578,7 +9578,7 @@
           "maxPoints": 1,
           "practiceVariant": 12,
           "subtopic": "Plural nouns",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Plural nouns анықтау.",
+          "learningObjective": "Apply knowledge of Plural nouns to identify the correct answer.",
           "officialSection": "Morphology"
         },
         {
@@ -9587,16 +9587,16 @@
           "topicId": "v12-practice",
           "difficulty": "medium",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "«difficult» сөзінің синонимін тап.",
+          "language": "en",
+          "prompt": "Choose the synonym of \"difficult\".",
           "answers": [
-            "sad",
-            "tiny",
-            "hard",
-            "slow"
+            "easy",
+            "simple",
+            "light",
+            "hard"
           ],
-          "correctIndex": 2,
-          "explanation": "difficult және hard — синонимдер.",
+          "correctIndex": 3,
+          "explanation": "\"hard\" has a similar meaning to \"difficult\".",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -9607,7 +9607,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "difficult және hard — синонимдер. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "\"hard\" has a similar meaning to \"difficult\". This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -9615,7 +9615,7 @@
           "maxPoints": 1,
           "practiceVariant": 12,
           "subtopic": "Synonyms",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Synonyms анықтау.",
+          "learningObjective": "Apply knowledge of Synonyms to identify the correct answer.",
           "officialSection": "Vocabulary and orthography"
         },
         {
@@ -9624,16 +9624,16 @@
           "topicId": "v12-practice",
           "difficulty": "medium",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "«happy» сын есімінің үстеу түрін тап.",
+          "language": "en",
+          "prompt": "Choose the correct adverb form of \"happy\".",
           "answers": [
             "happily",
-            "carefuly",
-            "quick",
-            "quiet"
+            "happy",
+            "happyer",
+            "happiness"
           ],
           "correctIndex": 0,
-          "explanation": "happy → happily.",
+          "explanation": "The adverb form of \"happy\" is \"happily\".",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -9644,7 +9644,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "happy → happily. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "The adverb form of \"happy\" is \"happily\". This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -9652,7 +9652,7 @@
           "maxPoints": 1,
           "practiceVariant": 12,
           "subtopic": "Adverbs",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Adverbs анықтау.",
+          "learningObjective": "Apply knowledge of Adverbs to identify the correct answer.",
           "officialSection": "Morphology"
         },
         {
@@ -9661,16 +9661,16 @@
           "topicId": "v12-practice",
           "difficulty": "medium",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Құрмалас сөйлемге дұрыс жалғаулықты тап: I wanted to call you, ___ my phone was dead.",
+          "language": "en",
+          "prompt": "Choose the best linking word: \"I wanted to call you, ___ my phone was dead.\"",
           "answers": [
-            "or",
             "so",
             "but",
-            "yet"
+            "or",
+            "and"
           ],
-          "correctIndex": 2,
-          "explanation": "Мағынасына сай жалғаулық: but.",
+          "correctIndex": 1,
+          "explanation": "\"but\" expresses the correct relationship between the clauses.",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -9681,7 +9681,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Мағынасына сай жалғаулық: but. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "\"but\" expresses the correct relationship between the clauses. This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -9689,7 +9689,7 @@
           "maxPoints": 1,
           "practiceVariant": 12,
           "subtopic": "Linking words",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Linking words анықтау.",
+          "learningObjective": "Apply knowledge of Linking words to identify the correct answer.",
           "officialSection": "Syntax"
         },
         {
@@ -9698,16 +9698,16 @@
           "topicId": "v12-practice",
           "difficulty": "medium",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Герундий немесе инфинитивтің дұрыс формасын тап: She suggested ___ a taxi.",
+          "language": "en",
+          "prompt": "Choose the correct gerund or infinitive form: \"She suggested ___ a taxi.\"",
           "answers": [
+            "to take",
+            "take",
             "taking",
-            "read",
-            "become",
-            "cancel"
+            "to taking"
           ],
-          "correctIndex": 0,
-          "explanation": "Дұрыс форма: taking.",
+          "correctIndex": 2,
+          "explanation": "The main verb in this sentence requires the form \"taking\".",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -9718,7 +9718,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Дұрыс форма: taking. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "The main verb in this sentence requires the form \"taking\". This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -9726,7 +9726,7 @@
           "maxPoints": 1,
           "practiceVariant": 12,
           "subtopic": "Gerund and infinitive",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Gerund and infinitive анықтау.",
+          "learningObjective": "Apply knowledge of Gerund and infinitive to identify the correct answer.",
           "officialSection": "Syntax"
         },
         {
@@ -9735,16 +9735,16 @@
           "topicId": "v12-practice",
           "difficulty": "medium",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Дұрыс сан мөлшерін тап: There is ___ water left.",
+          "language": "en",
+          "prompt": "Choose the correct quantifier: \"There is ___ water left.\"",
           "answers": [
             "many",
-            "much",
-            "little",
-            "a few"
+            "a few",
+            "few",
+            "little"
           ],
-          "correctIndex": 2,
-          "explanation": "Дұрыс нұсқа: little.",
+          "correctIndex": 3,
+          "explanation": "\"little\" is correct with the noun in this sentence.",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -9755,7 +9755,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Дұрыс нұсқа: little. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "\"little\" is correct with the noun in this sentence. This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -9763,7 +9763,7 @@
           "maxPoints": 1,
           "practiceVariant": 12,
           "subtopic": "Quantifiers",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Quantifiers анықтау.",
+          "learningObjective": "Apply knowledge of Quantifiers to identify the correct answer.",
           "officialSection": "Morphology"
         },
         {
@@ -9772,16 +9772,16 @@
           "topicId": "v12-practice",
           "difficulty": "hard",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Question tag-ті дұрыс тап: We should go, ___ we?",
+          "language": "en",
+          "prompt": "Choose the correct question tag: \"We should go, ___ we?\"",
           "answers": [
             "shouldn't",
-            "doesn't",
-            "isn't",
-            "can"
+            "should",
+            "don't",
+            "aren't"
           ],
           "correctIndex": 0,
-          "explanation": "Question tag: shouldn't.",
+          "explanation": "The tag matches the auxiliary and has the opposite polarity: \"shouldn't\".",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -9792,7 +9792,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Question tag: shouldn't. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "The tag matches the auxiliary and has the opposite polarity: \"shouldn't\". This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -9800,7 +9800,7 @@
           "maxPoints": 1,
           "practiceVariant": 12,
           "subtopic": "Question tags",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Question tags анықтау.",
+          "learningObjective": "Apply knowledge of Question tags to identify the correct answer.",
           "officialSection": "Syntax"
         },
         {
@@ -9809,16 +9809,16 @@
           "topicId": "v12-practice",
           "difficulty": "hard",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Дұрыс предлогты тап: I haven't seen her ___ Monday.",
+          "language": "en",
+          "prompt": "Choose the correct preposition: \"I haven't seen her ___ Monday.\"",
           "answers": [
             "for",
-            "from",
             "since",
+            "from",
             "during"
           ],
-          "correctIndex": 2,
-          "explanation": "Дұрыс: since.",
+          "correctIndex": 1,
+          "explanation": "Use \"since\" with the time expression in this sentence.",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -9829,7 +9829,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Дұрыс: since. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "Use \"since\" with the time expression in this sentence. This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -9837,7 +9837,7 @@
           "maxPoints": 1,
           "practiceVariant": 12,
           "subtopic": "since and for",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, since and for анықтау.",
+          "learningObjective": "Apply knowledge of since and for to identify the correct answer.",
           "officialSection": "Morphology"
         },
         {
@@ -9846,16 +9846,16 @@
           "topicId": "v12-practice",
           "difficulty": "hard",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Артикльді дұрыс қой: I need ___ hour to finish.",
+          "language": "en",
+          "prompt": "Choose the correct article (or \"—\" for no article): \"I need ___ hour to finish.\"",
           "answers": [
-            "an",
             "a",
             "the",
+            "an",
             "—"
           ],
-          "correctIndex": 0,
-          "explanation": "Дұрыс нұсқа: an.",
+          "correctIndex": 2,
+          "explanation": "\"an\" is correct in this sentence.",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -9866,7 +9866,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Дұрыс нұсқа: an. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "\"an\" is correct in this sentence. This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -9874,7 +9874,7 @@
           "maxPoints": 1,
           "practiceVariant": 12,
           "subtopic": "Articles",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Articles анықтау.",
+          "learningObjective": "Apply knowledge of Articles to identify the correct answer.",
           "officialSection": "Morphology"
         },
         {
@@ -9883,16 +9883,16 @@
           "topicId": "v12-practice",
           "difficulty": "hard",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Present Continuous формасын қой: We ___ for the bus at the moment.",
+          "language": "en",
+          "prompt": "Choose the correct Present Continuous form: \"We ___ for the bus at the moment.\"",
           "answers": [
-            "play",
-            "read",
-            "are waiting",
-            "do"
+            "wait",
+            "waited",
+            "waits",
+            "are waiting"
           ],
-          "correctIndex": 2,
-          "explanation": "Present Continuous: are waiting.",
+          "correctIndex": 3,
+          "explanation": "Present Continuous is formed with be + -ing: \"are waiting\".",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -9903,7 +9903,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Present Continuous: are waiting. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "Present Continuous is formed with be + -ing: \"are waiting\". This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -9911,7 +9911,7 @@
           "maxPoints": 1,
           "practiceVariant": 12,
           "subtopic": "Present Continuous",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Present Continuous анықтау.",
+          "learningObjective": "Apply knowledge of Present Continuous to identify the correct answer.",
           "officialSection": "Syntax"
         }
       ]
@@ -9926,16 +9926,16 @@
           "topicId": "v13-practice",
           "difficulty": "easy",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Бос орынға дұрыс нұсқаны қой: Tom ___ up early on weekdays.",
+          "language": "en",
+          "prompt": "Choose the correct Present Simple form: \"Tom ___ up early on weekdays.\"",
           "answers": [
             "gets",
-            "go",
-            "going",
-            "went"
+            "get",
+            "getting",
+            "got"
           ],
           "correctIndex": 0,
-          "explanation": "Present Simple, 3-жеке дарақ: gets.",
+          "explanation": "Present Simple with a third-person singular subject takes \"gets\".",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -9946,7 +9946,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Present Simple, 3-жеке дарақ: gets. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "Present Simple with a third-person singular subject takes \"gets\". This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -9954,7 +9954,7 @@
           "maxPoints": 1,
           "practiceVariant": 13,
           "subtopic": "Present Simple",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Present Simple анықтау.",
+          "learningObjective": "Apply knowledge of Present Simple to identify the correct answer.",
           "officialSection": "Syntax"
         },
         {
@@ -9963,16 +9963,16 @@
           "topicId": "v13-practice",
           "difficulty": "easy",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Past Simple формасын қой: She ___ a letter to her friend.",
+          "language": "en",
+          "prompt": "Choose the correct Past Simple form: \"She ___ a letter to her friend.\"",
           "answers": [
-            "buy",
-            "come",
+            "write",
             "wrote",
-            "watch"
+            "writes",
+            "writing"
           ],
-          "correctIndex": 2,
-          "explanation": "Past Simple: wrote.",
+          "correctIndex": 1,
+          "explanation": "The sentence refers to the past; \"wrote\" is the Past Simple form.",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -9983,7 +9983,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Past Simple: wrote. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "The sentence refers to the past; \"wrote\" is the Past Simple form. This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -9991,7 +9991,7 @@
           "maxPoints": 1,
           "practiceVariant": 13,
           "subtopic": "Past Simple",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Past Simple анықтау.",
+          "learningObjective": "Apply knowledge of Past Simple to identify the correct answer.",
           "officialSection": "Syntax"
         },
         {
@@ -10000,16 +10000,16 @@
           "topicId": "v13-practice",
           "difficulty": "easy",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Present Perfect формасын қой: I ___ never eaten sushi.",
+          "language": "en",
+          "prompt": "Choose the correct Present Perfect form: \"I ___ never eaten sushi.\"",
           "answers": [
+            "has",
+            "had",
             "have",
-            "saw",
-            "didn't finish",
-            "went"
+            "am"
           ],
-          "correctIndex": 0,
-          "explanation": "Present Perfect: have.",
+          "correctIndex": 2,
+          "explanation": "The sentence connects the past with the present; \"have\" is the correct Present Perfect form.",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -10020,7 +10020,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Present Perfect: have. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "The sentence connects the past with the present; \"have\" is the correct Present Perfect form. This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -10028,7 +10028,7 @@
           "maxPoints": 1,
           "practiceVariant": 13,
           "subtopic": "Present Perfect",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Present Perfect анықтау.",
+          "learningObjective": "Apply knowledge of Present Perfect to identify the correct answer.",
           "officialSection": "Syntax"
         },
         {
@@ -10037,16 +10037,16 @@
           "topicId": "v13-practice",
           "difficulty": "easy",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Дұрыс салыстырмалы/асырмалы форманы тап: Winter is ___ season here.",
+          "language": "en",
+          "prompt": "Choose the correct comparative or superlative form: \"Winter is ___ season here.\"",
           "answers": [
-            "interesting",
-            "hot",
-            "the coldest",
-            "heavy"
+            "colder",
+            "coldest",
+            "the colder",
+            "the coldest"
           ],
-          "correctIndex": 2,
-          "explanation": "Сөздің дұрыс формасы: the coldest.",
+          "correctIndex": 3,
+          "explanation": "The sentence requires the form \"the coldest\".",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -10057,7 +10057,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Сөздің дұрыс формасы: the coldest. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "The sentence requires the form \"the coldest\". This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -10065,7 +10065,7 @@
           "maxPoints": 1,
           "practiceVariant": 13,
           "subtopic": "Comparatives",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Comparatives анықтау.",
+          "learningObjective": "Apply knowledge of Comparatives to identify the correct answer.",
           "officialSection": "Morphology"
         },
         {
@@ -10074,16 +10074,16 @@
           "topicId": "v13-practice",
           "difficulty": "easy",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Модальді етістіктің дұрыс формасын тап: You ___ arrive early if you want a seat.",
+          "language": "en",
+          "prompt": "Choose the correct modal verb: \"You ___ arrive early if you want a seat.\"",
           "answers": [
             "should",
             "must",
-            "don't have to",
-            "mustn't"
+            "mustn't",
+            "don't have to"
           ],
           "correctIndex": 0,
-          "explanation": "Мұнда should қолданылады.",
+          "explanation": "\"should\" is correct here. The sentence gives advice.",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -10094,7 +10094,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Мұнда should қолданылады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "\"should\" is correct here. The sentence gives advice. This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -10102,7 +10102,7 @@
           "maxPoints": 1,
           "practiceVariant": 13,
           "subtopic": "Modals",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Modals анықтау.",
+          "learningObjective": "Apply knowledge of Modals to identify the correct answer.",
           "officialSection": "Morphology"
         },
         {
@@ -10111,16 +10111,16 @@
           "topicId": "v13-practice",
           "difficulty": "easy",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Салыстырмалы есімдікті тап: She has a friend ___ father is a doctor.",
+          "language": "en",
+          "prompt": "Choose the correct relative pronoun: \"She has a friend ___ father is a doctor.\"",
           "answers": [
             "who",
-            "which",
             "whose",
+            "which",
             "where"
           ],
-          "correctIndex": 2,
-          "explanation": "Мұнда whose қолданылады.",
+          "correctIndex": 1,
+          "explanation": "\"whose\" correctly introduces the relative clause.",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -10131,7 +10131,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Мұнда whose қолданылады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "\"whose\" correctly introduces the relative clause. This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -10139,7 +10139,7 @@
           "maxPoints": 1,
           "practiceVariant": 13,
           "subtopic": "Relative clauses",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Relative clauses анықтау.",
+          "learningObjective": "Apply knowledge of Relative clauses to identify the correct answer.",
           "officialSection": "Syntax"
         },
         {
@@ -10148,16 +10148,16 @@
           "topicId": "v13-practice",
           "difficulty": "easy",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Passive Voice формасын қой: The problem ___ now.",
+          "language": "en",
+          "prompt": "Choose the correct passive form: \"The problem ___ now.\"",
           "answers": [
+            "discusses",
+            "is discussing",
             "is being discussed",
-            "sent",
-            "cleaned",
-            "built"
+            "has discussed"
           ],
-          "correctIndex": 0,
-          "explanation": "Passive: is being discussed.",
+          "correctIndex": 2,
+          "explanation": "The passive voice is formed correctly as \"is being discussed\".",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -10168,7 +10168,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Passive: is being discussed. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "The passive voice is formed correctly as \"is being discussed\". This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -10176,7 +10176,7 @@
           "maxPoints": 1,
           "practiceVariant": 13,
           "subtopic": "Passive voice",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Passive voice анықтау.",
+          "learningObjective": "Apply knowledge of Passive voice to identify the correct answer.",
           "officialSection": "Syntax"
         },
         {
@@ -10185,16 +10185,16 @@
           "topicId": "v13-practice",
           "difficulty": "easy",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Шартты сөйлемнің дұрыс формасын тап: If you heat ice, it ___ .",
+          "language": "en",
+          "prompt": "Choose the correct conditional form: \"If you heat ice, it ___.\"",
           "answers": [
-            "stay",
-            "read",
-            "melts",
-            "pass"
+            "melted",
+            "would melt",
+            "melting",
+            "melts"
           ],
-          "correctIndex": 2,
-          "explanation": "Шартты сөйлем: melts.",
+          "correctIndex": 3,
+          "explanation": "The conditional sentence requires \"melts\".",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -10205,7 +10205,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Шартты сөйлем: melts. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "The conditional sentence requires \"melts\". This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -10213,7 +10213,7 @@
           "maxPoints": 1,
           "practiceVariant": 13,
           "subtopic": "Conditionals",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Conditionals анықтау.",
+          "learningObjective": "Apply knowledge of Conditionals to identify the correct answer.",
           "officialSection": "Syntax"
         },
         {
@@ -10222,8 +10222,8 @@
           "topicId": "v13-practice",
           "difficulty": "easy",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Дұрыс предлогты тап: She is responsible ___ the project.",
+          "language": "en",
+          "prompt": "Choose the correct preposition: \"She is responsible ___ the project.\"",
           "answers": [
             "for",
             "in",
@@ -10231,7 +10231,7 @@
             "of"
           ],
           "correctIndex": 0,
-          "explanation": "Дұрыс предлог: for.",
+          "explanation": "The correct preposition in this sentence is \"for\".",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -10242,7 +10242,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Дұрыс предлог: for. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "The correct preposition in this sentence is \"for\". This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -10250,7 +10250,7 @@
           "maxPoints": 1,
           "practiceVariant": 13,
           "subtopic": "Prepositions",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Prepositions анықтау.",
+          "learningObjective": "Apply knowledge of Prepositions to identify the correct answer.",
           "officialSection": "Morphology"
         },
         {
@@ -10259,16 +10259,16 @@
           "topicId": "v13-practice",
           "difficulty": "easy",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Артикль не анықтауышты тап: There isn't ___ milk in the fridge.",
+          "language": "en",
+          "prompt": "Choose the correct article or quantifier: \"There isn't ___ milk in the fridge.\"",
           "answers": [
             "a",
-            "an",
             "any",
+            "an",
             "the"
           ],
-          "correctIndex": 2,
-          "explanation": "Дұрыс нұсқа: any.",
+          "correctIndex": 1,
+          "explanation": "The correct option in this sentence is \"any\".",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -10279,7 +10279,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Дұрыс нұсқа: any. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "The correct option in this sentence is \"any\". This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -10287,7 +10287,7 @@
           "maxPoints": 1,
           "practiceVariant": 13,
           "subtopic": "Articles and quantifiers",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Articles and quantifiers анықтау.",
+          "learningObjective": "Apply knowledge of Articles and quantifiers to identify the correct answer.",
           "officialSection": "Morphology"
         },
         {
@@ -10296,16 +10296,16 @@
           "topicId": "v13-practice",
           "difficulty": "medium",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "«leaf» сөзінің көптік түрін тап.",
+          "language": "en",
+          "prompt": "What is the plural of \"leaf\"?",
           "answers": [
+            "leafs",
+            "leafes",
             "leaves",
-            "childs",
-            "mans",
-            "tooths"
+            "leaf"
           ],
-          "correctIndex": 0,
-          "explanation": "leaf → leaves.",
+          "correctIndex": 2,
+          "explanation": "The plural of \"leaf\" is \"leaves\".",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -10316,7 +10316,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "leaf → leaves. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "The plural of \"leaf\" is \"leaves\". This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -10324,7 +10324,7 @@
           "maxPoints": 1,
           "practiceVariant": 13,
           "subtopic": "Plural nouns",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Plural nouns анықтау.",
+          "learningObjective": "Apply knowledge of Plural nouns to identify the correct answer.",
           "officialSection": "Morphology"
         },
         {
@@ -10333,16 +10333,16 @@
           "topicId": "v13-practice",
           "difficulty": "medium",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "«small» сөзінің синонимін тап.",
+          "language": "en",
+          "prompt": "Choose the synonym of \"small\".",
           "answers": [
-            "sad",
-            "tiny",
-            "little",
-            "slow"
+            "huge",
+            "tall",
+            "wide",
+            "little"
           ],
-          "correctIndex": 2,
-          "explanation": "small және little — синонимдер.",
+          "correctIndex": 3,
+          "explanation": "\"little\" has a similar meaning to \"small\".",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -10353,7 +10353,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "small және little — синонимдер. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "\"little\" has a similar meaning to \"small\". This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -10361,7 +10361,7 @@
           "maxPoints": 1,
           "practiceVariant": 13,
           "subtopic": "Synonyms",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Synonyms анықтау.",
+          "learningObjective": "Apply knowledge of Synonyms to identify the correct answer.",
           "officialSection": "Vocabulary and orthography"
         },
         {
@@ -10370,16 +10370,16 @@
           "topicId": "v13-practice",
           "difficulty": "medium",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "«good» сын есімінің үстеу түрін тап.",
+          "language": "en",
+          "prompt": "Choose the correct adverb form of \"good\".",
           "answers": [
             "well",
-            "carefuly",
-            "quick",
-            "quiet"
+            "good",
+            "goodly",
+            "better"
           ],
           "correctIndex": 0,
-          "explanation": "good → well.",
+          "explanation": "The adverb form of \"good\" is \"well\".",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -10390,7 +10390,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "good → well. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "The adverb form of \"good\" is \"well\". This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -10398,7 +10398,7 @@
           "maxPoints": 1,
           "practiceVariant": 13,
           "subtopic": "Adverbs",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Adverbs анықтау.",
+          "learningObjective": "Apply knowledge of Adverbs to identify the correct answer.",
           "officialSection": "Morphology"
         },
         {
@@ -10407,16 +10407,16 @@
           "topicId": "v13-practice",
           "difficulty": "medium",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Құрмалас сөйлемге дұрыс жалғаулықты тап: She speaks English, ___ she also speaks French.",
+          "language": "en",
+          "prompt": "Choose the best linking word: \"She speaks English, ___ she also speaks French.\"",
           "answers": [
             "but",
-            "or",
             "and",
+            "or",
             "so"
           ],
-          "correctIndex": 2,
-          "explanation": "Мағынасына сай жалғаулық: and.",
+          "correctIndex": 1,
+          "explanation": "\"and\" expresses the correct relationship between the clauses.",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -10427,7 +10427,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Мағынасына сай жалғаулық: and. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "\"and\" expresses the correct relationship between the clauses. This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -10435,7 +10435,7 @@
           "maxPoints": 1,
           "practiceVariant": 13,
           "subtopic": "Linking words",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Linking words анықтау.",
+          "learningObjective": "Apply knowledge of Linking words to identify the correct answer.",
           "officialSection": "Syntax"
         },
         {
@@ -10444,16 +10444,16 @@
           "topicId": "v13-practice",
           "difficulty": "medium",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Герундий немесе инфинитивтің дұрыс формасын тап: He promised ___ late.",
+          "language": "en",
+          "prompt": "Choose the correct gerund or infinitive form: \"He promised ___ late.\"",
           "answers": [
+            "not being",
+            "to not be",
             "not to be",
-            "read",
-            "become",
-            "cancel"
+            "not be"
           ],
-          "correctIndex": 0,
-          "explanation": "Дұрыс форма: not to be.",
+          "correctIndex": 2,
+          "explanation": "The main verb in this sentence requires the form \"not to be\".",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -10464,7 +10464,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Дұрыс форма: not to be. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "The main verb in this sentence requires the form \"not to be\". This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -10472,7 +10472,7 @@
           "maxPoints": 1,
           "practiceVariant": 13,
           "subtopic": "Gerund and infinitive",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Gerund and infinitive анықтау.",
+          "learningObjective": "Apply knowledge of Gerund and infinitive to identify the correct answer.",
           "officialSection": "Syntax"
         },
         {
@@ -10481,16 +10481,16 @@
           "topicId": "v13-practice",
           "difficulty": "medium",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Дұрыс сан мөлшерін тап: How ___ sugar do you need?",
+          "language": "en",
+          "prompt": "Choose the correct quantifier: \"How ___ sugar do you need?\"",
           "answers": [
             "many",
             "a few",
-            "much",
-            "a little"
+            "few",
+            "much"
           ],
-          "correctIndex": 2,
-          "explanation": "Дұрыс нұсқа: much.",
+          "correctIndex": 3,
+          "explanation": "\"much\" is correct with the noun in this sentence.",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -10501,7 +10501,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Дұрыс нұсқа: much. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "\"much\" is correct with the noun in this sentence. This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -10509,7 +10509,7 @@
           "maxPoints": 1,
           "practiceVariant": 13,
           "subtopic": "Quantifiers",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Quantifiers анықтау.",
+          "learningObjective": "Apply knowledge of Quantifiers to identify the correct answer.",
           "officialSection": "Morphology"
         },
         {
@@ -10518,16 +10518,16 @@
           "topicId": "v13-practice",
           "difficulty": "hard",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Question tag-ті дұрыс тап: She was at home, ___ she?",
+          "language": "en",
+          "prompt": "Choose the correct question tag: \"She was at home, ___ she?\"",
           "answers": [
             "wasn't",
-            "doesn't",
-            "isn't",
-            "can"
+            "was",
+            "didn't",
+            "isn't"
           ],
           "correctIndex": 0,
-          "explanation": "Question tag: wasn't.",
+          "explanation": "The tag matches the auxiliary and has the opposite polarity: \"wasn't\".",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -10538,7 +10538,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Question tag: wasn't. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "The tag matches the auxiliary and has the opposite polarity: \"wasn't\". This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -10546,7 +10546,7 @@
           "maxPoints": 1,
           "practiceVariant": 13,
           "subtopic": "Question tags",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Question tags анықтау.",
+          "learningObjective": "Apply knowledge of Question tags to identify the correct answer.",
           "officialSection": "Syntax"
         },
         {
@@ -10555,16 +10555,16 @@
           "topicId": "v13-practice",
           "difficulty": "hard",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Дұрыс предлогты тап: She has slept ___ eight hours.",
+          "language": "en",
+          "prompt": "Choose the correct preposition: \"She has slept ___ eight hours.\"",
           "answers": [
             "since",
-            "from",
             "for",
+            "from",
             "during"
           ],
-          "correctIndex": 2,
-          "explanation": "Дұрыс: for.",
+          "correctIndex": 1,
+          "explanation": "Use \"for\" with the time expression in this sentence.",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -10575,7 +10575,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Дұрыс: for. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "Use \"for\" with the time expression in this sentence. This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -10583,7 +10583,7 @@
           "maxPoints": 1,
           "practiceVariant": 13,
           "subtopic": "since and for",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, since and for анықтау.",
+          "learningObjective": "Apply knowledge of since and for to identify the correct answer.",
           "officialSection": "Morphology"
         },
         {
@@ -10592,16 +10592,16 @@
           "topicId": "v13-practice",
           "difficulty": "hard",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Артикльді дұрыс қой: We saw ___ elephant at the zoo.",
+          "language": "en",
+          "prompt": "Choose the correct article (or \"—\" for no article): \"We saw ___ elephant at the zoo.\"",
           "answers": [
-            "an",
             "a",
             "the",
+            "an",
             "—"
           ],
-          "correctIndex": 0,
-          "explanation": "Дұрыс нұсқа: an.",
+          "correctIndex": 2,
+          "explanation": "\"an\" is correct in this sentence.",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -10612,7 +10612,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Дұрыс нұсқа: an. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "\"an\" is correct in this sentence. This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -10620,7 +10620,7 @@
           "maxPoints": 1,
           "practiceVariant": 13,
           "subtopic": "Articles",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Articles анықтау.",
+          "learningObjective": "Apply knowledge of Articles to identify the correct answer.",
           "officialSection": "Morphology"
         },
         {
@@ -10629,16 +10629,16 @@
           "topicId": "v13-practice",
           "difficulty": "hard",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Present Continuous формасын қой: Listen! The birds ___ in the garden.",
+          "language": "en",
+          "prompt": "Choose the correct Present Continuous form: \"Listen! The birds ___ in the garden.\"",
           "answers": [
-            "play",
-            "read",
-            "are singing",
-            "do"
+            "sing",
+            "sang",
+            "sings",
+            "are singing"
           ],
-          "correctIndex": 2,
-          "explanation": "Present Continuous: are singing.",
+          "correctIndex": 3,
+          "explanation": "Present Continuous is formed with be + -ing: \"are singing\".",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -10649,7 +10649,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Present Continuous: are singing. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "Present Continuous is formed with be + -ing: \"are singing\". This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -10657,7 +10657,7 @@
           "maxPoints": 1,
           "practiceVariant": 13,
           "subtopic": "Present Continuous",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Present Continuous анықтау.",
+          "learningObjective": "Apply knowledge of Present Continuous to identify the correct answer.",
           "officialSection": "Syntax"
         }
       ]
@@ -10672,16 +10672,16 @@
           "topicId": "v14-practice",
           "difficulty": "easy",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Бос орынға дұрыс нұсқаны қой: My brother ___ to school by bus every day.",
+          "language": "en",
+          "prompt": "Choose the correct Present Simple form: \"My brother ___ to school by bus every day.\"",
           "answers": [
             "goes",
             "go",
             "going",
-            "went"
+            "gone"
           ],
           "correctIndex": 0,
-          "explanation": "Present Simple, 3-жеке дарақ: goes.",
+          "explanation": "Present Simple with a third-person singular subject takes \"goes\".",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -10692,7 +10692,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Present Simple, 3-жеке дарақ: goes. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "Present Simple with a third-person singular subject takes \"goes\". This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -10700,7 +10700,7 @@
           "maxPoints": 1,
           "practiceVariant": 14,
           "subtopic": "Present Simple",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Present Simple анықтау.",
+          "learningObjective": "Apply knowledge of Present Simple to identify the correct answer.",
           "officialSection": "Syntax"
         },
         {
@@ -10709,16 +10709,16 @@
           "topicId": "v14-practice",
           "difficulty": "easy",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Past Simple формасын қой: Yesterday I ___ a new book.",
+          "language": "en",
+          "prompt": "Choose the correct Past Simple form: \"Yesterday I ___ a new book.\"",
           "answers": [
             "buy",
-            "come",
             "bought",
-            "watch"
+            "buys",
+            "buying"
           ],
-          "correctIndex": 2,
-          "explanation": "Past Simple: bought.",
+          "correctIndex": 1,
+          "explanation": "The sentence refers to the past; \"bought\" is the Past Simple form.",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -10729,7 +10729,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Past Simple: bought. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "The sentence refers to the past; \"bought\" is the Past Simple form. This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -10737,7 +10737,7 @@
           "maxPoints": 1,
           "practiceVariant": 14,
           "subtopic": "Past Simple",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Past Simple анықтау.",
+          "learningObjective": "Apply knowledge of Past Simple to identify the correct answer.",
           "officialSection": "Syntax"
         },
         {
@@ -10746,16 +10746,16 @@
           "topicId": "v14-practice",
           "difficulty": "easy",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Present Perfect формасын қой: I ___ this film already.",
+          "language": "en",
+          "prompt": "Choose the correct Present Perfect form: \"I ___ this film already.\"",
           "answers": [
-            "have seen",
             "saw",
-            "didn't finish",
-            "went"
+            "see",
+            "have seen",
+            "have saw"
           ],
-          "correctIndex": 0,
-          "explanation": "Present Perfect: have seen.",
+          "correctIndex": 2,
+          "explanation": "The sentence connects the past with the present; \"have seen\" is the correct Present Perfect form.",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -10766,7 +10766,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Present Perfect: have seen. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "The sentence connects the past with the present; \"have seen\" is the correct Present Perfect form. This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -10774,7 +10774,7 @@
           "maxPoints": 1,
           "practiceVariant": 14,
           "subtopic": "Present Perfect",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Present Perfect анықтау.",
+          "learningObjective": "Apply knowledge of Present Perfect to identify the correct answer.",
           "officialSection": "Syntax"
         },
         {
@@ -10783,16 +10783,16 @@
           "topicId": "v14-practice",
           "difficulty": "easy",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Дұрыс салыстырмалы/асырмалы форманы тап: This book is ___ than that one.",
+          "language": "en",
+          "prompt": "Choose the correct comparative or superlative form: \"This book is ___ than that one.\"",
           "answers": [
-            "hot",
-            "heavy",
-            "more interesting",
-            "good"
+            "interesting",
+            "most interesting",
+            "as interesting",
+            "more interesting"
           ],
-          "correctIndex": 2,
-          "explanation": "Сөздің дұрыс формасы: more interesting.",
+          "correctIndex": 3,
+          "explanation": "The sentence requires the form \"more interesting\".",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -10803,7 +10803,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Сөздің дұрыс формасы: more interesting. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "The sentence requires the form \"more interesting\". This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -10811,7 +10811,7 @@
           "maxPoints": 1,
           "practiceVariant": 14,
           "subtopic": "Comparatives",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Comparatives анықтау.",
+          "learningObjective": "Apply knowledge of Comparatives to identify the correct answer.",
           "officialSection": "Morphology"
         },
         {
@@ -10820,16 +10820,16 @@
           "topicId": "v14-practice",
           "difficulty": "easy",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Модальді етістіктің дұрыс формасын тап: You ___ wear a helmet in this area. It's the rule.",
+          "language": "en",
+          "prompt": "Choose the correct modal verb: \"You ___ wear a helmet in this area. It's the rule.\"",
           "answers": [
             "must",
-            "don't have to",
             "mustn't",
-            "May"
+            "don't have to",
+            "should"
           ],
           "correctIndex": 0,
-          "explanation": "Мұнда must қолданылады.",
+          "explanation": "\"must\" is correct here. The sentence states a rule or obligation.",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -10840,7 +10840,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Мұнда must қолданылады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "\"must\" is correct here. The sentence states a rule or obligation. This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -10848,7 +10848,7 @@
           "maxPoints": 1,
           "practiceVariant": 14,
           "subtopic": "Modals",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Modals анықтау.",
+          "learningObjective": "Apply knowledge of Modals to identify the correct answer.",
           "officialSection": "Morphology"
         },
         {
@@ -10857,16 +10857,16 @@
           "topicId": "v14-practice",
           "difficulty": "easy",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Салыстырмалы есімдікті тап: The girl ___ won the prize is my sister.",
+          "language": "en",
+          "prompt": "Choose the correct relative pronoun: \"The girl ___ won the prize is my sister.\"",
           "answers": [
             "which",
-            "whose",
             "who",
+            "whose",
             "where"
           ],
-          "correctIndex": 2,
-          "explanation": "Мұнда who қолданылады.",
+          "correctIndex": 1,
+          "explanation": "\"who\" correctly introduces the relative clause.",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -10877,7 +10877,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Мұнда who қолданылады. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "\"who\" correctly introduces the relative clause. This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -10885,7 +10885,7 @@
           "maxPoints": 1,
           "practiceVariant": 14,
           "subtopic": "Relative clauses",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Relative clauses анықтау.",
+          "learningObjective": "Apply knowledge of Relative clauses to identify the correct answer.",
           "officialSection": "Syntax"
         },
         {
@@ -10894,16 +10894,16 @@
           "topicId": "v14-practice",
           "difficulty": "easy",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Passive Voice формасын қой: The letter ___ yesterday.",
+          "language": "en",
+          "prompt": "Choose the correct passive form: \"The letter ___ yesterday.\"",
           "answers": [
-            "was sent",
             "sent",
-            "cleaned",
-            "built"
+            "was send",
+            "was sent",
+            "is sent"
           ],
-          "correctIndex": 0,
-          "explanation": "Passive: was sent.",
+          "correctIndex": 2,
+          "explanation": "The passive voice is formed correctly as \"was sent\".",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -10914,7 +10914,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Passive: was sent. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "The passive voice is formed correctly as \"was sent\". This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -10922,7 +10922,7 @@
           "maxPoints": 1,
           "practiceVariant": 14,
           "subtopic": "Passive voice",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Passive voice анықтау.",
+          "learningObjective": "Apply knowledge of Passive voice to identify the correct answer.",
           "officialSection": "Syntax"
         },
         {
@@ -10931,16 +10931,16 @@
           "topicId": "v14-practice",
           "difficulty": "easy",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Шартты сөйлемнің дұрыс формасын тап: If it rains tomorrow, we ___ at home.",
+          "language": "en",
+          "prompt": "Choose the correct conditional form: \"If it rains tomorrow, we ___ at home.\"",
           "answers": [
             "stay",
-            "read",
-            "will stay",
-            "pass"
+            "stayed",
+            "would stay",
+            "will stay"
           ],
-          "correctIndex": 2,
-          "explanation": "Шартты сөйлем: will stay.",
+          "correctIndex": 3,
+          "explanation": "The conditional sentence requires \"will stay\".",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -10951,7 +10951,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Шартты сөйлем: will stay. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "The conditional sentence requires \"will stay\". This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -10959,7 +10959,7 @@
           "maxPoints": 1,
           "practiceVariant": 14,
           "subtopic": "Conditionals",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Conditionals анықтау.",
+          "learningObjective": "Apply knowledge of Conditionals to identify the correct answer.",
           "officialSection": "Syntax"
         },
         {
@@ -10968,8 +10968,8 @@
           "topicId": "v14-practice",
           "difficulty": "easy",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Дұрыс предлогты тап: I'm interested ___ science.",
+          "language": "en",
+          "prompt": "Choose the correct preposition: \"I'm interested ___ science.\"",
           "answers": [
             "in",
             "at",
@@ -10977,7 +10977,7 @@
             "for"
           ],
           "correctIndex": 0,
-          "explanation": "Дұрыс предлог: in.",
+          "explanation": "The correct preposition in this sentence is \"in\".",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -10988,7 +10988,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Дұрыс предлог: in. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "The correct preposition in this sentence is \"in\". This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -10996,7 +10996,7 @@
           "maxPoints": 1,
           "practiceVariant": 14,
           "subtopic": "Prepositions",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Prepositions анықтау.",
+          "learningObjective": "Apply knowledge of Prepositions to identify the correct answer.",
           "officialSection": "Morphology"
         },
         {
@@ -11005,16 +11005,16 @@
           "topicId": "v14-practice",
           "difficulty": "easy",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Артикль не анықтауышты тап: ___ sun rises in the east.",
+          "language": "en",
+          "prompt": "Choose the correct article or quantifier: \"___ sun rises in the east.\"",
           "answers": [
             "a",
-            "an",
             "The",
+            "an",
             "some"
           ],
-          "correctIndex": 2,
-          "explanation": "Дұрыс нұсқа: The.",
+          "correctIndex": 1,
+          "explanation": "The correct option in this sentence is \"The\".",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -11025,7 +11025,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Дұрыс нұсқа: The. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "The correct option in this sentence is \"The\". This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -11033,7 +11033,7 @@
           "maxPoints": 1,
           "practiceVariant": 14,
           "subtopic": "Articles and quantifiers",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Articles and quantifiers анықтау.",
+          "learningObjective": "Apply knowledge of Articles and quantifiers to identify the correct answer.",
           "officialSection": "Morphology"
         },
         {
@@ -11042,16 +11042,16 @@
           "topicId": "v14-practice",
           "difficulty": "medium",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "«child» сөзінің көптік түрін тап.",
+          "language": "en",
+          "prompt": "What is the plural of \"child\"?",
           "answers": [
-            "children",
             "childs",
-            "mans",
-            "tooths"
+            "childrens",
+            "children",
+            "child"
           ],
-          "correctIndex": 0,
-          "explanation": "child → children.",
+          "correctIndex": 2,
+          "explanation": "The plural of \"child\" is \"children\".",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -11062,7 +11062,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "child → children. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "The plural of \"child\" is \"children\". This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -11070,7 +11070,7 @@
           "maxPoints": 1,
           "practiceVariant": 14,
           "subtopic": "Plural nouns",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Plural nouns анықтау.",
+          "learningObjective": "Apply knowledge of Plural nouns to identify the correct answer.",
           "officialSection": "Morphology"
         },
         {
@@ -11079,16 +11079,16 @@
           "topicId": "v14-practice",
           "difficulty": "medium",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "«happy» сөзінің синонимін тап.",
+          "language": "en",
+          "prompt": "Choose the synonym of \"happy\".",
           "answers": [
             "sad",
-            "tiny",
-            "glad",
-            "slow"
+            "angry",
+            "tired",
+            "glad"
           ],
-          "correctIndex": 2,
-          "explanation": "happy және glad — синонимдер.",
+          "correctIndex": 3,
+          "explanation": "\"glad\" has a similar meaning to \"happy\".",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -11099,7 +11099,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "happy және glad — синонимдер. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "\"glad\" has a similar meaning to \"happy\". This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -11107,7 +11107,7 @@
           "maxPoints": 1,
           "practiceVariant": 14,
           "subtopic": "Synonyms",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Synonyms анықтау.",
+          "learningObjective": "Apply knowledge of Synonyms to identify the correct answer.",
           "officialSection": "Vocabulary and orthography"
         },
         {
@@ -11116,16 +11116,16 @@
           "topicId": "v14-practice",
           "difficulty": "medium",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "«careful» сын есімінің үстеу түрін тап.",
+          "language": "en",
+          "prompt": "Choose the correct adverb form of \"careful\".",
           "answers": [
             "carefully",
             "carefuly",
-            "quick",
-            "quiet"
+            "careful",
+            "carefulness"
           ],
           "correctIndex": 0,
-          "explanation": "careful → carefully.",
+          "explanation": "The adverb form of \"careful\" is \"carefully\".",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -11136,7 +11136,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "careful → carefully. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "The adverb form of \"careful\" is \"carefully\". This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -11144,7 +11144,7 @@
           "maxPoints": 1,
           "practiceVariant": 14,
           "subtopic": "Adverbs",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Adverbs анықтау.",
+          "learningObjective": "Apply knowledge of Adverbs to identify the correct answer.",
           "officialSection": "Morphology"
         },
         {
@@ -11153,16 +11153,16 @@
           "topicId": "v14-practice",
           "difficulty": "medium",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Құрмалас сөйлемге дұрыс жалғаулықты тап: Tom likes football, ___ he doesn't play it.",
+          "language": "en",
+          "prompt": "Choose the best linking word: \"Tom likes football, ___ he doesn't play it.\"",
           "answers": [
-            "or",
-            "so",
+            "and",
             "but",
-            "yet"
+            "so",
+            "because"
           ],
-          "correctIndex": 2,
-          "explanation": "Мағынасына сай жалғаулық: but.",
+          "correctIndex": 1,
+          "explanation": "\"but\" expresses the correct relationship between the clauses.",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -11173,7 +11173,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Мағынасына сай жалғаулық: but. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "\"but\" expresses the correct relationship between the clauses. This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -11181,7 +11181,7 @@
           "maxPoints": 1,
           "practiceVariant": 14,
           "subtopic": "Linking words",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Linking words анықтау.",
+          "learningObjective": "Apply knowledge of Linking words to identify the correct answer.",
           "officialSection": "Syntax"
         },
         {
@@ -11190,16 +11190,16 @@
           "topicId": "v14-practice",
           "difficulty": "medium",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Герундий немесе инфинитивтің дұрыс формасын тап: She enjoys ___ books.",
+          "language": "en",
+          "prompt": "Choose the correct gerund or infinitive form: \"She enjoys ___ books.\"",
           "answers": [
+            "to read",
+            "read",
             "reading",
-            "become",
-            "cancel",
-            "wash"
+            "to reading"
           ],
-          "correctIndex": 0,
-          "explanation": "Дұрыс форма: reading.",
+          "correctIndex": 2,
+          "explanation": "The main verb in this sentence requires the form \"reading\".",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -11210,7 +11210,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Дұрыс форма: reading. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "The main verb in this sentence requires the form \"reading\". This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -11218,7 +11218,7 @@
           "maxPoints": 1,
           "practiceVariant": 14,
           "subtopic": "Gerund and infinitive",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Gerund and infinitive анықтау.",
+          "learningObjective": "Apply knowledge of Gerund and infinitive to identify the correct answer.",
           "officialSection": "Syntax"
         },
         {
@@ -11227,16 +11227,16 @@
           "topicId": "v14-practice",
           "difficulty": "medium",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Дұрыс сан мөлшерін тап: There are ___ apples in the basket.",
+          "language": "en",
+          "prompt": "Choose the correct quantifier: \"There are ___ apples in the basket.\"",
           "answers": [
-            "many",
             "much",
-            "a few",
-            "a little"
+            "a little",
+            "little",
+            "a few"
           ],
-          "correctIndex": 2,
-          "explanation": "Дұрыс нұсқа: a few.",
+          "correctIndex": 3,
+          "explanation": "\"a few\" is correct with the noun in this sentence.",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -11247,7 +11247,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Дұрыс нұсқа: a few. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "\"a few\" is correct with the noun in this sentence. This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -11255,7 +11255,7 @@
           "maxPoints": 1,
           "practiceVariant": 14,
           "subtopic": "Quantifiers",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Quantifiers анықтау.",
+          "learningObjective": "Apply knowledge of Quantifiers to identify the correct answer.",
           "officialSection": "Morphology"
         },
         {
@@ -11264,16 +11264,16 @@
           "topicId": "v14-practice",
           "difficulty": "hard",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Question tag-ті дұрыс тап: She doesn't like coffee, ___ she?",
+          "language": "en",
+          "prompt": "Choose the correct question tag: \"She doesn't like coffee, ___ she?\"",
           "answers": [
             "does",
             "doesn't",
             "isn't",
-            "can"
+            "is"
           ],
           "correctIndex": 0,
-          "explanation": "Question tag: does.",
+          "explanation": "The tag matches the auxiliary and has the opposite polarity: \"does\".",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -11284,7 +11284,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Question tag: does. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "The tag matches the auxiliary and has the opposite polarity: \"does\". This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -11292,7 +11292,7 @@
           "maxPoints": 1,
           "practiceVariant": 14,
           "subtopic": "Question tags",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Question tags анықтау.",
+          "learningObjective": "Apply knowledge of Question tags to identify the correct answer.",
           "officialSection": "Syntax"
         },
         {
@@ -11301,16 +11301,16 @@
           "topicId": "v14-practice",
           "difficulty": "hard",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Дұрыс предлогты тап: I have lived here ___ 2015.",
+          "language": "en",
+          "prompt": "Choose the correct preposition: \"I have lived here ___ 2015.\"",
           "answers": [
             "for",
-            "from",
             "since",
+            "from",
             "during"
           ],
-          "correctIndex": 2,
-          "explanation": "Дұрыс: since.",
+          "correctIndex": 1,
+          "explanation": "Use \"since\" with the time expression in this sentence.",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -11321,7 +11321,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Дұрыс: since. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "Use \"since\" with the time expression in this sentence. This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -11329,7 +11329,7 @@
           "maxPoints": 1,
           "practiceVariant": 14,
           "subtopic": "since and for",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, since and for анықтау.",
+          "learningObjective": "Apply knowledge of since and for to identify the correct answer.",
           "officialSection": "Morphology"
         },
         {
@@ -11338,16 +11338,16 @@
           "topicId": "v14-practice",
           "difficulty": "hard",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Артикльді дұрыс қой: Bishkek is ___ capital of Kyrgyzstan.",
+          "language": "en",
+          "prompt": "Choose the correct article (or \"—\" for no article): \"Bishkek is ___ capital of Kyrgyzstan.\"",
           "answers": [
-            "the",
             "a",
             "an",
+            "the",
             "—"
           ],
-          "correctIndex": 0,
-          "explanation": "Дұрыс нұсқа: the.",
+          "correctIndex": 2,
+          "explanation": "\"the\" is correct in this sentence.",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -11358,7 +11358,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Дұрыс нұсқа: the. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "\"the\" is correct in this sentence. This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -11366,7 +11366,7 @@
           "maxPoints": 1,
           "practiceVariant": 14,
           "subtopic": "Articles",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Articles анықтау.",
+          "learningObjective": "Apply knowledge of Articles to identify the correct answer.",
           "officialSection": "Morphology"
         },
         {
@@ -11375,16 +11375,16 @@
           "topicId": "v14-practice",
           "difficulty": "hard",
           "questionType": "single-choice",
-          "language": "kk",
-          "prompt": "Present Continuous формасын қой: Look! The children ___ in the yard.",
+          "language": "en",
+          "prompt": "Choose the correct Present Continuous form: \"Look! The children ___ in the yard.\"",
           "answers": [
-            "read",
-            "do",
-            "are playing",
-            "have"
+            "play",
+            "played",
+            "plays",
+            "are playing"
           ],
-          "correctIndex": 2,
-          "explanation": "Present Continuous: are playing.",
+          "correctIndex": 3,
+          "explanation": "Present Continuous is formed with be + -ing: \"are playing\".",
           "author": "DAIYN (Codex көмегімен әзірленген авторлық тапсырма)",
           "source": {
             "type": "original",
@@ -11395,7 +11395,7 @@
           "sourceVerification": {
             "checkedAt": "2026-12-17",
             "method": "calculation-and-source-comparison",
-            "checkedClaim": "Present Continuous: are playing. Тапсырма авторлық түрде құрастырылып, есептеу/ереже тексерісімен және көрсетілген дереккөзбен салыстырылды."
+            "checkedClaim": "Present Continuous is formed with be + -ing: \"are playing\". This original task was checked by calculation/rule and compared with the cited source."
           },
           "version": 1,
           "updatedAt": "2026-12-17",
@@ -11403,7 +11403,7 @@
           "maxPoints": 1,
           "practiceVariant": 14,
           "subtopic": "Present Continuous",
-          "learningObjective": "Осы тақырыптағы білімді қолданып, Present Continuous анықтау.",
+          "learningObjective": "Apply knowledge of Present Continuous to identify the correct answer.",
           "officialSection": "Syntax"
         }
       ]
