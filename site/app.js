@@ -64,6 +64,38 @@ const topicFlashcards = [
   { topic: "Қазақ әдебиеті", prompt: "Лирикалық шығармадағы сезім иесін қалай атаймыз?", answer: "Лирикалық кейіпкер. Оны шығарманың авторымен автоматты түрде теңестірмейміз." },
   { topic: "Орыс тілі", prompt: "Где ставится запятая в предложении «Вероятно поезд задержится»?", answer: "После вводного слова: «Вероятно, поезд задержится»." },
   { topic: "Орыс әдебиеті", prompt: "Как называется резкое противопоставление образов или реплик?", answer: "Антитеза. Это приём художественного контраста." },
+  { topic: "Математика", prompt: "Параллель түзулерді қиюшы қиғанда сәйкес бұрыштар неге тең?", answer: "Сәйкес бұрыштар тең." },
+  { topic: "Математика", prompt: "Үшбұрыштың ішкі бұрыштарының қосындысы?", answer: "180°." },
+  { topic: "Математикалық сауаттылық", prompt: "Орташа арифметикалық қалай табылады?", answer: "Барлық мәндер қосындысын мәндер санына бөлу." },
+  { topic: "Математикалық сауаттылық", prompt: "Жеңілдікке дейінгі баға 1000 ₸, жеңілдік 20%. Жаңа баға?", answer: "800 ₸." },
+  { topic: "Оқу сауаттылығы", prompt: "Негізгі ой мен тақырыптың айырмасы?", answer: "Тақырып — не туралы, негізгі ой — автор сол туралы не айтады." },
+  { topic: "Оқу сауаттылығы", prompt: "Екі мәтінді салыстыруда бірінші қадам?", answer: "Салыстыру критериін — мақсат, аудитория, дерек немесе қорытынды — таңдау." },
+  { topic: "Қазақстан тарихы", prompt: "Себеп пен салдар айырмашылығы?", answer: "Себеп оқиғаға алып келді, салдар — оқиғадан туындаған өзгеріс." },
+  { topic: "Қазақстан тарихы", prompt: "Семей полигоны қашан жабылды?", answer: "1991 жылғы 29 тамызда." },
+  { topic: "Физика", prompt: "Қарама-қарсы бағыттағы тең күштердің тең әсерлі күші?", answer: "Нөлге тең." },
+  { topic: "Физика", prompt: "v-t графигінің астындағы аудан нені береді?", answer: "Орын ауыстыруды." },
+  { topic: "Химия", prompt: "n = m/M формуласының мағынасы?", answer: "Зат мөлшерін масса мен молярлық масса арқылы табу." },
+  { topic: "Химия", prompt: "Экзотермиялық реакцияға жылу қайда өтеді?", answer: "Жүйеден қоршаған ортаға." },
+  { topic: "Биология", prompt: "Рибосоманың қызметі?", answer: "Нәруыз синтезі." },
+  { topic: "Биология", prompt: "Хлоропласт қай процесске қатысады?", answer: "Фотосинтезге." },
+  { topic: "Информатика", prompt: "range(1, 6) қандай сандарды береді?", answer: "1, 2, 3, 4, 5." },
+  { topic: "Информатика", prompt: "CSV-де баған атауын қалай пайдалануға болады?", answer: "csv.DictReader арқылы." },
+  { topic: "География", prompt: "1:50 000 картада 2 см жерде қанша?", answer: "1 км." },
+  { topic: "География", prompt: "Изогипсалар деген не?", answer: "Биіктігі бірдей нүктелерді қосатын контур сызықтары." },
+  { topic: "Дүниежүзі тарихы", prompt: "Индустрияландырудың басты энергия көзі?", answer: "Көмір және бу машинасы — Британ индустрияландыруының негізгі факторларының бірі." },
+  { topic: "Дүниежүзі тарихы", prompt: "Тарихи деректегі автордың ниеті неге маңызды?", answer: "Дерек пен оның сенімділік деңгейін контекстпен бағалауға көмектеседі." },
+  { topic: "Құқық негіздері", prompt: "Құқық пен міндет айырмасы?", answer: "Құқық рұқсат/мүмкіндік, міндет — орындауды талап ететін әрекет." },
+  { topic: "Құқық негіздері", prompt: "Құқық нормасы жағдайға қолданбас бұрын не тексеріледі?", answer: "Норманың шарты орындалғаны және оған қолданылатын ерекшеліктер." },
+  { topic: "Ағылшын тілі", prompt: "I study every day қай tense?", answer: "Present Simple." },
+  { topic: "Ағылшын тілі", prompt: "I am studying now қай tense?", answer: "Present Continuous." },
+  { topic: "Қазақ тілі", prompt: "Бастауыш пен баяндауыш атау тұлғалы зат есім болса, қандай белгі қойылады?", answer: "Сызықша." },
+  { topic: "Қазақ тілі", prompt: "Баяндауыш міндетті түрде етістік болуы керек пе?", answer: "Жоқ, баяндауыш есім де бола алады." },
+  { topic: "Қазақ әдебиеті", prompt: "Лирикалық кейіпкер деген кім?", answer: "Өлең ішіндегі сезім мен ойды баяндаушы тұлға." },
+  { topic: "Қазақ әдебиеті", prompt: "Мотив пен сюжетті қалай ажыратамыз?", answer: "Мотив — қайталанатын мағыналық элемент, сюжет — оқиғалар тізбегі." },
+  { topic: "Орыс тілі", prompt: "Как найти грамматическую основу?", answer: "Найти подлежащее и сказуемое." },
+  { topic: "Орыс тілі", prompt: "Когда «кажется» может быть сказуемым?", answer: "Когда входит в состав сказуемого, например: «Решение кажется простым»." },
+  { topic: "Орыс әдебиеті", prompt: "Мораль баснясы қайда болады?", answer: "Мораль может быть в начале, в конце или выводиться из сюжета." },
+  { topic: "Орыс әдебиеті", prompt: "Внутренний конфликт — это?", answer: "Противоречие в выборе между ценностями, чувствами или обязанностями героя." },
 ];
 
 const tables = {
@@ -546,7 +578,7 @@ async function loadLibraryBooks() {
   if (libraryStatus !== "idle") return;
   libraryStatus = "loading";
   try {
-    const library = await import("./library-content.js?v=3");
+    const library = await import("./library-content.js?v=4");
     materials.push(...library.additionalStudyMaterials);
     studyBookByTopic = library.studyBookByTopic;
     libraryStatus = "ready";
@@ -679,11 +711,28 @@ function historyLibraryView() {
   </section>`;
 }
 
+function materialTestSubjectId(book) {
+  if (book.subjectId) return book.subjectId;
+  return {
+    "Математикалық сауаттылық": "math-literacy",
+    "Қазақстан тарихы": "kazakhstan-history",
+    "Биология": "biology",
+    "Химия": "chemistry",
+    "Оқу сауаттылығы": "reading-literacy",
+    "Физика": "physics",
+    "Ағылшын тілі": "english",
+  }[book.subject] || "";
+}
+
 function readerView() {
   const book = materials.find((item)=>item.id === state.readerId);
   if (!book) { state.readerId = null; return libraryView(); }
   const source = book.source ? `<p><a class="source-link" href="${escapeHtml(book.source[1])}" target="_blank" rel="noopener noreferrer">${escapeHtml(book.source[0])}</a></p>` : "";
-  return `<button class="button button-quiet button-small" data-action="close-reader">${resultReaderReturn ? "Нәтижеге қайту" : "Кітапханаға қайту"}</button><div class="section-row"><div><div class="eyebrow">${book.tag} · ${book.subject}</div><h2>${book.title}</h2></div></div><article class="card reader-card"><h2>${book.title}</h2><p>${book.intro}</p>${book.sections.map((paragraph)=>`<p>${paragraph}</p>`).join("")}<div class="reader-callout"><strong>${book.check}</strong></div>${source}<button class="button button-primary" data-action="mark-read" data-id="${book.id}">${store.readMaterials.includes(book.id) ? "Қайталағаның белгіленді" : "Қайталадым деп белгілеу"}</button></article>`;
+  const testSubjectId = materialTestSubjectId(book);
+  const testButton = testSubjectId
+    ? `<button class="button button-primary" data-action="material-topic-test" data-subject="${escapeHtml(testSubjectId)}">Тиісті тақырыптық тестке өту</button>`
+    : "";
+  return `<button class="button button-quiet button-small" data-action="close-reader">${resultReaderReturn ? "Нәтижеге қайту" : "Кітапханаға қайту"}</button><div class="section-row"><div><div class="eyebrow">${book.tag} · ${book.subject}</div><h2>${book.title}</h2></div></div><article class="card reader-card"><h2>${book.title}</h2><p>${book.intro}</p>${book.sections.map((paragraph)=>`<p>${paragraph}</p>`).join("")}<div class="reader-callout"><strong>${book.check}</strong></div>${source}<div class="reader-actions"><button class="button button-primary" data-action="mark-read" data-id="${book.id}">${store.readMaterials.includes(book.id) ? "Қайталағаның белгіленді" : "Қайталадым деп белгілеу"}</button>${testButton}</div></article>`;
 }
 
 function tablesView() {
@@ -1415,6 +1464,15 @@ document.addEventListener("click", (event) => {
   if (action === "topic-flash-reveal") { state.topicFlashRevealed = true; render(); return; }
   if (action === "topic-flash-next") { state.topicFlashIndex = (state.topicFlashIndex + 1) % filteredTopicFlashcards().length; state.topicFlashRevealed = false; render(); return; }
   if (action === "read-material") { state.readerId = button.dataset.id; render(); window.scrollTo({top:0,behavior:"smooth"}); return; }
+  if (action === "material-topic-test") {
+    if (!subjects.some((subject) => subject.id === button.dataset.subject)) return;
+    state.singleSubject = button.dataset.subject;
+    const available = (practiceVariantsBySubject.get(state.singleSubject) || []).find((item) => item.ready);
+    state.practiceVariant = available?.variant || 1;
+    state.testMode = "subject-practice";
+    goTo("tests");
+    return;
+  }
   if (action === "read-related-material") {
     const question = state.activeTest?.finished && state.activeTest.questions.find(({ id }) => id === button.dataset.id);
     const book = question && studyBookByTopic.get(`${question.subjectId}:${question.topicId}`);
