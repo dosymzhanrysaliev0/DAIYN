@@ -11,49 +11,353 @@
       "name": "Математикалық сауаттылық",
       "icon": "%",
       "mandatory": true,
-      "questionCount": 104,
+      "questionCount": 0,
       "approvedQuestionCount": 0,
       "file": "./questions/math-literacy.json",
+      "topics": [],
+      "approvedBreakdown": {
+        "difficulty": {
+          "easy": 0,
+          "medium": 0,
+          "hard": 0
+        },
+        "questionTypes": {
+          "single-choice": 0,
+          "context-single-choice": 0,
+          "multiple-select": 0,
+          "matching": 0
+        },
+        "contextGroups": {
+          "single-choice": {},
+          "context-single-choice": {},
+          "multiple-select": {},
+          "matching": {}
+        }
+      },
+      "availableQuestionCount": 0,
+      "sourceVerifiedQuestionCount": 0
+    },
+    {
+      "id": "reading-literacy",
+      "name": "Оқу сауаттылығы",
+      "icon": "¶",
+      "mandatory": true,
+      "questionCount": 0,
+      "approvedQuestionCount": 0,
+      "file": "./questions/reading-literacy.json",
+      "topics": [],
+      "approvedBreakdown": {
+        "difficulty": {
+          "easy": 0,
+          "medium": 0,
+          "hard": 0
+        },
+        "questionTypes": {
+          "single-choice": 0,
+          "context-single-choice": 0,
+          "multiple-select": 0,
+          "matching": 0
+        },
+        "contextGroups": {
+          "single-choice": {},
+          "context-single-choice": {},
+          "multiple-select": {},
+          "matching": {}
+        }
+      },
+      "availableQuestionCount": 0,
+      "sourceVerifiedQuestionCount": 0
+    },
+    {
+      "id": "kazakhstan-history",
+      "name": "Қазақстан тарихы",
+      "icon": "⌁",
+      "mandatory": true,
+      "questionCount": 0,
+      "approvedQuestionCount": 0,
+      "file": "./questions/kazakhstan-history.json",
+      "topics": [],
+      "approvedBreakdown": {
+        "difficulty": {
+          "easy": 0,
+          "medium": 0,
+          "hard": 0
+        },
+        "questionTypes": {
+          "single-choice": 0,
+          "context-single-choice": 0,
+          "multiple-select": 0,
+          "matching": 0
+        },
+        "contextGroups": {
+          "single-choice": {},
+          "context-single-choice": {},
+          "multiple-select": {},
+          "matching": {}
+        }
+      },
+      "availableQuestionCount": 0,
+      "sourceVerifiedQuestionCount": 0
+    },
+    {
+      "id": "mathematics",
+      "name": "Математика",
+      "icon": "∑",
+      "mandatory": false,
+      "questionCount": 0,
+      "approvedQuestionCount": 0,
+      "file": "./questions/mathematics.json",
+      "topics": [],
+      "approvedBreakdown": {
+        "difficulty": {
+          "easy": 0,
+          "medium": 0,
+          "hard": 0
+        },
+        "questionTypes": {
+          "single-choice": 0,
+          "context-single-choice": 0,
+          "multiple-select": 0,
+          "matching": 0
+        },
+        "contextGroups": {
+          "single-choice": {},
+          "context-single-choice": {},
+          "multiple-select": {},
+          "matching": {}
+        }
+      },
+      "availableQuestionCount": 0,
+      "sourceVerifiedQuestionCount": 0
+    },
+    {
+      "id": "physics",
+      "name": "Физика",
+      "icon": "ƒ",
+      "mandatory": false,
+      "questionCount": 0,
+      "approvedQuestionCount": 0,
+      "file": "./questions/physics.json",
+      "topics": [],
+      "approvedBreakdown": {
+        "difficulty": {
+          "easy": 0,
+          "medium": 0,
+          "hard": 0
+        },
+        "questionTypes": {
+          "single-choice": 0,
+          "context-single-choice": 0,
+          "multiple-select": 0,
+          "matching": 0
+        },
+        "contextGroups": {
+          "single-choice": {},
+          "context-single-choice": {},
+          "multiple-select": {},
+          "matching": {}
+        }
+      },
+      "availableQuestionCount": 0,
+      "sourceVerifiedQuestionCount": 0
+    },
+    {
+      "id": "informatics",
+      "name": "Информатика",
+      "icon": "01",
+      "mandatory": false,
+      "questionCount": 0,
+      "approvedQuestionCount": 0,
+      "file": "./questions/informatics.json",
+      "topics": [],
+      "approvedBreakdown": {
+        "difficulty": {
+          "easy": 0,
+          "medium": 0,
+          "hard": 0
+        },
+        "questionTypes": {
+          "single-choice": 0,
+          "context-single-choice": 0,
+          "multiple-select": 0,
+          "matching": 0
+        },
+        "contextGroups": {
+          "single-choice": {},
+          "context-single-choice": {},
+          "multiple-select": {},
+          "matching": {}
+        }
+      },
+      "availableQuestionCount": 0,
+      "sourceVerifiedQuestionCount": 0
+    },
+    {
+      "id": "geography",
+      "name": "География",
+      "icon": "◎",
+      "mandatory": false,
+      "questionCount": 0,
+      "approvedQuestionCount": 0,
+      "file": "./questions/geography.json",
+      "topics": [],
+      "approvedBreakdown": {
+        "difficulty": {
+          "easy": 0,
+          "medium": 0,
+          "hard": 0
+        },
+        "questionTypes": {
+          "single-choice": 0,
+          "context-single-choice": 0,
+          "multiple-select": 0,
+          "matching": 0
+        },
+        "contextGroups": {
+          "single-choice": {},
+          "context-single-choice": {},
+          "multiple-select": {},
+          "matching": {}
+        }
+      },
+      "availableQuestionCount": 0,
+      "sourceVerifiedQuestionCount": 0
+    },
+    {
+      "id": "biology",
+      "name": "Биология",
+      "icon": "◉",
+      "mandatory": false,
+      "questionCount": 0,
+      "approvedQuestionCount": 0,
+      "file": "./questions/biology.json",
+      "topics": [],
+      "approvedBreakdown": {
+        "difficulty": {
+          "easy": 0,
+          "medium": 0,
+          "hard": 0
+        },
+        "questionTypes": {
+          "single-choice": 0,
+          "context-single-choice": 0,
+          "multiple-select": 0,
+          "matching": 0
+        },
+        "contextGroups": {
+          "single-choice": {},
+          "context-single-choice": {},
+          "multiple-select": {},
+          "matching": {}
+        }
+      },
+      "availableQuestionCount": 0,
+      "sourceVerifiedQuestionCount": 0
+    },
+    {
+      "id": "chemistry",
+      "name": "Химия",
+      "icon": "⚗",
+      "mandatory": false,
+      "questionCount": 0,
+      "approvedQuestionCount": 0,
+      "file": "./questions/chemistry.json",
+      "topics": [],
+      "approvedBreakdown": {
+        "difficulty": {
+          "easy": 0,
+          "medium": 0,
+          "hard": 0
+        },
+        "questionTypes": {
+          "single-choice": 0,
+          "context-single-choice": 0,
+          "multiple-select": 0,
+          "matching": 0
+        },
+        "contextGroups": {
+          "single-choice": {},
+          "context-single-choice": {},
+          "multiple-select": {},
+          "matching": {}
+        }
+      },
+      "availableQuestionCount": 0,
+      "sourceVerifiedQuestionCount": 0
+    },
+    {
+      "id": "world-history",
+      "name": "Дүниежүзі тарихы",
+      "icon": "⌛",
+      "mandatory": false,
+      "questionCount": 220,
+      "approvedQuestionCount": 0,
+      "file": "./questions/world-history.json",
       "topics": [
         {
-          "id": "percent-discounts",
-          "title": "Пайыз және жеңілдік",
-          "questionCount": 19
-        },
-        {
-          "id": "speed-distance",
-          "title": "Жылдамдық пен қашықтық",
-          "questionCount": 26
-        },
-        {
-          "id": "probability",
-          "title": "Ықтималдық",
-          "questionCount": 11
-        },
-        {
-          "id": "fractions",
-          "title": "Бөлшек және үлес",
-          "questionCount": 12
-        },
-        {
-          "id": "data-analysis",
-          "title": "Деректерді талдау",
+          "id": "fresh-wh-01",
+          "title": "Ежелгі әлем өркениеттері",
           "questionCount": 13
         },
         {
-          "id": "geometry",
-          "title": "Геометрия",
-          "questionCount": 16
+          "id": "fresh-wh-02",
+          "title": "Орта ғасырлар кезеңі",
+          "questionCount": 18
         },
         {
-          "id": "algebra",
-          "title": "Теңдеу және тәуелділік",
-          "questionCount": 4
+          "id": "fresh-wh-03",
+          "title": "Ұлы географиялық ашылулар және олардың салдары",
+          "questionCount": 13
         },
         {
-          "id": "unit-rates",
-          "title": "Қатынас және бірлік баға",
-          "questionCount": 3
+          "id": "fresh-wh-04",
+          "title": "Жаңа заман",
+          "questionCount": 35
+        },
+        {
+          "id": "fresh-wh-05",
+          "title": "ХХ ғасырдың басындағы әлем. Бірінші дүниежүзілік соғыс: себептері мен салдары",
+          "questionCount": 15
+        },
+        {
+          "id": "fresh-wh-06",
+          "title": "Екі дүниежүзілік соғыстар арасындағы әлем",
+          "questionCount": 21
+        },
+        {
+          "id": "fresh-wh-07",
+          "title": "Екінші дүниежүзілік соғыс: себептері мен салдары",
+          "questionCount": 20
+        },
+        {
+          "id": "fresh-wh-08",
+          "title": "ХХ ғасырдың екінші жартысындағы әлем",
+          "questionCount": 28
+        },
+        {
+          "id": "fresh-wh-09",
+          "title": "Ежелгі әлем мәдениетінің дамуы",
+          "questionCount": 8
+        },
+        {
+          "id": "fresh-wh-10",
+          "title": "Ортағасырдағы мәдениеттің дамуы",
+          "questionCount": 8
+        },
+        {
+          "id": "fresh-wh-11",
+          "title": "Жаңа заманда мәдениеттің дамуы",
+          "questionCount": 8
+        },
+        {
+          "id": "fresh-wh-12",
+          "title": "ХХ ғасыр – ХХІ ғасырдың басындағы мәдениет пен ғылым",
+          "questionCount": 8
+        },
+        {
+          "id": "fresh-wh-13",
+          "title": "Контекстік тапсырмалар",
+          "questionCount": 25
         }
       ],
       "approvedBreakdown": {
@@ -75,444 +379,18 @@
           "matching": {}
         }
       },
-      "availableQuestionCount": 104,
-      "sourceVerifiedQuestionCount": 100
-    },
-    {
-      "id": "reading-literacy",
-      "name": "Оқу сауаттылығы",
-      "icon": "¶",
-      "mandatory": true,
-      "questionCount": 3,
-      "approvedQuestionCount": 0,
-      "file": "./questions/reading-literacy.json",
-      "topics": [
-        {
-          "id": "finding-information",
-          "title": "Мәтіннен ақпарат табу",
-          "questionCount": 1
-        },
-        {
-          "id": "reading-details",
-          "title": "Мәтін дерегін түсіну",
-          "questionCount": 1
-        },
-        {
-          "id": "main-idea",
-          "title": "Негізгі ойды анықтау",
-          "questionCount": 1
-        }
-      ],
-      "approvedBreakdown": {
-        "difficulty": {
-          "easy": 0,
-          "medium": 0,
-          "hard": 0
-        },
-        "questionTypes": {
-          "single-choice": 0,
-          "context-single-choice": 0,
-          "multiple-select": 0,
-          "matching": 0
-        },
-        "contextGroups": {
-          "single-choice": {},
-          "context-single-choice": {},
-          "multiple-select": {},
-          "matching": {}
-        }
-      }
-    },
-    {
-      "id": "kazakhstan-history",
-      "name": "Қазақстан тарихы",
-      "icon": "⌁",
-      "mandatory": true,
-      "questionCount": 4,
-      "approvedQuestionCount": 0,
-      "file": "./questions/kazakhstan-history.json",
-      "topics": [
-        {
-          "id": "kazakh-khanate",
-          "title": "Қазақ хандығы",
-          "questionCount": 1
-        },
-        {
-          "id": "modern-state",
-          "title": "Қазіргі Қазақстан",
-          "questionCount": 1
-        },
-        {
-          "id": "archaeology",
-          "title": "Археология мұрасы",
-          "questionCount": 1
-        },
-        {
-          "id": "historical-law",
-          "title": "Тарихи заңдар",
-          "questionCount": 1
-        }
-      ],
-      "approvedBreakdown": {
-        "difficulty": {
-          "easy": 0,
-          "medium": 0,
-          "hard": 0
-        },
-        "questionTypes": {
-          "single-choice": 0,
-          "context-single-choice": 0,
-          "multiple-select": 0,
-          "matching": 0
-        },
-        "contextGroups": {
-          "single-choice": {},
-          "context-single-choice": {},
-          "multiple-select": {},
-          "matching": {}
-        }
-      }
-    },
-    {
-      "id": "mathematics",
-      "name": "Математика",
-      "icon": "∑",
-      "mandatory": false,
-      "questionCount": 3,
-      "approvedQuestionCount": 0,
-      "file": "./questions/mathematics.json",
-      "topics": [
-        {
-          "id": "quadratic-equations",
-          "title": "Квадрат теңдеулер",
-          "questionCount": 1
-        },
-        {
-          "id": "geometry-area",
-          "title": "Геометриялық аудан",
-          "questionCount": 1
-        },
-        {
-          "id": "functions",
-          "title": "Функциялар",
-          "questionCount": 1
-        }
-      ],
-      "approvedBreakdown": {
-        "difficulty": {
-          "easy": 0,
-          "medium": 0,
-          "hard": 0
-        },
-        "questionTypes": {
-          "single-choice": 0,
-          "context-single-choice": 0,
-          "multiple-select": 0,
-          "matching": 0
-        },
-        "contextGroups": {
-          "single-choice": {},
-          "context-single-choice": {},
-          "multiple-select": {},
-          "matching": {}
-        }
-      }
-    },
-    {
-      "id": "physics",
-      "name": "Физика",
-      "icon": "ƒ",
-      "mandatory": false,
-      "questionCount": 3,
-      "approvedQuestionCount": 0,
-      "file": "./questions/physics.json",
-      "topics": [
-        {
-          "id": "dynamics",
-          "title": "Динамика",
-          "questionCount": 1
-        },
-        {
-          "id": "ohms-law",
-          "title": "Ом заңы",
-          "questionCount": 1
-        },
-        {
-          "id": "optics",
-          "title": "Оптика",
-          "questionCount": 1
-        }
-      ],
-      "approvedBreakdown": {
-        "difficulty": {
-          "easy": 0,
-          "medium": 0,
-          "hard": 0
-        },
-        "questionTypes": {
-          "single-choice": 0,
-          "context-single-choice": 0,
-          "multiple-select": 0,
-          "matching": 0
-        },
-        "contextGroups": {
-          "single-choice": {},
-          "context-single-choice": {},
-          "multiple-select": {},
-          "matching": {}
-        }
-      }
-    },
-    {
-      "id": "informatics",
-      "name": "Информатика",
-      "icon": "01",
-      "mandatory": false,
-      "questionCount": 3,
-      "approvedQuestionCount": 0,
-      "file": "./questions/informatics.json",
-      "topics": [
-        {
-          "id": "number-systems",
-          "title": "Санау жүйелері",
-          "questionCount": 1
-        },
-        {
-          "id": "algorithms",
-          "title": "Алгоритмдер",
-          "questionCount": 1
-        },
-        {
-          "id": "spreadsheets",
-          "title": "Электронды кесте",
-          "questionCount": 1
-        }
-      ],
-      "approvedBreakdown": {
-        "difficulty": {
-          "easy": 0,
-          "medium": 0,
-          "hard": 0
-        },
-        "questionTypes": {
-          "single-choice": 0,
-          "context-single-choice": 0,
-          "multiple-select": 0,
-          "matching": 0
-        },
-        "contextGroups": {
-          "single-choice": {},
-          "context-single-choice": {},
-          "multiple-select": {},
-          "matching": {}
-        }
-      }
-    },
-    {
-      "id": "geography",
-      "name": "География",
-      "icon": "◎",
-      "mandatory": false,
-      "questionCount": 3,
-      "approvedQuestionCount": 0,
-      "file": "./questions/geography.json",
-      "topics": [
-        {
-          "id": "earth-zones",
-          "title": "Жердің географиялық белдеулері",
-          "questionCount": 1
-        },
-        {
-          "id": "kazakhstan-relief",
-          "title": "Қазақстан жер бедері",
-          "questionCount": 1
-        },
-        {
-          "id": "map-scale",
-          "title": "Карта масштабы",
-          "questionCount": 1
-        }
-      ],
-      "approvedBreakdown": {
-        "difficulty": {
-          "easy": 0,
-          "medium": 0,
-          "hard": 0
-        },
-        "questionTypes": {
-          "single-choice": 0,
-          "context-single-choice": 0,
-          "multiple-select": 0,
-          "matching": 0
-        },
-        "contextGroups": {
-          "single-choice": {},
-          "context-single-choice": {},
-          "multiple-select": {},
-          "matching": {}
-        }
-      }
-    },
-    {
-      "id": "biology",
-      "name": "Биология",
-      "icon": "◉",
-      "mandatory": false,
-      "questionCount": 3,
-      "approvedQuestionCount": 0,
-      "file": "./questions/biology.json",
-      "topics": [
-        {
-          "id": "photosynthesis",
-          "title": "Фотосинтез",
-          "questionCount": 1
-        },
-        {
-          "id": "cell-organelles",
-          "title": "Жасуша органоидтері",
-          "questionCount": 1
-        },
-        {
-          "id": "genetics",
-          "title": "Тұқымқуалаушылық",
-          "questionCount": 1
-        }
-      ],
-      "approvedBreakdown": {
-        "difficulty": {
-          "easy": 0,
-          "medium": 0,
-          "hard": 0
-        },
-        "questionTypes": {
-          "single-choice": 0,
-          "context-single-choice": 0,
-          "multiple-select": 0,
-          "matching": 0
-        },
-        "contextGroups": {
-          "single-choice": {},
-          "context-single-choice": {},
-          "multiple-select": {},
-          "matching": {}
-        }
-      }
-    },
-    {
-      "id": "chemistry",
-      "name": "Химия",
-      "icon": "⚗",
-      "mandatory": false,
-      "questionCount": 3,
-      "approvedQuestionCount": 0,
-      "file": "./questions/chemistry.json",
-      "topics": [
-        {
-          "id": "chemical-formulas",
-          "title": "Химиялық формулалар",
-          "questionCount": 1
-        },
-        {
-          "id": "atomic-structure",
-          "title": "Атом құрылысы",
-          "questionCount": 1
-        },
-        {
-          "id": "salts",
-          "title": "Тұздар",
-          "questionCount": 1
-        }
-      ],
-      "approvedBreakdown": {
-        "difficulty": {
-          "easy": 0,
-          "medium": 0,
-          "hard": 0
-        },
-        "questionTypes": {
-          "single-choice": 0,
-          "context-single-choice": 0,
-          "multiple-select": 0,
-          "matching": 0
-        },
-        "contextGroups": {
-          "single-choice": {},
-          "context-single-choice": {},
-          "multiple-select": {},
-          "matching": {}
-        }
-      }
-    },
-    {
-      "id": "world-history",
-      "name": "Дүниежүзі тарихы",
-      "icon": "⌛",
-      "mandatory": false,
-      "questionCount": 3,
-      "approvedQuestionCount": 0,
-      "file": "./questions/world-history.json",
-      "topics": [
-        {
-          "id": "world-wars",
-          "title": "Дүниежүзілік соғыстар",
-          "questionCount": 1
-        },
-        {
-          "id": "renaissance",
-          "title": "Қайта өрлеу дәуірі",
-          "questionCount": 1
-        },
-        {
-          "id": "industrialization",
-          "title": "Өнеркәсіп төңкерісі",
-          "questionCount": 1
-        }
-      ],
-      "approvedBreakdown": {
-        "difficulty": {
-          "easy": 0,
-          "medium": 0,
-          "hard": 0
-        },
-        "questionTypes": {
-          "single-choice": 0,
-          "context-single-choice": 0,
-          "multiple-select": 0,
-          "matching": 0
-        },
-        "contextGroups": {
-          "single-choice": {},
-          "context-single-choice": {},
-          "multiple-select": {},
-          "matching": {}
-        }
-      }
+      "availableQuestionCount": 220,
+      "sourceVerifiedQuestionCount": 0
     },
     {
       "id": "law",
       "name": "Құқық негіздері",
       "icon": "§",
       "mandatory": false,
-      "questionCount": 3,
+      "questionCount": 0,
       "approvedQuestionCount": 0,
       "file": "./questions/law.json",
-      "topics": [
-        {
-          "id": "constitution",
-          "title": "Конституция",
-          "questionCount": 1
-        },
-        {
-          "id": "legal-norms",
-          "title": "Құқықтық нормалар",
-          "questionCount": 1
-        },
-        {
-          "id": "equality-before-law",
-          "title": "Заң алдындағы теңдік",
-          "questionCount": 1
-        }
-      ],
+      "topics": [],
       "approvedBreakdown": {
         "difficulty": {
           "easy": 0,
@@ -531,33 +409,19 @@
           "multiple-select": {},
           "matching": {}
         }
-      }
+      },
+      "availableQuestionCount": 0,
+      "sourceVerifiedQuestionCount": 0
     },
     {
       "id": "english",
       "name": "Ағылшын тілі",
       "icon": "A",
       "mandatory": false,
-      "questionCount": 3,
+      "questionCount": 0,
       "approvedQuestionCount": 0,
       "file": "./questions/english.json",
-      "topics": [
-        {
-          "id": "present-simple",
-          "title": "Present Simple",
-          "questionCount": 1
-        },
-        {
-          "id": "opposites",
-          "title": "Қарама-қарсы мағыналы сөздер",
-          "questionCount": 1
-        },
-        {
-          "id": "present-continuous",
-          "title": "Present Continuous",
-          "questionCount": 1
-        }
-      ],
+      "topics": [],
       "approvedBreakdown": {
         "difficulty": {
           "easy": 0,
@@ -576,33 +440,19 @@
           "multiple-select": {},
           "matching": {}
         }
-      }
+      },
+      "availableQuestionCount": 0,
+      "sourceVerifiedQuestionCount": 0
     },
     {
       "id": "kazakh-language",
       "name": "Қазақ тілі",
       "icon": "Қ",
       "mandatory": false,
-      "questionCount": 3,
+      "questionCount": 0,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakh-language.json",
-      "topics": [
-        {
-          "id": "parts-of-speech",
-          "title": "Сөз таптары",
-          "questionCount": 1
-        },
-        {
-          "id": "sentence-predicate",
-          "title": "Сөйлем мүшелері",
-          "questionCount": 1
-        },
-        {
-          "id": "adjectives",
-          "title": "Сын есім",
-          "questionCount": 1
-        }
-      ],
+      "topics": [],
       "approvedBreakdown": {
         "difficulty": {
           "easy": 0,
@@ -621,33 +471,19 @@
           "multiple-select": {},
           "matching": {}
         }
-      }
+      },
+      "availableQuestionCount": 0,
+      "sourceVerifiedQuestionCount": 0
     },
     {
       "id": "kazakh-literature",
       "name": "Қазақ әдебиеті",
       "icon": "Ә",
       "mandatory": false,
-      "questionCount": 3,
+      "questionCount": 0,
       "approvedQuestionCount": 0,
       "file": "./questions/kazakh-literature.json",
-      "topics": [
-        {
-          "id": "abai",
-          "title": "Абай шығармашылығы",
-          "questionCount": 1
-        },
-        {
-          "id": "novel-authors",
-          "title": "Роман авторлары",
-          "questionCount": 1
-        },
-        {
-          "id": "literary-genres",
-          "title": "Әдеби жанрлар",
-          "questionCount": 1
-        }
-      ],
+      "topics": [],
       "approvedBreakdown": {
         "difficulty": {
           "easy": 0,
@@ -666,33 +502,19 @@
           "multiple-select": {},
           "matching": {}
         }
-      }
+      },
+      "availableQuestionCount": 0,
+      "sourceVerifiedQuestionCount": 0
     },
     {
       "id": "russian-language",
       "name": "Орыс тілі",
       "icon": "Я",
       "mandatory": false,
-      "questionCount": 3,
+      "questionCount": 0,
       "approvedQuestionCount": 0,
       "file": "./questions/russian-language.json",
-      "topics": [
-        {
-          "id": "nouns",
-          "title": "Существительное",
-          "questionCount": 1
-        },
-        {
-          "id": "spelling-yo",
-          "title": "Буква Ё",
-          "questionCount": 1
-        },
-        {
-          "id": "sentence-basis",
-          "title": "Грамматическая основа",
-          "questionCount": 1
-        }
-      ],
+      "topics": [],
       "approvedBreakdown": {
         "difficulty": {
           "easy": 0,
@@ -711,33 +533,19 @@
           "multiple-select": {},
           "matching": {}
         }
-      }
+      },
+      "availableQuestionCount": 0,
+      "sourceVerifiedQuestionCount": 0
     },
     {
       "id": "russian-literature",
       "name": "Орыс әдебиеті",
       "icon": "Л",
       "mandatory": false,
-      "questionCount": 3,
+      "questionCount": 0,
       "approvedQuestionCount": 0,
       "file": "./questions/russian-literature.json",
-      "topics": [
-        {
-          "id": "eugene-onegin",
-          "title": "«Евгений Онегин»",
-          "questionCount": 1
-        },
-        {
-          "id": "fable",
-          "title": "Басня",
-          "questionCount": 1
-        },
-        {
-          "id": "khameleon",
-          "title": "«Хамелеон»",
-          "questionCount": 1
-        }
-      ],
+      "topics": [],
       "approvedBreakdown": {
         "difficulty": {
           "easy": 0,
@@ -756,7 +564,9 @@
           "multiple-select": {},
           "matching": {}
         }
-      }
+      },
+      "availableQuestionCount": 0,
+      "sourceVerifiedQuestionCount": 0
     }
   ],
   "combos": [

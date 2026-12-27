@@ -7,7 +7,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const jsFiles = [];
 async function collect(folder) {
   for (const item of await readdir(folder, { withFileTypes: true })) {
-    if (["node_modules", "dist", "backups", ".git"].includes(item.name)) continue;
+    if (["node_modules", "dist", "dist-dev", "dist-preview", "dist-admin", "backups", ".git"].includes(item.name)) continue;
     const full = path.join(folder, item.name);
     if (item.isDirectory()) await collect(full);
     else if (item.name.endsWith(".js") || item.name.endsWith(".mjs")) jsFiles.push(full);

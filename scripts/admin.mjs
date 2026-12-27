@@ -1,12 +1,12 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { findDuplicatePrompts, normalizePrompt, validateQuestion } from "../site/core.js";
+import { findDuplicatePrompts, normalizePrompt, PRACTICE_POOL_SIZE, validateQuestion } from "../site/core.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const manifestPath = path.join(root, "site/data/manifest.json");
 const today = new Date().toISOString().slice(0, 10);
-const usage = `Дайын · жергілікті сұрақ редакторы (сайт жинағына кірмейді)
+const usage = `MEJE · жергілікті сұрақ редакторы (сайт жинағына кірмейді)
 
   npm run admin -- list [subjectId]
   npm run admin -- show <questionId>
@@ -28,6 +28,28 @@ const banks = new Map();
 for (const subject of manifest.subjects) banks.set(subject.id, await json(path.join(root, "site/data", subject.file.replace(/^\.\//, ""))));
 const allQuestions = () => [...banks.values()].flatMap((bank) => bank.topics.flatMap((topic) => topic.questions));
 const findQuestion = (id) => allQuestions().find((question) => question.id === id);
+function assignPracticeSlot(question, subjectId, previous = null, occupied = null) {
+  if (!Number.isInteger(question.practiceVariant)) {
+    delete question.practiceSlot;
+    return;
+  }
+  const variant = question.practiceVariant;
+  const used = occupied || new Set(allQuestions()
+    .filter((item) => item.subjectId === subjectId && item.id !== question.id && item.practiceVariant === variant && Number.isInteger(item.practiceSlot))
+    .map((item) => item.practiceSlot));
+  const previousSlot = previous?.practiceVariant === variant ? previous.practiceSlot : null;
+  let slot = Number.isInteger(previousSlot) && previousSlot >= 0 && previousSlot < PRACTICE_POOL_SIZE && !used.has(previousSlot)
+    ? previousSlot : -1;
+  if (slot === -1) {
+    for (let index = 0; index < PRACTICE_POOL_SIZE; index += 1) {
+      if (!used.has(index)) { slot = index; break; }
+    }
+  }
+  if (slot === -1) throw new Error(`Бұл нұсқада ${PRACTICE_POOL_SIZE} слот түгел толған.`);
+  question.practiceSlot = slot;
+  if (occupied) occupied.add(slot);
+}
+
 function validate(question, subjectId) {
   const bank = banks.get(subjectId);
   if (!bank) throw new Error(`Белгісіз пән: ${subjectId}`);
@@ -111,9 +133,11 @@ if (command === "list") {
     const index = bank.topics.find((topic) => topic.id === previous.topicId).questions.findIndex((item) => item.id === previous.id);
     const topic = bank.topics.find((item) => item.id === previous.topicId);
     if (question.topicId !== previous.topicId) throw new Error("Тақырыпты ауыстыруға бұл команда рұқсат бермейді; жаңа сұрақ ретінде енгіз.");
+    assignPracticeSlot(question, subjectId, previous);
     validate(question, subjectId); topic.questions[index] = question;
   } else {
     if (findQuestion(question.id)) throw new Error(`Бұл ID бұрыннан бар: ${question.id}`);
+    assignPracticeSlot(question, subjectId);
     validate(question, subjectId);
     const topic = bank.topics.find((item) => item.id === question.topicId);
     if (!topic) throw new Error(`Тақырып табылмады: ${question.topicId}`);
@@ -156,7 +180,18 @@ if (command === "list") {
     return question;
   });
   const ids = new Set(allQuestions().map((question) => question.id));
-  for (const question of staged) { if (ids.has(question.id)) throw new Error(`ID қайталанды: ${question.id}`); ids.add(question.id); validate(question, subjectId); }
+  const occupiedByVariant = new Map();
+  for (const question of staged) {
+    if (ids.has(question.id)) throw new Error(`ID қайталанды: ${question.id}`);
+    ids.add(question.id);
+    if (Number.isInteger(question.practiceVariant) && !occupiedByVariant.has(question.practiceVariant)) {
+      occupiedByVariant.set(question.practiceVariant, new Set(allQuestions()
+        .filter((item) => item.subjectId === subjectId && item.practiceVariant === question.practiceVariant && Number.isInteger(item.practiceSlot))
+        .map((item) => item.practiceSlot)));
+    }
+    assignPracticeSlot(question, subjectId, null, occupiedByVariant.get(question.practiceVariant));
+    validate(question, subjectId);
+  }
   const duplicates = findDuplicatePrompts([...allQuestions(), ...staged]);
   if (duplicates.length) throw new Error(`Импорттағы сұрақ мәтіні қайталанады: ${duplicates.map((item) => item.duplicateId).join(", ")}`);
   const bank = banks.get(subjectId);
